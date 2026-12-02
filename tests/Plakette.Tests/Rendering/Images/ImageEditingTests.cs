@@ -57,8 +57,12 @@ public sealed class ImageEditingTests
     [NotWindowsFact]
     public void Geraetedateien_werden_nie_gelesen()
     {
+        // Der Pfad-Wächter (SEC-001) lehnt das Gerät ab, bevor irgendetwas auf den Pfad zugreift – genau seine Meldung, nicht
+        // „gibt es nicht“ oder „zu groß“ (das hieße: es wurde nachgesehen bzw. gelesen)
         var item = new Plakette.Core.Model.ImageItem { Path = "/dev/zero" };
-        Assert.Equal("Die Bilddatei „/dev/zero“ gibt es nicht.", Plakette.Core.Rendering.LabelLayout.Measure(item, "", 203).Error);
+        var error = Plakette.Core.Rendering.LabelLayout.Measure(item, "", 203).Error;
+        Assert.Equal(Plakette.Core.Security.PathGuard.Denial("/dev/zero"), error);
+        Assert.Equal(Plakette.Core.Security.PathKind.Device, Plakette.Core.Security.PathGuard.Classify("/dev/zero").Kind);
     }
 
     [Fact]

@@ -67,14 +67,18 @@ public sealed class PrinterLanguageTests
     private static byte[] Bytes(LabelDocument doc, int copies = 1, int quantity = 1) =>
         PrinterLanguages.WriteJob(new PrintJob(doc, quantity, copies, new Dictionary<string, string>(), new Dictionary<string, long>()), new FixedClock(), doc.Setup.Printer!.Language);
 
-    [Theory]
+    // Rasterbild mit Text: bitgenau nur unter Windows (TextRaster, docs/development.md „Golden files“)
+    [TextRasterGoldenTheory]
     [MemberData(nameof(GoldenLanguages))]
-    public void Golden_File_je_Sprache(PrinterLanguage language)
-    {
-        // Sprachen, die immer das ganze Etikett als Bild laden (DPL; ab 0.3 auch cab JScript), mit kleinerem Etikett
-        var doc = WholeLabel(language) ? Sample(language, 20, 10) : Sample(language);
-        LanguageGolden.AssertMatches("b17_" + language.ToString().ToLowerInvariant(), Bytes(doc, copies: 2));
-    }
+    public void Golden_File_je_Sprache(PrinterLanguage language) =>
+        LanguageGolden.AssertMatches("b17_" + language.ToString().ToLowerInvariant(), GoldenBytes(language));
+
+    /// <summary>
+    /// Die Bytes der Golden Files <c>b17_&lt;sprache&gt;</c>, auf diesem System geschrieben: das Muster-Etikett mit 2 Kopien;
+    /// Sprachen, die immer das ganze Etikett als Bild laden (DPL; ab 0.3 auch cab JScript), mit kleinerem Etikett.
+    /// </summary>
+    internal static byte[] GoldenBytes(PrinterLanguage language) =>
+        Bytes(WholeLabel(language) ? Sample(language, 20, 10) : Sample(language), copies: 2);
 
     [Fact]
     public void Neue_Sprachen_laufen_ohne_Aenderung_dieser_Datei_mit()
@@ -99,7 +103,8 @@ public sealed class PrinterLanguageTests
         var zpl = Encoding.ASCII.GetString(Bytes(doc));
         Assert.Single(System.Text.RegularExpressions.Regex.Matches(zpl, @"\^GFA"));
         Assert.DoesNotContain("^GB", zpl, StringComparison.Ordinal);
-        LanguageGolden.AssertMatches("b17_zpl_graphic", Encoding.ASCII.GetBytes(zpl));
+        // Rasterbild mit Text: bitgenau nur unter Windows (TextRaster); der Aufbau oben gilt überall
+        LanguageGolden.AssertMatchesTextRaster("b17_zpl_graphic", Encoding.ASCII.GetBytes(zpl));
     }
 
     [Theory]

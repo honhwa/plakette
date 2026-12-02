@@ -238,6 +238,10 @@ public sealed class PrintPathLanguageTests : IDisposable
     public async Task EPL2_auf_jedem_Weg_gleich_dem_Golden_File()
     {
         const string golden = "b17_epl2";
+        // Bitgenau gegen das Golden File unter Windows; auf jedem System genau die Ausgabe des Erzeugers für das Muster-Etikett
+        // (das Rasterbild enthält Text, siehe TestSupport.TextRaster und docs/development.md „Golden files“)
+        static void MatchesGolden(byte[] bytes) =>
+            LanguageGolden.AssertMatchesTextRaster(golden, bytes, () => PrinterLanguageTests.GoldenBytes(PrinterLanguage.Epl2));
         var epl = PrinterLanguageTests.Sample(PrinterLanguage.Epl2);
         epl.PrimaryLabel.Id = "etikett";
         var label = Save(epl, "muster.plakette");
@@ -247,26 +251,26 @@ public sealed class PrintPathLanguageTests : IDisposable
         var service = new PrintService(new Clock(), () => new UnsupportedPlatform()) { CheckStatus = false, Settings = new PlaketteSettings() };
         var printed = await service.PrintAsync(new PrintJob(LabelFile.Load(label), 1, 2, new Dictionary<string, string>(), new Dictionary<string, long>()), new PrinterDefinition("f", "Datei", PrinterKind.File, file), CancellationToken.None);
         Assert.True(printed.Success, printed.Message);
-        LanguageGolden.AssertMatches(golden, File.ReadAllBytes(file));
+        MatchesGolden(File.ReadAllBytes(file));
 
         // Druck in Datei (ConvertJobBytes), umwandeln, drucken --datei, CSV-Stapel mit einer Zeile
         var job = new PrintJob(LabelFile.Load(label), 1, 2, new Dictionary<string, string>(), new Dictionary<string, long>());
-        LanguageGolden.AssertMatches(golden, PrinterLanguages.ConvertJobBytes(job, LabelDataEngine.ForJob(job, new Clock()), long.MaxValue, CancellationToken.None));
+        MatchesGolden(PrinterLanguages.ConvertJobBytes(job, LabelDataEngine.ForJob(job, new Clock()), long.MaxValue, CancellationToken.None));
         Assert.Equal(CommandLine.ExitOk, Cli("umwandeln", label, _temp.File("a.epl"), "--kopien", "2").Code);
-        LanguageGolden.AssertMatches(golden, File.ReadAllBytes(_temp.File("a.epl")));
+        MatchesGolden(File.ReadAllBytes(_temp.File("a.epl")));
         Assert.Equal(CommandLine.ExitOk, Cli("drucken", label, "--datei", _temp.File("b.epl"), "--kopien", "2").Code);
-        LanguageGolden.AssertMatches(golden, File.ReadAllBytes(_temp.File("b.epl")));
+        MatchesGolden(File.ReadAllBytes(_temp.File("b.epl")));
         File.WriteAllText(_temp.File("eine.csv"), "Spalte\na\n");
         Assert.Equal(CommandLine.ExitOk, Cli("umwandeln", label, _temp.File("c.epl"), "--csv", _temp.File("eine.csv"), "--kopien", "2").Code);
-        LanguageGolden.AssertMatches(golden, File.ReadAllBytes(_temp.File("c.epl")));
+        MatchesGolden(File.ReadAllBytes(_temp.File("c.epl")));
         Assert.Equal(CommandLine.ExitOk, Cli("drucken", label, "--datei", _temp.File("d.epl"), "--csv", _temp.File("eine.csv"), "--kopien", "2").Code);
-        LanguageGolden.AssertMatches(golden, File.ReadAllBytes(_temp.File("d.epl")));
+        MatchesGolden(File.ReadAllBytes(_temp.File("d.epl")));
 
         // Formular
         var (session, host, printing) = Session(LabelFile.Load(label));
         await session.Run(Open(A(FormActionTypes.PrintLabel, ("copies", "2"))));
         NoMessages(host);
-        LanguageGolden.AssertMatches(golden, Assert.Single(printing.Sent).Data);
+        MatchesGolden(Assert.Single(printing.Sent).Data);
 
         // Hotfolder bzw. Druck-API
         var templates = _temp.File("muster-vorlagen");
@@ -283,7 +287,7 @@ public sealed class PrintPathLanguageTests : IDisposable
         });
         var done = await runner.RunAsync([new ProductionJob { Template = "muster", Copies = 2 }], CancellationToken.None);
         Assert.True(done[0].Success, done[0].Message);
-        LanguageGolden.AssertMatches(golden, File.ReadAllBytes(output));
+        MatchesGolden(File.ReadAllBytes(output));
     }
 
     // ================= Hilfen =================

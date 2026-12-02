@@ -20,40 +20,15 @@ public sealed class BrotherPtGoldenReadTests
     /// <summary>mm → Punkte bei 180 dpi, selbst gerechnet (§2.3.1 des Handbuchs; nicht über Units).</summary>
     private static int Dots(double mm) => (int)Math.Round(mm * 180 / 25.4, MidpointRounding.AwayFromZero);
 
-    /// <summary>Die Bytes eines Golden Files (lesbare Form zurück in Bytes).</summary>
-    private static byte[] Golden(string name)
-    {
-        var text = File.ReadAllText(Path.Combine(AppContext.BaseDirectory, "Printing", "Languages", "Golden", "c14_brotherpt_" + name + ".golden"))
-            .Replace("\r\n", "\n", StringComparison.Ordinal);
-        var bytes = new List<byte>(text.Length);
-        for (int i = 0; i < text.Length; i++)
-        {
-            if (text[i] == '\\' && text[i + 1] == '\\')
-            {
-                bytes.Add((byte)'\\');
-                i++;
-            }
-            else if (text[i] == '\\' && text[i + 1] == 'x')
-            {
-                bytes.Add(Convert.ToByte(text.Substring(i + 2, 2), 16));
-                i += 3;
-            }
-            else
-            {
-                bytes.Add((byte)text[i]);
-            }
-        }
-        return [.. bytes];
-    }
-
     [Theory]
     [MemberData(nameof(C14Documents.Names), MemberType = typeof(C14Documents))]
     public void Golden_File_wird_ohne_Probleme_zurueckgelesen_und_ist_die_Vorschau(string name)
     {
         var item = C14Documents.Get(name);
-        var bytes = Golden(name);
-        // Das Golden File ist genau die Ausgabe des Erzeugers (sonst wäre Golden_File_je_Fall rot)
-        Assert.Equal(BrotherPtWriterTests.Bytes(item), bytes);
+        // Unter Windows das Golden File (genau die Ausgabe des Erzeugers, sonst wäre Golden_File_je_Fall rot); unter Linux und
+        // macOS die Ausgabe des Erzeugers auf diesem System, passend zu seiner Vorschau – das Rasterbild enthält Text, dessen
+        // Kantenpunkte die Schrift-Rasterung des Systems setzt (TestSupport.TextRaster)
+        var bytes = LanguageGolden.TextRasterReference("c14_brotherpt_" + name, () => BrotherPtWriterTests.Bytes(item));
 
         var result = BrotherPtReferenceReader.Read(bytes);
         Assert.Empty(result.Problems);

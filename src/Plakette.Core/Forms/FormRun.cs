@@ -333,12 +333,9 @@ internal sealed partial class FormRun(FormSession session, ActionContext context
         {
             if (text.StartsWith("file:", StringComparison.OrdinalIgnoreCase) && Uri.TryCreate(text, UriKind.Absolute, out var uri) && uri.IsFile)
                 text = uri.LocalPath;
-            if (Path.IsPathRooted(text)) full = Path.GetFullPath(text);
-            else
-            {
-                var folder = session.DocumentPath is { } p ? Path.GetDirectoryName(Path.GetFullPath(p)) : null;
-                full = Path.GetFullPath(folder is null ? text : Path.Combine(folder, text));
-            }
+            // Wie Path.GetFullPath; unter Linux/macOS bleibt „\\server\…“ ein anderer Rechner (PathGuard.FullPath)
+            var folder = Path.IsPathRooted(text) || session.DocumentPath is not { } p ? null : Path.GetDirectoryName(Path.GetFullPath(p));
+            full = Security.PathGuard.FullPath(text, folder);
         }
         catch (Exception ex) when (ex is ArgumentException or NotSupportedException or PathTooLongException)
         {

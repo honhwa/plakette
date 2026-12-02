@@ -211,7 +211,8 @@ internal static class BasicFunctions
         string path;
         try
         {
-            path = Path.IsPathRooted(fileName) || context.LabelDirectory is null ? Path.GetFullPath(fileName) : Path.GetFullPath(Path.Combine(context.LabelDirectory, fileName));
+            // Wie Path.GetFullPath; unter Linux/macOS bleibt „\\server\…“ (auch als Ordner des Etiketts) ein anderer Rechner
+            path = Security.PathGuard.FullPath(fileName, context.LabelDirectory);
         }
         catch (Exception ex) when (ex is ArgumentException or NotSupportedException or PathTooLongException)
         {

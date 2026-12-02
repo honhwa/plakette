@@ -19,7 +19,8 @@ public sealed class BrotherPtWriterTests
 
     internal static byte[] Bytes(LanguageCase item) => PrinterLanguages.WriteJob(item.Job(), Clock, PrinterLanguage.BrotherPt);
 
-    [Theory]
+    // Rasterbild mit Text: bitgenau nur unter Windows (TextRaster, docs/development.md „Golden files“)
+    [TextRasterGoldenTheory]
     [MemberData(nameof(C14Documents.Names), MemberType = typeof(C14Documents))]
     public void Golden_File_je_Fall(string name) =>
         LanguageGolden.AssertMatches("c14_brotherpt_" + name, Bytes(C14Documents.Get(name)));

@@ -78,6 +78,12 @@ public sealed class PrinterLanguageOverrideTests : IDisposable
     /// <c>--druckersprache epl2</c> umgewandelt, ergibt genau das Golden File <c>b17_epl2</c> aus 0.2 – auch als CSV-Stapel
     /// mit einer Zeile. Die Erfolgsmeldung nennt die Sprache, in der geschrieben wurde.
     /// </summary>
+    // Bitgenau gegen das Golden File unter Windows; auf jedem System genau die Ausgabe des Erzeugers für das Muster-Etikett
+    // (das Rasterbild enthält Text, siehe TestSupport.TextRaster und docs/development.md „Golden files“)
+    private static void MatchesGolden(byte[] bytes) =>
+        Plakette.Tests.Printing.Languages.LanguageGolden.AssertMatchesTextRaster("b17_epl2", bytes,
+            () => Plakette.Tests.Printing.Languages.PrinterLanguageTests.GoldenBytes(PrinterLanguage.Epl2));
+
     [Fact]
     public void Umwandeln_in_EPL2_gleich_dem_Golden_File()
     {
@@ -88,7 +94,7 @@ public sealed class PrinterLanguageOverrideTests : IDisposable
         var (code, output, error) = Run("umwandeln", path, target, "--druckersprache", "epl2", "--kopien", "2");
 
         Assert.True(code == CommandLine.ExitOk, error);
-        Plakette.Tests.Printing.Languages.LanguageGolden.AssertMatches("b17_epl2", File.ReadAllBytes(target));
+        MatchesGolden(File.ReadAllBytes(target));
         Assert.Contains(LabelCommand.ConvertedMessage(2, target, PrinterLanguage.Epl2), output, StringComparison.Ordinal);
         Assert.Contains(PrinterLanguages.DisplayName(PrinterLanguage.Epl2), output, StringComparison.Ordinal);
 
@@ -96,7 +102,7 @@ public sealed class PrinterLanguageOverrideTests : IDisposable
         var csvTarget = _temp.File("csv.epl");
         var csv = Run("umwandeln", path, csvTarget, "--csv", _temp.File("eine.csv"), "--druckersprache", "epl2", "--kopien", "2");
         Assert.True(csv.Code == CommandLine.ExitOk, csv.Err);
-        Plakette.Tests.Printing.Languages.LanguageGolden.AssertMatches("b17_epl2", File.ReadAllBytes(csvTarget));
+        MatchesGolden(File.ReadAllBytes(csvTarget));
         Assert.Contains(PrinterLanguages.DisplayName(PrinterLanguage.Epl2), csv.Out, StringComparison.Ordinal);
     }
 

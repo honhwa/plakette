@@ -743,9 +743,13 @@ public sealed class AutomationPolicyTests : IDisposable
     public void Eigener_Ordner_unter_Linux_mit_0700_und_ohne_fremden_Besitzer_oder_Verknuepfung()
     {
         if (!OperatingSystem.IsLinux()) return; // LinuxFact; der Wächter für die Analyse der Plattform
+        // XDG_RUNTIME_DIR gilt nur, wenn er allein dem Benutzer offensteht (0700 wie /run/user/<uid>); mit der üblichen umask
+        // 022 bekäme ein neuer Ordner 0755, der eigene Ordner läge dann im echten ~/.local/state und der Test prüfte ihn nicht
+        const UnixFileMode Private = UnixFileMode.UserRead | UnixFileMode.UserWrite | UnixFileMode.UserExecute;
         var runtime = _temp.File("run");
-        Directory.CreateDirectory(runtime);
+        Directory.CreateDirectory(runtime, Private);
         var policy = new AutomationPolicy(new PlaketteSettings(), environment: n => n == "XDG_RUNTIME_DIR" ? runtime : null);
+        Assert.Equal(Path.Combine(runtime, AutomationPolicy.OwnFolderName), policy.OwnFolder);
         Assert.False(policy.OwnFolder.StartsWith("/tmp/plakette-ki", StringComparison.Ordinal));
         var target = Path.Combine(policy.OwnFolder, "a.plakette");
 
@@ -767,9 +771,10 @@ public sealed class AutomationPolicyTests : IDisposable
         var other = _temp.File("woanders");
         Directory.CreateDirectory(other);
         var runtime2 = _temp.File("run2");
-        Directory.CreateDirectory(runtime2);
+        Directory.CreateDirectory(runtime2, Private);
         Directory.CreateSymbolicLink(Path.Combine(runtime2, "plakette-ki"), other);
         var linked = new AutomationPolicy(new PlaketteSettings(), environment: n => n == "XDG_RUNTIME_DIR" ? runtime2 : null);
+        Assert.Equal(Path.Combine(runtime2, AutomationPolicy.OwnFolderName), linked.OwnFolder);
         Assert.Equal(AutomationCodes.PathDenied, Assert.Throws<AutomationException>(() => linked.PrepareWrite(Path.Combine(linked.OwnFolder, "a.plakette"), false, [".plakette"])).Code);
     }
 }

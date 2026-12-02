@@ -109,8 +109,9 @@ public static class AutomationLinkedFiles
         var candidates = new List<string>();
         try
         {
-            candidates.Add(Path.GetFullPath(text));
-            if (!Path.IsPathRooted(text) && !string.IsNullOrEmpty(labelFolder)) candidates.Add(Path.GetFullPath(Path.Combine(labelFolder, text)));
+            // Wie Path.GetFullPath; unter Linux/macOS bleibt „\\server\…“ ein anderer Rechner (PathGuard.FullPath)
+            candidates.Add(PathGuard.FullPath(text));
+            if (!Path.IsPathRooted(text) && !string.IsNullOrEmpty(labelFolder)) candidates.Add(PathGuard.FullPath(text, labelFolder));
         }
         catch (Exception ex) when (ex is ArgumentException or NotSupportedException or PathTooLongException)
         {

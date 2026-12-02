@@ -48,7 +48,9 @@ public sealed class JscriptCliTests : IDisposable
         var (code, _, error) = Run("umwandeln", path, _temp.File("cab.jscript"));
         Assert.True(code == CommandLine.ExitOk, error);
         Assert.Equal(Expected(document), File.ReadAllBytes(_temp.File("cab.jscript")));
-        LanguageGolden.AssertMatches("c2_jscript_dpi300", File.ReadAllBytes(_temp.File("cab.jscript")));
+        // Bitgenau gegen das Golden File nur unter Windows (Rasterbild mit Text, TestSupport.TextRaster); der Vergleich mit
+        // dem Erzeuger oben gilt überall
+        LanguageGolden.AssertMatchesTextRaster("c2_jscript_dpi300", File.ReadAllBytes(_temp.File("cab.jscript")));
 
         Assert.Equal(CommandLine.ExitOk, Run("drucken", path, "--datei", _temp.File("druck.jscript")).Code);
         Assert.Equal(Expected(document), File.ReadAllBytes(_temp.File("druck.jscript")));

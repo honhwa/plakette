@@ -149,6 +149,13 @@ public sealed class StatusSpacingTests
                     await ssl.AuthenticateAsServerAsync(certificate);
                     var buffer = new byte[16];
                     int n = await ssl.ReadAsync(buffer);
+                    if (n == 0)
+                    {
+                        // Unter Linux und macOS (OpenSSL, TLS 1.3) ist der Handschlag auf der Seite des Druckers schon fertig,
+                        // wenn Plakette das Zertifikat prüft und ablehnt: dann kommt nur das Ende der Verbindung, keine Anfrage
+                        lock (errors) errors.Add("Ende ohne Anfrage");
+                        continue;
+                    }
                     lock (requests) requests.Add(Encoding.ASCII.GetString(buffer, 0, n));
                     await ssl.WriteAsync("OK-"u8.ToArray());
                     await ssl.FlushAsync();

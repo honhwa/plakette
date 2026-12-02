@@ -885,7 +885,7 @@ internal sealed class LiveServer : IDisposable
         string full;
         try
         {
-            full = Path.GetFullPath(path);
+            full = PathGuard.FullPath(path);
         }
         catch (Exception ex) when (ex is ArgumentException or NotSupportedException or PathTooLongException)
         {
@@ -924,7 +924,7 @@ internal sealed class LiveServer : IDisposable
         string full;
         try
         {
-            full = Path.GetFullPath(path);
+            full = PathGuard.FullPath(path);
         }
         catch (Exception ex) when (ex is ArgumentException or NotSupportedException or PathTooLongException)
         {

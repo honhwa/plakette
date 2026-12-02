@@ -207,7 +207,7 @@ public sealed class AutomationPolicy
                 if (string.IsNullOrWhiteSpace(folder)) return;
                 try
                 {
-                    var full = Path.TrimEndingDirectorySeparator(Path.GetFullPath(folder.Trim()));
+                    var full = Path.TrimEndingDirectorySeparator(PathGuard.FullPath(folder.Trim()));
                     if (!result.Contains(full, SettingsStore.PathComparer)) result.Add(full);
                 }
                 catch (Exception ex) when (ex is ArgumentException or NotSupportedException or PathTooLongException)
@@ -367,7 +367,7 @@ public sealed class AutomationPolicy
         string resolved;
         try
         {
-            resolved = Path.GetFullPath(path);
+            resolved = PathGuard.FullPath(path);
         }
         catch (Exception ex) when (ex is ArgumentException or NotSupportedException or PathTooLongException)
         {
@@ -380,7 +380,7 @@ public sealed class AutomationPolicy
     {
         try
         {
-            return Path.GetFullPath(path);
+            return PathGuard.FullPath(path);
         }
         catch (Exception ex) when (ex is ArgumentException or NotSupportedException or PathTooLongException)
         {

@@ -21,12 +21,14 @@ public sealed class BrotherQlWriterTests
 
     // ================= Golden Files =================
 
-    [Theory]
+    // Rasterbild mit Text: bitgenau nur unter Windows (TextRaster, docs/development.md „Golden files“)
+    [TextRasterGoldenTheory]
     [MemberData(nameof(LanguageCases.Names), "brotherQl", MemberType = typeof(LanguageCases))]
     public void Golden_File_der_gemeinsamen_Faelle(string name) =>
         LanguageGolden.AssertMatches("c4_brotherql_" + name, Bytes(LanguageCases.Get("brotherQl", name)));
 
-    [Theory]
+    // Rasterbild mit Text: bitgenau nur unter Windows (TextRaster, docs/development.md „Golden files“)
+    [TextRasterGoldenTheory]
     [MemberData(nameof(C4Documents.GoldenNames), MemberType = typeof(C4Documents))]
     public void Golden_File_der_weiteren_Faelle(string name) =>
         LanguageGolden.AssertMatches("c4_brotherql_" + name, Bytes(C4Documents.Get(name)));

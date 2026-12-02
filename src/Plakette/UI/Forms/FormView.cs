@@ -230,7 +230,8 @@ internal sealed partial class FormView : UserControl, IFormHost
                 return new Bitmap(stream);
             }
             if (path.Length == 0) return null;
-            string full = Path.IsPathRooted(path) || Session?.DocumentPath is not { } doc ? path : Path.Combine(Path.GetDirectoryName(Path.GetFullPath(doc)) ?? "", path);
+            // Unter Linux/macOS bleibt „\\server\…“ wie geschrieben: ein anderer Rechner wie unter Windows (PathGuard)
+            string full = Path.IsPathRooted(path) || Plakette.Core.Security.PathGuard.StaysAsWritten(path) || Session?.DocumentPath is not { } doc ? path : Path.Combine(Path.GetDirectoryName(Path.GetFullPath(doc)) ?? "", path);
             // SEC-001: Bilder auf anderen Rechnern und Geräte nur nach dem Pfad-Wächter – vor jedem Zugriff
             if (Plakette.Core.Security.PathGuard.Denial(full) is { } denied)
             {

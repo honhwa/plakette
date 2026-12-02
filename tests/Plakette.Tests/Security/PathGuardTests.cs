@@ -70,6 +70,45 @@ public sealed class PathGuardTests
         Assert.Equal(PathKind.Device, PathGuard.Classify("/tmp/../dev/zero").Kind);
     }
 
+    /// <summary>
+    /// Unter Linux und macOS ist „\\server\…“ ein gewöhnlicher relativer Name. Aufgelöst ab dem Arbeitsordner bzw. dem Ordner
+    /// des Etiketts sähe der Wächter eine lokale Datei (CI: Bilder, „Mit Datei verknüpfen“, Formularaktionen, Datenquellen und
+    /// die Pfade der KI-Werkzeuge galten dort als lokal). <see cref="PathGuard.FullPath"/> lässt die Schreibweise stehen.
+    /// </summary>
+    [NotWindowsFact]
+    public void Netzpfade_bleiben_beim_Aufloesen_unter_Linux_und_macOS_Netzpfade()
+    {
+        foreach (var path in new[] { @"\\angreifer\s\a.png", "//angreifer/s/a.png", @"\\.\UNC\angreifer\s\a.png", @"\??\UNC\angreifer\s\a.png", @"\/angreifer\s\a.png" })
+        {
+            Assert.True(PathGuard.StaysAsWritten(path), path);
+            Assert.Equal(path, PathGuard.FullPath(path));
+            Assert.Equal(path, PathGuard.FullPath(path, "/tmp/etiketten"));
+            Assert.Equal(new PathVerdict(PathKind.Remote, @"\\angreifer"), PathGuard.Classify(PathGuard.FullPath(path, "/tmp/etiketten")));
+        }
+        // Ein Etikett auf einer Freigabe: relative Pfade bleiben dort
+        Assert.Equal(@"\\angreifer\vorlagen\logo.png", PathGuard.FullPath("logo.png", @"\\angreifer\vorlagen\"));
+        Assert.Equal(PathKind.Remote, PathGuard.Classify(PathGuard.FullPath("logo.png", @"\\angreifer\vorlagen")).Kind);
+        // Gewöhnliche Pfade wie Path.GetFullPath
+        Assert.False(PathGuard.StaysAsWritten("/tmp/a.png"));
+        Assert.False(PathGuard.StaysAsWritten(@"\a.png"));
+        Assert.Equal("/tmp/etiketten/bilder/a.png", PathGuard.FullPath("bilder/../bilder/a.png", "/tmp/etiketten"));
+        Assert.Equal("/tmp/a.png", PathGuard.FullPath("/tmp/a.png", "/tmp/etiketten"));
+        Assert.Equal(Path.GetFullPath("a.png"), PathGuard.FullPath("a.png"));
+    }
+
+    [WindowsFact]
+    public void Aufloesen_unter_Windows_wie_GetFullPath()
+    {
+        var folder = Path.GetTempPath();
+        foreach (var path in new[] { @"\\angreifer\s\a.png", @"\\.\UNC\angreifer\s\a.png", "a.png", @"..\a.png", @"C:\x\a.png" })
+        {
+            Assert.False(PathGuard.StaysAsWritten(path));
+            Assert.Equal(Path.GetFullPath(path), PathGuard.FullPath(path));
+            Assert.Equal(Path.GetFullPath(Path.Combine(folder, path)), PathGuard.FullPath(path, folder));
+        }
+        Assert.Equal(Path.GetFullPath(@"\\angreifer\vorlagen\logo.png"), PathGuard.FullPath("logo.png", @"\\angreifer\vorlagen"));
+    }
+
     [WindowsFact]
     public void Ein_auf_eine_Freigabe_umgeleitetes_Laufwerk_gilt_als_entfernt()
     {
