@@ -7,10 +7,10 @@ Für diesen Benutzer einrichten (Anwendungsmenü, Befehl „plakette“, Doppelk
 Wieder entfernen:          ~/.local/opt/plakette/install.sh --entfernen
 
 Benötigt glibc 2.34 oder neuer (Ubuntu 22.04, Debian 12 und neuer) und, meist schon vorhanden:
-libX11, libXrandr, libXi, libXcursor, libXext, libXfixes, libICE, libSM, fontconfig und ICU. Ohne ICU startet Plakette nicht.
-  Debian/Ubuntu:  sudo apt install libx11-6 libxrandr2 libxi6 libxcursor1 libxext6 libxfixes3 libice6 libsm6 libfontconfig1
+libX11, libXrandr, libXi, libXcursor, libXext, libXfixes, libICE, libSM, fontconfig, OpenSSL 3 und ICU. Ohne ICU oder OpenSSL startet Plakette nicht.
+  Debian/Ubuntu:  sudo apt install libx11-6 libxrandr2 libxi6 libxcursor1 libxext6 libxfixes3 libice6 libsm6 libfontconfig1 libssl3
                   dazu ICU, z. B. libicu72 (den Namen zeigt apt-cache search --names-only '^libicu[0-9]+$')
-  Fedora:         sudo dnf install libX11 libXrandr libXi libXcursor libXext libXfixes libICE libSM fontconfig libicu
+  Fedora:         sudo dnf install libX11 libXrandr libXi libXcursor libXext libXfixes libICE libSM fontconfig openssl-libs libicu
 
 Drucken: Plakette schickt die Druckdaten unverändert in der Sprache des Druckers (Standard ZPL). Über das
 Netzwerk (TCP 9100) und in eine Datei braucht es nichts weiter. Für eine System-Warteschlange nutzt es die

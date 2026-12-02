@@ -83,7 +83,7 @@ glibc=$(find "$deb/opt/plakette" -type f \( -name '*.so' -o -name Plakette -o -n
     echo "Installed-Size: $size"
     # Avalonia (X11) lädt libX11, libXrandr, libXi, libXcursor, libXext, libXfixes, libICE und libSM; SkiaSharp fontconfig;
     # .NET ICU. Drucken über eine System-Warteschlange braucht die CUPS-Befehle lp/lpstat (Netzwerk und Datei nicht).
-    echo "Depends: libc6 (>= $glibc), libstdc++6, libgcc-s1 | libgcc1, libx11-6, libxrandr2, libxi6, libxcursor1, libxext6, libxfixes3, libice6, libsm6, libfontconfig1, libicu78 | libicu76 | libicu74 | libicu72 | libicu71 | libicu70 | libicu67 | libicu66"
+    echo "Depends: libc6 (>= $glibc), libstdc++6, libgcc-s1 | libgcc1, libx11-6, libxrandr2, libxi6, libxcursor1, libxext6, libxfixes3, libice6, libsm6, libfontconfig1, libssl3 | libssl3t64, libicu78 | libicu76 | libicu74 | libicu72 | libicu71 | libicu70 | libicu67 | libicu66"
     echo "Recommends: cups-client"
     echo "Section: utils"
     echo "Priority: optional"

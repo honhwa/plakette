@@ -781,7 +781,7 @@ jobs:
           for image in ubuntu:22.04 debian:12; do
             echo "== $image"
             docker run --rm -v "$PWD/dist:/dist:ro" -v "$PWD/packaging:/p:ro" "$image" sh -c \
-              'export DEBIAN_FRONTEND=noninteractive; apt-get update -qq && apt-get install -y -qq --no-install-recommends libfontconfig1 $(apt-cache search --names-only "^libicu[0-9]+$" | cut -d" " -f1 | head -n 1) >/dev/null && tar -xzf /dist/Plakette*-linux-x64.tar.gz -C /tmp && /p/smoke.sh /tmp/plakette/Plakette'
+              'export DEBIAN_FRONTEND=noninteractive; apt-get update -qq && apt-get install -y -qq --no-install-recommends libfontconfig1 libssl3 $(apt-cache search --names-only "^libicu[0-9]+$" | cut -d" " -f1 | head -n 1) >/dev/null && tar -xzf /dist/Plakette*-linux-x64.tar.gz -C /tmp && /p/smoke.sh /tmp/plakette/Plakette'
           done
 
       - uses: actions/upload-artifact@v7
@@ -812,7 +812,7 @@ jobs:
           for image in ubuntu:22.04 debian:12; do
             echo "== $image"
             docker run --rm -v "$PWD/dist:/dist:ro" -v "$PWD/packaging:/p:ro" "$image" sh -c \
-              'export DEBIAN_FRONTEND=noninteractive; apt-get update -qq && apt-get install -y -qq --no-install-recommends libfontconfig1 $(apt-cache search --names-only "^libicu[0-9]+$" | cut -d" " -f1 | head -n 1) >/dev/null && tar -xzf /dist/Plakette*-linux-arm64.tar.gz -C /tmp && /p/smoke.sh /tmp/plakette/Plakette'
+              'export DEBIAN_FRONTEND=noninteractive; apt-get update -qq && apt-get install -y -qq --no-install-recommends libfontconfig1 libssl3 $(apt-cache search --names-only "^libicu[0-9]+$" | cut -d" " -f1 | head -n 1) >/dev/null && tar -xzf /dist/Plakette*-linux-arm64.tar.gz -C /tmp && /p/smoke.sh /tmp/plakette/Plakette'
           done
 
   macos:
