@@ -36,7 +36,9 @@ public static class DatabasePaths
         var trimmed = path.Trim();
         if (Path.IsPathFullyQualified(trimmed) || IsUnc(trimmed)) return trimmed;
         var folder = string.IsNullOrEmpty(labelFolder) ? Directory.GetCurrentDirectory() : labelFolder;
-        return Path.GetFullPath(Path.Combine(folder, trimmed));
+        // Wie Path.GetFullPath(Path.Combine(…)); unter Linux/macOS bleibt „\??\UNC\server\…“ bzw. ein Etikett auf
+        // „\\server\freigabe“ ein anderer Rechner wie unter Windows, statt als Name im Ordner zu gelten (PathGuard.FullPath)
+        return Security.PathGuard.FullPath(trimmed, folder);
     }
 
     /// <summary>
@@ -126,7 +128,9 @@ public static class DatabasePaths
     {
         if (string.IsNullOrWhiteSpace(path)) return false;
         var p = path.Trim();
-        if (!p.StartsWith("file:", StringComparison.OrdinalIgnoreCase) && !Path.IsPathRooted(p) && !IsUnc(p)) return false;
+        // Unter Linux/macOS ist „\??\UNC\server\…“ nicht absolut, meint aber wie unter Windows einen anderen Rechner
+        if (!p.StartsWith("file:", StringComparison.OrdinalIgnoreCase) && !Path.IsPathRooted(p) && !IsUnc(p) && !Security.PathGuard.StaysAsWritten(p))
+            return false;
         return Security.PathGuard.IsRemote(p);
     }
 

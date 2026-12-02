@@ -170,17 +170,19 @@ internal static class ImageSources
         string full;
         try
         {
-            if (!Path.IsPathFullyQualified(path))
+            string? folder = null;
+            // Unter Linux/macOS ist „\\server\…“ kein voller Pfad, gilt aber wie unter Windows als anderer Rechner (PathGuard)
+            if (!Path.IsPathFullyQualified(path) && !Security.PathGuard.StaysAsWritten(path))
             {
-                var folder = BaseDirectory(ImageContext.Current);
+                folder = BaseDirectory(ImageContext.Current);
                 if (folder is null)
                 {
                     error = string.Format(CultureInfo.CurrentCulture, ImageStrings.Image_Error_RelativeUnsaved, path);
                     return null;
                 }
-                path = Path.Combine(folder, path);
             }
-            full = Path.GetFullPath(path);
+            // Liegt das Etikett auf einem anderen Rechner, bleibt der Ordner auch unter Linux/macOS dort (PathGuard.FullPath)
+            full = Security.PathGuard.FullPath(path, folder);
         }
         catch (Exception ex) when (ex is ArgumentException or NotSupportedException or PathTooLongException or System.Security.SecurityException)
         {

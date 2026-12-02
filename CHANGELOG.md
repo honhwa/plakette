@@ -4,6 +4,10 @@ All notable changes to Plakette. The format follows [Keep a Changelog](https://k
 
 ## [Unreleased]
 
+### Fixed
+
+- **Linux and macOS:** paths in Windows notation that name another computer (`\\server\share\…`, `\\?\UNC\…`, `\??\UNC\…`, `file://server/…`) in images, linked files, form actions, database files and the paths of the AI tools – and relative paths of a label opened from such a share – now count as files on another computer, as on Windows (confirmation, `files.remote`, `files.trustedHosts`), instead of as a local file name in the current folder.
+
 ## [1.0.0] – 2026-12-02
 
 The first public version of Plakette: design labels on screen and print them on label printers in their own language, or on any printer through its system driver – on Windows, Linux and macOS.

@@ -176,6 +176,41 @@ public static partial class PathGuard
     public static bool IsRemote(string? path) => !string.IsNullOrWhiteSpace(path) && Classify(path).Kind == PathKind.Remote;
 
     /// <summary>
+    /// Bleibt der Pfad beim Auflösen (<see cref="FullPath"/>) so, wie er geschrieben ist? Nur unter Linux und macOS: ein Pfad in
+    /// der Windows-Schreibweise eines anderen Rechners oder Geräts – er beginnt mit zwei Trennzeichen in beliebiger Mischung
+    /// („\\server\…“, „//server/…“, „\\.\…“, „\\?\…“) oder mit „\??\“. Dort ist er ein gewöhnlicher (relativer) Name; als
+    /// solcher ab dem Arbeitsordner bzw. dem Ordner des Etiketts aufgelöst, sähe <see cref="Classify"/> eine lokale Datei,
+    /// obwohl derselbe Pfad unter Windows einen anderen Rechner meint. So gilt ein Dokument auf jedem System gleich.
+    /// Unter Windows immer false (dort löst <see cref="Path.GetFullPath(string)"/> diese Pfade selbst richtig auf).
+    /// </summary>
+    public static bool StaysAsWritten(string? path)
+    {
+        if (OperatingSystem.IsWindows() || string.IsNullOrEmpty(path)) return false;
+        var p = path.Trim();
+        return (p.Length >= 2 && p[0] is '\\' or '/' && p[1] is '\\' or '/') || p.StartsWith(@"\??\", StringComparison.Ordinal);
+    }
+
+    /// <summary>
+    /// Der volle Pfad wie <see cref="Path.GetFullPath(string)"/>, ohne Zugriff: ein relativer Pfad gilt ab
+    /// <paramref name="folder"/> (ohne Ordner ab dem Arbeitsordner), ein absoluter bleibt. Unter Linux und macOS bleiben Pfade
+    /// in der Windows-Schreibweise eines anderen Rechners oder Geräts so, wie sie geschrieben sind (<see cref="StaysAsWritten"/>),
+    /// auch als Ordner: „logo.png“ ab „\\server\vorlagen“ ist „\\server\vorlagen\logo.png“ – ein Pfad auf einem anderen
+    /// Rechner wie unter Windows, nicht eine Datei im Arbeitsordner. Unter Windows genau
+    /// <c>Path.GetFullPath(Path.Combine(folder, path))</c> bzw. <c>Path.GetFullPath(path)</c>.
+    /// </summary>
+    /// <exception cref="ArgumentException">Ungültiger Pfad (wie <see cref="Path.GetFullPath(string)"/>).</exception>
+    /// <exception cref="NotSupportedException">Ungültiger Pfad (wie <see cref="Path.GetFullPath(string)"/>).</exception>
+    /// <exception cref="PathTooLongException">Pfad zu lang (wie <see cref="Path.GetFullPath(string)"/>).</exception>
+    public static string FullPath(string path, string? folder = null)
+    {
+        ArgumentNullException.ThrowIfNull(path);
+        if (StaysAsWritten(path)) return path;
+        if (string.IsNullOrEmpty(folder) || Path.IsPathRooted(path)) return Path.GetFullPath(path);
+        if (StaysAsWritten(folder)) return folder.TrimEnd('\\', '/') + @"\" + path;
+        return Path.GetFullPath(Path.Combine(folder, path));
+    }
+
+    /// <summary>
     /// Ordnet einen Pfad ein: zuerst die Schreibweise (UNC, Gerätepfade, file-URI), dann – nur für lokale Pfade – Netzlaufwerke
     /// und Verknüpfungen. Relative Pfade gelten ab dem Arbeitsordner. Wirft nie; im Zweifel <see cref="PathKind.Remote"/>.
     /// </summary>
