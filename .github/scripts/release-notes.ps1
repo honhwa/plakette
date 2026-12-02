@@ -86,7 +86,7 @@ $lines += '**Linux** (X11; Wayland through XWayland)'
 $lines += ''
 $lines += "- **[$deb]($base/$deb)**: package for Debian/Ubuntu (x64)"
 $lines += "- **[Plakette$Suffix-linux-x64.tar.gz]($base/Plakette$Suffix-linux-x64.tar.gz)** / **[Plakette$Suffix-linux-arm64.tar.gz]($base/Plakette$Suffix-linux-arm64.tar.gz)**: " +
-          'unpack, run `plakette/install.sh` (glibc 2.31 or later: Ubuntu 20.04, Debian 11)'
+          'unpack, run `plakette/install.sh` (glibc 2.34 or later: Ubuntu 22.04, Debian 12)'
 $lines += ''
 $lines += "**macOS** (12 or later; $macNote)"
 $lines += ''

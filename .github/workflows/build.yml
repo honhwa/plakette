@@ -775,10 +775,10 @@ jobs:
         if: needs.gate.outputs.full == 'true'
         timeout-minutes: 15
         run: |
-          # .deb auf Ubuntu 22.04 (apt holt die Abhängigkeiten), tar.gz auf Ubuntu 20.04 (glibc 2.31) und Debian 12
+          # .deb auf Ubuntu 22.04 (apt holt die Abhängigkeiten), tar.gz auf Ubuntu 22.04 (glibc 2.35) und Debian 12
           docker run --rm -v "$PWD/dist:/dist:ro" -v "$PWD/packaging:/p:ro" ubuntu:22.04 sh -c \
             'export DEBIAN_FRONTEND=noninteractive; apt-get update -qq && apt-get install -y -qq /dist/plakette_*amd64.deb >/dev/null && /p/smoke.sh plakette'
-          for image in ubuntu:20.04 debian:12; do
+          for image in ubuntu:22.04 debian:12; do
             echo "== $image"
             docker run --rm -v "$PWD/dist:/dist:ro" -v "$PWD/packaging:/p:ro" "$image" sh -c \
               'export DEBIAN_FRONTEND=noninteractive; apt-get update -qq && apt-get install -y -qq --no-install-recommends libfontconfig1 $(apt-cache search --names-only "^libicu[0-9]+$" | cut -d" " -f1 | head -n 1) >/dev/null && tar -xzf /dist/Plakette*-linux-x64.tar.gz -C /tmp && /p/smoke.sh /tmp/plakette/Plakette'
@@ -809,7 +809,7 @@ jobs:
       - name: Rauchtest auf älteren Systemen (arm64)
         timeout-minutes: 15
         run: |
-          for image in ubuntu:20.04 debian:12; do
+          for image in ubuntu:22.04 debian:12; do
             echo "== $image"
             docker run --rm -v "$PWD/dist:/dist:ro" -v "$PWD/packaging:/p:ro" "$image" sh -c \
               'export DEBIAN_FRONTEND=noninteractive; apt-get update -qq && apt-get install -y -qq --no-install-recommends libfontconfig1 $(apt-cache search --names-only "^libicu[0-9]+$" | cut -d" " -f1 | head -n 1) >/dev/null && tar -xzf /dist/Plakette*-linux-arm64.tar.gz -C /tmp && /p/smoke.sh /tmp/plakette/Plakette'

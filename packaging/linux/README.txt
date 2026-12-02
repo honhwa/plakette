@@ -6,7 +6,7 @@ Set up for this user (application menu, command "plakette", double-click on .pla
                            ./install.sh
 Remove again:              ~/.local/opt/plakette/install.sh --remove
 
-Needs glibc 2.31 or later (Ubuntu 20.04, Debian 11 and newer) and, usually already installed:
+Needs glibc 2.34 or later (Ubuntu 22.04, Debian 12 and newer) and, usually already installed:
 libX11, libXrandr, libXi, libXcursor, libXext, libXfixes, libICE, libSM, fontconfig and ICU. Without ICU Plakette does not start.
   Debian/Ubuntu:  sudo apt install libx11-6 libxrandr2 libxi6 libxcursor1 libxext6 libxfixes3 libice6 libsm6 libfontconfig1
                   plus ICU, e.g. libicu72 (apt-cache search --names-only '^libicu[0-9]+$' shows the name)

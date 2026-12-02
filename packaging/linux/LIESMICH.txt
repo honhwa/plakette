@@ -6,7 +6,7 @@ Für diesen Benutzer einrichten (Anwendungsmenü, Befehl „plakette“, Doppelk
                            ./install.sh
 Wieder entfernen:          ~/.local/opt/plakette/install.sh --entfernen
 
-Benötigt glibc 2.31 oder neuer (Ubuntu 20.04, Debian 11 und neuer) und, meist schon vorhanden:
+Benötigt glibc 2.34 oder neuer (Ubuntu 22.04, Debian 12 und neuer) und, meist schon vorhanden:
 libX11, libXrandr, libXi, libXcursor, libXext, libXfixes, libICE, libSM, fontconfig und ICU. Ohne ICU startet Plakette nicht.
   Debian/Ubuntu:  sudo apt install libx11-6 libxrandr2 libxi6 libxcursor1 libxext6 libxfixes3 libice6 libsm6 libfontconfig1
                   dazu ICU, z. B. libicu72 (den Namen zeigt apt-cache search --names-only '^libicu[0-9]+$')
