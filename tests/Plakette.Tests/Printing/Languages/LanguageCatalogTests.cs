@@ -1,5 +1,4 @@
 // SPDX-License-Identifier: MIT
-using System.Runtime.CompilerServices;
 using System.Text.Json;
 using System.Text.RegularExpressions;
 using Plakette.Core.Data;
@@ -10,6 +9,7 @@ using Plakette.Core.Model;
 using Plakette.Core.Printing;
 using Plakette.Core.Printing.Languages;
 using Plakette.Core.Rendering;
+using Plakette.Tests.Ai;
 
 namespace Plakette.Tests.Printing.Languages;
 
@@ -373,8 +373,12 @@ public sealed partial class LanguageCatalogTests
     [InlineData("Language = PrinterLanguage.Zpl,")]
     public void Quelltextsuche_laesst_Zuweisungen_und_Standardwerte_stehen(string line) => Assert.DoesNotMatch(ZplComparison(), line);
 
-    private static string RepositoryRoot([CallerFilePath] string source = "") =>
-        Path.GetFullPath(Path.Combine(Path.GetDirectoryName(source)!, "..", "..", "..", ".."));
+    /// <summary>
+    /// Der Ordner des Repositorys: vom Testprogramm aufwärts bis zu <c>Plakette.sln</c>. Nicht über <c>[CallerFilePath]</c> –
+    /// der deterministische CI-Build (<c>ContinuousIntegrationBuild</c>) bildet die Quellpfade auf <c>/_/</c> ab, dort gibt
+    /// es keinen Quellordner (in der CI: „Could not find a part of the path 'D:\_\src'“).
+    /// </summary>
+    private static string RepositoryRoot() => McpTestHost.RepositoryRoot();
 
     private sealed class Clock : IClock
     {
