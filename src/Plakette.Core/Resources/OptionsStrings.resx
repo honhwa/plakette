@@ -616,7 +616,11 @@ Inside a text field, undo and redo belong to the field.</value>
 • Settings – all options; changes apply immediately.
 • About – version, licences, modules.
 
-Press F1 anywhere to open the help for that page.</value>
+Press F1 anywhere to open the help for that page.
+
+## Simple view
+
+The switch Simple view at the bottom left shows only what you need to design and print a label: no forms, library or history, fewer tools and only the basic properties. Your labels stay unchanged. At a normal start Plakette asks which view you want until you tick “Don't show again”; Settings › Start › Ask for the view at start brings the question back.</value>
   </data>
   <data name="Options_Help_start_Title" xml:space="preserve">
     <value>Getting started</value>
@@ -1069,5 +1073,71 @@ The page About shows version, licences and loaded modules. Technical support and
   </data>
   <data name="Options_Secrets_Forms" xml:space="preserve">
     <value>Form sign-ins (name: key:computer:port)</value>
+  </data>
+  <data name="Options_View_DialogTitle" xml:space="preserve">
+    <value>Choose a view</value>
+  </data>
+  <data name="Options_View_Question" xml:space="preserve">
+    <value>How would you like to use Plakette?</value>
+  </data>
+  <data name="Options_View_FirstRunHint" xml:space="preserve">
+    <value>F1 opens the help on every page.</value>
+  </data>
+  <data name="Options_View_SimpleTitle" xml:space="preserve">
+    <value>Simple</value>
+  </data>
+  <data name="Options_View_SimpleText" xml:space="preserve">
+    <value>Design and print a label – just the essentials.</value>
+  </data>
+  <data name="Options_View_FullTitle" xml:space="preserve">
+    <value>Full</value>
+  </data>
+  <data name="Options_View_FullText" xml:space="preserve">
+    <value>All features – databases, forms, library, print log and all properties.</value>
+  </data>
+  <data name="Options_View_Selected" xml:space="preserve">
+    <value>Selected</value>
+  </data>
+  <data name="Options_View_DontShowAgain" xml:space="preserve">
+    <value>Don't show again</value>
+  </data>
+  <data name="Options_View_Hint" xml:space="preserve">
+    <value>You can switch the view at any time at the bottom left or in the settings.</value>
+  </data>
+  <data name="Options_View_Continue" xml:space="preserve">
+    <value>Continue</value>
+  </data>
+  <data name="Options_View_Switch" xml:space="preserve">
+    <value>Simple view</value>
+  </data>
+  <data name="Options_View_SwitchTip" xml:space="preserve">
+    <value>Simple view: only what you need to design and print a label. Switch off to show all features.</value>
+  </data>
+  <data name="Options_View_Locked" xml:space="preserve">
+    <value>The view is set by a policy.</value>
+  </data>
+  <data name="Options_View_NowSimple" xml:space="preserve">
+    <value>Simple view: forms, library, history and expert functions are hidden. Your labels stay as they are.</value>
+  </data>
+  <data name="Options_View_NowFull" xml:space="preserve">
+    <value>Full view: all features are shown.</value>
+  </data>
+  <data name="Options_View_FullFeatures" xml:space="preserve">
+    <value>This label uses features of the full view.</value>
+  </data>
+  <data name="Options_View_ShowFull" xml:space="preserve">
+    <value>Show full view</value>
+  </data>
+  <data name="Options_Field_ViewMode" xml:space="preserve">
+    <value>View</value>
+  </data>
+  <data name="Options_Desc_ViewMode" xml:space="preserve">
+    <value>Simple shows only what you need to design and print a label; full shows all features. Your labels stay unchanged either way.</value>
+  </data>
+  <data name="Options_Field_HideViewModePrompt" xml:space="preserve">
+    <value>Ask for the view at start</value>
+  </data>
+  <data name="Options_Desc_HideViewModePrompt" xml:space="preserve">
+    <value>At every start, asks whether you want the simple or the full view – until you choose “Don't show again”.</value>
   </data>
 </root>

@@ -59,6 +59,8 @@ public partial class App : Application
         UI.Options.AppOptions.ShowStart(window, state, _options);
         // B16: Formular ausführen, Druckstation, neue Solution (Startangaben)
         UI.Forms.FormStart.Apply(window, state, _options);
+        // Einfache Ansicht: beim normalen Start fragen, bis „Nicht mehr anzeigen“ angehakt wurde
+        if (UI.Options.ViewModePrompt.ShouldAsk(_options, state)) window.StartPrompt = () => UI.Options.ViewModePrompt.AskAsync(window, state);
         desktop.MainWindow = window;
 
         // macOS: Der Finder übergibt Dokumente (Doppelklick, „Öffnen mit“) nicht in argv, sondern als Ereignis. Es kommt

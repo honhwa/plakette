@@ -619,7 +619,11 @@ Dans un champ de texte, annuler et rétablir appartiennent au champ.</value>
 • Paramètres – toutes les options ; les modifications s’appliquent immédiatement.
 • À propos – version, licences, modules.
 
-F1 ouvre partout l’aide de la page affichée.</value>
+F1 ouvre partout l’aide de la page affichée.
+
+## Affichage simple
+
+L’interrupteur Affichage simple, en bas à gauche, n’affiche que ce qu’il faut pour concevoir et imprimer une étiquette : sans formulaires, bibliothèque ni historique, avec moins d’outils et seulement les propriétés de base. Vos étiquettes restent inchangées. À un démarrage normal, Plakette demande l’affichage jusqu’à ce que vous cochiez « Ne plus afficher » ; Paramètres › Démarrage › Demander l’affichage au démarrage rétablit la question.</value>
   </data>
   <data name="Options_Help_start_Title" xml:space="preserve">
     <value>Premiers pas</value>
@@ -1069,5 +1073,71 @@ La page À propos indique la version, les licences et les modules chargés. L’
   </data>
   <data name="Options_Secrets_Forms" xml:space="preserve">
     <value>Connexions des formulaires (nom : clé:ordinateur:port)</value>
+  </data>
+  <data name="Options_View_DialogTitle" xml:space="preserve">
+    <value>Choisir un affichage</value>
+  </data>
+  <data name="Options_View_Question" xml:space="preserve">
+    <value>Comment souhaitez-vous utiliser Plakette ?</value>
+  </data>
+  <data name="Options_View_FirstRunHint" xml:space="preserve">
+    <value>F1 ouvre l’aide sur chaque page.</value>
+  </data>
+  <data name="Options_View_SimpleTitle" xml:space="preserve">
+    <value>Simple</value>
+  </data>
+  <data name="Options_View_SimpleText" xml:space="preserve">
+    <value>Concevoir et imprimer une étiquette – l’essentiel uniquement.</value>
+  </data>
+  <data name="Options_View_FullTitle" xml:space="preserve">
+    <value>Complet</value>
+  </data>
+  <data name="Options_View_FullText" xml:space="preserve">
+    <value>Toutes les fonctions – bases de données, formulaires, bibliothèque, journal d’impression et toutes les propriétés.</value>
+  </data>
+  <data name="Options_View_Selected" xml:space="preserve">
+    <value>Sélectionné</value>
+  </data>
+  <data name="Options_View_DontShowAgain" xml:space="preserve">
+    <value>Ne plus afficher</value>
+  </data>
+  <data name="Options_View_Hint" xml:space="preserve">
+    <value>Vous pouvez changer d’affichage à tout moment en bas à gauche ou dans les paramètres.</value>
+  </data>
+  <data name="Options_View_Continue" xml:space="preserve">
+    <value>Continuer</value>
+  </data>
+  <data name="Options_View_Switch" xml:space="preserve">
+    <value>Affichage simple</value>
+  </data>
+  <data name="Options_View_SwitchTip" xml:space="preserve">
+    <value>Affichage simple : uniquement ce qu’il faut pour concevoir et imprimer une étiquette. Désactivez-le pour afficher toutes les fonctions.</value>
+  </data>
+  <data name="Options_View_Locked" xml:space="preserve">
+    <value>L’affichage est imposé par une stratégie.</value>
+  </data>
+  <data name="Options_View_NowSimple" xml:space="preserve">
+    <value>Affichage simple : les formulaires, la bibliothèque, l’historique et les fonctions avancées sont masqués. Vos étiquettes restent inchangées.</value>
+  </data>
+  <data name="Options_View_NowFull" xml:space="preserve">
+    <value>Affichage complet : toutes les fonctions sont affichées.</value>
+  </data>
+  <data name="Options_View_FullFeatures" xml:space="preserve">
+    <value>Cette étiquette utilise des fonctions de l’affichage complet.</value>
+  </data>
+  <data name="Options_View_ShowFull" xml:space="preserve">
+    <value>Afficher l’affichage complet</value>
+  </data>
+  <data name="Options_Field_ViewMode" xml:space="preserve">
+    <value>Affichage</value>
+  </data>
+  <data name="Options_Desc_ViewMode" xml:space="preserve">
+    <value>L’affichage simple ne montre que ce qu’il faut pour concevoir et imprimer une étiquette ; l’affichage complet montre toutes les fonctions. Vos étiquettes restent inchangées dans les deux cas.</value>
+  </data>
+  <data name="Options_Field_HideViewModePrompt" xml:space="preserve">
+    <value>Demander l’affichage au démarrage</value>
+  </data>
+  <data name="Options_Desc_HideViewModePrompt" xml:space="preserve">
+    <value>À chaque démarrage, demande si vous souhaitez l’affichage simple ou complet – jusqu’à ce que vous choisissiez « Ne plus afficher ».</value>
   </data>
 </root>

@@ -103,6 +103,8 @@
   </tr>
 </table>
 
+**Simple or full** – at the start Plakette asks how you want to use it: the *simple view* shows only what you need to design and print a label, the *full view* everything. Switch at any time with *Simple view* at the bottom left. [Simple view →](docs/usage.md#simple-view)
+
 ### And also
 
 <table>

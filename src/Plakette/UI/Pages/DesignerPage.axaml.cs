@@ -171,6 +171,8 @@ public partial class DesignerPage : UserControl, IPage
         InitializeCatalog();
         // B14: Sperre beim Bearbeiten, Kennwortschutz, Ein-/Auschecken (Library/DesignerPage.Library.cs)
         InitializeLibrary();
+        // Einfache Ansicht: Befehle, Werkzeuge, linke Spalte, ZPL-Ansicht, Eigenschaften (DesignerPage.ViewMode.cs)
+        InitializeViewMode();
         // Spezifikation 0.3 §7 C15: Chip mit Druckerfamilie und Medium (PrinterUx/DesignerPrinterChip.cs)
         MediaChip = new PrinterUx.DesignerPrinterChip(state, _session, Canvas, MediaChipHost, () => ShowLabelProperties(null));
         RebuildLists();

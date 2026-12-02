@@ -96,6 +96,8 @@ public static partial class SettingsStore
         // C8: KI-Assistenten (Spezifikation 0.3 §6.6)
         AiMaxQuantity = Math.Clamp(s.AiMaxQuantity, MinAiMaxQuantity, MaxAiMaxQuantity),
         AiFolders = NormalizeAiFolders(s.AiFolders),
+        // Einfache Ansicht: unbekannte Werte gelten als vollständige Ansicht
+        ViewMode = Enum.IsDefined(s.ViewMode) ? s.ViewMode : ViewMode.Full,
     };
 
     /// <summary>Nur http(s)-Adressen ohne Benutzerangaben (die kommen getrennt), sonst "".</summary>

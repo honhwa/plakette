@@ -619,7 +619,11 @@ Plakette 以打印机的语言（默认 ZPL）直接发送打印数据：发送�
 • 设置——所有选项；更改立即生效。
 • 关于——版本、许可证、模块。
 
-在任何位置按 F1 都会打开该页面的帮助。</value>
+在任何位置按 F1 都会打开该页面的帮助。
+
+## 简单视图
+
+左下角的“简单视图”开关只显示设计和打印标签所需的功能：不显示表单、模板库和历史记录，工具更少，只显示基本属性。您的标签保持不变。正常启动时，Plakette 会询问要使用的视图，直到您勾选“不再显示”；在“设置 › 启动 › 启动时询问视图”中可以重新开启该询问。</value>
   </data>
   <data name="Options_Help_start_Title" xml:space="preserve">
     <value>入门</value>
@@ -1069,5 +1073,71 @@ Plakette 以打印机的语言（默认 ZPL）直接发送打印数据：发送�
   </data>
   <data name="Options_Secrets_Forms" xml:space="preserve">
     <value>表单登录（名称：键:计算机:端口）</value>
+  </data>
+  <data name="Options_View_DialogTitle" xml:space="preserve">
+    <value>选择视图</value>
+  </data>
+  <data name="Options_View_Question" xml:space="preserve">
+    <value>您想如何使用 Plakette？</value>
+  </data>
+  <data name="Options_View_FirstRunHint" xml:space="preserve">
+    <value>在每个页面按 F1 可打开帮助。</value>
+  </data>
+  <data name="Options_View_SimpleTitle" xml:space="preserve">
+    <value>简单</value>
+  </data>
+  <data name="Options_View_SimpleText" xml:space="preserve">
+    <value>设计并打印标签——只显示最重要的功能。</value>
+  </data>
+  <data name="Options_View_FullTitle" xml:space="preserve">
+    <value>完整</value>
+  </data>
+  <data name="Options_View_FullText" xml:space="preserve">
+    <value>全部功能——数据库、表单、模板库、打印日志和所有属性。</value>
+  </data>
+  <data name="Options_View_Selected" xml:space="preserve">
+    <value>已选择</value>
+  </data>
+  <data name="Options_View_DontShowAgain" xml:space="preserve">
+    <value>不再显示</value>
+  </data>
+  <data name="Options_View_Hint" xml:space="preserve">
+    <value>您可以随时在左下角或设置中切换视图。</value>
+  </data>
+  <data name="Options_View_Continue" xml:space="preserve">
+    <value>继续</value>
+  </data>
+  <data name="Options_View_Switch" xml:space="preserve">
+    <value>简单视图</value>
+  </data>
+  <data name="Options_View_SwitchTip" xml:space="preserve">
+    <value>简单视图：只显示设计和打印标签所需的功能。关闭后显示全部功能。</value>
+  </data>
+  <data name="Options_View_Locked" xml:space="preserve">
+    <value>视图由策略设定。</value>
+  </data>
+  <data name="Options_View_NowSimple" xml:space="preserve">
+    <value>简单视图：表单、模板库、历史记录和高级功能已隐藏。您的标签保持不变。</value>
+  </data>
+  <data name="Options_View_NowFull" xml:space="preserve">
+    <value>完整视图：显示全部功能。</value>
+  </data>
+  <data name="Options_View_FullFeatures" xml:space="preserve">
+    <value>此标签使用了完整视图中的功能。</value>
+  </data>
+  <data name="Options_View_ShowFull" xml:space="preserve">
+    <value>显示完整视图</value>
+  </data>
+  <data name="Options_Field_ViewMode" xml:space="preserve">
+    <value>视图</value>
+  </data>
+  <data name="Options_Desc_ViewMode" xml:space="preserve">
+    <value>简单视图只显示设计和打印标签所需的功能；完整视图显示全部功能。两种情况下您的标签都不会改变。</value>
+  </data>
+  <data name="Options_Field_HideViewModePrompt" xml:space="preserve">
+    <value>启动时询问视图</value>
+  </data>
+  <data name="Options_Desc_HideViewModePrompt" xml:space="preserve">
+    <value>每次启动时询问您要使用简单视图还是完整视图，直到您选择“不再显示”。</value>
   </data>
 </root>

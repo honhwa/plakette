@@ -619,7 +619,11 @@ Dentro de un campo de texto, deshacer y rehacer pertenecen al campo.</value>
 • Configuración: todas las opciones; los cambios se aplican de inmediato.
 • Acerca de: versión, licencias, módulos.
 
-F1 abre en cualquier lugar la ayuda de esa página.</value>
+F1 abre en cualquier lugar la ayuda de esa página.
+
+## Vista sencilla
+
+El interruptor Vista sencilla, abajo a la izquierda, muestra solo lo necesario para diseñar e imprimir una etiqueta: sin formularios, biblioteca ni historial, con menos herramientas y solo las propiedades básicas. Sus etiquetas no cambian. En un inicio normal, Plakette pregunta por la vista hasta que marque «No volver a mostrar»; Configuración › Inicio › Preguntar por la vista al iniciar recupera la pregunta.</value>
   </data>
   <data name="Options_Help_start_Title" xml:space="preserve">
     <value>Primeros pasos</value>
@@ -1069,5 +1073,71 @@ La página Acerca de muestra la versión, las licencias y los módulos cargados.
   </data>
   <data name="Options_Secrets_Forms" xml:space="preserve">
     <value>Inicios de sesión de formularios (nombre: clave:equipo:puerto)</value>
+  </data>
+  <data name="Options_View_DialogTitle" xml:space="preserve">
+    <value>Elegir una vista</value>
+  </data>
+  <data name="Options_View_Question" xml:space="preserve">
+    <value>¿Cómo desea usar Plakette?</value>
+  </data>
+  <data name="Options_View_FirstRunHint" xml:space="preserve">
+    <value>F1 abre la ayuda en cada página.</value>
+  </data>
+  <data name="Options_View_SimpleTitle" xml:space="preserve">
+    <value>Sencilla</value>
+  </data>
+  <data name="Options_View_SimpleText" xml:space="preserve">
+    <value>Diseñar e imprimir una etiqueta: solo lo esencial.</value>
+  </data>
+  <data name="Options_View_FullTitle" xml:space="preserve">
+    <value>Completa</value>
+  </data>
+  <data name="Options_View_FullText" xml:space="preserve">
+    <value>Todas las funciones: bases de datos, formularios, biblioteca, registro de impresión y todas las propiedades.</value>
+  </data>
+  <data name="Options_View_Selected" xml:space="preserve">
+    <value>Seleccionada</value>
+  </data>
+  <data name="Options_View_DontShowAgain" xml:space="preserve">
+    <value>No volver a mostrar</value>
+  </data>
+  <data name="Options_View_Hint" xml:space="preserve">
+    <value>Puede cambiar la vista en cualquier momento abajo a la izquierda o en la configuración.</value>
+  </data>
+  <data name="Options_View_Continue" xml:space="preserve">
+    <value>Continuar</value>
+  </data>
+  <data name="Options_View_Switch" xml:space="preserve">
+    <value>Vista sencilla</value>
+  </data>
+  <data name="Options_View_SwitchTip" xml:space="preserve">
+    <value>Vista sencilla: solo lo necesario para diseñar e imprimir una etiqueta. Desactívela para ver todas las funciones.</value>
+  </data>
+  <data name="Options_View_Locked" xml:space="preserve">
+    <value>La vista está establecida por una directiva.</value>
+  </data>
+  <data name="Options_View_NowSimple" xml:space="preserve">
+    <value>Vista sencilla: los formularios, la biblioteca, el historial y las funciones avanzadas están ocultos. Sus etiquetas no cambian.</value>
+  </data>
+  <data name="Options_View_NowFull" xml:space="preserve">
+    <value>Vista completa: se muestran todas las funciones.</value>
+  </data>
+  <data name="Options_View_FullFeatures" xml:space="preserve">
+    <value>Esta etiqueta usa funciones de la vista completa.</value>
+  </data>
+  <data name="Options_View_ShowFull" xml:space="preserve">
+    <value>Mostrar vista completa</value>
+  </data>
+  <data name="Options_Field_ViewMode" xml:space="preserve">
+    <value>Vista</value>
+  </data>
+  <data name="Options_Desc_ViewMode" xml:space="preserve">
+    <value>La vista sencilla muestra solo lo necesario para diseñar e imprimir una etiqueta; la completa muestra todas las funciones. Sus etiquetas no cambian en ningún caso.</value>
+  </data>
+  <data name="Options_Field_HideViewModePrompt" xml:space="preserve">
+    <value>Preguntar por la vista al iniciar</value>
+  </data>
+  <data name="Options_Desc_HideViewModePrompt" xml:space="preserve">
+    <value>En cada inicio pregunta si desea la vista sencilla o la completa, hasta que elija «No volver a mostrar».</value>
   </data>
 </root>

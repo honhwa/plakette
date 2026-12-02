@@ -616,7 +616,11 @@ In einem Textfeld gehören Rückgängig und Wiederholen dem Feld.</value>
 • Einstellungen – alle Optionen; Änderungen gelten sofort.
 • Info – Version, Lizenzen, Module.
 
-F1 öffnet überall die Hilfe zur jeweiligen Seite.</value>
+F1 öffnet überall die Hilfe zur jeweiligen Seite.
+
+## Einfache Ansicht
+
+Der Schalter Einfache Ansicht unten links zeigt nur, was Sie zum Gestalten und Drucken eines Etiketts brauchen: ohne Formulare, Bibliothek und Verlauf, mit weniger Werkzeugen und nur den grundlegenden Eigenschaften. Ihre Etiketten bleiben unverändert. Beim normalen Start fragt Plakette nach der Ansicht, bis Sie „Nicht mehr anzeigen“ anhaken; Einstellungen › Start › Beim Start nach der Ansicht fragen holt die Abfrage zurück.</value>
   </data>
   <data name="Options_Help_start_Title" xml:space="preserve">
     <value>Erste Schritte</value>
@@ -1066,5 +1070,71 @@ Die Seite Info zeigt Version, Lizenzen und geladene Module. Technischer Support 
   </data>
   <data name="Options_Secrets_Forms" xml:space="preserve">
     <value>Anmeldungen der Formulare (Name: Schlüssel:Rechner:Port)</value>
+  </data>
+  <data name="Options_View_DialogTitle" xml:space="preserve">
+    <value>Ansicht wählen</value>
+  </data>
+  <data name="Options_View_Question" xml:space="preserve">
+    <value>Wie möchten Sie Plakette nutzen?</value>
+  </data>
+  <data name="Options_View_FirstRunHint" xml:space="preserve">
+    <value>F1 öffnet auf jeder Seite die Hilfe.</value>
+  </data>
+  <data name="Options_View_SimpleTitle" xml:space="preserve">
+    <value>Einfach</value>
+  </data>
+  <data name="Options_View_SimpleText" xml:space="preserve">
+    <value>Etikett gestalten und drucken – nur das Wichtigste.</value>
+  </data>
+  <data name="Options_View_FullTitle" xml:space="preserve">
+    <value>Vollständig</value>
+  </data>
+  <data name="Options_View_FullText" xml:space="preserve">
+    <value>Alle Funktionen – Datenbanken, Formulare, Bibliothek, Druckprotokoll und alle Eigenschaften.</value>
+  </data>
+  <data name="Options_View_Selected" xml:space="preserve">
+    <value>Ausgewählt</value>
+  </data>
+  <data name="Options_View_DontShowAgain" xml:space="preserve">
+    <value>Nicht mehr anzeigen</value>
+  </data>
+  <data name="Options_View_Hint" xml:space="preserve">
+    <value>Sie können die Ansicht jederzeit unten links oder in den Einstellungen umstellen.</value>
+  </data>
+  <data name="Options_View_Continue" xml:space="preserve">
+    <value>Weiter</value>
+  </data>
+  <data name="Options_View_Switch" xml:space="preserve">
+    <value>Einfache Ansicht</value>
+  </data>
+  <data name="Options_View_SwitchTip" xml:space="preserve">
+    <value>Einfache Ansicht: nur, was Sie zum Gestalten und Drucken eines Etiketts brauchen. Ausschalten zeigt alle Funktionen.</value>
+  </data>
+  <data name="Options_View_Locked" xml:space="preserve">
+    <value>Die Ansicht ist durch eine Richtlinie festgelegt.</value>
+  </data>
+  <data name="Options_View_NowSimple" xml:space="preserve">
+    <value>Einfache Ansicht: Formulare, Bibliothek, Verlauf und Expertenfunktionen sind ausgeblendet. Ihre Etiketten bleiben unverändert.</value>
+  </data>
+  <data name="Options_View_NowFull" xml:space="preserve">
+    <value>Vollständige Ansicht: Alle Funktionen werden angezeigt.</value>
+  </data>
+  <data name="Options_View_FullFeatures" xml:space="preserve">
+    <value>Dieses Etikett nutzt Funktionen der vollständigen Ansicht.</value>
+  </data>
+  <data name="Options_View_ShowFull" xml:space="preserve">
+    <value>Vollständige Ansicht zeigen</value>
+  </data>
+  <data name="Options_Field_ViewMode" xml:space="preserve">
+    <value>Ansicht</value>
+  </data>
+  <data name="Options_Desc_ViewMode" xml:space="preserve">
+    <value>Einfach zeigt nur, was Sie zum Gestalten und Drucken eines Etiketts brauchen; vollständig zeigt alle Funktionen. Ihre Etiketten bleiben in beiden Fällen unverändert.</value>
+  </data>
+  <data name="Options_Field_HideViewModePrompt" xml:space="preserve">
+    <value>Beim Start nach der Ansicht fragen</value>
+  </data>
+  <data name="Options_Desc_HideViewModePrompt" xml:space="preserve">
+    <value>Fragt bei jedem Start, ob Sie die einfache oder die vollständige Ansicht möchten – bis Sie „Nicht mehr anzeigen“ wählen.</value>
   </data>
 </root>

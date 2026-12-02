@@ -158,6 +158,9 @@ public sealed class SettingsStoreTests : IDisposable
         AiAllowPrint = true,
         AiMaxQuantity = 25,
         AiLive = true,
+        // Einfache Ansicht
+        ViewMode = ViewMode.Simple,
+        HideViewModePrompt = true,
     };
 
     private static void AssertSame(PlaketteSettings expected, PlaketteSettings actual) => Assert.Equivalent(expected, actual, strict: true);

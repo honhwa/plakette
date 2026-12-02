@@ -105,14 +105,24 @@ public partial class MainWindow : Window
             // Screenshots: kein Mica (gibt es in Bildern nicht), normaler Hintergrund aus dem Theme
             if (!_screenshot) ThemeManager.ApplyWindowChrome(this);
             if (state.StartupProblem is { } problem) ShowNotice(NoticeKind.Warning, problem);
-            // „Öffnen mit“ beim Start mit einer Datei, die ein Passwort braucht (ZebraDesigner 3/NiceLabel): jetzt mit Abfrage
-            if (!_screenshot && state.TakePendingStartImport() is { } pending) OpenFromSystem(pending);
+            if (_screenshot) return;
+            // Erst die Abfrage der Ansicht (falls eingestellt), dann „Öffnen mit“ beim Start mit einer Datei, die ein
+            // Passwort braucht (ZebraDesigner 3/NiceLabel) – nie zwei Rückfragen gleichzeitig
+            var prompt = StartPrompt;
+            StartPrompt = null;
+            Ui.Run(state, async () =>
+            {
+                if (prompt is not null) await prompt();
+                if (state.TakePendingStartImport() is { } pending) OpenFromSystem(pending);
+            }, Strings.App_Command_Open);
         };
         AddHandler(KeyDownEvent, OnPreviewKeyDown, RoutingStrategies.Tunnel);
         // B18: F1 (Hilfe), Strg+, (Einstellungen), Dateien aufs Fenster ziehen, Lage des Fensters merken
         Options.WindowOptions.Attach(this, state, screenshotMode);
         // B14: Nur-Drucken-Modus (ohne Designer), Entwickler-Konsole (Strg+Umschalt+F12)
         AttachLibrary();
+        // Einfache Ansicht: Navigation und Schalter unten links (MainWindow.ViewMode.cs)
+        AttachViewMode();
         // C10: Live-Verbindung der KI (Anzeige in der Fußleiste, Server nach ai.live)
         Ai.AiIndicator.Attach(this, state, screenshotMode);
         if (state.IsDemo && !screenshotMode) AppTitle.Text = Strings.App_Main_DemoName;

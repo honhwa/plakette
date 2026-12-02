@@ -48,6 +48,8 @@ public partial class StartPage : UserControl, IPage
         Import.ZplImportUi.AttachStart(this, state, ImportHost);
         // B14: aus der Bibliothek öffnen, alte Vorlagen umwandeln
         Library.StartCards.Attach(this, state, LibraryHost);
+        // Einfache Ansicht: neues Etikett, Öffnen, zuletzt verwendet, Beispiele – ohne Import, Mitschnitt und Bibliothek
+        SimpleView.HideInSimple(state, ImportHost, LibraryHost);
         // Spezifikation 0.3 §7 C15: Neues Etikett – Drucker zuerst; „Überspringen“ zeigt den bisherigen Bereich
         Chooser = new PrinterUx.NewLabelChooser(state, ChooserHost, ClassicPanel, NewText, ChooserSwitchHost);
         BuildRecent();

@@ -291,6 +291,16 @@
                         BorderBrush="{DynamicResource DividerStrokeColorDefaultBrush}" BorderThickness="0,0,0,1" Padding="6,4">
                     <ContentControl x:Name="MediaChipHost" HorizontalAlignment="Left" Focusable="False"/>
                 </Border>
+                <!-- Einfache Ansicht: Hinweis, wenn das Etikett Funktionen der vollständigen Ansicht nutzt (DesignerPage.ViewMode.cs) -->
+                <Border x:Name="FullFeaturesBar" DockPanel.Dock="Top" IsVisible="False" Background="{DynamicResource ApplicationBackgroundBrush}"
+                        BorderBrush="{DynamicResource DividerStrokeColorDefaultBrush}" BorderThickness="0,0,0,1" Padding="10,4">
+                    <WrapPanel Orientation="Horizontal" ItemSpacing="8">
+                        <TextBlock Text="&#xE946;" Classes="icon" FontSize="12" VerticalAlignment="Center" Foreground="{DynamicResource AccentTextFillColorPrimaryBrush}"/>
+                        <TextBlock x:Name="FullFeaturesText" Text="{x:Static l:OptionsStrings.Options_View_FullFeatures}" Classes="caption" VerticalAlignment="Center"/>
+                        <Button x:Name="ShowFullButton" Classes="link" Content="{x:Static l:OptionsStrings.Options_View_ShowFull}" VerticalAlignment="Center"
+                                Click="ShowFull_Click" AutomationProperties.Name="{x:Static l:OptionsStrings.Options_View_ShowFull}"/>
+                    </WrapPanel>
+                </Border>
                 <Grid RowDefinitions="Auto,*,Auto,Auto" ColumnDefinitions="Auto,Auto,*">
                     <!-- Werkzeugkasten als senkrechte Leiste links an der Fläche -->
                     <Border Grid.RowSpan="2" Background="{DynamicResource ApplicationBackgroundBrush}"

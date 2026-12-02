@@ -89,7 +89,18 @@ internal sealed partial class PropertyPanel : StackPanel
         return field;
     }
 
-    internal void AddCard(string title, params Control[] rows) => Children.Add(FieldLayout.Card(title, rows));
+    /// <summary>
+    /// Eine Karte mit Titel; in der einfachen Ansicht fehlen die Karten für Fachleute (<see cref="SimpleView.IsExpertCard"/>) –
+    /// ihre Werte bleiben im Etikett.
+    /// </summary>
+    internal void AddCard(string title, params Control[] rows)
+    {
+        if (Simple && SimpleView.IsExpertCard(title)) return;
+        Children.Add(FieldLayout.Card(title, rows));
+    }
+
+    /// <summary>Gilt die einfache Ansicht (weniger Karten, ohne Platzhalter-Hilfe)?</summary>
+    internal bool Simple => SimpleView.IsSimple(_session.State.Settings);
 
     private static string Text(string format, params object[] args) => string.Format(CultureInfo.CurrentCulture, format, args);
 
@@ -262,7 +273,9 @@ internal sealed partial class PropertyPanel : StackPanel
         Avalonia.Automation.AutomationProperties.SetName(insert, DesignerStrings.Designer_Props_InsertPlaceholder);
         ToolTip.SetTip(insert, DesignerStrings.Designer_Props_InsertPlaceholder);
         var size = MeasuredSize(item);
-        AddCard(DesignerStrings.Designer_Props_Content, content.View, insert, FieldLayout.Caption(PlaceholderHint), size.View);
+        // Einfache Ansicht: ohne Variablen keine Platzhalter-Hilfe
+        if (Simple) AddCard(DesignerStrings.Designer_Props_Content, content.View, size.View);
+        else AddCard(DesignerStrings.Designer_Props_Content, content.View, insert, FieldLayout.Caption(PlaceholderHint), size.View);
     }
 
     /// <summary>Hinweis zu Platzhaltern mit Beispiel in der Sprache der Oberfläche („{Name}“).</summary>

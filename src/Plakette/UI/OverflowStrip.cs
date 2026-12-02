@@ -19,6 +19,8 @@ internal sealed class OverflowStrip : Panel
     private readonly DropDownButton _more;
     private readonly MenuFlyout _menu = new() { Placement = PlacementMode.BottomEdgeAlignedRight };
     private readonly List<Control> _hidden = [];
+    // Die Befehle der letzten Messung, die die Leiste zeigt (Include, ohne überzählige Trenner)
+    private List<Control> _shown = [];
 
     /// <summary>Leere Leiste mit dem Knopf „Weitere Befehle“.</summary>
     public OverflowStrip()
@@ -37,6 +39,27 @@ internal sealed class OverflowStrip : Panel
         Children.Add(_more);
     }
 
+    /// <summary>
+    /// Welche Befehle die Leiste überhaupt zeigt (einfache Ansicht); null = alle sichtbaren. Ausgelassene stehen auch
+    /// nicht unter „Weitere Befehle“; Trenner ohne Befehl dazwischen fallen weg. Nach dem Ändern <see cref="Layoutable.InvalidateMeasure"/>.
+    /// </summary>
+    internal Func<Control, bool>? Include { get; set; }
+
+    /// <summary>Die Befehle, die die Leiste zeigt (sichtbar und nicht ausgelassen), ohne doppelte Trenner und ohne Trenner am Rand.</summary>
+    private List<Control> Shown()
+    {
+        var shown = new List<Control>();
+        foreach (var child in Children)
+        {
+            if (ReferenceEquals(child, _more) || !child.IsVisible) continue;
+            if (Include is { } include && !include(child)) continue;
+            if (Include is not null && child is Border && (shown.Count == 0 || shown[^1] is Border)) continue;
+            shown.Add(child);
+        }
+        if (Include is not null && shown.Count > 0 && shown[^1] is Border) shown.RemoveAt(shown.Count - 1);
+        return shown;
+    }
+
     /// <summary>Der Knopf „Weitere Befehle“ (Tests).</summary>
     internal DropDownButton MoreButton => _more;
 
@@ -47,10 +70,10 @@ internal sealed class OverflowStrip : Panel
     protected override Size MeasureOverride(Size availableSize)
     {
         double total = 0, height = 0;
-        foreach (var child in Children)
+        foreach (var child in Children) child.Measure(Size.Infinity);
+        _shown = Shown();
+        foreach (var child in _shown)
         {
-            child.Measure(Size.Infinity);
-            if (ReferenceEquals(child, _more) || !child.IsVisible) continue;
             total += child.DesiredSize.Width;
             height = Math.Max(height, child.DesiredSize.Height);
         }
@@ -60,9 +83,8 @@ internal sealed class OverflowStrip : Panel
         {
             double limit = availableSize.Width - _more.DesiredSize.Width, x = 0;
             bool full = false;
-            foreach (var child in Children)
+            foreach (var child in _shown)
             {
-                if (ReferenceEquals(child, _more) || !child.IsVisible) continue;
                 if (!full && x + child.DesiredSize.Width <= limit) x += child.DesiredSize.Width;
                 else
                 {
@@ -71,7 +93,7 @@ internal sealed class OverflowStrip : Panel
                 }
             }
             // Ein Trenner am Ende der sichtbaren Befehle wäre ohne Nachbarn
-            var visible = Children.Where(c => !ReferenceEquals(c, _more) && c.IsVisible && !_hidden.Contains(c)).ToList();
+            var visible = _shown.Where(c => !_hidden.Contains(c)).ToList();
             if (visible.Count > 0 && visible[^1] is Border) _hidden.Insert(0, visible[^1]);
             return new Size(availableSize.Width, height);
         }
@@ -86,7 +108,7 @@ internal sealed class OverflowStrip : Panel
         {
             if (ReferenceEquals(child, _more)) continue;
             var size = child.DesiredSize;
-            if (_hidden.Contains(child))
+            if (_hidden.Contains(child) || !_shown.Contains(child))
             {
                 // Außerhalb der Leiste (abgeschnitten): nicht zu sehen und nicht anklickbar
                 child.Arrange(new Rect(-100_000, 0, size.Width, size.Height));

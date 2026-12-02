@@ -131,6 +131,9 @@ public sealed class SettingsLayers
         ["ai.allowPrint"] = nameof(PlaketteSettings.AiAllowPrint),
         ["ai.maxQuantity"] = nameof(PlaketteSettings.AiMaxQuantity),
         ["ai.live"] = nameof(PlaketteSettings.AiLive),
+        // Einfache Ansicht der Oberfläche
+        ["ui.viewMode"] = nameof(PlaketteSettings.ViewMode),
+        ["ui.hideViewModePrompt"] = nameof(PlaketteSettings.HideViewModePrompt),
     };
 
     private readonly JsonObject _policies;

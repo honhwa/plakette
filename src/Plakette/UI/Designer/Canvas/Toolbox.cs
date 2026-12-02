@@ -24,6 +24,8 @@ internal sealed class Toolbox : StackPanel
     private readonly Func<LabelCanvas> _canvas;
     private readonly Action<ItemKind> _insertCentered;
     private readonly List<(ItemKind Kind, Button Button, TextBlock Label)> _tools = [];
+    // Je Werkzeug die Zeile im Kasten und der Pfeil der Schnell-Datenquelle (einfache Ansicht)
+    private readonly Dictionary<ItemKind, (Control Row, Control? Quick)> _rows = [];
     // Ziehen aus dem Werkzeugkasten auf die Fläche
     private ItemKind? _dragKind;
     private Point _dragStart;
@@ -119,6 +121,7 @@ internal sealed class Toolbox : StackPanel
         if (kind is not (ItemKind.Text or ItemKind.TextBox or ItemKind.Barcode))
         {
             pair.Children.Add(new Border { Width = 12 });
+            _rows[kind] = (pair, null);
             return pair;
         }
 
@@ -131,8 +134,29 @@ internal sealed class Toolbox : StackPanel
         flyout.Opening += (_, _) => FillQuickMenu(flyout, kind);
         quick.Flyout = flyout;
         pair.Children.Add(quick);
+        _rows[kind] = (pair, quick);
         return pair;
     }
+
+    /// <summary>
+    /// Einfache Ansicht: nur die Werkzeuge aus <see cref="SimpleView.Tools"/>, ohne Schnell-Datenquelle (Variablen gibt es
+    /// dort nicht); sonst alle.
+    /// </summary>
+    public void ApplyViewMode(bool simple)
+    {
+        foreach (var (kind, (row, quick)) in _rows)
+        {
+            row.IsVisible = SimpleView.ShowsTool(kind, simple);
+            // Der Pfeil bleibt als leerer Platz stehen, damit die Werkzeuge bündig bleiben
+            if (quick is null) continue;
+            quick.Opacity = simple ? 0 : 1;
+            quick.IsHitTestVisible = !simple;
+            quick.IsTabStop = !simple;
+        }
+    }
+
+    /// <summary>Ist das Werkzeug im Kasten zu sehen (Tests)?</summary>
+    internal bool ShowsTool(ItemKind kind) => _rows[kind].Row.IsVisible;
 
     /// <summary>
     /// Legt ein neues Objekt der Art an (die Seite setzt die Vorgaben: Schrift neuer Texte B5, Stil der letzten Form B4);

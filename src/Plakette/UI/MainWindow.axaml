@@ -38,6 +38,16 @@
             </Button>
 
             <StackPanel DockPanel.Dock="Bottom">
+                <!-- Einfache Ansicht ein/aus (UI/MainWindow.ViewMode.cs); wirkt sofort -->
+                <ToggleButton x:Name="ViewModeSwitch" Classes="navSwitch" Click="ViewModeSwitch_Click"
+                              ToolTip.Tip="{x:Static l:OptionsStrings.Options_View_SwitchTip}"
+                              AutomationProperties.Name="{x:Static l:OptionsStrings.Options_View_Switch}">
+                    <StackPanel Orientation="Horizontal">
+                        <Path Data="M1.5,3.5 H14.5 V12.5 H1.5 Z M4,6.5 H12 M4,9.5 H9.5" Width="16" Height="16" Stretch="Uniform" StrokeThickness="1.5"
+                              StrokeLineCap="Round" StrokeJoin="Round" Stroke="{DynamicResource TextFillColorPrimaryBrush}" Margin="0,0,14,0" VerticalAlignment="Center"/>
+                        <TextBlock Text="{x:Static l:OptionsStrings.Options_View_Switch}" VerticalAlignment="Center" TextTrimming="CharacterEllipsis"/>
+                    </StackPanel>
+                </ToggleButton>
                 <ui:NavButton x:Name="NavInfo" Glyph="&#xE946;" Content="{x:Static l:Strings.App_Nav_Info}"/>
             </StackPanel>
 

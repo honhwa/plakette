@@ -77,6 +77,11 @@ internal sealed partial class OptionsSections
             _b.Choice(nameof(PlaketteSettings.Accent), [(AccentPreference.System, OptionsStrings.Options_Accent_System),
                 (AccentPreference.Plakette, OptionsStrings.Options_Accent_Plakette)],
                 s => s.Accent, (s, v) => s with { Accent = v }), nameof(PlaketteSettings.Accent));
+        // Einfache Ansicht (wie der Schalter unten links; wirkt sofort)
+        _b.Card("", OptionsStrings.Options_Field_ViewMode, OptionsStrings.Options_Desc_ViewMode,
+            _b.Choice(nameof(PlaketteSettings.ViewMode), [(ViewMode.Full, OptionsStrings.Options_View_FullTitle),
+                (ViewMode.Simple, OptionsStrings.Options_View_SimpleTitle)],
+                s => s.ViewMode, (s, v) => s with { ViewMode = v }), nameof(PlaketteSettings.ViewMode));
     }
 
     // ================= Ordner =================
@@ -381,6 +386,10 @@ internal sealed partial class OptionsSections
                 _state.UpdateSettings(s => s with { FirstRunDone = false });
                 _state.RequestPage("start");
             }), nameof(PlaketteSettings.FirstRunDone));
+        // Einfache Ansicht: die Abfrage beim Start wieder anzeigen (an) bzw. nicht mehr (aus = „Nicht mehr anzeigen“)
+        _b.Card("", OptionsStrings.Options_Field_HideViewModePrompt, OptionsStrings.Options_Desc_HideViewModePrompt,
+            _b.Toggle(nameof(PlaketteSettings.HideViewModePrompt), s => !s.HideViewModePrompt, (s, v) => s with { HideViewModePrompt = !v }),
+            nameof(PlaketteSettings.HideViewModePrompt));
     }
 
     // ================= Bestätigungen =================

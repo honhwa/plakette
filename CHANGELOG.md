@@ -4,6 +4,10 @@ All notable changes to Plakette. The format follows [Keep a Changelog](https://k
 
 ## [Unreleased]
 
+### Added
+
+- **Simple view** for occasional users: at a normal start Plakette asks *How would you like to use Plakette?* – *Simple* (design and print a label, just the essentials) or *Full* (all features) – until *Don't show again* is ticked; on the first start the question is also the welcome. The switch *Simple view* at the bottom left of the navigation and *Settings › Appearance › View* change it at once, without a restart. The simple view hides *Forms*, *Library* and *History*, the expert cards of the page *Start*, most Designer commands and tools, variables, databases, the live ZPL view, the label check list and the expert property cards, and the job options of the page *Print*; labels keep everything. A label that uses features of the full view shows a hint with *Show full view*. New settings `ViewMode` and `HideViewModePrompt` (policies `ui.viewMode`, `ui.hideViewModePrompt`); existing settings files keep the full view.
+
 ## [1.0.0] – 2026-12-02
 
 The first public version of Plakette: design labels on screen and print them on label printers in their own language, or on any printer through its system driver – on Windows, Linux and macOS.

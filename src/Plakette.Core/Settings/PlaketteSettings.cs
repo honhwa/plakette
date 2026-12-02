@@ -423,6 +423,26 @@ public sealed record PlaketteSettings
 
     /// <summary>Die laufende App nimmt Verbindungen von KI-Assistenten an (Live-Verbindung, Richtlinie <c>ai.live</c>, Standard aus).</summary>
     public bool AiLive { get; init; }
+
+    // ===== Einfache Ansicht (hinten angefügt; ohne Eintrag gilt die vollständige Ansicht wie bisher) =====
+
+    /// <summary>
+    /// Ansicht der Oberfläche: vollständig (alle Funktionen) oder einfach (nur Etikett gestalten und drucken; Richtlinie
+    /// <c>ui.viewMode</c>). Bestehende Einstellungsdateien ohne Eintrag behalten die vollständige Ansicht.
+    /// </summary>
+    public ViewMode ViewMode { get; init; } = ViewMode.Full;
+
+    /// <summary>Beim Start nicht mehr nach der Ansicht fragen (Richtlinie <c>ui.hideViewModePrompt</c>).</summary>
+    public bool HideViewModePrompt { get; init; }
+}
+
+/// <summary>Ansicht der Oberfläche: alle Funktionen oder nur das Wichtigste.</summary>
+public enum ViewMode
+{
+    /// <summary>Vollständig: alle Seiten, Werkzeuge und Eigenschaften.</summary>
+    Full,
+    /// <summary>Einfach: Etikett gestalten und drucken – Formulare, Bibliothek, Verlauf und Expertenfunktionen ausgeblendet.</summary>
+    Simple,
 }
 
 /// <summary>Theme der Oberfläche.</summary>

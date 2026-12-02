@@ -16,6 +16,7 @@ Changes apply and are saved **immediately**; there is no *Save* or *OK* button. 
 | | *Unit of measurement* | *Millimetres* | `Unit` |
 | *Appearance* | *Theme* | *Like the system* | `Theme` |
 | | *Accent colour* | *Accent colour of the system* | `Accent` |
+| | *View* | full | `ViewMode` |
 | *Grid* | *Grid size* (horizontal) | 1.0 mm | `GridMm` |
 | | *Show grid* | on | `ShowGrid` |
 | | *Snap to grid* | on | `SnapToGrid` |
@@ -46,6 +47,7 @@ Changes apply and are saved **immediately**; there is no *Save* or *OK* button. 
 | | *Each label in its own window* | off | `OpenInNewWindow` |
 | | *Only one Plakette at a time* | off | `SingleInstance` |
 | | *Show welcome* (first start) | shown once | `FirstRunDone` |
+| | *Ask for the view at start* | on, until *Don’t show again* | `HideViewModePrompt` |
 | *Confirmations* | *Confirm removing a printer* | on | `ConfirmRemovePrinter` |
 | | *Confirm large print jobs* | above 1000 labels | `ConfirmPrintAbove` |
 | *Privacy and updates* | *Check for new versions* | **off** (opt-in) | `CheckForUpdates` |
@@ -78,6 +80,8 @@ Changes apply and are saved **immediately**; there is no *Save* or *OK* button. 
 ***Theme*** – *Like the system* (default; changes of the system apply at once), *Light* or *Dark*. Takes effect immediately, in every window.
 
 ***Accent colour*** – the accent colour of the system (default) or the petrol of the Plakette icon, the same on every system. It colours buttons, switches and selections.
+
+***View*** (`ViewMode`, policy `ui.viewMode`) – `Full` (default, all features) or `Simple` (only what you need to design and print a label, see [Simple view](usage.md#simple-view)). The same as the switch *Simple view* at the bottom left; takes effect immediately. Settings files without the entry keep the full view.
 
 ## Grid
 
@@ -153,6 +157,7 @@ All of them can be fixed by a policy (`policies.json` or the Windows policy temp
 - ***Each label in its own window*** (off) – when a label is already open (saved or changed), *New*, *Open*, a sample and a file dragged onto the window start a separate Plakette window; the open label stays as it is.
 - ***Only one Plakette at a time*** (off) – a file opened while Plakette runs (double-click, *Open with*) is handed to the running Plakette of the same user, which asks about unsaved changes and opens it. Takes effect at the next start. Users on one terminal server do not affect each other.
 - ***Show welcome*** – shows the welcome with the sample labels on the page *Start* again.
+- ***Ask for the view at start*** (on; `HideViewModePrompt`, policy `ui.hideViewModePrompt`) – at every normal start Plakette asks whether you want the simple or the full view, until you tick *Don’t show again* there (stored as `"HideViewModePrompt": true`). Switch it on here to get the question back.
 
 ## Confirmations
 
@@ -340,7 +345,7 @@ Administrators can preset (**defaults**) or enforce (**policies**) any setting f
 | the user's `einstellungen.json` | | | | the user's own values take precedence over every default |
 | policies | `HKLM\SOFTWARE\Policies\ICT-Baden\Plakette` before `HKCU\SOFTWARE\Policies\ICT-Baden\Plakette` (group policies, ADMX templates), then `%ProgramData%\Plakette\policies.json` | `/etc/plakette/policies.json` | `/Library/Application Support/Plakette/policies.json` | fix the value; the page shows it locked, and the user's own value stays in the file for the time after the policy |
 
-Short names for policies: `devices.allowStore` (= `AllowStoreInPrinter`), `updates.check` (= `CheckForUpdates`), `updates.feed` (= `UpdateFeedUrl`), `secrets.allowUnprotected` (= `AllowUnprotectedSecrets`), `features.disabled` (= `DisabledFeatures`), `catalog.company` (= `CompanyStockCatalog`), `catalog.user` (= `UserStockCatalog`), `operator.mode` (= `OperatorMode`), `library.folders` (= `LibraryFolders`), `library.requireCheckOut` (= `LibraryRequireCheckOut`). `files.remote` (= `RemoteFiles`), `files.trustedHosts` (= `TrustedFileHosts`), `database.allowUnencrypted` (= `AllowUnencryptedDatabases`), `production.approverKeys` (= `ApproverKeys`, only effective as a policy). Keys starting with `$` (such as `$comment`) are ignored.
+Short names for policies: `devices.allowStore` (= `AllowStoreInPrinter`), `updates.check` (= `CheckForUpdates`), `updates.feed` (= `UpdateFeedUrl`), `secrets.allowUnprotected` (= `AllowUnprotectedSecrets`), `features.disabled` (= `DisabledFeatures`), `catalog.company` (= `CompanyStockCatalog`), `catalog.user` (= `UserStockCatalog`), `operator.mode` (= `OperatorMode`), `library.folders` (= `LibraryFolders`), `library.requireCheckOut` (= `LibraryRequireCheckOut`). `files.remote` (= `RemoteFiles`), `files.trustedHosts` (= `TrustedFileHosts`), `database.allowUnencrypted` (= `AllowUnencryptedDatabases`), `production.approverKeys` (= `ApproverKeys`, only effective as a policy), `ui.viewMode` (= `ViewMode`), `ui.hideViewModePrompt` (= `HideViewModePrompt`). Keys starting with `$` (such as `$comment`) are ignored.
 
 **Security settings.** `RemoteFiles` (`Ask`, `Allow` or `Deny`; default `Ask`) decides whether files on other computers that a document names (images, *Link to file*, data files, form actions) are opened: after a confirmation per computer and session, always, or never; thumbnails never open them. `TrustedFileHosts` lists computers (`fileserver` or `\\fileserver`) that need no confirmation. `AllowUnencryptedDatabases` (default `false`) allows database servers on other computers without verified TLS; a label file cannot change it. `ApproverKeys` holds the public keys (Base64, ECDSA P-256) of the people who approve templates; only a policy sets it, a value in the user's file is ignored. The print API has the settings `Production.Api.CertificateFile`, `CertificateKeyFile`, `CertificateThumbprint`, `AllowUnencryptedLan` and `AllowedClients` (see [production](production.md)).
 

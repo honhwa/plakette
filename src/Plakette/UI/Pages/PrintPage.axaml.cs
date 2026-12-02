@@ -84,6 +84,8 @@ public partial class PrintPage : UserControl, IPage
         FormBanner = Forms.FormPrintBanner.Attach(state, (StackPanel)Scroller.Content!);
         NumberInput.Watch(QuantityBox, AmountChanged, (typed, shown) => ReportReverted(PrintStrings.Print_Page_Quantity, typed, shown));
         NumberInput.Watch(CopiesBox, AmountChanged, (typed, shown) => ReportReverted(PrintStrings.Print_Page_Copies, typed, shown));
+        // Einfache Ansicht: Drucker, Anzahl, Vorschau und Drucken (PrintPage.ViewMode.cs)
+        SimpleView.Watch(this, state, ApplyViewMode);
     }
 
     /// <summary>Der gemeinsame Zustand.</summary>

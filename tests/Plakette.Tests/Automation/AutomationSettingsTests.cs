@@ -41,7 +41,10 @@ public sealed class AutomationSettingsTests : IDisposable
     public void Die_Einstellungen_stehen_am_Ende_von_PlaketteSettings()
     {
         var names = typeof(PlaketteSettings).GetProperties().Select(p => p.Name).ToList();
-        Assert.Equal(Properties, names.TakeLast(Properties.Length));
+        int start = names.IndexOf(Properties[0]);
+        Assert.Equal(Properties, names.Skip(start).Take(Properties.Length));
+        // Dahinter nur, was später hinten angefügt wurde (einfache Ansicht)
+        Assert.Equal([nameof(PlaketteSettings.ViewMode), nameof(PlaketteSettings.HideViewModePrompt)], names.Skip(start + Properties.Length));
     }
 
     [Theory]

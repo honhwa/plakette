@@ -42,6 +42,11 @@ public sealed class ScreenshotTests
         foreach (var name in Plakette.UI.Forms.FormOnlyScreenshots.Names)
             foreach (var theme in new[] { "hell", "dunkel" })
                 Assert.True(File.Exists(temp.File($"{name}-{theme}.png")), $"{name}-{theme}.png fehlt");
+        // Einfache Ansicht: Abfrage beim Start, Designer und Drucken
+        foreach (var name in Plakette.UI.Options.ViewModeScreenshots.Names)
+            foreach (var theme in new[] { "hell", "dunkel" })
+                Assert.True(File.Exists(temp.File($"{name}-{theme}.png")), $"{name}-{theme}.png fehlt");
+        Assert.Equal((1650, 1110), PngSize(temp.File("einfach-designer-hell.png")));
         Assert.Equal(2 * Count, Directory.GetFiles(temp.Path, "*.png").Length);
     }
 
@@ -55,9 +60,10 @@ public sealed class ScreenshotTests
         Assert.Empty(Directory.GetFiles(temp.Path, "*-hell.png"));
     }
 
-    /// <summary>Zahl der Bilder je Theme: Seiten, Oberflächen von C15, C16b und C19.</summary>
+    /// <summary>Zahl der Bilder je Theme: Seiten, Oberflächen von C15, C16b, C19 und der einfachen Ansicht.</summary>
     private static int Count => MainWindow.PageSlugs.Length + Plakette.UI.PrinterUx.PrinterUxScreenshots.Names.Length
-        + Plakette.UI.Designer.SymbolScreenshots.Names.Length + Plakette.UI.Forms.FormOnlyScreenshots.Names.Length;
+        + Plakette.UI.Designer.SymbolScreenshots.Names.Length + Plakette.UI.Forms.FormOnlyScreenshots.Names.Length
+        + Plakette.UI.Options.ViewModeScreenshots.Names.Length;
 
     /// <summary>Breite und Höhe aus dem IHDR-Block einer PNG-Datei.</summary>
     private static (int Width, int Height) PngSize(string file)

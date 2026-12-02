@@ -20,6 +20,29 @@ Start Plakette from the Start menu, the app menu or by running `Plakette.exe` wi
 - **Drag and drop** – drag a `.plakette` file (or a file an installed import module can read) onto the window to open it; Plakette asks about unsaved changes first.
 - **The window** opens where you closed it, with the same size; the separators in the *Designer* keep their position.
 - **Closing** with unsaved changes asks *Save the changes to “…”?* – *Save*, *Don’t save* or *Cancel*. While a print job, *Save as ZPL …* or a test label is still running, Plakette first asks whether to cancel it.
+- **Simple view** – the switch *Simple view* at the bottom left of the navigation shows only what you need to design and print a label; see [Simple view](#simple-view).
+
+### Simple view
+
+For occasional users who just want to make a label and print it. When Plakette starts normally, it asks **How would you like to use Plakette?** with two cards:
+
+- ***Simple*** – design and print a label, just the essentials.
+- ***Full*** – all features: databases, forms, library, print log and all properties.
+
+Your current choice is preselected; *Continue* (or a double-click on a card) takes the selected one, closing the window with <kbd>Esc</kbd> or × keeps the current view. The question comes at every start until you tick ***Don’t show again***. On the very first start it is also the welcome. It does not appear with the command line, the MCP server, `--screenshots`, `--demo`, `--form-only`, a form or print station started with a start switch, the read-only or print-only operator mode, a second window, or when a policy fixes the view.
+
+Switch at any time, without restarting, with the switch ***Simple view*** at the bottom left of the navigation or under *Settings › Appearance › View*; *Settings › Start › Ask for the view at start* brings the question back.
+
+The simple view only slims down the interface – labels keep everything and print exactly as before:
+
+| Area | What the simple view shows |
+|---|---|
+| Navigation | *Start*, *Designer*, *Print*, *Printers*, *Settings*, *About* – without *Forms*, *Library* and *History* (if you are on one of them when you switch, Plakette goes to *Start*) |
+| Start | new label (printer first or size), *Open*, recently used labels, samples, help – without ZPL import, capture and library cards |
+| Designer | commands *New*, *Open*, *Save*, *Undo*, *Redo*, *Insert*, *Rotate*, *Duplicate*, *Delete*, *Print*, the zoom (cut, copy and paste with the keyboard and the context menu); the tools *Text*, *Barcode* (also QR codes), *Image*, *Rectangle*, *Line*, *Ellipse*, *Symbol*; on the left only the objects; the basic property cards (name, content, position and size, rotation, font, barcode type, stroke and fill). Variables, databases, the live ZPL view, the label check list, conditions, relative positions, print, device and production settings are hidden. |
+| Print | printer, quantity, preview, inputs and *Print* – without copies, quantity modes, job settings, *Save as PDF/ZPL* and loading or saving values. Switching to the simple view resets these hidden job options to their defaults. |
+
+If an open label uses features of the full view (variables, databases, forms, conditions, other kinds of objects), the Designer says so in a small bar above the label: *This label uses features of the full view* · *Show full view*.
 
 ## Keyboard shortcuts
 

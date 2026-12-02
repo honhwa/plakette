@@ -58,6 +58,11 @@ internal static class Screenshots
                     (shot, name) => Save(shot, Path.Combine(folder, $"{name}-{suffix}.png"), shot is MainWindow ? Width : shot.Width,
                         shot is MainWindow ? Height : shot.Height, Scale),
                     (shot, width, height) => Open(shot, width, height));
+                // Einfache Ansicht: Abfrage beim Start, Designer und Drucken in der einfachen Ansicht
+                written += await Options.ViewModeScreenshots.RunAsync(window, state,
+                    (shot, name) => Save(shot, Path.Combine(folder, $"{name}-{suffix}.png"), shot is MainWindow ? Width : shot.Width,
+                        shot is MainWindow ? Height : shot.Height, Scale),
+                    (shot, width, height) => Open(shot, width, height));
                 // Spezifikation §7 C19: „Verknüpfung erstellen“ und die Meldung von „Nur das Formular“
                 written += await Forms.FormOnlyScreenshots.RunAsync(state,
                     (shot, name) => Save(shot, Path.Combine(folder, $"{name}-{suffix}.png"), shot.Width, shot.Height, Scale),
