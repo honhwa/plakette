@@ -4,6 +4,11 @@ All notable changes to Plakette. The format follows [Keep a Changelog](https://k
 
 ## [Unreleased]
 
+### Fixed
+
+- **Live connection** – an MCP server running with elevated rights on Windows Server (where objects created by administrators belong to the Administrators group) no longer refuses the running app as “not the Plakette named in its file”. It now checks the owner of the pipe against the user's SID itself, as the app creates it, instead of .NET's `CurrentUserOnly`; the pipe of another user is still refused before the token is sent.
+- **Import of ZebraDesigner 3/NiceLabel files** – a time limit of zero or less is treated as already expired; before, a small file could finish before the timer fired.
+
 ## [1.0.0] – 2026-12-02
 
 The first public version of Plakette: design labels on screen and print them on label printers in their own language, or on any printer through its system driver – on Windows, Linux and macOS.

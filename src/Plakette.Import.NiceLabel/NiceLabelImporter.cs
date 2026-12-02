@@ -110,7 +110,10 @@ public static class NiceLabelImporter
         var scrubber = SecretScrubber.For(options.ZipPassword, options.LabelPassword, options.LblPasswordKey);
         var report = new ImportReport { FileName = fileName, Scrubber = scrubber };
         using var cts = CancellationTokenSource.CreateLinkedTokenSource(ct);
-        cts.CancelAfter(options.Timeout < TimeSpan.Zero ? TimeSpan.Zero : options.Timeout);
+        // Ein Zeitlimit von null oder weniger ist sofort abgelaufen: CancelAfter(0) bricht nicht sofort ab, sondern erst,
+        // wenn der Zeitgeber im Thread-Pool läuft – ein kleiner Import wäre dann je nach Rechner schon fertig.
+        if (options.Timeout <= TimeSpan.Zero) cts.Cancel();
+        else cts.CancelAfter(options.Timeout);
         var ctx = new ReadContext(report, options, scrubber, cts.Token);
         try
         {

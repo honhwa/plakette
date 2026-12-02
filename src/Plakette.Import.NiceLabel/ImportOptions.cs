@@ -94,7 +94,7 @@ public sealed class ImportOptions
     /// <summary>Grenzwerte.</summary>
     public ImportLimits Limits { get; set; } = new();
 
-    /// <summary>Zeitlimit für einen Import.</summary>
+    /// <summary>Zeitlimit für einen Import; null oder weniger gilt als sofort abgelaufen (der Import wird abgelehnt).</summary>
     public TimeSpan Timeout { get; set; } = TimeSpan.FromSeconds(60);
 
     /// <summary>

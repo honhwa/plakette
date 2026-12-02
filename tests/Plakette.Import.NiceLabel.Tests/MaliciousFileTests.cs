@@ -178,11 +178,19 @@ public sealed class MaliciousFileTests
         AssertRejected(TestContainers.ImportZip(entries), ImportFailure.Corrupt);
     }
 
+    /// <summary>
+    /// Abgelaufenes Zeitlimit: der Import wird als Zeitüberschreitung abgelehnt. Das Zeitlimit null ist sofort abgelaufen
+    /// (nicht erst, wenn ein Zeitgeber im Thread-Pool läuft) – sonst war der kleine Import auf schnellen CI-Rechnern fertig,
+    /// bevor der Abbruch ankam. Der Test hängt so von keiner Rechnergeschwindigkeit ab.
+    /// </summary>
     [Fact]
     public void Zeitlimit()
     {
         var r = TestContainers.ImportZip(SyntheticFixture.Build(), options: new ImportOptions { Timeout = TimeSpan.Zero });
         AssertRejected(r, ImportFailure.Timeout);
+        Assert.Equal(ImportStatus.Abgelehnt, r.Status);
+        // Negativ ebenso
+        AssertRejected(TestContainers.ImportZip(SyntheticFixture.Build(), options: new ImportOptions { Timeout = TimeSpan.FromSeconds(-1) }), ImportFailure.Timeout);
     }
 
     [Fact]

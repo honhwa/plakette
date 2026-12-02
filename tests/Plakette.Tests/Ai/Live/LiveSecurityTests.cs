@@ -15,8 +15,8 @@ using Plakette.UI.Ai;
 namespace Plakette.Tests.Ai.Live;
 
 /// <summary>
-/// C10 Abnahme 2 (Server-PID) und 6 (SEC-040): ACL der Pipe und der Datei zum Auffinden unter Windows, Client nur mit
-/// <c>CurrentUserOnly</c>, Prüfung der Server-PID vor dem Senden; unter Linux/macOS Socket nicht unter <c>/tmp</c>, Ordner
+/// C10 Abnahme 2 (Server-PID) und 6 (SEC-040): ACL der Pipe und der Datei zum Auffinden unter Windows, Client nur mit Pipes,
+/// deren Besitzer die SID des Benutzers ist, Prüfung der Server-PID vor dem Senden; unter Linux/macOS Socket nicht unter <c>/tmp</c>, Ordner
 /// <c>0700</c>, Datei <c>0600</c>. Dazu die <c>live_*</c>-Werkzeuge ohne App.
 /// </summary>
 [Collection(PathGuardCollection.Name)]
@@ -42,11 +42,37 @@ public sealed class LiveSecurityTests
         Assert.DoesNotContain(rules, r => r.IsInherited);
     }
 
+    /// <summary>
+    /// Der Client prüft den Besitzer der Pipe selbst gegen die SID des Benutzers – nicht über <c>CurrentUserOnly</c>, das mit
+    /// dem Besitzer des Tokens vergleicht. Der ist bei erhöhten Rechten auf Windows Server (wie auf den GitHub-Runnern) die
+    /// Gruppe „Administratoren“; dort lehnte der Client die echte App als fremd ab (<c>ai.live.denied</c>).
+    /// </summary>
     [Fact]
+    public void Client_verbindet_ohne_CurrentUserOnly_asynchron()
+    {
+        Assert.False(LiveClient.ClientPipeOptions.HasFlag(PipeOptions.CurrentUserOnly));
+        Assert.True(LiveClient.ClientPipeOptions.HasFlag(PipeOptions.Asynchronous));
+    }
+
+    [WindowsFact]
+    [SupportedOSPlatform("windows")]
     public void Client_verbindet_nur_mit_Pipes_des_eigenen_Benutzers()
     {
-        Assert.True(LiveClient.ClientPipeOptions.HasFlag(PipeOptions.CurrentUserOnly));
-        Assert.True(LiveClient.ClientPipeOptions.HasFlag(PipeOptions.Asynchronous));
+        var user = WindowsIdentity.GetCurrent().User!;
+        // Die Pipe der App (Besitzer = SID des Benutzers) gilt als eigene
+        using (var pipe = LiveServer.CreatePipe("plakette-ai-c10ownertest-" + Guid.NewGuid().ToString("N")))
+            Assert.True(LiveClient.IsOwnedByCurrentUser(pipe.GetAccessControl()));
+        // Jeder andere Besitzer nicht: Administratoren (Besitzer des Tokens bei erhöhten Rechten), SYSTEM, ohne Besitzer
+        foreach (var other in new[] { WellKnownSidType.BuiltinAdministratorsSid, WellKnownSidType.LocalSystemSid, WellKnownSidType.WorldSid })
+        {
+            var security = new PipeSecurity();
+            security.SetOwner(new SecurityIdentifier(other, null));
+            Assert.False(LiveClient.IsOwnedByCurrentUser(security), other.ToString());
+        }
+        Assert.False(LiveClient.IsOwnedByCurrentUser(new PipeSecurity()));
+        var own = new PipeSecurity();
+        own.SetOwner(user);
+        Assert.True(LiveClient.IsOwnedByCurrentUser(own));
     }
 
     [WindowsFact]

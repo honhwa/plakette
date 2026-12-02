@@ -1,6 +1,8 @@
 // SPDX-License-Identifier: MIT
 using System.IO.Pipes;
 using System.Net.Sockets;
+using System.Runtime.Versioning;
+using System.Security.Principal;
 using System.Text.Json.Nodes;
 using Plakette.Core.Automation;
 using Plakette.Core.Automation.Live;
@@ -10,15 +12,23 @@ namespace Plakette.Ai;
 
 /// <summary>
 /// Der MCP-Server als Client der Live-Verbindung zur laufenden App (Spezifikation 0.3 §7 C10 Nr. 3, SEC-040). Verbindet sich
-/// unter Windows mit <see cref="PipeOptions.CurrentUserOnly"/> und prüft mit <c>GetNamedPipeServerProcessId</c>, dass am
-/// anderen Ende genau der Prozess aus der Datei zum Auffinden sitzt; unter Linux/macOS nur über den Socket im Ordner der
-/// Live-Verbindung und nur mit derselben UID der Gegenseite. <b>Erst danach</b> geht <c>hello</c> mit dem Token hinaus – ein
-/// vorher von einem anderen Benutzer angelegter Pipe-Name (Terminalserver) erhält weder Token noch Etikettdaten.
+/// unter Windows nur mit einer Pipe, deren Besitzer die SID des eigenen Benutzers ist (<see cref="IsOwnedByCurrentUser"/>), und
+/// prüft mit <c>GetNamedPipeServerProcessId</c>, dass am anderen Ende genau der Prozess aus der Datei zum Auffinden sitzt;
+/// unter Linux/macOS nur über den Socket im Ordner der Live-Verbindung und nur mit derselben UID der Gegenseite. <b>Erst
+/// danach</b> geht <c>hello</c> mit dem Token hinaus – ein vorher von einem anderen Benutzer angelegter Pipe-Name
+/// (Terminalserver) erhält weder Token noch Etikettdaten.
 /// </summary>
 internal sealed class LiveClient : IAsyncDisposable
 {
-    /// <summary>Optionen der Pipe (Windows): asynchron und nur Pipes, die dem eigenen Benutzer gehören.</summary>
-    internal const PipeOptions ClientPipeOptions = PipeOptions.Asynchronous | PipeOptions.CurrentUserOnly;
+    /// <summary>
+    /// Optionen der Pipe (Windows): asynchron. Bewusst ohne <see cref="PipeOptions.CurrentUserOnly"/>: .NET vergleicht dabei
+    /// den Besitzer der Pipe mit dem Besitzer des Tokens (<c>WindowsIdentity.Owner</c>), der bei erhöhten Rechten je nach
+    /// Richtlinie „Standardbesitzer für von Administratoren erstellte Objekte“ (Windows Server: Gruppe „Administratoren“) nicht
+    /// der Benutzer ist. Die App legt die Pipe aber mit der SID des Benutzers als Besitzer an (<c>LiveServer.CreatePipe</c>) –
+    /// mit <c>CurrentUserOnly</c> würde ein erhöht laufender MCP-Server die echte App als fremd ablehnen. Dieselbe Prüfung,
+    /// nur gegen die SID des Benutzers, macht <see cref="IsOwnedByCurrentUser"/> vor dem ersten Byte.
+    /// </summary>
+    internal const PipeOptions ClientPipeOptions = PipeOptions.Asynchronous;
 
     /// <summary>So lange wartet der Client auf die Pipe bzw. den Socket.</summary>
     internal static readonly TimeSpan ConnectTimeout = TimeSpan.FromSeconds(3);
@@ -102,14 +112,16 @@ internal sealed class LiveClient : IAsyncDisposable
             try
             {
                 await pipe.ConnectAsync((int)ConnectTimeout.TotalMilliseconds, cancellationToken).ConfigureAwait(false);
-                // SEC-040: Der Server muss der Prozess aus der Datei sein, sonst bekommt er nichts (auch kein Token)
+                // SEC-040: Die Pipe muss dem eigenen Benutzer gehören (sonst hat sie ein anderer Benutzer angelegt) …
+                if (!IsOwnedByCurrentUser(pipe.GetAccessControl())) throw Denied(LiveStrings.Live_Denied_Server);
+                // … und der Server muss der Prozess aus der Datei sein, sonst bekommt er nichts (auch kein Token)
                 if (LiveNative.ServerProcessId(pipe.SafePipeHandle) != endpoint.Pid) throw Denied(LiveStrings.Live_Denied_Server);
                 return pipe;
             }
             catch (Exception ex) when (ex is TimeoutException or IOException or UnauthorizedAccessException)
             {
                 await pipe.DisposeAsync().ConfigureAwait(false);
-                // CurrentUserOnly: eine Pipe eines anderen Besitzers gibt UnauthorizedAccessException
+                // Kein Zugriff auf die Pipe oder ihre Sicherheitsbeschreibung: nicht die Pipe des eigenen Benutzers
                 if (ex is UnauthorizedAccessException) throw Denied(LiveStrings.Live_Denied_Server);
                 throw new AutomationException(AutomationCodes.LiveNotConnected, LiveStrings.Live_Error_Unreachable, ex);
             }
@@ -141,6 +153,19 @@ internal sealed class LiveClient : IAsyncDisposable
             socket.Dispose();
             throw;
         }
+    }
+
+    /// <summary>
+    /// Gehört die Pipe mit dieser Sicherheitsbeschreibung dem eigenen Benutzer? Verglichen wird der Besitzer mit der SID des
+    /// Benutzers (<see cref="LiveNative.CurrentSid"/>), nicht mit dem Besitzer des Tokens: genau so legt die App die Pipe an,
+    /// mit und ohne erhöhte Rechte. Ohne besondere Rechte (Wiederherstellen, Besitz übernehmen) kann ein anderer Benutzer keine
+    /// Pipe mit dieser SID als Besitzer anlegen.
+    /// </summary>
+    [SupportedOSPlatform("windows")]
+    internal static bool IsOwnedByCurrentUser(PipeSecurity security)
+    {
+        ArgumentNullException.ThrowIfNull(security);
+        return security.GetOwner(typeof(SecurityIdentifier)) is SecurityIdentifier owner && owner.Equals(LiveNative.CurrentSid());
     }
 
     private static AutomationException Denied(string message) => new(AutomationCodes.LiveDenied, message);
