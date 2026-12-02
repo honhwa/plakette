@@ -3,6 +3,7 @@ using Avalonia;
 using Avalonia.Automation;
 using Avalonia.Controls;
 using Avalonia.Controls.Primitives;
+using Avalonia.Input;
 using Avalonia.Interactivity;
 using Avalonia.Layout;
 using Plakette.Core.Resources;
@@ -21,6 +22,8 @@ internal sealed class OverflowStrip : Panel
     private readonly List<Control> _hidden = [];
     // Die Befehle der letzten Messung, die die Leiste zeigt (Include, ohne überzählige Trenner)
     private List<Control> _shown = [];
+    // Befehle, die die Leiste außerhalb anordnet und deshalb aus der Tab-Reihenfolge nimmt (nur die, die vorher Tab-Stopp waren)
+    private readonly HashSet<Control> _untabbed = [];
 
     /// <summary>Leere Leiste mit dem Knopf „Weitere Befehle“.</summary>
     public OverflowStrip()
@@ -110,16 +113,34 @@ internal sealed class OverflowStrip : Panel
             var size = child.DesiredSize;
             if (_hidden.Contains(child) || !_shown.Contains(child))
             {
-                // Außerhalb der Leiste (abgeschnitten): nicht zu sehen und nicht anklickbar
+                // Außerhalb der Leiste (abgeschnitten): nicht zu sehen, nicht anklickbar und nicht per Tab erreichbar
+                // (sonst lösten Tab und Enter unsichtbare Befehle aus); unter „Weitere Befehle“ bleiben sie erreichbar
                 child.Arrange(new Rect(-100_000, 0, size.Width, size.Height));
+                SetTabStop(child, false);
                 continue;
             }
+            SetTabStop(child, true);
             child.Arrange(new Rect(x, (finalSize.Height - size.Height) / 2, size.Width, size.Height));
             x += size.Width;
         }
         var more = _more.DesiredSize;
         _more.Arrange(_hidden.Count > 0 ? new Rect(x, (finalSize.Height - more.Height) / 2, more.Width, more.Height) : new Rect(-100_000, 0, more.Width, more.Height));
+        SetTabStop(_more, _hidden.Count > 0);
         return finalSize;
+    }
+
+    /// <summary>Nimmt einen Befehl aus der Tab-Reihenfolge bzw. gibt ihm seinen Tab-Stopp zurück.</summary>
+    private void SetTabStop(Control child, bool reachable)
+    {
+        if (!reachable)
+        {
+            if (!_untabbed.Contains(child) && KeyboardNavigation.GetIsTabStop(child))
+            {
+                KeyboardNavigation.SetIsTabStop(child, false);
+                _untabbed.Add(child);
+            }
+        }
+        else if (_untabbed.Remove(child)) KeyboardNavigation.SetIsTabStop(child, true);
     }
 
     private void FillMenu()

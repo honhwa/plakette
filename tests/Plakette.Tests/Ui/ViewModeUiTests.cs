@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: MIT
 using System.Text.Json.Nodes;
 using Avalonia.Controls;
+using Avalonia.Input;
 using Avalonia.Interactivity;
 using Avalonia.Threading;
 using Plakette.Core.Model;
@@ -178,6 +179,82 @@ public sealed class ViewModeUiTests : IDisposable
                 Assert.False(page.SavePdfButton.IsVisible);
                 // Verborgene Kopien drucken nicht still mit
                 Assert.Equal(1, page.Copies);
+            }
+            finally
+            {
+                window.CloseDiscarding();
+            }
+        });
+    }
+
+    [Fact]
+    public void Einfache_Ansicht_druckt_bei_mehreren_Etiketten_das_erste_und_der_Designer_weist_hin()
+    {
+        UiSession.Run(() =>
+        {
+            using var state = AppState.OpenDemo(strict: false);
+            state.NewDocument();
+            var document = state.Document;
+            var second = new LabelDefinition { Id = "zwei", Name = "Zweites" };
+            second.MainPage.Items.Add(new TextItem { Id = "z", Content = "Zwei", FontHeightMm = 3 });
+            document.Labels.Add(second);
+            state.ReplaceDocument(document, edited: false);
+            Assert.True(SimpleView.UsesFullFeatures(state.Document));
+            var window = new MainWindow(state) { Width = 1400, Height = 900 };
+            window.Show();
+            try
+            {
+                window.ShowPage("drucken");
+                Dispatcher.UIThread.RunJobs();
+                var page = (PrintPage)window.PageFor("drucken");
+                page.JobControls.Label.SelectedIndex = 1;
+                Dispatcher.UIThread.RunJobs();
+                Assert.Equal("zwei", page.SourceDocument.PrimaryLabel.Id);
+
+                SetMode(state, ViewMode.Simple);
+
+                // Die Auswahl ist verborgen: gedruckt wird wieder das erste Etikett, nicht still das zuletzt gewählte
+                Assert.Equal(0, page.JobControls.Label.SelectedIndex);
+                Assert.NotEqual("zwei", page.SourceDocument.PrimaryLabel.Id);
+
+                window.ShowPage("designer");
+                Dispatcher.UIThread.RunJobs();
+                Assert.True(((DesignerPage)window.PageFor("designer")).FullFeaturesBar.IsVisible);
+            }
+            finally
+            {
+                window.CloseDiscarding();
+            }
+        });
+    }
+
+    [Fact]
+    public void Ausgeblendete_Befehle_sind_nicht_per_Tab_erreichbar()
+    {
+        UiSession.Run(() =>
+        {
+            using var state = AppState.OpenDemo(strict: false);
+            state.NewDocument();
+            var window = new MainWindow(state) { Width = 1400, Height = 900 };
+            window.Show();
+            try
+            {
+                window.ShowPage("designer");
+                Dispatcher.UIThread.RunJobs();
+                var page = (DesignerPage)window.PageFor("designer");
+                var excluded = new Control[] { page.ExportButton, page.AlignButton };
+
+                SetMode(state, ViewMode.Simple);
+                Dispatcher.UIThread.RunJobs();
+
+                // Nur außerhalb angeordnet reicht nicht: Tab und Enter lösten sonst unsichtbare Befehle aus
+                foreach (var command in excluded) Assert.False(KeyboardNavigation.GetIsTabStop(command));
+                Assert.True(KeyboardNavigation.GetIsTabStop(page.PrintButton));
+
+                SetMode(state, ViewMode.Full);
+                Dispatcher.UIThread.RunJobs();
+                foreach (var command in excluded)
+                    Assert.Equal(!page.CommandPanel.Hidden.Contains(command), KeyboardNavigation.GetIsTabStop(command));
             }
             finally
             {
