@@ -47,6 +47,35 @@ internal static class LanguageGolden
         Assert.Equal(File.ReadAllText(path, Utf8NoBom).Replace("\r\n", "\n", StringComparison.Ordinal), text);
     }
 
+    /// <summary>
+    /// Wie <see cref="AssertMatches"/>, für ein Golden File mit gerastertem Text (<see cref="TestSupport.TextRaster"/>):
+    /// bitgenau gegen die Datei nur unter Windows. Auf jedem System gilt außerdem, wenn angegeben: <paramref name="actual"/>
+    /// ist genau <paramref name="sameSystem"/> – dieselbe Ausgabe, auf diesem System vom Erzeuger geschrieben (unabhängig von
+    /// der Rasterung: der Druckweg, die Befehlszeile usw. ändern nichts an den Bytes). Unter Linux und macOS wird nie eine
+    /// Datei geschrieben, auch nicht mit <c>PLAKETTE_GOLDEN_UPDATE=1</c>.
+    /// </summary>
+    public static void AssertMatchesTextRaster(string name, byte[] actual, Func<byte[]>? sameSystem = null)
+    {
+        if (sameSystem is not null) Assert.Equal(Dump(sameSystem()), Dump(actual));
+        if (TestSupport.TextRaster.IsReferenceSystem) AssertMatches(name, actual);
+    }
+
+    /// <summary>
+    /// Die Bytes, die ein Prüf-Leser bzw. der Import eines Golden Files mit gerastertem Text zurückliest: unter Windows das
+    /// Golden File <paramref name="name"/> selbst (es muss genau <paramref name="sameSystem"/> sein), unter Linux und macOS
+    /// <paramref name="sameSystem"/> – die Ausgabe des Erzeugers auf diesem System, passend zu dessen Vorschau
+    /// (<see cref="TestSupport.TextRaster"/>).
+    /// </summary>
+    public static byte[] TextRasterReference(string name, Func<byte[]> sameSystem)
+    {
+        var current = sameSystem();
+        if (!TestSupport.TextRaster.IsReferenceSystem) return current;
+        var golden = TestSupport.C7aDocuments.Golden(name);
+        // Das Golden File ist genau die Ausgabe des Erzeugers (sonst prüfte der Test ein anderes Etikett)
+        Assert.Equal(Dump(golden), Dump(current));
+        return golden;
+    }
+
     /// <summary>Der Ordner der Golden Files im Quellbaum: <c>Golden</c> neben dieser Datei, gleich, wer aufruft.</summary>
     internal static string SourceFolder() => Path.Combine(Path.GetDirectoryName(ThisFile())!, "Golden");
 

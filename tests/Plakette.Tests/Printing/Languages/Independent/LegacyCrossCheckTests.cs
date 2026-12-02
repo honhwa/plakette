@@ -1,5 +1,4 @@
 // SPDX-License-Identifier: MIT
-using System.Text;
 using Plakette.Core.Model;
 using Plakette.Tests.TestSupport;
 
@@ -139,9 +138,10 @@ public sealed class LegacyCrossCheckTests
 
     private static void Golden(string name, LabelDocument document, int copies, Head head)
     {
-        var bytes = C7aDocuments.Golden(name);
-        // Das Dokument muss genau das Golden File ergeben (sonst prüfte der Test ein anderes Etikett)
-        Assert.Equal(Encoding.Latin1.GetString(bytes), Encoding.Latin1.GetString(C7aDocuments.Write(document, 1, copies)));
+        // Das Dokument muss genau das Golden File ergeben (sonst prüfte der Test ein anderes Etikett) – bitgenau nur unter
+        // Windows: Das Rasterbild enthält Text, dessen Kantenpunkte die Schrift-Rasterung des Systems setzt; unter Linux und
+        // macOS prüft der unabhängige Leser die Ausgabe des Erzeugers auf diesem System gegen dessen Vorschau (TextRaster)
+        var bytes = LanguageGolden.TextRasterReference(name, () => C7aDocuments.Write(document, 1, copies));
         Check(bytes, document, 1, copies, 1, head);
     }
 

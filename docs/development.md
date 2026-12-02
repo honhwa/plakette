@@ -43,7 +43,9 @@ The xUnit project `tests/Plakette.Tests` has about 1,600 test cases per target f
 | Attribute | Runs only … | Skipped … |
 |---|---|---|
 | `[WindowsFact]` | on Windows – file locks, Windows paths, the spooler, the golden file with graphic text | on Linux and macOS |
-| `[NotWindowsFact]` | on Linux and macOS – the process tests of the CUPS runner (`cat`, `env`, `sleep` stand in for `lp` and `lpstat`) | on Windows |
+| `[NotWindowsFact]` | on Linux and macOS – the process tests of the CUPS runner (`cat`, `env`, `sleep` stand in for `lp` and `lpstat`), device paths such as `/dev/zero`, Windows network paths written on Linux and macOS | on Windows |
+| `[LinuxFact]` | on Linux – `XDG_RUNTIME_DIR`, Unix permissions and owners | on Windows and macOS |
+| `[TextRasterGoldenFact]`, `[TextRasterGoldenTheory]` | on Windows – pure comparisons with a printer language golden file whose raster image contains text (see [Golden files](#golden-files)) | on Linux and macOS |
 
 The tests run in German (`tests/Plakette.Tests/TestCulture.cs` sets the culture and `PLAKETTE_LANGUAGE=de` for child processes); tests for other languages set their culture themselves. **No test talks to a real printer**: network printing runs against a local `TcpListener`, the spooler only against a queue name that does not exist, CUPS through a test command runner, and the UI tests use a fake platform or the demo queues of the screenshots.
 
@@ -76,6 +78,14 @@ git diff tests/Plakette.Tests/Zpl/Golden
 ```
 
 With `PLAKETTE_GOLDEN_UPDATE=1` the tests write the files into the source folder instead of comparing. A missing golden file fails with a hint to create it this way. Graphics (graphic text, images) are rendered with SkiaSharp and the platform's glyph scaler, so `text_graphic.zpl` is checked on Windows only, and a SkiaSharp update can require regenerating the files – see [Limitations › ZPL output](limitations.md#zpl-output).
+
+The other printer languages compare with readable dumps in `tests/Plakette.Tests/Printing/Languages/Golden/*.golden` (`LanguageGolden`: printable ASCII stays, every other byte is `\xNN`, line end LF). Most of them contain **text rendered into the raster image** (EPL2 `GW`, CPCL, TSPL `BITMAP`, DPL, SBPL, cab JScript, Brother QL and P-touch raster, ZPL in graphic mode). Plakette uses its embedded Inter font, but SkiaSharp rasterizes the glyphs with the scaler of the operating system – DirectWrite on Windows, FreeType on Linux, CoreText on macOS – and these set single dots at the glyph edges differently. The files were generated on Windows; on Linux and macOS single bits in the raster lines differ (with TSPL also the bounding box of the bitmap, with compressed raster such as PackBits even the lengths), so a tolerant comparison is not possible in a language-neutral way. The files are **never regenerated on Linux or macOS**. How the tests deal with it (`TestSupport/TextRasterGoldenFactAttribute.cs`, class `TextRaster`):
+
+- Pure golden comparisons (`Golden_File_*` of the writers, `ResolutionGoldenTests`, `LegacyWriterGoldenTests`, `PrinterLanguageTests.Golden_File_je_Sprache`) are `[TextRasterGoldenTheory]`: bit-exact on Windows, skipped with a reason on Linux and macOS.
+- Tests that check more than the bytes (print paths, command line, forms, hotfolder, reprint, status queries) call `LanguageGolden.AssertMatchesTextRaster`: on every system the bytes must equal the writer's output for the same label on this system (the path changes nothing), on Windows they must also equal the golden file bit by bit.
+- Independent readers and the import (`LegacyCrossCheckTests`, `BrotherPtGoldenReadTests`, `PrinterCodeRoundTripTests`) read `LanguageGolden.TextRasterReference`: the golden file on Windows (which must equal the writer's output), the writer's output of this system on Linux and macOS – compared with the preview of the same system, so the check that file and preview agree dot by dot runs everywhere.
+
+Golden files without rendered text (for example the ZPL emulation profiles `c5_*` except DPL) are compared bit by bit on every system. When the output changes on purpose, regenerate on Windows.
 
 The format tests compare in the same way with `tests/Plakette.Tests/Format/Golden/v2/*.plakette` (the result of reading the version 1 files in `Format/Golden/v1/` and of the complete test document) and `Format/Golden/v3/` (format version 3, written only for labels that bind cab JScript or Brother QL raster), and `LabelSchemaTests` compares `docs/schema/plakette-3.schema.json` with the schema generated from the model; `plakette-2.schema.json` stays frozen (checked by SHA-256 in `LabelSchemaTests.Schema_Version_2_bleibt_eingefroren`). After a change to the model, regenerate with `PLAKETTE_GOLDEN_UPDATE=1` and the filter `FullyQualifiedName~Format`. A change of a **default value** changes the meaning of existing files (defaults are not written) and needs a new format version with a migration in `FormatMigration`.
 

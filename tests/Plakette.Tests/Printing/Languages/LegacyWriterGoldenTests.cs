@@ -19,7 +19,8 @@ public sealed class LegacyWriterGoldenTests
         return data;
     }
 
-    [Theory]
+    // Rasterbild mit Text: bitgenau nur unter Windows (TextRaster, docs/development.md „Golden files“)
+    [TextRasterGoldenTheory]
     [MemberData(nameof(Cases))]
     public void Ausgabe_gleich_Golden_File(string name) =>
         LanguageGolden.AssertMatches("c7b_" + name, C7aDocuments.Write(C7bDocuments.Get(name), 1, 1));

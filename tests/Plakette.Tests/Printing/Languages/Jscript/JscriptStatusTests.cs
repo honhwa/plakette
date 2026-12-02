@@ -347,7 +347,9 @@ public sealed class JscriptStatusTests
         Assert.True(result.Success, result.Message);
         await WaitFor(() => simulator.Received.Count == 1);
         var bytes = Assert.Single(simulator.Received);
-        LanguageGolden.AssertMatches("c2_jscript_sample", bytes);
+        // Bitgenau gegen das Golden File nur unter Windows (Rasterbild mit Text, TestSupport.TextRaster); die Ausgabe des
+        // Erzeugers auf diesem System überall
+        LanguageGolden.AssertMatchesTextRaster("c2_jscript_sample", bytes);
         Assert.Equal(PrinterLanguages.WriteJob(item.Job(), new C2Documents.FixedClock(), PrinterLanguage.Jscript), bytes);
         // vor und nach dem Senden je eine Abfrage ESC s
         Assert.Equal(["\u001Bs", "\u001Bs"], simulator.Requests);
@@ -362,7 +364,9 @@ public sealed class JscriptStatusTests
         var result = await Service(checkStatus: false).PrintAsync(item.Job(), printer, CancellationToken.None);
         Assert.True(result.Success, result.Message);
         await WaitFor(() => simulator.Received.Count == 1);
-        LanguageGolden.AssertMatches("c2_jscript_dpi300", simulator.Received[0]);
+        // Bitgenau gegen das Golden File nur unter Windows (Rasterbild mit Text, TestSupport.TextRaster); überall die Ausgabe
+        // des Erzeugers für cab JScript auf diesem System
+        LanguageGolden.AssertMatchesTextRaster("c2_jscript_dpi300", simulator.Received[0], () => JscriptWriterTests.Bytes(item));
         Assert.Empty(simulator.Requests);
     }
 

@@ -53,6 +53,7 @@ public sealed class EmulationGoldenTests
         var (_, dpl, _) = Write(doc, "dpl");
         Assert.Equal(dpl, dsim);
         Assert.Empty(warnings);
-        LanguageGolden.AssertMatches("c5_honeywell_dsim", dsim);
+        // DPL lädt das ganze Etikett als Bild (mit Text): bitgenau nur unter Windows (TextRaster); dsim = dpl gilt überall
+        LanguageGolden.AssertMatchesTextRaster("c5_honeywell_dsim", dsim);
     }
 }

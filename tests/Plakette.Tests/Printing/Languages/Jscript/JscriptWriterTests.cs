@@ -26,7 +26,7 @@ public sealed class JscriptWriterTests
 
     private static byte[] Bytes(PrintJob job) => PrinterLanguages.WriteJob(job, new C2Documents.FixedClock(), PrinterLanguage.Jscript);
 
-    private static byte[] Bytes(LanguageCase item) => Bytes(item.Job());
+    internal static byte[] Bytes(LanguageCase item) => Bytes(item.Job());
 
     private static string Text(LanguageCase item) => Encoding.Latin1.GetString(Bytes(item));
 
@@ -38,7 +38,8 @@ public sealed class JscriptWriterTests
         return [.. withoutImages.Split("\r\n").Where(l => l.Length > 0)];
     }
 
-    [Theory]
+    // Rasterbild mit Text: bitgenau nur unter Windows (TextRaster, docs/development.md „Golden files“)
+    [TextRasterGoldenTheory]
     [MemberData(nameof(Cases))]
     public void Golden_File_je_gemeinsamem_Fall(string name)
     {

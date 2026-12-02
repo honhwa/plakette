@@ -125,7 +125,10 @@ public sealed class PrinterCodeRoundTripTests(ITestOutputHelper output)
     public void JScript_Golden_File_ergibt_die_Vorschau_des_gemeinsamen_Falls(string name)
     {
         var source = TestSupport.LanguageCases.Get("jscript", name);
-        var result = Read(PrinterLanguage.Jscript, Golden("c2_jscript_" + name), label: "1");
+        // Unter Windows das Golden File; unter Linux und macOS die Ausgabe des Erzeugers auf diesem System, passend zu seiner
+        // Vorschau (das Rasterbild enthält Text, dessen Kantenpunkte die Schrift-Rasterung des Systems setzt, TextRaster)
+        var bytes = LanguageGolden.TextRasterReference("c2_jscript_" + name, () => Plakette.Tests.Printing.Languages.Jscript.JscriptWriterTests.Bytes(source));
+        var result = Read(PrinterLanguage.Jscript, bytes, label: "1");
         Assert.Equal(source.Document.Setup.Dpi, result.Document.Setup.Dpi);
         Assert.Equal(source.Document.Setup.Media, result.Document.Setup.Media);
         Assert.Null(Raster(result.Document).Difference(Raster(source.Document)));

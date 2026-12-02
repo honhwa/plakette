@@ -3,6 +3,7 @@ using Plakette.Core.Data;
 using Plakette.Core.Model;
 using Plakette.Core.Printing;
 using Plakette.Core.Printing.Languages;
+using Plakette.Tests.TestSupport;
 
 namespace Plakette.Tests.Printing.Languages;
 
@@ -23,7 +24,8 @@ public sealed class ResolutionGoldenTests
         return data;
     }
 
-    [Theory]
+    // Rasterbild mit Text: bitgenau nur unter Windows (TextRaster, docs/development.md „Golden files“)
+    [TextRasterGoldenTheory]
     [MemberData(nameof(Cases))]
     public void Ausgabe_wie_in_Plakette_0_2(PrinterLanguage language, int dpi)
     {
