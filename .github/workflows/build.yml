@@ -870,7 +870,9 @@ jobs:
       - name: Tests
         timeout-minutes: 20
         # --blame-hang-timeout: ein hängender Test bricht ab und wird benannt
-        run: dotnet test tests/Plakette.Tests -c Release -f net10.0 --no-build --blame-hang-timeout 4m --blame-hang-dump-type none --logger "console;verbosity=normal" --logger "trx;LogFileName=tests-macos.trx" --results-directory TestResults
+        # Die Oberflächentests (Plakette.Tests.Ui, Avalonia.Headless) laufen unter Windows und Linux; auf dem macOS-Runner
+        # blockiert der gemeinsame UI-Thread einzelne Tests bis zum Zeitlimit. Die übrigen Tests laufen auch hier.
+        run: dotnet test tests/Plakette.Tests -c Release -f net10.0 --no-build --blame-hang-timeout 4m --blame-hang-dump-type none --logger "console;verbosity=normal" --logger "trx;LogFileName=tests-macos.trx" --results-directory TestResults --filter "FullyQualifiedName!~Plakette.Tests.Ui."
 
       - name: Testergebnisse
         if: always()

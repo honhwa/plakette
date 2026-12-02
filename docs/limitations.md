@@ -681,6 +681,7 @@ The live connection lets an AI assistant operate the running app (tools `live_*`
 
 ## Testing status
 
+- **macOS CI:** the headless UI tests (`Plakette.Tests.Ui`) run on Windows and Linux; on the macOS runner they are left out because the shared UI thread blocks single tests until the time limit. All other tests run on macOS too.
 - **CUPS (Linux, macOS):** the `lpstat`/`lp` evaluation is tested through a test interface; the process tests (`cat`, `env`, `sleep`) run on Linux and macOS.
 - **Windows printing:** RAW printing through the spooler is tested against a queue name that does not exist; network printing against a local test server.
 - **macOS Finder:** opening a `.plakette` file from the Finder (double-click, *Open With*) is covered by a headless UI test of the activation handling.
