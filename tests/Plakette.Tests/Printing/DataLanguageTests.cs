@@ -46,6 +46,13 @@ public sealed class DataLanguageTests : IDisposable
         _temp.Dispose();
     }
 
+    /// <summary>
+    /// Die Bytes sind das Golden File <c>b17_epl2</c>: bitgenau unter Windows, auf jedem System genau die Ausgabe des Erzeugers
+    /// für das Muster-Etikett (das Rasterbild enthält Text, siehe <see cref="TestSupport.TextRaster"/>).
+    /// </summary>
+    private static void MatchesGolden(byte[] bytes) =>
+        LanguageGolden.AssertMatchesTextRaster(Golden, bytes, () => PrinterLanguageTests.GoldenBytes(PrinterLanguage.Epl2));
+
     /// <summary>Das Muster-Etikett der Sprachtests, an <paramref name="language"/> gebunden (mit 2 Kopien = Golden File <c>b17_epl2</c>).</summary>
     private static LabelDocument Sample(PrinterLanguage language)
     {
@@ -79,7 +86,7 @@ public sealed class DataLanguageTests : IDisposable
         Assert.True(code == CommandLine.ExitOk, error);
         var connection = Assert.Single(await receiver.ConnectionsAsync(1));
         Assert.DoesNotContain("~HS", Encoding.Latin1.GetString(connection), StringComparison.Ordinal);
-        LanguageGolden.AssertMatches(Golden, connection);
+        MatchesGolden(connection);
     }
 
     [Fact]
@@ -95,7 +102,7 @@ public sealed class DataLanguageTests : IDisposable
         NoMessages(host);
         var connection = Assert.Single(await receiver.ConnectionsAsync(1));
         Assert.DoesNotContain("~HS", Encoding.Latin1.GetString(connection), StringComparison.Ordinal);
-        LanguageGolden.AssertMatches(Golden, connection);
+        MatchesGolden(connection);
     }
 
     [Fact]
@@ -111,7 +118,7 @@ public sealed class DataLanguageTests : IDisposable
         Assert.True(done[0].Success, done[0].Message);
         var connection = Assert.Single(await receiver.ConnectionsAsync(1));
         Assert.DoesNotContain("~HS", Encoding.Latin1.GetString(connection), StringComparison.Ordinal);
-        LanguageGolden.AssertMatches(Golden, connection);
+        MatchesGolden(connection);
     }
 
     [Fact]
@@ -157,7 +164,7 @@ public sealed class DataLanguageTests : IDisposable
         // EPL2-Etikett: das EPL2-Mitglied druckt genau das Golden File, die Meldung nennt EPL2
         var eplDone = await Runner(Sample(PrinterLanguage.Epl2), [epl, zpl, group], "gruppe").RunAsync([new ProductionJob { Template = "muster", Copies = 2 }], CancellationToken.None);
         Assert.True(eplDone[0].Success, eplDone[0].Message);
-        LanguageGolden.AssertMatches(Golden, File.ReadAllBytes(epl.Address!));
+        MatchesGolden(File.ReadAllBytes(epl.Address!));
         Assert.False(File.Exists(zpl.Address));
     }
 
@@ -177,7 +184,7 @@ public sealed class DataLanguageTests : IDisposable
         var (eplSession, eplHost, _) = Session(Sample(PrinterLanguage.Epl2), services: s => s with { Printing = printing });
         await eplSession.Run(Open(A(FormActionTypes.PrintLabel, ("copies", "2"))));
         NoMessages(eplHost);
-        LanguageGolden.AssertMatches(Golden, File.ReadAllBytes(epl.Address!));
+        MatchesGolden(File.ReadAllBytes(epl.Address!));
         Assert.False(File.Exists(zpl.Address));
     }
 
@@ -198,7 +205,7 @@ public sealed class DataLanguageTests : IDisposable
         var eplLabel = Save(Sample(PrinterLanguage.Epl2), "epl.plakette");
         var (eplCode, eplOut, eplError) = Cli("drucken", eplLabel, "--drucker", "Gruppe", "--csv", _temp.File("eine.csv"), "--kopien", "2");
         Assert.True(eplCode == CommandLine.ExitOk, eplError);
-        LanguageGolden.AssertMatches(Golden, File.ReadAllBytes(epl.Address!));
+        MatchesGolden(File.ReadAllBytes(epl.Address!));
         Assert.False(File.Exists(zpl.Address));
         // Die Erfolgsmeldung nennt die Sprache der Daten, nicht die eines Mitglieds
         Assert.Contains(PrinterLanguages.SavedMessage(2, epl.Address!, PrinterLanguage.Epl2), eplOut, StringComparison.Ordinal);
@@ -285,7 +292,7 @@ public sealed class DataLanguageTests : IDisposable
         // Auf einen anderen EPL2-Drucker: genau die archivierten Bytes
         var again = await Reprint.RunAsync(monitor, original, otherEpl, null, () => new UnsupportedPlatform(), CancellationToken.None, checkStatus: false);
         Assert.True(again.Success, again.Message);
-        LanguageGolden.AssertMatches(Golden, File.ReadAllBytes(otherEpl.Address!));
+        MatchesGolden(File.ReadAllBytes(otherEpl.Address!));
     }
 
     [Fact]
@@ -326,7 +333,7 @@ public sealed class DataLanguageTests : IDisposable
         var service = new PrintService(new FixedClock(Now), () => new UnsupportedPlatform()) { CheckStatus = false, Settings = new PlaketteSettings(), Directory = () => printers };
         var first = await service.PrintAsync(new PrintJob(Sample(PrinterLanguage.Zpl), 1, 2, new Dictionary<string, string>(), new Dictionary<string, long>()), group, CancellationToken.None);
         Assert.True(first.Success, first.Message);
-        LanguageGolden.AssertMatches(Golden, File.ReadAllBytes(epl.Address!));
+        MatchesGolden(File.ReadAllBytes(epl.Address!));
         Assert.False(File.Exists(zpl.Address));
         File.Delete(epl.Address!);
         var original = Assert.Single(monitor.Log.Read());
@@ -369,7 +376,7 @@ public sealed class DataLanguageTests : IDisposable
 
         var again = await Reprint.RunAsync(monitor, original, otherEpl, null, () => new UnsupportedPlatform(), CancellationToken.None, checkStatus: false);
         Assert.True(again.Success, again.Message);
-        LanguageGolden.AssertMatches(Golden, File.ReadAllBytes(otherEpl.Address!));
+        MatchesGolden(File.ReadAllBytes(otherEpl.Address!));
     }
 
     [Fact]
@@ -420,7 +427,7 @@ public sealed class DataLanguageTests : IDisposable
         var service = new PrintService(new FixedClock(Now), () => new UnsupportedPlatform()) { CheckStatus = false, Settings = new PlaketteSettings(), Directory = () => printers };
         var first = await service.PrintAsync(new PrintJob(Sample(PrinterLanguage.Zpl), 1, 2, new Dictionary<string, string>(), new Dictionary<string, long>()), group, CancellationToken.None);
         Assert.True(first.Success, first.Message);
-        LanguageGolden.AssertMatches(Golden, File.ReadAllBytes(epl.Address!));
+        MatchesGolden(File.ReadAllBytes(epl.Address!));
         File.Delete(epl.Address!);
         var original = Assert.Single(monitor.Log.Read());
 
@@ -453,7 +460,7 @@ public sealed class DataLanguageTests : IDisposable
         var service = new PrintService(new FixedClock(Now), () => new UnsupportedPlatform()) { CheckStatus = false, Settings = new PlaketteSettings() };
         var first = await service.PrintAsync(new PrintJob(Sample(PrinterLanguage.Epl2), 1, 2, new Dictionary<string, string>(), new Dictionary<string, long>()), epl, CancellationToken.None);
         Assert.True(first.Success, first.Message);
-        LanguageGolden.AssertMatches(Golden, File.ReadAllBytes(epl.Address!));
+        MatchesGolden(File.ReadAllBytes(epl.Address!));
         File.Delete(epl.Address!);
         var original = Assert.Single(monitor.Log.Read());
 
@@ -481,7 +488,7 @@ public sealed class DataLanguageTests : IDisposable
         Assert.False(File.Exists(cpcl.Address));
         var ok = await Reprint.RunAsync(monitor, original, otherEpl, null, () => new UnsupportedPlatform(), CancellationToken.None, checkStatus: false);
         Assert.True(ok.Success, ok.Message);
-        LanguageGolden.AssertMatches(Golden, File.ReadAllBytes(otherEpl.Address!));
+        MatchesGolden(File.ReadAllBytes(otherEpl.Address!));
     }
 
     [Fact]
@@ -865,6 +872,13 @@ public sealed class DataLanguageTests : IDisposable
                     await ssl.AuthenticateAsServerAsync(certificate);
                     var buffer = new byte[64];
                     int n = await ssl.ReadAsync(buffer);
+                    if (n == 0)
+                    {
+                        // Unter Linux und macOS (OpenSSL, TLS 1.3) ist der Handschlag auf der Seite des Druckers schon fertig,
+                        // wenn Plakette das Zertifikat prüft und ablehnt: dann kommt nur das Ende der Verbindung, keine Anfrage
+                        lock (errors) errors.Add("Ende ohne Anfrage");
+                        continue;
+                    }
                     lock (requests) requests.Add(Encoding.ASCII.GetString(buffer, 0, n));
                     // Papier aus, Kopf offen
                     await ssl.WriteAsync(Encoding.ASCII.GetBytes("\u0002030,1,0,0245,000,0,0,0,000,0,0,0\u0003\r\n\u0002000,0,1,0,0,2,4,0,00000000,1,000\u0003\r\n\u00021234,0\u0003\r\n"));

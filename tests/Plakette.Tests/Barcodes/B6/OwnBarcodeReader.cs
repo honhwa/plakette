@@ -37,7 +37,9 @@ internal static class OwnBarcodeReader
     internal static SKBitmap Unrotate(SKBitmap source, Rotation rotation)
     {
         bool swap = rotation is Rotation.R90 or Rotation.R270;
-        var result = new SKBitmap(swap ? source.Height : source.Width, swap ? source.Width : source.Height);
+        // Farbformat ausdrücklich wie die Vorlage (BGRA, das zxing-cpp-Bild in BarcodeTestReader): new SKBitmap(w, h) nimmt das
+        // Format der Plattform, unter macOS RGBA
+        var result = new SKBitmap(new SKImageInfo(swap ? source.Height : source.Width, swap ? source.Width : source.Height, source.ColorType, source.AlphaType));
         using var canvas = new SKCanvas(result);
         canvas.Clear(SKColors.White);
         switch (rotation)

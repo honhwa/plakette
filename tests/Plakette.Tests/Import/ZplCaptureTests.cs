@@ -8,13 +8,12 @@ namespace Plakette.Tests.Import;
 /// <summary>B12, IC-567/IC-626: Mitschnitt als Netzwerkdrucker und Brücke zum echten Drucker – gegen einen Simulator.</summary>
 public sealed class ZplCaptureTests
 {
-    private static async Task SendAsync(int port, byte[] data, bool close = true)
+    private static async Task SendAsync(int port, byte[] data)
     {
         using var client = new TcpClient();
         await client.ConnectAsync(IPAddress.Loopback, port);
         await client.GetStream().WriteAsync(data);
-        if (close) client.Client.Shutdown(SocketShutdown.Send);
-        else await Task.Delay(1500);
+        client.Client.Shutdown(SocketShutdown.Send);
     }
 
     [Fact]
@@ -36,11 +35,20 @@ public sealed class ZplCaptureTests
     {
         using var capture = new ZplCapture(IPAddress.Loopback, 0);
         capture.Start();
-        var receive = capture.ReceiveAsync(new CaptureOptions { IdleTimeout = TimeSpan.FromMilliseconds(300) }, CancellationToken.None);
-        var send = SendAsync(capture.Port, "^XA^XZ"u8.ToArray(), close: false);
-        var job = await receive.WaitAsync(TimeSpan.FromSeconds(20));
-        Assert.Equal(6, job.Data.Length);
-        await send;
+        // Erst verbinden und senden, dann annehmen: Die Daten liegen schon bereit, wenn die Ruhezeit läuft. Sonst ist es ein
+        // Wettlauf – unter Last (CI) kamen die Bytes erst nach den 300 ms, und der Mitschnitt endete leer. Der Absender
+        // hält die Verbindung offen, bis der Mitschnitt fertig ist: Beendet hat sie also die Ruhezeit, nicht der Absender.
+        using var client = new TcpClient();
+        await client.ConnectAsync(IPAddress.Loopback, capture.Port);
+        await client.GetStream().WriteAsync("^XA^XZ"u8.ToArray());
+        var watch = System.Diagnostics.Stopwatch.StartNew();
+        var job = await capture.ReceiveAsync(new CaptureOptions { IdleTimeout = TimeSpan.FromMilliseconds(300) }, CancellationToken.None)
+            .WaitAsync(TimeSpan.FromSeconds(20));
+        Assert.Equal("^XA^XZ", System.Text.Encoding.ASCII.GetString(job.Data));
+        Assert.False(job.Truncated);
+        // Mindestens die Ruhezeit nach den Daten (die Verbindung blieb offen)
+        Assert.True(watch.Elapsed >= TimeSpan.FromMilliseconds(250), $"Mitschnitt endete vor der Ruhezeit: {watch.Elapsed}");
+        Assert.True(client.Connected);
     }
 
     [Fact]

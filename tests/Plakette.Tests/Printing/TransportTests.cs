@@ -491,15 +491,22 @@ public sealed class TransportTests
     {
         // Die Gegenstelle liest gedrosselt (64 KB etwa alle 15 ms auf einem eigenen Thread): Der ganze Auftrag dauert länger
         // als die Höchstdauer, kein einzelner Schritt aber. Die Höchstdauer gilt nur ohne Fortschritt.
-        // Robust unter Last: Höchstdauer 2 s statt einer knappen Wandzeit; bricht der Versand trotzdem ab, muss die
-        // Gegenstelle wirklich so lange stehen geblieben sein (größte Pause gemessen) – dann war es richtig so.
+        // Robust unter Last: Höchstdauer 2 s statt einer knappen Wandzeit; bricht der Versand trotzdem ab, muss der Datenstrom
+        // wirklich gestockt haben – dann war es richtig so. Gemessen wird die längste Zeit, in der bei der Gegenstelle kein
+        // ganzes Stück des Senders (64 KB) ankam, auch die Stockung, die beim Abbruch noch andauert (sie endet erst mit dem
+        // Ende der Verbindung). Nur Pausen zwischen zwei Lesevorgängen reichen nicht: Unter macOS kamen beim Stocken noch
+        // einzelne Bytes an (Fensterproben von TCP), der Sender kam aber über Sekunden nicht weiter (CI: Abbruch nach 9 s).
+        // Zwischen Sender und Gegenstelle liegen die Puffer des Systems; deshalb gilt als Stockung schon die halbe Höchstdauer –
+        // eine stetige Gegenstelle liest alle 15 ms.
         var data = SampleData(16_000_000);
         var timeout = TimeSpan.FromSeconds(2);
+        const int Piece = 64 * 1024;
         var listener = new TcpListener(IPAddress.Loopback, 0);
         listener.Start();
         try
         {
-            long largestGap = 0;
+            long largestStall = 0;
+            long lastProgress = System.Diagnostics.Stopwatch.GetTimestamp();
             var received = Task.Factory.StartNew(() =>
             {
                 using var client = listener.AcceptTcpClient();
@@ -507,25 +514,34 @@ public sealed class TransportTests
                 var stream = client.GetStream();
                 using var buffer = new MemoryStream();
                 var chunk = new byte[64 * 1024];
-                var gap = System.Diagnostics.Stopwatch.StartNew();
+                long sincePiece = 0;
+                Interlocked.Exchange(ref lastProgress, System.Diagnostics.Stopwatch.GetTimestamp());
                 int read;
                 while ((read = stream.Read(chunk)) > 0)
                 {
-                    if (gap.Elapsed.Ticks > Interlocked.Read(ref largestGap)) Interlocked.Exchange(ref largestGap, gap.Elapsed.Ticks);
                     buffer.Write(chunk, 0, read);
+                    sincePiece += read;
+                    if (sincePiece >= Piece)
+                    {
+                        sincePiece = 0;
+                        var stall = System.Diagnostics.Stopwatch.GetElapsedTime(Interlocked.Read(ref lastProgress)).Ticks;
+                        if (stall > Interlocked.Read(ref largestStall)) Interlocked.Exchange(ref largestStall, stall);
+                        Interlocked.Exchange(ref lastProgress, System.Diagnostics.Stopwatch.GetTimestamp());
+                    }
                     Thread.Sleep(15);
-                    gap.Restart();
                 }
                 return buffer.ToArray();
             }, CancellationToken.None, TaskCreationOptions.LongRunning, TaskScheduler.Default);
+            TimeSpan LongestStall() => TimeSpan.FromTicks(Math.Max(Interlocked.Read(ref largestStall),
+                System.Diagnostics.Stopwatch.GetElapsedTime(Interlocked.Read(ref lastProgress)).Ticks));
             var watch = System.Diagnostics.Stopwatch.StartNew();
             try
             {
                 await NetworkTransport.SendAsync($"127.0.0.1:{Port(listener)}", data, timeout, TimeSpan.FromSeconds(30), CancellationToken.None);
             }
-            catch (IOException) when (TimeSpan.FromTicks(Interlocked.Read(ref largestGap)) >= timeout - TimeSpan.FromMilliseconds(200))
+            catch (IOException) when (LongestStall() >= timeout / 2)
             {
-                // Der Rechner war so ausgelastet, dass die Gegenstelle länger als die Höchstdauer stand: richtig abgebrochen
+                // Der Rechner war so ausgelastet, dass der Datenstrom etwa die Höchstdauer lang stand: richtig abgebrochen
                 return;
             }
             watch.Stop();
