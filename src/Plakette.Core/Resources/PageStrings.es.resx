@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <!-- Spanisch (es): maschinell vorübersetzt (Claude, 2026-11-27), Fachbegriffe nach docs/glossary.csv.
+       NOCH NICHT GEGENGELESEN – vor dem ersten öffentlichen Release liest ein Muttersprachler jede Zeile gegen.
+       Schlüssel und Platzhalter wie in der englischen Datei; LocalizationTests prüft beides. -->
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Page_Info_Components" xml:space="preserve">
+    <value>Componentes incluidos</value>
+  </data>
+  <data name="Page_Info_ComponentsText" xml:space="preserve">
+    <value>Avalonia (MIT) para la interfaz, SkiaSharp y HarfBuzzSharp (MIT) para dibujo y texto, zxing-cpp (Apache-2.0) con libzint (BSD-3-Clause) para códigos de barras; Svg.Skia, LibTiff.NET, CoreJ2K y PDFium para imágenes; ExcelDataReader, SqlClient, Sqlite, Npgsql, MySqlConnector y ODBC para bases de datos; System.IO.Ports para dispositivos serie, entre otros. La lista completa con todos los textos de licencia está en THIRD-PARTY-NOTICES.txt.</value>
+  </data>
+  <data name="Page_Info_License" xml:space="preserve">
+    <value>Licencia</value>
+  </data>
+  <data name="Page_Info_LicenseMit" xml:space="preserve">
+    <value>Licencia MIT – © 2026 ICT Baden GmbH</value>
+  </data>
+  <data name="Page_Info_LicenseOpenName" xml:space="preserve">
+    <value>Mostrar el texto de la licencia MIT</value>
+  </data>
+  <data name="Page_Info_LicenseTexts" xml:space="preserve">
+    <value>Textos de licencia</value>
+  </data>
+  <data name="Page_Info_LicenseTextsName" xml:space="preserve">
+    <value>Mostrar los textos de licencia de las bibliotecas incluidas</value>
+  </data>
+  <data name="Page_Info_OpenInBrowser" xml:space="preserve">
+    <value>Abrir en el navegador</value>
+  </data>
+  <data name="Page_Info_Publisher" xml:space="preserve">
+    <value>Editor</value>
+  </data>
+  <data name="Page_Info_ShowText" xml:space="preserve">
+    <value>Mostrar</value>
+  </data>
+  <data name="Page_Info_SourceCode" xml:space="preserve">
+    <value>Código fuente y preguntas</value>
+  </data>
+  <data name="Page_Info_SourceCodeOpenName" xml:space="preserve">
+    <value>Abrir el repositorio de Plakette en el navegador</value>
+  </data>
+  <data name="Page_Info_Tagline" xml:space="preserve">
+    <value>Diseñe etiquetas e imprímalas en impresoras de etiquetas</value>
+  </data>
+  <data name="Page_Info_Version" xml:space="preserve">
+    <value>Versión {0} · .NET {1}</value>
+  </data>
+  <data name="Page_Info_VersionBuild" xml:space="preserve">
+    <value>Versión {0} · Compilación {1} · .NET {2}</value>
+  </data>
+  <data name="Page_Info_Website" xml:space="preserve">
+    <value>Sitio web</value>
+  </data>
+  <data name="Page_Info_WebsiteOpenName" xml:space="preserve">
+    <value>Abrir el sitio web de ICT Baden GmbH en el navegador</value>
+  </data>
+  <data name="Page_Settings_FilesSection" xml:space="preserve">
+    <value>Archivos</value>
+  </data>
+  <data name="Page_Settings_Folder" xml:space="preserve">
+    <value>Carpeta predeterminada</value>
+  </data>
+  <data name="Page_Settings_FolderChoose" xml:space="preserve">
+    <value>Elegir …</value>
+  </data>
+  <data name="Page_Settings_FolderNone" xml:space="preserve">
+    <value>Aún no definida: se recuerda al abrir o guardar por primera vez.</value>
+  </data>
+  <data name="Page_Settings_FolderText" xml:space="preserve">
+    <value>Abrir y guardar empiezan aquí: {0}</value>
+  </data>
+  <data name="Page_Settings_GeneralSection" xml:space="preserve">
+    <value>General</value>
+  </data>
+  <data name="Page_Settings_GridSection" xml:space="preserve">
+    <value>Cuadrícula</value>
+  </data>
+  <data name="Page_Settings_GridSize" xml:space="preserve">
+    <value>Tamaño de la cuadrícula</value>
+  </data>
+  <data name="Page_Settings_GridSizeText" xml:space="preserve">
+    <value>Distancia entre los puntos de la cuadrícula en milímetros ({0} a {1})</value>
+  </data>
+  <data name="Page_Settings_Language" xml:space="preserve">
+    <value>Idioma</value>
+  </data>
+  <data name="Page_Settings_LanguageHint" xml:space="preserve">
+    <value>Se aplica la próxima vez que se inicie Plakette.</value>
+  </data>
+  <data name="Page_Settings_OpenLast" xml:space="preserve">
+    <value>Abrir la última etiqueta al iniciar</value>
+  </data>
+  <data name="Page_Settings_OpenLastText" xml:space="preserve">
+    <value>Solo si Plakette se inicia sin archivo</value>
+  </data>
+  <data name="Page_Settings_ProblemTitle" xml:space="preserve">
+    <value>Problema con el archivo de configuración</value>
+  </data>
+  <data name="Page_Settings_ShowGrid" xml:space="preserve">
+    <value>Mostrar cuadrícula</value>
+  </data>
+  <data name="Page_Settings_ShowGridText" xml:space="preserve">
+    <value>Puntos en la etiqueta en el diseñador</value>
+  </data>
+  <data name="Page_Settings_Snap" xml:space="preserve">
+    <value>Ajustar a la cuadrícula</value>
+  </data>
+  <data name="Page_Settings_SnapText" xml:space="preserve">
+    <value>Los objetos movidos se ajustan a los puntos de la cuadrícula</value>
+  </data>
+  <data name="Page_Settings_StoreDemo" xml:space="preserve">
+    <value>Demo: los cambios solo se aplican hasta que se cierre Plakette y no se guardan.</value>
+  </data>
+  <data name="Page_Settings_StoredIn" xml:space="preserve">
+    <value>Guardado en {0}</value>
+  </data>
+  <data name="Page_Settings_Unit" xml:space="preserve">
+    <value>Unidad de medida</value>
+  </data>
+  <data name="Page_Settings_UnitText" xml:space="preserve">
+    <value>Las etiquetas se guardan en milímetros; esto solo cambia la visualización.</value>
+  </data>
+  <data name="Page_Shared_FolderMissing" xml:space="preserve">
+    <value>La carpeta aún no existe: Plakette la crea la primera vez que guarda.</value>
+  </data>
+  <data name="Page_Shared_OpenFolder" xml:space="preserve">
+    <value>Abrir carpeta</value>
+  </data>
+  <data name="Page_Start_Create" xml:space="preserve">
+    <value>Crear etiqueta</value>
+  </data>
+  <data name="Page_Start_Dpi" xml:space="preserve">
+    <value>{0} ppp</value>
+  </data>
+  <data name="Page_Start_Height" xml:space="preserve">
+    <value>Alto</value>
+  </data>
+  <data name="Page_Start_NewText" xml:space="preserve">
+    <value>Elija el tamaño y la resolución o empiece con un tamaño habitual.</value>
+  </data>
+  <data name="Page_Start_NewTitle" xml:space="preserve">
+    <value>Etiqueta nueva</value>
+  </data>
+  <data name="Page_Start_NoRecent" xml:space="preserve">
+    <value>Aún no se ha abierto ninguna etiqueta.</value>
+  </data>
+  <data name="Page_Start_Open" xml:space="preserve">
+    <value>Abrir etiqueta</value>
+  </data>
+  <data name="Page_Start_OpenButton" xml:space="preserve">
+    <value>Abrir …</value>
+  </data>
+  <data name="Page_Start_OpenText" xml:space="preserve">
+    <value>Abrir un archivo .plakette o una etiqueta de ZebraDesigner 3/NiceLabel o ZPL</value>
+  </data>
+  <data name="Page_Start_Recent" xml:space="preserve">
+    <value>Usados recientemente</value>
+  </data>
+  <data name="Page_Start_RecentTip" xml:space="preserve">
+    <value>Abrir {0}</value>
+  </data>
+  <data name="Page_Start_Resolution" xml:space="preserve">
+    <value>Resolución</value>
+  </data>
+  <data name="Page_Start_SizeInch" xml:space="preserve">
+    <value>{0} × {1} pulg.</value>
+  </data>
+  <data name="Page_Start_SizeMm" xml:space="preserve">
+    <value>{0} × {1} mm</value>
+  </data>
+  <data name="Page_Start_TemplateTip" xml:space="preserve">
+    <value>Usar {0}</value>
+  </data>
+  <data name="Page_Start_Templates" xml:space="preserve">
+    <value>Tamaños habituales</value>
+  </data>
+  <data name="Page_Start_Width" xml:space="preserve">
+    <value>Ancho</value>
+  </data>
+</root>

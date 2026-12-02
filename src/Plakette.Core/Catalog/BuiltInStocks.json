@@ -1,0 +1,1031 @@
+{
+  "$comment": "SPDX-License-Identifier: MIT – eingebauter Etikettenkatalog von Plakette (E7): eigene, generische Einträge nach eigenen Maßen, keine Herstellerdaten; die Bandbreiten der Einträge plakette.tape.* (TZe 6–24 mm) stammen aus der öffentlichen Raster Command Reference PT-E550W/P750W/P710BT, Version 1.02, §2.3.2 (Spezifikation 0.3 §7 C14).",
+  "format": "plakette-label-catalog",
+  "version": 1,
+  "stocks": [
+    {
+      "id": "plakette.roll.30x20",
+      "family": "roll",
+      "author": "Plakette",
+      "flags": [
+        "directThermal",
+        "thermalTransfer"
+      ],
+      "widthMm": 30,
+      "heightMm": 20
+    },
+    {
+      "id": "plakette.roll.38x25",
+      "family": "roll",
+      "author": "Plakette",
+      "flags": [
+        "directThermal",
+        "thermalTransfer"
+      ],
+      "widthMm": 38,
+      "heightMm": 25
+    },
+    {
+      "id": "plakette.roll.40x30",
+      "family": "roll",
+      "author": "Plakette",
+      "flags": [
+        "directThermal",
+        "thermalTransfer"
+      ],
+      "widthMm": 40,
+      "heightMm": 30
+    },
+    {
+      "id": "plakette.roll.50x25",
+      "family": "roll",
+      "author": "Plakette",
+      "flags": [
+        "directThermal",
+        "thermalTransfer"
+      ],
+      "widthMm": 50,
+      "heightMm": 25
+    },
+    {
+      "id": "plakette.roll.50x30",
+      "family": "roll",
+      "author": "Plakette",
+      "flags": [
+        "directThermal",
+        "thermalTransfer"
+      ],
+      "widthMm": 50,
+      "heightMm": 30
+    },
+    {
+      "id": "plakette.roll.57x32",
+      "family": "roll",
+      "author": "Plakette",
+      "flags": [
+        "directThermal",
+        "thermalTransfer"
+      ],
+      "widthMm": 57,
+      "heightMm": 32
+    },
+    {
+      "id": "plakette.roll.60x40",
+      "family": "roll",
+      "author": "Plakette",
+      "flags": [
+        "directThermal",
+        "thermalTransfer"
+      ],
+      "widthMm": 60,
+      "heightMm": 40
+    },
+    {
+      "id": "plakette.roll.70x50",
+      "family": "roll",
+      "author": "Plakette",
+      "flags": [
+        "directThermal",
+        "thermalTransfer"
+      ],
+      "widthMm": 70,
+      "heightMm": 50
+    },
+    {
+      "id": "plakette.roll.76x51",
+      "family": "roll",
+      "author": "Plakette",
+      "flags": [
+        "directThermal",
+        "thermalTransfer"
+      ],
+      "widthMm": 76,
+      "heightMm": 51
+    },
+    {
+      "id": "plakette.roll.80x50",
+      "family": "roll",
+      "author": "Plakette",
+      "flags": [
+        "directThermal",
+        "thermalTransfer"
+      ],
+      "widthMm": 80,
+      "heightMm": 50
+    },
+    {
+      "id": "plakette.roll.100x50",
+      "family": "roll",
+      "author": "Plakette",
+      "flags": [
+        "directThermal",
+        "thermalTransfer"
+      ],
+      "widthMm": 100,
+      "heightMm": 50
+    },
+    {
+      "id": "plakette.roll.100x70",
+      "family": "roll",
+      "author": "Plakette",
+      "flags": [
+        "directThermal",
+        "thermalTransfer"
+      ],
+      "widthMm": 100,
+      "heightMm": 70
+    },
+    {
+      "id": "plakette.roll.100x100",
+      "family": "roll",
+      "author": "Plakette",
+      "flags": [
+        "directThermal",
+        "thermalTransfer"
+      ],
+      "widthMm": 100,
+      "heightMm": 100
+    },
+    {
+      "id": "plakette.roll.100x150",
+      "family": "roll",
+      "author": "Plakette",
+      "flags": [
+        "directThermal",
+        "thermalTransfer"
+      ],
+      "widthMm": 100,
+      "heightMm": 150
+    },
+    {
+      "id": "plakette.roll.102x76",
+      "family": "roll",
+      "author": "Plakette",
+      "flags": [
+        "directThermal",
+        "thermalTransfer"
+      ],
+      "widthMm": 102,
+      "heightMm": 76
+    },
+    {
+      "id": "plakette.roll.150x100",
+      "family": "roll",
+      "author": "Plakette",
+      "flags": [
+        "directThermal",
+        "thermalTransfer"
+      ],
+      "widthMm": 150,
+      "heightMm": 100
+    },
+    {
+      "id": "plakette.inch.1x0_5",
+      "family": "rollInch",
+      "author": "Plakette",
+      "flags": [
+        "directThermal",
+        "thermalTransfer"
+      ],
+      "unit": "inch",
+      "widthMm": 25.4,
+      "heightMm": 12.7
+    },
+    {
+      "id": "plakette.inch.1_25x1",
+      "family": "rollInch",
+      "author": "Plakette",
+      "flags": [
+        "directThermal",
+        "thermalTransfer"
+      ],
+      "unit": "inch",
+      "widthMm": 31.75,
+      "heightMm": 25.4
+    },
+    {
+      "id": "plakette.inch.2x1",
+      "family": "rollInch",
+      "author": "Plakette",
+      "flags": [
+        "directThermal",
+        "thermalTransfer"
+      ],
+      "unit": "inch",
+      "widthMm": 50.8,
+      "heightMm": 25.4
+    },
+    {
+      "id": "plakette.inch.2_25x1_25",
+      "family": "rollInch",
+      "author": "Plakette",
+      "flags": [
+        "directThermal",
+        "thermalTransfer"
+      ],
+      "unit": "inch",
+      "widthMm": 57.15,
+      "heightMm": 31.75
+    },
+    {
+      "id": "plakette.inch.2_25x0_75",
+      "family": "rollInch",
+      "author": "Plakette",
+      "flags": [
+        "directThermal",
+        "thermalTransfer"
+      ],
+      "unit": "inch",
+      "widthMm": 57.15,
+      "heightMm": 19.05
+    },
+    {
+      "id": "plakette.inch.3x1",
+      "family": "rollInch",
+      "author": "Plakette",
+      "flags": [
+        "directThermal",
+        "thermalTransfer"
+      ],
+      "unit": "inch",
+      "widthMm": 76.2,
+      "heightMm": 25.4
+    },
+    {
+      "id": "plakette.inch.3x2",
+      "family": "rollInch",
+      "author": "Plakette",
+      "flags": [
+        "directThermal",
+        "thermalTransfer"
+      ],
+      "unit": "inch",
+      "widthMm": 76.2,
+      "heightMm": 50.8
+    },
+    {
+      "id": "plakette.inch.4x1",
+      "family": "rollInch",
+      "author": "Plakette",
+      "flags": [
+        "directThermal",
+        "thermalTransfer"
+      ],
+      "unit": "inch",
+      "widthMm": 101.6,
+      "heightMm": 25.4
+    },
+    {
+      "id": "plakette.inch.4x2",
+      "family": "rollInch",
+      "author": "Plakette",
+      "flags": [
+        "directThermal",
+        "thermalTransfer"
+      ],
+      "unit": "inch",
+      "widthMm": 101.6,
+      "heightMm": 50.8
+    },
+    {
+      "id": "plakette.inch.4x3",
+      "family": "rollInch",
+      "author": "Plakette",
+      "flags": [
+        "directThermal",
+        "thermalTransfer"
+      ],
+      "unit": "inch",
+      "widthMm": 101.6,
+      "heightMm": 76.2
+    },
+    {
+      "id": "plakette.inch.4x4",
+      "family": "rollInch",
+      "author": "Plakette",
+      "flags": [
+        "directThermal",
+        "thermalTransfer"
+      ],
+      "unit": "inch",
+      "widthMm": 101.6,
+      "heightMm": 101.6
+    },
+    {
+      "id": "plakette.inch.4x6",
+      "family": "rollInch",
+      "author": "Plakette",
+      "flags": [
+        "directThermal",
+        "thermalTransfer"
+      ],
+      "unit": "inch",
+      "widthMm": 101.6,
+      "heightMm": 152.4
+    },
+    {
+      "id": "plakette.inch.4x8",
+      "family": "rollInch",
+      "author": "Plakette",
+      "flags": [
+        "directThermal",
+        "thermalTransfer"
+      ],
+      "unit": "inch",
+      "widthMm": 101.6,
+      "heightMm": 203.2
+    },
+    {
+      "id": "plakette.shipping.a6",
+      "family": "shipping",
+      "name": "A6 (105 × 148 mm)",
+      "author": "Plakette",
+      "flags": [
+        "shipping"
+      ],
+      "widthMm": 105,
+      "heightMm": 148
+    },
+    {
+      "id": "plakette.shipping.4x6",
+      "family": "shipping",
+      "author": "Plakette",
+      "flags": [
+        "shipping"
+      ],
+      "unit": "inch",
+      "widthMm": 101.6,
+      "heightMm": 152.4
+    },
+    {
+      "id": "plakette.shipping.100x150",
+      "family": "shipping",
+      "author": "Plakette",
+      "flags": [
+        "shipping"
+      ],
+      "widthMm": 100,
+      "heightMm": 150
+    },
+    {
+      "id": "plakette.shipping.100x200",
+      "family": "shipping",
+      "author": "Plakette",
+      "flags": [
+        "shipping"
+      ],
+      "widthMm": 100,
+      "heightMm": 200
+    },
+    {
+      "id": "plakette.shipping.4x8",
+      "family": "shipping",
+      "author": "Plakette",
+      "flags": [
+        "shipping"
+      ],
+      "unit": "inch",
+      "widthMm": 101.6,
+      "heightMm": 203.2
+    },
+    {
+      "id": "plakette.shipping.a6.blackmark",
+      "family": "shipping",
+      "author": "Plakette",
+      "flags": [
+        "shipping"
+      ],
+      "widthMm": 105,
+      "heightMm": 148,
+      "media": "blackMark"
+    },
+    {
+      "id": "plakette.lab.tube.25x10",
+      "family": "lab",
+      "author": "Plakette",
+      "flags": [
+        "tube",
+        "thermalTransfer"
+      ],
+      "widthMm": 25,
+      "heightMm": 10,
+      "dpi": 300
+    },
+    {
+      "id": "plakette.lab.tube.25x10.3up",
+      "family": "lab",
+      "author": "Plakette",
+      "flags": [
+        "tube",
+        "thermalTransfer"
+      ],
+      "widthMm": 25,
+      "heightMm": 10,
+      "dpi": 300,
+      "marginLeftMm": 1.5,
+      "marginRightMm": 1.5,
+      "columns": 3,
+      "horizontalGapMm": 2
+    },
+    {
+      "id": "plakette.lab.tube.33x13",
+      "family": "lab",
+      "author": "Plakette",
+      "flags": [
+        "tube",
+        "freezer",
+        "thermalTransfer"
+      ],
+      "widthMm": 33,
+      "heightMm": 13,
+      "dpi": 300
+    },
+    {
+      "id": "plakette.lab.tube.38x13",
+      "family": "lab",
+      "author": "Plakette",
+      "flags": [
+        "tube",
+        "thermalTransfer"
+      ],
+      "widthMm": 38,
+      "heightMm": 13,
+      "dpi": 300
+    },
+    {
+      "id": "plakette.lab.tube.38x19",
+      "family": "lab",
+      "author": "Plakette",
+      "flags": [
+        "tube",
+        "freezer",
+        "thermalTransfer"
+      ],
+      "widthMm": 38,
+      "heightMm": 19,
+      "dpi": 300
+    },
+    {
+      "id": "plakette.lab.tube.50x13",
+      "family": "lab",
+      "author": "Plakette",
+      "flags": [
+        "tube",
+        "thermalTransfer"
+      ],
+      "widthMm": 50,
+      "heightMm": 13,
+      "dpi": 300
+    },
+    {
+      "id": "plakette.lab.vial.19x13",
+      "family": "lab",
+      "author": "Plakette",
+      "flags": [
+        "tube",
+        "freezer",
+        "thermalTransfer"
+      ],
+      "widthMm": 19,
+      "heightMm": 13,
+      "dpi": 600
+    },
+    {
+      "id": "plakette.lab.slide.22x22",
+      "family": "lab",
+      "author": "Plakette",
+      "flags": [
+        "slide",
+        "thermalTransfer"
+      ],
+      "widthMm": 22,
+      "heightMm": 22,
+      "dpi": 300
+    },
+    {
+      "id": "plakette.lab.cassette.28x7",
+      "family": "lab",
+      "author": "Plakette",
+      "flags": [
+        "slide",
+        "thermalTransfer"
+      ],
+      "widthMm": 28,
+      "heightMm": 7,
+      "dpi": 600
+    },
+    {
+      "id": "plakette.lab.bag.50x25",
+      "family": "lab",
+      "author": "Plakette",
+      "flags": [
+        "bag",
+        "thermalTransfer"
+      ],
+      "widthMm": 50,
+      "heightMm": 25
+    },
+    {
+      "id": "plakette.lab.rack.60x10",
+      "family": "lab",
+      "author": "Plakette",
+      "flags": [
+        "shelf",
+        "thermalTransfer"
+      ],
+      "widthMm": 60,
+      "heightMm": 10,
+      "dpi": 300
+    },
+    {
+      "id": "plakette.shelf.80x30",
+      "family": "shelf",
+      "author": "Plakette",
+      "flags": [
+        "shelf",
+        "thermalTransfer"
+      ],
+      "widthMm": 80,
+      "heightMm": 30
+    },
+    {
+      "id": "plakette.shelf.100x30",
+      "family": "shelf",
+      "author": "Plakette",
+      "flags": [
+        "shelf",
+        "thermalTransfer"
+      ],
+      "widthMm": 100,
+      "heightMm": 30
+    },
+    {
+      "id": "plakette.shelf.100x40",
+      "family": "shelf",
+      "author": "Plakette",
+      "flags": [
+        "shelf",
+        "thermalTransfer"
+      ],
+      "widthMm": 100,
+      "heightMm": 40
+    },
+    {
+      "id": "plakette.shelf.100x50",
+      "family": "shelf",
+      "author": "Plakette",
+      "flags": [
+        "shelf",
+        "thermalTransfer"
+      ],
+      "widthMm": 100,
+      "heightMm": 50
+    },
+    {
+      "id": "plakette.shelf.150x50",
+      "family": "shelf",
+      "author": "Plakette",
+      "flags": [
+        "shelf",
+        "thermalTransfer"
+      ],
+      "widthMm": 150,
+      "heightMm": 50
+    },
+    {
+      "id": "plakette.shelf.210x30",
+      "family": "shelf",
+      "author": "Plakette",
+      "flags": [
+        "shelf",
+        "thermalTransfer"
+      ],
+      "widthMm": 210,
+      "heightMm": 30
+    },
+    {
+      "id": "plakette.continuous.100",
+      "family": "continuous",
+      "author": "Plakette",
+      "widthMm": 100,
+      "heightMm": 50,
+      "media": "continuous"
+    },
+    {
+      "id": "plakette.continuous.60",
+      "family": "continuous",
+      "author": "Plakette",
+      "widthMm": 60,
+      "heightMm": 40,
+      "media": "continuous"
+    },
+    {
+      "id": "plakette.tape.tze6",
+      "name": "TZe 6 mm",
+      "family": "continuous",
+      "author": "Plakette",
+      "widthMm": 50,
+      "heightMm": 6,
+      "media": "continuous"
+    },
+    {
+      "id": "plakette.tape.tze9",
+      "name": "TZe 9 mm",
+      "family": "continuous",
+      "author": "Plakette",
+      "widthMm": 50,
+      "heightMm": 9,
+      "media": "continuous"
+    },
+    {
+      "id": "plakette.tape.tze12",
+      "name": "TZe 12 mm",
+      "family": "continuous",
+      "author": "Plakette",
+      "widthMm": 50,
+      "heightMm": 12,
+      "media": "continuous"
+    },
+    {
+      "id": "plakette.tape.tze18",
+      "name": "TZe 18 mm",
+      "family": "continuous",
+      "author": "Plakette",
+      "widthMm": 50,
+      "heightMm": 18,
+      "media": "continuous"
+    },
+    {
+      "id": "plakette.tape.tze24",
+      "name": "TZe 24 mm",
+      "family": "continuous",
+      "author": "Plakette",
+      "widthMm": 50,
+      "heightMm": 24,
+      "media": "continuous"
+    },
+    {
+      "id": "plakette.receipt.80",
+      "family": "receipt",
+      "author": "Plakette",
+      "flags": [
+        "receipt",
+        "directThermal"
+      ],
+      "widthMm": 80,
+      "heightMm": 120,
+      "media": "continuous"
+    },
+    {
+      "id": "plakette.receipt.58",
+      "family": "receipt",
+      "author": "Plakette",
+      "flags": [
+        "receipt",
+        "directThermal"
+      ],
+      "widthMm": 58,
+      "heightMm": 100,
+      "media": "continuous"
+    },
+    {
+      "id": "plakette.a4.1x1",
+      "family": "sheetA4",
+      "author": "Plakette",
+      "flags": [
+        "laser"
+      ],
+      "widthMm": 210,
+      "heightMm": 297,
+      "paper": "sheet",
+      "paperFormat": "A4",
+      "paperWidthMm": 210,
+      "paperHeightMm": 297
+    },
+    {
+      "id": "plakette.a4.1x2",
+      "family": "sheetA4",
+      "author": "Plakette",
+      "flags": [
+        "laser"
+      ],
+      "widthMm": 210,
+      "heightMm": 148.5,
+      "paper": "sheet",
+      "paperFormat": "A4",
+      "paperWidthMm": 210,
+      "paperHeightMm": 297,
+      "rows": 2
+    },
+    {
+      "id": "plakette.a4.2x2",
+      "family": "sheetA4",
+      "author": "Plakette",
+      "flags": [
+        "laser"
+      ],
+      "widthMm": 105,
+      "heightMm": 148.5,
+      "paper": "sheet",
+      "paperFormat": "A4",
+      "paperWidthMm": 210,
+      "paperHeightMm": 297,
+      "columns": 2,
+      "rows": 2
+    },
+    {
+      "id": "plakette.a4.2x4",
+      "family": "sheetA4",
+      "author": "Plakette",
+      "flags": [
+        "laser"
+      ],
+      "widthMm": 105,
+      "heightMm": 74.25,
+      "paper": "sheet",
+      "paperFormat": "A4",
+      "paperWidthMm": 210,
+      "paperHeightMm": 297,
+      "columns": 2,
+      "rows": 4
+    },
+    {
+      "id": "plakette.a4.2x6",
+      "family": "sheetA4",
+      "author": "Plakette",
+      "flags": [
+        "laser"
+      ],
+      "widthMm": 105,
+      "heightMm": 49.5,
+      "paper": "sheet",
+      "paperFormat": "A4",
+      "paperWidthMm": 210,
+      "paperHeightMm": 297,
+      "columns": 2,
+      "rows": 6
+    },
+    {
+      "id": "plakette.a4.2x7",
+      "family": "sheetA4",
+      "author": "Plakette",
+      "flags": [
+        "laser"
+      ],
+      "widthMm": 105,
+      "heightMm": 42.3,
+      "paper": "sheet",
+      "paperFormat": "A4",
+      "paperWidthMm": 210,
+      "paperHeightMm": 297,
+      "marginTopMm": 0.45,
+      "marginBottomMm": 0.45,
+      "columns": 2,
+      "rows": 7
+    },
+    {
+      "id": "plakette.a4.2x8",
+      "family": "sheetA4",
+      "author": "Plakette",
+      "flags": [
+        "laser"
+      ],
+      "widthMm": 105,
+      "heightMm": 37.125,
+      "paper": "sheet",
+      "paperFormat": "A4",
+      "paperWidthMm": 210,
+      "paperHeightMm": 297,
+      "columns": 2,
+      "rows": 8
+    },
+    {
+      "id": "plakette.a4.3x7",
+      "family": "sheetA4",
+      "author": "Plakette",
+      "flags": [
+        "laser"
+      ],
+      "widthMm": 70,
+      "heightMm": 42.3,
+      "paper": "sheet",
+      "paperFormat": "A4",
+      "paperWidthMm": 210,
+      "paperHeightMm": 297,
+      "marginTopMm": 0.45,
+      "marginBottomMm": 0.45,
+      "columns": 3,
+      "rows": 7
+    },
+    {
+      "id": "plakette.a4.3x8",
+      "family": "sheetA4",
+      "author": "Plakette",
+      "flags": [
+        "laser"
+      ],
+      "widthMm": 70,
+      "heightMm": 37,
+      "paper": "sheet",
+      "paperFormat": "A4",
+      "paperWidthMm": 210,
+      "paperHeightMm": 297,
+      "marginTopMm": 0.5,
+      "marginBottomMm": 0.5,
+      "columns": 3,
+      "rows": 8
+    },
+    {
+      "id": "plakette.a4.3x8.36",
+      "family": "sheetA4",
+      "author": "Plakette",
+      "flags": [
+        "laser"
+      ],
+      "widthMm": 70,
+      "heightMm": 36,
+      "paper": "sheet",
+      "paperFormat": "A4",
+      "paperWidthMm": 210,
+      "paperHeightMm": 297,
+      "marginTopMm": 4.5,
+      "marginBottomMm": 4.5,
+      "columns": 3,
+      "rows": 8
+    },
+    {
+      "id": "plakette.a4.3x11",
+      "family": "sheetA4",
+      "author": "Plakette",
+      "flags": [
+        "laser"
+      ],
+      "widthMm": 70,
+      "heightMm": 25.4,
+      "paper": "sheet",
+      "paperFormat": "A4",
+      "paperWidthMm": 210,
+      "paperHeightMm": 297,
+      "marginTopMm": 8.8,
+      "marginBottomMm": 8.8,
+      "columns": 3,
+      "rows": 11
+    },
+    {
+      "id": "plakette.a4.4x10",
+      "family": "sheetA4",
+      "author": "Plakette",
+      "flags": [
+        "laser"
+      ],
+      "widthMm": 52.5,
+      "heightMm": 29.7,
+      "paper": "sheet",
+      "paperFormat": "A4",
+      "paperWidthMm": 210,
+      "paperHeightMm": 297,
+      "columns": 4,
+      "rows": 10
+    },
+    {
+      "id": "plakette.a4.4x11",
+      "family": "sheetA4",
+      "author": "Plakette",
+      "flags": [
+        "laser"
+      ],
+      "widthMm": 48.5,
+      "heightMm": 25.4,
+      "paper": "sheet",
+      "paperFormat": "A4",
+      "paperWidthMm": 210,
+      "paperHeightMm": 297,
+      "marginLeftMm": 8,
+      "marginTopMm": 8.8,
+      "marginRightMm": 8,
+      "marginBottomMm": 8.8,
+      "columns": 4,
+      "rows": 11
+    },
+    {
+      "id": "plakette.a4.5x13",
+      "family": "sheetA4",
+      "author": "Plakette",
+      "flags": [
+        "laser"
+      ],
+      "widthMm": 38,
+      "heightMm": 21,
+      "paper": "sheet",
+      "paperFormat": "A4",
+      "paperWidthMm": 210,
+      "paperHeightMm": 297,
+      "marginLeftMm": 5,
+      "marginTopMm": 12,
+      "marginRightMm": 5,
+      "marginBottomMm": 12,
+      "columns": 5,
+      "rows": 13,
+      "horizontalGapMm": 2.5
+    },
+    {
+      "id": "plakette.a4.3x7.rounded",
+      "family": "sheetA4",
+      "author": "Plakette",
+      "flags": [
+        "laser"
+      ],
+      "widthMm": 63.5,
+      "heightMm": 38.1,
+      "paper": "sheet",
+      "paperFormat": "A4",
+      "paperWidthMm": 210,
+      "paperHeightMm": 297,
+      "marginLeftMm": 7.25,
+      "marginTopMm": 15.15,
+      "marginRightMm": 7.25,
+      "marginBottomMm": 15.15,
+      "columns": 3,
+      "rows": 7,
+      "horizontalGapMm": 2.5,
+      "cornerRadiusXMm": 2,
+      "cornerRadiusYMm": 2
+    },
+    {
+      "id": "plakette.a4.2x5.rounded",
+      "family": "sheetA4",
+      "author": "Plakette",
+      "flags": [
+        "laser"
+      ],
+      "widthMm": 90,
+      "heightMm": 50,
+      "paper": "sheet",
+      "paperFormat": "A4",
+      "paperWidthMm": 210,
+      "paperHeightMm": 297,
+      "marginLeftMm": 12.5,
+      "marginTopMm": 15.5,
+      "marginRightMm": 12.5,
+      "marginBottomMm": 15.5,
+      "columns": 2,
+      "rows": 5,
+      "horizontalGapMm": 5,
+      "verticalGapMm": 4,
+      "cornerRadiusXMm": 3,
+      "cornerRadiusYMm": 3
+    },
+    {
+      "id": "plakette.letter.1x1",
+      "family": "sheetLetter",
+      "author": "Plakette",
+      "flags": [
+        "laser"
+      ],
+      "widthMm": 215.9,
+      "heightMm": 279.4,
+      "paper": "sheet",
+      "paperFormat": "Letter",
+      "paperWidthMm": 215.9,
+      "paperHeightMm": 279.4,
+      "unit": "inch"
+    },
+    {
+      "id": "plakette.letter.1x2",
+      "family": "sheetLetter",
+      "author": "Plakette",
+      "flags": [
+        "laser"
+      ],
+      "widthMm": 215.9,
+      "heightMm": 139.7,
+      "paper": "sheet",
+      "paperFormat": "Letter",
+      "paperWidthMm": 215.9,
+      "paperHeightMm": 279.4,
+      "rows": 2,
+      "unit": "inch"
+    },
+    {
+      "id": "plakette.letter.2x5",
+      "family": "sheetLetter",
+      "author": "Plakette",
+      "flags": [
+        "laser"
+      ],
+      "widthMm": 101.6,
+      "heightMm": 50.8,
+      "paper": "sheet",
+      "paperFormat": "Letter",
+      "paperWidthMm": 215.9,
+      "paperHeightMm": 279.4,
+      "marginLeftMm": 6.35,
+      "marginTopMm": 12.7,
+      "marginRightMm": 6.35,
+      "marginBottomMm": 12.7,
+      "columns": 2,
+      "rows": 5,
+      "unit": "inch"
+    }
+  ]
+}

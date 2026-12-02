@@ -1,0 +1,79 @@
+<!-- SPDX-License-Identifier: MIT -->
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <!-- Windows-TFM: alle Tests (Core + Windows-Anbindung + Oberfläche). net10.0: dieselben Tests ohne Windows-Anbindung,
+         die auch unter Linux und macOS laufen (dort mit der Linux- bzw. macOS-Anbindung oder UnsupportedPlatform). -->
+    <TargetFrameworks>net10.0-windows10.0.19041.0;net10.0</TargetFrameworks>
+    <!-- auch unter Linux/macOS wiederherstellbar (das Windows-Ziel wird dort nur nicht ausgeführt) -->
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(TargetFramework)' == 'net10.0-windows10.0.19041.0'">
+    <SupportedOSPlatformVersion>10.0.17763.0</SupportedOSPlatformVersion>
+    <DefineConstants>$(DefineConstants);PLAKETTE_WINDOWS</DefineConstants>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.12.0" />
+    <PackageReference Include="xunit" Version="2.9.3" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="4.0.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="Xunit" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Plakette.Core\Plakette.Core.csproj" />
+    <!-- Die Avalonia-App selbst: Oberflächentests ohne Bildschirm (Ui/, Avalonia.Headless) auf jedem System -->
+    <ProjectReference Include="..\..\src\Plakette\Plakette.csproj" />
+    <PackageReference Include="Avalonia.Headless" Version="12.1.6" />
+  </ItemGroup>
+
+  <!-- Beispielmodul für die Tests der Erweiterungspunkte: die DLL liegt neben den Tests, ihre Typen nutzt der Testcode nicht
+       (geladen wird sie wie im Programm über ModuleCatalog in einen eigenen Ladekontext) -->
+  <ItemGroup>
+    <ProjectReference Include="..\Plakette.Import.Sample\Plakette.Import.Sample.csproj" />
+  </ItemGroup>
+
+  <!-- Sprachdateien aller Familien für LocalizationTests (Schlüssel, Platzhalter, leere Texte) -->
+  <ItemGroup>
+    <None Include="..\..\src\Plakette.Core\Resources\*.resx" Link="Resources\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <!-- Golden Files der ZPL-Tests (Spezifikation §7), Zeilenende LF laut .gitattributes -->
+  <ItemGroup>
+    <None Update="Zpl\Golden\*.zpl" CopyToOutputDirectory="PreserveNewest" />
+    <!-- B17: Golden Files der weiteren Druckersprachen (lesbare Form der Bytes) -->
+    <None Update="Printing\Languages\Golden\*.golden" CopyToOutputDirectory="PreserveNewest" />
+    <!-- B12: selbst geschriebene ZPL-Dateien für die Rundreise des Imports -->
+    <None Update="Import\Zpl\*.zpl" CopyToOutputDirectory="PreserveNewest" />
+    <!-- C18a: selbst geschriebene Beispieldateien für den Import von EPL2, CPCL und TSPL -->
+    <None Update="Import\Printer\Fixtures\*" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <!-- B9: Beispieldateien der Datenbanktests (Excel 97, binär) -->
+  <ItemGroup>
+    <None Update="Data\Databases\Files\*" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <!-- Golden Files des Dateiformats (Formatversion 1 als Eingabe, Version 2 als Ergebnis), Zeilenende LF -->
+  <ItemGroup>
+    <None Update="Format\Golden\**\*.plakette" CopyToOutputDirectory="PreserveNewest" />
+    <!-- Schemadatei des Formats (LabelSchemaTests prüft, dass sie zum Modell passt) -->
+    <None Include="..\..\docs\schema\*.json" Link="Schema\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <!-- B18: Richtlinienvorlagen (PolicyTemplateTests prüft, dass jede Richtlinie eine Einstellung trifft) -->
+    <None Include="..\..\packaging\policies\**\*" Link="Policies\%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <ItemGroup Condition="'$(TargetFramework)' == 'net10.0-windows10.0.19041.0'">
+    <ProjectReference Include="..\..\src\Plakette.Platform.Windows\Plakette.Platform.Windows.csproj" />
+  </ItemGroup>
+
+  <!-- Linux/macOS-Anbindungen (net10.0, überall übersetzbar): Tests ihrer reinen Logik laufen überall -->
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Plakette.Platform.Linux\Plakette.Platform.Linux.csproj" />
+    <ProjectReference Include="..\..\src\Plakette.Platform.MacOS\Plakette.Platform.MacOS.csproj" />
+  </ItemGroup>
+</Project>

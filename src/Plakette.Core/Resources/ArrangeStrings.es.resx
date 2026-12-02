@@ -1,0 +1,371 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <!-- Spanisch (es): maschinell vorübersetzt (Claude, 2026-11-28), Fachbegriffe nach docs/glossary.csv.
+       NOCH NICHT GEGENGELESEN – vor dem ersten öffentlichen Release liest ein Muttersprachler jede Zeile gegen.
+       Schlüssel und Platzhalter wie in der englischen Datei; LocalizationTests prüft beides. -->
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Arrange_Layer_DefaultName" xml:space="preserve">
+    <value>Capa {0}</value>
+  </data>
+  <data name="Arrange_Layer_CopyName" xml:space="preserve">
+    <value>{0} (copia)</value>
+  </data>
+  <data name="Arrange_History_AddLayer" xml:space="preserve">
+    <value>Añadir capa {0}</value>
+  </data>
+  <data name="Arrange_History_DeleteLayer" xml:space="preserve">
+    <value>Eliminar capa {0}</value>
+  </data>
+  <data name="Arrange_History_RenameLayer" xml:space="preserve">
+    <value>Cambiar nombre de la capa {0}</value>
+  </data>
+  <data name="Arrange_History_LayerProperty" xml:space="preserve">
+    <value>Cambiar capa {0}</value>
+  </data>
+  <data name="Arrange_History_DuplicateLayer" xml:space="preserve">
+    <value>Duplicar capa {0}</value>
+  </data>
+  <data name="Arrange_History_HideOthers" xml:space="preserve">
+    <value>Ocultar las demás capas</value>
+  </data>
+  <data name="Arrange_History_ShowAll" xml:space="preserve">
+    <value>Mostrar todas las capas</value>
+  </data>
+  <data name="Arrange_History_LockOthers" xml:space="preserve">
+    <value>Bloquear las demás capas</value>
+  </data>
+  <data name="Arrange_History_UnlockAll" xml:space="preserve">
+    <value>Desbloquear todas las capas</value>
+  </data>
+  <data name="Arrange_History_MoveLayer" xml:space="preserve">
+    <value>Mover capa {0}</value>
+  </data>
+  <data name="Arrange_History_MergeDown" xml:space="preserve">
+    <value>Combinar capa {0} hacia abajo</value>
+  </data>
+  <data name="Arrange_History_MergeVisible" xml:space="preserve">
+    <value>Combinar capas visibles desbloqueadas</value>
+  </data>
+  <data name="Arrange_History_MoveToLayer" xml:space="preserve">
+    <value>Mover a la capa {0}</value>
+  </data>
+  <data name="Arrange_History_Lock" xml:space="preserve">
+    <value>Bloquear {0}</value>
+  </data>
+  <data name="Arrange_History_Unlock" xml:space="preserve">
+    <value>Desbloquear {0}</value>
+  </data>
+  <data name="Arrange_History_LockMany" xml:space="preserve">
+    <value>Bloquear {0} elementos</value>
+  </data>
+  <data name="Arrange_History_UnlockMany" xml:space="preserve">
+    <value>Desbloquear {0} elementos</value>
+  </data>
+  <data name="Arrange_History_Show" xml:space="preserve">
+    <value>Mostrar {0}</value>
+  </data>
+  <data name="Arrange_History_Hide" xml:space="preserve">
+    <value>Ocultar {0}</value>
+  </data>
+  <data name="Arrange_History_Print" xml:space="preserve">
+    <value>Imprimir {0}</value>
+  </data>
+  <data name="Arrange_History_NoPrint" xml:space="preserve">
+    <value>No imprimir {0}</value>
+  </data>
+  <data name="Arrange_History_Order" xml:space="preserve">
+    <value>Cambiar orden de {0}</value>
+  </data>
+  <data name="Arrange_History_OrderMany" xml:space="preserve">
+    <value>Cambiar orden de {0} elementos</value>
+  </data>
+  <data name="Arrange_History_Group" xml:space="preserve">
+    <value>Agrupar {0} elementos</value>
+  </data>
+  <data name="Arrange_History_Ungroup" xml:space="preserve">
+    <value>Desagrupar {0}</value>
+  </data>
+  <data name="Arrange_History_UngroupMany" xml:space="preserve">
+    <value>Desagrupar {0} grupos</value>
+  </data>
+  <data name="Arrange_History_AlignLeft" xml:space="preserve">
+    <value>Alinear elementos a la izquierda</value>
+  </data>
+  <data name="Arrange_History_AlignCenterH" xml:space="preserve">
+    <value>Centrar elementos horizontalmente</value>
+  </data>
+  <data name="Arrange_History_AlignRight" xml:space="preserve">
+    <value>Alinear elementos a la derecha</value>
+  </data>
+  <data name="Arrange_History_AlignTop" xml:space="preserve">
+    <value>Alinear elementos arriba</value>
+  </data>
+  <data name="Arrange_History_AlignCenterV" xml:space="preserve">
+    <value>Centrar elementos verticalmente</value>
+  </data>
+  <data name="Arrange_History_AlignBottom" xml:space="preserve">
+    <value>Alinear elementos abajo</value>
+  </data>
+  <data name="Arrange_History_DistributeH" xml:space="preserve">
+    <value>Distribuir horizontalmente</value>
+  </data>
+  <data name="Arrange_History_DistributeV" xml:space="preserve">
+    <value>Distribuir verticalmente</value>
+  </data>
+  <data name="Arrange_History_Relative" xml:space="preserve">
+    <value>Fijar posición relativa de {0}</value>
+  </data>
+  <data name="Arrange_Align_Tip" xml:space="preserve">
+    <value>Alinear y distribuir (Ctrl+clic: respecto a la etiqueta)</value>
+  </data>
+  <data name="Arrange_Command_Arrange" xml:space="preserve">
+    <value>Organizar</value>
+  </data>
+  <data name="Arrange_Command_Front" xml:space="preserve">
+    <value>Traer al frente</value>
+  </data>
+  <data name="Arrange_Command_Back" xml:space="preserve">
+    <value>Enviar al fondo</value>
+  </data>
+  <data name="Arrange_Command_ForwardTip" xml:space="preserve">
+    <value>Traer adelante (RePág; Ctrl+RePág: al frente)</value>
+  </data>
+  <data name="Arrange_Command_BackwardTip" xml:space="preserve">
+    <value>Enviar atrás (AvPág; Ctrl+AvPág: al fondo)</value>
+  </data>
+  <data name="Arrange_Command_Group" xml:space="preserve">
+    <value>Agrupar</value>
+  </data>
+  <data name="Arrange_Command_GroupTip" xml:space="preserve">
+    <value>Agrupar objetos (Ctrl+G)</value>
+  </data>
+  <data name="Arrange_Command_Ungroup" xml:space="preserve">
+    <value>Desagrupar</value>
+  </data>
+  <data name="Arrange_Command_UngroupTip" xml:space="preserve">
+    <value>Desagrupar (Ctrl+Mayús+G)</value>
+  </data>
+  <data name="Arrange_Command_Lock" xml:space="preserve">
+    <value>Bloquear</value>
+  </data>
+  <data name="Arrange_Command_Unlock" xml:space="preserve">
+    <value>Desbloquear</value>
+  </data>
+  <data name="Arrange_Command_MoveToLayer" xml:space="preserve">
+    <value>Mover a la capa</value>
+  </data>
+  <data name="Arrange_Command_DistributeH" xml:space="preserve">
+    <value>Distribuir horizontalmente</value>
+  </data>
+  <data name="Arrange_Command_DistributeV" xml:space="preserve">
+    <value>Distribuir verticalmente</value>
+  </data>
+  <data name="Arrange_Command_ToLabel" xml:space="preserve">
+    <value>Respecto a la etiqueta</value>
+  </data>
+  <data name="Arrange_Command_NewLayer" xml:space="preserve">
+    <value>Nueva capa</value>
+  </data>
+  <data name="Arrange_Command_DeleteLayer" xml:space="preserve">
+    <value>Eliminar capa</value>
+  </data>
+  <data name="Arrange_Command_DuplicateLayer" xml:space="preserve">
+    <value>Duplicar</value>
+  </data>
+  <data name="Arrange_Command_HideOthers" xml:space="preserve">
+    <value>Ocultar las demás capas</value>
+  </data>
+  <data name="Arrange_Command_ShowAll" xml:space="preserve">
+    <value>Mostrar todas las capas</value>
+  </data>
+  <data name="Arrange_Command_LockOthers" xml:space="preserve">
+    <value>Bloquear las demás capas</value>
+  </data>
+  <data name="Arrange_Command_UnlockAll" xml:space="preserve">
+    <value>Desbloquear todas las capas</value>
+  </data>
+  <data name="Arrange_Command_LayerUp" xml:space="preserve">
+    <value>Subir</value>
+  </data>
+  <data name="Arrange_Command_LayerDown" xml:space="preserve">
+    <value>Bajar</value>
+  </data>
+  <data name="Arrange_Command_MergeDown" xml:space="preserve">
+    <value>Combinar hacia abajo</value>
+  </data>
+  <data name="Arrange_Command_MergeVisible" xml:space="preserve">
+    <value>Combinar capas visibles desbloqueadas</value>
+  </data>
+  <data name="Arrange_Tree_Visible" xml:space="preserve">
+    <value>Visible (los objetos ocultos no se muestran ni se imprimen)</value>
+  </data>
+  <data name="Arrange_Tree_Printable" xml:space="preserve">
+    <value>Imprimible</value>
+  </data>
+  <data name="Arrange_Tree_Locked" xml:space="preserve">
+    <value>Bloqueado</value>
+  </data>
+  <data name="Arrange_Tree_Layer" xml:space="preserve">
+    <value>Capa</value>
+  </data>
+  <data name="Arrange_Tree_LayerVisible" xml:space="preserve">
+    <value>Visible en el diseñador</value>
+  </data>
+  <data name="Arrange_Tree_LayerPrinted" xml:space="preserve">
+    <value>Se imprime (desactivado: solo diseño)</value>
+  </data>
+  <data name="Arrange_Tree_LayerLocked" xml:space="preserve">
+    <value>Bloqueada (los objetos no se pueden seleccionar)</value>
+  </data>
+  <data name="Arrange_Tree_Expand" xml:space="preserve">
+    <value>Expandir</value>
+  </data>
+  <data name="Arrange_Tree_Collapse" xml:space="preserve">
+    <value>Contraer</value>
+  </data>
+  <data name="Arrange_Layer_DesignOnly" xml:space="preserve">
+    <value>solo diseño</value>
+  </data>
+  <data name="Arrange_Layer_Conditional" xml:space="preserve">
+    <value>con condición de impresión</value>
+  </data>
+  <data name="Arrange_Layer_Count" xml:space="preserve">
+    <value>Objetos en esta capa: {0}</value>
+  </data>
+  <data name="Arrange_Props_Layer" xml:space="preserve">
+    <value>Capa</value>
+  </data>
+  <data name="Arrange_Props_Color" xml:space="preserve">
+    <value>Color</value>
+  </data>
+  <data name="Arrange_Props_VisibleInDesigner" xml:space="preserve">
+    <value>Visible en el diseñador</value>
+  </data>
+  <data name="Arrange_Props_LayerLocked" xml:space="preserve">
+    <value>Bloqueada (los objetos no se pueden seleccionar)</value>
+  </data>
+  <data name="Arrange_Props_DesignOnly" xml:space="preserve">
+    <value>Solo diseño (nunca se imprime ni se exporta)</value>
+  </data>
+  <data name="Arrange_Props_Condition" xml:space="preserve">
+    <value>Imprimir solo si …</value>
+  </data>
+  <data name="Arrange_Props_ConditionCard" xml:space="preserve">
+    <value>Condición de impresión</value>
+  </data>
+  <data name="Arrange_Props_ConditionHint" xml:space="preserve">
+    <value>La capa solo se imprime en las etiquetas para las que se cumple la comparación; ambos lados pueden contener marcadores como {{Name}}.</value>
+  </data>
+  <data name="Arrange_Condition_Left" xml:space="preserve">
+    <value>Valor</value>
+  </data>
+  <data name="Arrange_Condition_Operator" xml:space="preserve">
+    <value>Comparación</value>
+  </data>
+  <data name="Arrange_Condition_Right" xml:space="preserve">
+    <value>Comparado con</value>
+  </data>
+  <data name="Arrange_Condition_IgnoreCase" xml:space="preserve">
+    <value>Ignorar mayúsculas y minúsculas</value>
+  </data>
+  <data name="Arrange_Op_Equal" xml:space="preserve">
+    <value>es igual a</value>
+  </data>
+  <data name="Arrange_Op_NotEqual" xml:space="preserve">
+    <value>no es igual a</value>
+  </data>
+  <data name="Arrange_Op_Empty" xml:space="preserve">
+    <value>está vacío</value>
+  </data>
+  <data name="Arrange_Op_NotEmpty" xml:space="preserve">
+    <value>no está vacío</value>
+  </data>
+  <data name="Arrange_Op_Contains" xml:space="preserve">
+    <value>contiene</value>
+  </data>
+  <data name="Arrange_Op_NotContains" xml:space="preserve">
+    <value>no contiene</value>
+  </data>
+  <data name="Arrange_Color_None" xml:space="preserve">
+    <value>Ninguno</value>
+  </data>
+  <data name="Arrange_Color_Red" xml:space="preserve">
+    <value>Rojo</value>
+  </data>
+  <data name="Arrange_Color_Orange" xml:space="preserve">
+    <value>Naranja</value>
+  </data>
+  <data name="Arrange_Color_Yellow" xml:space="preserve">
+    <value>Amarillo</value>
+  </data>
+  <data name="Arrange_Color_Green" xml:space="preserve">
+    <value>Verde</value>
+  </data>
+  <data name="Arrange_Color_Blue" xml:space="preserve">
+    <value>Azul</value>
+  </data>
+  <data name="Arrange_Color_Purple" xml:space="preserve">
+    <value>Morado</value>
+  </data>
+  <data name="Arrange_Color_Gray" xml:space="preserve">
+    <value>Gris</value>
+  </data>
+  <data name="Arrange_Relative_Card" xml:space="preserve">
+    <value>Posición relativa</value>
+  </data>
+  <data name="Arrange_Relative_Horizontal" xml:space="preserve">
+    <value>Horizontal</value>
+  </data>
+  <data name="Arrange_Relative_Vertical" xml:space="preserve">
+    <value>Vertical</value>
+  </data>
+  <data name="Arrange_Relative_Absolute" xml:space="preserve">
+    <value>Absoluta (X/Y)</value>
+  </data>
+  <data name="Arrange_Relative_Label" xml:space="preserve">
+    <value>Borde de la etiqueta</value>
+  </data>
+  <data name="Arrange_Relative_Group" xml:space="preserve">
+    <value>Marco del grupo</value>
+  </data>
+  <data name="Arrange_Relative_Object" xml:space="preserve">
+    <value>Otro objeto</value>
+  </data>
+  <data name="Arrange_Relative_Target" xml:space="preserve">
+    <value>Objeto</value>
+  </data>
+  <data name="Arrange_Relative_Edge" xml:space="preserve">
+    <value>Borde</value>
+  </data>
+  <data name="Arrange_Relative_Offset" xml:space="preserve">
+    <value>Distancia</value>
+  </data>
+  <data name="Arrange_Relative_Hint" xml:space="preserve">
+    <value>El punto de anclaje mantiene esta distancia al borde, también si el objeto de referencia crece o está oculto.</value>
+  </data>
+  <data name="Arrange_Edge_Left" xml:space="preserve">
+    <value>Izquierda</value>
+  </data>
+  <data name="Arrange_Edge_Right" xml:space="preserve">
+    <value>Derecha</value>
+  </data>
+  <data name="Arrange_Edge_Top" xml:space="preserve">
+    <value>Arriba</value>
+  </data>
+  <data name="Arrange_Edge_Bottom" xml:space="preserve">
+    <value>Abajo</value>
+  </data>
+  <data name="Arrange_Group_Count" xml:space="preserve">
+    <value>Objetos en el grupo: {0}</value>
+  </data>
+  <data name="Arrange_Group_Enter" xml:space="preserve">
+    <value>Editar miembros</value>
+  </data>
+  <data name="Arrange_Group_ScaleHint" xml:space="preserve">
+    <value>Cambiar el tamaño escala todos los objetos del grupo.</value>
+  </data>
+</root>

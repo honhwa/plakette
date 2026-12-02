@@ -1,0 +1,335 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Printers_Demo_Name" xml:space="preserve">
+    <value>Demo printer (file)</value>
+  </data>
+  <data name="Printers_Kind_File" xml:space="preserve">
+    <value>File</value>
+  </data>
+  <data name="Printers_Kind_Network" xml:space="preserve">
+    <value>Network</value>
+  </data>
+  <data name="Printers_Kind_System" xml:space="preserve">
+    <value>System queue</value>
+  </data>
+  <data name="Printers_None" xml:space="preserve">
+    <value>No printer</value>
+  </data>
+  <data name="Printers_Platform_Unsupported" xml:space="preserve">
+    <value>Printing through system queues is not available on {0}.</value>
+    <comment>{0} = system name</comment>
+  </data>
+  <data name="Printers_SetUp" xml:space="preserve">
+    <value>Set up a printer</value>
+  </data>
+  <data name="Transport_Queue_Missing" xml:space="preserve">
+    <value>No system queue is set for this printer.</value>
+  </data>
+  <data name="Transport_Network_InvalidAddress" xml:space="preserve">
+    <value>“{0}” is not a valid network address – use host, host:port or [IPv6]:port with a port from 1 to 65535.</value>
+    <comment>{0} = address as entered</comment>
+  </data>
+  <data name="Transport_Network_HostNotFound" xml:space="preserve">
+    <value>The printer address “{0}” could not be found (name unknown in the network).</value>
+    <comment>{0} = host name</comment>
+  </data>
+  <data name="Transport_Network_Refused" xml:space="preserve">
+    <value>The printer {0} refused the connection – check the address and port and whether the printer is switched on.</value>
+    <comment>{0} = host:port</comment>
+  </data>
+  <data name="Transport_Network_Unreachable" xml:space="preserve">
+    <value>The printer {0} cannot be reached over the network.</value>
+    <comment>{0} = host:port</comment>
+  </data>
+  <data name="Transport_Network_Timeout" xml:space="preserve">
+    <value>The printer {0} did not respond within {1} seconds.</value>
+    <comment>{0} = host:port, {1} = seconds</comment>
+  </data>
+  <data name="Transport_Network_ConnectionLost" xml:space="preserve">
+    <value>The connection to the printer {0} was interrupted while sending.</value>
+    <comment>{0} = host:port</comment>
+  </data>
+  <data name="Transport_Network_Failed" xml:space="preserve">
+    <value>Sending to the printer {0} failed: {1} (error {2}).</value>
+    <comment>{0} = host:port, {1} = system message, {2} = error code</comment>
+  </data>
+  <data name="Transport_File_NoPath" xml:space="preserve">
+    <value>No file path is set for this printer.</value>
+  </data>
+  <data name="Transport_File_FolderMissing" xml:space="preserve">
+    <value>The folder “{0}” does not exist.</value>
+    <comment>{0} = folder</comment>
+  </data>
+  <data name="Transport_File_IsLabelFile" xml:space="preserve">
+    <value>ZPL is never written to a .plakette label file (“{0}”) – choose a file ending in .zpl.</value>
+    <comment>{0} = path</comment>
+  </data>
+  <data name="Transport_File_Failed" xml:space="preserve">
+    <value>The file “{0}” could not be written: {1}</value>
+    <comment>{0} = file, {1} = reason</comment>
+  </data>
+  <data name="Spooler_QueueNotFound" xml:space="preserve">
+    <value>The system queue “{0}” does not exist (error {1}).</value>
+    <comment>{0} = queue, {1} = Win32 error code</comment>
+  </data>
+  <data name="Spooler_AccessDenied" xml:space="preserve">
+    <value>Access to the system queue “{0}” was denied (error {1}).</value>
+    <comment>{0} = queue, {1} = Win32 error code</comment>
+  </data>
+  <data name="Spooler_OpenFailed" xml:space="preserve">
+    <value>The system queue “{0}” could not be opened: {1} (error {2}).</value>
+    <comment>{0} = queue, {1} = system message, {2} = Win32 error code</comment>
+  </data>
+  <data name="Spooler_ServiceNotRunning" xml:space="preserve">
+    <value>The Windows print service (Print Spooler) is not running – it has probably crashed. Restart it (Services › Print Spooler), but first delete the waiting print jobs (the files in the folder {0}, administrator rights needed), otherwise they are printed again.</value>
+    <comment>{0} = folder of the waiting print jobs (%SystemRoot%\System32\spool\PRINTERS).</comment>
+  </data>
+  <data name="Spooler_StartFailed" xml:space="preserve">
+    <value>The print job could not be started on “{0}”: {1} (error {2}).</value>
+    <comment>{0} = queue, {1} = system message, {2} = Win32 error code</comment>
+  </data>
+  <data name="Spooler_WriteFailed" xml:space="preserve">
+    <value>Sending to the system queue “{0}” failed: {1} (error {2}).</value>
+    <comment>{0} = queue, {1} = system message, {2} = Win32 error code</comment>
+  </data>
+  <data name="Spooler_EndFailed" xml:space="preserve">
+    <value>The print job on “{0}” could not be completed: {1} (error {2}).</value>
+    <comment>{0} = queue, {1} = system message, {2} = Win32 error code</comment>
+  </data>
+  <data name="Spooler_ListFailed" xml:space="preserve">
+    <value>The system queues could not be listed: {0} (error {1}).</value>
+    <comment>{0} = system message, {1} = Win32 error code</comment>
+  </data>
+  <data name="Cups_NotInstalled" xml:space="preserve">
+    <value>System queues on {0} need CUPS (the commands lp and lpstat were not found) – network printers and files do not need it.</value>
+    <comment>{0} = system name</comment>
+  </data>
+  <data name="Cups_StartFailed" xml:space="preserve">
+    <value>The command “{0}” could not be started: {1}</value>
+    <comment>{0} = command, {1} = system message</comment>
+  </data>
+  <data name="Cups_Timeout" xml:space="preserve">
+    <value>The command “{0}” did not finish within {1} seconds.</value>
+    <comment>{0} = command, {1} = seconds</comment>
+  </data>
+  <data name="Cups_SendFailed" xml:space="preserve">
+    <value>CUPS did not accept the print job for “{0}”: {1} (exit code {2}).</value>
+    <comment>{0} = queue, {1} = message of lp, {2} = exit code</comment>
+  </data>
+  <data name="Cups_ListFailed" xml:space="preserve">
+    <value>The CUPS queues could not be listed: {0} (exit code {1}).</value>
+    <comment>{0} = message of lpstat, {1} = exit code</comment>
+  </data>
+  <data name="Cups_NoDetails" xml:space="preserve">
+    <value>no further details</value>
+    <comment>inserted when lp/lpstat print no message</comment>
+  </data>
+  <data name="Cups_InvalidQueueName" xml:space="preserve">
+    <value>“{0}” is not a valid name for a CUPS queue.</value>
+    <comment>{0} = queue name</comment>
+  </data>
+  <data name="Cups_SchedulerNotRunning" xml:space="preserve">
+    <value>The CUPS print service (cupsd) is not running – system queues on {0} are only available once it has been started.</value>
+    <comment>{0} = system name</comment>
+  </data>
+  <data name="Transport_Network_ResetAfterSend" xml:space="preserve">
+    <value>The printer {0} reset the connection after receiving the data – it is unclear whether the job arrived completely. Check the printer before printing again.</value>
+    <comment>{0} = host:port; all data was written, then the printer reset the connection</comment>
+  </data>
+  <data name="Printers_Section_List" xml:space="preserve">
+    <value>Set-up printers</value>
+  </data>
+  <data name="Printers_Section_Add" xml:space="preserve">
+    <value>Add printer</value>
+  </data>
+  <data name="Printers_Empty_Title" xml:space="preserve">
+    <value>No printer set up yet</value>
+  </data>
+  <data name="Printers_Empty_Text" xml:space="preserve">
+    <value>Add a system queue, a network printer or a file below. Plakette creates the ZPL itself – no printer driver is needed.</value>
+  </data>
+  <data name="Printers_Name" xml:space="preserve">
+    <value>Printer name</value>
+  </data>
+  <data name="Printers_NameTip" xml:space="preserve">
+    <value>Name shown in Plakette – press Enter or leave the field to save it.</value>
+  </data>
+  <data name="Printers_NameEmpty" xml:space="preserve">
+    <value>A printer needs a name – the previous name was kept.</value>
+  </data>
+  <data name="Printers_Default" xml:space="preserve">
+    <value>Default</value>
+  </data>
+  <data name="Printers_SetDefault" xml:space="preserve">
+    <value>Set as default</value>
+  </data>
+  <data name="Printers_SetDefaultTip" xml:space="preserve">
+    <value>Plakette prints on the default printer unless another one is chosen; the status card shows it.</value>
+  </data>
+  <data name="Printers_DefaultSet" xml:space="preserve">
+    <value>“{0}” is now the default printer.</value>
+    <comment>{0} = printer name</comment>
+  </data>
+  <data name="Printers_Resolution" xml:space="preserve">
+    <value>Resolution</value>
+  </data>
+  <data name="Printers_Dpi" xml:space="preserve">
+    <value>{0} dpi</value>
+    <comment>{0} = 203, 300 or 600</comment>
+  </data>
+  <data name="Printers_Target" xml:space="preserve">
+    <value>{0} · {1}</value>
+    <comment>{0} = kind of printer, {1} = queue, host:port or file path</comment>
+  </data>
+  <data name="Printers_DpiMismatch" xml:space="preserve">
+    <value>Label is set up for {0} dpi, printer has {1} dpi</value>
+    <comment>{0} = dpi of the open label, {1} = dpi of the printer</comment>
+  </data>
+  <data name="Printers_DpiMismatchTip" xml:space="preserve">
+    <value>Printing uses the resolution of the label, so it comes out in a different size on this printer. The resolution can be changed in the designer (label properties).</value>
+  </data>
+  <data name="Printers_Test" xml:space="preserve">
+    <value>Print test label</value>
+  </data>
+  <data name="Printers_TestTip" xml:space="preserve">
+    <value>Sends a small fixed test label (50 × 25 mm, {0} dpi) to this printer</value>
+    <comment>{0} = dpi of the printer</comment>
+  </data>
+  <data name="Printers_TestBusy" xml:space="preserve">
+    <value>Printing …</value>
+  </data>
+  <data name="Printers_TestResult" xml:space="preserve">
+    <value>Test label: {0}</value>
+    <comment>{0} = result of the print service</comment>
+  </data>
+  <data name="Printers_TestLabel_Title" xml:space="preserve">
+    <value>Plakette test label</value>
+  </data>
+  <data name="Printers_TestLabel_Details" xml:space="preserve">
+    <value>{0} dpi · {1}</value>
+    <comment>{0} = dpi, {1} = date and time</comment>
+  </data>
+  <data name="Printers_Remove" xml:space="preserve">
+    <value>Remove</value>
+  </data>
+  <data name="Printers_RemoveTip" xml:space="preserve">
+    <value>Remove “{0}” from the printers</value>
+    <comment>{0} = printer name</comment>
+  </data>
+  <data name="Printers_RemoveTitle" xml:space="preserve">
+    <value>Remove printer?</value>
+  </data>
+  <data name="Printers_RemoveQuestion" xml:space="preserve">
+    <value>“{0}” will be removed from the printers set up in Plakette. Labels, files and the printer itself are not affected.</value>
+    <comment>{0} = printer name</comment>
+  </data>
+  <data name="Printers_Removed" xml:space="preserve">
+    <value>“{0}” was removed.</value>
+    <comment>{0} = printer name</comment>
+  </data>
+  <data name="Printers_Added" xml:space="preserve">
+    <value>“{0}” was added.</value>
+    <comment>{0} = printer name</comment>
+  </data>
+  <data name="Printers_AlreadySetUp" xml:space="preserve">
+    <value>“{0}” is already set up as “{1}”.</value>
+    <comment>{0} = queue, address or file, {1} = name of the existing printer</comment>
+  </data>
+  <data name="Printers_Add" xml:space="preserve">
+    <value>Add</value>
+  </data>
+  <data name="Printers_System_Text" xml:space="preserve">
+    <value>A printer set up in the operating system (Windows spooler or CUPS). Plakette sends the ZPL unchanged (raw).</value>
+  </data>
+  <data name="Printers_System_Choose" xml:space="preserve">
+    <value>Choose a system queue</value>
+  </data>
+  <data name="Printers_System_Loading" xml:space="preserve">
+    <value>Reading the system queues …</value>
+  </data>
+  <data name="Printers_System_Empty" xml:space="preserve">
+    <value>No system queues were found on this computer.</value>
+  </data>
+  <data name="Printers_System_Refresh" xml:space="preserve">
+    <value>Read the list again</value>
+  </data>
+  <data name="Printers_System_IsDefault" xml:space="preserve">
+    <value>{0} (system default)</value>
+    <comment>{0} = queue name</comment>
+  </data>
+  <data name="Printers_Network_Title" xml:space="preserve">
+    <value>Network printer</value>
+  </data>
+  <data name="Printers_Network_Text" xml:space="preserve">
+    <value>A printer with its own network connection. Plakette sends the ZPL over TCP, to port 9100 unless another port is given.</value>
+  </data>
+  <data name="Printers_Network_Host" xml:space="preserve">
+    <value>Host name or IP address</value>
+  </data>
+  <data name="Printers_Network_HostPlaceholder" xml:space="preserve">
+    <value>e.g. 192.168.1.50 or printer.local</value>
+  </data>
+  <data name="Printers_Network_Port" xml:space="preserve">
+    <value>Port</value>
+  </data>
+  <data name="Printers_Network_HostMissing" xml:space="preserve">
+    <value>Enter the host name or IP address of the printer.</value>
+  </data>
+  <data name="Printers_File_Title" xml:space="preserve">
+    <value>ZPL file</value>
+  </data>
+  <data name="Printers_File_Text" xml:space="preserve">
+    <value>Writes the ZPL to a file instead of a printer – for testing or for other programs. Each print replaces the file.</value>
+  </data>
+  <data name="Printers_File_Path" xml:space="preserve">
+    <value>Path of the .zpl file</value>
+  </data>
+  <data name="Printers_File_Browse" xml:space="preserve">
+    <value>Browse …</value>
+  </data>
+  <data name="Printers_File_DialogTitle" xml:space="preserve">
+    <value>Choose the file for the ZPL output</value>
+  </data>
+  <data name="Printers_File_SuggestedName" xml:space="preserve">
+    <value>labels.zpl</value>
+    <comment>file name suggested in the save dialog</comment>
+  </data>
+  <data name="Printers_File_PathMissing" xml:space="preserve">
+    <value>Enter the path of the .zpl file.</value>
+  </data>
+  <data name="Printers_File_PathInvalid" xml:space="preserve">
+    <value>“{0}” is not a valid file path.</value>
+    <comment>{0} = path as entered</comment>
+  </data>
+  <data name="Printers_File_IsFolder" xml:space="preserve">
+    <value>“{0}” is a folder – enter the path of a file, e.g. with “.zpl” at the end.</value>
+    <comment>{0} = path as entered</comment>
+  </data>
+  <data name="Printers_Demo_PlatformName" xml:space="preserve">
+    <value>Demo</value>
+  </data>
+  <data name="Printers_Demo_QueueShipping" xml:space="preserve">
+    <value>Label printer shipping</value>
+  </data>
+  <data name="Printers_Demo_QueueStock" xml:space="preserve">
+    <value>Label printer warehouse</value>
+  </data>
+  <data name="Printers_Demo_NoSend" xml:space="preserve">
+    <value>Demo queues do not print – they only exist for the screenshots.</value>
+  </data>
+  <data name="Printers_File_PathRelative" xml:space="preserve">
+    <value>“{0}” is not a full path – please enter the complete path including the drive or starting with “/”, e.g. via “Browse”.</value>
+  </data>
+  <data name="Printers_Demo_NetworkName" xml:space="preserve">
+    <value>Label printer office</value>
+  </data>
+  <data name="Printers_TestCancelled" xml:space="preserve">
+    <value>The test label was cancelled. Part of it may already have reached the printer.</value>
+    <comment>Notice after closing the window cancelled a running test label</comment>
+  </data>
+</root>

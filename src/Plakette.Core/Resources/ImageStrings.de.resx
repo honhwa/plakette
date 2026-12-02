@@ -1,0 +1,326 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Image_Error_Damaged" xml:space="preserve">
+    <value>Die Bilddaten sind beschädigt oder unvollständig.</value>
+  </data>
+  <data name="Image_Error_Format" xml:space="preserve">
+    <value>Das Bildformat wird nicht unterstützt (möglich sind PNG, JPEG, BMP, GIF, TIFF, WebP, ICO, PCX, PSD, TGA, PNM, JPEG 2000, Fax, SVG, PDF, EMF/WMF).</value>
+  </data>
+  <data name="Image_Error_FileTooLarge" xml:space="preserve">
+    <value>Die Bilddatei ist größer als {0} MB.</value>
+  </data>
+  <data name="Image_Error_TooLargeToDecode" xml:space="preserve">
+    <value>Das Bild ist zu groß zum Lesen (höchstens {0} Millionen Pixel).</value>
+  </data>
+  <data name="Image_Error_PageMissing" xml:space="preserve">
+    <value>Die Datei hat {0} Seite(n); Seite {1} gibt es nicht.</value>
+  </data>
+  <data name="Image_Error_PdfPassword" xml:space="preserve">
+    <value>Die PDF-Datei ist mit einem Passwort geschützt.</value>
+  </data>
+  <data name="Image_Error_PdfUnavailable" xml:space="preserve">
+    <value>PDF-Bilder lassen sich nicht darstellen: Die PDF-Bibliothek ließ sich nicht laden ({0}).</value>
+  </data>
+  <data name="Image_Error_MetafileWindowsOnly" xml:space="preserve">
+    <value>EMF- und WMF-Bilder lassen sich nur unter Windows darstellen.</value>
+  </data>
+  <data name="Image_Error_SvgUnsafe" xml:space="preserve">
+    <value>Die SVG-Datei lässt sich nicht verwenden: Sie ist zu komplex oder enthält Entitäten.</value>
+  </data>
+  <data name="Image_Error_AssetMissing" xml:space="preserve">
+    <value>Die eingebettete Datei „{0}“ fehlt in der Etikettdatei.</value>
+  </data>
+  <data name="Image_Error_VariableEmpty" xml:space="preserve">
+    <value>Die Datenquelle liefert kein Bild (leerer Wert).</value>
+  </data>
+  <data name="Image_Error_NoNetwork" xml:space="preserve">
+    <value>Bilder werden nicht aus dem Netz geladen; bitte einen Dateipfad verwenden.</value>
+  </data>
+  <data name="Image_Error_RelativeUnsaved" xml:space="preserve">
+    <value>Der Bildpfad „{0}“ ist relativ, das Etikett ist aber noch nicht gespeichert.</value>
+  </data>
+  <data name="Image_Error_FileMissing" xml:space="preserve">
+    <value>Die Bilddatei „{0}“ gibt es nicht.</value>
+  </data>
+  <data name="Image_Error_FileRead" xml:space="preserve">
+    <value>Die Bilddatei „{0}“ lässt sich nicht lesen: {1}</value>
+  </data>
+  <data name="Image_Zpl_BackgroundError" xml:space="preserve">
+    <value>Hintergrund des Etiketts: {0}</value>
+  </data>
+  <data name="Image_Error_Color" xml:space="preserve">
+    <value>Farbe als #RRGGBB oder #AARRGGBB eingeben.</value>
+  </data>
+  <data name="Image_Props_Fit" xml:space="preserve">
+    <value>Einpassen</value>
+  </data>
+  <data name="Image_Fit_Stretch" xml:space="preserve">
+    <value>Auf die Rahmengröße strecken</value>
+  </data>
+  <data name="Image_Fit_KeepOriginal" xml:space="preserve">
+    <value>Originalgröße beibehalten</value>
+  </data>
+  <data name="Image_Fit_Proportional" xml:space="preserve">
+    <value>Proportional einpassen</value>
+  </data>
+  <data name="Image_Fit_ProportionalFill" xml:space="preserve">
+    <value>Proportional füllen (Überstand beschneiden)</value>
+  </data>
+  <data name="Image_Fit_Tile" xml:space="preserve">
+    <value>Kacheln</value>
+  </data>
+  <data name="Image_Props_KeepAspect" xml:space="preserve">
+    <value>Seitenverhältnis beibehalten</value>
+  </data>
+  <data name="Image_Props_Clip" xml:space="preserve">
+    <value>Auf den Rahmen beschneiden</value>
+  </data>
+  <data name="Image_Props_OriginalSize" xml:space="preserve">
+    <value>Originalgröße: {0} × {1} {2} ({3} × {4} Pixel)</value>
+  </data>
+  <data name="Image_Props_OriginalSizeVector" xml:space="preserve">
+    <value>Originalgröße: {0} × {1} {2} (Vektor)</value>
+  </data>
+  <data name="Image_Props_OriginalSizeStored" xml:space="preserve">
+    <value>Originalgröße beim Einfügen: {0} × {1} {2}</value>
+  </data>
+  <data name="Image_Props_ResetSize" xml:space="preserve">
+    <value>Auf Originalgröße zurücksetzen</value>
+  </data>
+  <data name="Image_Props_SourceCard" xml:space="preserve">
+    <value>Bildquelle</value>
+  </data>
+  <data name="Image_Props_Source" xml:space="preserve">
+    <value>Quelle</value>
+  </data>
+  <data name="Image_Source_Embedded" xml:space="preserve">
+    <value>Im Etikett eingebettet</value>
+  </data>
+  <data name="Image_Source_Linked" xml:space="preserve">
+    <value>Verknüpfte Datei</value>
+  </data>
+  <data name="Image_Source_DataSource" xml:space="preserve">
+    <value>Aus einer Datenquelle (variables Bild)</value>
+  </data>
+  <data name="Image_Props_Embedded" xml:space="preserve">
+    <value>Eingebettet: {0} ({1} KB)</value>
+  </data>
+  <data name="Image_Props_NoImage" xml:space="preserve">
+    <value>Noch kein Bild.</value>
+  </data>
+  <data name="Image_Props_Paste" xml:space="preserve">
+    <value>Aus der Zwischenablage einfügen</value>
+  </data>
+  <data name="Image_Props_SaveEmbedded" xml:space="preserve">
+    <value>Eingebettetes Bild als Datei speichern …</value>
+  </data>
+  <data name="Image_Props_RemoveEmbedded" xml:space="preserve">
+    <value>Eingebettetes Bild entfernen</value>
+  </data>
+  <data name="Image_Props_Edit" xml:space="preserve">
+    <value>Bild bearbeiten …</value>
+  </data>
+  <data name="Image_Props_Path" xml:space="preserve">
+    <value>Datei</value>
+  </data>
+  <data name="Image_Props_PathHint" xml:space="preserve">
+    <value>Absolut oder relativ zur Etikettdatei. Eine geänderte Datei wird neu gelesen.</value>
+  </data>
+  <data name="Image_Props_ChooseFile" xml:space="preserve">
+    <value>Datei wählen …</value>
+  </data>
+  <data name="Image_Props_Embed" xml:space="preserve">
+    <value>Bild im Etikett einbetten</value>
+  </data>
+  <data name="Image_Props_Value" xml:space="preserve">
+    <value>Bild aus Daten</value>
+  </data>
+  <data name="Image_Props_ValueHint" xml:space="preserve">
+    <value>Platzhalter wie {0}: Die Datenquelle liefert einen Dateipfad oder das Bild als Base64 (auch als data:-URI).</value>
+  </data>
+  <data name="Image_Props_Page" xml:space="preserve">
+    <value>Seite (TIFF, PDF)</value>
+  </data>
+  <data name="Image_Props_PageCount" xml:space="preserve">
+    <value>Die Datei hat {0} Seiten.</value>
+  </data>
+  <data name="Image_Props_StyleCard" xml:space="preserve">
+    <value>Bilddarstellung</value>
+  </data>
+  <data name="Image_Props_Dither" xml:space="preserve">
+    <value>Rastern</value>
+  </data>
+  <data name="Image_Dither_FloydSteinberg" xml:space="preserve">
+    <value>Fehlerdiffusion (Floyd-Steinberg)</value>
+  </data>
+  <data name="Image_Dither_Threshold" xml:space="preserve">
+    <value>Schwelle (schwarz und weiß)</value>
+  </data>
+  <data name="Image_Dither_Ordered" xml:space="preserve">
+    <value>Geordnet (Bayer)</value>
+  </data>
+  <data name="Image_Props_MirrorH" xml:space="preserve">
+    <value>Waagerecht spiegeln</value>
+  </data>
+  <data name="Image_Props_MirrorV" xml:space="preserve">
+    <value>Senkrecht spiegeln</value>
+  </data>
+  <data name="Image_Props_Colorize" xml:space="preserve">
+    <value>Bildfarbe erzwingen</value>
+  </data>
+  <data name="Image_Props_Color" xml:space="preserve">
+    <value>Farbe (#RRGGBB, leer = schwarz)</value>
+  </data>
+  <data name="Image_Props_Store" xml:space="preserve">
+    <value>An den Drucker senden</value>
+  </data>
+  <data name="Image_Store_Inline" xml:space="preserve">
+    <value>Mit jedem Etikett (^GFA)</value>
+  </data>
+  <data name="Image_Store_Ram" xml:space="preserve">
+    <value>Einmal im Drucker ablegen: RAM (R:)</value>
+  </data>
+  <data name="Image_Store_Flash" xml:space="preserve">
+    <value>Einmal im Drucker ablegen: Flash (E:)</value>
+  </data>
+  <data name="Image_Store_Card" xml:space="preserve">
+    <value>Einmal im Drucker ablegen: Speicherkarte (B:)</value>
+  </data>
+  <data name="Image_Background_Card" xml:space="preserve">
+    <value>Hintergrund</value>
+  </data>
+  <data name="Image_Background_Enabled" xml:space="preserve">
+    <value>Hintergrund verwenden</value>
+  </data>
+  <data name="Image_Background_Color" xml:space="preserve">
+    <value>Materialfarbe (#RRGGBB, nur im Designer)</value>
+  </data>
+  <data name="Image_Background_Fit" xml:space="preserve">
+    <value>Lage des Bildes</value>
+  </data>
+  <data name="Image_BgFit_Center" xml:space="preserve">
+    <value>Zentriert (Originalgröße)</value>
+  </data>
+  <data name="Image_BgFit_Fit" xml:space="preserve">
+    <value>Eingepasst</value>
+  </data>
+  <data name="Image_BgFit_Stretch" xml:space="preserve">
+    <value>Gestreckt</value>
+  </data>
+  <data name="Image_BgFit_Tile" xml:space="preserve">
+    <value>Gekachelt</value>
+  </data>
+  <data name="Image_Background_Rotation" xml:space="preserve">
+    <value>Drehung des Bildes</value>
+  </data>
+  <data name="Image_Background_Print" xml:space="preserve">
+    <value>Hintergrundbild mitdrucken</value>
+  </data>
+  <data name="Image_Background_File" xml:space="preserve">
+    <value>Verknüpfte Datei: {0}</value>
+  </data>
+  <data name="Image_Background_LinkFile" xml:space="preserve">
+    <value>Bilddatei verknüpfen …</value>
+  </data>
+  <data name="Image_Background_Remove" xml:space="preserve">
+    <value>Bild entfernen</value>
+  </data>
+  <data name="Image_Designer_NothingToEmbed" xml:space="preserve">
+    <value>Es gibt keine verknüpfte Datei, die sich einbetten ließe.</value>
+  </data>
+  <data name="Image_Designer_Saved" xml:space="preserve">
+    <value>Bild gespeichert: {0}</value>
+  </data>
+  <data name="Image_Designer_SaveTitle" xml:space="preserve">
+    <value>Bild speichern</value>
+  </data>
+  <data name="Image_Designer_LinkTitle" xml:space="preserve">
+    <value>Bilddatei verknüpfen</value>
+  </data>
+  <data name="Image_Designer_FileType" xml:space="preserve">
+    <value>Alle Bilder</value>
+  </data>
+  <data name="Image_Designer_ClipboardEmpty" xml:space="preserve">
+    <value>Die Zwischenablage enthält kein Bild.</value>
+  </data>
+  <data name="Image_Designer_ClipboardName" xml:space="preserve">
+    <value>Zwischenablage.png</value>
+  </data>
+  <data name="Image_Designer_LinkLocalOnly" xml:space="preserve">
+    <value>Verknüpfen lassen sich nur Dateien auf diesem Rechner oder einem Netzlaufwerk.</value>
+  </data>
+  <data name="Image_Insert_Linked" xml:space="preserve">
+    <value>Verknüpftes Bild …</value>
+  </data>
+  <data name="Image_Insert_Paste" xml:space="preserve">
+    <value>Bild aus der Zwischenablage</value>
+  </data>
+  <data name="Image_Editor_Title" xml:space="preserve">
+    <value>Bild bearbeiten</value>
+  </data>
+  <data name="Image_Editor_RotateLeft" xml:space="preserve">
+    <value>Nach links drehen</value>
+  </data>
+  <data name="Image_Editor_RotateRight" xml:space="preserve">
+    <value>Nach rechts drehen</value>
+  </data>
+  <data name="Image_Editor_FlipHorizontal" xml:space="preserve">
+    <value>Waagerecht spiegeln</value>
+  </data>
+  <data name="Image_Editor_FlipVertical" xml:space="preserve">
+    <value>Senkrecht spiegeln</value>
+  </data>
+  <data name="Image_Editor_CropLeft" xml:space="preserve">
+    <value>Links abschneiden (%)</value>
+  </data>
+  <data name="Image_Editor_CropTop" xml:space="preserve">
+    <value>Oben abschneiden (%)</value>
+  </data>
+  <data name="Image_Editor_CropRight" xml:space="preserve">
+    <value>Rechts abschneiden (%)</value>
+  </data>
+  <data name="Image_Editor_CropBottom" xml:space="preserve">
+    <value>Unten abschneiden (%)</value>
+  </data>
+  <data name="Image_Editor_Brightness" xml:space="preserve">
+    <value>Helligkeit</value>
+  </data>
+  <data name="Image_Editor_Contrast" xml:space="preserve">
+    <value>Kontrast</value>
+  </data>
+  <data name="Image_Editor_Grayscale" xml:space="preserve">
+    <value>Graustufen</value>
+  </data>
+  <data name="Image_Editor_Invert" xml:space="preserve">
+    <value>Farben umkehren</value>
+  </data>
+  <data name="Image_Editor_Apply" xml:space="preserve">
+    <value>Übernehmen</value>
+  </data>
+  <data name="Image_Dither_Auto" xml:space="preserve">
+    <value>Automatisch (Schwelle für Strichbilder, Fehlerdiffusion für Fotos)</value>
+  </data>
+  <data name="Image_Props_ClipCard" xml:space="preserve">
+    <value>Beschnittkonturen</value>
+  </data>
+  <data name="Image_Props_ClipContours" xml:space="preserve">
+    <value>Konturen</value>
+  </data>
+  <data name="Image_Props_ClipHint" xml:space="preserve">
+    <value>Eine Ecke „x; y“ je Zeile in {0}, relativ zum Bildrahmen; eine Leerzeile beginnt die nächste Kontur. Gezeigt und gedruckt wird nur, was innen liegt.</value>
+  </data>
+  <data name="Image_Props_ClipInvalid" xml:space="preserve">
+    <value>Jede Kontur braucht mindestens drei Ecken „x; y“ innerhalb des Etiketts.</value>
+  </data>
+  <data name="Image_Props_ClipFrame" xml:space="preserve">
+    <value>Rahmen als Kontur</value>
+  </data>
+  <data name="Image_Props_ClipRemove" xml:space="preserve">
+    <value>Konturen entfernen</value>
+  </data>
+</root>

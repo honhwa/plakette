@@ -1,0 +1,851 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <!-- Französisch (fr): maschinell vorübersetzt (Claude, 2026-11-27), Fachbegriffe nach docs/glossary.csv.
+       NOCH NICHT GEGENGELESEN – vor dem ersten öffentlichen Release liest ein Muttersprachler jede Zeile gegen.
+       Schlüssel und Platzhalter wie in der englischen Datei; LocalizationTests prüft beides. -->
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Designer_DocumentSummary" xml:space="preserve">
+    <value>{0} × {1} {2} · {3} ppp · objets : {4} · variables : {5}</value>
+  </data>
+  <data name="Barcode_Empty" xml:space="preserve">
+    <value>Le code-barres n’a pas de contenu.</value>
+  </data>
+  <data name="Barcode_AsciiOnly" xml:space="preserve">
+    <value>Le caractère « {0} » ne peut pas être codé : seuls les caractères ASCII sont autorisés.</value>
+  </data>
+  <data name="Barcode_Code39_Character" xml:space="preserve">
+    <value>Le caractère « {0} » n’est pas autorisé en Code 39 (autorisés : A–Z, 0–9, espace et - . $ / + %).</value>
+  </data>
+  <data name="Barcode_DigitsOnly" xml:space="preserve">
+    <value>Seuls les chiffres sont autorisés ; « {0} » n’est pas un chiffre.</value>
+  </data>
+  <data name="Barcode_Ean13_Length" xml:space="preserve">
+    <value>EAN-13 nécessite 12 chiffres (la clé de contrôle est ajoutée) ou 13 chiffres avec une clé de contrôle correcte ; le contenu en a {0}.</value>
+  </data>
+  <data name="Barcode_Ean8_Length" xml:space="preserve">
+    <value>EAN-8 nécessite 7 chiffres (la clé de contrôle est ajoutée) ou 8 chiffres avec une clé de contrôle correcte ; le contenu en a {0}.</value>
+  </data>
+  <data name="Barcode_UpcA_Length" xml:space="preserve">
+    <value>UPC-A nécessite 11 chiffres (la clé de contrôle est ajoutée) ou 12 chiffres avec une clé de contrôle correcte ; le contenu en a {0}.</value>
+  </data>
+  <data name="Barcode_UpcE_Length" xml:space="preserve">
+    <value>UPC-E nécessite 6 à 8 chiffres (6 chiffres, système de numérotation + 6 chiffres, ou les deux avec clé de contrôle) ; le contenu en a {0}.</value>
+  </data>
+  <data name="Barcode_UpcE_NumberSystem" xml:space="preserve">
+    <value>UPC-E doit commencer par le système de numérotation 0 ou 1.</value>
+  </data>
+  <data name="Barcode_CheckDigitWrong" xml:space="preserve">
+    <value>La clé de contrôle est fausse : {0} attendu, {1} trouvé.</value>
+  </data>
+  <data name="Barcode_Itf_Even" xml:space="preserve">
+    <value>Interleaved 2 of 5 nécessite un nombre pair de chiffres ; le contenu en a {0}.</value>
+  </data>
+  <data name="Barcode_Itf_OddWithCheckDigit" xml:space="preserve">
+    <value>Avec clé de contrôle, Interleaved 2 of 5 nécessite un nombre impair de chiffres (la clé le rend pair) ; le contenu en a {0}.</value>
+  </data>
+  <data name="Barcode_Codabar_StartStop" xml:space="preserve">
+    <value>Codabar doit commencer et finir par un caractère de début/fin A, B, C ou D.</value>
+  </data>
+  <data name="Barcode_Codabar_Character" xml:space="preserve">
+    <value>Le caractère « {0} » n’est pas autorisé en Codabar (autorisés entre début et fin : 0–9 et - $ : / . +).</value>
+  </data>
+  <data name="Barcode_Gs1_Syntax" xml:space="preserve">
+    <value>Le contenu GS1 doit commencer par un identifiant d’application entre parenthèses, p. ex. (01)09521234543213(10)ABC.</value>
+  </data>
+  <data name="Barcode_EncodeFailed" xml:space="preserve">
+    <value>Le contenu ne peut pas être codé en code-barres : {0}</value>
+  </data>
+  <data name="Barcode_LibraryUnavailable" xml:space="preserve">
+    <value>Impossible de créer des codes-barres : la bibliothèque zxing-cpp n’a pas pu être chargée ({0}).</value>
+  </data>
+  <data name="Render_ImageMissing" xml:space="preserve">
+    <value>L’image n’a pas de données.</value>
+  </data>
+  <data name="Render_ImageInvalid" xml:space="preserve">
+    <value>Les données de l’image sont illisibles (PNG ou JPEG attendu).</value>
+  </data>
+  <data name="Render_TooLarge" xml:space="preserve">
+    <value>L’image serait trop grande ({0} × {1} pixels).</value>
+  </data>
+  <data name="Render_FontMissing" xml:space="preserve">
+    <value>La police intégrée {0} est manquante.</value>
+  </data>
+  <data name="Barcode_InvalidText" xml:space="preserve">
+    <value>Le contenu comporte un caractère endommagé à la position {0} (paire de substitution Unicode incomplète).</value>
+  </data>
+  <data name="Barcode_Codabar_NoData" xml:space="preserve">
+    <value>Codabar exige au moins un caractère de données entre les caractères de début et de fin.</value>
+  </data>
+  <data name="Barcode_TooLong" xml:space="preserve">
+    <value>Le contenu est trop long pour ce type de code-barres ({0} caractères au maximum).</value>
+  </data>
+  <data name="Barcode_TooShort" xml:space="preserve">
+    <value>Le contenu est trop court pour ce type de code-barres ({0} caractères au minimum).</value>
+  </data>
+  <data name="Barcode_TooLongCapacity" xml:space="preserve">
+    <value>Le contenu est trop long pour ce type de code-barres.</value>
+  </data>
+  <data name="Barcode_Gs1_Control" xml:space="preserve">
+    <value>Un contenu GS1 ne doit pas contenir de caractères de contrôle.</value>
+  </data>
+  <data name="Barcode_Gs1_AiFormat" xml:space="preserve">
+    <value>« ({0}) » n’est pas un identifiant d’application : il faut 2 à 4 chiffres.</value>
+  </data>
+  <data name="Barcode_Gs1_EmptyData" xml:space="preserve">
+    <value>L’identifiant d’application ({0}) n’a pas de données.</value>
+  </data>
+  <data name="Barcode_Gs1_Digits" xml:space="preserve">
+    <value>Les données de l’identifiant d’application ({0}) ne peuvent contenir que des chiffres – lu : « {1} ». Si la valeur vient d’Excel sous forme de nombre (par exemple 3,40123E+17), formatez la colonne en texte dans Excel.</value>
+  </data>
+  <data name="Barcode_Gs1_FixedLength" xml:space="preserve">
+    <value>Les données de l’identifiant d’application ({0}) exigent exactement {1} chiffres ; le contenu en a {2}.</value>
+  </data>
+  <data name="Barcode_Gs1_AiLength" xml:space="preserve">
+    <value>Les données de l’identifiant d’application ({0}) ont une longueur non valide.</value>
+  </data>
+  <data name="Barcode_Gs1_UnknownAi" xml:space="preserve">
+    <value>({0}) n’est pas un identifiant d’application GS1 connu.</value>
+  </data>
+  <data name="Barcode_Gs1_CheckDigit" xml:space="preserve">
+    <value>Le chiffre de contrôle de l’identifiant d’application ({0}) est faux : attendu {1}, trouvé {2}.</value>
+  </data>
+  <data name="Barcode_Gs1_Character" xml:space="preserve">
+    <value>Les données de l’identifiant d’application ({0}) contiennent le caractère {1}, interdit en GS1 (jeu de caractères 82 : A–Z, a–z, chiffres et !"%&amp;'()*+,-./:;&lt;=&gt;?_).</value>
+  </data>
+  <data name="Barcode_Gs1_Date" xml:space="preserve">
+    <value>L’identifiant d’application ({0}) exige une date valide au format AAMMJJ ; « {1} » n’en est pas une.</value>
+  </data>
+  <data name="Barcode_Gs1_DateTime" xml:space="preserve">
+    <value>L’identifiant d’application ({0}) exige une date et une heure valides au format AAMMJJHHMM ; « {1} » n’en est pas une.</value>
+  </data>
+  <data name="Render_ImageSourceTooLarge" xml:space="preserve">
+    <value>Le fichier image a trop de pixels ({0} × {1}) ; {2} millions au maximum sont pris en charge.</value>
+  </data>
+  <data name="Barcode_UpcE_ZeroSuppression" xml:space="preserve">
+    <value>Les six chiffres UPC-E {0} ne forment pas une suppression de zéros valide : si le dernier chiffre est {1}, le chiffre {2} doit être compris entre {3} et 9.</value>
+  </data>
+  <data name="Barcode_Gs1_Parenthesis" xml:space="preserve">
+    <value>Les données de l’identifiant d’application ({0}) contiennent une parenthèse. Les parenthèses délimitent uniquement les identifiants d’application et ne peuvent pas faire partie des données.</value>
+  </data>
+  <data name="Barcode_UnknownType" xml:space="preserve">
+    <value>Type de code-barres inconnu.</value>
+  </data>
+  <data name="Designer_Command_New" xml:space="preserve">
+    <value>Nouvelle étiquette</value>
+  </data>
+  <data name="Designer_Command_Open" xml:space="preserve">
+    <value>Ouvrir une étiquette</value>
+  </data>
+  <data name="Designer_Command_Save" xml:space="preserve">
+    <value>Enregistrer l’étiquette</value>
+  </data>
+  <data name="Designer_Command_Undo" xml:space="preserve">
+    <value>Annuler</value>
+  </data>
+  <data name="Designer_Command_Redo" xml:space="preserve">
+    <value>Rétablir</value>
+  </data>
+  <data name="Designer_Command_Insert" xml:space="preserve">
+    <value>Insérer</value>
+  </data>
+  <data name="Designer_Command_InsertTip" xml:space="preserve">
+    <value>Insérer un objet au milieu de l’étiquette</value>
+  </data>
+  <data name="Designer_Command_Align" xml:space="preserve">
+    <value>Aligner</value>
+  </data>
+  <data name="Designer_Align_Left" xml:space="preserve">
+    <value>À gauche</value>
+  </data>
+  <data name="Designer_Align_CenterH" xml:space="preserve">
+    <value>Centrer horizontalement</value>
+  </data>
+  <data name="Designer_Align_Right" xml:space="preserve">
+    <value>À droite</value>
+  </data>
+  <data name="Designer_Align_Top" xml:space="preserve">
+    <value>En haut</value>
+  </data>
+  <data name="Designer_Align_CenterV" xml:space="preserve">
+    <value>Centrer verticalement</value>
+  </data>
+  <data name="Designer_Align_Bottom" xml:space="preserve">
+    <value>En bas</value>
+  </data>
+  <data name="Designer_Command_Forward" xml:space="preserve">
+    <value>Avancer</value>
+  </data>
+  <data name="Designer_Command_Backward" xml:space="preserve">
+    <value>Reculer</value>
+  </data>
+  <data name="Designer_Command_Rotate" xml:space="preserve">
+    <value>Faire pivoter de 90°</value>
+  </data>
+  <data name="Designer_Command_Duplicate" xml:space="preserve">
+    <value>Dupliquer</value>
+  </data>
+  <data name="Designer_Command_Delete" xml:space="preserve">
+    <value>Supprimer</value>
+  </data>
+  <data name="Designer_Command_Rename" xml:space="preserve">
+    <value>Renommer</value>
+  </data>
+  <data name="Designer_Command_SelectAll" xml:space="preserve">
+    <value>Tout sélectionner</value>
+  </data>
+  <data name="Designer_Command_Fit" xml:space="preserve">
+    <value>Ajuster à la fenêtre</value>
+  </data>
+  <data name="Designer_Zoom" xml:space="preserve">
+    <value>Zoom</value>
+  </data>
+  <data name="Designer_Zoom_Percent" xml:space="preserve">
+    <value>{0} %</value>
+  </data>
+  <data name="Designer_Canvas" xml:space="preserve">
+    <value>Surface de travail de l’étiquette</value>
+  </data>
+  <data name="Designer_Type_Text" xml:space="preserve">
+    <value>Texte</value>
+  </data>
+  <data name="Designer_Type_Barcode" xml:space="preserve">
+    <value>Code-barres</value>
+  </data>
+  <data name="Designer_Type_Line" xml:space="preserve">
+    <value>Ligne</value>
+  </data>
+  <data name="Designer_Type_Rectangle" xml:space="preserve">
+    <value>Rectangle</value>
+  </data>
+  <data name="Designer_Type_Ellipse" xml:space="preserve">
+    <value>Ellipse</value>
+  </data>
+  <data name="Designer_Type_Image" xml:space="preserve">
+    <value>Image</value>
+  </data>
+  <data name="Designer_Insert_Image" xml:space="preserve">
+    <value>Image …</value>
+  </data>
+  <data name="Designer_ItemName" xml:space="preserve">
+    <value>{0} {1}</value>
+  </data>
+  <data name="Designer_Locked" xml:space="preserve">
+    <value>verrouillé</value>
+  </data>
+  <data name="Designer_Objects" xml:space="preserve">
+    <value>Objets</value>
+  </data>
+  <data name="Designer_Objects_Empty" xml:space="preserve">
+    <value>Aucun objet pour l’instant – ajoutez-en avec « Insérer ».</value>
+  </data>
+  <data name="Designer_Variables" xml:space="preserve">
+    <value>Variables</value>
+  </data>
+  <data name="Designer_Variables_Empty" xml:space="preserve">
+    <value>Aucune variable. Ajoutez-en une avec + et utilisez-la comme {0} dans un contenu.</value>
+  </data>
+  <data name="Designer_Variable_Add" xml:space="preserve">
+    <value>Ajouter une variable</value>
+  </data>
+  <data name="Designer_Variable_Delete" xml:space="preserve">
+    <value>Supprimer la variable</value>
+  </data>
+  <data name="Designer_VariableType_Prompt" xml:space="preserve">
+    <value>Invite de saisie</value>
+  </data>
+  <data name="Designer_VariableType_Counter" xml:space="preserve">
+    <value>Compteur</value>
+  </data>
+  <data name="Designer_VariableType_DateTime" xml:space="preserve">
+    <value>Date/heure</value>
+  </data>
+  <data name="Designer_NewVariable_Prompt" xml:space="preserve">
+    <value>Saisie</value>
+  </data>
+  <data name="Designer_NewVariable_Counter" xml:space="preserve">
+    <value>Compteur</value>
+  </data>
+  <data name="Designer_NewVariable_DateTime" xml:space="preserve">
+    <value>Date</value>
+  </data>
+  <data name="Designer_Props_NothingSelected" xml:space="preserve">
+    <value>Rien de sélectionné – propriétés de l’étiquette :</value>
+  </data>
+  <data name="Designer_Props_Label" xml:space="preserve">
+    <value>Étiquette</value>
+  </data>
+  <data name="Designer_Props_Width" xml:space="preserve">
+    <value>Largeur</value>
+  </data>
+  <data name="Designer_Props_Height" xml:space="preserve">
+    <value>Hauteur</value>
+  </data>
+  <data name="Designer_Props_Resolution" xml:space="preserve">
+    <value>Résolution</value>
+  </data>
+  <data name="Designer_Props_Dpi" xml:space="preserve">
+    <value>{0} ppp</value>
+  </data>
+  <data name="Designer_Props_Media" xml:space="preserve">
+    <value>Support</value>
+  </data>
+  <data name="Designer_Media_Gap" xml:space="preserve">
+    <value>Prédécoupées avec espace</value>
+  </data>
+  <data name="Designer_Media_Continuous" xml:space="preserve">
+    <value>Support continu</value>
+  </data>
+  <data name="Designer_Media_BlackMark" xml:space="preserve">
+    <value>Prédécoupées, marque noire</value>
+  </data>
+  <data name="Designer_Props_Printing" xml:space="preserve">
+    <value>Impression</value>
+  </data>
+  <data name="Designer_Props_Darkness" xml:space="preserve">
+    <value>Noirceur (0–30)</value>
+  </data>
+  <data name="Designer_Props_Speed" xml:space="preserve">
+    <value>Vitesse d’impression</value>
+  </data>
+  <data name="Designer_Props_SpeedUnit" xml:space="preserve">
+    <value>po/s</value>
+  </data>
+  <data name="Designer_Props_PrinterDefault" xml:space="preserve">
+    <value>Réglage de l’imprimante</value>
+  </data>
+  <data name="Designer_Props_Rotate180" xml:space="preserve">
+    <value>Imprimer pivotée de 180°</value>
+  </data>
+  <data name="Designer_Props_OffsetX" xml:space="preserve">
+    <value>Décalage à droite</value>
+  </data>
+  <data name="Designer_Props_OffsetY" xml:space="preserve">
+    <value>Décalage vers le bas</value>
+  </data>
+  <data name="Designer_Props_DocumentCard" xml:space="preserve">
+    <value>Document</value>
+  </data>
+  <data name="Designer_Props_Description" xml:space="preserve">
+    <value>Description</value>
+  </data>
+  <data name="Designer_Props_Multiple" xml:space="preserve">
+    <value>{0} objets sélectionnés</value>
+  </data>
+  <data name="Designer_Props_MultipleHint" xml:space="preserve">
+    <value>Déplacez-les ensemble à la souris ou avec les flèches, ou alignez-les, faites-les pivoter, dupliquez-les ou supprimez-les avec la barre de commandes.</value>
+  </data>
+  <data name="Designer_Props_Name" xml:space="preserve">
+    <value>Nom</value>
+  </data>
+  <data name="Designer_Props_Position" xml:space="preserve">
+    <value>Position</value>
+  </data>
+  <data name="Designer_Props_X" xml:space="preserve">
+    <value>X (gauche)</value>
+  </data>
+  <data name="Designer_Props_Y" xml:space="preserve">
+    <value>Y (haut)</value>
+  </data>
+  <data name="Designer_Props_Degrees" xml:space="preserve">
+    <value>{0}°</value>
+  </data>
+  <data name="Designer_Props_Locked" xml:space="preserve">
+    <value>Verrouillé (non déplaçable)</value>
+  </data>
+  <data name="Designer_Props_Appearance" xml:space="preserve">
+    <value>Apparence</value>
+  </data>
+  <data name="Designer_Props_Inverted" xml:space="preserve">
+    <value>Imprimer inversé (blanc sur noir)</value>
+  </data>
+  <data name="Designer_Props_MeasuredSize" xml:space="preserve">
+    <value>Taille : {0} × {1} {2}</value>
+  </data>
+  <data name="Designer_Props_Content" xml:space="preserve">
+    <value>Contenu</value>
+  </data>
+  <data name="Designer_Props_InsertPlaceholder" xml:space="preserve">
+    <value>Insérer un espace réservé</value>
+  </data>
+  <data name="Designer_Props_PlaceholderEntry" xml:space="preserve">
+    <value>{{{0}}} – {1}</value>
+  </data>
+  <data name="Designer_Props_NoVariables" xml:space="preserve">
+    <value>Aucune variable – ajoutez-en une à gauche</value>
+  </data>
+  <data name="Designer_Props_PlaceholderHint" xml:space="preserve">
+    <value>{0} insère la valeur d’une variable ; écrivez {1} et {2} pour des accolades en texte.</value>
+  </data>
+  <data name="Designer_Props_Font" xml:space="preserve">
+    <value>Police</value>
+  </data>
+  <data name="Designer_Font_Printer" xml:space="preserve">
+    <value>Police d’imprimante</value>
+  </data>
+  <data name="Designer_Font_Graphic" xml:space="preserve">
+    <value>Police graphique</value>
+  </data>
+  <data name="Designer_Props_PrinterFontHint" xml:space="preserve">
+    <value>La police d’imprimante est intégrée à l’imprimante ; l’aperçu en est une approximation. Pour une police quelconque, choisissez la police graphique.</value>
+  </data>
+  <data name="Designer_Props_FontHeight" xml:space="preserve">
+    <value>Hauteur des caractères</value>
+  </data>
+  <data name="Designer_Props_FontWidth" xml:space="preserve">
+    <value>Largeur des caractères</value>
+  </data>
+  <data name="Designer_Props_SameAsHeight" xml:space="preserve">
+    <value>= haut.</value>
+  </data>
+  <data name="Designer_Props_FontFamily" xml:space="preserve">
+    <value>Famille de police</value>
+  </data>
+  <data name="Designer_Props_Bold" xml:space="preserve">
+    <value>Gras</value>
+  </data>
+  <data name="Designer_Props_Italic" xml:space="preserve">
+    <value>Italique</value>
+  </data>
+  <data name="Designer_Props_Box" xml:space="preserve">
+    <value>Zone de texte</value>
+  </data>
+  <data name="Designer_Props_BoxEnabled" xml:space="preserve">
+    <value>Renvoyer le texte dans une zone</value>
+  </data>
+  <data name="Designer_Props_BoxHint" xml:space="preserve">
+    <value>Sans zone, le texte tient sur une ligne et a la largeur de son contenu.</value>
+  </data>
+  <data name="Designer_Props_BoxWidth" xml:space="preserve">
+    <value>Largeur de la zone</value>
+  </data>
+  <data name="Designer_Props_MaxLines" xml:space="preserve">
+    <value>Lignes maximum</value>
+  </data>
+  <data name="Designer_Props_Alignment" xml:space="preserve">
+    <value>Alignement</value>
+  </data>
+  <data name="Designer_TextAlign_Left" xml:space="preserve">
+    <value>À gauche</value>
+  </data>
+  <data name="Designer_TextAlign_Center" xml:space="preserve">
+    <value>Centré</value>
+  </data>
+  <data name="Designer_TextAlign_Right" xml:space="preserve">
+    <value>À droite</value>
+  </data>
+  <data name="Designer_TextAlign_Justify" xml:space="preserve">
+    <value>Justifié</value>
+  </data>
+  <data name="Designer_Props_Barcode" xml:space="preserve">
+    <value>Paramètres du code-barres</value>
+  </data>
+  <data name="Designer_Props_Symbology" xml:space="preserve">
+    <value>Type</value>
+  </data>
+  <data name="Designer_Symbology_Code128" xml:space="preserve">
+    <value>Code 128</value>
+  </data>
+  <data name="Designer_Symbology_Gs1_128" xml:space="preserve">
+    <value>GS1-128</value>
+  </data>
+  <data name="Designer_Symbology_Code39" xml:space="preserve">
+    <value>Code 39</value>
+  </data>
+  <data name="Designer_Symbology_Code93" xml:space="preserve">
+    <value>Code 93</value>
+  </data>
+  <data name="Designer_Symbology_Ean13" xml:space="preserve">
+    <value>EAN-13</value>
+  </data>
+  <data name="Designer_Symbology_Ean8" xml:space="preserve">
+    <value>EAN-8</value>
+  </data>
+  <data name="Designer_Symbology_UpcA" xml:space="preserve">
+    <value>UPC-A</value>
+  </data>
+  <data name="Designer_Symbology_UpcE" xml:space="preserve">
+    <value>UPC-E</value>
+  </data>
+  <data name="Designer_Symbology_Interleaved2of5" xml:space="preserve">
+    <value>Interleaved 2 of 5</value>
+  </data>
+  <data name="Designer_Symbology_Codabar" xml:space="preserve">
+    <value>Codabar</value>
+  </data>
+  <data name="Designer_Symbology_QrCode" xml:space="preserve">
+    <value>Code QR</value>
+  </data>
+  <data name="Designer_Symbology_DataMatrix" xml:space="preserve">
+    <value>Data Matrix</value>
+  </data>
+  <data name="Designer_Symbology_Gs1DataMatrix" xml:space="preserve">
+    <value>GS1 DataMatrix</value>
+  </data>
+  <data name="Designer_Symbology_Pdf417" xml:space="preserve">
+    <value>PDF417</value>
+  </data>
+  <data name="Designer_Symbology_Aztec" xml:space="preserve">
+    <value>Aztec</value>
+  </data>
+  <data name="Designer_Props_Module" xml:space="preserve">
+    <value>Largeur de module</value>
+  </data>
+  <data name="Designer_Props_ModuleSize" xml:space="preserve">
+    <value>Taille de module</value>
+  </data>
+  <data name="Designer_Props_DotsUnit" xml:space="preserve">
+    <value>points</value>
+  </data>
+  <data name="Designer_Props_Ratio" xml:space="preserve">
+    <value>Rapport large : étroit</value>
+  </data>
+  <data name="Designer_Props_BarHeight" xml:space="preserve">
+    <value>Hauteur des barres</value>
+  </data>
+  <data name="Designer_Props_HumanReadable" xml:space="preserve">
+    <value>Texte lisible</value>
+  </data>
+  <data name="Designer_HumanReadable_Below" xml:space="preserve">
+    <value>Sous le code-barres</value>
+  </data>
+  <data name="Designer_HumanReadable_Above" xml:space="preserve">
+    <value>Au-dessus du code-barres</value>
+  </data>
+  <data name="Designer_HumanReadable_None" xml:space="preserve">
+    <value>Aucun</value>
+  </data>
+  <data name="Designer_Props_QrErrorCorrection" xml:space="preserve">
+    <value>Correction d’erreurs</value>
+  </data>
+  <data name="Designer_Qr_L" xml:space="preserve">
+    <value>L – environ 7 %</value>
+  </data>
+  <data name="Designer_Qr_M" xml:space="preserve">
+    <value>M – environ 15 %</value>
+  </data>
+  <data name="Designer_Qr_Q" xml:space="preserve">
+    <value>Q – environ 25 %</value>
+  </data>
+  <data name="Designer_Qr_H" xml:space="preserve">
+    <value>H – environ 30 %</value>
+  </data>
+  <data name="Designer_Props_Size" xml:space="preserve">
+    <value>Taille</value>
+  </data>
+  <data name="Designer_Props_Length" xml:space="preserve">
+    <value>Longueur</value>
+  </data>
+  <data name="Designer_Props_Thickness" xml:space="preserve">
+    <value>Épaisseur du trait</value>
+  </data>
+  <data name="Designer_Props_LoadImage" xml:space="preserve">
+    <value>Charger une image …</value>
+  </data>
+  <data name="Designer_Props_Threshold" xml:space="preserve">
+    <value>Seuil (0–255)</value>
+  </data>
+  <data name="Designer_Props_VariableCard" xml:space="preserve">
+    <value>Variable : {0}</value>
+  </data>
+  <data name="Designer_Props_PreviewValue" xml:space="preserve">
+    <value>Valeur dans l’aperçu : {0}</value>
+  </data>
+  <data name="Designer_Props_Prompt" xml:space="preserve">
+    <value>Question à l’impression</value>
+  </data>
+  <data name="Designer_Props_PromptPlaceholder" xml:space="preserve">
+    <value>vide = nom</value>
+  </data>
+  <data name="Designer_Props_Default" xml:space="preserve">
+    <value>Valeur par défaut</value>
+  </data>
+  <data name="Designer_Props_Required" xml:space="preserve">
+    <value>Saisie obligatoire</value>
+  </data>
+  <data name="Designer_Props_MaxLength" xml:space="preserve">
+    <value>Longueur maximale</value>
+  </data>
+  <data name="Designer_Props_NoLimit" xml:space="preserve">
+    <value>sans limite</value>
+  </data>
+  <data name="Designer_Props_Allowed" xml:space="preserve">
+    <value>Caractères autorisés</value>
+  </data>
+  <data name="Designer_Allowed_Any" xml:space="preserve">
+    <value>Tous les caractères</value>
+  </data>
+  <data name="Designer_Allowed_Digits" xml:space="preserve">
+    <value>Chiffres 0–9 uniquement</value>
+  </data>
+  <data name="Designer_Allowed_Alphanumeric" xml:space="preserve">
+    <value>Lettres et chiffres</value>
+  </data>
+  <data name="Designer_Props_Start" xml:space="preserve">
+    <value>Valeur de départ</value>
+  </data>
+  <data name="Designer_Props_Step" xml:space="preserve">
+    <value>Pas</value>
+  </data>
+  <data name="Designer_Props_RepeatEach" xml:space="preserve">
+    <value>Étiquettes par valeur</value>
+  </data>
+  <data name="Designer_Props_Digits" xml:space="preserve">
+    <value>Chiffres (0 = sans remplissage)</value>
+  </data>
+  <data name="Designer_Props_PromptForStart" xml:space="preserve">
+    <value>Demander la valeur de départ à l’impression</value>
+  </data>
+  <data name="Designer_Props_Format" xml:space="preserve">
+    <value>Format</value>
+  </data>
+  <data name="Designer_Props_OffsetDays" xml:space="preserve">
+    <value>Décalage en jours</value>
+  </data>
+  <data name="Designer_Error_Number" xml:space="preserve">
+    <value>Saisissez un nombre.</value>
+  </data>
+  <data name="Designer_Error_Integer" xml:space="preserve">
+    <value>Saisissez un nombre entier.</value>
+  </data>
+  <data name="Designer_Error_Range" xml:space="preserve">
+    <value>Autorisé : de {0} à {1}.</value>
+  </data>
+  <data name="Designer_Error_RangeUnit" xml:space="preserve">
+    <value>Autorisé : de {0} à {1} {2}.</value>
+  </data>
+  <data name="Designer_Error_StepZero" xml:space="preserve">
+    <value>Le pas ne doit pas être 0.</value>
+  </data>
+  <data name="Designer_Error_NameInvalid" xml:space="preserve">
+    <value>Un nom commence par une lettre ou un trait de soulignement et ne contient que des lettres, des chiffres et des traits de soulignement (50 caractères au plus).</value>
+  </data>
+  <data name="Designer_Error_NameTaken" xml:space="preserve">
+    <value>Il existe déjà une variable nommée « {0} ».</value>
+  </data>
+  <data name="Designer_Error_FormatEmpty" xml:space="preserve">
+    <value>Saisissez un modèle de format.</value>
+  </data>
+  <data name="Designer_Error_FormatInvalid" xml:space="preserve">
+    <value>Ce modèle de format est inutilisable : {0}</value>
+  </data>
+  <data name="Designer_Error_ImageTooLarge" xml:space="preserve">
+    <value>Le fichier image dépasse {0} Mo.</value>
+  </data>
+  <data name="Designer_Error_ImageRead" xml:space="preserve">
+    <value>Impossible de lire l’image « {0} » : {1}</value>
+  </data>
+  <data name="Designer_Error_Preview" xml:space="preserve">
+    <value>Impossible de dessiner l’étiquette : {0}</value>
+  </data>
+  <data name="Designer_Image_DialogTitle" xml:space="preserve">
+    <value>Choisir une image</value>
+  </data>
+  <data name="Designer_Error_ImageItemGone" xml:space="preserve">
+    <value>L’objet image n’existe plus (l’étiquette a été modifiée pendant le choix du fichier). L’image n’a pas été chargée.</value>
+  </data>
+  <data name="Render_SkiaUnavailable" xml:space="preserve">
+    <value>Impossible de dessiner les étiquettes : la bibliothèque graphique SkiaSharp n’a pas pu être chargée ({0}).</value>
+  </data>
+  <data name="Render_SkiaUnavailable_Linux" xml:space="preserve">
+    <value>Impossible de dessiner les étiquettes : la bibliothèque graphique SkiaSharp n’a pas pu être chargée ({0}). Installez fontconfig (libfontconfig1).</value>
+  </data>
+  <data name="Designer_Symbology_Code128A" xml:space="preserve">
+    <value>Code 128-A</value>
+  </data>
+  <data name="Designer_Symbology_Code128B" xml:space="preserve">
+    <value>Code 128-B</value>
+  </data>
+  <data name="Designer_Symbology_Code128C" xml:space="preserve">
+    <value>Code 128-C</value>
+  </data>
+  <data name="Designer_Symbology_Code32" xml:space="preserve">
+    <value>Code 32 (Pharmacode italien)</value>
+  </data>
+  <data name="Designer_Symbology_Code39FullAscii" xml:space="preserve">
+    <value>Code 39 Full ASCII</value>
+  </data>
+  <data name="Designer_Symbology_Code39TriOptic" xml:space="preserve">
+    <value>Code 39 Tri-Optic</value>
+  </data>
+  <data name="Designer_Symbology_Dun14" xml:space="preserve">
+    <value>DUN-14</value>
+  </data>
+  <data name="Designer_Symbology_Ean14" xml:space="preserve">
+    <value>EAN-14</value>
+  </data>
+  <data name="Designer_Symbology_Itf14" xml:space="preserve">
+    <value>ITF-14</value>
+  </data>
+  <data name="Designer_Symbology_Itf16" xml:space="preserve">
+    <value>ITF-16</value>
+  </data>
+  <data name="Designer_Symbology_Sscc" xml:space="preserve">
+    <value>SSCC</value>
+  </data>
+  <data name="Designer_Symbology_Sscc18" xml:space="preserve">
+    <value>SSCC-18</value>
+  </data>
+  <data name="Designer_Symbology_UpcCaseCode" xml:space="preserve">
+    <value>UPC Case Code</value>
+  </data>
+  <data name="Designer_Symbology_Bookland" xml:space="preserve">
+    <value>Bookland (ISBN)</value>
+  </data>
+  <data name="Designer_Symbology_Ean13Plus2" xml:space="preserve">
+    <value>EAN-13 + 2</value>
+  </data>
+  <data name="Designer_Symbology_Ean13Plus5" xml:space="preserve">
+    <value>EAN-13 + 5</value>
+  </data>
+  <data name="Designer_Symbology_Ean8Plus2" xml:space="preserve">
+    <value>EAN-8 + 2</value>
+  </data>
+  <data name="Designer_Symbology_Ean8Plus5" xml:space="preserve">
+    <value>EAN-8 + 5</value>
+  </data>
+  <data name="Designer_Symbology_UpcAPlus2" xml:space="preserve">
+    <value>UPC-A + 2</value>
+  </data>
+  <data name="Designer_Symbology_UpcAPlus5" xml:space="preserve">
+    <value>UPC-A + 5</value>
+  </data>
+  <data name="Designer_Symbology_UpcEPlus2" xml:space="preserve">
+    <value>UPC-E + 2</value>
+  </data>
+  <data name="Designer_Symbology_UpcEPlus5" xml:space="preserve">
+    <value>UPC-E + 5</value>
+  </data>
+  <data name="Designer_Symbology_Msi" xml:space="preserve">
+    <value>MSI</value>
+  </data>
+  <data name="Designer_Symbology_Plessey" xml:space="preserve">
+    <value>Plessey</value>
+  </data>
+  <data name="Designer_Symbology_Anker" xml:space="preserve">
+    <value>Anker</value>
+  </data>
+  <data name="Designer_Symbology_IntelligentMail" xml:space="preserve">
+    <value>USPS Intelligent Mail</value>
+  </data>
+  <data name="Designer_Symbology_Gs1DataBar" xml:space="preserve">
+    <value>GS1 DataBar</value>
+  </data>
+  <data name="Designer_Symbology_Gs1DataBarExpandedStacked" xml:space="preserve">
+    <value>GS1 DataBar Expanded Stacked</value>
+  </data>
+  <data name="Designer_Symbology_Gs1QrCode" xml:space="preserve">
+    <value>GS1 QR Code</value>
+  </data>
+  <data name="Designer_Symbology_MicroQrCode" xml:space="preserve">
+    <value>Micro QR Code</value>
+  </data>
+  <data name="Designer_Symbology_MicroPdf417" xml:space="preserve">
+    <value>MicroPDF417</value>
+  </data>
+  <data name="Designer_Symbology_MaxiCode" xml:space="preserve">
+    <value>MaxiCode</value>
+  </data>
+  <data name="Designer_Symbology_Gs1DigitalLinkQr" xml:space="preserve">
+    <value>GS1 Digital Link (QR Code)</value>
+  </data>
+  <data name="Designer_Symbology_Gs1DigitalLinkDataMatrix" xml:space="preserve">
+    <value>GS1 Digital Link (Data Matrix)</value>
+  </data>
+  <data name="Designer_Symbology_Postnet" xml:space="preserve">
+    <value>POSTNET</value>
+  </data>
+  <data name="Designer_Symbology_Planet" xml:space="preserve">
+    <value>PLANET</value>
+  </data>
+  <data name="Designer_Symbology_RoyalMail4State" xml:space="preserve">
+    <value>Royal Mail 4-State (RM4SCC)</value>
+  </data>
+  <data name="Designer_Symbology_Kix" xml:space="preserve">
+    <value>KIX</value>
+  </data>
+  <data name="Designer_Symbology_Pharmacode" xml:space="preserve">
+    <value>Pharmacode</value>
+  </data>
+  <data name="Designer_Symbology_Bc412" xml:space="preserve">
+    <value>BC412</value>
+  </data>
+  <data name="Designer_Symbology_CodablockF" xml:space="preserve">
+    <value>Codablock F</value>
+  </data>
+  <data name="Designer_Symbology_GridMatrix" xml:space="preserve">
+    <value>Grid Matrix</value>
+  </data>
+  <data name="Designer_Symbology_UpcE1" xml:space="preserve">
+    <value>UPC-E1</value>
+  </data>
+  <data name="Designer_Type_TextBox" xml:space="preserve">
+    <value>Champ de texte</value>
+  </data>
+  <data name="Designer_Type_RichText" xml:space="preserve">
+    <value>Texte enrichi</value>
+  </data>
+  <data name="Designer_Type_ArcText" xml:space="preserve">
+    <value>Texte en arc</value>
+  </data>
+  <data name="Designer_Type_Inverse" xml:space="preserve">
+    <value>Zone inversée</value>
+  </data>
+  <data name="Designer_Type_Polygon" xml:space="preserve">
+    <value>Polygone</value>
+  </data>
+  <data name="Designer_Type_Symbol" xml:space="preserve">
+    <value>Symbole</value>
+  </data>
+  <data name="Designer_Type_TracingImage" xml:space="preserve">
+    <value>Image de calque</value>
+  </data>
+  <data name="Designer_Type_Group" xml:space="preserve">
+    <value>Groupe</value>
+  </data>
+  <data name="Designer_Type_Table" xml:space="preserve">
+    <value>Tableau</value>
+  </data>
+  <data name="Designer_Type_Rfid" xml:space="preserve">
+    <value>Étiquette RFID</value>
+  </data>
+  <data name="Designer_Type_Nfc" xml:space="preserve">
+    <value>Étiquette NFC</value>
+  </data>
+  <data name="Designer_Type_Object" xml:space="preserve">
+    <value>Objet</value>
+  </data>
+  <data name="Render_TypeNotYetSupported" xml:space="preserve">
+    <value>Le type d’objet « {0} » n’est pas encore affiché dans cette version.</value>
+  </data>
+  <data name="Render_PropertyNotYetSupported" xml:space="preserve">
+    <value>La propriété « {0} » n’est pas encore affichée dans cette version.</value>
+  </data>
+  <data name="Render_SymbologyNotYetSupported" xml:space="preserve">
+    <value>Le type de code-barres « {0} » n’est pas encore affiché dans cette version.</value>
+  </data>
+  <data name="Render_LayerUnknown" xml:space="preserve">
+    <value>Le calque « {0} » n’existe pas sur cette page.</value>
+  </data>
+  <data name="Render_ReferenceMissing" xml:space="preserve">
+    <value>L’objet de référence « {0} » de la position relative n’existe pas sur cette page ou dans ce groupe.</value>
+  </data>
+  <data name="Render_ReferenceCycle" xml:space="preserve">
+    <value>La position relative forme une boucle via « {0} ».</value>
+  </data>
+  <data name="Designer_Props_Condition" xml:space="preserve">
+    <value>Afficher et imprimer seulement si …</value>
+  </data>
+  <data name="Designer_Props_ConditionCard" xml:space="preserve">
+    <value>Condition</value>
+  </data>
+  <data name="Designer_Props_ConditionFormula" xml:space="preserve">
+    <value>Formule (au lieu de la comparaison)</value>
+  </data>
+  <data name="Designer_Props_ConditionHint" xml:space="preserve">
+    <value>L’objet n’apparaît dans l’aperçu et sur l’étiquette que si la comparaison est vraie – ou, avec une formule, si la formule est vraie. Les deux côtés peuvent contenir des espaces réservés comme {{Name}}.</value>
+  </data>
+</root>

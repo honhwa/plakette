@@ -1,0 +1,22 @@
+# SPDX-License-Identifier: MIT
+[Desktop Entry]
+Type=Application
+Name=Plakette
+GenericName=Label designer
+GenericName[de]=Etiketten gestalten
+GenericName[es]=Diseñador de etiquetas
+GenericName[fr]=Concepteur d’étiquettes
+GenericName[zh_CN]=标签设计器
+Comment=Design and print labels
+Comment[de]=Etiketten gestalten und drucken
+Comment[es]=Diseñar e imprimir etiquetas
+Comment[fr]=Concevoir et imprimer des étiquettes
+Comment[zh_CN]=设计和打印标签
+Exec=plakette %f
+Icon=plakette
+Terminal=false
+MimeType=application/x-plakette+json;
+Categories=Office;Graphics;
+Keywords=Label;Barcode;ZPL;Printer;QR;
+Keywords[de]=Etikett;Barcode;ZPL;Drucker;QR;
+StartupWMClass=Plakette

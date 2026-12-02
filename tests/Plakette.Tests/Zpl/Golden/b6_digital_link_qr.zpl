@@ -1,0 +1,14 @@
+^XA
+^CI28
+^PW960
+^LL640
+^LH0,0
+^MNY
+^PON
+^FO40,30
+^BY2,3.0,10
+^BQN,2,2
+^FH\
+^FDMA,https://id.gs1.org/01/09521234543213/10/ABC^FS
+^PQ1,0,1,Y
+^XZ

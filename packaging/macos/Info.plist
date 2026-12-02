@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- SPDX-License-Identifier: MIT -->
+<!-- Plakette.app (packaging/macos/package.sh setzt die Versionen ein). Dokumenttyp .plakette: eigener UTI
+     de.ict-baden.plakette.label (JSON, MIME application/x-plakette+json, Spezifikation §5), Plakette ist Besitzer und Editor.
+     Den Namen des Typs übersetzen die InfoPlist.strings (Schlüssel = englischer Name). -->
+<plist version="1.0">
+<dict>
+  <key>CFBundleName</key><string>Plakette</string>
+  <key>CFBundleDisplayName</key><string>Plakette</string>
+  <key>CFBundleIdentifier</key><string>de.ict-baden.plakette</string>
+  <key>CFBundleExecutable</key><string>Plakette</string>
+  <key>CFBundleIconFile</key><string>plakette.icns</string>
+  <key>CFBundlePackageType</key><string>APPL</string>
+  <key>CFBundleShortVersionString</key><string>@SHORTVERSION@</string>
+  <key>CFBundleVersion</key><string>@BUNDLEVERSION@</string>
+  <key>CFBundleDevelopmentRegion</key><string>en</string>
+  <key>CFBundleLocalizations</key><array><string>en</string><string>de</string><string>es</string><string>fr</string><string>zh-Hans</string></array>
+  <key>LSMinimumSystemVersion</key><string>12.0</string>
+  <key>LSApplicationCategoryType</key><string>public.app-category.productivity</string>
+  <key>NSHighResolutionCapable</key><true/>
+  <key>NSPrincipalClass</key><string>NSApplication</string>
+  <key>NSHumanReadableCopyright</key><string>© 2026 ICT Baden GmbH</string>
+  <!-- Dokumenttyp .plakette: Symbol und „Öffnen mit“ im Finder. Der Finder übergibt das Dokument als Apple Event
+       (application:openURLs:), nicht in argv; die App wertet es über IActivatableLifetime/FileActivatedEventArgs aus
+       (src/Plakette/App.axaml.cs) – beim Start wie bei laufender App. -->
+  <key>CFBundleDocumentTypes</key>
+  <array>
+    <dict>
+      <key>CFBundleTypeName</key><string>Plakette label</string>
+      <key>CFBundleTypeRole</key><string>Editor</string>
+      <key>CFBundleTypeIconFile</key><string>plakette.icns</string>
+      <key>LSHandlerRank</key><string>Owner</string>
+      <key>LSItemContentTypes</key><array><string>de.ict-baden.plakette.label</string></array>
+    </dict>
+  </array>
+  <key>UTExportedTypeDeclarations</key>
+  <array>
+    <dict>
+      <key>UTTypeIdentifier</key><string>de.ict-baden.plakette.label</string>
+      <key>UTTypeDescription</key><string>Plakette label</string>
+      <key>UTTypeIconFile</key><string>plakette.icns</string>
+      <key>UTTypeConformsTo</key><array><string>public.json</string><string>public.data</string></array>
+      <key>UTTypeTagSpecification</key>
+      <dict>
+        <key>public.filename-extension</key><array><string>plakette</string></array>
+        <key>public.mime-type</key><array><string>application/x-plakette+json</string></array>
+      </dict>
+    </dict>
+  </array>
+</dict>
+</plist>

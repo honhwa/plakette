@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <!-- Chinesisch, vereinfacht (zh-Hans): maschinell vorübersetzt (Claude, 2026-12-01), Fachbegriffe nach docs/glossary.csv.
+       NOCH NICHT GEGENGELESEN – vor dem ersten öffentlichen Release liest ein Muttersprachler jede Zeile gegen.
+       Schlüssel und Platzhalter wie in der englischen Datei; LocalizationTests prüft beides. -->
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Jscript_DarknessNeedsSpeed" xml:space="preserve">
+    <value>在 cab 打印机上，打印浓度只能与打印速度一起发送：请同时设置打印速度，或由打印机决定打印浓度。</value>
+  </data>
+  <data name="Jscript_CutCountOneBlock" xml:space="preserve">
+    <value>在 cab 打印机上，“每 N 张标签切一次”只在一条打印命令内计数，而此作业需要多条命令（有计数器或超过 {0} 张标签）。请改为在作业结束时切割，或在不使用计数器的情况下以一个最多 {0} 张的作业打印。</value>
+  </data>
+  <data name="Jscript_Profile_Hint" xml:space="preserve">
+    <value>以 cab JScript 打印：整个标签作为一幅图像发送。打印机接口不得设置为 ZPL 仿真；打印方式（热转印或热敏）取自打印机菜单。</value>
+  </data>
+  <data name="Jscript_Profile_BlockSize" xml:space="preserve">
+    <value>Plakette 每条打印命令最多发送 {0} 张标签（自行选定；手册未规定上限）。</value>
+  </data>
+  <data name="Jscript_Profile_4in" xml:space="preserve">
+    <value>cab JScript，4 英寸（104 mm）</value>
+  </data>
+  <data name="Jscript_Profile_2in" xml:space="preserve">
+    <value>cab JScript，2 英寸（54.1 mm）</value>
+  </data>
+  <data name="Jscript_Profile_6in" xml:space="preserve">
+    <value>cab JScript，6 英寸（162.6 mm）</value>
+  </data>
+  <data name="Jscript_Profile_8in" xml:space="preserve">
+    <value>cab JScript，8 英寸（216 mm）</value>
+  </data>
+  <data name="Jscript_Status_Offline" xml:space="preserve">
+    <value>打印机离线</value>
+  </data>
+  <data name="Jscript_Status_Error" xml:space="preserve">
+    <value>打印机错误 {0}：{1}</value>
+  </data>
+  <data name="Jscript_Status_ApplicatorTop" xml:space="preserve">
+    <value>贴标器未到达上端位置</value>
+  </data>
+  <data name="Jscript_Status_ApplicatorBottom" xml:space="preserve">
+    <value>贴标器未到达下端位置</value>
+  </data>
+  <data name="Jscript_Status_VacuumEmpty" xml:space="preserve">
+    <value>真空板上没有标签</value>
+  </data>
+  <data name="Jscript_Status_LabelNotPlaced" xml:space="preserve">
+    <value>标签未被贴上</value>
+  </data>
+  <data name="Jscript_Status_HostStop" xml:space="preserve">
+    <value>主机报告停止或错误</value>
+  </data>
+  <data name="Jscript_Status_ReflectiveSensor" xml:space="preserve">
+    <value>反射式传感器被遮挡</value>
+  </data>
+  <data name="Jscript_Status_TampPad90" xml:space="preserve">
+    <value>压印头在 90° 位置出错</value>
+  </data>
+  <data name="Jscript_Status_TampPad0" xml:space="preserve">
+    <value>压印头在 0° 位置出错</value>
+  </data>
+  <data name="Jscript_Status_TableFront" xml:space="preserve">
+    <value>工作台不在前端位置</value>
+  </data>
+  <data name="Jscript_Status_TableRear" xml:space="preserve">
+    <value>工作台不在后端位置</value>
+  </data>
+  <data name="Jscript_Status_HeadLifted" xml:space="preserve">
+    <value>打印头已抬起</value>
+  </data>
+  <data name="Jscript_Status_HeadLowered" xml:space="preserve">
+    <value>打印头已放下</value>
+  </data>
+  <data name="Jscript_Status_ScanNegative" xml:space="preserve">
+    <value>扫描器的条码检查失败</value>
+  </data>
+  <data name="Jscript_Status_Network" xml:space="preserve">
+    <value>网络连接故障</value>
+  </data>
+  <data name="Jscript_Status_CompressedAir" xml:space="preserve">
+    <value>压缩空气故障</value>
+  </data>
+  <data name="Jscript_Status_Rfid" xml:space="preserve">
+    <value>RFID 故障</value>
+  </data>
+  <data name="Jscript_Status_System" xml:space="preserve">
+    <value>内部系统故障</value>
+  </data>
+  <data name="Jscript_Status_Usb" xml:space="preserve">
+    <value>USB 连接故障</value>
+  </data>
+  <data name="Jscript_Status_StackerFull" xml:space="preserve">
+    <value>堆叠器已满，打印机暂停</value>
+  </data>
+  <data name="Jscript_Status_Applicator" xml:space="preserve">
+    <value>贴标器故障</value>
+  </data>
+  <data name="Jscript_Status_InvalidData" xml:space="preserve">
+    <value>打印数据无法使用（协议错误或条码内容无效）</value>
+  </data>
+  <data name="Jscript_Status_MemoryCard" xml:space="preserve">
+    <value>存储卡故障</value>
+  </data>
+  <data name="Jscript_Status_HeadOpen" xml:space="preserve">
+    <value>打印头或压辊打开</value>
+  </data>
+  <data name="Jscript_Status_NoLabelFound" xml:space="preserve">
+    <value>未检测到标签（同步）</value>
+  </data>
+  <data name="Jscript_Status_RibbonOut" xml:space="preserve">
+    <value>色带已用完</value>
+  </data>
+  <data name="Jscript_Status_PppReload" xml:space="preserve">
+    <value>需要重新加载 PPP</value>
+  </data>
+  <data name="Jscript_Status_HeatingVoltage" xml:space="preserve">
+    <value>加热电压故障</value>
+  </data>
+  <data name="Jscript_Status_CutterJammed" xml:space="preserve">
+    <value>切刀卡住</value>
+  </data>
+  <data name="Jscript_Status_MaterialTooThick" xml:space="preserve">
+    <value>材料太厚，切刀无法切割</value>
+  </data>
+  <data name="Jscript_Status_OutOfMemory" xml:space="preserve">
+    <value>打印机内存已满</value>
+  </data>
+  <data name="Jscript_Status_PaperOut" xml:space="preserve">
+    <value>介质已用完</value>
+  </data>
+  <data name="Jscript_Status_RibbonInDirect" xml:space="preserve">
+    <value>已装入色带，但设置为热敏打印</value>
+  </data>
+  <data name="Jscript_Status_RibbonSaver" xml:space="preserve">
+    <value>色带节省装置故障</value>
+  </data>
+  <data name="Jscript_Status_UserError" xml:space="preserve">
+    <value>由 abc 程序设置的用户错误</value>
+  </data>
+  <data name="Jscript_Status_BufferOverflow" xml:space="preserve">
+    <value>接收缓冲区溢出</value>
+  </data>
+  <data name="Jscript_Status_HeadOverheated" xml:space="preserve">
+    <value>打印头过热</value>
+  </data>
+  <data name="Jscript_Status_ExternalIo" xml:space="preserve">
+    <value>外部 I/O 接口故障</value>
+  </data>
+  <data name="Jscript_Status_HeadError" xml:space="preserve">
+    <value>打印头故障</value>
+  </data>
+  <data name="Jscript_Status_HeadDamaged" xml:space="preserve">
+    <value>打印头已损坏</value>
+  </data>
+  <data name="Jscript_Detail_Paused" xml:space="preserve">
+    <value>打印机已暂停</value>
+  </data>
+  <data name="Jscript_Detail_HasJob" xml:space="preserve">
+    <value>打印机中有作业</value>
+  </data>
+  <data name="Jscript_Detail_NotReadyForData" xml:space="preserve">
+    <value>打印机当前不接收打印数据</value>
+  </data>
+  <data name="Jscript_Detail_PaperMoving" xml:space="preserve">
+    <value>介质正在移动</value>
+  </data>
+  <data name="Jscript_Detail_RibbonWarning" xml:space="preserve">
+    <value>色带即将用完</value>
+  </data>
+  <data name="Jscript_Detail_PaperEndWarning" xml:space="preserve">
+    <value>介质即将用完</value>
+  </data>
+  <data name="Jscript_Detail_LabelAtPeelPosition" xml:space="preserve">
+    <value>有标签等待取走</value>
+  </data>
+  <data name="Jscript_Detail_LabelOnVacuumPlate" xml:space="preserve">
+    <value>真空板上有标签</value>
+  </data>
+  <data name="Jscript_Detail_ApplicatorReady" xml:space="preserve">
+    <value>贴标器已就绪</value>
+  </data>
+  <data name="Jscript_Detail_ExternalPause" xml:space="preserve">
+    <value>外部暂停信号已开启</value>
+  </data>
+  <data name="Jscript_Detail_ExternalPrint" xml:space="preserve">
+    <value>外部打印信号已开启</value>
+  </data>
+  <data name="Jscript_Detail_CleanHead" xml:space="preserve">
+    <value>打印头需要清洁</value>
+  </data>
+  <data name="Jscript_Detail_CoverOpen" xml:space="preserve">
+    <value>打印机盖已打开</value>
+  </data>
+  <data name="Jscript_Detail_Summary" xml:space="preserve">
+    <value>详细信息：{0}</value>
+  </data>
+</root>

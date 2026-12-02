@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <!-- Spanisch (es): maschinell vorübersetzt (Claude, 2026-11-27), Fachbegriffe nach docs/glossary.csv.
+       NOCH NICHT GEGENGELESEN – vor dem ersten öffentlichen Release liest ein Muttersprachler jede Zeile gegen.
+       Schlüssel und Platzhalter wie in der englischen Datei; LocalizationTests prüft beides. -->
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Text_Error_PrinterFontUnknown" xml:space="preserve">
+    <value>La fuente de impresora «{0}» no existe.</value>
+  </data>
+  <data name="Text_Error_PrinterFontNotYetShown" xml:space="preserve">
+    <value>La fuente de impresora «{0}» todavía no se representa en esta versión.</value>
+  </data>
+  <data name="Text_Error_LoadedFontMissing" xml:space="preserve">
+    <value>La fuente cargada «{0}» no está en este equipo como archivo «{1}», por lo que la vista previa no puede mostrarla. Cargue la fuente en la impresora con Plakette o copie el archivo en «{2}».</value>
+  </data>
+  <data name="Text_Error_AutoFitNeedsBox" xml:space="preserve">
+    <value>El ajuste automático necesita un cuadro de texto (ancho del cuadro).</value>
+  </data>
+  <data name="Text_Error_AutoFitHeight" xml:space="preserve">
+    <value>El ajuste automático «Altura» solo existe para campos de texto.</value>
+  </data>
+  <data name="Text_Error_Overflow" xml:space="preserve">
+    <value>El texto no cabe en el campo de texto (caben {0} líneas). Reduzca la fuente o amplíe el campo, elija el ajuste automático o «Recortar desbordamiento».</value>
+  </data>
+  <data name="Text_Error_FontSubstituted" xml:space="preserve">
+    <value>La fuente «{0}» no está instalada en este equipo; la impresión se detiene porque la etiqueta prohíbe sustituir fuentes.</value>
+  </data>
+  <data name="Text_Download_NameInvalid" xml:space="preserve">
+    <value>«{0}» no es un nombre válido para una fuente en la impresora. Use una unidad, dos puntos, hasta 16 letras, dígitos, _ o - y .TTF u .OTF, p. ej. E:ARIAL.TTF.</value>
+  </data>
+  <data name="Text_Download_NotAFont" xml:space="preserve">
+    <value>El archivo no es una fuente TrueType u OpenType o es mayor de {0} MB.</value>
+  </data>
+  <data name="Text_Download_OtfNeedsUnbounded" xml:space="preserve">
+    <value>Las fuentes OpenType (.OTF) se cargan con ~DU.</value>
+  </data>
+  <data name="Text_Download_AliasInvalid" xml:space="preserve">
+    <value>«{0}» no es una letra de fuente válida (A–Z o 0–9).</value>
+  </data>
+  <data name="Text_Download_Failed" xml:space="preserve">
+    <value>La fuente no se cargó en «{0}»: {1}</value>
+  </data>
+  <data name="Text_Download_JobName" xml:space="preserve">
+    <value>Fuente de Plakette</value>
+  </data>
+  <data name="Text_Download_Sent" xml:space="preserve">
+    <value>La fuente «{0}» se envió a «{1}».</value>
+  </data>
+  <data name="Text_Download_SentNoCopy" xml:space="preserve">
+    <value>La fuente «{0}» se envió a «{1}», pero la copia para la vista previa no se pudo guardar en «{2}».</value>
+  </data>
+  <data name="Text_Settings_Field_DefaultPrinterFont" xml:space="preserve">
+    <value>Fuente de impresora para textos nuevos</value>
+  </data>
+  <data name="Text_Settings_Field_PrinterFontsOnly" xml:space="preserve">
+    <value>Solo fuentes de impresora</value>
+  </data>
+  <data name="Text_Settings_Field_SystemFonts" xml:space="preserve">
+    <value>Fuentes del sistema en la lista de fuentes</value>
+  </data>
+  <data name="Text_Props_FontName" xml:space="preserve">
+    <value>Fuente</value>
+  </data>
+  <data name="Text_Props_PrinterFontsOnly" xml:space="preserve">
+    <value>Mostrar solo fuentes de impresora</value>
+  </data>
+  <data name="Text_Props_SizePt" xml:space="preserve">
+    <value>Tamaño (pt)</value>
+  </data>
+  <data name="Text_Props_Grow" xml:space="preserve">
+    <value>Fuente más grande</value>
+  </data>
+  <data name="Text_Props_Shrink" xml:space="preserve">
+    <value>Fuente más pequeña</value>
+  </data>
+  <data name="Text_Props_Scaling" xml:space="preserve">
+    <value>Escala de fuente (%)</value>
+  </data>
+  <data name="Text_Props_ResetScaling" xml:space="preserve">
+    <value>Restablecer escala</value>
+  </data>
+  <data name="Text_Props_DownloadFont" xml:space="preserve">
+    <value>Cargar fuente en la impresora…</value>
+  </data>
+  <data name="Text_Props_SetDefault" xml:space="preserve">
+    <value>Usar para textos nuevos</value>
+  </data>
+  <data name="Text_Props_DefaultSet" xml:space="preserve">
+    <value>«{0}» es ahora la fuente de impresora para textos nuevos.</value>
+  </data>
+  <data name="Text_Props_StyleCard" xml:space="preserve">
+    <value>Estilo</value>
+  </data>
+  <data name="Text_Props_Underline" xml:space="preserve">
+    <value>Subrayado</value>
+  </data>
+  <data name="Text_Props_Strikeout" xml:space="preserve">
+    <value>Tachado</value>
+  </data>
+  <data name="Text_Props_CharacterSpacing" xml:space="preserve">
+    <value>Espaciado entre caracteres</value>
+  </data>
+  <data name="Text_Props_LineSpacing" xml:space="preserve">
+    <value>Interlineado</value>
+  </data>
+  <data name="Text_Props_EffectsCard" xml:space="preserve">
+    <value>Efectos</value>
+  </data>
+  <data name="Text_Props_Mirror" xml:space="preserve">
+    <value>Reflejar</value>
+  </data>
+  <data name="Text_Props_RightToLeft" xml:space="preserve">
+    <value>De derecha a izquierda</value>
+  </data>
+  <data name="Text_Props_Stacked" xml:space="preserve">
+    <value>Texto apilado</value>
+  </data>
+  <data name="Text_Props_MaskCard" xml:space="preserve">
+    <value>Máscara de contenido</value>
+  </data>
+  <data name="Text_Props_Mask" xml:space="preserve">
+    <value>Máscara</value>
+  </data>
+  <data name="Text_Props_MaskCharacter" xml:space="preserve">
+    <value>Carácter de máscara</value>
+  </data>
+  <data name="Text_Props_MaskCharacterInvalid" xml:space="preserve">
+    <value>Introduzca exactamente un carácter.</value>
+  </data>
+  <data name="Text_Props_MaskHint" xml:space="preserve">
+    <value>Cada carácter de máscara se sustituye por el siguiente carácter del contenido; todo lo demás se imprime tal cual (AB12 con **-** se convierte en AB-12).</value>
+  </data>
+  <data name="Text_Props_AutoFit" xml:space="preserve">
+    <value>Ajuste automático</value>
+  </data>
+  <data name="Text_AutoFit_None" xml:space="preserve">
+    <value>Ninguno</value>
+  </data>
+  <data name="Text_AutoFit_FontSize" xml:space="preserve">
+    <value>Tamaño de fuente</value>
+  </data>
+  <data name="Text_AutoFit_FontScale" xml:space="preserve">
+    <value>Ancho de fuente</value>
+  </data>
+  <data name="Text_Props_AutoFitMin" xml:space="preserve">
+    <value>Tamaño mínimo (pt)</value>
+  </data>
+  <data name="Text_Props_AutoFitMinScale" xml:space="preserve">
+    <value>Ancho mínimo (%)</value>
+  </data>
+  <data name="Text_Info_Graphic" xml:space="preserve">
+    <value>Fuente gráfica: se imprime como gráfico, exactamente como la vista previa.</value>
+  </data>
+  <data name="Text_Info_Scalable" xml:space="preserve">
+    <value>Fuente de impresora escalable desde 10 puntos, caracteres de las páginas de códigos 850 y 1252. Se envía como texto: rápido, contadores en la impresora posibles.</value>
+  </data>
+  <data name="Text_Info_Bitmap" xml:space="preserve">
+    <value>Fuente de impresora de mapa de bits, matriz {0} × {1} puntos, espacio entre caracteres {2}; alturas {3} … puntos.</value>
+  </data>
+  <data name="Text_Info_Estimated" xml:space="preserve">
+    <value>El espacio y la línea base en esta resolución son estimados (no figuran en la referencia ZPL).</value>
+  </data>
+  <data name="Text_Info_UppercaseOnly" xml:space="preserve">
+    <value>Solo mayúsculas.</value>
+  </data>
+  <data name="Text_Info_Loaded" xml:space="preserve">
+    <value>Fuente cargada en la impresora; la vista previa usa «{0}».</value>
+  </data>
+  <data name="Text_Info_AsGraphic" xml:space="preserve">
+    <value>Este texto se imprime como gráfico: la fuente de impresora no puede mostrar su estilo, efecto o caracteres.</value>
+  </data>
+  <data name="Text_Font_PrinterScalable" xml:space="preserve">
+    <value>{0} – fuente de impresora, escalable</value>
+  </data>
+  <data name="Text_Font_PrinterBitmap" xml:space="preserve">
+    <value>{0} – fuente de impresora {1} × {2} ({3})</value>
+  </data>
+  <data name="Text_Font_PrinterLoaded" xml:space="preserve">
+    <value>{0} – fuente cargada</value>
+  </data>
+  <data name="Text_Font_PrinterNotShown" xml:space="preserve">
+    <value>{0} – fuente de impresora (aún no representada)</value>
+  </data>
+  <data name="Text_Download_Title" xml:space="preserve">
+    <value>Cargar fuente en la impresora</value>
+  </data>
+  <data name="Text_Download_Hint" xml:space="preserve">
+    <value>La fuente se guarda en la memoria de la impresora (E: flash la conserva al apagar, R: solo hasta entonces). Los textos se imprimen después con ella como texto; Plakette guarda una copia para la vista previa.</value>
+  </data>
+  <data name="Text_Download_File" xml:space="preserve">
+    <value>Archivo de fuente</value>
+  </data>
+  <data name="Text_Download_Choose" xml:space="preserve">
+    <value>Elegir…</value>
+  </data>
+  <data name="Text_Download_NoFile" xml:space="preserve">
+    <value>No se ha elegido ningún archivo de fuente.</value>
+  </data>
+  <data name="Text_Download_Name" xml:space="preserve">
+    <value>Nombre en la impresora</value>
+  </data>
+  <data name="Text_Download_Command" xml:space="preserve">
+    <value>Comando</value>
+  </data>
+  <data name="Text_Download_CommandDy" xml:space="preserve">
+    <value>~DY (TrueType)</value>
+  </data>
+  <data name="Text_Download_CommandDu" xml:space="preserve">
+    <value>~DU (fuentes grandes, OpenType)</value>
+  </data>
+  <data name="Text_Download_Alias" xml:space="preserve">
+    <value>Letra de fuente para ^CW (opcional)</value>
+  </data>
+  <data name="Text_Download_Printer" xml:space="preserve">
+    <value>Impresora</value>
+  </data>
+  <data name="Text_Download_NoPrinters" xml:space="preserve">
+    <value>No hay ninguna impresora configurada. Configure una en la página Impresoras.</value>
+  </data>
+  <data name="Text_Download_Send" xml:space="preserve">
+    <value>Cargar</value>
+  </data>
+  <data name="Text_Download_Close" xml:space="preserve">
+    <value>Cerrar</value>
+  </data>
+  <data name="Text_Download_FileType" xml:space="preserve">
+    <value>Fuentes (TrueType, OpenType)</value>
+  </data>
+  <data name="Text_Download_ReadFailed" xml:space="preserve">
+    <value>No se pudo leer el archivo «{0}»: {1}</value>
+  </data>
+  <data name="Text_Cli_Help" xml:space="preserve">
+    <value>Fuentes:
+  {0} fonts [--printer-only] [--dpi 203|300|600]
+      Muestra las fuentes de impresora (con matriz) y las fuentes del sistema de este equipo.
+  {0} load-font &lt;archivo&gt; (--printer NOMBRE | --network HOST[:PUERTO] | --file RUTA) [--name E:NOMBRE.TTF] [--command dy|du] [--alias X]
+      Carga una fuente TrueType/OpenType en la impresora (~DY o ~DU, ^CW con --alias) y guarda una copia para la vista previa.
+  En alemán: schriften [--nur-drucker], schrift-laden … (--drucker, --netzwerk, --datei, --befehl, --kennung).</value>
+  </data>
+  <data name="Text_Cli_DpiInvalid" xml:space="preserve">
+    <value>«{0}» no es una resolución (203, 300 o 600).</value>
+  </data>
+  <data name="Text_Cli_PrinterFonts" xml:space="preserve">
+    <value>Fuentes de impresora:</value>
+  </data>
+  <data name="Text_Cli_FontLine" xml:space="preserve">
+    <value>{0,-14} {1}</value>
+  </data>
+  <data name="Text_Cli_SystemFonts" xml:space="preserve">
+    <value>Fuentes del sistema ({0}):</value>
+  </data>
+  <data name="Text_Cli_TooManyFiles" xml:space="preserve">
+    <value>Solo un archivo de fuente; «{0}» sobra.</value>
+  </data>
+  <data name="Text_Cli_CommandInvalid" xml:space="preserve">
+    <value>«{0}» no es un comando (dy o du).</value>
+  </data>
+  <data name="Text_Cli_MissingFile" xml:space="preserve">
+    <value>Indique el archivo de fuente.</value>
+  </data>
+  <data name="Text_Cli_MissingTarget" xml:space="preserve">
+    <value>Indique exactamente un destino: --printer, --network o --file.</value>
+  </data>
+  <data name="Text_Cli_PrinterUnknown" xml:space="preserve">
+    <value>No existe ninguna impresora «{0}» en la configuración.</value>
+  </data>
+  <data name="Text_Settings_Desc_SystemFonts" xml:space="preserve">
+    <value>Opcional: decide el filtro «Solo fuentes de impresora». Ocultar siempre: solo se ofrecen fuentes de impresora. No ocultar nunca: las fuentes del sistema siempre aparecen.</value>
+  </data>
+  <data name="Text_Settings_SystemFonts_Optional" xml:space="preserve">
+    <value>Opcional</value>
+  </data>
+  <data name="Text_Settings_SystemFonts_AlwaysHide" xml:space="preserve">
+    <value>Ocultar siempre</value>
+  </data>
+  <data name="Text_Settings_SystemFonts_NeverHide" xml:space="preserve">
+    <value>No ocultar nunca</value>
+  </data>
+  <data name="Text_Settings_Desc_DefaultPrinterFont" xml:space="preserve">
+    <value>Fuente de impresora con la que empiezan los textos nuevos con fuente de impresora.</value>
+  </data>
+  <data name="Text_Settings_PrinterFont" xml:space="preserve">
+    <value>Fuente {0} ({1})</value>
+  </data>
+</root>

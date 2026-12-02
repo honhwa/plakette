@@ -1,0 +1,21 @@
+Plakette für Linux (X11; unter Wayland über XWayland)
+=====================================================
+
+Starten ohne Einrichten:   ./Plakette
+Für diesen Benutzer einrichten (Anwendungsmenü, Befehl „plakette“, Doppelklick auf .plakette-Dateien):
+                           ./install.sh
+Wieder entfernen:          ~/.local/opt/plakette/install.sh --entfernen
+
+Benötigt glibc 2.31 oder neuer (Ubuntu 20.04, Debian 11 und neuer) und, meist schon vorhanden:
+libX11, libXrandr, libXi, libXcursor, libXext, libXfixes, libICE, libSM, fontconfig und ICU. Ohne ICU startet Plakette nicht.
+  Debian/Ubuntu:  sudo apt install libx11-6 libxrandr2 libxi6 libxcursor1 libxext6 libxfixes3 libice6 libsm6 libfontconfig1
+                  dazu ICU, z. B. libicu72 (den Namen zeigt apt-cache search --names-only '^libicu[0-9]+$')
+  Fedora:         sudo dnf install libX11 libXrandr libXi libXcursor libXext libXfixes libICE libSM fontconfig libicu
+
+Drucken: Plakette schickt die Druckdaten unverändert in der Sprache des Druckers (Standard ZPL). Über das
+Netzwerk (TCP 9100) und in eine Datei braucht es nichts weiter. Für eine System-Warteschlange nutzt es die
+CUPS-Befehle lp und lpstat (Debian/Ubuntu: cups-client); die Warteschlange muss die Daten roh durchreichen,
+ohne Druckertreiber. Nur die Sprache Raster (Drucker ohne Etikettensprache) druckt über den Treiber der Warteschlange.
+Befehlszeile ohne Fenster:  plakette --hilfe
+Einzelheiten: https://github.com/ict-baden/plakette/blob/main/docs/installation.md
+English: README.txt

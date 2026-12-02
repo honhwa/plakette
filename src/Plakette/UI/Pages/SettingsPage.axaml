@@ -1,0 +1,89 @@
+<!-- SPDX-License-Identifier: MIT -->
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:ui="clr-namespace:Plakette.UI"
+             xmlns:pages="clr-namespace:Plakette.UI.Pages"
+             xmlns:l="clr-namespace:Plakette.Core.Resources;assembly=Plakette.Core"
+             xmlns:opt="clr-namespace:Plakette.UI.Options"
+             x:Class="Plakette.UI.Pages.SettingsPage" opt:Help.Topic="settings">
+    <ScrollViewer x:Name="Scroller" Classes="page">
+        <StackPanel MaxWidth="1000">
+
+            <!-- Einstellungsdatei kaputt, gesperrt oder Änderung nicht gespeichert -->
+            <Border x:Name="ProblemNotice" Classes="card caution" IsVisible="False" Margin="0,0,0,12">
+                <Grid ColumnDefinitions="Auto,*">
+                    <TextBlock Text="&#xE7BA;" Classes="icon" Foreground="{DynamicResource SystemFillColorCautionBrush}" Margin="0,0,14,0"/>
+                    <StackPanel Grid.Column="1">
+                        <TextBlock Text="{x:Static l:PageStrings.Page_Settings_ProblemTitle}" Classes="bodyStrong"/>
+                        <TextBlock x:Name="ProblemText" Classes="caption" FontSize="13" Margin="0,2,0,0"/>
+                    </StackPanel>
+                </Grid>
+            </Border>
+
+            <!-- Sprungmarken zu den Abschnitten (B18: Seitenliste der Optionen) -->
+            <WrapPanel x:Name="SectionLinks" Orientation="Horizontal" ItemSpacing="6" LineSpacing="6" Margin="0,0,0,12"/>
+
+            <!-- ========== Allgemein ========== -->
+            <TextBlock x:Name="GeneralHeader" Text="{x:Static l:PageStrings.Page_Settings_GeneralSection}" Classes="section" Margin="2,0,0,8"/>
+            <ui:SettingCard Glyph="&#xE713;" Header="{x:Static l:PageStrings.Page_Settings_Language}" Description="{x:Static l:PageStrings.Page_Settings_LanguageHint}">
+                <ComboBox x:Name="LanguageBox" Width="200" SelectionChanged="Language_SelectionChanged" AutomationProperties.Name="{x:Static l:PageStrings.Page_Settings_Language}">
+                    <ComboBox.ItemTemplate>
+                        <DataTemplate x:DataType="pages:LanguageChoice">
+                            <TextBlock Text="{Binding Label}"/>
+                        </DataTemplate>
+                    </ComboBox.ItemTemplate>
+                </ComboBox>
+            </ui:SettingCard>
+            <ui:SettingCard Glyph="&#xE7A8;" Header="{x:Static l:PageStrings.Page_Settings_Unit}" Description="{x:Static l:PageStrings.Page_Settings_UnitText}">
+                <ComboBox x:Name="UnitBox" Width="200" SelectionChanged="Unit_SelectionChanged" AutomationProperties.Name="{x:Static l:PageStrings.Page_Settings_Unit}">
+                    <ComboBoxItem Content="{x:Static l:Strings.App_Unit_Millimeter}" Tag="Millimeter"/>
+                    <ComboBoxItem Content="{x:Static l:Strings.App_Unit_Inches}" Tag="Inch"/>
+                    <!-- B11: weitere Anzeigeeinheiten (je Etikett auch in den Etiketteigenschaften) -->
+                    <ComboBoxItem Content="{x:Static l:CatalogStrings.Catalog_UnitName_Centimeter}" Tag="Centimeter"/>
+                    <ComboBoxItem Content="{x:Static l:CatalogStrings.Catalog_UnitName_Dots}" Tag="Dots"/>
+                    <ComboBoxItem Content="{x:Static l:CatalogStrings.Catalog_UnitName_Pixel}" Tag="Pixel"/>
+                    <ComboBoxItem Content="{x:Static l:CatalogStrings.Catalog_UnitName_Point}" Tag="Point"/>
+                    <ComboBoxItem Content="{x:Static l:CatalogStrings.Catalog_UnitName_Mil}" Tag="Mil"/>
+                </ComboBox>
+            </ui:SettingCard>
+
+            <!-- ========== Raster ========== -->
+            <TextBlock x:Name="GridHeader" Text="{x:Static l:PageStrings.Page_Settings_GridSection}" Classes="section"/>
+            <ui:SettingCard x:Name="GridSizeCard" Glyph="&#xE8FD;" Header="{x:Static l:PageStrings.Page_Settings_GridSize}">
+                <StackPanel Orientation="Horizontal">
+                    <NumericUpDown x:Name="GridBox" ParsingNumberStyle="Float" Width="140" Increment="0.5" FormatString="0.0#" ValueChanged="Grid_ValueChanged"
+                                   AutomationProperties.Name="{x:Static l:PageStrings.Page_Settings_GridSize}"/>
+                    <TextBlock Text="{x:Static l:Strings.App_Unit_Mm}" Classes="caption" FontSize="13" VerticalAlignment="Center" Margin="8,0,0,0"/>
+                </StackPanel>
+            </ui:SettingCard>
+            <ui:SettingCard Glyph="&#xE8FD;" Header="{x:Static l:PageStrings.Page_Settings_ShowGrid}" Description="{x:Static l:PageStrings.Page_Settings_ShowGridText}">
+                <CheckBox x:Name="ShowGridToggle" Classes="toggle" Click="ShowGrid_Click" AutomationProperties.Name="{x:Static l:PageStrings.Page_Settings_ShowGrid}"/>
+            </ui:SettingCard>
+            <ui:SettingCard Glyph="&#xE73E;" Header="{x:Static l:PageStrings.Page_Settings_Snap}" Description="{x:Static l:PageStrings.Page_Settings_SnapText}">
+                <CheckBox x:Name="SnapToggle" Classes="toggle" Click="Snap_Click" AutomationProperties.Name="{x:Static l:PageStrings.Page_Settings_Snap}"/>
+            </ui:SettingCard>
+
+            <!-- ========== Dateien ========== -->
+            <TextBlock x:Name="FilesHeader" Text="{x:Static l:PageStrings.Page_Settings_FilesSection}" Classes="section"/>
+            <ui:SettingCard x:Name="FolderCard" Glyph="&#xE838;" Header="{x:Static l:PageStrings.Page_Settings_Folder}">
+                <Button x:Name="FolderButton" Click="ChooseFolder_Click" AutomationProperties.Name="{x:Static l:PageStrings.Page_Settings_Folder}">
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock Text="&#xE838;" Classes="glyph"/>
+                        <TextBlock Text="{x:Static l:PageStrings.Page_Settings_FolderChoose}" VerticalAlignment="Center"/>
+                    </StackPanel>
+                </Button>
+            </ui:SettingCard>
+            <ui:SettingCard Glyph="&#xE81C;" Header="{x:Static l:PageStrings.Page_Settings_OpenLast}" Description="{x:Static l:PageStrings.Page_Settings_OpenLastText}">
+                <CheckBox x:Name="OpenLastToggle" Classes="toggle" Click="OpenLast_Click" AutomationProperties.Name="{x:Static l:PageStrings.Page_Settings_OpenLast}"/>
+            </ui:SettingCard>
+
+            <!-- ========== B18: weitere Abschnitte (UI/Options/OptionsSections.cs) ========== -->
+            <StackPanel x:Name="OptionsHost"/>
+
+            <StackPanel Orientation="Horizontal" Margin="2,18,0,0">
+                <TextBlock x:Name="StoreText" Classes="caption" FontSize="13" VerticalAlignment="Center"/>
+                <Button x:Name="StoreFolderLink" Classes="link" Content="{x:Static l:PageStrings.Page_Shared_OpenFolder}" Margin="10,0,0,0" VerticalAlignment="Center" Click="OpenFolder_Click"/>
+            </StackPanel>
+        </StackPanel>
+    </ScrollViewer>
+</UserControl>

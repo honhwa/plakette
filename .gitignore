@@ -1,0 +1,25 @@
+bin/
+obj/
+publish/
+*.user
+.vs/
+.DS_Store
+TestResults/
+.claude/
+# Ausgaben der Paket-Schritte (wie in .github/workflows/build.yml), nur im Wurzelordner
+/out/
+/dist/
+/zxing/
+/screenshots/
+# Python-Bytecode (py_compile in der CI und lokal)
+__pycache__/
+# npm-Pakete des Banner-Werkzeugs (tools/banner)
+node_modules/
+# Fremde Etikettendateien und PDFs nie einchecken (Original-Etiketten anderer Programme, Handbücher): Tests bauen eigene
+# Dateien, optionale Tests lesen Originale nur über PLAKETTE_NLBL_SAMPLES. Achtung: *.slnx trifft auch das neue
+# Lösungsformat von Visual Studio – Plakette nutzt Plakette.sln.
+*.nlbl
+*.nsln
+*.slnx
+*.lbl
+*.pdf

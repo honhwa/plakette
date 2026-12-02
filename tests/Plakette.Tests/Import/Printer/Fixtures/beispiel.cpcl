@@ -1,0 +1,16 @@
+! 0 200 200 240 1
+PAGE-WIDTH 400
+; Eigene Beispieldatei fuer den Import von CPCL (nach dem CPCL Programming Guide, ohne Fremddateien)
+GAP-SENSE
+TEXT 4 0 20 10 Plakette
+TEXT 7 0 20 70 Nr. 0001
+COUNT 1
+TEXT90 7 0 380 120 Drehung
+BARCODE 128 2 1 60 20 100 ABC-123
+BARCODE EAN13 2 1 40 20 180 400638133393
+BARCODE QR 250 100 M 2 U 4
+MA,https://example.com
+ENDQR
+LINE 10 5 390 5 2
+BOX 5 2 395 235 3
+PRINT

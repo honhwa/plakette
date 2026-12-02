@@ -1,0 +1,56 @@
+{
+  "formatVersion": 2,
+  "labels": [
+    {
+      "setup": {
+        "widthMm": 60,
+        "heightMm": 40
+      },
+      "variables": [
+        {
+          "type": "prompt",
+          "name": "Nr",
+          "defaultValue": "4711"
+        }
+      ],
+      "pages": [
+        {
+          "items": [
+            {
+              "type": "text",
+              "id": "00000001",
+              "name": "Titel",
+              "x": 5,
+              "y": 4,
+              "angle": 90,
+              "content": "Art. {Nr}",
+              "fontHeightMm": 5
+            },
+            {
+              "type": "text",
+              "id": "00000002",
+              "x": 10,
+              "y": 20,
+              "locked": true,
+              "inverted": true,
+              "content": "Zeile 1\nZeile 2",
+              "font": "graphic",
+              "fontFamily": "DejaVu Sans",
+              "bold": true,
+              "italic": true,
+              "alignment": "justify",
+              "boxWidthMm": 40,
+              "maxLines": 2
+            },
+            {
+              "type": "text",
+              "id": "00000003",
+              "angle": 180,
+              "content": "Zahl als Drehung"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

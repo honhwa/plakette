@@ -1,0 +1,57 @@
+<sub><a href="../README.md">Plakette</a> › <a href="../README.md#documentation">Documentation</a> › <a href="development.md">Development</a> › CUPS on Linux and macOS</sub>
+
+# CUPS on Linux and macOS
+
+How Plakette reaches system print queues on Linux and macOS, what it needs from the system and how it reports problems. The code lives once in `src/Plakette.Platform.Linux` (`CupsPrinters`, `CupsOutput`, `ProcessCommandRunner`); `src/Plakette.Platform.MacOS` refers to it. User-visible messages come from `PrinterStrings*.resx` in the UI language. This note is for administrators, packagers and developers.
+
+Network printers and ZPL files do **not** use CUPS – they work on any system.
+
+## Commands
+
+Plakette uses the CUPS command-line clients, never the CUPS library or a web interface:
+
+| Purpose | Command | Evaluated |
+|---|---|---|
+| list the queues | `lpstat -e` | one queue name per line |
+| default queue | `lpstat -d` | the text after the first colon (e.g. `system default destination: Shipping`) |
+| is the service running? | `lpstat -r` | only when `lpstat -e` returned nothing or failed: *scheduler is not running* (or a German line with *läuft* and *nicht*) means the service is stopped |
+| send a job | `lp -d <queue> -o raw -t <job name>` | the ZPL on standard input; exit code 0 = accepted |
+
+- **Where:** `lp` and `lpstat` are looked up on the `PATH` and in `/usr/bin`, `/bin`, `/usr/sbin`, `/sbin`, `/usr/local/bin` and `/opt/homebrew/bin`. If either is missing, system queues are not available and the page *Printers* says why (*System queues on Linux need CUPS (the commands lp and lpstat were not found) – network printers and files do not need it.*).
+- **No shell:** the commands are started directly with an argument list, so no queue name or job name is ever interpreted by a shell.
+- **Fixed language:** `LC_ALL`, `LC_MESSAGES` and `LANG` are set to `C`, `LANGUAGE` is removed, and `SOFTWARE=Plakette` is set (it makes CUPS on macOS follow `LANG` instead of the system language), so the output can be parsed.
+- **Time limits:** `lpstat` 10 seconds, `lp` 60 seconds (handing the data to the local CUPS service, not printing it); after that the process is ended and the error reported.
+- **Checks before `lp`:** a queue name with spaces or control characters, a `#`, or a `-` at the start is refused, so a value can never be read as an option. Control characters in the job name become spaces; an empty job name leaves out `-t`.
+- **Cancel:** cancelling ends the `lp` process; data already handed to CUPS may still print.
+
+## Raw queues
+
+`-o raw` asks CUPS to pass the data to the printer unchanged. The queue must accept that: a queue created for raw printing, or one whose driver passes ZPL through. A queue that converts every job (for example to PostScript or an image) does not produce a usable label.
+
+## Problems shown to the user
+
+| Situation | Message (English) |
+|---|---|
+| `lp` or `lpstat` missing | *System queues on {system} need CUPS …* – the card *System queue* explains it, network printers and files still work |
+| CUPS service stopped | *The CUPS print service (cupsd) is not running – system queues on {system} are only available once it has been started.* |
+| `lpstat` fails | *The CUPS queues could not be listed: … (exit code n).* |
+| a command hangs | *The command “lpstat -e” did not finish within 10 seconds.* |
+| CUPS refuses the job | *CUPS did not accept the print job for “…”: … (exit code n).* |
+| invalid queue name | *“…” is not a valid name for a CUPS queue.* |
+
+The list of queues is read when the page *Printers* is shown or refreshed; queues added in the meantime appear after *Read the list again*.
+
+## Without a display
+
+The window needs an X server (under Wayland: XWayland). Without one, Plakette ends with *Plakette cannot open a window: no X server …* and points to the command line. `plakette print`, `plakette convert`, `--help` and `--version` need no display – also on a headless print server. `--screenshots` renders without a display as well.
+
+## Tested
+
+The parsing of `lpstat` output and the `lp` arguments are covered by tests through a test command runner on every OS; the process tests (with `cat`, `env` and `sleep` standing in for the CUPS commands) run only on Linux and macOS. A real CUPS service has not been used in the tests yet – see [Limitations › Testing status](limitations.md#testing-status).
+
+---
+
+<p align="center"><sub>
+<a href="development.md">Development</a> · <a href="architecture-platforms.md">Platform architecture</a> · <b>CUPS on Linux and macOS</b><br>
+<a href="../README.md">← Back to Plakette</a>
+</sub></p>

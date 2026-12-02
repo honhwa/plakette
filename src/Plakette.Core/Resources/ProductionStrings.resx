@@ -1,0 +1,1069 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Production_Api_BadRequest" xml:space="preserve">
+    <value>Invalid request.</value>
+  </data>
+  <data name="Production_Api_BindingLan" xml:space="preserve">
+    <value>this computer and private networks</value>
+  </data>
+  <data name="Production_Api_BindingLocal" xml:space="preserve">
+    <value>this computer only</value>
+  </data>
+  <data name="Production_Api_BodyTooLarge" xml:space="preserve">
+    <value>The request is too large.</value>
+  </data>
+  <data name="Production_Api_Forbidden" xml:space="preserve">
+    <value>Access from this address is not allowed.</value>
+  </data>
+  <data name="Production_Api_HeaderTooLarge" xml:space="preserve">
+    <value>The request header is too large.</value>
+  </data>
+  <data name="Production_Api_LengthRequired" xml:space="preserve">
+    <value>The request needs a Content-Length header (chunked transfer is not supported).</value>
+  </data>
+  <data name="Production_Api_Method" xml:space="preserve">
+    <value>This method is not allowed here.</value>
+  </data>
+  <data name="Production_Api_NoToken" xml:space="preserve">
+    <value>The print API has no token yet. Create one in Settings › Automation.</value>
+  </data>
+  <data name="Production_Api_NotFound" xml:space="preserve">
+    <value>Not found.</value>
+  </data>
+  <data name="Production_Api_OneJob" xml:space="preserve">
+    <value>Exactly one job is expected.</value>
+  </data>
+  <data name="Production_Api_PortBusy" xml:space="preserve">
+    <value>The print API cannot listen on port {0}: {1}</value>
+  </data>
+  <data name="Production_Api_Started" xml:space="preserve">
+    <value>Print API started on port {0} ({1}).</value>
+  </data>
+  <data name="Production_Api_Stopped" xml:space="preserve">
+    <value>Print API stopped.</value>
+  </data>
+  <data name="Production_Api_Unauthorized" xml:space="preserve">
+    <value>Token missing or wrong.</value>
+  </data>
+  <data name="Production_Approval_Broken" xml:space="preserve">
+    <value>The approval list “{0}” is damaged.</value>
+  </data>
+  <data name="Production_Approval_DefaultMeaning" xml:space="preserve">
+    <value>Approved for production</value>
+  </data>
+  <data name="Production_Approval_FourEyes" xml:space="preserve">
+    <value>Four-eyes principle: {0} saved this version last and cannot approve it. Someone else has to approve it.</value>
+  </data>
+  <data name="Production_Approval_Locked" xml:space="preserve">
+    <value>The approval list “{0}” is locked or cannot be opened.</value>
+  </data>
+  <data name="Production_Approval_ReasonMissing" xml:space="preserve">
+    <value>Please give a reason.</value>
+  </data>
+  <data name="Production_Approval_SignatureWrong" xml:space="preserve">
+    <value>To sign, type your login name exactly: {0}</value>
+  </data>
+  <data name="Production_Archive_Damaged" xml:space="preserve">
+    <value>The archived job is damaged or has been changed.</value>
+  </data>
+  <data name="Production_Archive_Missing" xml:space="preserve">
+    <value>The archived job is missing.</value>
+  </data>
+  <data name="Production_Batch_Action" xml:space="preserve">
+    <value>Printer action after each batch</value>
+  </data>
+  <data name="Production_Batch_ActionFeed" xml:space="preserve">
+    <value>Feed a blank label</value>
+  </data>
+  <data name="Production_Batch_ActionNone" xml:space="preserve">
+    <value>None</value>
+  </data>
+  <data name="Production_Batch_ActionPause" xml:space="preserve">
+    <value>Pause the printer</value>
+  </data>
+  <data name="Production_Batch_AddFooter" xml:space="preserve">
+    <value>Add footer label</value>
+  </data>
+  <data name="Production_Batch_AddHeader" xml:space="preserve">
+    <value>Add header label</value>
+  </data>
+  <data name="Production_Batch_Card" xml:space="preserve">
+    <value>Batch printing</value>
+  </data>
+  <data name="Production_Batch_ConditionLeft" xml:space="preserve">
+    <value>Only form batches if (value)</value>
+  </data>
+  <data name="Production_Batch_ConditionRight" xml:space="preserve">
+    <value>… equals</value>
+  </data>
+  <data name="Production_Batch_Count" xml:space="preserve">
+    <value>Labels per batch</value>
+  </data>
+  <data name="Production_Batch_Enable" xml:space="preserve">
+    <value>Header and footer label per batch</value>
+  </data>
+  <data name="Production_Batch_Mode" xml:space="preserve">
+    <value>A batch is</value>
+  </data>
+  <data name="Production_Batch_ModeFixedCount" xml:space="preserve">
+    <value>a fixed number of labels</value>
+  </data>
+  <data name="Production_Batch_ModeOnVariableChange" xml:space="preserve">
+    <value>new when a variable changes</value>
+  </data>
+  <data name="Production_Batch_ModeVariableQuantity" xml:space="preserve">
+    <value>as many labels as a variable says</value>
+  </data>
+  <data name="Production_Batch_ModeWholeJob" xml:space="preserve">
+    <value>the whole print job</value>
+  </data>
+  <data name="Production_Batch_NoPages" xml:space="preserve">
+    <value>No header or footer label yet: create them here or with the page tabs above the canvas.</value>
+  </data>
+  <data name="Production_Batch_NoVariable" xml:space="preserve">
+    <value>(choose)</value>
+  </data>
+  <data name="Production_Batch_Pages" xml:space="preserve">
+    <value>Header label: {0} · footer label: {1}</value>
+  </data>
+  <data name="Production_Batch_Variable" xml:space="preserve">
+    <value>Variable</value>
+  </data>
+  <data name="Production_Batch_VariableMissing" xml:space="preserve">
+    <value>Batch: this kind of batch needs a variable.</value>
+  </data>
+  <data name="Production_Change_Created" xml:space="preserve">
+    <value>New template</value>
+  </data>
+  <data name="Production_Change_DataAdded" xml:space="preserve">
+    <value>Data source “{0}” added</value>
+  </data>
+  <data name="Production_Change_DataChanged" xml:space="preserve">
+    <value>Data source “{0}” changed: {1}</value>
+  </data>
+  <data name="Production_Change_DataRemoved" xml:space="preserve">
+    <value>Data source “{0}” removed</value>
+  </data>
+  <data name="Production_Change_DocumentChanged" xml:space="preserve">
+    <value>File changed: {1}</value>
+  </data>
+  <data name="Production_Change_ItemAdded" xml:space="preserve">
+    <value>Object “{0}” added</value>
+  </data>
+  <data name="Production_Change_ItemChanged" xml:space="preserve">
+    <value>Object “{0}” changed: {1}</value>
+  </data>
+  <data name="Production_Change_ItemRemoved" xml:space="preserve">
+    <value>Object “{0}” removed</value>
+  </data>
+  <data name="Production_Change_LabelAdded" xml:space="preserve">
+    <value>Label “{0}” added</value>
+  </data>
+  <data name="Production_Change_LabelChanged" xml:space="preserve">
+    <value>Label “{0}” changed: {1}</value>
+  </data>
+  <data name="Production_Change_LabelRemoved" xml:space="preserve">
+    <value>Label “{0}” removed</value>
+  </data>
+  <data name="Production_Change_More" xml:space="preserve">
+    <value>… and {1} more changes</value>
+  </data>
+  <data name="Production_Change_SetupChanged" xml:space="preserve">
+    <value>Label settings of “{0}” changed: {1}</value>
+  </data>
+  <data name="Production_Check_LogUnavailable" xml:space="preserve">
+    <value>Not printed because the print log cannot be written: {0}</value>
+  </data>
+  <data name="Production_Check_NotApproved" xml:space="preserve">
+    <value>The template “{0}” is not approved in this version {1} (approval lock). Only approved templates may be printed.</value>
+  </data>
+  <data name="Production_Check_ReadOnly" xml:space="preserve">
+    <value>Read-only mode: nothing is sent to a printer.</value>
+  </data>
+  <data name="Production_Check_ReasonMissing" xml:space="preserve">
+    <value>A reprint needs a reason.</value>
+  </data>
+  <data name="Production_Cli_ApprovalLine" xml:space="preserve">
+    <value>{0}  {1}  approved by {2} on {3}: {4}</value>
+  </data>
+  <data name="Production_Cli_ApprovalLineRevoked" xml:space="preserve">
+    <value>{0}  {1}  approved by {2} on {3}, withdrawn by {5}: {6}</value>
+  </data>
+  <data name="Production_Cli_Approved" xml:space="preserve">
+    <value>{0} approved (version {1}) by {2} on {3}.</value>
+  </data>
+  <data name="Production_Cli_ArgumentMissing" xml:space="preserve">
+    <value>“{0}” needs a file or ID.</value>
+  </data>
+  <data name="Production_Cli_CurrentApproved" xml:space="preserve">
+    <value>Current version {0}: approved by {1} on {2}.</value>
+  </data>
+  <data name="Production_Cli_CurrentNotApproved" xml:space="preserve">
+    <value>Current version {0}: not approved.</value>
+  </data>
+  <data name="Production_Cli_DateInvalid" xml:space="preserve">
+    <value>{0}: “{1}” is not a date (e.g. 2026-11-28 or 2026-11-28T14:00).</value>
+  </data>
+  <data name="Production_Cli_EntryUnknown" xml:space="preserve">
+    <value>There is no entry “{0}” in the print log.</value>
+  </data>
+  <data name="Production_Cli_Exported" xml:space="preserve">
+    <value>Audit report with {0} entries saved: {1}</value>
+  </data>
+  <data name="Production_Cli_FileMissing" xml:space="preserve">
+    <value>The file “{0}” does not exist.</value>
+  </data>
+  <data name="Production_Cli_FormatUnknown" xml:space="preserve">
+    <value>Unknown format “{0}”.</value>
+  </data>
+  <data name="Production_Cli_Help" xml:space="preserve">
+    <value>Production, audit trail and automation:
+  {0} log [show] [--from DATE] [--to DATE] [--count N] [--json]   show the print log
+  {0} log verify                                                    check the hash chain (exit code 3 = damaged)
+  {0} log export &lt;report.html|.csv|.json&gt; [--from DATE] [--to DATE] export an audit report
+  {0} log reprint &lt;id&gt; --reason "&lt;text&gt;" [--printer &lt;name&gt;] [--no-status-check]  reprint exactly the stored job
+  {0} approve &lt;label.plakette&gt; --confirm &lt;login name&gt; [--comment "&lt;meaning&gt;"]
+  {0} revoke &lt;label.plakette|hash&gt; --confirm &lt;login name&gt; --reason "&lt;text&gt;"
+  {0} approvals [--all]                                             list approved versions
+  {0} changes &lt;label.plakette&gt;                                      change log of a template
+  {0} run &lt;job file&gt; [--template X] [--template-folder D] [--printer P] [--format F] [--preview]
+  {0} watch [&lt;folder&gt;] [--template X] [--template-folder D] [--printer P] [--format F] [--once] [--preview]
+  {0} serve [--port N]                                              hotfolders and print API from the settings
+  {0} api-token                                                     create a new token for the print API (shown once)
+  --read-only anywhere: nothing is sent to a printer.
+  Job files: CSV/text, JSON, XML (print_job, variable, print_to_file), lines (LABEL, SET, PRINT, PORT …),
+  Oracle WMS XML (SAP AII analogous), any XML (records), Name=Value blocks. Formats: auto, csv, json, xml, job,
+  oracle, sap, xml-records, keyvalue. German words: protokoll anzeigen/pruefen/export/nachdrucken, freigeben,
+  zurueckziehen, freigaben, aenderungen, befehlsdatei, ueberwachen, dienst, --nur-lesen.</value>
+  </data>
+  <data name="Production_Cli_LogEmpty" xml:space="preserve">
+    <value>The print log is empty.</value>
+  </data>
+  <data name="Production_Cli_LogLine" xml:space="preserve">
+    <value>{0,5}  {1}  {2,-12}  {3}  {4}  [{5}]</value>
+  </data>
+  <data name="Production_Cli_NoApprovals" xml:space="preserve">
+    <value>No approved versions.</value>
+  </data>
+  <data name="Production_Cli_NoChanges" xml:space="preserve">
+    <value>No entries for this template.</value>
+  </data>
+  <data name="Production_Cli_NoHotfolders" xml:space="preserve">
+    <value>No hotfolder is set up. Name a folder or set one up in Settings › Automation.</value>
+  </data>
+  <data name="Production_Cli_NotApproved" xml:space="preserve">
+    <value>“{0}” is not approved.</value>
+  </data>
+  <data name="Production_Cli_NothingToServe" xml:space="preserve">
+    <value>Neither a hotfolder nor the print API is switched on.</value>
+  </data>
+  <data name="Production_Cli_Revoked" xml:space="preserve">
+    <value>Approval of {0} (version {1}) withdrawn.</value>
+  </data>
+  <data name="Production_Cli_TokenCreated" xml:space="preserve">
+    <value>New token for the print API (shown only now, only its hash is stored): {0}</value>
+  </data>
+  <data name="Production_Cli_WatchOnce" xml:space="preserve">
+    <value>{0}: {1} files done, {2} failed.</value>
+  </data>
+  <data name="Production_Cli_Watching" xml:space="preserve">
+    <value>{0}: watching {1} (Ctrl+C ends).</value>
+  </data>
+  <data name="Production_Column_Details" xml:space="preserve">
+    <value>Details</value>
+  </data>
+  <data name="Production_Column_Id" xml:space="preserve">
+    <value>ID</value>
+  </data>
+  <data name="Production_Column_Kind" xml:space="preserve">
+    <value>Event</value>
+  </data>
+  <data name="Production_Column_Printer" xml:space="preserve">
+    <value>Printer</value>
+  </data>
+  <data name="Production_Column_Quantity" xml:space="preserve">
+    <value>Quantity</value>
+  </data>
+  <data name="Production_Column_Result" xml:space="preserve">
+    <value>Result</value>
+  </data>
+  <data name="Production_Column_Sequence" xml:space="preserve">
+    <value>No.</value>
+  </data>
+  <data name="Production_Column_Source" xml:space="preserve">
+    <value>Source</value>
+  </data>
+  <data name="Production_Column_Template" xml:space="preserve">
+    <value>Template</value>
+  </data>
+  <data name="Production_Column_Time" xml:space="preserve">
+    <value>Time</value>
+  </data>
+  <data name="Production_Column_User" xml:space="preserve">
+    <value>User</value>
+  </data>
+  <data name="Production_Column_Version" xml:space="preserve">
+    <value>Version</value>
+  </data>
+  <data name="Production_Command_At" xml:space="preserve">
+    <value>{0}: {1}</value>
+  </data>
+  <data name="Production_Command_CountInvalid" xml:space="preserve">
+    <value>“{0}” must be a whole number from 1 to {2}, not “{1}”.</value>
+  </data>
+  <data name="Production_Command_Job" xml:space="preserve">
+    <value>Job {0}</value>
+  </data>
+  <data name="Production_Command_JsonInvalid" xml:space="preserve">
+    <value>The JSON is not valid: {0}</value>
+  </data>
+  <data name="Production_Command_JsonNotObject" xml:space="preserve">
+    <value>Each job must be a JSON object.</value>
+  </data>
+  <data name="Production_Command_JsonVariables" xml:space="preserve">
+    <value>“variables” must be an object (name → value).</value>
+  </data>
+  <data name="Production_Command_KeyValueSyntax" xml:space="preserve">
+    <value>Expected “Name=Value” or “Name: Value”.</value>
+  </data>
+  <data name="Production_Command_Line" xml:space="preserve">
+    <value>Line {0}</value>
+  </data>
+  <data name="Production_Command_NotText" xml:space="preserve">
+    <value>“{0}” must be a single value.</value>
+  </data>
+  <data name="Production_Command_Quote" xml:space="preserve">
+    <value>A quotation mark is not closed.</value>
+  </data>
+  <data name="Production_Command_Record" xml:space="preserve">
+    <value>Record {0} (line {1})</value>
+  </data>
+  <data name="Production_Command_SetSyntax" xml:space="preserve">
+    <value>Expected SET name=value.</value>
+  </data>
+  <data name="Production_Command_TooLarge" xml:space="preserve">
+    <value>The job file is larger than {0} MiB.</value>
+  </data>
+  <data name="Production_Command_TooManyJobs" xml:space="preserve">
+    <value>The file contains more than {0} jobs.</value>
+  </data>
+  <data name="Production_Command_UnknownCommand" xml:space="preserve">
+    <value>Unknown command “{0}”. Known: LABEL, PRINTER, SET, QUANTITY, COPIES, JOBNAME, PORT, CLEAR, PRINT, COMMENT.</value>
+  </data>
+  <data name="Production_Command_VariableName" xml:space="preserve">
+    <value>A variable has no name.</value>
+  </data>
+  <data name="Production_Command_XmlEmpty" xml:space="preserve">
+    <value>The XML file is empty.</value>
+  </data>
+  <data name="Production_Command_XmlInvalid" xml:space="preserve">
+    <value>The XML is not valid (line {0}): {1}</value>
+  </data>
+  <data name="Production_Describe_Approved" xml:space="preserve">
+    <value>{0} approved (version {1}): {2}</value>
+  </data>
+  <data name="Production_Describe_Print" xml:space="preserve">
+    <value>{0}: quantity {1} × {2} copies on {3}</value>
+  </data>
+  <data name="Production_Describe_Reason" xml:space="preserve">
+    <value>Reason: {0}</value>
+  </data>
+  <data name="Production_Describe_ReprintOf" xml:space="preserve">
+    <value>Reprint of {0}</value>
+  </data>
+  <data name="Production_Describe_Revoked" xml:space="preserve">
+    <value>Approval of {0} withdrawn (version {1}): {2}</value>
+  </data>
+  <data name="Production_Describe_Saved" xml:space="preserve">
+    <value>{0} saved ({1} changes)</value>
+  </data>
+  <data name="Production_Describe_Trigger" xml:space="preserve">
+    <value>Trigger: {0}</value>
+  </data>
+  <data name="Production_Format_Auto" xml:space="preserve">
+    <value>Detect</value>
+  </data>
+  <data name="Production_Format_Csv" xml:space="preserve">
+    <value>Text/CSV</value>
+  </data>
+  <data name="Production_Format_Job" xml:space="preserve">
+    <value>Command lines (LABEL, SET, PRINT)</value>
+  </data>
+  <data name="Production_Format_Json" xml:space="preserve">
+    <value>JSON</value>
+  </data>
+  <data name="Production_Format_KeyValue" xml:space="preserve">
+    <value>Name=Value blocks</value>
+  </data>
+  <data name="Production_Format_Oracle" xml:space="preserve">
+    <value>Oracle WMS XML</value>
+  </data>
+  <data name="Production_Format_Sap" xml:space="preserve">
+    <value>SAP AII XML</value>
+  </data>
+  <data name="Production_Format_Xml" xml:space="preserve">
+    <value>XML command file</value>
+  </data>
+  <data name="Production_Format_XmlRecords" xml:space="preserve">
+    <value>Any XML (records)</value>
+  </data>
+  <data name="Production_Hotfolder_ErrorHeader" xml:space="preserve">
+    <value>Plakette could not print “{0}” completely ({1}):</value>
+  </data>
+  <data name="Production_Hotfolder_FileDone" xml:space="preserve">
+    <value>{0}: {1} jobs, {2} labels printed.</value>
+  </data>
+  <data name="Production_Hotfolder_FileFailed" xml:space="preserve">
+    <value>{0} failed: {1}</value>
+  </data>
+  <data name="Production_Hotfolder_FolderMissing" xml:space="preserve">
+    <value>The watched folder “{0}” does not exist.</value>
+  </data>
+  <data name="Production_Hotfolder_JobDone" xml:space="preserve">
+    <value>{0}: {1}</value>
+  </data>
+  <data name="Production_Hotfolder_NoJobs" xml:space="preserve">
+    <value>The file contains no job.</value>
+  </data>
+  <data name="Production_Hotfolder_SameFolder" xml:space="preserve">
+    <value>The error and done folders must not be the watched folder itself.</value>
+  </data>
+  <data name="Production_Hotfolder_Started" xml:space="preserve">
+    <value>Hotfolder started: {0}</value>
+  </data>
+  <data name="Production_Hotfolder_Stopped" xml:space="preserve">
+    <value>Hotfolder stopped.</value>
+  </data>
+  <data name="Production_Import_Button" xml:space="preserve">
+    <value>Create variables from a job file …</value>
+  </data>
+  <data name="Production_Import_Card" xml:space="preserve">
+    <value>Job files (ERP, Oracle WMS, SAP)</value>
+  </data>
+  <data name="Production_Import_Done" xml:space="preserve">
+    <value>{0} input variables created ({1} names already existed).</value>
+  </data>
+  <data name="Production_Import_FileType" xml:space="preserve">
+    <value>Job files</value>
+  </data>
+  <data name="Production_Job_FeatureDisabled" xml:space="preserve">
+    <value>Switched off by the administrator: {0}</value>
+  </data>
+  <data name="Production_Job_FileNameInvalid" xml:space="preserve">
+    <value>“{0}” is not allowed as a file name for print to file (only a name in the output folder, no .plakette).</value>
+  </data>
+  <data name="Production_Job_FileNotAllowed" xml:space="preserve">
+    <value>Print to file is not available for this trigger.</value>
+  </data>
+  <data name="Production_Job_NoPrinter" xml:space="preserve">
+    <value>No printer is set up.</value>
+  </data>
+  <data name="Production_Job_NoTemplate" xml:space="preserve">
+    <value>The job names no template, and there is no default template.</value>
+  </data>
+  <data name="Production_Job_PrinterUnknown" xml:space="preserve">
+    <value>There is no printer “{0}”.</value>
+  </data>
+  <data name="Production_Job_TemplateMissing" xml:space="preserve">
+    <value>The template “{0}” does not exist.</value>
+  </data>
+  <data name="Production_Job_TemplateOutside" xml:space="preserve">
+    <value>“{0}” is not a template in the template folder.</value>
+  </data>
+  <data name="Production_Job_VariableUnknown" xml:space="preserve">
+    <value>The template “{1}” has no input variable “{0}”.</value>
+  </data>
+  <data name="Production_Kind_Approved" xml:space="preserve">
+    <value>Approved</value>
+  </data>
+  <data name="Production_Kind_Automation" xml:space="preserve">
+    <value>Automation</value>
+  </data>
+  <data name="Production_Kind_Blocked" xml:space="preserve">
+    <value>Blocked</value>
+  </data>
+  <data name="Production_Kind_Cancelled" xml:space="preserve">
+    <value>Cancelled</value>
+  </data>
+  <data name="Production_Kind_Exported" xml:space="preserve">
+    <value>Report exported</value>
+  </data>
+  <data name="Production_Kind_Failed" xml:space="preserve">
+    <value>Failed</value>
+  </data>
+  <data name="Production_Kind_Printed" xml:space="preserve">
+    <value>Printed</value>
+  </data>
+  <data name="Production_Kind_Reprinted" xml:space="preserve">
+    <value>Reprint</value>
+  </data>
+  <data name="Production_Kind_Revoked" xml:space="preserve">
+    <value>Approval withdrawn</value>
+  </data>
+  <data name="Production_Kind_Saved" xml:space="preserve">
+    <value>Saved</value>
+  </data>
+  <data name="Production_Log_Broken" xml:space="preserve">
+    <value>The print log is not intact at {0}: {1}</value>
+  </data>
+  <data name="Production_Log_ChainBroken" xml:space="preserve">
+    <value>the link to the previous entry is wrong (entry deleted, inserted or moved)</value>
+  </data>
+  <data name="Production_Log_FolderFailed" xml:space="preserve">
+    <value>The print log folder “{0}” cannot be created: {1}</value>
+  </data>
+  <data name="Production_Log_HashMismatch" xml:space="preserve">
+    <value>the entry has been changed (hash does not match)</value>
+  </data>
+  <data name="Production_Log_LineUnreadable" xml:space="preserve">
+    <value>the line cannot be read</value>
+  </data>
+  <data name="Production_Log_Locked" xml:space="preserve">
+    <value>The print log in “{0}” is locked by another program.</value>
+  </data>
+  <data name="Production_Log_NotRecorded" xml:space="preserve">
+    <value>Note: the entry could not be written to the print log: {0}</value>
+  </data>
+  <data name="Production_Log_ReadFailed" xml:space="preserve">
+    <value>“{0}” cannot be read: {1}</value>
+  </data>
+  <data name="Production_Log_SequenceGap" xml:space="preserve">
+    <value>entry number {1} follows where {0} was expected</value>
+  </data>
+  <data name="Production_Log_TailBroken" xml:space="preserve">
+    <value>The last entry of the print log “{0}” is damaged. Check it with “log verify”.</value>
+  </data>
+  <data name="Production_Log_Where" xml:space="preserve">
+    <value>{0}, line {1}</value>
+  </data>
+  <data name="Production_Log_WriteFailed" xml:space="preserve">
+    <value>“{0}” cannot be written: {1}</value>
+  </data>
+  <data name="Production_Nav_History" xml:space="preserve">
+    <value>History</value>
+  </data>
+  <data name="Production_Options_ApiBinding" xml:space="preserve">
+    <value>Who may connect</value>
+  </data>
+  <data name="Production_Options_ApiBindingDesc" xml:space="preserve">
+    <value>Other addresses are always refused; there is no access from the internet.</value>
+  </data>
+  <data name="Production_Options_ApiCopy" xml:space="preserve">
+    <value>Copy</value>
+  </data>
+  <data name="Production_Options_ApiEnabled" xml:space="preserve">
+    <value>Local print API</value>
+  </data>
+  <data name="Production_Options_ApiEnabledDesc" xml:space="preserve">
+    <value>Other programs (ERP, MES, LIMS) print via HTTP and JSON. Off by default; every request needs the token.</value>
+  </data>
+  <data name="Production_Options_ApiNewToken" xml:space="preserve">
+    <value>Create new token</value>
+  </data>
+  <data name="Production_Options_ApiPort" xml:space="preserve">
+    <value>Port of the print API</value>
+  </data>
+  <data name="Production_Options_ApiTemplates" xml:space="preserve">
+    <value>Template folder of the print API</value>
+  </data>
+  <data name="Production_Options_ApiTemplatesDefault" xml:space="preserve">
+    <value>folder of the labels</value>
+  </data>
+  <data name="Production_Options_ApiTemplatesDesc" xml:space="preserve">
+    <value>Jobs reach only templates in this folder.</value>
+  </data>
+  <data name="Production_Options_ApiToken" xml:space="preserve">
+    <value>Token of the print API</value>
+  </data>
+  <data name="Production_Options_ApiTokenMissing" xml:space="preserve">
+    <value>No token yet – the print API accepts no jobs.</value>
+  </data>
+  <data name="Production_Options_ApiTokenSet" xml:space="preserve">
+    <value>A token is set up. Only its hash is stored; a new token replaces the old one.</value>
+  </data>
+  <data name="Production_Options_ApiTokenShown" xml:space="preserve">
+    <value>New token created. Copy it now – it is not shown again.</value>
+  </data>
+  <data name="Production_Options_ApprovalList" xml:space="preserve">
+    <value>Approval list</value>
+  </data>
+  <data name="Production_Options_ApprovalListDesc" xml:space="preserve">
+    <value>File with the approved versions (hash list); can lie on a share for several workstations.</value>
+  </data>
+  <data name="Production_Options_ApprovalLock" xml:space="preserve">
+    <value>Approval lock</value>
+  </data>
+  <data name="Production_Options_ApprovalLockDesc" xml:space="preserve">
+    <value>Only approved versions of templates are printed – everywhere: app, command line, hotfolder, print API.</value>
+  </data>
+  <data name="Production_Options_Default" xml:space="preserve">
+    <value>next to the print log</value>
+  </data>
+  <data name="Production_Options_DefaultFolder" xml:space="preserve">
+    <value>Default: {0}</value>
+  </data>
+  <data name="Production_Options_DefaultPrinter" xml:space="preserve">
+    <value>Default printer</value>
+  </data>
+  <data name="Production_Options_FourEyes" xml:space="preserve">
+    <value>Four-eyes principle</value>
+  </data>
+  <data name="Production_Options_FourEyesDesc" xml:space="preserve">
+    <value>Whoever saved a version last cannot approve it.</value>
+  </data>
+  <data name="Production_Options_HotfolderAdd" xml:space="preserve">
+    <value>Add hotfolder</value>
+  </data>
+  <data name="Production_Options_HotfolderEnabled" xml:space="preserve">
+    <value>Watch</value>
+  </data>
+  <data name="Production_Options_HotfolderFolder" xml:space="preserve">
+    <value>Folder</value>
+  </data>
+  <data name="Production_Options_HotfolderFormat" xml:space="preserve">
+    <value>Format</value>
+  </data>
+  <data name="Production_Options_HotfolderInfo" xml:space="preserve">
+    <value>Done files: {0} · failed files with error text: {1}</value>
+  </data>
+  <data name="Production_Options_HotfolderName" xml:space="preserve">
+    <value>Hotfolder {0}</value>
+  </data>
+  <data name="Production_Options_HotfolderNameLabel" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <data name="Production_Options_HotfolderNoFolder" xml:space="preserve">
+    <value>Choose the folder to watch.</value>
+  </data>
+  <data name="Production_Options_HotfolderPattern" xml:space="preserve">
+    <value>Files</value>
+  </data>
+  <data name="Production_Options_HotfolderPreview" xml:space="preserve">
+    <value>Test mode (ZPL files instead of printing)</value>
+  </data>
+  <data name="Production_Options_HotfolderPrinter" xml:space="preserve">
+    <value>Printer</value>
+  </data>
+  <data name="Production_Options_HotfolderRemove" xml:space="preserve">
+    <value>Remove</value>
+  </data>
+  <data name="Production_Options_HotfolderSameFolder" xml:space="preserve">
+    <value>the watched folder</value>
+  </data>
+  <data name="Production_Options_HotfolderTemplate" xml:space="preserve">
+    <value>Default template</value>
+  </data>
+  <data name="Production_Options_HotfolderTemplateFolder" xml:space="preserve">
+    <value>Template folder</value>
+  </data>
+  <data name="Production_Options_Hotfolders" xml:space="preserve">
+    <value>Hotfolders</value>
+  </data>
+  <data name="Production_Options_HotfoldersDesc" xml:space="preserve">
+    <value>An ERP or another program drops job files (CSV, JSON, XML, command files) into a folder; Plakette prints them while it is running (or as a service: “serve”).</value>
+  </data>
+  <data name="Production_Options_LogEnabled" xml:space="preserve">
+    <value>Keep the print log</value>
+  </data>
+  <data name="Production_Options_LogEnabledDesc" xml:space="preserve">
+    <value>Every print, reprint, save and approval as a hash-chained entry: who, what, when, which printer, result.</value>
+  </data>
+  <data name="Production_Options_LogFolder" xml:space="preserve">
+    <value>Folder of the print log</value>
+  </data>
+  <data name="Production_Options_Note" xml:space="preserve">
+    <value>For production and regulated environments. Everything stays on this computer or your own share; nothing is sent elsewhere.</value>
+  </data>
+  <data name="Production_Options_ReadOnly" xml:space="preserve">
+    <value>Read-only mode</value>
+  </data>
+  <data name="Production_Options_ReadOnlyDesc" xml:space="preserve">
+    <value>Nothing is sent to a printer; preview and “Save as ZPL” still work. Also with the start option --read-only.</value>
+  </data>
+  <data name="Production_Options_Reason" xml:space="preserve">
+    <value>Reprints need a reason</value>
+  </data>
+  <data name="Production_Options_ReasonDesc" xml:space="preserve">
+    <value>The reason is part of the reprint entry.</value>
+  </data>
+  <data name="Production_Options_Section" xml:space="preserve">
+    <value>Production and automation</value>
+  </data>
+  <data name="Production_Options_StoreValues" xml:space="preserve">
+    <value>Store values for reprints</value>
+  </data>
+  <data name="Production_Options_StoreValuesDesc" xml:space="preserve">
+    <value>Inputs and the sent ZPL are kept with the log, so a reprint prints exactly the same labels. Off: the log names only template, quantity and printer.</value>
+  </data>
+  <data name="Production_Page_HistorySubtitle" xml:space="preserve">
+    <value>Printed jobs, reprints, approvals and automation – the hash-chained print log</value>
+  </data>
+  <data name="Production_Report_Amount" xml:space="preserve">
+    <value>{0} × {1} = {2}</value>
+  </data>
+  <data name="Production_Report_Created" xml:space="preserve">
+    <value>Created {0} by {1} on {2}</value>
+  </data>
+  <data name="Production_Report_NoSuccess" xml:space="preserve">
+    <value>no</value>
+  </data>
+  <data name="Production_Report_Range" xml:space="preserve">
+    <value>Period: {0} to {1}</value>
+  </data>
+  <data name="Production_Report_Success" xml:space="preserve">
+    <value>yes</value>
+  </data>
+  <data name="Production_Report_Title" xml:space="preserve">
+    <value>Plakette print log – audit report</value>
+  </data>
+  <data name="Production_Reprint_NotStored" xml:space="preserve">
+    <value>No reprint is stored for this job (only successful prints with “Store values for reprints” switched on).</value>
+  </data>
+  <data name="Production_SampleText_asset_counter_50x25" xml:space="preserve">
+    <value>50 × 25 mm, inventory number counts up per label</value>
+  </data>
+  <data name="Production_SampleText_batch_header_footer_100x50" xml:space="preserve">
+    <value>100 × 50 mm, header and footer label around every 10 labels</value>
+  </data>
+  <data name="Production_SampleText_cable_patch_panel_50x12" xml:space="preserve">
+    <value>50 × 12 mm, from/to with rack and port, port counts up</value>
+  </data>
+  <data name="Production_SampleText_ghs_hazard_100x100" xml:space="preserve">
+    <value>100 × 100 mm, signal word, H and P statements, pictograms by input</value>
+  </data>
+  <data name="Production_SampleText_lab_tube_25x13_600dpi" xml:space="preserve">
+    <value>25 × 13 mm at 600 dpi, sample ID as Data Matrix</value>
+  </data>
+  <data name="Production_SampleText_packaging_data_100x50" xml:space="preserve">
+    <value>100 × 50 mm, material, sorting note, recycling symbol, QR code</value>
+  </data>
+  <data name="Production_SampleText_pipe_marker_200x40" xml:space="preserve">
+    <value>200 × 40 mm, medium and flow direction</value>
+  </data>
+  <data name="Production_SampleText_rating_plate_100x60" xml:space="preserve">
+    <value>100 × 60 mm, type, serial number counting up, electrical data</value>
+  </data>
+  <data name="Production_SampleText_shelf_bin_100x40" xml:space="preserve">
+    <value>100 × 40 mm, large bin code readable from afar, arrow</value>
+  </data>
+  <data name="Production_SampleText_sscc_pallet_100x150" xml:space="preserve">
+    <value>100 × 150 mm, GS1-128 with SSCC, content, batch and count</value>
+  </data>
+  <data name="Production_Sample_asset_counter_50x25" xml:space="preserve">
+    <value>Asset tag with counter</value>
+  </data>
+  <data name="Production_Sample_batch_header_footer_100x50" xml:space="preserve">
+    <value>Batch with header and footer</value>
+  </data>
+  <data name="Production_Sample_cable_patch_panel_50x12" xml:space="preserve">
+    <value>Cable and patch panel</value>
+  </data>
+  <data name="Production_Sample_ghs_hazard_100x100" xml:space="preserve">
+    <value>Hazardous substance (GHS)</value>
+  </data>
+  <data name="Production_Sample_lab_tube_25x13_600dpi" xml:space="preserve">
+    <value>Laboratory tube</value>
+  </data>
+  <data name="Production_Sample_packaging_data_100x50" xml:space="preserve">
+    <value>Packaging information</value>
+  </data>
+  <data name="Production_Sample_pipe_marker_200x40" xml:space="preserve">
+    <value>Pipe marker</value>
+  </data>
+  <data name="Production_Sample_rating_plate_100x60" xml:space="preserve">
+    <value>Rating plate</value>
+  </data>
+  <data name="Production_Sample_shelf_bin_100x40" xml:space="preserve">
+    <value>Shelf bin</value>
+  </data>
+  <data name="Production_Sample_sscc_pallet_100x150" xml:space="preserve">
+    <value>SSCC pallet label</value>
+  </data>
+  <data name="Production_Source_Api" xml:space="preserve">
+    <value>Print API</value>
+  </data>
+  <data name="Production_Source_App" xml:space="preserve">
+    <value>App</value>
+  </data>
+  <data name="Production_Source_CommandLine" xml:space="preserve">
+    <value>Command line</value>
+  </data>
+  <data name="Production_Source_Hotfolder" xml:space="preserve">
+    <value>Hotfolder</value>
+  </data>
+  <data name="Production_Source_Library" xml:space="preserve">
+    <value>Library</value>
+  </data>
+  <data name="Production_Source_Other" xml:space="preserve">
+    <value>Other</value>
+  </data>
+  <data name="Production_Ui_ApiOff" xml:space="preserve">
+    <value>Print API: off</value>
+  </data>
+  <data name="Production_Ui_ApprovalLockOn" xml:space="preserve">
+    <value>Approval lock is on: only approved versions are printed.</value>
+  </data>
+  <data name="Production_Ui_Approve" xml:space="preserve">
+    <value>Approve …</value>
+  </data>
+  <data name="Production_Ui_ApproveText" xml:space="preserve">
+    <value>Approve “{0}” in version {1}. Your approval is recorded with your login name {2} and the time, and the version may then be printed even with the approval lock.</value>
+  </data>
+  <data name="Production_Ui_ApproveTitle" xml:space="preserve">
+    <value>Approve template</value>
+  </data>
+  <data name="Production_Ui_Approved" xml:space="preserve">
+    <value>Approved by {0} on {1}: {2}</value>
+  </data>
+  <data name="Production_Ui_Cancel" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="Production_Ui_ChangeLog" xml:space="preserve">
+    <value>Change log ({0} entries)</value>
+  </data>
+  <data name="Production_Ui_Configure" xml:space="preserve">
+    <value>Set up …</value>
+  </data>
+  <data name="Production_Ui_ConfirmName" xml:space="preserve">
+    <value>Type your login name to sign: {0}</value>
+  </data>
+  <data name="Production_Ui_Day" xml:space="preserve">
+    <value>{0} ({1} entries)</value>
+  </data>
+  <data name="Production_Ui_Dirty" xml:space="preserve">
+    <value>Save the template first – only a saved version can be approved.</value>
+  </data>
+  <data name="Production_Ui_EntryDetails" xml:space="preserve">
+    <value>No. {0} · ID {1} · {2} on {3} · {4} · version {5} · {6} labels</value>
+  </data>
+  <data name="Production_Ui_Export" xml:space="preserve">
+    <value>Export audit report …</value>
+  </data>
+  <data name="Production_Ui_Filter" xml:space="preserve">
+    <value>Search (template, printer, user, value)</value>
+  </data>
+  <data name="Production_Ui_HotfolderRunning" xml:space="preserve">
+    <value>{0}: watching {1} – {2} done, {3} failed</value>
+  </data>
+  <data name="Production_Ui_HotfolderStopped" xml:space="preserve">
+    <value>{0}: not watching {1} – {2} done, {3} failed</value>
+  </data>
+  <data name="Production_Ui_LogOff" xml:space="preserve">
+    <value>The print log is switched off.</value>
+  </data>
+  <data name="Production_Ui_LogOn" xml:space="preserve">
+    <value>Print log in {0}</value>
+  </data>
+  <data name="Production_Ui_Meaning" xml:space="preserve">
+    <value>Meaning of the signature</value>
+  </data>
+  <data name="Production_Ui_More" xml:space="preserve">
+    <value>Only the newest {0} entries are shown; the audit report contains all.</value>
+  </data>
+  <data name="Production_Ui_NoHotfolders" xml:space="preserve">
+    <value>No hotfolder is running.</value>
+  </data>
+  <data name="Production_Ui_NoMonitor" xml:space="preserve">
+    <value>Production is not active in this window (demo or test).</value>
+  </data>
+  <data name="Production_Ui_NotApproved" xml:space="preserve">
+    <value>This version is not approved.</value>
+  </data>
+  <data name="Production_Ui_NotSaved" xml:space="preserve">
+    <value>The open label is not saved yet. Approval and change log belong to saved templates.</value>
+  </data>
+  <data name="Production_Ui_Ok" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Production_Ui_OpenFolder" xml:space="preserve">
+    <value>Show folder</value>
+  </data>
+  <data name="Production_Ui_Printer" xml:space="preserve">
+    <value>Printer</value>
+  </data>
+  <data name="Production_Ui_PrintsOnly" xml:space="preserve">
+    <value>Prints only</value>
+  </data>
+  <data name="Production_Ui_Reason" xml:space="preserve">
+    <value>Reason</value>
+  </data>
+  <data name="Production_Ui_Refresh" xml:space="preserve">
+    <value>Refresh</value>
+  </data>
+  <data name="Production_Ui_Reprint" xml:space="preserve">
+    <value>Reprint …</value>
+  </data>
+  <data name="Production_Ui_ReprintText" xml:space="preserve">
+    <value>Reprint exactly the stored job: {0} (printed {1}, {2} labels). The reprint is recorded with your name, the reason and a reference to the original job.</value>
+  </data>
+  <data name="Production_Ui_ReprintTitle" xml:space="preserve">
+    <value>Reprint from the history</value>
+  </data>
+  <data name="Production_Ui_Revoke" xml:space="preserve">
+    <value>Revoke approval …</value>
+  </data>
+  <data name="Production_Ui_RevokeText" xml:space="preserve">
+    <value>Withdraw the approval of “{0}” in version {1}. With the approval lock, this version can no longer be printed.</value>
+  </data>
+  <data name="Production_Ui_RevokeTitle" xml:space="preserve">
+    <value>Revoke approval</value>
+  </data>
+  <data name="Production_Ui_SectionAutomation" xml:space="preserve">
+    <value>Automation</value>
+  </data>
+  <data name="Production_Ui_SectionLog" xml:space="preserve">
+    <value>Print log</value>
+  </data>
+  <data name="Production_Ui_SectionTemplate" xml:space="preserve">
+    <value>Open template</value>
+  </data>
+  <data name="Production_Ui_TemplateVersion" xml:space="preserve">
+    <value>{0} · version {1}</value>
+  </data>
+  <data name="Production_Ui_ValuesNotStored" xml:space="preserve">
+    <value>Values are not stored: reprints from the history are not possible.</value>
+  </data>
+  <data name="Production_Ui_ValuesStored" xml:space="preserve">
+    <value>Values and ZPL are stored for exact reprints.</value>
+  </data>
+  <data name="Production_Ui_Verify" xml:space="preserve">
+    <value>Verify log</value>
+  </data>
+  <data name="Production_Verify_Ok" xml:space="preserve">
+    <value>The print log is intact: {0} entries in {1} files, last entry no. {2}, check value {3}.</value>
+  </data>
+  <data name="Production_Log_KeyDowngrade" xml:space="preserve">
+    <value>an entry without key follows entries with key (key removed or chain recomputed without key)</value>
+  </data>
+  <data name="Production_Log_ExpectedMissing" xml:space="preserve">
+    <value>The print log does not contain the check value {0}: it has been shortened or replaced.</value>
+    <comment>{0} = check value (hash)</comment>
+  </data>
+  <data name="Production_Verify_Unkeyed" xml:space="preserve">
+    <value>Note: {0} entries have no key (written before keyed logging) and {1} entries were written with the key of another account; only their chain could be checked.</value>
+    <comment>{0}, {1} = counts</comment>
+  </data>
+  <data name="Production_Approval_KeyInvalid" xml:space="preserve">
+    <value>The policy “production.approverKeys” contains unusable keys: {0}</value>
+    <comment>{0} = beginnings of the keys</comment>
+  </data>
+  <data name="Production_Approval_KeyMissing" xml:space="preserve">
+    <value>Approvals must be signed (policy “production.approverKeys”), but this account has no approval key. Create one with “approval-key create” and have the administrator add the public key to the policy.</value>
+  </data>
+  <data name="Production_Approval_KeyNotTrusted" xml:space="preserve">
+    <value>Your approval key {0} is not listed in the policy “production.approverKeys”; an approval with it would not count. Have the administrator add your public key.</value>
+    <comment>{0} = key ID</comment>
+  </data>
+  <data name="Production_Check_NotSigned" xml:space="preserve">
+    <value>The template “{0}” has an approval for version {1}, but without a valid signature of an approver from the policy (approval lock). It may not be printed.</value>
+    <comment>{0} = file name, {1} = short hash</comment>
+  </data>
+  <data name="Production_Approval_Unsigned" xml:space="preserve">
+    <value>without signature</value>
+  </data>
+  <data name="Production_Approval_SignedBy" xml:space="preserve">
+    <value>signed (key {0})</value>
+    <comment>{0} = key ID</comment>
+  </data>
+  <data name="Production_Approval_SignatureInvalid" xml:space="preserve">
+    <value>signature NOT valid</value>
+  </data>
+  <data name="Production_Approval_KeyUnknown" xml:space="preserve">
+    <value>key {0} not in the policy</value>
+    <comment>{0} = key ID</comment>
+  </data>
+  <data name="Production_Cli_KeyCreated" xml:space="preserve">
+    <value>New approval key created (the private key stays in the protected secret store of this account). Public key for the policy “production.approverKeys” (key {0}):
+{1}</value>
+    <comment>{0} = key ID, {1} = public key (Base64)</comment>
+  </data>
+  <data name="Production_Cli_KeyShow" xml:space="preserve">
+    <value>Public approval key of this account (key {0}):
+{1}</value>
+    <comment>{0} = key ID, {1} = public key</comment>
+  </data>
+  <data name="Production_Cli_KeyNone" xml:space="preserve">
+    <value>This account has no approval key yet (“approval-key create”).</value>
+  </data>
+  <data name="Production_Cli_KeyExists" xml:space="preserve">
+    <value>This account already has an approval key; “--replace” creates a new one (approvals signed with the old key then only count while the old public key stays in the policy).</value>
+  </data>
+  <data name="Production_Cli_HelpSecurity" xml:space="preserve">
+    <value>  {0} log verify [--expected &lt;check value&gt;] [--strict]   with a check value noted earlier; --strict: entries without own key are an error
+  {0} approval-key [show|create [--replace]]             approval key of this account (public key for the policy production.approverKeys)</value>
+    <comment>{0} = command name</comment>
+  </data>
+  <data name="Production_Api_NoTemplateFolder" xml:space="preserve">
+    <value>The print API needs its own template folder (Options › Production › print API). Without it, it does not start – otherwise every label in your documents folder would be printable.</value>
+  </data>
+  <data name="Production_Api_ClientInvalid" xml:space="preserve">
+    <value>The allowed sender “{0}” is not an address or network (e.g. 192.168.1.20 or 10.1.0.0/16).</value>
+    <comment>{0} = entry</comment>
+  </data>
+  <data name="Production_Api_LanNeedsTls" xml:space="preserve">
+    <value>In the local network the print API only starts with HTTPS (certificate in the options). Without encryption the token and all data would travel in plain text; if you accept that, switch on “Allow unencrypted in the LAN”.</value>
+  </data>
+  <data name="Production_Api_LanUnencrypted" xml:space="preserve">
+    <value>Warning: the print API answers in the LAN without encryption – anyone who can read network traffic sees the token and can print.</value>
+  </data>
+  <data name="Production_Api_CertificateInvalid" xml:space="preserve">
+    <value>The certificate “{0}” for the print API cannot be loaded or has no private key.</value>
+    <comment>{0} = file or thumbprint</comment>
+  </data>
+  <data name="Production_Api_Stopping" xml:space="preserve">
+    <value>The print API is stopping; the job was not printed.</value>
+  </data>
+  <data name="Production_Api_Internal" xml:space="preserve">
+    <value>Internal error of the print API (request {0}); details are in the trace.</value>
+    <comment>{0} = request ID</comment>
+  </data>
+  <data name="Production_Api_Busy" xml:space="preserve">
+    <value>The printer is still busy with an earlier job; this job was not printed. Please try again later.</value>
+  </data>
+  <data name="Production_Hotfolder_Orphaned" xml:space="preserve">
+    <value>“{0}” was left in progress (crash or stop during the job). It was not printed again because part of it may already have been printed – please check and resubmit it if necessary.</value>
+    <comment>{0} = file name</comment>
+  </data>
+  <data name="Production_Hotfolder_Unexpected" xml:space="preserve">
+    <value>Unexpected error ({0}): {1}</value>
+    <comment>{0} = exception type, {1} = message</comment>
+  </data>
+  <data name="Production_Options_ApiCertificate" xml:space="preserve">
+    <value>Certificate for HTTPS</value>
+  </data>
+  <data name="Production_Options_ApiCertificateDesc" xml:space="preserve">
+    <value>A .pfx/.p12 file without password or a .pem file with key (readable only for the account of the service). With a certificate the API speaks only HTTPS. Under Windows, a thumbprint from the certificate store can be set in the settings file (CertificateThumbprint).</value>
+  </data>
+  <data name="Production_Options_ApiInsecure" xml:space="preserve">
+    <value>Allow unencrypted in the LAN</value>
+  </data>
+  <data name="Production_Options_ApiInsecureDesc" xml:space="preserve">
+    <value>Not recommended: without a certificate, the token and all label data travel in plain text through the network. Anyone who can read the traffic can print.</value>
+  </data>
+  <data name="Production_Options_ApiClients" xml:space="preserve">
+    <value>Allowed senders in the LAN</value>
+  </data>
+  <data name="Production_Options_ApiClientsDesc" xml:space="preserve">
+    <value>Addresses or networks, separated by commas (e.g. 192.168.1.20, 10.1.0.0/16). Empty = all private networks.</value>
+  </data>
+  <data name="Production_Options_ApiTemplatesRequired" xml:space="preserve">
+    <value>required</value>
+  </data>
+  <data name="Production_Kind_Sent" xml:space="preserve">
+    <value>Sent (not confirmed)</value>
+  </data>
+  <data name="Production_Check_NotApprovedVersion" xml:space="preserve">
+    <value>The template “{0}” is not approved in version {1} (approval lock). Version {2} is approved – print it with “library get {3} --approved” (or open it in the library), or approve version {1} first.</value>
+  </data>
+  <data name="Production_Check_NotApprovedNoVersion" xml:space="preserve">
+    <value>The template “{0}” is not approved in version {1} (approval lock), and no version is approved yet – approve it first (page History or Library; command line: approve).</value>
+  </data>
+  <data name="Production_Ui_Agent" xml:space="preserve">
+    <value>AI: {0}</value>
+  </data>
+</root>

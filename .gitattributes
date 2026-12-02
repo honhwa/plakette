@@ -1,0 +1,15 @@
+*.sh text eol=lf
+*.desktop text eol=lf
+packaging/** text eol=lf
+# Bilder nie als Text behandeln (packaging/** oben würde Zeilenenden umschreiben)
+*.png binary
+# ZPL-Golden-Files byte-genau mit LF (ZplWriter schreibt \n)
+*.zpl text eol=lf
+# B17: Golden Files der weiteren Druckersprachen (lesbare Form der Bytes) mit LF
+*.golden text eol=lf
+*.plakette text eol=lf
+# JSON-Schema des Formats byte-genau mit LF (LabelSchemaTests vergleicht es mit dem Modell)
+docs/schema/*.json text eol=lf
+# Excel-Dateien der Datenbanktests (B9) nie als Text
+*.xls binary
+*.xlsx binary

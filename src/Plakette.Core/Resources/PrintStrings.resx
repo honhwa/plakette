@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Print_Zpl_QuantityInvalid" xml:space="preserve">
+    <value>The quantity {0} is outside the allowed range 1 … {1}.</value>
+  </data>
+  <data name="Print_Zpl_CopiesInvalid" xml:space="preserve">
+    <value>The number of copies {0} is outside the allowed range 1 … {1}.</value>
+  </data>
+  <data name="Print_Zpl_SetupMissing" xml:space="preserve">
+    <value>The label has no setup (size, resolution).</value>
+  </data>
+  <data name="Print_Zpl_DpiInvalid" xml:space="preserve">
+    <value>The resolution {0} dpi is not supported (203, 300 or 600 dpi).</value>
+  </data>
+  <data name="Print_Zpl_SizeInvalid" xml:space="preserve">
+    <value>The label size {0} × {1} mm is outside the allowed range ({2} … {3} mm wide, {4} … {5} mm high).</value>
+  </data>
+  <data name="Print_Zpl_MediaInvalid" xml:space="preserve">
+    <value>The media type of the label is unknown.</value>
+  </data>
+  <data name="Print_Zpl_DarknessInvalid" xml:space="preserve">
+    <value>The darkness {0} is outside the allowed range 0 … {1}.</value>
+  </data>
+  <data name="Print_Zpl_SpeedInvalid" xml:space="preserve">
+    <value>The print speed {0} in/s is outside the allowed range {1} … {2} in/s.</value>
+  </data>
+  <data name="Print_Zpl_OffsetInvalid" xml:space="preserve">
+    <value>The label offset {0} × {1} mm is outside the allowed range 0 … {2} mm.</value>
+  </data>
+  <data name="Print_Zpl_ItemOutside" xml:space="preserve">
+    <value>The position x = {0}, y = {1} dots cannot be sent to the printer (allowed 0 … {2} dots from the top left corner of the label).</value>
+  </data>
+  <data name="Print_Service_JobIncomplete" xml:space="preserve">
+    <value>The print job is incomplete (label, inputs or counter start values missing).</value>
+  </data>
+  <data name="Print_Service_NotPrinted" xml:space="preserve">
+    <value>Nothing was printed:
+{0}</value>
+  </data>
+  <data name="Print_Service_Failed" xml:space="preserve">
+    <value>Printing on “{0}” failed: {1}</value>
+  </data>
+  <data name="Print_Service_NoQueue" xml:space="preserve">
+    <value>No system queue is set for this printer.</value>
+  </data>
+  <data name="Print_Service_KindUnknown" xml:space="preserve">
+    <value>The type of this printer is unknown.</value>
+  </data>
+  <data name="Print_Service_JobName" xml:space="preserve">
+    <value>Plakette label</value>
+  </data>
+  <data name="Print_Service_Saved" xml:space="preserve">
+    <value>{0} label(s) saved as ZPL to “{1}”.</value>
+  </data>
+  <data name="Print_Service_Sent" xml:space="preserve">
+    <value>{0} label(s) sent to “{1}”.</value>
+  </data>
+  <data name="Print_Zpl_JobTooLarge" xml:space="preserve">
+    <value>The print job would be larger than {0} MB. Print fewer labels at once, or use smaller images and less graphic font text on labels with counters.</value>
+  </data>
+  <data name="Print_Service_OutOfMemory" xml:space="preserve">
+    <value>There is not enough memory to create the print job. Print fewer labels at once or use smaller images.</value>
+  </data>
+  <data name="Print_Service_Unexpected" xml:space="preserve">
+    <value>An unexpected error occurred ({0}).</value>
+  </data>
+  <data name="Print_Page_Printer" xml:space="preserve">
+    <value>Printer</value>
+  </data>
+  <data name="Print_Page_PrinterDetail" xml:space="preserve">
+    <value>{0} · {1} dpi</value>
+  </data>
+  <data name="Print_Page_Quantity" xml:space="preserve">
+    <value>Quantity</value>
+  </data>
+  <data name="Print_Page_Copies" xml:space="preserve">
+    <value>Copies per label</value>
+  </data>
+  <data name="Print_Page_QuantityInvalid" xml:space="preserve">
+    <value>Enter a quantity from 1 to {0}.</value>
+  </data>
+  <data name="Print_Page_CopiesInvalid" xml:space="preserve">
+    <value>Enter a number of copies from 1 to {0}.</value>
+  </data>
+  <data name="Print_Page_DpiMismatch" xml:space="preserve">
+    <value>The label is set up for {0} dpi, the printer has {1} dpi. Printing uses the {0} dpi of the label.</value>
+  </data>
+  <data name="Print_Page_NoPrinterTitle" xml:space="preserve">
+    <value>No printer set up</value>
+  </data>
+  <data name="Print_Page_NoPrinterText" xml:space="preserve">
+    <value>Set up a printer on the Printers page. Saving as ZPL works without a printer.</value>
+  </data>
+  <data name="Print_Page_Print" xml:space="preserve">
+    <value>Print</value>
+  </data>
+  <data name="Print_Page_Cancel" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="Print_Page_SaveZpl" xml:space="preserve">
+    <value>Save as ZPL …</value>
+  </data>
+  <data name="Print_Page_SaveZplTitle" xml:space="preserve">
+    <value>Save as ZPL</value>
+  </data>
+  <data name="Print_Page_ZplFileType" xml:space="preserve">
+    <value>ZPL file</value>
+  </data>
+  <data name="Print_Page_Summary" xml:space="preserve">
+    <value>{0} label(s) in total: {1} × {2} copy(ies)</value>
+  </data>
+  <data name="Print_Page_Printing" xml:space="preserve">
+    <value>Creating and sending the print job …</value>
+  </data>
+  <data name="Print_Page_Saving" xml:space="preserve">
+    <value>Creating ZPL …</value>
+  </data>
+  <data name="Print_Page_PrintCancelled" xml:space="preserve">
+    <value>Printing was cancelled. Part of the job may already have reached the printer.</value>
+  </data>
+  <data name="Print_Page_SaveCancelled" xml:space="preserve">
+    <value>Saving as ZPL was cancelled; nothing was saved.</value>
+  </data>
+  <data name="Print_Page_NotSaved" xml:space="preserve">
+    <value>Nothing was saved:
+{0}</value>
+  </data>
+  <data name="Print_Page_FixErrors" xml:space="preserve">
+    <value>Nothing was printed or saved: correct the errors shown on the page first.</value>
+  </data>
+  <data name="Print_Page_ErrorsTitle" xml:space="preserve">
+    <value>Correct before printing</value>
+  </data>
+  <data name="Print_Page_Preview" xml:space="preserve">
+    <value>Preview</value>
+  </data>
+  <data name="Print_Page_PreviewPosition" xml:space="preserve">
+    <value>Label {0} of {1}</value>
+  </data>
+  <data name="Print_Page_PreviewPrevious" xml:space="preserve">
+    <value>Previous label</value>
+  </data>
+  <data name="Print_Page_PreviewNext" xml:space="preserve">
+    <value>Next label</value>
+  </data>
+  <data name="Print_Page_PreviewLimit" xml:space="preserve">
+    <value>The preview shows the first {0} of {1} labels.</value>
+  </data>
+  <data name="Print_Page_PreviewFailed" xml:space="preserve">
+    <value>No preview: {0}</value>
+  </data>
+  <data name="Print_Page_Inputs" xml:space="preserve">
+    <value>Inputs</value>
+  </data>
+  <data name="Print_Page_NoInputs" xml:space="preserve">
+    <value>This label asks for nothing when printing.</value>
+  </data>
+  <data name="Print_Page_HintRequired" xml:space="preserve">
+    <value>required</value>
+  </data>
+  <data name="Print_Page_HintMaxLength" xml:space="preserve">
+    <value>at most {0} characters</value>
+  </data>
+  <data name="Print_Page_HintDigits" xml:space="preserve">
+    <value>digits only</value>
+  </data>
+  <data name="Print_Page_HintAlphanumeric" xml:space="preserve">
+    <value>letters and digits only</value>
+  </data>
+  <data name="Print_Page_CounterStart" xml:space="preserve">
+    <value>Start value of counter {0}</value>
+  </data>
+  <data name="Print_Page_HintStep" xml:space="preserve">
+    <value>step {0}</value>
+  </data>
+  <data name="Print_Page_HintRepeat" xml:space="preserve">
+    <value>each value for {0} labels</value>
+  </data>
+  <data name="Print_Page_StartInvalid" xml:space="preserve">
+    <value>Enter a whole number as start value.</value>
+  </data>
+  <data name="Print_Page_PreviewConvertFailed" xml:space="preserve">
+    <value>The image could not be converted for display.</value>
+  </data>
+  <data name="Print_Page_InputReverted" xml:space="preserve">
+    <value>{0}: “{1}” is not valid – reset to {2}.</value>
+  </data>
+  <data name="Print_Page_CloseWhileBusyTitle" xml:space="preserve">
+    <value>Job still running</value>
+  </data>
+  <data name="Print_Page_CloseWhileBusy" xml:space="preserve">
+    <value>Plakette is still printing or saving the ZPL. Cancel the job and close? Part of a job to a network printer may already have reached the printer.</value>
+  </data>
+  <data name="Print_Zpl_SettingNotYetSupported" xml:space="preserve">
+    <value>Label: the setting “{0}” is not printed in this version yet.</value>
+  </data>
+  <data name="Print_Zpl_ElementImpossible" xml:space="preserve">
+    <value>Cannot be printed as a printer element (print optimisation “always printer element”).</value>
+  </data>
+  <data name="Print_Gate_NoConfirmation" xml:space="preserve">
+    <value>{0}: this needs a confirmation that is not possible here – nothing was sent.</value>
+    <comment>{0} = title of the question, e.g. Own printer commands</comment>
+  </data>
+  <data name="Print_Gate_NotConfirmed" xml:space="preserve">
+    <value>{0}: not confirmed – nothing was sent.</value>
+    <comment>{0} = title of the question</comment>
+  </data>
+  <data name="Print_Transport_Partial" xml:space="preserve">
+    <value>The connection to printer {0} broke off after {1} of {2} bytes; the rest of the job was not sent. Plakette asked the printer to discard the incomplete job (~JA). Check the printer before printing again.</value>
+    <comment>{0} = host:port, {1} = bytes sent, {2} = bytes total</comment>
+  </data>
+  <data name="Print_Service_PrinterError" xml:space="preserve">
+    <value>the printer reports: {0}. Nothing was sent – fix the printer and print again (the check before printing can be switched off with the setting CheckPrinterStatus or --no-status-check).</value>
+  </data>
+  <data name="Print_Service_StatusUnknown" xml:space="preserve">
+    <value>The printer did not answer the status query: the labels were sent, but printing is not confirmed.</value>
+  </data>
+  <data name="Print_Service_SentButError" xml:space="preserve">
+    <value>{0} After sending, the printer reports: {1}. Check the printer; the labels may not have been printed.</value>
+  </data>
+  <data name="Print_Settings_CheckStatus" xml:space="preserve">
+    <value>Check printer status before printing</value>
+  </data>
+</root>

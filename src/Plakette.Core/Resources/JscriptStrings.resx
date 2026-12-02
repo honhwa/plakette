@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Jscript_DarknessNeedsSpeed" xml:space="preserve">
+    <value>On cab printers the darkness is only sent together with a print speed: set the print speed as well, or leave the darkness to the printer.</value>
+  </data>
+  <data name="Jscript_CutCountOneBlock" xml:space="preserve">
+    <value>On cab printers “cut every N labels” only counts within one print command, and this job needs several (counter, or more than {0} labels). Cut at the end of the job instead, or print the labels without a counter in one job of at most {0}.</value>
+  </data>
+  <data name="Jscript_Profile_Hint" xml:space="preserve">
+    <value>Prints in cab JScript: the whole label is sent as one image. The printer interface must not be set to ZPL emulation; the print method (thermal transfer or direct thermal) is taken from the printer menu.</value>
+  </data>
+  <data name="Jscript_Profile_BlockSize" xml:space="preserve">
+    <value>Plakette sends at most {0} labels per print command (its own choice; the manual names no maximum).</value>
+  </data>
+  <data name="Jscript_Profile_4in" xml:space="preserve">
+    <value>cab JScript, 4 inch (104 mm)</value>
+  </data>
+  <data name="Jscript_Profile_2in" xml:space="preserve">
+    <value>cab JScript, 2 inch (54.1 mm)</value>
+  </data>
+  <data name="Jscript_Profile_6in" xml:space="preserve">
+    <value>cab JScript, 6 inch (162.6 mm)</value>
+  </data>
+  <data name="Jscript_Profile_8in" xml:space="preserve">
+    <value>cab JScript, 8 inch (216 mm)</value>
+  </data>
+  <data name="Jscript_Status_Offline" xml:space="preserve">
+    <value>The printer reports offline</value>
+  </data>
+  <data name="Jscript_Status_Error" xml:space="preserve">
+    <value>Printer error {0}: {1}</value>
+  </data>
+  <data name="Jscript_Status_ApplicatorTop" xml:space="preserve">
+    <value>applicator has not got to its top end position</value>
+  </data>
+  <data name="Jscript_Status_ApplicatorBottom" xml:space="preserve">
+    <value>applicator has not got to its bottom end position</value>
+  </data>
+  <data name="Jscript_Status_VacuumEmpty" xml:space="preserve">
+    <value>there is no label on the vacuum plate</value>
+  </data>
+  <data name="Jscript_Status_LabelNotPlaced" xml:space="preserve">
+    <value>the label was not applied</value>
+  </data>
+  <data name="Jscript_Status_HostStop" xml:space="preserve">
+    <value>stop or error reported by the host</value>
+  </data>
+  <data name="Jscript_Status_ReflectiveSensor" xml:space="preserve">
+    <value>the reflective sensor is covered</value>
+  </data>
+  <data name="Jscript_Status_TampPad90" xml:space="preserve">
+    <value>tamp pad fault in the 90° position</value>
+  </data>
+  <data name="Jscript_Status_TampPad0" xml:space="preserve">
+    <value>tamp pad fault in the 0° position</value>
+  </data>
+  <data name="Jscript_Status_TableFront" xml:space="preserve">
+    <value>the table is not at the front</value>
+  </data>
+  <data name="Jscript_Status_TableRear" xml:space="preserve">
+    <value>the table is not at the back</value>
+  </data>
+  <data name="Jscript_Status_HeadLifted" xml:space="preserve">
+    <value>printhead is raised</value>
+  </data>
+  <data name="Jscript_Status_HeadLowered" xml:space="preserve">
+    <value>printhead is lowered</value>
+  </data>
+  <data name="Jscript_Status_ScanNegative" xml:space="preserve">
+    <value>the barcode check by the scanner failed</value>
+  </data>
+  <data name="Jscript_Status_Network" xml:space="preserve">
+    <value>fault in the network connection</value>
+  </data>
+  <data name="Jscript_Status_CompressedAir" xml:space="preserve">
+    <value>compressed air fault</value>
+  </data>
+  <data name="Jscript_Status_Rfid" xml:space="preserve">
+    <value>RFID fault</value>
+  </data>
+  <data name="Jscript_Status_System" xml:space="preserve">
+    <value>internal system fault</value>
+  </data>
+  <data name="Jscript_Status_Usb" xml:space="preserve">
+    <value>fault at the USB connection</value>
+  </data>
+  <data name="Jscript_Status_StackerFull" xml:space="preserve">
+    <value>no room left in the stacker – printing paused</value>
+  </data>
+  <data name="Jscript_Status_Applicator" xml:space="preserve">
+    <value>applicator fault</value>
+  </data>
+  <data name="Jscript_Status_InvalidData" xml:space="preserve">
+    <value>the print data could not be used (protocol fault or barcode content not valid)</value>
+  </data>
+  <data name="Jscript_Status_MemoryCard" xml:space="preserve">
+    <value>fault on the memory card</value>
+  </data>
+  <data name="Jscript_Status_HeadOpen" xml:space="preserve">
+    <value>pressure roller or printhead not closed</value>
+  </data>
+  <data name="Jscript_Status_NoLabelFound" xml:space="preserve">
+    <value>the printer could not find the start of a label</value>
+  </data>
+  <data name="Jscript_Status_RibbonOut" xml:space="preserve">
+    <value>the ribbon has run out</value>
+  </data>
+  <data name="Jscript_Status_PppReload" xml:space="preserve">
+    <value>reload of PPP needed</value>
+  </data>
+  <data name="Jscript_Status_HeatingVoltage" xml:space="preserve">
+    <value>fault in the heating voltage</value>
+  </data>
+  <data name="Jscript_Status_CutterJammed" xml:space="preserve">
+    <value>the cutter is blocked</value>
+  </data>
+  <data name="Jscript_Status_MaterialTooThick" xml:space="preserve">
+    <value>the material is too thick for the cutter</value>
+  </data>
+  <data name="Jscript_Status_OutOfMemory" xml:space="preserve">
+    <value>the printer memory is full</value>
+  </data>
+  <data name="Jscript_Status_PaperOut" xml:space="preserve">
+    <value>the media has run out</value>
+  </data>
+  <data name="Jscript_Status_RibbonInDirect" xml:space="preserve">
+    <value>a ribbon is inserted although direct thermal is set</value>
+  </data>
+  <data name="Jscript_Status_RibbonSaver" xml:space="preserve">
+    <value>ribbon saver fault</value>
+  </data>
+  <data name="Jscript_Status_UserError" xml:space="preserve">
+    <value>user error set by an abc program</value>
+  </data>
+  <data name="Jscript_Status_BufferOverflow" xml:space="preserve">
+    <value>the receive buffer has overflowed</value>
+  </data>
+  <data name="Jscript_Status_HeadOverheated" xml:space="preserve">
+    <value>printhead too hot</value>
+  </data>
+  <data name="Jscript_Status_ExternalIo" xml:space="preserve">
+    <value>fault at the external I/O interface</value>
+  </data>
+  <data name="Jscript_Status_HeadError" xml:space="preserve">
+    <value>printhead fault</value>
+  </data>
+  <data name="Jscript_Status_HeadDamaged" xml:space="preserve">
+    <value>printhead is defective</value>
+  </data>
+  <data name="Jscript_Detail_Paused" xml:space="preserve">
+    <value>The printer pauses</value>
+  </data>
+  <data name="Jscript_Detail_HasJob" xml:space="preserve">
+    <value>A job is waiting in the printer</value>
+  </data>
+  <data name="Jscript_Detail_NotReadyForData" xml:space="preserve">
+    <value>Printer does not accept print data at the moment</value>
+  </data>
+  <data name="Jscript_Detail_PaperMoving" xml:space="preserve">
+    <value>Media is being moved</value>
+  </data>
+  <data name="Jscript_Detail_RibbonWarning" xml:space="preserve">
+    <value>Ribbon will run out soon</value>
+  </data>
+  <data name="Jscript_Detail_PaperEndWarning" xml:space="preserve">
+    <value>Media will run out soon</value>
+  </data>
+  <data name="Jscript_Detail_LabelAtPeelPosition" xml:space="preserve">
+    <value>A label is waiting to be taken</value>
+  </data>
+  <data name="Jscript_Detail_LabelOnVacuumPlate" xml:space="preserve">
+    <value>Vacuum plate holds a label</value>
+  </data>
+  <data name="Jscript_Detail_ApplicatorReady" xml:space="preserve">
+    <value>The applicator can start</value>
+  </data>
+  <data name="Jscript_Detail_ExternalPause" xml:space="preserve">
+    <value>Pause signal from the I/O interface</value>
+  </data>
+  <data name="Jscript_Detail_ExternalPrint" xml:space="preserve">
+    <value>Print signal from the I/O interface</value>
+  </data>
+  <data name="Jscript_Detail_CleanHead" xml:space="preserve">
+    <value>Printhead is due for cleaning</value>
+  </data>
+  <data name="Jscript_Detail_CoverOpen" xml:space="preserve">
+    <value>The cover of the printer is not closed</value>
+  </data>
+  <data name="Jscript_Detail_Summary" xml:space="preserve">
+    <value>Details: {0}</value>
+  </data>
+</root>

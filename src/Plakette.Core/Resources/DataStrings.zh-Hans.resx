@@ -1,0 +1,1067 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <!-- Chinesisch, vereinfacht (zh-Hans): maschinell vorübersetzt (Claude, 2026-11-28), Fachbegriffe nach docs/glossary.csv.
+       NOCH NICHT GEGENGELESEN – vor dem ersten öffentlichen Release liest ein Muttersprachler jede Zeile gegen.
+       Schlüssel und Platzhalter wie in der englischen Datei; LocalizationTests prüft beides. -->
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Data_Allowed_Alphanumeric" xml:space="preserve">
+    <value>字母和数字</value>
+  </data>
+  <data name="Data_Allowed_Any" xml:space="preserve">
+    <value>所有字符</value>
+  </data>
+  <data name="Data_Allowed_Ascii7" xml:space="preserve">
+    <value>7 位 ASCII</value>
+  </data>
+  <data name="Data_Allowed_Codabar" xml:space="preserve">
+    <value>Codabar</value>
+  </data>
+  <data name="Data_Allowed_Code128" xml:space="preserve">
+    <value>Code 128（自动）</value>
+  </data>
+  <data name="Data_Allowed_Code128A" xml:space="preserve">
+    <value>Code 128 A 集</value>
+  </data>
+  <data name="Data_Allowed_Code128B" xml:space="preserve">
+    <value>Code 128 B 集</value>
+  </data>
+  <data name="Data_Allowed_Code128C" xml:space="preserve">
+    <value>Code 128 C 集</value>
+  </data>
+  <data name="Data_Allowed_Code39" xml:space="preserve">
+    <value>Code 39</value>
+  </data>
+  <data name="Data_Allowed_Custom" xml:space="preserve">
+    <value>自定义字符集</value>
+  </data>
+  <data name="Data_Allowed_Digits" xml:space="preserve">
+    <value>数字 0–9</value>
+  </data>
+  <data name="Data_Allowed_DigitsAndUppercase" xml:space="preserve">
+    <value>数字和大写字母</value>
+  </data>
+  <data name="Data_Allowed_Hexadecimal" xml:space="preserve">
+    <value>十六进制 0–9、A–F</value>
+  </data>
+  <data name="Data_Allowed_Interleaved2of5" xml:space="preserve">
+    <value>Interleaved 2 of 5</value>
+  </data>
+  <data name="Data_Allowed_Letters" xml:space="preserve">
+    <value>字母 A–Z、a–z</value>
+  </data>
+  <data name="Data_Allowed_NumericField" xml:space="preserve">
+    <value>数值字段（数字和负号）</value>
+  </data>
+  <data name="Data_Allowed_Smart" xml:space="preserve">
+    <value>字符代码 1–255</value>
+  </data>
+  <data name="Data_Counter_AboveMaximum" xml:space="preserve">
+    <value>计数器“{0}”在第 {1} 个标签处超过最大值 {2}。</value>
+  </data>
+  <data name="Data_Counter_BelowMinimum" xml:space="preserve">
+    <value>计数器“{0}”在第 {1} 个标签处低于最小值 {2}。</value>
+  </data>
+  <data name="Data_Counter_NoAlphabet" xml:space="preserve">
+    <value>计数器“{0}”：字符集“{1}”没有可用于计数的固定字符。</value>
+  </data>
+  <data name="Data_Counter_NotCountable" xml:space="preserve">
+    <value>计数器“{0}”：“{1}”包含字符集之外的字符。</value>
+  </data>
+  <data name="Data_Counter_StartInvalid" xml:space="preserve">
+    <value>计数器“{0}”：无法从起始值“{1}”计数。</value>
+  </data>
+  <data name="Data_Cycle" xml:space="preserve">
+    <value>数据源相互循环依赖：{0}。</value>
+  </data>
+  <data name="Data_Date_TimeZoneUnknown" xml:space="preserve">
+    <value>日期“{0}”：时区“{1}”未知。</value>
+  </data>
+  <data name="Data_Formula_ArgumentCount" xml:space="preserve">
+    <value>{0} 的参数数量错误：{1}</value>
+  </data>
+  <data name="Data_Formula_ArgumentInvalid" xml:space="preserve">
+    <value>{0} 的参数无效。</value>
+  </data>
+  <data name="Data_Formula_DateOutOfRange" xml:space="preserve">
+    <value>日期超出可表示范围。</value>
+  </data>
+  <data name="Data_Formula_DivideByZero" xml:space="preserve">
+    <value>除以零。</value>
+  </data>
+  <data name="Data_Formula_Empty" xml:space="preserve">
+    <value>公式为空。</value>
+  </data>
+  <data name="Data_Formula_NameInvalid" xml:space="preserve">
+    <value>“{0}”不是有效的数据源名称。</value>
+  </data>
+  <data name="Data_Formula_NotABoolean" xml:space="preserve">
+    <value>“{0}”不是逻辑值（TRUE 或 FALSE）。</value>
+  </data>
+  <data name="Data_Formula_NotADate" xml:space="preserve">
+    <value>“{0}”不是日期。</value>
+  </data>
+  <data name="Data_Formula_NotANumber" xml:space="preserve">
+    <value>“{0}”不是数字。</value>
+  </data>
+  <data name="Data_Formula_Overflow" xml:space="preserve">
+    <value>公式结果太大。</value>
+  </data>
+  <data name="Data_Formula_TextTooLong" xml:space="preserve">
+    <value>公式中的文本将超过 {0} 个字符。</value>
+  </data>
+  <data name="Data_Formula_Timeout" xml:space="preserve">
+    <value>公式运行时间过长，已停止。</value>
+  </data>
+  <data name="Data_Formula_TooComplex" xml:space="preserve">
+    <value>公式需要超过 {0} 个计算步骤。</value>
+  </data>
+  <data name="Data_Formula_TooDeep" xml:space="preserve">
+    <value>公式嵌套超过 {0} 层。</value>
+  </data>
+  <data name="Data_Formula_TooLong" xml:space="preserve">
+    <value>公式超过 {0} 个字符。</value>
+  </data>
+  <data name="Data_Formula_UnclosedText" xml:space="preserve">
+    <value>公式中的文本未用引号闭合。</value>
+  </data>
+  <data name="Data_Formula_Unexpected" xml:space="preserve">
+    <value>公式第 {1} 位出现意外字符“{0}”。</value>
+  </data>
+  <data name="Data_Formula_UnexpectedEnd" xml:space="preserve">
+    <value>公式提前结束（缺少括号或参数）。</value>
+  </data>
+  <data name="Data_Formula_UnknownFunction" xml:space="preserve">
+    <value>函数“{0}”未知。</value>
+  </data>
+  <data name="Data_Formula_UnknownName" xml:space="preserve">
+    <value>公式使用了未知数据源“{0}”。</value>
+  </data>
+  <data name="Data_Function_DateOutOfRange" xml:space="preserve">
+    <value>偏移后的日期超出可表示范围。</value>
+  </data>
+  <data name="Data_Function_DivideByZero" xml:space="preserve">
+    <value>除数为零。</value>
+  </data>
+  <data name="Data_Function_Error" xml:space="preserve">
+    <value>函数“{0}”：{1}</value>
+  </data>
+  <data name="Data_Function_FileMissing" xml:space="preserve">
+    <value>文件“{0}”不存在。</value>
+  </data>
+  <data name="Data_Function_FileNameEmpty" xml:space="preserve">
+    <value>文件名为空。</value>
+  </data>
+  <data name="Data_Function_FileTooLarge" xml:space="preserve">
+    <value>文件“{0}”大于 {1} MB。</value>
+  </data>
+  <data name="Data_Function_FileUnreadable" xml:space="preserve">
+    <value>无法读取文件“{0}”。</value>
+  </data>
+  <data name="Data_Function_FormatInvalid" xml:space="preserve">
+    <value>输出格式“{0}”无效。</value>
+  </data>
+  <data name="Data_Function_NoFormulaEngine" xml:space="preserve">
+    <value>公式不可用。</value>
+  </data>
+  <data name="Data_Function_NotADate" xml:space="preserve">
+    <value>“{0}”不是日期（输入格式“{1}”）。</value>
+  </data>
+  <data name="Data_Function_NotANumber" xml:space="preserve">
+    <value>“{0}”不是数字。</value>
+  </data>
+  <data name="Data_Function_NotAnInteger" xml:space="preserve">
+    <value>“{0}”不是整数。</value>
+  </data>
+  <data name="Data_Function_ObjectUnknown" xml:space="preserve">
+    <value>标签上没有标识为“{0}”的对象。</value>
+  </data>
+  <data name="Data_Function_Overflow" xml:space="preserve">
+    <value>结果太大。</value>
+  </data>
+  <data name="Data_Global_NotLoaded" xml:space="preserve">
+    <value>变量“{0}”：未加载全局变量（全局变量“{1}”）。</value>
+  </data>
+  <data name="Data_Global_StoreInvalid" xml:space="preserve">
+    <value>无法读取全局变量“{0}”：{1}</value>
+  </data>
+  <data name="Data_Global_StoreLocked" xml:space="preserve">
+    <value>无法打开全局变量“{0}”（已锁定或无访问权限）。</value>
+  </data>
+  <data name="Data_Global_StoreTooNew" xml:space="preserve">
+    <value>全局变量“{0}”由较新版本的 Plakette 写入。</value>
+  </data>
+  <data name="Data_Global_Unknown" xml:space="preserve">
+    <value>变量“{0}”：不存在全局变量“{1}”。</value>
+  </data>
+  <data name="Data_Gs1_AiInvalid" xml:space="preserve">
+    <value>应用标识符“{0}”无效（2 到 4 位数字）。</value>
+  </data>
+  <data name="Data_Gs1_CheckDigitDigits" xml:space="preserve">
+    <value>AI {0} 的值“{1}”必须由数字组成才能计算校验位。</value>
+  </data>
+  <data name="Data_Hibc_CharacterInvalid" xml:space="preserve">
+    <value>HIBC（Code 39）中不允许字符“{0}”。</value>
+  </data>
+  <data name="Data_Hibc_DateNeeds26" xml:space="preserve">
+    <value>日期格式 YYYYMMDD 需要 HIBC 2.6 版。</value>
+  </data>
+  <data name="Data_Hibc_LabelerInvalid" xml:space="preserve">
+    <value>厂商代码“{0}”必须为 4 个字符并以字母开头。</value>
+  </data>
+  <data name="Data_Hibc_ProductInvalid" xml:space="preserve">
+    <value>产品编号“{0}”必须为 1 到 18 个字母或数字。</value>
+  </data>
+  <data name="Data_Hibc_QuantityInvalid" xml:space="preserve">
+    <value>数量“{0}”最多为 5 位数字。</value>
+  </data>
+  <data name="Data_Hibc_UnitInvalid" xml:space="preserve">
+    <value>计量单位“{0}”必须是一位数字。</value>
+  </data>
+  <data name="Data_Mh10_IdentifierInvalid" xml:space="preserve">
+    <value>数据标识符“{0}”无效（最多三位数字加一个字母）。</value>
+  </data>
+  <data name="Data_Nfc_AddressInvalid" xml:space="preserve">
+    <value>设备地址“{0}”必须采用 HH:HH:HH:HH:HH:HH 格式。</value>
+  </data>
+  <data name="Data_Nfc_HexInvalid" xml:space="preserve">
+    <value>“{0}”不是有效的十六进制数据。</value>
+  </data>
+  <data name="Data_Nfc_SecurePairing" xml:space="preserve">
+    <value>不支持安全配对（哈希和随机值），请将其关闭。</value>
+  </data>
+  <data name="Data_Printer_Charset" xml:space="preserve">
+    <value>打印机不支持字符集 {0}（仅支持数字或十六进制）。</value>
+  </data>
+  <data name="Data_Printer_ClockFormat" xml:space="preserve">
+    <value>打印机时钟无法显示格式“{0}”（不支持一位字段、日历周、星期序号或英语以外语言的名称）。</value>
+  </data>
+  <data name="Data_Printer_ClockImpossible" xml:space="preserve">
+    <value>日期“{0}”无法使用打印机时钟：{1}</value>
+  </data>
+  <data name="Data_Printer_ClockOffsets" xml:space="preserve">
+    <value>一个标签最多可使用打印机时钟的两种不同偏移。</value>
+  </data>
+  <data name="Data_Printer_CounterImpossible" xml:space="preserve">
+    <value>计数器“{0}”无法在打印机中计数：{1}</value>
+  </data>
+  <data name="Data_Printer_FixedWidth" xml:space="preserve">
+    <value>前缀、后缀或十六进制计数需要固定位数，且在作业中不变。</value>
+  </data>
+  <data name="Data_Printer_Length" xml:space="preserve">
+    <value>打印机最多按 {0} 位计数。</value>
+  </data>
+  <data name="Data_Printer_MixedRepeat" xml:space="preserve">
+    <value>同一标签的打印机计数器必须具有相同的重复次数，并从重复开始处起计。</value>
+  </data>
+  <data name="Data_Printer_Negative" xml:space="preserve">
+    <value>打印机不计数负值。</value>
+  </data>
+  <data name="Data_Printer_NotElement" xml:space="preserve">
+    <value>该值未单独用于打印机字体文本中（至少 10 点，无文本框）。</value>
+  </data>
+  <data name="Data_Printer_Padding" xml:space="preserve">
+    <value>打印机只能用前导零填充并只打印一行。</value>
+  </data>
+  <data name="Data_Printer_PerLabel" xml:space="preserve">
+    <value>标签中另一个值逐张变化。</value>
+  </data>
+  <data name="Data_Printer_Prefix" xml:space="preserve">
+    <value>打印机不支持此前缀（仅在递增计数且为普通字符时）。</value>
+  </data>
+  <data name="Data_Printer_Reset" xml:space="preserve">
+    <value>其他数据源变化时打印机无法重置。</value>
+  </data>
+  <data name="Data_Printer_Rollover" xml:space="preserve">
+    <value>打印机不支持在最小值或最大值处重新开始。</value>
+  </data>
+  <data name="Data_Printer_Suffix" xml:space="preserve">
+    <value>打印机不支持此后缀（仅在递增计数且为普通字符时）。</value>
+  </data>
+  <data name="Data_Printer_TimeZone" xml:space="preserve">
+    <value>打印机时钟没有自己的时区。</value>
+  </data>
+  <data name="Data_Rule_AboveMaximum" xml:space="preserve">
+    <value>“{0}”：值“{1}”超出范围，最大值为 {2}。</value>
+  </data>
+  <data name="Data_Rule_BelowMinimum" xml:space="preserve">
+    <value>“{0}”：值“{1}”超出范围，最小值为 {2}。</value>
+  </data>
+  <data name="Data_Rule_CultureUnknown" xml:space="preserve">
+    <value>变量“{0}”：语言“{1}”未知。</value>
+  </data>
+  <data name="Data_Rule_CustomEmpty" xml:space="preserve">
+    <value>变量“{0}”：自定义字符集为空。</value>
+  </data>
+  <data name="Data_Rule_FixedLength" xml:space="preserve">
+    <value>“{0}”：值有 {1} 个字符，要求长度为 {2}。</value>
+  </data>
+  <data name="Data_Rule_FixedWithoutLength" xml:space="preserve">
+    <value>变量“{0}”：固定长度需要设置长度。</value>
+  </data>
+  <data name="Data_Rule_InvalidCharacters" xml:space="preserve">
+    <value>“{0}”：值的格式无效（允许：{1}）。</value>
+  </data>
+  <data name="Data_Rule_MaskCharacter" xml:space="preserve">
+    <value>变量“{0}”：掩码字符必须正好是一个字符（当前为“{1}”）。</value>
+  </data>
+  <data name="Data_Rule_MaximumBelowMinimum" xml:space="preserve">
+    <value>变量“{0}”：最大值“{1}”小于最小值“{2}”。</value>
+  </data>
+  <data name="Data_Rule_MaximumEmpty" xml:space="preserve">
+    <value>变量“{0}”：已启用最大值，但为空。</value>
+  </data>
+  <data name="Data_Rule_MinLengthInvalid" xml:space="preserve">
+    <value>变量“{0}”：最小长度 {1} 大于最大长度。</value>
+  </data>
+  <data name="Data_Rule_MinimumEmpty" xml:space="preserve">
+    <value>变量“{0}”：已启用最小值，但为空。</value>
+  </data>
+  <data name="Data_Rule_NotADate" xml:space="preserve">
+    <value>“{0}”：“{1}”不是日期（格式“{2}”）。</value>
+  </data>
+  <data name="Data_Rule_NotANumber" xml:space="preserve">
+    <value>“{0}”：“{1}”不是数字。</value>
+  </data>
+  <data name="Data_Rule_NotATime" xml:space="preserve">
+    <value>“{0}”：“{1}”不是时间（格式“{2}”）。</value>
+  </data>
+  <data name="Data_Rule_NotAnInteger" xml:space="preserve">
+    <value>“{0}”：“{1}”不是整数。</value>
+  </data>
+  <data name="Data_Rule_NotInChoices" xml:space="preserve">
+    <value>“{0}”：“{1}”不是列表中的值。</value>
+  </data>
+  <data name="Data_Rule_PadCharacter" xml:space="preserve">
+    <value>变量“{0}”：填充字符必须正好是一个字符（当前为“{1}”）。</value>
+  </data>
+  <data name="Data_Rule_PadWithoutLength" xml:space="preserve">
+    <value>变量“{0}”：填充需要设置最大长度。</value>
+  </data>
+  <data name="Data_Rule_TooShort" xml:space="preserve">
+    <value>“{0}”：值有 {1} 个字符，短于最小长度（{2}）。</value>
+  </data>
+  <data name="Data_Ui_Addend" xml:space="preserve">
+    <value>加数 b</value>
+  </data>
+  <data name="Data_Ui_AskAtPrint" xml:space="preserve">
+    <value>打印时询问</value>
+  </data>
+  <data name="Data_Ui_Automatic" xml:space="preserve">
+    <value>自动</value>
+  </data>
+  <data name="Data_Ui_Cancel" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="Data_Ui_CapabilityContainer" xml:space="preserve">
+    <value>包含 Capability Container</value>
+  </data>
+  <data name="Data_Ui_Category_Code" xml:space="preserve">
+    <value>代码和校验位</value>
+  </data>
+  <data name="Data_Ui_Category_Date" xml:space="preserve">
+    <value>日期和时间</value>
+  </data>
+  <data name="Data_Ui_Category_Logical" xml:space="preserve">
+    <value>逻辑</value>
+  </data>
+  <data name="Data_Ui_Category_Math" xml:space="preserve">
+    <value>数学</value>
+  </data>
+  <data name="Data_Ui_Category_Text" xml:space="preserve">
+    <value>文本</value>
+  </data>
+  <data name="Data_Ui_Check" xml:space="preserve">
+    <value>检查</value>
+  </data>
+  <data name="Data_Ui_CheckOk" xml:space="preserve">
+    <value>公式有效。</value>
+  </data>
+  <data name="Data_Ui_Choices" xml:space="preserve">
+    <value>可选值（每行一个）</value>
+  </data>
+  <data name="Data_Ui_ChoicesCard" xml:space="preserve">
+    <value>选择列表</value>
+  </data>
+  <data name="Data_Ui_ChoicesHint" xml:space="preserve">
+    <value>打印对话框以列表形式提供这些值。</value>
+  </data>
+  <data name="Data_Ui_ChoicesOnly" xml:space="preserve">
+    <value>仅允许列表中的值</value>
+  </data>
+  <data name="Data_Ui_ConstantHint" xml:space="preserve">
+    <value>固定值；使用占位符 {0} 时跟随其他数据源（关联数据源）。</value>
+  </data>
+  <data name="Data_Ui_Copy" xml:space="preserve">
+    <value>复制</value>
+  </data>
+  <data name="Data_Ui_CounterMode" xml:space="preserve">
+    <value>计数方式</value>
+  </data>
+  <data name="Data_Ui_Culture" xml:space="preserve">
+    <value>程序语言</value>
+  </data>
+  <data name="Data_Ui_CurrencySymbol" xml:space="preserve">
+    <value>货币符号</value>
+  </data>
+  <data name="Data_Ui_CustomCharacters" xml:space="preserve">
+    <value>允许的字符</value>
+  </data>
+  <data name="Data_Ui_Cut" xml:space="preserve">
+    <value>剪切</value>
+  </data>
+  <data name="Data_Ui_DataType" xml:space="preserve">
+    <value>数据类型</value>
+  </data>
+  <data name="Data_Ui_DateKind" xml:space="preserve">
+    <value>显示</value>
+  </data>
+  <data name="Data_Ui_DateKind_Date" xml:space="preserve">
+    <value>当前日期</value>
+  </data>
+  <data name="Data_Ui_DateKind_DateTime" xml:space="preserve">
+    <value>日期和时间</value>
+  </data>
+  <data name="Data_Ui_DateKind_Time" xml:space="preserve">
+    <value>当前时间</value>
+  </data>
+  <data name="Data_Ui_DateReset" xml:space="preserve">
+    <value>按日期/时间重置</value>
+  </data>
+  <data name="Data_Ui_Days" xml:space="preserve">
+    <value>天</value>
+  </data>
+  <data name="Data_Ui_DecimalSeparator" xml:space="preserve">
+    <value>小数分隔符</value>
+  </data>
+  <data name="Data_Ui_Decimals" xml:space="preserve">
+    <value>小数位数</value>
+  </data>
+  <data name="Data_Ui_Delimiter" xml:space="preserve">
+    <value>字段分隔符</value>
+  </data>
+  <data name="Data_Ui_DigitalLinkBase" xml:space="preserve">
+    <value>基础 URI（Digital Link）</value>
+  </data>
+  <data name="Data_Ui_EditInFile" xml:space="preserve">
+    <value>此函数保留在文件中；其字段由条码或 RFID 模块编辑。</value>
+  </data>
+  <data name="Data_Ui_Enabled" xml:space="preserve">
+    <value>启用</value>
+  </data>
+  <data name="Data_Ui_Encoding" xml:space="preserve">
+    <value>编码</value>
+  </data>
+  <data name="Data_Ui_Export" xml:space="preserve">
+    <value>导出数据源</value>
+  </data>
+  <data name="Data_Ui_Exported" xml:space="preserve">
+    <value>数据源已导出到“{0}”。</value>
+  </data>
+  <data name="Data_Ui_Expression" xml:space="preserve">
+    <value>公式</value>
+  </data>
+  <data name="Data_Ui_Factor" xml:space="preserve">
+    <value>系数 a</value>
+  </data>
+  <data name="Data_Ui_FieldNumber" xml:space="preserve">
+    <value>字段编号</value>
+  </data>
+  <data name="Data_Ui_FileContent" xml:space="preserve">
+    <value>内容</value>
+  </data>
+  <data name="Data_Ui_FileContent_Graphic" xml:space="preserve">
+    <value>文件作为图形</value>
+  </data>
+  <data name="Data_Ui_FileContent_Text" xml:space="preserve">
+    <value>文件文本</value>
+  </data>
+  <data name="Data_Ui_FileName" xml:space="preserve">
+    <value>文件名</value>
+  </data>
+  <data name="Data_Ui_FixedLength" xml:space="preserve">
+    <value>固定长度</value>
+  </data>
+  <data name="Data_Ui_FormatTokens" xml:space="preserve">
+    <value>d dd ddd dddd · M MM MMM MMMM · yy yyyy · J JJJ（年内第几天）· W WW（日历周）· N（星期 1–7）· H HH h hh mm ss · {0} · 引号内为文本</value>
+  </data>
+  <data name="Data_Ui_Formats" xml:space="preserve">
+    <value>格式</value>
+  </data>
+  <data name="Data_Ui_FormulaEditor" xml:space="preserve">
+    <value>公式编辑器</value>
+  </data>
+  <data name="Data_Ui_FormulaHint" xml:space="preserve">
+    <value>与电子表格类似，例如 IF([数量] &gt; 10; "多"; "少") 或 LEFT([物品]; 4)；支持德语和英语函数名；不执行任何代码。</value>
+  </data>
+  <data name="Data_Ui_FunctionCard" xml:space="preserve">
+    <value>输入</value>
+  </data>
+  <data name="Data_Ui_Function_Concatenate" xml:space="preserve">
+    <value>连接</value>
+  </data>
+  <data name="Data_Ui_Function_DateOffset" xml:space="preserve">
+    <value>日期偏移</value>
+  </data>
+  <data name="Data_Ui_Function_FileLink" xml:space="preserve">
+    <value>链接到文件</value>
+  </data>
+  <data name="Data_Ui_Function_Formula" xml:space="preserve">
+    <value>公式</value>
+  </data>
+  <data name="Data_Ui_Function_Gs1" xml:space="preserve">
+    <value>GS1 数据</value>
+  </data>
+  <data name="Data_Ui_Function_Linear" xml:space="preserve">
+    <value>线性</value>
+  </data>
+  <data name="Data_Ui_Function_Nfc" xml:space="preserve">
+    <value>NFC（NDEF）</value>
+  </data>
+  <data name="Data_Ui_Function_ObjectLink" xml:space="preserve">
+    <value>链接到对象</value>
+  </data>
+  <data name="Data_Ui_Function_Substring" xml:space="preserve">
+    <value>子字符串</value>
+  </data>
+  <data name="Data_Ui_Function_TransferSyntax" xml:space="preserve">
+    <value>Transfer Data Syntax</value>
+  </data>
+  <data name="Data_Ui_Functions" xml:space="preserve">
+    <value>函数</value>
+  </data>
+  <data name="Data_Ui_GlobalAdd" xml:space="preserve">
+    <value>添加</value>
+  </data>
+  <data name="Data_Ui_GlobalFile" xml:space="preserve">
+    <value>全局变量文件</value>
+  </data>
+  <data name="Data_Ui_GlobalHint" xml:space="preserve">
+    <value>全局变量供所有标签共享并保留其值；可在数据源菜单的“全局变量 …”中管理。</value>
+  </data>
+  <data name="Data_Ui_GlobalHintStore" xml:space="preserve">
+    <value>每次访问都会锁定文件；多台计算机可在网络共享上共用。</value>
+  </data>
+  <data name="Data_Ui_GlobalKind" xml:space="preserve">
+    <value>类型</value>
+  </data>
+  <data name="Data_Ui_GlobalKind_Counter" xml:space="preserve">
+    <value>计数器</value>
+  </data>
+  <data name="Data_Ui_GlobalKind_Value" xml:space="preserve">
+    <value>值</value>
+  </data>
+  <data name="Data_Ui_GlobalLength" xml:space="preserve">
+    <value>带前导零的长度</value>
+  </data>
+  <data name="Data_Ui_GlobalName" xml:space="preserve">
+    <value>全局变量名称</value>
+  </data>
+  <data name="Data_Ui_GlobalRemove" xml:space="preserve">
+    <value>删除</value>
+  </data>
+  <data name="Data_Ui_GlobalSaved" xml:space="preserve">
+    <value>已在“{1}”中保存 {0} 个全局变量。</value>
+  </data>
+  <data name="Data_Ui_GlobalVariables" xml:space="preserve">
+    <value>全局变量</value>
+  </data>
+  <data name="Data_Ui_Gs1Elements" xml:space="preserve">
+    <value>应用标识符（每行 AI=值）</value>
+  </data>
+  <data name="Data_Ui_Gs1Hint" xml:space="preserve">
+    <value>“01*=…”附加校验位，“3103x1000=…”将值相乘。</value>
+  </data>
+  <data name="Data_Ui_Gs1Output" xml:space="preserve">
+    <value>输出</value>
+  </data>
+  <data name="Data_Ui_Gs1Output_Bracketed" xml:space="preserve">
+    <value>带括号</value>
+  </data>
+  <data name="Data_Ui_Gs1Output_Raw" xml:space="preserve">
+    <value>无格式，带 FNC1</value>
+  </data>
+  <data name="Data_Ui_HibcDate" xml:space="preserve">
+    <value>日期格式</value>
+  </data>
+  <data name="Data_Ui_HibcMode" xml:space="preserve">
+    <value>模式</value>
+  </data>
+  <data name="Data_Ui_HibcSecondary" xml:space="preserve">
+    <value>次要格式</value>
+  </data>
+  <data name="Data_Ui_HibcVersion" xml:space="preserve">
+    <value>版本</value>
+  </data>
+  <data name="Data_Ui_IgnoreEmpty" xml:space="preserve">
+    <value>忽略空值</value>
+  </data>
+  <data name="Data_Ui_Import" xml:space="preserve">
+    <value>导入数据源</value>
+  </data>
+  <data name="Data_Ui_ImportFailed" xml:space="preserve">
+    <value>“{0}”不包含数据源。</value>
+  </data>
+  <data name="Data_Ui_Imported" xml:space="preserve">
+    <value>已从“{1}”导入 {0} 个数据源。</value>
+  </data>
+  <data name="Data_Ui_Input" xml:space="preserve">
+    <value>输入</value>
+  </data>
+  <data name="Data_Ui_InputFormat" xml:space="preserve">
+    <value>输入格式</value>
+  </data>
+  <data name="Data_Ui_InputNumberFormat" xml:space="preserve">
+    <value>输入的数字格式</value>
+  </data>
+  <data name="Data_Ui_InputRules" xml:space="preserve">
+    <value>输入规则</value>
+  </data>
+  <data name="Data_Ui_InsertCharacter" xml:space="preserve">
+    <value>插入特殊字符</value>
+  </data>
+  <data name="Data_Ui_InsertFunction" xml:space="preserve">
+    <value>插入函数</value>
+  </data>
+  <data name="Data_Ui_InsertSource" xml:space="preserve">
+    <value>插入数据源</value>
+  </data>
+  <data name="Data_Ui_InsertSourceOrCharacter" xml:space="preserve">
+    <value>插入数据源或特殊字符</value>
+  </data>
+  <data name="Data_Ui_Kind_Constant" xml:space="preserve">
+    <value>固定值</value>
+  </data>
+  <data name="Data_Ui_Kind_Global" xml:space="preserve">
+    <value>全局变量</value>
+  </data>
+  <data name="Data_Ui_Kind_Special" xml:space="preserve">
+    <value>特殊变量</value>
+  </data>
+  <data name="Data_Ui_Language" xml:space="preserve">
+    <value>输出语言（例如 de-DE）</value>
+  </data>
+  <data name="Data_Ui_LeftBracket" xml:space="preserve">
+    <value>左括号</value>
+  </data>
+  <data name="Data_Ui_Length" xml:space="preserve">
+    <value>长度（0 = 到末尾）</value>
+  </data>
+  <data name="Data_Ui_LineLength" xml:space="preserve">
+    <value>每行字符数</value>
+  </data>
+  <data name="Data_Ui_Lines" xml:space="preserve">
+    <value>行数</value>
+  </data>
+  <data name="Data_Ui_ListOrder" xml:space="preserve">
+    <value>列表顺序</value>
+  </data>
+  <data name="Data_Ui_LocalZone" xml:space="preserve">
+    <value>计算机时区</value>
+  </data>
+  <data name="Data_Ui_Mask" xml:space="preserve">
+    <value>内容掩码</value>
+  </data>
+  <data name="Data_Ui_MaskCharacter" xml:space="preserve">
+    <value>掩码字符</value>
+  </data>
+  <data name="Data_Ui_Maximum" xml:space="preserve">
+    <value>最大值</value>
+  </data>
+  <data name="Data_Ui_Mh10Elements" xml:space="preserve">
+    <value>数据标识符（每行 DI=值）</value>
+  </data>
+  <data name="Data_Ui_MinLength" xml:space="preserve">
+    <value>最小长度</value>
+  </data>
+  <data name="Data_Ui_Minimum" xml:space="preserve">
+    <value>最小值</value>
+  </data>
+  <data name="Data_Ui_Mode_CharacterSet" xml:space="preserve">
+    <value>按允许的字符</value>
+  </data>
+  <data name="Data_Ui_Mode_Numeric" xml:space="preserve">
+    <value>数字</value>
+  </data>
+  <data name="Data_Ui_Mode_Smart" xml:space="preserve">
+    <value>智能（数字和字母带进位）</value>
+  </data>
+  <data name="Data_Ui_Months" xml:space="preserve">
+    <value>月</value>
+  </data>
+  <data name="Data_Ui_MoveDown" xml:space="preserve">
+    <value>下移</value>
+  </data>
+  <data name="Data_Ui_MoveUp" xml:space="preserve">
+    <value>上移</value>
+  </data>
+  <data name="Data_Ui_Multiline" xml:space="preserve">
+    <value>多行</value>
+  </data>
+  <data name="Data_Ui_NegativePattern" xml:space="preserve">
+    <value>负值格式</value>
+  </data>
+  <data name="Data_Ui_NewConstant" xml:space="preserve">
+    <value>Wert</value>
+  </data>
+  <data name="Data_Ui_NewGlobal" xml:space="preserve">
+    <value>Global</value>
+  </data>
+  <data name="Data_Ui_NfcUris" xml:space="preserve">
+    <value>URI 记录（每行一个）</value>
+  </data>
+  <data name="Data_Ui_None" xml:space="preserve">
+    <value>（无）</value>
+  </data>
+  <data name="Data_Ui_NowHint" xml:space="preserve">
+    <value>值为点“.”表示当前日期或时间。</value>
+  </data>
+  <data name="Data_Ui_Object" xml:space="preserve">
+    <value>对象</value>
+  </data>
+  <data name="Data_Ui_Offset" xml:space="preserve">
+    <value>跳过字符数</value>
+  </data>
+  <data name="Data_Ui_OffsetHours" xml:space="preserve">
+    <value>小时</value>
+  </data>
+  <data name="Data_Ui_OffsetMinutes" xml:space="preserve">
+    <value>分钟</value>
+  </data>
+  <data name="Data_Ui_OffsetMonths" xml:space="preserve">
+    <value>月</value>
+  </data>
+  <data name="Data_Ui_OffsetSeconds" xml:space="preserve">
+    <value>秒</value>
+  </data>
+  <data name="Data_Ui_OffsetYears" xml:space="preserve">
+    <value>年</value>
+  </data>
+  <data name="Data_Ui_Ok" xml:space="preserve">
+    <value>确定</value>
+  </data>
+  <data name="Data_Ui_OnChange" xml:space="preserve">
+    <value>变化时</value>
+  </data>
+  <data name="Data_Ui_Operation" xml:space="preserve">
+    <value>运算</value>
+  </data>
+  <data name="Data_Ui_OutputFormat" xml:space="preserve">
+    <value>输出格式</value>
+  </data>
+  <data name="Data_Ui_OutputNumberFormat" xml:space="preserve">
+    <value>输出的数字格式</value>
+  </data>
+  <data name="Data_Ui_OutputRules" xml:space="preserve">
+    <value>输出规则</value>
+  </data>
+  <data name="Data_Ui_PadCharacter" xml:space="preserve">
+    <value>填充字符</value>
+  </data>
+  <data name="Data_Ui_Padding" xml:space="preserve">
+    <value>填充</value>
+  </data>
+  <data name="Data_Ui_Padding_Both" xml:space="preserve">
+    <value>两侧</value>
+  </data>
+  <data name="Data_Ui_Padding_Left" xml:space="preserve">
+    <value>左侧</value>
+  </data>
+  <data name="Data_Ui_Padding_None" xml:space="preserve">
+    <value>不填充</value>
+  </data>
+  <data name="Data_Ui_Padding_Right" xml:space="preserve">
+    <value>右侧</value>
+  </data>
+  <data name="Data_Ui_Parts" xml:space="preserve">
+    <value>部分（每行一个）</value>
+  </data>
+  <data name="Data_Ui_PartsHint" xml:space="preserve">
+    <value>每部分为固定文本、占位符 {0} 或两者；允许 &lt;FNC1&gt;、&lt;CR&gt; 等。</value>
+  </data>
+  <data name="Data_Ui_Paste" xml:space="preserve">
+    <value>粘贴</value>
+  </data>
+  <data name="Data_Ui_PositivePattern" xml:space="preserve">
+    <value>正值格式</value>
+  </data>
+  <data name="Data_Ui_Prefix" xml:space="preserve">
+    <value>前缀</value>
+  </data>
+  <data name="Data_Ui_PrintAffixes" xml:space="preserve">
+    <value>打印为“{0}…{1}”</value>
+  </data>
+  <data name="Data_Ui_PrinterClock" xml:space="preserve">
+    <value>打印机时钟</value>
+  </data>
+  <data name="Data_Ui_PrinterClockHint" xml:space="preserve">
+    <value>打印机打印自身日期（^FC）——格式字段为两位，偏移通过 ^SO。</value>
+  </data>
+  <data name="Data_Ui_PrinterCounter" xml:space="preserve">
+    <value>打印机计数器</value>
+  </data>
+  <data name="Data_Ui_PrinterCounterHint" xml:space="preserve">
+    <value>打印机自行计数（^SN/^SF）：数字或十六进制，单独用于打印机字体文本。</value>
+  </data>
+  <data name="Data_Ui_Printer_Always" xml:space="preserve">
+    <value>始终使用打印机计数器</value>
+  </data>
+  <data name="Data_Ui_Printer_AlwaysClock" xml:space="preserve">
+    <value>始终使用打印机时钟</value>
+  </data>
+  <data name="Data_Ui_Printer_IfSupported" xml:space="preserve">
+    <value>如支持则使用打印机计数器</value>
+  </data>
+  <data name="Data_Ui_Printer_IfSupportedClock" xml:space="preserve">
+    <value>如支持则使用打印机时钟</value>
+  </data>
+  <data name="Data_Ui_Printer_NeverClock" xml:space="preserve">
+    <value>始终使用计算机时钟</value>
+  </data>
+  <data name="Data_Ui_Printer_NeverCounter" xml:space="preserve">
+    <value>由计算机计数</value>
+  </data>
+  <data name="Data_Ui_Private" xml:space="preserve">
+    <value>内部</value>
+  </data>
+  <data name="Data_Ui_PromptOrder" xml:space="preserve">
+    <value>询问顺序</value>
+  </data>
+  <data name="Data_Ui_PromptOrderHint" xml:space="preserve">
+    <value>打印时按此顺序询问输入。</value>
+  </data>
+  <data name="Data_Ui_Qualifier" xml:space="preserve">
+    <value>文本限定符</value>
+  </data>
+  <data name="Data_Ui_RememberHint" xml:space="preserve">
+    <value>保存在已保存标签旁（.dvv）；计数器在下次作业中继续。</value>
+  </data>
+  <data name="Data_Ui_RememberLastValue" xml:space="preserve">
+    <value>记住上次的值</value>
+  </data>
+  <data name="Data_Ui_ResetDay" xml:space="preserve">
+    <value>日（1–31，或星期 1 = 星期一）</value>
+  </data>
+  <data name="Data_Ui_ResetOnChange" xml:space="preserve">
+    <value>以下数据源变化时重置</value>
+  </data>
+  <data name="Data_Ui_ResetTime" xml:space="preserve">
+    <value>时刻（HH:mm:ss）</value>
+  </data>
+  <data name="Data_Ui_Reset_Date" xml:space="preserve">
+    <value>日期变化时</value>
+  </data>
+  <data name="Data_Ui_Reset_DayOfMonth" xml:space="preserve">
+    <value>每月某日</value>
+  </data>
+  <data name="Data_Ui_Reset_Hour" xml:space="preserve">
+    <value>每小时</value>
+  </data>
+  <data name="Data_Ui_Reset_Minute" xml:space="preserve">
+    <value>每分钟</value>
+  </data>
+  <data name="Data_Ui_Reset_Month" xml:space="preserve">
+    <value>月份变化时</value>
+  </data>
+  <data name="Data_Ui_Reset_Second" xml:space="preserve">
+    <value>每秒</value>
+  </data>
+  <data name="Data_Ui_Reset_TimeOfDay" xml:space="preserve">
+    <value>在每天某时刻</value>
+  </data>
+  <data name="Data_Ui_Reset_Weekday" xml:space="preserve">
+    <value>日历周或星期几</value>
+  </data>
+  <data name="Data_Ui_Reset_Year" xml:space="preserve">
+    <value>年份变化时</value>
+  </data>
+  <data name="Data_Ui_RightBracket" xml:space="preserve">
+    <value>右括号</value>
+  </data>
+  <data name="Data_Ui_Rollover" xml:space="preserve">
+    <value>到达最小/最大值时重新开始</value>
+  </data>
+  <data name="Data_Ui_SampleValue" xml:space="preserve">
+    <value>预览示例值</value>
+  </data>
+  <data name="Data_Ui_Separator" xml:space="preserve">
+    <value>分隔符</value>
+  </data>
+  <data name="Data_Ui_Special_BatchQuantity" xml:space="preserve">
+    <value>批次数量</value>
+  </data>
+  <data name="Data_Ui_Special_ComputerName" xml:space="preserve">
+    <value>计算机名</value>
+  </data>
+  <data name="Data_Ui_Special_Copies" xml:space="preserve">
+    <value>每个标签的份数</value>
+  </data>
+  <data name="Data_Ui_Special_CutQuantity" xml:space="preserve">
+    <value>每次切割的标签数</value>
+  </data>
+  <data name="Data_Ui_Special_DataFileName" xml:space="preserve">
+    <value>数据文件名</value>
+  </data>
+  <data name="Data_Ui_Special_Date" xml:space="preserve">
+    <value>日期</value>
+  </data>
+  <data name="Data_Ui_Special_DateDay" xml:space="preserve">
+    <value>日</value>
+  </data>
+  <data name="Data_Ui_Special_DateMonth" xml:space="preserve">
+    <value>月</value>
+  </data>
+  <data name="Data_Ui_Special_DateYear" xml:space="preserve">
+    <value>年</value>
+  </data>
+  <data name="Data_Ui_Special_DefaultPrinterName" xml:space="preserve">
+    <value>默认打印机</value>
+  </data>
+  <data name="Data_Ui_Special_FormName" xml:space="preserve">
+    <value>表单名称</value>
+  </data>
+  <data name="Data_Ui_Special_HostName" xml:space="preserve">
+    <value>主机名</value>
+  </data>
+  <data name="Data_Ui_Special_HttpQuery" xml:space="preserve">
+    <value>HTTP 查询字符串</value>
+  </data>
+  <data name="Data_Ui_Special_LabelFileName" xml:space="preserve">
+    <value>带路径的标签文件</value>
+  </data>
+  <data name="Data_Ui_Special_LabelNumber" xml:space="preserve">
+    <value>作业中的标签编号</value>
+  </data>
+  <data name="Data_Ui_Special_LabelRevision" xml:space="preserve">
+    <value>标签修订版</value>
+  </data>
+  <data name="Data_Ui_Special_LastActionError" xml:space="preserve">
+    <value>上一个操作的错误</value>
+  </data>
+  <data name="Data_Ui_Special_Port" xml:space="preserve">
+    <value>端口</value>
+  </data>
+  <data name="Data_Ui_Special_PrinterName" xml:space="preserve">
+    <value>打印机名称</value>
+  </data>
+  <data name="Data_Ui_Special_Quantity" xml:space="preserve">
+    <value>请求数量</value>
+  </data>
+  <data name="Data_Ui_Special_RemoteIp" xml:space="preserve">
+    <value>远程 IP 地址</value>
+  </data>
+  <data name="Data_Ui_Special_RowsReturned" xml:space="preserve">
+    <value>返回的行数</value>
+  </data>
+  <data name="Data_Ui_Special_ShortLabelName" xml:space="preserve">
+    <value>标签短名称</value>
+  </data>
+  <data name="Data_Ui_Special_ShortSolutionFileName" xml:space="preserve">
+    <value>解决方案短名称</value>
+  </data>
+  <data name="Data_Ui_Special_SolutionFileName" xml:space="preserve">
+    <value>带路径的解决方案文件</value>
+  </data>
+  <data name="Data_Ui_Special_SolutionFilePath" xml:space="preserve">
+    <value>解决方案文件夹</value>
+  </data>
+  <data name="Data_Ui_Special_SystemUserName" xml:space="preserve">
+    <value>系统用户名</value>
+  </data>
+  <data name="Data_Ui_Special_TableName" xml:space="preserve">
+    <value>表名</value>
+  </data>
+  <data name="Data_Ui_Special_Time" xml:space="preserve">
+    <value>时间</value>
+  </data>
+  <data name="Data_Ui_Special_TimeHour" xml:space="preserve">
+    <value>小时</value>
+  </data>
+  <data name="Data_Ui_Special_TimeMinute" xml:space="preserve">
+    <value>分钟</value>
+  </data>
+  <data name="Data_Ui_Special_TimeSecond" xml:space="preserve">
+    <value>秒</value>
+  </data>
+  <data name="Data_Ui_Special_TotalPrinted" xml:space="preserve">
+    <value>已打印总数</value>
+  </data>
+  <data name="Data_Ui_Special_TriggerName" xml:space="preserve">
+    <value>触发器名称</value>
+  </data>
+  <data name="Data_Ui_Special_UserName" xml:space="preserve">
+    <value>用户名</value>
+  </data>
+  <data name="Data_Ui_StartText" xml:space="preserve">
+    <value>起始值</value>
+  </data>
+  <data name="Data_Ui_SubstringMode" xml:space="preserve">
+    <value>类型</value>
+  </data>
+  <data name="Data_Ui_Substring_Delimited" xml:space="preserve">
+    <value>分隔</value>
+  </data>
+  <data name="Data_Ui_Substring_Fixed" xml:space="preserve">
+    <value>固定位置</value>
+  </data>
+  <data name="Data_Ui_Suffix" xml:space="preserve">
+    <value>后缀</value>
+  </data>
+  <data name="Data_Ui_ThousandsSeparator" xml:space="preserve">
+    <value>千位分隔符</value>
+  </data>
+  <data name="Data_Ui_TimeZone" xml:space="preserve">
+    <value>时区</value>
+  </data>
+  <data name="Data_Ui_TransferElements" xml:space="preserve">
+    <value>第一个块的数据元素（每行一个）</value>
+  </data>
+  <data name="Data_Ui_TransferFormat" xml:space="preserve">
+    <value>格式</value>
+  </data>
+  <data name="Data_Ui_Type_Currency" xml:space="preserve">
+    <value>货币</value>
+  </data>
+  <data name="Data_Ui_Type_Date" xml:space="preserve">
+    <value>日期</value>
+  </data>
+  <data name="Data_Ui_Type_Integer" xml:space="preserve">
+    <value>整数</value>
+  </data>
+  <data name="Data_Ui_Type_Number" xml:space="preserve">
+    <value>浮点数</value>
+  </data>
+  <data name="Data_Ui_Type_Text" xml:space="preserve">
+    <value>文本</value>
+  </data>
+  <data name="Data_Ui_Type_Time" xml:space="preserve">
+    <value>时间</value>
+  </data>
+  <data name="Data_Ui_UseThousands" xml:space="preserve">
+    <value>使用千位分隔符</value>
+  </data>
+  <data name="Data_Ui_Value" xml:space="preserve">
+    <value>值</value>
+  </data>
+  <data name="Data_Ui_ValueFrom" xml:space="preserve">
+    <value>取自其他数据源的值</value>
+  </data>
+  <data name="Data_Ui_WordWrap" xml:space="preserve">
+    <value>按单词换行</value>
+  </data>
+  <data name="Data_Ui_Years" xml:space="preserve">
+    <value>年</value>
+  </data>
+  <data name="Data_Printer_FontNotNative" xml:space="preserve">
+    <value>打印机计数器或打印机时钟的值由打印机生成；文本需要使用不带样式或效果、打印效果与预览一致的打印机字体。</value>
+  </data>
+  <data name="Data_Ui_SetSource" xml:space="preserve">
+    <value>设置 {0} 的数据源</value>
+  </data>
+  <data name="Data_TooDeep" xml:space="preserve">
+    <value>数据源嵌套过深（超过 {0} 层）。</value>
+  </data>
+</root>

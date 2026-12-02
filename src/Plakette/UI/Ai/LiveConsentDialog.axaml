@@ -1,0 +1,27 @@
+<!-- SPDX-License-Identifier: MIT -->
+<!-- C10: Zustimmung zur Live-Verbindung (Spezifikation 0.3 §7 C10 Nr. 3, E5): je Sitzung, nie gemerkt, ohne Antwort abgelehnt -->
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:l="clr-namespace:Plakette.Core.Resources;assembly=Plakette.Core"
+        x:Class="Plakette.UI.Ai.LiveConsentDialog"
+        Title="{x:Static l:LiveStrings.Live_Consent_Title}" Width="500" SizeToContent="Height" CanResize="False" CanMinimize="False"
+        CanMaximize="False" ShowInTaskbar="False" WindowStartupLocation="CenterOwner"
+        FontFamily="{DynamicResource UiFont}" Foreground="{DynamicResource TextFillColorPrimaryBrush}"
+        Background="{DynamicResource ApplicationBackgroundBrush}" UseLayoutRounding="True">
+    <StackPanel Margin="24,20,24,20">
+        <Grid ColumnDefinitions="Auto,*">
+            <TextBlock Text="&#xE946;" Classes="icon" FontSize="22" Margin="0,2,16,0" VerticalAlignment="Top"
+                       Foreground="{DynamicResource AccentTextFillColorPrimaryBrush}"/>
+            <StackPanel Grid.Column="1">
+                <TextBlock x:Name="QuestionText" Classes="bodyStrong" TextWrapping="Wrap"/>
+                <TextBlock x:Name="HintText" Classes="caption" TextWrapping="Wrap" Margin="0,8,0,0"/>
+            </StackPanel>
+        </Grid>
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,20,0,0">
+            <Button x:Name="AllowButton" Classes="accent" MinWidth="96" Click="Allow_Click"
+                    Content="{x:Static l:LiveStrings.Live_Consent_Allow}" AutomationProperties.Name="{x:Static l:LiveStrings.Live_Consent_Allow}"/>
+            <Button x:Name="DenyButton" MinWidth="96" Margin="8,0,0,0" IsDefault="True" IsCancel="True" Click="Deny_Click"
+                    Content="{x:Static l:LiveStrings.Live_Consent_Deny}" AutomationProperties.Name="{x:Static l:LiveStrings.Live_Consent_Deny}"/>
+        </StackPanel>
+    </StackPanel>
+</Window>

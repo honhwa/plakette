@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <!-- Französisch (fr): maschinell vorübersetzt (Claude, 2026-11-30), Fachbegriffe nach docs/glossary.csv.
+       NOCH NICHT GEGENGELESEN – vor dem ersten öffentlichen Release liest ein Muttersprachler jede Zeile gegen.
+       Schlüssel und Platzhalter wie in der englischen Datei; LocalizationTests prüft beides. -->
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="QlRaster_Profile_62mm" xml:space="preserve">
+    <value>Brother QL-800/810W/820NWB, 62 mm</value>
+  </data>
+  <data name="QlRaster_Profile_Hint" xml:space="preserve">
+    <value>Mode raster, 300 dpi uniquement. La taille de l’étiquette doit correspondre à un rouleau de la table des supports (support continu de 12 à 62 mm ou étiquettes prédécoupées) ; environ 1,5 mm sur les côtés et 3 mm au début et à la fin de chaque étiquette ne sont pas imprimables. Pas de requête d’état.</value>
+  </data>
+  <data name="QlRaster_Error_Setting" xml:space="preserve">
+    <value>Étiquette : le paramètre « {0} » n’est pas imprimé en Brother QL raster : {1}</value>
+  </data>
+  <data name="QlRaster_Reason_Dpi" xml:space="preserve">
+    <value>Brother QL imprime uniquement en {0} dpi (étiquette : {1} dpi).</value>
+  </data>
+  <data name="QlRaster_Reason_BlackMark" xml:space="preserve">
+    <value>Brother QL n’a pas de support à marque noire ; choisissez un support continu ou des étiquettes prédécoupées (espace).</value>
+  </data>
+  <data name="QlRaster_Reason_Darkness" xml:space="preserve">
+    <value>Les commandes raster n’ont pas de noirceur ; laissez la noirceur au réglage de l’imprimante.</value>
+  </data>
+  <data name="QlRaster_Reason_Speed" xml:space="preserve">
+    <value>Les commandes raster n’ont pas de vitesse d’impression ; laissez la vitesse d’impression au réglage de l’imprimante.</value>
+  </data>
+  <data name="QlRaster_Reason_Format" xml:space="preserve">
+    <value>Ce format d’étiquette n’existe pas pour Brother QL ({0} × {1} mm, {2}). Formats : {3}.</value>
+  </data>
+  <data name="QlRaster_Kind_Continuous" xml:space="preserve">
+    <value>support continu</value>
+  </data>
+  <data name="QlRaster_Kind_DieCut" xml:space="preserve">
+    <value>étiquettes prédécoupées</value>
+  </data>
+  <data name="QlRaster_Reason_Length" xml:space="preserve">
+    <value>Le support continu doit mesurer de {0} à {1} mm de long (étiquette : {2} mm).</value>
+  </data>
+  <data name="QlRaster_Reason_CutMode" xml:space="preserve">
+    <value>Brother QL coupe uniquement toutes les n étiquettes ou à la fin du travail.</value>
+  </data>
+  <data name="QlRaster_Reason_CutCondition" xml:space="preserve">
+    <value>Brother QL ne peut pas couper selon une condition.</value>
+  </data>
+  <data name="QlRaster_Reason_CutCount" xml:space="preserve">
+    <value>Brother QL coupe toutes les 1 à {0} étiquettes (réglage : {1}).</value>
+  </data>
+  <data name="QlRaster_Media_Continuous" xml:space="preserve">
+    <value>support continu de {0} mm</value>
+  </data>
+  <data name="QlRaster_Media_DieCut" xml:space="preserve">
+    <value>étiquettes prédécoupées de {0} × {1} mm</value>
+  </data>
+  <data name="QlRaster_Media_Round" xml:space="preserve">
+    <value>étiquettes rondes de {0} mm</value>
+  </data>
+  <data name="QlRaster_Error_Margin" xml:space="preserve">
+    <value>Brother QL raster : quelque chose de noir se trouve dans la marge non imprimable ({0}, à {1} mm de la gauche et {2} mm du haut). Seuls {3} à {4} mm en largeur et {5} à {6} mm en longueur de l’étiquette sont imprimés ; déplacez le contenu vers l’intérieur.</value>
+  </data>
+  <data name="QlRaster_Error_OffsetOutside" xml:space="preserve">
+    <value>Brother QL raster : le décalage ({1} mm à droite, {2} mm vers le bas) place toute la zone d’impression de {0} hors de l’étiquette ; rien de l’étiquette ne peut être imprimé. Réduisez « Décalage à droite » ou « Décalage vers le bas » dans la configuration de l’étiquette.</value>
+  </data>
+</root>

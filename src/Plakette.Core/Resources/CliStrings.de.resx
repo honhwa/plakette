@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Cli_Cancelled" xml:space="preserve">
+    <value>Abgebrochen.</value>
+  </data>
+  <data name="Cli_Error" xml:space="preserve">
+    <value>Fehler: {0}</value>
+  </data>
+  <data name="Cli_Help" xml:space="preserve">
+    <value>Plakette {0} – Etiketten gestalten und auf Etikettendruckern drucken
+
+Aufruf:
+  {1}
+      Oberfläche starten
+  {1} &lt;datei.plakette&gt;
+      ein Etikett öffnen
+  {1} --demo
+      mit Demo-Etikett und Demo-Drucker (Datei)
+  {1} --screenshots &lt;ordner&gt; [--theme hell|dunkel|beide]
+      Bilder aller Seiten, ohne Bildschirm
+  {1} --druckstation [datei.plakette]
+      Druckstation: Vorlage wählen, scannen, drucken (F9) und nachdrucken (F10)
+  {1} --nur-lesen …
+      Nur-lesen-Modus für diesen Lauf: drucken und Vorschau, aber nichts speichern
+  {1} drucken &lt;datei.plakette&gt; [Ziel] [Optionen]
+      ein Etikett drucken; Ziel (höchstens eins, sonst der Standarddrucker aus den Einstellungen):
+        --drucker &lt;name&gt;          ein in Plakette eingerichteter Drucker (Name oder Kennung)
+        --netzwerk &lt;host[:port]&gt;  Netzwerkdrucker (Port 9100, wenn keiner angegeben ist)
+        --datei &lt;ziel.zpl&gt;        das ZPL in eine Datei schreiben
+  {1} umwandeln &lt;datei.plakette&gt; &lt;ausgabe.zpl&gt; [Optionen]
+      ein Etikett in ZPL umwandeln; „-“ als Ausgabe schreibt das ZPL nach stdout (ohne Erfolgsmeldung)
+      mit Umlauten o. Ä. im ZPL in PowerShell besser eine Ausgabedatei: PowerShell kann die Bytes von „-“ umkodieren
+  {1} --version
+      Version
+  {1} --hilfe
+      diese Hilfe
+
+Optionen für drucken und umwandeln:
+  --menge &lt;n&gt;               Anzahl verschiedener Etiketten (1–{2}, Standard 1); Zähler laufen über sie
+  --kopien &lt;n&gt;              Kopien je Etikett (1–{3}, Standard 1)
+  --var &lt;name&gt;=&lt;wert&gt;       Wert einer Eingabe (mehrfach möglich); ohne Angabe gilt ihr Standardwert
+  --start &lt;zähler&gt;=&lt;n&gt;      Startwert eines Zählers, der ihn beim Druck abfragt (mehrfach möglich)
+  --ohne-status             einen Netzwerkdrucker vor dem Senden nicht nach seinem Zustand fragen
+
+Beispiel:
+  {1} drucken versand.plakette --drucker Lager --menge 10 --var Kunde="Muster AG"
+
+Deutsche und englische Schlüsselwörter gehen beide: drucken/print, umwandeln/convert, --drucker/--printer, --netzwerk/--network, --datei/--file, --menge/--quantity, --kopien/--copies, --hilfe/--help, hell|dunkel|beide/light|dark|both. Statt „--menge 10“ geht auch „--menge=10“.
+Exitcodes: 0 = erledigt, 1 = teilweise (z. B. gesendet, aber der Drucker meldet einen Fehler), 2 = gefunden (Prüfen, Vergleichen), 3 = Fehler oder Abbruch (Strg+C; ein zweites Strg+C beendet sofort), 4 = abgelehnt (Bedienermodus, Richtlinie, Freigabesperre).</value>
+  </data>
+  <data name="Cli_HelpHint" xml:space="preserve">
+    <value>Hilfe: {0} --hilfe</value>
+  </data>
+  <data name="Cli_StandsAlone" xml:space="preserve">
+    <value>„{0}“ steht allein: {1} {0}</value>
+  </data>
+  <data name="Cli_UnknownCommand" xml:space="preserve">
+    <value>Unbekannter Befehl „{0}“.</value>
+  </data>
+  <data name="Cli_UsageScreenshots" xml:space="preserve">
+    <value>Aufruf: {0} --screenshots &lt;ordner&gt; [--theme hell|dunkel|beide]</value>
+  </data>
+  <data name="Cli_VersionLine" xml:space="preserve">
+    <value>Plakette {0} · .NET {1}</value>
+  </data>
+  <data name="Cli_VersionLineBuild" xml:space="preserve">
+    <value>Plakette {0} · Build {1} · .NET {2}</value>
+  </data>
+  <data name="Cli_UsagePrint" xml:space="preserve">
+    <value>Aufruf: {0} drucken &lt;datei.plakette&gt; [--drucker &lt;name&gt; | --netzwerk &lt;host[:port]&gt; | --datei &lt;ziel.zpl&gt;] [--menge &lt;n&gt;] [--kopien &lt;n&gt;] [--var &lt;name&gt;=&lt;wert&gt;]… [--start &lt;zähler&gt;=&lt;n&gt;]…</value>
+  </data>
+  <data name="Cli_UsageConvert" xml:space="preserve">
+    <value>Aufruf: {0} umwandeln &lt;datei.plakette&gt; &lt;ausgabe.zpl|-&gt; [--menge &lt;n&gt;] [--kopien &lt;n&gt;] [--var &lt;name&gt;=&lt;wert&gt;]… [--start &lt;zähler&gt;=&lt;n&gt;]…</value>
+  </data>
+  <data name="Cli_UnknownOption" xml:space="preserve">
+    <value>Unbekannte Option „{0}“ für „{1}“.</value>
+  </data>
+  <data name="Cli_MissingValue" xml:space="preserve">
+    <value>Bei „{0}“ fehlt der Wert.</value>
+  </data>
+  <data name="Cli_DuplicateOption" xml:space="preserve">
+    <value>„{0}“ ist mehrfach angegeben.</value>
+  </data>
+  <data name="Cli_OneTarget" xml:space="preserve">
+    <value>Nur ein Ziel angeben: --drucker, --netzwerk oder --datei.</value>
+  </data>
+  <data name="Cli_NoLabelFile" xml:space="preserve">
+    <value>Es fehlt die Etikettdatei (.plakette).</value>
+  </data>
+  <data name="Cli_NoOutputFile" xml:space="preserve">
+    <value>Es fehlt die Ausgabedatei (.zpl, oder „-“ für stdout).</value>
+  </data>
+  <data name="Cli_UnexpectedArgument" xml:space="preserve">
+    <value>Unerwartetes Argument „{0}“.</value>
+  </data>
+  <data name="Cli_InvalidPath" xml:space="preserve">
+    <value>„{0}“ ist kein gültiger Pfad.</value>
+  </data>
+  <data name="Cli_NumberOutOfRange" xml:space="preserve">
+    <value>{0} muss eine ganze Zahl von {2} bis {3} sein, nicht „{1}“.</value>
+  </data>
+  <data name="Cli_AssignmentNeedsEquals" xml:space="preserve">
+    <value>„{1}“ bei {0} hat kein „=“ – erwartet wird Name=Wert.</value>
+  </data>
+  <data name="Cli_AssignmentNeedsName" xml:space="preserve">
+    <value>„{1}“ bei {0}: Vor dem „=“ fehlt der Name.</value>
+  </data>
+  <data name="Cli_AssignmentDuplicate" xml:space="preserve">
+    <value>{0} gibt für „{1}“ mehrfach einen Wert an.</value>
+  </data>
+  <data name="Cli_StartNotNumber" xml:space="preserve">
+    <value>Der Startwert „{1}“ für Zähler „{0}“ ist keine ganze Zahl.</value>
+  </data>
+  <data name="Cli_InvalidNetworkAddress" xml:space="preserve">
+    <value>„{0}“ ist keine gültige Netzwerkadresse (host oder host:port, Port 1–65535).</value>
+  </data>
+  <data name="Cli_OutputIsLabel" xml:space="preserve">
+    <value>Das ZPL kann nicht in die Etikettdatei selbst geschrieben werden („{0}“).</value>
+  </data>
+  <data name="Cli_VarUnknown" xml:space="preserve">
+    <value>Das Etikett hat keine Eingabe „{0}“. Eingaben: {1}.</value>
+  </data>
+  <data name="Cli_VarUnknownNoPrompts" xml:space="preserve">
+    <value>Das Etikett hat keine Eingabe „{0}“ – es fragt nichts ab.</value>
+  </data>
+  <data name="Cli_VarIsCounter" xml:space="preserve">
+    <value>„{0}“ ist ein Zähler, keine Eingabe – den Startwert setzt --start {0}=&lt;n&gt;.</value>
+  </data>
+  <data name="Cli_VarIsDateTime" xml:space="preserve">
+    <value>„{0}“ ist ein Datum/Uhrzeit, keine Eingabe – der Wert entsteht beim Druck.</value>
+  </data>
+  <data name="Cli_StartUnknown" xml:space="preserve">
+    <value>Das Etikett hat keinen Zähler „{0}“. Zähler: {1}.</value>
+  </data>
+  <data name="Cli_StartUnknownNoCounters" xml:space="preserve">
+    <value>Das Etikett hat keinen Zähler „{0}“ – es hat überhaupt keine Zähler.</value>
+  </data>
+  <data name="Cli_StartNotCounter" xml:space="preserve">
+    <value>„{0}“ ist kein Zähler – nur Zähler haben einen Startwert.</value>
+  </data>
+  <data name="Cli_StartFixed" xml:space="preserve">
+    <value>Zähler „{0}“ hat einen festen Startwert ({1}); --start gilt nur für Zähler mit „Startwert beim Druck abfragen“.</value>
+  </data>
+  <data name="Cli_NoPrinter" xml:space="preserve">
+    <value>Es ist kein Drucker eingerichtet: auf der Seite Drucker einen einrichten oder --drucker, --netzwerk bzw. --datei angeben.</value>
+  </data>
+  <data name="Cli_PrinterUnknown" xml:space="preserve">
+    <value>In Plakette ist kein Drucker „{0}“ eingerichtet. Eingerichtet: {1}.</value>
+  </data>
+  <data name="Cli_PrinterUnknownNoPrinters" xml:space="preserve">
+    <value>In Plakette ist kein Drucker „{0}“ eingerichtet – auf der Seite Drucker ist noch keiner eingerichtet.</value>
+  </data>
+  <data name="Cli_PrinterAmbiguous" xml:space="preserve">
+    <value>„{0}“ passt auf mehrere Drucker ({1}) – bitte die Kennung angeben.</value>
+  </data>
+  <data name="Cli_PrinterEntry" xml:space="preserve">
+    <value>„{0}“ (Kennung {1})</value>
+  </data>
+  <data name="Cli_ListSeparator" xml:space="preserve">
+    <value>, </value>
+  </data>
+  <data name="Cli_Note" xml:space="preserve">
+    <value>Hinweis: {0}</value>
+  </data>
+  <data name="Cli_DpiMismatch" xml:space="preserve">
+    <value>Das Etikett ist für {0} dpi angelegt, der Drucker „{1}“ hat {2} dpi – gedruckt wird mit {0} dpi.</value>
+  </data>
+  <data name="Cli_NotPrinted" xml:space="preserve">
+    <value>Es wurde nichts gedruckt:</value>
+  </data>
+  <data name="Cli_NotConverted" xml:space="preserve">
+    <value>Es wurde kein ZPL geschrieben:</value>
+  </data>
+  <data name="Cli_VarHint" xml:space="preserve">
+    <value>Werte für Eingaben: --var &lt;name&gt;=&lt;wert&gt;</value>
+  </data>
+  <data name="Cli_Converted" xml:space="preserve">
+    <value>{0} Etikett(en) als ZPL in „{1}“ gespeichert.</value>
+  </data>
+  <data name="Cli_AtLabel" xml:space="preserve">
+    <value>Bei Etikett {0}: {1}</value>
+  </data>
+  <data name="Cli_PrinterFileIsLabel" xml:space="preserve">
+    <value>Der Drucker „{0}“ schreibt in die Etikettdatei selbst („{1}“) – auf der Seite Drucker eine andere Datei für ihn wählen oder mit --datei ein Ziel angeben.</value>
+  </data>
+  <data name="Cli_FileDashNotStdout" xml:space="preserve">
+    <value>--datei nimmt kein „-“: Das ZPL nach stdout schreibt „{0} umwandeln &lt;datei.plakette&gt; -“.</value>
+  </data>
+  <data name="Cli_OutputIsLabelFile" xml:space="preserve">
+    <value>ZPL wird nie in eine Etikettdatei (.plakette) geschrieben („{0}“) – eine Datei mit der Endung .zpl wählen.</value>
+  </data>
+  <data name="Cli_PrinterFileIsLabelFile" xml:space="preserve">
+    <value>Der Drucker „{0}“ schreibt in eine Etikettdatei (.plakette, „{1}“) – auf der Seite Drucker eine .zpl-Datei für ihn wählen oder mit --datei ein Ziel angeben.</value>
+  </data>
+  <data name="Cli_CustomZplNeedsOption" xml:space="preserve">
+    <value>{0}
+Eigene Druckerbefehle aus der Datei werden nur mit --eigene-zpl-erlauben (--allow-custom-zpl) gesendet.</value>
+  </data>
+  <data name="Cli_PermanentNeedsOption" xml:space="preserve">
+    <value>{0}: nur mit --dauerhaft-erlauben (--allow-permanent).</value>
+  </data>
+  <data name="Cli_Warning" xml:space="preserve">
+    <value>Warnung: {0}</value>
+  </data>
+</root>

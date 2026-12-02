@@ -1,0 +1,12 @@
+^XA
+^CI28
+^PW800
+^LL400
+^LH0,0
+^MNY
+^PON
+^FO40,40
+^A0N,32,32
+^FDSerie SN-00042/A^SF%%%%%%%%%DDDDD%%,100^FS
+^PQ3,0,1,Y
+^XZ

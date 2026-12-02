@@ -1,0 +1,1057 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <!-- Chinesisch, vereinfacht (zh-Hans): maschinell vorübersetzt (Claude, 2026-11-28), Fachbegriffe nach docs/glossary.csv.
+       NOCH NICHT GEGENGELESEN – vor dem ersten öffentlichen Release liest ein Muttersprachler jede Zeile gegen.
+       Schlüssel und Platzhalter wie in der englischen Datei; LocalizationTests prüft beides. -->
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Production_Api_BadRequest" xml:space="preserve">
+    <value>请求无效。</value>
+  </data>
+  <data name="Production_Api_BindingLan" xml:space="preserve">
+    <value>本机和专用网络</value>
+  </data>
+  <data name="Production_Api_BindingLocal" xml:space="preserve">
+    <value>仅本机</value>
+  </data>
+  <data name="Production_Api_BodyTooLarge" xml:space="preserve">
+    <value>请求过大。</value>
+  </data>
+  <data name="Production_Api_Forbidden" xml:space="preserve">
+    <value>不允许从此地址访问。</value>
+  </data>
+  <data name="Production_Api_HeaderTooLarge" xml:space="preserve">
+    <value>请求头过大。</value>
+  </data>
+  <data name="Production_Api_LengthRequired" xml:space="preserve">
+    <value>请求需要 Content-Length 头（不支持分块传输）。</value>
+  </data>
+  <data name="Production_Api_Method" xml:space="preserve">
+    <value>此处不允许该方法。</value>
+  </data>
+  <data name="Production_Api_NoToken" xml:space="preserve">
+    <value>打印 API 尚无令牌。请在“设置 › 自动化”中创建。</value>
+  </data>
+  <data name="Production_Api_NotFound" xml:space="preserve">
+    <value>未找到。</value>
+  </data>
+  <data name="Production_Api_OneJob" xml:space="preserve">
+    <value>需要恰好一个作业。</value>
+  </data>
+  <data name="Production_Api_PortBusy" xml:space="preserve">
+    <value>打印 API 无法在端口 {0} 上监听：{1}</value>
+  </data>
+  <data name="Production_Api_Started" xml:space="preserve">
+    <value>打印 API 已在端口 {0} 上启动（{1}）。</value>
+  </data>
+  <data name="Production_Api_Stopped" xml:space="preserve">
+    <value>打印 API 已停止。</value>
+  </data>
+  <data name="Production_Api_Unauthorized" xml:space="preserve">
+    <value>令牌缺失或错误。</value>
+  </data>
+  <data name="Production_Approval_Broken" xml:space="preserve">
+    <value>审批清单“{0}”已损坏。</value>
+  </data>
+  <data name="Production_Approval_DefaultMeaning" xml:space="preserve">
+    <value>批准用于生产</value>
+  </data>
+  <data name="Production_Approval_FourEyes" xml:space="preserve">
+    <value>四眼原则：{0} 最后保存了此版本，不能自行审批，须由他人审批。</value>
+  </data>
+  <data name="Production_Approval_Locked" xml:space="preserve">
+    <value>审批清单“{0}”已锁定或无法打开。</value>
+  </data>
+  <data name="Production_Approval_ReasonMissing" xml:space="preserve">
+    <value>请填写原因。</value>
+  </data>
+  <data name="Production_Approval_SignatureWrong" xml:space="preserve">
+    <value>签名时请准确输入您的登录名：{0}</value>
+  </data>
+  <data name="Production_Archive_Damaged" xml:space="preserve">
+    <value>已存档的作业已损坏或被更改。</value>
+  </data>
+  <data name="Production_Archive_Missing" xml:space="preserve">
+    <value>已存档的作业丢失。</value>
+  </data>
+  <data name="Production_Batch_Action" xml:space="preserve">
+    <value>每批次后的打印机操作</value>
+  </data>
+  <data name="Production_Batch_ActionFeed" xml:space="preserve">
+    <value>送出一张空白标签</value>
+  </data>
+  <data name="Production_Batch_ActionNone" xml:space="preserve">
+    <value>无</value>
+  </data>
+  <data name="Production_Batch_ActionPause" xml:space="preserve">
+    <value>暂停打印机</value>
+  </data>
+  <data name="Production_Batch_AddFooter" xml:space="preserve">
+    <value>添加尾标签</value>
+  </data>
+  <data name="Production_Batch_AddHeader" xml:space="preserve">
+    <value>添加头标签</value>
+  </data>
+  <data name="Production_Batch_Card" xml:space="preserve">
+    <value>批量打印</value>
+  </data>
+  <data name="Production_Batch_ConditionLeft" xml:space="preserve">
+    <value>仅在以下情况下分批（值）</value>
+  </data>
+  <data name="Production_Batch_ConditionRight" xml:space="preserve">
+    <value>……等于</value>
+  </data>
+  <data name="Production_Batch_Count" xml:space="preserve">
+    <value>每批标签数</value>
+  </data>
+  <data name="Production_Batch_Enable" xml:space="preserve">
+    <value>每批次的头标签和尾标签</value>
+  </data>
+  <data name="Production_Batch_Mode" xml:space="preserve">
+    <value>批次定义</value>
+  </data>
+  <data name="Production_Batch_ModeFixedCount" xml:space="preserve">
+    <value>固定数量的标签</value>
+  </data>
+  <data name="Production_Batch_ModeOnVariableChange" xml:space="preserve">
+    <value>变量变化时新建</value>
+  </data>
+  <data name="Production_Batch_ModeVariableQuantity" xml:space="preserve">
+    <value>按变量给出的标签数</value>
+  </data>
+  <data name="Production_Batch_ModeWholeJob" xml:space="preserve">
+    <value>整个打印作业</value>
+  </data>
+  <data name="Production_Batch_NoPages" xml:space="preserve">
+    <value>尚无头标签或尾标签：可在此处或画布上方的页面选项卡中创建。</value>
+  </data>
+  <data name="Production_Batch_NoVariable" xml:space="preserve">
+    <value>（选择）</value>
+  </data>
+  <data name="Production_Batch_Pages" xml:space="preserve">
+    <value>头标签：{0} · 尾标签：{1}</value>
+  </data>
+  <data name="Production_Batch_Variable" xml:space="preserve">
+    <value>变量</value>
+  </data>
+  <data name="Production_Batch_VariableMissing" xml:space="preserve">
+    <value>批次：此类批次需要一个变量。</value>
+  </data>
+  <data name="Production_Change_Created" xml:space="preserve">
+    <value>新模板</value>
+  </data>
+  <data name="Production_Change_DataAdded" xml:space="preserve">
+    <value>已添加数据源“{0}”</value>
+  </data>
+  <data name="Production_Change_DataChanged" xml:space="preserve">
+    <value>数据源“{0}”已更改：{1}</value>
+  </data>
+  <data name="Production_Change_DataRemoved" xml:space="preserve">
+    <value>已删除数据源“{0}”</value>
+  </data>
+  <data name="Production_Change_DocumentChanged" xml:space="preserve">
+    <value>文件已更改：{1}</value>
+  </data>
+  <data name="Production_Change_ItemAdded" xml:space="preserve">
+    <value>已添加对象“{0}”</value>
+  </data>
+  <data name="Production_Change_ItemChanged" xml:space="preserve">
+    <value>对象“{0}”已更改：{1}</value>
+  </data>
+  <data name="Production_Change_ItemRemoved" xml:space="preserve">
+    <value>已删除对象“{0}”</value>
+  </data>
+  <data name="Production_Change_LabelAdded" xml:space="preserve">
+    <value>已添加标签“{0}”</value>
+  </data>
+  <data name="Production_Change_LabelChanged" xml:space="preserve">
+    <value>标签“{0}”已更改：{1}</value>
+  </data>
+  <data name="Production_Change_LabelRemoved" xml:space="preserve">
+    <value>已删除标签“{0}”</value>
+  </data>
+  <data name="Production_Change_More" xml:space="preserve">
+    <value>……另有 {1} 处更改</value>
+  </data>
+  <data name="Production_Change_SetupChanged" xml:space="preserve">
+    <value>“{0}”的设置已更改：{1}</value>
+  </data>
+  <data name="Production_Check_LogUnavailable" xml:space="preserve">
+    <value>未打印，因为无法写入打印日志：{0}</value>
+  </data>
+  <data name="Production_Check_NotApproved" xml:space="preserve">
+    <value>模板“{0}”的此版本 {1} 未经审批（审批锁定）。只能打印已审批的模板。</value>
+  </data>
+  <data name="Production_Check_ReadOnly" xml:space="preserve">
+    <value>只读模式：不会向打印机发送任何内容。</value>
+  </data>
+  <data name="Production_Check_ReasonMissing" xml:space="preserve">
+    <value>重新打印需要填写原因。</value>
+  </data>
+  <data name="Production_Cli_ApprovalLine" xml:space="preserve">
+    <value>{0}  {1}  由 {2} 于 {3} 审批：{4}</value>
+  </data>
+  <data name="Production_Cli_ApprovalLineRevoked" xml:space="preserve">
+    <value>{0}  {1}  由 {2} 于 {3} 审批，已由 {5} 撤回：{6}</value>
+  </data>
+  <data name="Production_Cli_Approved" xml:space="preserve">
+    <value>{0} 已由 {2} 于 {3} 审批（版本 {1}）。</value>
+  </data>
+  <data name="Production_Cli_ArgumentMissing" xml:space="preserve">
+    <value>“{0}”需要文件或标识。</value>
+  </data>
+  <data name="Production_Cli_CurrentApproved" xml:space="preserve">
+    <value>当前版本 {0}：由 {1} 于 {2} 审批。</value>
+  </data>
+  <data name="Production_Cli_CurrentNotApproved" xml:space="preserve">
+    <value>当前版本 {0}：未审批。</value>
+  </data>
+  <data name="Production_Cli_DateInvalid" xml:space="preserve">
+    <value>{0}：“{1}”不是日期（例如 2026-11-28 或 2026-11-28T14:00）。</value>
+  </data>
+  <data name="Production_Cli_EntryUnknown" xml:space="preserve">
+    <value>打印日志中没有条目“{0}”。</value>
+  </data>
+  <data name="Production_Cli_Exported" xml:space="preserve">
+    <value>已保存包含 {0} 个条目的审核报告：{1}</value>
+  </data>
+  <data name="Production_Cli_FileMissing" xml:space="preserve">
+    <value>文件“{0}”不存在。</value>
+  </data>
+  <data name="Production_Cli_FormatUnknown" xml:space="preserve">
+    <value>未知格式“{0}”。</value>
+  </data>
+  <data name="Production_Cli_Help" xml:space="preserve">
+    <value>生产、审计跟踪和自动化：
+  {0} log [show] [--from 日期] [--to 日期] [--count N] [--json]     显示打印日志
+  {0} log verify                                                    检查哈希链（退出代码 3 = 已损坏）
+  {0} log export &lt;报告.html|.csv|.json&gt; [--from 日期] [--to 日期]   导出审核报告
+  {0} log reprint &lt;标识&gt; --reason "&lt;文本&gt;" [--printer &lt;名称&gt;] [--no-status-check]  按原样重新打印已保存的作业
+  {0} approve &lt;标签.plakette&gt; --confirm &lt;登录名&gt; [--comment "&lt;含义&gt;"]
+  {0} revoke &lt;标签.plakette|哈希&gt; --confirm &lt;登录名&gt; --reason "&lt;文本&gt;"
+  {0} approvals [--all]                                             显示已审批的版本
+  {0} changes &lt;标签.plakette&gt;                                       模板的更改日志
+  {0} run &lt;作业文件&gt; [--template X] [--template-folder D] [--printer P] [--format F] [--preview]
+  {0} watch [&lt;文件夹&gt;] [--template X] [--template-folder D] [--printer P] [--format F] [--once] [--preview]
+  {0} serve [--port N]                                              运行设置中的热文件夹和打印 API
+  {0} api-token                                                     为打印 API 创建新令牌（只显示一次）
+  任意位置加 --read-only：不向任何打印机发送内容。
+  作业文件：CSV/文本、JSON、XML（print_job、variable、print_to_file）、行命令（LABEL、SET、PRINT、PORT ……）、
+  Oracle WMS XML（SAP AII 同理）、任意 XML（记录）、名称=值块。格式：auto、csv、json、xml、job、
+  oracle、sap、xml-records、keyvalue。德语命令词：protokoll anzeigen/pruefen/export/nachdrucken、freigeben、
+  zurueckziehen、freigaben、aenderungen、befehlsdatei、ueberwachen、dienst、--nur-lesen。</value>
+  </data>
+  <data name="Production_Cli_LogEmpty" xml:space="preserve">
+    <value>打印日志为空。</value>
+  </data>
+  <data name="Production_Cli_LogLine" xml:space="preserve">
+    <value>{0,5}  {1}  {2,-12}  {3}  {4}  [{5}]</value>
+  </data>
+  <data name="Production_Cli_NoApprovals" xml:space="preserve">
+    <value>没有已审批的版本。</value>
+  </data>
+  <data name="Production_Cli_NoChanges" xml:space="preserve">
+    <value>此模板没有条目。</value>
+  </data>
+  <data name="Production_Cli_NoHotfolders" xml:space="preserve">
+    <value>未设置热文件夹。请指定文件夹或在“设置 › 自动化”中设置。</value>
+  </data>
+  <data name="Production_Cli_NotApproved" xml:space="preserve">
+    <value>“{0}”未审批。</value>
+  </data>
+  <data name="Production_Cli_NothingToServe" xml:space="preserve">
+    <value>未启用任何热文件夹或打印 API。</value>
+  </data>
+  <data name="Production_Cli_Revoked" xml:space="preserve">
+    <value>已撤回 {0}（版本 {1}）的审批。</value>
+  </data>
+  <data name="Production_Cli_TokenCreated" xml:space="preserve">
+    <value>打印 API 的新令牌（仅此时可见，只保存其哈希）：{0}</value>
+  </data>
+  <data name="Production_Cli_WatchOnce" xml:space="preserve">
+    <value>{0}：已完成 {1} 个文件，失败 {2} 个。</value>
+  </data>
+  <data name="Production_Cli_Watching" xml:space="preserve">
+    <value>{0}：正在监视 {1}（按 Ctrl+C 结束）。</value>
+  </data>
+  <data name="Production_Column_Details" xml:space="preserve">
+    <value>详情</value>
+  </data>
+  <data name="Production_Column_Id" xml:space="preserve">
+    <value>标识</value>
+  </data>
+  <data name="Production_Column_Kind" xml:space="preserve">
+    <value>事件</value>
+  </data>
+  <data name="Production_Column_Printer" xml:space="preserve">
+    <value>打印机</value>
+  </data>
+  <data name="Production_Column_Quantity" xml:space="preserve">
+    <value>数量</value>
+  </data>
+  <data name="Production_Column_Result" xml:space="preserve">
+    <value>结果</value>
+  </data>
+  <data name="Production_Column_Sequence" xml:space="preserve">
+    <value>序号</value>
+  </data>
+  <data name="Production_Column_Source" xml:space="preserve">
+    <value>来源</value>
+  </data>
+  <data name="Production_Column_Template" xml:space="preserve">
+    <value>模板</value>
+  </data>
+  <data name="Production_Column_Time" xml:space="preserve">
+    <value>时间</value>
+  </data>
+  <data name="Production_Column_User" xml:space="preserve">
+    <value>用户</value>
+  </data>
+  <data name="Production_Column_Version" xml:space="preserve">
+    <value>版本</value>
+  </data>
+  <data name="Production_Command_At" xml:space="preserve">
+    <value>{0}：{1}</value>
+  </data>
+  <data name="Production_Command_CountInvalid" xml:space="preserve">
+    <value>“{0}”必须是 1 到 {2} 之间的整数，而不是“{1}”。</value>
+  </data>
+  <data name="Production_Command_Job" xml:space="preserve">
+    <value>作业 {0}</value>
+  </data>
+  <data name="Production_Command_JsonInvalid" xml:space="preserve">
+    <value>JSON 无效：{0}</value>
+  </data>
+  <data name="Production_Command_JsonNotObject" xml:space="preserve">
+    <value>每个作业必须是 JSON 对象。</value>
+  </data>
+  <data name="Production_Command_JsonVariables" xml:space="preserve">
+    <value>“variables”必须是对象（名称 → 值）。</value>
+  </data>
+  <data name="Production_Command_KeyValueSyntax" xml:space="preserve">
+    <value>应为“名称=值”或“名称: 值”。</value>
+  </data>
+  <data name="Production_Command_Line" xml:space="preserve">
+    <value>第 {0} 行</value>
+  </data>
+  <data name="Production_Command_NotText" xml:space="preserve">
+    <value>“{0}”必须是单个值。</value>
+  </data>
+  <data name="Production_Command_Quote" xml:space="preserve">
+    <value>引号未闭合。</value>
+  </data>
+  <data name="Production_Command_Record" xml:space="preserve">
+    <value>记录 {0}（第 {1} 行）</value>
+  </data>
+  <data name="Production_Command_SetSyntax" xml:space="preserve">
+    <value>应为 SET 名称=值。</value>
+  </data>
+  <data name="Production_Command_TooLarge" xml:space="preserve">
+    <value>作业文件超过 {0} MiB。</value>
+  </data>
+  <data name="Production_Command_TooManyJobs" xml:space="preserve">
+    <value>文件包含超过 {0} 个作业。</value>
+  </data>
+  <data name="Production_Command_UnknownCommand" xml:space="preserve">
+    <value>未知命令“{0}”。已知命令：LABEL、PRINTER、SET、QUANTITY、COPIES、JOBNAME、PORT、CLEAR、PRINT、COMMENT。</value>
+  </data>
+  <data name="Production_Command_VariableName" xml:space="preserve">
+    <value>某个变量没有名称。</value>
+  </data>
+  <data name="Production_Command_XmlEmpty" xml:space="preserve">
+    <value>XML 文件为空。</value>
+  </data>
+  <data name="Production_Command_XmlInvalid" xml:space="preserve">
+    <value>XML 无效（第 {0} 行）：{1}</value>
+  </data>
+  <data name="Production_Describe_Approved" xml:space="preserve">
+    <value>{0} 已审批（版本 {1}）：{2}</value>
+  </data>
+  <data name="Production_Describe_Print" xml:space="preserve">
+    <value>{0}：数量 {1} × {2} 份，打印机 {3}</value>
+  </data>
+  <data name="Production_Describe_Reason" xml:space="preserve">
+    <value>原因：{0}</value>
+  </data>
+  <data name="Production_Describe_ReprintOf" xml:space="preserve">
+    <value>{0} 的重新打印</value>
+  </data>
+  <data name="Production_Describe_Revoked" xml:space="preserve">
+    <value>已撤回 {0} 的审批（版本 {1}）：{2}</value>
+  </data>
+  <data name="Production_Describe_Saved" xml:space="preserve">
+    <value>{0} 已保存（{1} 处更改）</value>
+  </data>
+  <data name="Production_Describe_Trigger" xml:space="preserve">
+    <value>触发器：{0}</value>
+  </data>
+  <data name="Production_Format_Auto" xml:space="preserve">
+    <value>自动识别</value>
+  </data>
+  <data name="Production_Format_Csv" xml:space="preserve">
+    <value>文本/CSV</value>
+  </data>
+  <data name="Production_Format_Job" xml:space="preserve">
+    <value>行命令（LABEL、SET、PRINT）</value>
+  </data>
+  <data name="Production_Format_Json" xml:space="preserve">
+    <value>JSON</value>
+  </data>
+  <data name="Production_Format_KeyValue" xml:space="preserve">
+    <value>名称=值块</value>
+  </data>
+  <data name="Production_Format_Oracle" xml:space="preserve">
+    <value>Oracle WMS XML</value>
+  </data>
+  <data name="Production_Format_Sap" xml:space="preserve">
+    <value>SAP AII XML</value>
+  </data>
+  <data name="Production_Format_Xml" xml:space="preserve">
+    <value>XML 命令文件</value>
+  </data>
+  <data name="Production_Format_XmlRecords" xml:space="preserve">
+    <value>任意 XML（记录）</value>
+  </data>
+  <data name="Production_Hotfolder_ErrorHeader" xml:space="preserve">
+    <value>Plakette 未能完整打印“{0}”（{1}）：</value>
+  </data>
+  <data name="Production_Hotfolder_FileDone" xml:space="preserve">
+    <value>{0}：{1} 个作业，已打印 {2} 个标签。</value>
+  </data>
+  <data name="Production_Hotfolder_FileFailed" xml:space="preserve">
+    <value>{0} 失败：{1}</value>
+  </data>
+  <data name="Production_Hotfolder_FolderMissing" xml:space="preserve">
+    <value>监视的文件夹“{0}”不存在。</value>
+  </data>
+  <data name="Production_Hotfolder_JobDone" xml:space="preserve">
+    <value>{0}：{1}</value>
+  </data>
+  <data name="Production_Hotfolder_NoJobs" xml:space="preserve">
+    <value>文件不包含任何作业。</value>
+  </data>
+  <data name="Production_Hotfolder_SameFolder" xml:space="preserve">
+    <value>错误文件夹和已完成文件夹不能是被监视的文件夹本身。</value>
+  </data>
+  <data name="Production_Hotfolder_Started" xml:space="preserve">
+    <value>热文件夹已启动：{0}</value>
+  </data>
+  <data name="Production_Hotfolder_Stopped" xml:space="preserve">
+    <value>热文件夹已停止。</value>
+  </data>
+  <data name="Production_Import_Button" xml:space="preserve">
+    <value>从作业文件创建变量……</value>
+  </data>
+  <data name="Production_Import_Card" xml:space="preserve">
+    <value>作业文件（ERP、Oracle WMS、SAP）</value>
+  </data>
+  <data name="Production_Import_Done" xml:space="preserve">
+    <value>已创建 {0} 个输入变量（{1} 个名称已存在）。</value>
+  </data>
+  <data name="Production_Import_FileType" xml:space="preserve">
+    <value>作业文件</value>
+  </data>
+  <data name="Production_Job_FeatureDisabled" xml:space="preserve">
+    <value>已被管理员关闭：{0}</value>
+  </data>
+  <data name="Production_Job_FileNameInvalid" xml:space="preserve">
+    <value>“{0}”不能用作打印到文件的文件名（只能是输出文件夹中的名称，不能是 .plakette）。</value>
+  </data>
+  <data name="Production_Job_FileNotAllowed" xml:space="preserve">
+    <value>此触发器不支持打印到文件。</value>
+  </data>
+  <data name="Production_Job_NoPrinter" xml:space="preserve">
+    <value>未设置打印机。</value>
+  </data>
+  <data name="Production_Job_NoTemplate" xml:space="preserve">
+    <value>作业未指定模板，且没有默认模板。</value>
+  </data>
+  <data name="Production_Job_PrinterUnknown" xml:space="preserve">
+    <value>不存在打印机“{0}”。</value>
+  </data>
+  <data name="Production_Job_TemplateMissing" xml:space="preserve">
+    <value>模板“{0}”不存在。</value>
+  </data>
+  <data name="Production_Job_TemplateOutside" xml:space="preserve">
+    <value>“{0}”不是模板文件夹中的模板。</value>
+  </data>
+  <data name="Production_Job_VariableUnknown" xml:space="preserve">
+    <value>模板“{1}”没有输入变量“{0}”。</value>
+  </data>
+  <data name="Production_Kind_Approved" xml:space="preserve">
+    <value>已审批</value>
+  </data>
+  <data name="Production_Kind_Automation" xml:space="preserve">
+    <value>自动化</value>
+  </data>
+  <data name="Production_Kind_Blocked" xml:space="preserve">
+    <value>已阻止</value>
+  </data>
+  <data name="Production_Kind_Cancelled" xml:space="preserve">
+    <value>已取消</value>
+  </data>
+  <data name="Production_Kind_Exported" xml:space="preserve">
+    <value>已导出审核报告</value>
+  </data>
+  <data name="Production_Kind_Failed" xml:space="preserve">
+    <value>失败</value>
+  </data>
+  <data name="Production_Kind_Printed" xml:space="preserve">
+    <value>已打印</value>
+  </data>
+  <data name="Production_Kind_Reprinted" xml:space="preserve">
+    <value>重新打印</value>
+  </data>
+  <data name="Production_Kind_Revoked" xml:space="preserve">
+    <value>审批已撤回</value>
+  </data>
+  <data name="Production_Kind_Saved" xml:space="preserve">
+    <value>已保存</value>
+  </data>
+  <data name="Production_Log_Broken" xml:space="preserve">
+    <value>打印日志在 {0} 处不完整：{1}</value>
+  </data>
+  <data name="Production_Log_ChainBroken" xml:space="preserve">
+    <value>与上一条目的链接错误（条目被删除、插入或移动）</value>
+  </data>
+  <data name="Production_Log_FolderFailed" xml:space="preserve">
+    <value>无法创建打印日志文件夹“{0}”：{1}</value>
+  </data>
+  <data name="Production_Log_HashMismatch" xml:space="preserve">
+    <value>条目已被更改（哈希不匹配）</value>
+  </data>
+  <data name="Production_Log_LineUnreadable" xml:space="preserve">
+    <value>该行无法读取</value>
+  </data>
+  <data name="Production_Log_Locked" xml:space="preserve">
+    <value>“{0}”中的打印日志被其他程序锁定。</value>
+  </data>
+  <data name="Production_Log_NotRecorded" xml:space="preserve">
+    <value>注意：无法将条目写入打印日志：{0}</value>
+  </data>
+  <data name="Production_Log_ReadFailed" xml:space="preserve">
+    <value>无法读取“{0}”：{1}</value>
+  </data>
+  <data name="Production_Log_SequenceGap" xml:space="preserve">
+    <value>此处应为第 {0} 条，实际为第 {1} 条</value>
+  </data>
+  <data name="Production_Log_TailBroken" xml:space="preserve">
+    <value>打印日志“{0}”的最后一条目已损坏。请使用“log verify”检查。</value>
+  </data>
+  <data name="Production_Log_Where" xml:space="preserve">
+    <value>{0}，第 {1} 行</value>
+  </data>
+  <data name="Production_Log_WriteFailed" xml:space="preserve">
+    <value>无法写入“{0}”：{1}</value>
+  </data>
+  <data name="Production_Nav_History" xml:space="preserve">
+    <value>历史记录</value>
+  </data>
+  <data name="Production_Options_ApiBinding" xml:space="preserve">
+    <value>允许谁连接</value>
+  </data>
+  <data name="Production_Options_ApiBindingDesc" xml:space="preserve">
+    <value>其他地址始终被拒绝；无法从互联网访问。</value>
+  </data>
+  <data name="Production_Options_ApiCopy" xml:space="preserve">
+    <value>复制</value>
+  </data>
+  <data name="Production_Options_ApiEnabled" xml:space="preserve">
+    <value>本地打印 API</value>
+  </data>
+  <data name="Production_Options_ApiEnabledDesc" xml:space="preserve">
+    <value>其他程序（ERP、MES、LIMS）通过 HTTP 和 JSON 打印。默认关闭；每个请求都需要令牌。</value>
+  </data>
+  <data name="Production_Options_ApiNewToken" xml:space="preserve">
+    <value>创建新令牌</value>
+  </data>
+  <data name="Production_Options_ApiPort" xml:space="preserve">
+    <value>打印 API 端口</value>
+  </data>
+  <data name="Production_Options_ApiTemplates" xml:space="preserve">
+    <value>打印 API 的模板文件夹</value>
+  </data>
+  <data name="Production_Options_ApiTemplatesDefault" xml:space="preserve">
+    <value>标签文件夹</value>
+  </data>
+  <data name="Production_Options_ApiTemplatesDesc" xml:space="preserve">
+    <value>作业只能访问此文件夹中的模板。</value>
+  </data>
+  <data name="Production_Options_ApiToken" xml:space="preserve">
+    <value>打印 API 令牌</value>
+  </data>
+  <data name="Production_Options_ApiTokenMissing" xml:space="preserve">
+    <value>尚无令牌——打印 API 不接受任何作业。</value>
+  </data>
+  <data name="Production_Options_ApiTokenSet" xml:space="preserve">
+    <value>已设置令牌。只保存其哈希；新令牌会替换旧令牌。</value>
+  </data>
+  <data name="Production_Options_ApiTokenShown" xml:space="preserve">
+    <value>已创建新令牌。请立即复制——它不会再次显示。</value>
+  </data>
+  <data name="Production_Options_ApprovalList" xml:space="preserve">
+    <value>审批清单</value>
+  </data>
+  <data name="Production_Options_ApprovalListDesc" xml:space="preserve">
+    <value>包含已审批版本的文件（哈希清单）；可放在共享文件夹中供多个工作站使用。</value>
+  </data>
+  <data name="Production_Options_ApprovalLock" xml:space="preserve">
+    <value>审批锁定</value>
+  </data>
+  <data name="Production_Options_ApprovalLockDesc" xml:space="preserve">
+    <value>只打印模板的已审批版本——适用于所有途径：应用程序、命令行、热文件夹、打印 API。</value>
+  </data>
+  <data name="Production_Options_Default" xml:space="preserve">
+    <value>与打印日志放在一起</value>
+  </data>
+  <data name="Production_Options_DefaultFolder" xml:space="preserve">
+    <value>默认：{0}</value>
+  </data>
+  <data name="Production_Options_DefaultPrinter" xml:space="preserve">
+    <value>默认打印机</value>
+  </data>
+  <data name="Production_Options_FourEyes" xml:space="preserve">
+    <value>四眼原则</value>
+  </data>
+  <data name="Production_Options_FourEyesDesc" xml:space="preserve">
+    <value>最后保存某版本的人不能审批该版本。</value>
+  </data>
+  <data name="Production_Options_HotfolderAdd" xml:space="preserve">
+    <value>添加热文件夹</value>
+  </data>
+  <data name="Production_Options_HotfolderEnabled" xml:space="preserve">
+    <value>监视</value>
+  </data>
+  <data name="Production_Options_HotfolderFolder" xml:space="preserve">
+    <value>文件夹</value>
+  </data>
+  <data name="Production_Options_HotfolderFormat" xml:space="preserve">
+    <value>格式</value>
+  </data>
+  <data name="Production_Options_HotfolderInfo" xml:space="preserve">
+    <value>已完成文件：{0} · 失败文件及错误说明：{1}</value>
+  </data>
+  <data name="Production_Options_HotfolderName" xml:space="preserve">
+    <value>热文件夹 {0}</value>
+  </data>
+  <data name="Production_Options_HotfolderNameLabel" xml:space="preserve">
+    <value>名称</value>
+  </data>
+  <data name="Production_Options_HotfolderNoFolder" xml:space="preserve">
+    <value>请选择要监视的文件夹。</value>
+  </data>
+  <data name="Production_Options_HotfolderPattern" xml:space="preserve">
+    <value>文件</value>
+  </data>
+  <data name="Production_Options_HotfolderPreview" xml:space="preserve">
+    <value>测试模式（生成 ZPL 文件而不打印）</value>
+  </data>
+  <data name="Production_Options_HotfolderPrinter" xml:space="preserve">
+    <value>打印机</value>
+  </data>
+  <data name="Production_Options_HotfolderRemove" xml:space="preserve">
+    <value>删除</value>
+  </data>
+  <data name="Production_Options_HotfolderSameFolder" xml:space="preserve">
+    <value>被监视的文件夹</value>
+  </data>
+  <data name="Production_Options_HotfolderTemplate" xml:space="preserve">
+    <value>默认模板</value>
+  </data>
+  <data name="Production_Options_HotfolderTemplateFolder" xml:space="preserve">
+    <value>模板文件夹</value>
+  </data>
+  <data name="Production_Options_Hotfolders" xml:space="preserve">
+    <value>热文件夹</value>
+  </data>
+  <data name="Production_Options_HotfoldersDesc" xml:space="preserve">
+    <value>ERP 或其他程序将作业文件（CSV、JSON、XML、命令文件）放入文件夹；Plakette 运行时会打印它们（或作为服务：“serve”）。</value>
+  </data>
+  <data name="Production_Options_LogEnabled" xml:space="preserve">
+    <value>记录打印日志</value>
+  </data>
+  <data name="Production_Options_LogEnabledDesc" xml:space="preserve">
+    <value>每次打印、重新打印、保存和审批都作为哈希链条目记录：谁、什么、何时、哪台打印机、结果。</value>
+  </data>
+  <data name="Production_Options_LogFolder" xml:space="preserve">
+    <value>打印日志文件夹</value>
+  </data>
+  <data name="Production_Options_Note" xml:space="preserve">
+    <value>用于生产和受监管环境。所有内容都保留在本机或您自己的共享文件夹中；不会向外发送任何内容。</value>
+  </data>
+  <data name="Production_Options_ReadOnly" xml:space="preserve">
+    <value>只读模式</value>
+  </data>
+  <data name="Production_Options_ReadOnlyDesc" xml:space="preserve">
+    <value>不向任何打印机发送内容；预览和“另存为 ZPL”仍可使用。也可用启动选项 --read-only。</value>
+  </data>
+  <data name="Production_Options_Reason" xml:space="preserve">
+    <value>重新打印需要原因</value>
+  </data>
+  <data name="Production_Options_ReasonDesc" xml:space="preserve">
+    <value>原因会记录在重新打印条目中。</value>
+  </data>
+  <data name="Production_Options_Section" xml:space="preserve">
+    <value>生产和自动化</value>
+  </data>
+  <data name="Production_Options_StoreValues" xml:space="preserve">
+    <value>保存值以便重新打印</value>
+  </data>
+  <data name="Production_Options_StoreValuesDesc" xml:space="preserve">
+    <value>输入值和发送的 ZPL 随日志保存，使重新打印时打印完全相同的标签。关闭时：日志只记录模板、数量和打印机。</value>
+  </data>
+  <data name="Production_Page_HistorySubtitle" xml:space="preserve">
+    <value>已打印作业、重新打印、审批和自动化——哈希链式打印日志</value>
+  </data>
+  <data name="Production_Report_Amount" xml:space="preserve">
+    <value>{0} × {1} = {2}</value>
+  </data>
+  <data name="Production_Report_Created" xml:space="preserve">
+    <value>由 {1} 于 {0} 在 {2} 上创建</value>
+  </data>
+  <data name="Production_Report_NoSuccess" xml:space="preserve">
+    <value>否</value>
+  </data>
+  <data name="Production_Report_Range" xml:space="preserve">
+    <value>期间：{0} 至 {1}</value>
+  </data>
+  <data name="Production_Report_Success" xml:space="preserve">
+    <value>是</value>
+  </data>
+  <data name="Production_Report_Title" xml:space="preserve">
+    <value>Plakette 打印日志 – 审核报告</value>
+  </data>
+  <data name="Production_Reprint_NotStored" xml:space="preserve">
+    <value>此作业未保存重新打印数据（仅限启用“保存值以便重新打印”的成功打印）。</value>
+  </data>
+  <data name="Production_SampleText_asset_counter_50x25" xml:space="preserve">
+    <value>50 × 25 mm，资产编号逐个递增</value>
+  </data>
+  <data name="Production_SampleText_batch_header_footer_100x50" xml:space="preserve">
+    <value>100 × 50 mm，每 10 个标签前后各加头标签和尾标签</value>
+  </data>
+  <data name="Production_SampleText_cable_patch_panel_50x12" xml:space="preserve">
+    <value>50 × 12 mm，起止机柜和端口，端口递增</value>
+  </data>
+  <data name="Production_SampleText_ghs_hazard_100x100" xml:space="preserve">
+    <value>100 × 100 mm，信号词、H 和 P 说明，按输入显示象形图</value>
+  </data>
+  <data name="Production_SampleText_lab_tube_25x13_600dpi" xml:space="preserve">
+    <value>25 × 13 mm，600 dpi，样本编号为 Data Matrix</value>
+  </data>
+  <data name="Production_SampleText_packaging_data_100x50" xml:space="preserve">
+    <value>100 × 50 mm，材料、分类说明、回收标志、二维码</value>
+  </data>
+  <data name="Production_SampleText_pipe_marker_200x40" xml:space="preserve">
+    <value>200 × 40 mm，介质和流向</value>
+  </data>
+  <data name="Production_SampleText_rating_plate_100x60" xml:space="preserve">
+    <value>100 × 60 mm，型号、递增序列号、电气参数</value>
+  </data>
+  <data name="Production_SampleText_shelf_bin_100x40" xml:space="preserve">
+    <value>100 × 40 mm，远处可读的大号库位码，箭头</value>
+  </data>
+  <data name="Production_SampleText_sscc_pallet_100x150" xml:space="preserve">
+    <value>100 × 150 mm，GS1-128 含 SSCC、内容、批次和数量</value>
+  </data>
+  <data name="Production_Sample_asset_counter_50x25" xml:space="preserve">
+    <value>带计数器的资产标签</value>
+  </data>
+  <data name="Production_Sample_batch_header_footer_100x50" xml:space="preserve">
+    <value>带头尾标签的批次</value>
+  </data>
+  <data name="Production_Sample_cable_patch_panel_50x12" xml:space="preserve">
+    <value>线缆和配线架</value>
+  </data>
+  <data name="Production_Sample_ghs_hazard_100x100" xml:space="preserve">
+    <value>危险品（GHS）</value>
+  </data>
+  <data name="Production_Sample_lab_tube_25x13_600dpi" xml:space="preserve">
+    <value>实验室试管</value>
+  </data>
+  <data name="Production_Sample_packaging_data_100x50" xml:space="preserve">
+    <value>包装信息</value>
+  </data>
+  <data name="Production_Sample_pipe_marker_200x40" xml:space="preserve">
+    <value>管道标识</value>
+  </data>
+  <data name="Production_Sample_rating_plate_100x60" xml:space="preserve">
+    <value>铭牌</value>
+  </data>
+  <data name="Production_Sample_shelf_bin_100x40" xml:space="preserve">
+    <value>货架库位</value>
+  </data>
+  <data name="Production_Sample_sscc_pallet_100x150" xml:space="preserve">
+    <value>SSCC 托盘标签</value>
+  </data>
+  <data name="Production_Source_Api" xml:space="preserve">
+    <value>打印 API</value>
+  </data>
+  <data name="Production_Source_App" xml:space="preserve">
+    <value>应用程序</value>
+  </data>
+  <data name="Production_Source_CommandLine" xml:space="preserve">
+    <value>命令行</value>
+  </data>
+  <data name="Production_Source_Hotfolder" xml:space="preserve">
+    <value>热文件夹</value>
+  </data>
+  <data name="Production_Source_Library" xml:space="preserve">
+    <value>库</value>
+  </data>
+  <data name="Production_Source_Other" xml:space="preserve">
+    <value>其他</value>
+  </data>
+  <data name="Production_Ui_ApiOff" xml:space="preserve">
+    <value>打印 API：关闭</value>
+  </data>
+  <data name="Production_Ui_ApprovalLockOn" xml:space="preserve">
+    <value>审批锁定已开启：只打印已审批的版本。</value>
+  </data>
+  <data name="Production_Ui_Approve" xml:space="preserve">
+    <value>审批……</value>
+  </data>
+  <data name="Production_Ui_ApproveText" xml:space="preserve">
+    <value>审批版本 {1} 的“{0}”。审批将以您的登录名 {2} 和时间记录；之后即使开启审批锁定也可打印该版本。</value>
+  </data>
+  <data name="Production_Ui_ApproveTitle" xml:space="preserve">
+    <value>审批模板</value>
+  </data>
+  <data name="Production_Ui_Approved" xml:space="preserve">
+    <value>由 {0} 于 {1} 审批：{2}</value>
+  </data>
+  <data name="Production_Ui_Cancel" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="Production_Ui_ChangeLog" xml:space="preserve">
+    <value>更改日志（{0} 个条目）</value>
+  </data>
+  <data name="Production_Ui_Configure" xml:space="preserve">
+    <value>设置……</value>
+  </data>
+  <data name="Production_Ui_ConfirmName" xml:space="preserve">
+    <value>输入您的登录名以签名：{0}</value>
+  </data>
+  <data name="Production_Ui_Day" xml:space="preserve">
+    <value>{0}（{1} 个条目）</value>
+  </data>
+  <data name="Production_Ui_Dirty" xml:space="preserve">
+    <value>请先保存模板——只能审批已保存的版本。</value>
+  </data>
+  <data name="Production_Ui_EntryDetails" xml:space="preserve">
+    <value>序号 {0} · 标识 {1} · {2}，计算机 {3} · {4} · 版本 {5} · {6} 个标签</value>
+  </data>
+  <data name="Production_Ui_Export" xml:space="preserve">
+    <value>导出审核报告……</value>
+  </data>
+  <data name="Production_Ui_Filter" xml:space="preserve">
+    <value>搜索（模板、打印机、用户、值）</value>
+  </data>
+  <data name="Production_Ui_HotfolderRunning" xml:space="preserve">
+    <value>{0}：正在监视 {1}——已完成 {2}，失败 {3}</value>
+  </data>
+  <data name="Production_Ui_HotfolderStopped" xml:space="preserve">
+    <value>{0}：未监视 {1}——已完成 {2}，失败 {3}</value>
+  </data>
+  <data name="Production_Ui_LogOff" xml:space="preserve">
+    <value>打印日志已关闭。</value>
+  </data>
+  <data name="Production_Ui_LogOn" xml:space="preserve">
+    <value>打印日志位于 {0}</value>
+  </data>
+  <data name="Production_Ui_Meaning" xml:space="preserve">
+    <value>签名含义</value>
+  </data>
+  <data name="Production_Ui_More" xml:space="preserve">
+    <value>仅显示最新的 {0} 个条目；审核报告包含全部条目。</value>
+  </data>
+  <data name="Production_Ui_NoHotfolders" xml:space="preserve">
+    <value>没有正在运行的热文件夹。</value>
+  </data>
+  <data name="Production_Ui_NoMonitor" xml:space="preserve">
+    <value>此窗口未启用生产功能（演示或测试）。</value>
+  </data>
+  <data name="Production_Ui_NotApproved" xml:space="preserve">
+    <value>此版本未审批。</value>
+  </data>
+  <data name="Production_Ui_NotSaved" xml:space="preserve">
+    <value>当前标签尚未保存。审批和更改日志只适用于已保存的模板。</value>
+  </data>
+  <data name="Production_Ui_Ok" xml:space="preserve">
+    <value>确定</value>
+  </data>
+  <data name="Production_Ui_OpenFolder" xml:space="preserve">
+    <value>显示文件夹</value>
+  </data>
+  <data name="Production_Ui_Printer" xml:space="preserve">
+    <value>打印机</value>
+  </data>
+  <data name="Production_Ui_PrintsOnly" xml:space="preserve">
+    <value>仅打印</value>
+  </data>
+  <data name="Production_Ui_Reason" xml:space="preserve">
+    <value>原因</value>
+  </data>
+  <data name="Production_Ui_Refresh" xml:space="preserve">
+    <value>刷新</value>
+  </data>
+  <data name="Production_Ui_Reprint" xml:space="preserve">
+    <value>重新打印……</value>
+  </data>
+  <data name="Production_Ui_ReprintText" xml:space="preserve">
+    <value>按原样重新打印已保存的作业：{0}（打印于 {1}，{2} 个标签）。重新打印将连同您的姓名、原因和原作业引用一起记录。</value>
+  </data>
+  <data name="Production_Ui_ReprintTitle" xml:space="preserve">
+    <value>从历史记录重新打印</value>
+  </data>
+  <data name="Production_Ui_Revoke" xml:space="preserve">
+    <value>撤回审批……</value>
+  </data>
+  <data name="Production_Ui_RevokeText" xml:space="preserve">
+    <value>撤回版本 {1} 的“{0}”的审批。开启审批锁定后，此版本将无法再打印。</value>
+  </data>
+  <data name="Production_Ui_RevokeTitle" xml:space="preserve">
+    <value>撤回审批</value>
+  </data>
+  <data name="Production_Ui_SectionAutomation" xml:space="preserve">
+    <value>自动化</value>
+  </data>
+  <data name="Production_Ui_SectionLog" xml:space="preserve">
+    <value>打印日志</value>
+  </data>
+  <data name="Production_Ui_SectionTemplate" xml:space="preserve">
+    <value>当前模板</value>
+  </data>
+  <data name="Production_Ui_TemplateVersion" xml:space="preserve">
+    <value>{0} · 版本 {1}</value>
+  </data>
+  <data name="Production_Ui_ValuesNotStored" xml:space="preserve">
+    <value>不保存值：无法从历史记录重新打印。</value>
+  </data>
+  <data name="Production_Ui_ValuesStored" xml:space="preserve">
+    <value>保存值和 ZPL 以便精确重新打印。</value>
+  </data>
+  <data name="Production_Ui_Verify" xml:space="preserve">
+    <value>检查日志</value>
+  </data>
+  <data name="Production_Verify_Ok" xml:space="preserve">
+    <value>打印日志完整：{1} 个文件中共 {0} 条目，最后条目序号 {2}，校验值 {3}。</value>
+  </data>
+  <data name="Production_Log_KeyDowngrade" xml:space="preserve">
+    <value>无密钥的条目跟在有密钥的条目之后（密钥已删除或链在无密钥的情况下被重新计算）</value>
+  </data>
+  <data name="Production_Log_ExpectedMissing" xml:space="preserve">
+    <value>打印日志不包含校验值 {0}：它已被截短或替换。</value>
+  </data>
+  <data name="Production_Verify_Unkeyed" xml:space="preserve">
+    <value>注意：{0} 个条目没有密钥（在启用密钥日志之前写入），{1} 个条目使用其他账户的密钥写入；对它们只能检查链接。</value>
+  </data>
+  <data name="Production_Approval_KeyInvalid" xml:space="preserve">
+    <value>策略“production.approverKeys”包含不可用的密钥：{0}</value>
+  </data>
+  <data name="Production_Approval_KeyMissing" xml:space="preserve">
+    <value>批准必须签名（策略“production.approverKeys”），但此账户没有批准密钥。请使用“approval-key create”创建一个，并让管理员将公钥添加到策略中。</value>
+  </data>
+  <data name="Production_Approval_KeyNotTrusted" xml:space="preserve">
+    <value>您的批准密钥 {0} 未列在策略“production.approverKeys”中；用它进行的批准无效。请让管理员添加您的公钥。</value>
+  </data>
+  <data name="Production_Check_NotSigned" xml:space="preserve">
+    <value>模板“{0}”对版本 {1} 有批准，但没有策略中批准人的有效签名（批准锁）。不得打印。</value>
+  </data>
+  <data name="Production_Approval_Unsigned" xml:space="preserve">
+    <value>无签名</value>
+  </data>
+  <data name="Production_Approval_SignedBy" xml:space="preserve">
+    <value>已签名（密钥 {0}）</value>
+  </data>
+  <data name="Production_Approval_SignatureInvalid" xml:space="preserve">
+    <value>签名无效</value>
+  </data>
+  <data name="Production_Approval_KeyUnknown" xml:space="preserve">
+    <value>密钥 {0} 不在策略中</value>
+  </data>
+  <data name="Production_Cli_KeyCreated" xml:space="preserve">
+    <value>已创建新的批准密钥（私钥保留在此账户受保护的机密存储中）。用于策略“production.approverKeys”的公钥（密钥 {0}）：
+{1}</value>
+  </data>
+  <data name="Production_Cli_KeyShow" xml:space="preserve">
+    <value>此账户的公共批准密钥（密钥 {0}）：
+{1}</value>
+  </data>
+  <data name="Production_Cli_KeyNone" xml:space="preserve">
+    <value>此账户尚无批准密钥（“approval-key create”）。</value>
+  </data>
+  <data name="Production_Cli_KeyExists" xml:space="preserve">
+    <value>此账户已有批准密钥；“--replace”会创建新密钥（用旧密钥签名的批准仅在旧公钥仍在策略中时有效）。</value>
+  </data>
+  <data name="Production_Cli_HelpSecurity" xml:space="preserve">
+    <value>  {0} log verify [--expected &lt;校验值&gt;] [--strict]   使用之前记录的校验值；--strict：没有自身密钥的条目视为错误
+  {0} approval-key [show|create [--replace]]             此账户的批准密钥（用于策略 production.approverKeys 的公钥）</value>
+  </data>
+  <data name="Production_Api_NoTemplateFolder" xml:space="preserve">
+    <value>打印 API 需要自己的模板文件夹（选项 › 生产 › 打印 API）。没有它就不会启动——否则“文档”文件夹中的任何标签都可被打印。</value>
+  </data>
+  <data name="Production_Api_ClientInvalid" xml:space="preserve">
+    <value>允许的发送方“{0}”不是地址或网络（例如 192.168.1.20 或 10.1.0.0/16）。</value>
+  </data>
+  <data name="Production_Api_LanNeedsTls" xml:space="preserve">
+    <value>在本地网络中，打印 API 仅在 HTTPS 下启动（在选项中设置证书）。若不加密，令牌和所有数据都将以明文传输；如果您接受这一点，请启用“允许在局域网中不加密”。</value>
+  </data>
+  <data name="Production_Api_LanUnencrypted" xml:space="preserve">
+    <value>警告：打印 API 在局域网中未加密响应——任何能读取网络流量的人都能看到令牌并进行打印。</value>
+  </data>
+  <data name="Production_Api_CertificateInvalid" xml:space="preserve">
+    <value>无法加载打印 API 的证书“{0}”，或该证书没有私钥。</value>
+  </data>
+  <data name="Production_Api_Stopping" xml:space="preserve">
+    <value>打印 API 正在停止；作业未打印。</value>
+  </data>
+  <data name="Production_Api_Internal" xml:space="preserve">
+    <value>打印 API 内部错误（请求 {0}）；详细信息见跟踪日志。</value>
+  </data>
+  <data name="Production_Api_Busy" xml:space="preserve">
+    <value>打印机仍在处理先前的作业；此作业未打印。请稍后重试。</value>
+  </data>
+  <data name="Production_Hotfolder_Orphaned" xml:space="preserve">
+    <value>“{0}”仍处于处理中（作业期间崩溃或停止）。由于部分内容可能已打印，因此未再次打印——请检查并在必要时重新提交。</value>
+  </data>
+  <data name="Production_Hotfolder_Unexpected" xml:space="preserve">
+    <value>意外错误（{0}）：{1}</value>
+  </data>
+  <data name="Production_Options_ApiCertificate" xml:space="preserve">
+    <value>HTTPS 证书</value>
+  </data>
+  <data name="Production_Options_ApiCertificateDesc" xml:space="preserve">
+    <value>无密码的 .pfx/.p12 文件或带密钥的 .pem 文件（仅服务账户可读）。有证书时 API 仅使用 HTTPS。在 Windows 下，也可以在设置文件中指定证书存储中的指纹（CertificateThumbprint）。</value>
+  </data>
+  <data name="Production_Options_ApiInsecure" xml:space="preserve">
+    <value>允许在局域网中不加密</value>
+  </data>
+  <data name="Production_Options_ApiInsecureDesc" xml:space="preserve">
+    <value>不推荐：没有证书时，令牌和所有标签数据都以明文在网络中传输。任何能读取流量的人都可以打印。</value>
+  </data>
+  <data name="Production_Options_ApiClients" xml:space="preserve">
+    <value>局域网中允许的发送方</value>
+  </data>
+  <data name="Production_Options_ApiClientsDesc" xml:space="preserve">
+    <value>地址或网络，用逗号分隔（例如 192.168.1.20, 10.1.0.0/16）。留空 = 所有私有网络。</value>
+  </data>
+  <data name="Production_Options_ApiTemplatesRequired" xml:space="preserve">
+    <value>必填</value>
+  </data>
+  <data name="Production_Kind_Sent" xml:space="preserve">
+    <value>已发送（未确认）</value>
+  </data>
+  <data name="Production_Check_NotApprovedVersion" xml:space="preserve">
+    <value>模板“{0}”的版本 {1} 未经审批（审批锁定）。已审批的是版本 {2} – 请使用“library get {3} --approved”打印该版本（或在模板库中打开），或先审批版本 {1}。</value>
+  </data>
+  <data name="Production_Check_NotApprovedNoVersion" xml:space="preserve">
+    <value>模板“{0}”的版本 {1} 未经审批（审批锁定），且尚无任何已审批版本 – 请先审批（“历史”页或模板库；命令行：approve）。</value>
+  </data>
+  <data name="Production_Ui_Agent" xml:space="preserve">
+    <value>AI：{0}</value>
+  </data>
+</root>

@@ -1,0 +1,13 @@
+{
+  // von Hand bearbeitet, mit Feldern einer anderen Version
+  "$schema": "https://example.org/plakette.json",
+  "FormatVersion": 1,
+  "zukunft": { "a": 1 },
+  "Setup": { "Dpi": 600, "papier": "glänzend" },
+  "Items": [
+    null,
+    { "type": "text", "$comment": "Titel", "id": "00000040", "content": "A", "farbe": "rot", "Rotation": "R90" },
+    { "$type": "x", "type": "line", "id": "00000041", "lengthMm": 12 }
+  ],
+  "variables": [ { "type": "counter", "name": "N", "$values": [1, 2], "quelle": { "db": "x" } } ],
+}

@@ -1,0 +1,2936 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <!-- Chinesisch vereinfacht (zh-Hans): maschinell vorübersetzt (Claude, 2026-11-28), Fachbegriffe nach docs/glossary.csv.
+       NOCH NICHT GEGENGELESEN – vor dem ersten öffentlichen Release liest ein Muttersprachler jede Zeile gegen.
+       Schlüssel und Platzhalter wie in der englischen Datei; LocalizationTests prüft beides. -->
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Form_Action_addNetworkPrinter" xml:space="preserve">
+    <value>添加网络打印机</value>
+  </data>
+  <data name="Form_Action_browseFile" xml:space="preserve">
+    <value>浏览文件或文件夹</value>
+  </data>
+  <data name="Form_Action_clearVariables" xml:space="preserve">
+    <value>清除变量</value>
+  </data>
+  <data name="Form_Action_createLabelVariant" xml:space="preserve">
+    <value>创建标签变体</value>
+  </data>
+  <data name="Form_Action_definePrinterSettings" xml:space="preserve">
+    <value>定义打印机设置</value>
+  </data>
+  <data name="Form_Action_deleteFile" xml:space="preserve">
+    <value>删除文件</value>
+  </data>
+  <data name="Form_Action_executeScript" xml:space="preserve">
+    <value>执行脚本（公式）</value>
+  </data>
+  <data name="Form_Action_executeSql" xml:space="preserve">
+    <value>执行 SQL 语句</value>
+  </data>
+  <data name="Form_Action_executeTriggerSql" xml:space="preserve">
+    <value>更新或删除记录</value>
+  </data>
+  <data name="Form_Action_forEachDataBlock" xml:space="preserve">
+    <value>针对每个数据块</value>
+  </data>
+  <data name="Form_Action_forEachRecord" xml:space="preserve">
+    <value>针对每条记录</value>
+  </data>
+  <data name="Form_Action_forEveryTableRecord" xml:space="preserve">
+    <value>针对每个表格行</value>
+  </data>
+  <data name="Form_Action_forLoop" xml:space="preserve">
+    <value>计数循环</value>
+  </data>
+  <data name="Form_Action_getLabelInfo" xml:space="preserve">
+    <value>获取标签信息</value>
+  </data>
+  <data name="Form_Action_getSelectedTableRow" xml:space="preserve">
+    <value>获取所选表格行</value>
+  </data>
+  <data name="Form_Action_group" xml:space="preserve">
+    <value>组</value>
+  </data>
+  <data name="Form_Action_httpRequest" xml:space="preserve">
+    <value>HTTP 请求</value>
+  </data>
+  <data name="Form_Action_importIntoTable" xml:space="preserve">
+    <value>将数据导入表格</value>
+  </data>
+  <data name="Form_Action_loadVariableData" xml:space="preserve">
+    <value>加载变量数据</value>
+  </data>
+  <data name="Form_Action_message" xml:space="preserve">
+    <value>消息</value>
+  </data>
+  <data name="Form_Action_moveFocus" xml:space="preserve">
+    <value>移动焦点</value>
+  </data>
+  <data name="Form_Action_openDocument" xml:space="preserve">
+    <value>打开文档或程序</value>
+  </data>
+  <data name="Form_Action_openForm" xml:space="preserve">
+    <value>打开另一个表单</value>
+  </data>
+  <data name="Form_Action_openLabel" xml:space="preserve">
+    <value>打开标签</value>
+  </data>
+  <data name="Form_Action_previewLabel" xml:space="preserve">
+    <value>生成标签预览</value>
+  </data>
+  <data name="Form_Action_printLabel" xml:space="preserve">
+    <value>打印标签</value>
+  </data>
+  <data name="Form_Action_printPdf" xml:space="preserve">
+    <value>打印 PDF 文档</value>
+  </data>
+  <data name="Form_Action_printerStatus" xml:space="preserve">
+    <value>打印机状态</value>
+  </data>
+  <data name="Form_Action_quit" xml:space="preserve">
+    <value>退出</value>
+  </data>
+  <data name="Form_Action_readFile" xml:space="preserve">
+    <value>从文件读取数据</value>
+  </data>
+  <data name="Form_Action_readSerial" xml:space="preserve">
+    <value>从串口读取数据</value>
+  </data>
+  <data name="Form_Action_redirectToFile" xml:space="preserve">
+    <value>将打印重定向到文件</value>
+  </data>
+  <data name="Form_Action_redirectToPdf" xml:space="preserve">
+    <value>将打印重定向到 PDF</value>
+  </data>
+  <data name="Form_Action_refreshTable" xml:space="preserve">
+    <value>刷新表格</value>
+  </data>
+  <data name="Form_Action_saveFile" xml:space="preserve">
+    <value>将数据保存到文件</value>
+  </data>
+  <data name="Form_Action_saveVariableData" xml:space="preserve">
+    <value>保存变量数据</value>
+  </data>
+  <data name="Form_Action_selectTableRow" xml:space="preserve">
+    <value>选择表格行</value>
+  </data>
+  <data name="Form_Action_sendCustomCommands" xml:space="preserve">
+    <value>发送自定义命令</value>
+  </data>
+  <data name="Form_Action_sendDataToPrinter" xml:space="preserve">
+    <value>向打印机发送数据</value>
+  </data>
+  <data name="Form_Action_sendSerial" xml:space="preserve">
+    <value>向串口发送数据</value>
+  </data>
+  <data name="Form_Action_sendTcp" xml:space="preserve">
+    <value>向 TCP/IP 端口发送数据</value>
+  </data>
+  <data name="Form_Action_sessionPrint" xml:space="preserve">
+    <value>会话打印</value>
+  </data>
+  <data name="Form_Action_setObjectProperty" xml:space="preserve">
+    <value>设置对象属性</value>
+  </data>
+  <data name="Form_Action_setPrintJobName" xml:space="preserve">
+    <value>设置打印作业名称</value>
+  </data>
+  <data name="Form_Action_setPrintParameter" xml:space="preserve">
+    <value>设置打印参数</value>
+  </data>
+  <data name="Form_Action_setPrinter" xml:space="preserve">
+    <value>设置打印机</value>
+  </data>
+  <data name="Form_Action_setVariable" xml:space="preserve">
+    <value>设置变量</value>
+  </data>
+  <data name="Form_Action_storeLabel" xml:space="preserve">
+    <value>将标签存储到打印机</value>
+  </data>
+  <data name="Form_Action_stringManipulation" xml:space="preserve">
+    <value>字符串处理</value>
+  </data>
+  <data name="Form_Action_translateForm" xml:space="preserve">
+    <value>翻译表单</value>
+  </data>
+  <data name="Form_Action_try" xml:space="preserve">
+    <value>尝试</value>
+  </data>
+  <data name="Form_Action_tryDo" xml:space="preserve">
+    <value>执行</value>
+  </data>
+  <data name="Form_Action_tryOnError" xml:space="preserve">
+    <value>出错时</value>
+  </data>
+  <data name="Form_Action_useDataFilter" xml:space="preserve">
+    <value>使用数据筛选器</value>
+  </data>
+  <data name="Form_Action_webService" xml:space="preserve">
+    <value>Web 服务</value>
+  </data>
+  <data name="Form_Action_xmlTransform" xml:space="preserve">
+    <value>XML 转换</value>
+  </data>
+  <data name="Form_BuiltIn_AddPrinter" xml:space="preserve">
+    <value>添加网络打印机</value>
+  </data>
+  <data name="Form_BuiltIn_Browse" xml:space="preserve">
+    <value>浏览…</value>
+  </data>
+  <data name="Form_BuiltIn_Data" xml:space="preserve">
+    <value>数据</value>
+  </data>
+  <data name="Form_BuiltIn_DeveloperHelp" xml:space="preserve">
+    <value>将标签存储到打印机、文件或通过 IP 存储。选择操作、方法和格式，输入模板名称（最多 8 个字符 A–Z、0–9），然后按“执行”。</value>
+  </data>
+  <data name="Form_BuiltIn_DeveloperStoreName" xml:space="preserve">
+    <value>开发人员存储 – {0}</value>
+  </data>
+  <data name="Form_BuiltIn_Done" xml:space="preserve">
+    <value>完成。</value>
+  </data>
+  <data name="Form_BuiltIn_Execute" xml:space="preserve">
+    <value>执行</value>
+  </data>
+  <data name="Form_BuiltIn_Help" xml:space="preserve">
+    <value>帮助</value>
+  </data>
+  <data name="Form_BuiltIn_HintRecall" xml:space="preserve">
+    <value>存储模板并生成调用数据。</value>
+  </data>
+  <data name="Form_BuiltIn_HintStore" xml:space="preserve">
+    <value>将模板存储到打印机。</value>
+  </data>
+  <data name="Form_BuiltIn_HintStream" xml:space="preserve">
+    <value>生成打印数据流而不存储。</value>
+  </data>
+  <data name="Form_BuiltIn_JobBody" xml:space="preserve">
+    <value>作业名称（主体）</value>
+  </data>
+  <data name="Form_BuiltIn_JobFooter" xml:space="preserve">
+    <value>作业名称（页脚）</value>
+  </data>
+  <data name="Form_BuiltIn_JobHeader" xml:space="preserve">
+    <value>作业名称（页眉）</value>
+  </data>
+  <data name="Form_BuiltIn_NameMissing" xml:space="preserve">
+    <value>请输入模板名称。</value>
+  </data>
+  <data name="Form_BuiltIn_Print" xml:space="preserve">
+    <value>打印</value>
+  </data>
+  <data name="Form_BuiltIn_PrintFormName" xml:space="preserve">
+    <value>打印表单 – {0}</value>
+  </data>
+  <data name="Form_BuiltIn_PrintToFile" xml:space="preserve">
+    <value>打印到文件</value>
+  </data>
+  <data name="Form_BuiltIn_Printer" xml:space="preserve">
+    <value>打印机</value>
+  </data>
+  <data name="Form_BuiltIn_PrinterSettings" xml:space="preserve">
+    <value>打印机设置</value>
+  </data>
+  <data name="Form_BuiltIn_Quantity" xml:space="preserve">
+    <value>数量</value>
+  </data>
+  <data name="Form_BuiltIn_RecallFormat" xml:space="preserve">
+    <value>调用格式</value>
+  </data>
+  <data name="Form_BuiltIn_Reprint" xml:space="preserve">
+    <value>重新打印</value>
+  </data>
+  <data name="Form_BuiltIn_StationName" xml:space="preserve">
+    <value>打印站</value>
+  </data>
+  <data name="Form_BuiltIn_StationPrinted" xml:space="preserve">
+    <value>已打印。</value>
+  </data>
+  <data name="Form_BuiltIn_StationScan" xml:space="preserve">
+    <value>扫描</value>
+  </data>
+  <data name="Form_BuiltIn_StationTemplate" xml:space="preserve">
+    <value>模板</value>
+  </data>
+  <data name="Form_BuiltIn_Store" xml:space="preserve">
+    <value>存储到打印机</value>
+  </data>
+  <data name="Form_BuiltIn_StoreAction" xml:space="preserve">
+    <value>操作</value>
+  </data>
+  <data name="Form_BuiltIn_StoreButton" xml:space="preserve">
+    <value>存储</value>
+  </data>
+  <data name="Form_BuiltIn_StoreFile" xml:space="preserve">
+    <value>文件</value>
+  </data>
+  <data name="Form_BuiltIn_StoreFonts" xml:space="preserve">
+    <value>同时存储字体</value>
+  </data>
+  <data name="Form_BuiltIn_StoreFormName" xml:space="preserve">
+    <value>存储表单 – {0}</value>
+  </data>
+  <data name="Form_BuiltIn_StoreHost" xml:space="preserve">
+    <value>IP 地址</value>
+  </data>
+  <data name="Form_BuiltIn_StoreMethod" xml:space="preserve">
+    <value>方法</value>
+  </data>
+  <data name="Form_BuiltIn_StoreName" xml:space="preserve">
+    <value>模板名称</value>
+  </data>
+  <data name="Form_BuiltIn_StorePort" xml:space="preserve">
+    <value>端口</value>
+  </data>
+  <data name="Form_BuiltIn_StoreVariant" xml:space="preserve">
+    <value>存储方式</value>
+  </data>
+  <data name="Form_BuiltIn_Timeout" xml:space="preserve">
+    <value>超时（秒）</value>
+  </data>
+  <data name="Form_Category_BatchPrint" xml:space="preserve">
+    <value>批量打印</value>
+  </data>
+  <data name="Form_Category_Connectivity" xml:space="preserve">
+    <value>连接</value>
+  </data>
+  <data name="Form_Category_FileOperations" xml:space="preserve">
+    <value>文件操作</value>
+  </data>
+  <data name="Form_Category_FlowControl" xml:space="preserve">
+    <value>流程控制</value>
+  </data>
+  <data name="Form_Category_Form" xml:space="preserve">
+    <value>表单</value>
+  </data>
+  <data name="Form_Category_General" xml:space="preserve">
+    <value>常规</value>
+  </data>
+  <data name="Form_Category_Other" xml:space="preserve">
+    <value>其他</value>
+  </data>
+  <data name="Form_Category_Printer" xml:space="preserve">
+    <value>打印机</value>
+  </data>
+  <data name="Form_Category_Variables" xml:space="preserve">
+    <value>变量</value>
+  </data>
+  <data name="Form_Check_ActionTypeUnknown" xml:space="preserve">
+    <value>“{1}”上的操作类型“{0}”不存在。</value>
+  </data>
+  <data name="Form_Check_AssetUnknown" xml:space="preserve">
+    <value>“{1}”的嵌入文件“{0}”不存在。</value>
+  </data>
+  <data name="Form_Check_BranchOutsideTry" xml:space="preserve">
+    <value>“{0}”是固定分支，必须直接位于“尝试”内。</value>
+  </data>
+  <data name="Form_Check_ButtonNoActions" xml:space="preserve">
+    <value>按钮“{0}”没有“单击”操作。</value>
+  </data>
+  <data name="Form_Check_ChoiceInvalid" xml:space="preserve">
+    <value>{0}：“{2}”不是“{1}”的有效值。</value>
+  </data>
+  <data name="Form_Check_ColorInvalid" xml:space="preserve">
+    <value>{0}：“{2}”不是“{1}”的颜色（#RRGGBB 或 #AARRGGBB）。</value>
+  </data>
+  <data name="Form_Check_ColumnNoField" xml:space="preserve">
+    <value>表格“{0}”的某一列没有字段。</value>
+  </data>
+  <data name="Form_Check_Condition" xml:space="preserve">
+    <value>“{0}”的条件：{1}</value>
+  </data>
+  <data name="Form_Check_DatabaseUnknown" xml:space="preserve">
+    <value>数据库“{0}”（{1}）不存在。</value>
+  </data>
+  <data name="Form_Check_DefaultItem" xml:space="preserve">
+    <value>“{1}”的默认项“{0}”不在列表中。</value>
+  </data>
+  <data name="Form_Check_DuplicateFormName" xml:space="preserve">
+    <value>有两个表单都叫“{0}”。</value>
+  </data>
+  <data name="Form_Check_DuplicateId" xml:space="preserve">
+    <value>标识“{0}”在表单中出现了两次。</value>
+  </data>
+  <data name="Form_Check_EventUnknown" xml:space="preserve">
+    <value>“{1}”没有事件“{0}”。</value>
+  </data>
+  <data name="Form_Check_FormOnly" xml:space="preserve">
+    <value>“{0}”是表单操作，不能在“{1}”上运行。</value>
+  </data>
+  <data name="Form_Check_FormPrefix" xml:space="preserve">
+    <value>表单</value>
+  </data>
+  <data name="Form_Check_FormSize" xml:space="preserve">
+    <value>表单“{0}”小于 50 × 50 像素。</value>
+  </data>
+  <data name="Form_Check_FormUnknown" xml:space="preserve">
+    <value>表单“{0}”（{1}）不存在。</value>
+  </data>
+  <data name="Form_Check_FrameLine" xml:space="preserve">
+    <value>框架“{0}”显示线宽为 0 的边框。</value>
+  </data>
+  <data name="Form_Check_LabelMissing" xml:space="preserve">
+    <value>“{0}”需要一个标签。</value>
+  </data>
+  <data name="Form_Check_LabelUnknown" xml:space="preserve">
+    <value>标签“{0}”既不属于该文件，也不是标签文件。</value>
+  </data>
+  <data name="Form_Check_MaskLonger" xml:space="preserve">
+    <value>“{0}”的输入掩码长于最大长度。</value>
+  </data>
+  <data name="Form_Check_MaxLength" xml:space="preserve">
+    <value>“{0}”的最大长度不能为负数。</value>
+  </data>
+  <data name="Form_Check_NoBinding" xml:space="preserve">
+    <value>“{0}”未绑定到变量，其输入不会被使用。</value>
+  </data>
+  <data name="Form_Check_NotANumber" xml:space="preserve">
+    <value>{0}：“{2}”不是“{1}”的数字。</value>
+  </data>
+  <data name="Form_Check_NotContainer" xml:space="preserve">
+    <value>“{0}”不能包含其他操作。</value>
+  </data>
+  <data name="Form_Check_ObjectPrefix" xml:space="preserve">
+    <value>对象“{0}”</value>
+  </data>
+  <data name="Form_Check_ObjectSize" xml:space="preserve">
+    <value>对象“{0}”没有尺寸。</value>
+  </data>
+  <data name="Form_Check_ObjectTypeUnknown" xml:space="preserve">
+    <value>“{1}”的对象类型“{0}”不存在。</value>
+  </data>
+  <data name="Form_Check_ObjectUnknown" xml:space="preserve">
+    <value>表单中不存在对象“{0}”（{1}）。</value>
+  </data>
+  <data name="Form_Check_ParameterUnknown" xml:space="preserve">
+    <value>“{1}”的参数“{0}”未知，保持不变。</value>
+  </data>
+  <data name="Form_Check_PictureEmpty" xml:space="preserve">
+    <value>图片“{0}”没有图像。</value>
+  </data>
+  <data name="Form_Check_Placeholder" xml:space="preserve">
+    <value>{0}：{1}</value>
+  </data>
+  <data name="Form_Check_PositionReference" xml:space="preserve">
+    <value>“{0}”相对于不存在的对象“{1}”定位。</value>
+  </data>
+  <data name="Form_Check_PropertyUnknown" xml:space="preserve">
+    <value>“{1}”的设置“{0}”未知，保持不变。</value>
+  </data>
+  <data name="Form_Check_QuantityVariable" xml:space="preserve">
+    <value>打印数量“{0}”需要一个数量变量。</value>
+  </data>
+  <data name="Form_Check_Required" xml:space="preserve">
+    <value>{0}：“{1}”为必填项。</value>
+  </data>
+  <data name="Form_Check_RequiresFilter" xml:space="preserve">
+    <value>“{0}”只能在“使用数据筛选器”内使用。</value>
+  </data>
+  <data name="Form_Check_RequiresOpenLabel" xml:space="preserve">
+    <value>“{0}”只能在“打开标签”内使用。</value>
+  </data>
+  <data name="Form_Check_SearchField" xml:space="preserve">
+    <value>数据库搜索“{0}”没有搜索字段。</value>
+  </data>
+  <data name="Form_Check_SerialPort" xml:space="preserve">
+    <value>表单“{0}”的某个串口没有名称。</value>
+  </data>
+  <data name="Form_Check_SerialVariable" xml:space="preserve">
+    <value>串口“{0}”写入不存在的变量“{1}”。</value>
+  </data>
+  <data name="Form_Check_ShortcutInvalid" xml:space="preserve">
+    <value>“{0}”不是“{1}”的有效快捷键（例如 F5、Ctrl+P）。</value>
+  </data>
+  <data name="Form_Check_TabOrder" xml:space="preserve">
+    <value>Tab 顺序 {0} 被多次使用：{1}。</value>
+  </data>
+  <data name="Form_Check_TableNoColumns" xml:space="preserve">
+    <value>表格“{0}”没有列，将显示所有字段。</value>
+  </data>
+  <data name="Form_Check_TextEmpty" xml:space="preserve">
+    <value>文本“{0}”既没有标题也没有变量。</value>
+  </data>
+  <data name="Form_Check_TryBranches" xml:space="preserve">
+    <value>“{0}”必须且只能包含“执行”和“出错时”两个分支。</value>
+  </data>
+  <data name="Form_Check_ValuesDuplicate" xml:space="preserve">
+    <value>“{0}”的列表包含重复项，但不允许重复。</value>
+  </data>
+  <data name="Form_Check_ValuesEmpty" xml:space="preserve">
+    <value>“{0}”的列表为空。</value>
+  </data>
+  <data name="Form_Check_VariableUnknown" xml:space="preserve">
+    <value>变量“{0}”（{1}）不存在。</value>
+  </data>
+  <data name="Form_Event_change" xml:space="preserve">
+    <value>更改</value>
+  </data>
+  <data name="Form_Event_click" xml:space="preserve">
+    <value>单击</value>
+  </data>
+  <data name="Form_Event_closing" xml:space="preserve">
+    <value>表单关闭</value>
+  </data>
+  <data name="Form_Event_focus" xml:space="preserve">
+    <value>获得焦点</value>
+  </data>
+  <data name="Form_Event_inactivity" xml:space="preserve">
+    <value>无操作</value>
+  </data>
+  <data name="Form_Event_leave" xml:space="preserve">
+    <value>离开</value>
+  </data>
+  <data name="Form_Event_loaded" xml:space="preserve">
+    <value>表单已加载</value>
+  </data>
+  <data name="Form_Event_mouseEnter" xml:space="preserve">
+    <value>鼠标进入</value>
+  </data>
+  <data name="Form_Event_mouseLeave" xml:space="preserve">
+    <value>鼠标离开</value>
+  </data>
+  <data name="Form_Event_selectionChanged" xml:space="preserve">
+    <value>选择已更改</value>
+  </data>
+  <data name="Form_Event_serialData" xml:space="preserve">
+    <value>收到串口数据</value>
+  </data>
+  <data name="Form_Event_timer" xml:space="preserve">
+    <value>计时器</value>
+  </data>
+  <data name="Form_Object_button" xml:space="preserve">
+    <value>按钮</value>
+  </data>
+  <data name="Form_Object_buttonGroup" xml:space="preserve">
+    <value>按钮组</value>
+  </data>
+  <data name="Form_Object_checkBox" xml:space="preserve">
+    <value>复选框</value>
+  </data>
+  <data name="Form_Object_comboBox" xml:space="preserve">
+    <value>组合框</value>
+  </data>
+  <data name="Form_Object_dataInitialization" xml:space="preserve">
+    <value>数据初始化</value>
+  </data>
+  <data name="Form_Object_databaseNavigator" xml:space="preserve">
+    <value>数据库导航器</value>
+  </data>
+  <data name="Form_Object_databaseSearch" xml:space="preserve">
+    <value>数据库搜索</value>
+  </data>
+  <data name="Form_Object_databaseTable" xml:space="preserve">
+    <value>数据库表</value>
+  </data>
+  <data name="Form_Object_editField" xml:space="preserve">
+    <value>编辑框</value>
+  </data>
+  <data name="Form_Object_frame" xml:space="preserve">
+    <value>框架</value>
+  </data>
+  <data name="Form_Object_group" xml:space="preserve">
+    <value>组</value>
+  </data>
+  <data name="Form_Object_labelPreview" xml:space="preserve">
+    <value>标签预览</value>
+  </data>
+  <data name="Form_Object_listBox" xml:space="preserve">
+    <value>列表框</value>
+  </data>
+  <data name="Form_Object_memoField" xml:space="preserve">
+    <value>备注框</value>
+  </data>
+  <data name="Form_Object_picture" xml:space="preserve">
+    <value>图片</value>
+  </data>
+  <data name="Form_Object_printQuantity" xml:space="preserve">
+    <value>打印数量</value>
+  </data>
+  <data name="Form_Object_printerSettings" xml:space="preserve">
+    <value>打印机设置</value>
+  </data>
+  <data name="Form_Object_radioGroup" xml:space="preserve">
+    <value>选项组</value>
+  </data>
+  <data name="Form_Object_text" xml:space="preserve">
+    <value>文本</value>
+  </data>
+  <data name="Form_Options_Allow" xml:space="preserve">
+    <value>允许</value>
+  </data>
+  <data name="Form_Options_Confirm" xml:space="preserve">
+    <value>询问操作员</value>
+  </data>
+  <data name="Form_Options_Deny" xml:space="preserve">
+    <value>从不</value>
+  </data>
+  <data name="Form_Options_Font" xml:space="preserve">
+    <value>新表单对象的字体</value>
+  </data>
+  <data name="Form_Options_FontDesc" xml:space="preserve">
+    <value>用于新建空白表单的对象。</value>
+  </data>
+  <data name="Form_Options_GridDesc" xml:space="preserve">
+    <value>表单设计器有自己的像素网格，与标签网格分开。</value>
+  </data>
+  <data name="Form_Options_GridX" xml:space="preserve">
+    <value>表单网格（水平）</value>
+  </data>
+  <data name="Form_Options_GridY" xml:space="preserve">
+    <value>表单网格（垂直）</value>
+  </data>
+  <data name="Form_Options_PolicyNote" xml:space="preserve">
+    <value>对 Plakette 外部有影响的表单操作仅按此处设置运行；管理员可通过策略固定这些设置。</value>
+  </data>
+  <data name="Form_Options_Section" xml:space="preserve">
+    <value>表单</value>
+  </data>
+  <data name="Form_Options_StationFolder" xml:space="preserve">
+    <value>工作站模板文件夹（打印站；仅为文件夹 – 审批在模板库中进行）</value>
+  </data>
+  <data name="Form_Policy_Declined" xml:space="preserve">
+    <value>操作员拒绝了该操作（{0}）。</value>
+  </data>
+  <data name="Form_Policy_Denied" xml:space="preserve">
+    <value>策略不允许此操作（{0}）。</value>
+  </data>
+  <data name="Form_Policy_Target" xml:space="preserve">
+    <value>{0}：{1}</value>
+  </data>
+  <data name="Form_Prop_alignment" xml:space="preserve">
+    <value>对齐方式</value>
+  </data>
+  <data name="Form_Prop_allFollowing" xml:space="preserve">
+    <value>用于所有后续打印操作</value>
+  </data>
+  <data name="Form_Prop_allowClose" xml:space="preserve">
+    <value>允许关闭</value>
+  </data>
+  <data name="Form_Prop_allowDuplicates" xml:space="preserve">
+    <value>允许重复</value>
+  </data>
+  <data name="Form_Prop_allowFreeInput" xml:space="preserve">
+    <value>运行时允许自由输入</value>
+  </data>
+  <data name="Form_Prop_allowNonExisting" xml:space="preserve">
+    <value>允许不存在的文件</value>
+  </data>
+  <data name="Form_Prop_allowResize" xml:space="preserve">
+    <value>允许调整大小</value>
+  </data>
+  <data name="Form_Prop_allowUnlimited" xml:space="preserve">
+    <value>提供“无限制”</value>
+  </data>
+  <data name="Form_Prop_allowed" xml:space="preserve">
+    <value>允许的字符</value>
+  </data>
+  <data name="Form_Prop_anchor" xml:space="preserve">
+    <value>锚点</value>
+  </data>
+  <data name="Form_Prop_append" xml:space="preserve">
+    <value>追加</value>
+  </data>
+  <data name="Form_Prop_arguments" xml:space="preserve">
+    <value>参数</value>
+  </data>
+  <data name="Form_Prop_askFileName" xml:space="preserve">
+    <value>询问文件名</value>
+  </data>
+  <data name="Form_Prop_autoAdvance" xml:space="preserve">
+    <value>填满后跳到下一字段</value>
+  </data>
+  <data name="Form_Prop_autoButtonSize" xml:space="preserve">
+    <value>自动按钮大小</value>
+  </data>
+  <data name="Form_Prop_autoSize" xml:space="preserve">
+    <value>自动大小</value>
+  </data>
+  <data name="Form_Prop_backSide" xml:space="preserve">
+    <value>背面</value>
+  </data>
+  <data name="Form_Prop_backgroundAsset" xml:space="preserve">
+    <value>嵌入的背景图片</value>
+  </data>
+  <data name="Form_Prop_backgroundColor" xml:space="preserve">
+    <value>背景色</value>
+  </data>
+  <data name="Form_Prop_backgroundImage" xml:space="preserve">
+    <value>背景图片</value>
+  </data>
+  <data name="Form_Prop_backgroundStyle" xml:space="preserve">
+    <value>背景图片样式</value>
+  </data>
+  <data name="Form_Prop_baudRate" xml:space="preserve">
+    <value>波特率</value>
+  </data>
+  <data name="Form_Prop_borderColor" xml:space="preserve">
+    <value>边框颜色</value>
+  </data>
+  <data name="Form_Prop_borderStyle" xml:space="preserve">
+    <value>边框样式</value>
+  </data>
+  <data name="Form_Prop_borderWidth" xml:space="preserve">
+    <value>边框宽度</value>
+  </data>
+  <data name="Form_Prop_buttonHeight" xml:space="preserve">
+    <value>按钮高度</value>
+  </data>
+  <data name="Form_Prop_buttonWidth" xml:space="preserve">
+    <value>按钮宽度</value>
+  </data>
+  <data name="Form_Prop_buttons" xml:space="preserve">
+    <value>按钮</value>
+  </data>
+  <data name="Form_Prop_caption" xml:space="preserve">
+    <value>标题</value>
+  </data>
+  <data name="Form_Prop_caseSensitiveSort" xml:space="preserve">
+    <value>排序区分大小写</value>
+  </data>
+  <data name="Form_Prop_cellStyle" xml:space="preserve">
+    <value>单元格样式</value>
+  </data>
+  <data name="Form_Prop_checkboxSelection" xml:space="preserve">
+    <value>通过复选框选择</value>
+  </data>
+  <data name="Form_Prop_checkedValue" xml:space="preserve">
+    <value>勾选时的值</value>
+  </data>
+  <data name="Form_Prop_commands" xml:space="preserve">
+    <value>命令</value>
+  </data>
+  <data name="Form_Prop_content" xml:space="preserve">
+    <value>内容</value>
+  </data>
+  <data name="Form_Prop_contentType" xml:space="preserve">
+    <value>内容类型</value>
+  </data>
+  <data name="Form_Prop_copies" xml:space="preserve">
+    <value>份数</value>
+  </data>
+  <data name="Form_Prop_copiesVariable" xml:space="preserve">
+    <value>份数变量</value>
+  </data>
+  <data name="Form_Prop_createNew" xml:space="preserve">
+    <value>创建新文件</value>
+  </data>
+  <data name="Form_Prop_credentialKey" xml:space="preserve">
+    <value>登录（机密存储）</value>
+  </data>
+  <data name="Form_Prop_customCharacters" xml:space="preserve">
+    <value>自定义字符</value>
+  </data>
+  <data name="Form_Prop_darkness" xml:space="preserve">
+    <value>打印浓度</value>
+  </data>
+  <data name="Form_Prop_darknessVariable" xml:space="preserve">
+    <value>浓度变量</value>
+  </data>
+  <data name="Form_Prop_data" xml:space="preserve">
+    <value>数据</value>
+  </data>
+  <data name="Form_Prop_dataBits" xml:space="preserve">
+    <value>数据位</value>
+  </data>
+  <data name="Form_Prop_dataField" xml:space="preserve">
+    <value>数据字段</value>
+  </data>
+  <data name="Form_Prop_database" xml:space="preserve">
+    <value>数据库</value>
+  </data>
+  <data name="Form_Prop_databaseRecord" xml:space="preserve">
+    <value>数据库记录</value>
+  </data>
+  <data name="Form_Prop_defaultChecked" xml:space="preserve">
+    <value>默认勾选</value>
+  </data>
+  <data name="Form_Prop_defaultItem" xml:space="preserve">
+    <value>默认项</value>
+  </data>
+  <data name="Form_Prop_defaultValue" xml:space="preserve">
+    <value>默认值</value>
+  </data>
+  <data name="Form_Prop_description" xml:space="preserve">
+    <value>说明</value>
+  </data>
+  <data name="Form_Prop_directPrint" xml:space="preserve">
+    <value>直接打印</value>
+  </data>
+  <data name="Form_Prop_disconnectDelayMs" xml:space="preserve">
+    <value>断开延迟（毫秒）</value>
+  </data>
+  <data name="Form_Prop_displayField" xml:space="preserve">
+    <value>显示字段</value>
+  </data>
+  <data name="Form_Prop_distributedPrinting" xml:space="preserve">
+    <value>分布式打印</value>
+  </data>
+  <data name="Form_Prop_dpi" xml:space="preserve">
+    <value>分辨率（dpi）</value>
+  </data>
+  <data name="Form_Prop_driverSettings" xml:space="preserve">
+    <value>驱动程序设置块</value>
+  </data>
+  <data name="Form_Prop_enabled" xml:space="preserve">
+    <value>已启用</value>
+  </data>
+  <data name="Form_Prop_enabledOperator" xml:space="preserve">
+    <value>启用条件：运算符</value>
+  </data>
+  <data name="Form_Prop_enabledValue" xml:space="preserve">
+    <value>启用条件：值</value>
+  </data>
+  <data name="Form_Prop_enabledVariable" xml:space="preserve">
+    <value>启用条件：变量</value>
+  </data>
+  <data name="Form_Prop_encoding" xml:space="preserve">
+    <value>编码</value>
+  </data>
+  <data name="Form_Prop_end" xml:space="preserve">
+    <value>结束值</value>
+  </data>
+  <data name="Form_Prop_enforceDefaults" xml:space="preserve">
+    <value>强制默认值</value>
+  </data>
+  <data name="Form_Prop_enterAsTab" xml:space="preserve">
+    <value>Enter 作为 Tab</value>
+  </data>
+  <data name="Form_Prop_exactSearch" xml:space="preserve">
+    <value>精确搜索</value>
+  </data>
+  <data name="Form_Prop_executionMode" xml:space="preserve">
+    <value>执行方式</value>
+  </data>
+  <data name="Form_Prop_exitCodeVariable" xml:space="preserve">
+    <value>退出码变量</value>
+  </data>
+  <data name="Form_Prop_field" xml:space="preserve">
+    <value>字段</value>
+  </data>
+  <data name="Form_Prop_file" xml:space="preserve">
+    <value>文件</value>
+  </data>
+  <data name="Form_Prop_fileExtension" xml:space="preserve">
+    <value>文件扩展名</value>
+  </data>
+  <data name="Form_Prop_fileName" xml:space="preserve">
+    <value>文件名</value>
+  </data>
+  <data name="Form_Prop_filePath" xml:space="preserve">
+    <value>文件夹</value>
+  </data>
+  <data name="Form_Prop_fileVersion" xml:space="preserve">
+    <value>文件版本</value>
+  </data>
+  <data name="Form_Prop_filter" xml:space="preserve">
+    <value>筛选器</value>
+  </data>
+  <data name="Form_Prop_filterEnd" xml:space="preserve">
+    <value>数据结束于</value>
+  </data>
+  <data name="Form_Prop_filterKind" xml:space="preserve">
+    <value>筛选器类型</value>
+  </data>
+  <data name="Form_Prop_filterStart" xml:space="preserve">
+    <value>数据开始于</value>
+  </data>
+  <data name="Form_Prop_focusVariable" xml:space="preserve">
+    <value>焦点变量</value>
+  </data>
+  <data name="Form_Prop_fontColor" xml:space="preserve">
+    <value>字体颜色</value>
+  </data>
+  <data name="Form_Prop_fontItalic" xml:space="preserve">
+    <value>斜体</value>
+  </data>
+  <data name="Form_Prop_fontName" xml:space="preserve">
+    <value>字体</value>
+  </data>
+  <data name="Form_Prop_fontSize" xml:space="preserve">
+    <value>字号（磅）</value>
+  </data>
+  <data name="Form_Prop_fontStrikeout" xml:space="preserve">
+    <value>删除线</value>
+  </data>
+  <data name="Form_Prop_fontUnderline" xml:space="preserve">
+    <value>下划线</value>
+  </data>
+  <data name="Form_Prop_fontWeight" xml:space="preserve">
+    <value>字体粗细</value>
+  </data>
+  <data name="Form_Prop_footerLabel" xml:space="preserve">
+    <value>页脚标签</value>
+  </data>
+  <data name="Form_Prop_form" xml:space="preserve">
+    <value>表单</value>
+  </data>
+  <data name="Form_Prop_format" xml:space="preserve">
+    <value>图像格式</value>
+  </data>
+  <data name="Form_Prop_formattedColumnWidth" xml:space="preserve">
+    <value>格式化列宽度</value>
+  </data>
+  <data name="Form_Prop_growHorizontal" xml:space="preserve">
+    <value>随窗口水平扩展</value>
+  </data>
+  <data name="Form_Prop_growVertical" xml:space="preserve">
+    <value>随窗口垂直扩展</value>
+  </data>
+  <data name="Form_Prop_handshake" xml:space="preserve">
+    <value>握手</value>
+  </data>
+  <data name="Form_Prop_hasHeader" xml:space="preserve">
+    <value>首行包含名称</value>
+  </data>
+  <data name="Form_Prop_headOpenVariable" xml:space="preserve">
+    <value>打印头打开变量</value>
+  </data>
+  <data name="Form_Prop_header" xml:space="preserve">
+    <value>保存标题行</value>
+  </data>
+  <data name="Form_Prop_headerLabel" xml:space="preserve">
+    <value>页眉标签</value>
+  </data>
+  <data name="Form_Prop_headerStyle" xml:space="preserve">
+    <value>标题样式</value>
+  </data>
+  <data name="Form_Prop_headers" xml:space="preserve">
+    <value>附加标头</value>
+  </data>
+  <data name="Form_Prop_height" xml:space="preserve">
+    <value>高度</value>
+  </data>
+  <data name="Form_Prop_hideWindow" xml:space="preserve">
+    <value>隐藏窗口</value>
+  </data>
+  <data name="Form_Prop_host" xml:space="preserve">
+    <value>主机</value>
+  </data>
+  <data name="Form_Prop_icon" xml:space="preserve">
+    <value>图标</value>
+  </data>
+  <data name="Form_Prop_image" xml:space="preserve">
+    <value>图像文件</value>
+  </data>
+  <data name="Form_Prop_imageAsset" xml:space="preserve">
+    <value>嵌入的图像</value>
+  </data>
+  <data name="Form_Prop_imagePosition" xml:space="preserve">
+    <value>图像位置</value>
+  </data>
+  <data name="Form_Prop_inactivitySeconds" xml:space="preserve">
+    <value>无操作时间（秒）</value>
+  </data>
+  <data name="Form_Prop_incrementalSearch" xml:space="preserve">
+    <value>增量搜索</value>
+  </data>
+  <data name="Form_Prop_indexVariable" xml:space="preserve">
+    <value>记录编号变量</value>
+  </data>
+  <data name="Form_Prop_initData" xml:space="preserve">
+    <value>初始化数据</value>
+  </data>
+  <data name="Form_Prop_inputMask" xml:space="preserve">
+    <value>输入掩码</value>
+  </data>
+  <data name="Form_Prop_isCancel" xml:space="preserve">
+    <value>取消按钮（Esc）</value>
+  </data>
+  <data name="Form_Prop_isDefault" xml:space="preserve">
+    <value>默认按钮（Enter）</value>
+  </data>
+  <data name="Form_Prop_itemsPerSection" xml:space="preserve">
+    <value>每节条目数</value>
+  </data>
+  <data name="Form_Prop_jobFileName" xml:space="preserve">
+    <value>作业文件名</value>
+  </data>
+  <data name="Form_Prop_jobFileNameKind" xml:space="preserve">
+    <value>作业文件名类型</value>
+  </data>
+  <data name="Form_Prop_jobFolder" xml:space="preserve">
+    <value>作业文件夹</value>
+  </data>
+  <data name="Form_Prop_jobHost" xml:space="preserve">
+    <value>打印服务器主机</value>
+  </data>
+  <data name="Form_Prop_jobName" xml:space="preserve">
+    <value>作业名称</value>
+  </data>
+  <data name="Form_Prop_jobNameBody" xml:space="preserve">
+    <value>作业名称（主体）</value>
+  </data>
+  <data name="Form_Prop_jobNameFooter" xml:space="preserve">
+    <value>作业名称（页脚）</value>
+  </data>
+  <data name="Form_Prop_jobNameHeader" xml:space="preserve">
+    <value>作业名称（页眉）</value>
+  </data>
+  <data name="Form_Prop_jobPort" xml:space="preserve">
+    <value>打印服务器端口</value>
+  </data>
+  <data name="Form_Prop_keepAspectRatio" xml:space="preserve">
+    <value>保持纵横比</value>
+  </data>
+  <data name="Form_Prop_keyField" xml:space="preserve">
+    <value>键字段</value>
+  </data>
+  <data name="Form_Prop_keyValue" xml:space="preserve">
+    <value>键值</value>
+  </data>
+  <data name="Form_Prop_kind" xml:space="preserve">
+    <value>类型</value>
+  </data>
+  <data name="Form_Prop_label" xml:space="preserve">
+    <value>标签</value>
+  </data>
+  <data name="Form_Prop_language" xml:space="preserve">
+    <value>语言</value>
+  </data>
+  <data name="Form_Prop_left" xml:space="preserve">
+    <value>左</value>
+  </data>
+  <data name="Form_Prop_length" xml:space="preserve">
+    <value>长度</value>
+  </data>
+  <data name="Form_Prop_lineWidth" xml:space="preserve">
+    <value>线宽</value>
+  </data>
+  <data name="Form_Prop_link" xml:space="preserve">
+    <value>链接（地址）</value>
+  </data>
+  <data name="Form_Prop_loadProvisionalValues" xml:space="preserve">
+    <value>加载临时值</value>
+  </data>
+  <data name="Form_Prop_lockPasswordHash" xml:space="preserve">
+    <value>锁定密码</value>
+  </data>
+  <data name="Form_Prop_lockPosition" xml:space="preserve">
+    <value>锁定位置</value>
+  </data>
+  <data name="Form_Prop_locked" xml:space="preserve">
+    <value>已锁定</value>
+  </data>
+  <data name="Form_Prop_mapping" xml:space="preserve">
+    <value>映射（字段=变量）</value>
+  </data>
+  <data name="Form_Prop_maskCharacter" xml:space="preserve">
+    <value>掩码字符</value>
+  </data>
+  <data name="Form_Prop_maxLength" xml:space="preserve">
+    <value>最大长度</value>
+  </data>
+  <data name="Form_Prop_maximum" xml:space="preserve">
+    <value>最大值</value>
+  </data>
+  <data name="Form_Prop_metadata" xml:space="preserve">
+    <value>元数据</value>
+  </data>
+  <data name="Form_Prop_method" xml:space="preserve">
+    <value>方法</value>
+  </data>
+  <data name="Form_Prop_minLength" xml:space="preserve">
+    <value>最小长度</value>
+  </data>
+  <data name="Form_Prop_minimum" xml:space="preserve">
+    <value>最小值</value>
+  </data>
+  <data name="Form_Prop_mode" xml:space="preserve">
+    <value>模式</value>
+  </data>
+  <data name="Form_Prop_multiSelect" xml:space="preserve">
+    <value>多选</value>
+  </data>
+  <data name="Form_Prop_name" xml:space="preserve">
+    <value>名称</value>
+  </data>
+  <data name="Form_Prop_namespace" xml:space="preserve">
+    <value>命名空间</value>
+  </data>
+  <data name="Form_Prop_object" xml:space="preserve">
+    <value>对象</value>
+  </data>
+  <data name="Form_Prop_offsetX" xml:space="preserve">
+    <value>X 偏移</value>
+  </data>
+  <data name="Form_Prop_offsetY" xml:space="preserve">
+    <value>Y 偏移</value>
+  </data>
+  <data name="Form_Prop_operation" xml:space="preserve">
+    <value>操作</value>
+  </data>
+  <data name="Form_Prop_orientation" xml:space="preserve">
+    <value>方向</value>
+  </data>
+  <data name="Form_Prop_originalSize" xml:space="preserve">
+    <value>原始大小</value>
+  </data>
+  <data name="Form_Prop_padCharacter" xml:space="preserve">
+    <value>填充字符</value>
+  </data>
+  <data name="Form_Prop_pageView" xml:space="preserve">
+    <value>页面视图</value>
+  </data>
+  <data name="Form_Prop_paperBin" xml:space="preserve">
+    <value>纸盒</value>
+  </data>
+  <data name="Form_Prop_paperOutVariable" xml:space="preserve">
+    <value>缺纸变量</value>
+  </data>
+  <data name="Form_Prop_parameters" xml:space="preserve">
+    <value>参数（名称=值）</value>
+  </data>
+  <data name="Form_Prop_parity" xml:space="preserve">
+    <value>奇偶校验</value>
+  </data>
+  <data name="Form_Prop_passwordChar" xml:space="preserve">
+    <value>密码字符</value>
+  </data>
+  <data name="Form_Prop_passwordHash" xml:space="preserve">
+    <value>表单密码</value>
+  </data>
+  <data name="Form_Prop_pattern" xml:space="preserve">
+    <value>正则表达式</value>
+  </data>
+  <data name="Form_Prop_pausedVariable" xml:space="preserve">
+    <value>暂停变量</value>
+  </data>
+  <data name="Form_Prop_port" xml:space="preserve">
+    <value>端口</value>
+  </data>
+  <data name="Form_Prop_position" xml:space="preserve">
+    <value>位置</value>
+  </data>
+  <data name="Form_Prop_positionX" xml:space="preserve">
+    <value>水平定位</value>
+  </data>
+  <data name="Form_Prop_positionXEdge" xml:space="preserve">
+    <value>水平参考边</value>
+  </data>
+  <data name="Form_Prop_positionXObject" xml:space="preserve">
+    <value>水平参考对象</value>
+  </data>
+  <data name="Form_Prop_positionXOffset" xml:space="preserve">
+    <value>水平偏移</value>
+  </data>
+  <data name="Form_Prop_positionY" xml:space="preserve">
+    <value>垂直定位</value>
+  </data>
+  <data name="Form_Prop_positionYEdge" xml:space="preserve">
+    <value>垂直参考边</value>
+  </data>
+  <data name="Form_Prop_positionYObject" xml:space="preserve">
+    <value>垂直参考对象</value>
+  </data>
+  <data name="Form_Prop_positionYOffset" xml:space="preserve">
+    <value>垂直偏移</value>
+  </data>
+  <data name="Form_Prop_previewPrinter" xml:space="preserve">
+    <value>预览打印机</value>
+  </data>
+  <data name="Form_Prop_printTimeVariables" xml:space="preserve">
+    <value>打印时填充的数据源</value>
+  </data>
+  <data name="Form_Prop_printer" xml:space="preserve">
+    <value>打印机</value>
+  </data>
+  <data name="Form_Prop_printerVariable" xml:space="preserve">
+    <value>打印机变量</value>
+  </data>
+  <data name="Form_Prop_programVersion" xml:space="preserve">
+    <value>程序版本</value>
+  </data>
+  <data name="Form_Prop_promptColumnWidth" xml:space="preserve">
+    <value>提示列宽度</value>
+  </data>
+  <data name="Form_Prop_property" xml:space="preserve">
+    <value>属性</value>
+  </data>
+  <data name="Form_Prop_provisional" xml:space="preserve">
+    <value>临时值</value>
+  </data>
+  <data name="Form_Prop_quantity" xml:space="preserve">
+    <value>数量</value>
+  </data>
+  <data name="Form_Prop_quantityMode" xml:space="preserve">
+    <value>数量</value>
+  </data>
+  <data name="Form_Prop_quantityVariable" xml:space="preserve">
+    <value>数量变量</value>
+  </data>
+  <data name="Form_Prop_readOnly" xml:space="preserve">
+    <value>只读</value>
+  </data>
+  <data name="Form_Prop_readyVariable" xml:space="preserve">
+    <value>就绪变量</value>
+  </data>
+  <data name="Form_Prop_recallFormat" xml:space="preserve">
+    <value>调用格式</value>
+  </data>
+  <data name="Form_Prop_repeat" xml:space="preserve">
+    <value>重复次数</value>
+  </data>
+  <data name="Form_Prop_replaceWith" xml:space="preserve">
+    <value>替换为</value>
+  </data>
+  <data name="Form_Prop_replyToSender" xml:space="preserve">
+    <value>回复发送方</value>
+  </data>
+  <data name="Form_Prop_replyVariable" xml:space="preserve">
+    <value>回复变量</value>
+  </data>
+  <data name="Form_Prop_required" xml:space="preserve">
+    <value>必填</value>
+  </data>
+  <data name="Form_Prop_resetAfterPrint" xml:space="preserve">
+    <value>打印后重置</value>
+  </data>
+  <data name="Form_Prop_resetValues" xml:space="preserve">
+    <value>重置数据值</value>
+  </data>
+  <data name="Form_Prop_responseVariable" xml:space="preserve">
+    <value>响应变量</value>
+  </data>
+  <data name="Form_Prop_resultVariable" xml:space="preserve">
+    <value>结果变量</value>
+  </data>
+  <data name="Form_Prop_retries" xml:space="preserve">
+    <value>重试次数</value>
+  </data>
+  <data name="Form_Prop_retryIntervalMs" xml:space="preserve">
+    <value>重试间隔（毫秒）</value>
+  </data>
+  <data name="Form_Prop_returnToPrevious" xml:space="preserve">
+    <value>返回上一个表单</value>
+  </data>
+  <data name="Form_Prop_ribbonOutVariable" xml:space="preserve">
+    <value>碳带用尽变量</value>
+  </data>
+  <data name="Form_Prop_rightToLeft" xml:space="preserve">
+    <value>从右到左文本</value>
+  </data>
+  <data name="Form_Prop_rowNumber" xml:space="preserve">
+    <value>行号</value>
+  </data>
+  <data name="Form_Prop_rowNumberVariable" xml:space="preserve">
+    <value>行号变量</value>
+  </data>
+  <data name="Form_Prop_sampleValue" xml:space="preserve">
+    <value>示例值</value>
+  </data>
+  <data name="Form_Prop_scanField" xml:space="preserve">
+    <value>扫描字段</value>
+  </data>
+  <data name="Form_Prop_schema" xml:space="preserve">
+    <value>架构</value>
+  </data>
+  <data name="Form_Prop_script" xml:space="preserve">
+    <value>脚本（公式）</value>
+  </data>
+  <data name="Form_Prop_scriptLanguage" xml:space="preserve">
+    <value>脚本语言</value>
+  </data>
+  <data name="Form_Prop_scrollMinHeight" xml:space="preserve">
+    <value>低于此高度显示滚动条</value>
+  </data>
+  <data name="Form_Prop_scrollMinWidth" xml:space="preserve">
+    <value>低于此宽度显示滚动条</value>
+  </data>
+  <data name="Form_Prop_searchField" xml:space="preserve">
+    <value>搜索字段</value>
+  </data>
+  <data name="Form_Prop_selectedOnly" xml:space="preserve">
+    <value>仅所选行</value>
+  </data>
+  <data name="Form_Prop_selectedVariables" xml:space="preserve">
+    <value>仅这些变量</value>
+  </data>
+  <data name="Form_Prop_selection" xml:space="preserve">
+    <value>选择</value>
+  </data>
+  <data name="Form_Prop_separateParts" xml:space="preserve">
+    <value>页眉、主体和页脚分开作业</value>
+  </data>
+  <data name="Form_Prop_separator" xml:space="preserve">
+    <value>分隔符</value>
+  </data>
+  <data name="Form_Prop_sets" xml:space="preserve">
+    <value>标签组数</value>
+  </data>
+  <data name="Form_Prop_setsVariable" xml:space="preserve">
+    <value>组数变量</value>
+  </data>
+  <data name="Form_Prop_shape" xml:space="preserve">
+    <value>框架形状</value>
+  </data>
+  <data name="Form_Prop_shortcut" xml:space="preserve">
+    <value>快捷键</value>
+  </data>
+  <data name="Form_Prop_showAdditional" xml:space="preserve">
+    <value>显示其他设置</value>
+  </data>
+  <data name="Form_Prop_showApply" xml:space="preserve">
+    <value>显示“应用”</value>
+  </data>
+  <data name="Form_Prop_showBackgroundImage" xml:space="preserve">
+    <value>显示背景图片</value>
+  </data>
+  <data name="Form_Prop_showBorder" xml:space="preserve">
+    <value>显示边框</value>
+  </data>
+  <data name="Form_Prop_showCancel" xml:space="preserve">
+    <value>显示“取消”</value>
+  </data>
+  <data name="Form_Prop_showDarkness" xml:space="preserve">
+    <value>显示浓度</value>
+  </data>
+  <data name="Form_Prop_showDatabaseTables" xml:space="preserve">
+    <value>显示数据库表初始化</value>
+  </data>
+  <data name="Form_Prop_showDelete" xml:space="preserve">
+    <value>显示“删除”</value>
+  </data>
+  <data name="Form_Prop_showExtension" xml:space="preserve">
+    <value>显示扩展名</value>
+  </data>
+  <data name="Form_Prop_showFirst" xml:space="preserve">
+    <value>显示“第一条”</value>
+  </data>
+  <data name="Form_Prop_showFormattedColumn" xml:space="preserve">
+    <value>显示格式化列</value>
+  </data>
+  <data name="Form_Prop_showInsert" xml:space="preserve">
+    <value>显示“插入”</value>
+  </data>
+  <data name="Form_Prop_showLabelSelection" xml:space="preserve">
+    <value>显示标签选择</value>
+  </data>
+  <data name="Form_Prop_showLast" xml:space="preserve">
+    <value>显示“最后一条”</value>
+  </data>
+  <data name="Form_Prop_showNavigator" xml:space="preserve">
+    <value>显示导航器</value>
+  </data>
+  <data name="Form_Prop_showNext" xml:space="preserve">
+    <value>显示“下一条”</value>
+  </data>
+  <data name="Form_Prop_showPath" xml:space="preserve">
+    <value>显示路径</value>
+  </data>
+  <data name="Form_Prop_showPrevious" xml:space="preserve">
+    <value>显示“上一条”</value>
+  </data>
+  <data name="Form_Prop_showProgress" xml:space="preserve">
+    <value>显示进度</value>
+  </data>
+  <data name="Form_Prop_showRefresh" xml:space="preserve">
+    <value>显示“刷新”</value>
+  </data>
+  <data name="Form_Prop_showSearch" xml:space="preserve">
+    <value>显示搜索栏</value>
+  </data>
+  <data name="Form_Prop_showSpeed" xml:space="preserve">
+    <value>显示速度</value>
+  </data>
+  <data name="Form_Prop_showStatus" xml:space="preserve">
+    <value>显示状态行</value>
+  </data>
+  <data name="Form_Prop_showTitleBar" xml:space="preserve">
+    <value>显示标题栏</value>
+  </data>
+  <data name="Form_Prop_side" xml:space="preserve">
+    <value>面</value>
+  </data>
+  <data name="Form_Prop_sizeMode" xml:space="preserve">
+    <value>大小模式</value>
+  </data>
+  <data name="Form_Prop_skip" xml:space="preserve">
+    <value>跳过的标签</value>
+  </data>
+  <data name="Form_Prop_skipVariable" xml:space="preserve">
+    <value>跳过标签变量</value>
+  </data>
+  <data name="Form_Prop_soapAction" xml:space="preserve">
+    <value>SOAP 操作</value>
+  </data>
+  <data name="Form_Prop_solutionElements" xml:space="preserve">
+    <value>解决方案元素</value>
+  </data>
+  <data name="Form_Prop_sorted" xml:space="preserve">
+    <value>已排序</value>
+  </data>
+  <data name="Form_Prop_source" xml:space="preserve">
+    <value>来源</value>
+  </data>
+  <data name="Form_Prop_sourceFile" xml:space="preserve">
+    <value>源文件</value>
+  </data>
+  <data name="Form_Prop_spacingX" xml:space="preserve">
+    <value>水平间距</value>
+  </data>
+  <data name="Form_Prop_spacingY" xml:space="preserve">
+    <value>垂直间距</value>
+  </data>
+  <data name="Form_Prop_speed" xml:space="preserve">
+    <value>速度</value>
+  </data>
+  <data name="Form_Prop_speedVariable" xml:space="preserve">
+    <value>速度变量</value>
+  </data>
+  <data name="Form_Prop_spellCheck" xml:space="preserve">
+    <value>拼写检查</value>
+  </data>
+  <data name="Form_Prop_sql" xml:space="preserve">
+    <value>SQL 语句</value>
+  </data>
+  <data name="Form_Prop_start" xml:space="preserve">
+    <value>起始值</value>
+  </data>
+  <data name="Form_Prop_startFolder" xml:space="preserve">
+    <value>起始文件夹</value>
+  </data>
+  <data name="Form_Prop_statusVariable" xml:space="preserve">
+    <value>状态变量</value>
+  </data>
+  <data name="Form_Prop_step" xml:space="preserve">
+    <value>步长</value>
+  </data>
+  <data name="Form_Prop_stopBits" xml:space="preserve">
+    <value>停止位</value>
+  </data>
+  <data name="Form_Prop_storeFonts" xml:space="preserve">
+    <value>同时存储字体</value>
+  </data>
+  <data name="Form_Prop_storeVariant" xml:space="preserve">
+    <value>存储方式（内存）</value>
+  </data>
+  <data name="Form_Prop_storedName" xml:space="preserve">
+    <value>打印机中的名称</value>
+  </data>
+  <data name="Form_Prop_tabOrder" xml:space="preserve">
+    <value>Tab 顺序</value>
+  </data>
+  <data name="Form_Prop_tabStop" xml:space="preserve">
+    <value>可通过 Tab 访问</value>
+  </data>
+  <data name="Form_Prop_table" xml:space="preserve">
+    <value>表格</value>
+  </data>
+  <data name="Form_Prop_tableAlignment" xml:space="preserve">
+    <value>表格对齐</value>
+  </data>
+  <data name="Form_Prop_target" xml:space="preserve">
+    <value>目标</value>
+  </data>
+  <data name="Form_Prop_targetPlatform" xml:space="preserve">
+    <value>目标平台</value>
+  </data>
+  <data name="Form_Prop_text" xml:space="preserve">
+    <value>文本</value>
+  </data>
+  <data name="Form_Prop_textAlignment" xml:space="preserve">
+    <value>文本对齐</value>
+  </data>
+  <data name="Form_Prop_textRendering" xml:space="preserve">
+    <value>文本呈现</value>
+  </data>
+  <data name="Form_Prop_timeoutSeconds" xml:space="preserve">
+    <value>超时（秒）</value>
+  </data>
+  <data name="Form_Prop_timerInterval" xml:space="preserve">
+    <value>计时器间隔（毫秒）</value>
+  </data>
+  <data name="Form_Prop_title" xml:space="preserve">
+    <value>标题</value>
+  </data>
+  <data name="Form_Prop_tooltip" xml:space="preserve">
+    <value>工具提示</value>
+  </data>
+  <data name="Form_Prop_top" xml:space="preserve">
+    <value>上</value>
+  </data>
+  <data name="Form_Prop_topBorderColor" xml:space="preserve">
+    <value>上边框颜色</value>
+  </data>
+  <data name="Form_Prop_translations" xml:space="preserve">
+    <value>翻译</value>
+  </data>
+  <data name="Form_Prop_type" xml:space="preserve">
+    <value>类型</value>
+  </data>
+  <data name="Form_Prop_uncheckedValue" xml:space="preserve">
+    <value>未勾选时的值</value>
+  </data>
+  <data name="Form_Prop_url" xml:space="preserve">
+    <value>地址（URL）</value>
+  </data>
+  <data name="Form_Prop_user" xml:space="preserve">
+    <value>用户名</value>
+  </data>
+  <data name="Form_Prop_value" xml:space="preserve">
+    <value>值</value>
+  </data>
+  <data name="Form_Prop_valueColumnWidth" xml:space="preserve">
+    <value>值列宽度</value>
+  </data>
+  <data name="Form_Prop_valueDatabase" xml:space="preserve">
+    <value>值所在数据库</value>
+  </data>
+  <data name="Form_Prop_valueSource" xml:space="preserve">
+    <value>值来源</value>
+  </data>
+  <data name="Form_Prop_values" xml:space="preserve">
+    <value>值（每行一个）</value>
+  </data>
+  <data name="Form_Prop_variable" xml:space="preserve">
+    <value>变量</value>
+  </data>
+  <data name="Form_Prop_variables" xml:space="preserve">
+    <value>变量</value>
+  </data>
+  <data name="Form_Prop_visible" xml:space="preserve">
+    <value>可见</value>
+  </data>
+  <data name="Form_Prop_visibleOperator" xml:space="preserve">
+    <value>可见条件：运算符</value>
+  </data>
+  <data name="Form_Prop_visibleValue" xml:space="preserve">
+    <value>可见条件：值</value>
+  </data>
+  <data name="Form_Prop_visibleVariable" xml:space="preserve">
+    <value>可见条件：变量</value>
+  </data>
+  <data name="Form_Prop_waitForExit" xml:space="preserve">
+    <value>等待结束</value>
+  </data>
+  <data name="Form_Prop_waitForReply" xml:space="preserve">
+    <value>等待回复</value>
+  </data>
+  <data name="Form_Prop_waitMs" xml:space="preserve">
+    <value>等待时间（毫秒）</value>
+  </data>
+  <data name="Form_Prop_width" xml:space="preserve">
+    <value>宽度</value>
+  </data>
+  <data name="Form_Prop_windowPosition" xml:space="preserve">
+    <value>窗口位置</value>
+  </data>
+  <data name="Form_Prop_windowState" xml:space="preserve">
+    <value>窗口状态</value>
+  </data>
+  <data name="Form_Prop_wordWrap" xml:space="preserve">
+    <value>自动换行</value>
+  </data>
+  <data name="Form_Prop_wsdl" xml:space="preserve">
+    <value>WSDL 地址</value>
+  </data>
+  <data name="Form_Prop_xslt" xml:space="preserve">
+    <value>XSLT</value>
+  </data>
+  <data name="Form_Prop_xsltFile" xml:space="preserve">
+    <value>XSLT 文件</value>
+  </data>
+  <data name="Form_Risk_Database" xml:space="preserve">
+    <value>修改数据库</value>
+  </data>
+  <data name="Form_Risk_Device" xml:space="preserve">
+    <value>访问设备（串口）</value>
+  </data>
+  <data name="Form_Risk_Network" xml:space="preserve">
+    <value>网络访问</value>
+  </data>
+  <data name="Form_Risk_None" xml:space="preserve">
+    <value>无外部影响</value>
+  </data>
+  <data name="Form_Risk_Printer" xml:space="preserve">
+    <value>更改打印机并发送命令</value>
+  </data>
+  <data name="Form_Risk_StartProgram" xml:space="preserve">
+    <value>启动程序和打开文档</value>
+  </data>
+  <data name="Form_Risk_WriteFiles" xml:space="preserve">
+    <value>写入和删除文件</value>
+  </data>
+  <data name="Form_Run_ActionFailed" xml:space="preserve">
+    <value>无法执行操作：{0}。{1}</value>
+  </data>
+  <data name="Form_Run_ActionName" xml:space="preserve">
+    <value>{0}（{1}）</value>
+  </data>
+  <data name="Form_Run_ActionUnknown" xml:space="preserve">
+    <value>操作类型“{0}”不存在。</value>
+  </data>
+  <data name="Form_Run_AmountRange" xml:space="preserve">
+    <value>“{0}”必须介于 1 和 {2} 之间（当前为 {1}）。</value>
+  </data>
+  <data name="Form_Run_ChangeLoop" xml:space="preserve">
+    <value>“{0}”的更改操作相互触发过于频繁，已停止。</value>
+  </data>
+  <data name="Form_Run_ChoiceInvalid" xml:space="preserve">
+    <value>“{0}”不是“{1}”的有效值。</value>
+  </data>
+  <data name="Form_Run_ConnectFailed" xml:space="preserve">
+    <value>连接到 {0} 失败（{1}）。</value>
+  </data>
+  <data name="Form_Run_CustomZplDisabled" xml:space="preserve">
+    <value>自定义打印机命令已被策略关闭。</value>
+  </data>
+  <data name="Form_Run_DatabaseUnknown" xml:space="preserve">
+    <value>数据库“{0}”不存在。</value>
+  </data>
+  <data name="Form_Run_DpiInvalid" xml:space="preserve">
+    <value>不支持 {0} dpi 分辨率（203、300 或 600）。</value>
+  </data>
+  <data name="Form_Run_ErrorTitle" xml:space="preserve">
+    <value>表单错误</value>
+  </data>
+  <data name="Form_Run_FieldUnknown" xml:space="preserve">
+    <value>数据库“{1}”中不存在字段“{0}”。</value>
+  </data>
+  <data name="Form_Run_FileMissing" xml:space="preserve">
+    <value>未指定文件。</value>
+  </data>
+  <data name="Form_Run_FileNotFound" xml:space="preserve">
+    <value>文件“{0}”不存在。</value>
+  </data>
+  <data name="Form_Run_FileTooLarge" xml:space="preserve">
+    <value>文件“{0}”大于 {1} MB。</value>
+  </data>
+  <data name="Form_Run_FormUnknown" xml:space="preserve">
+    <value>表单“{0}”不存在。</value>
+  </data>
+  <data name="Form_Run_HeaderInvalid" xml:space="preserve">
+    <value>“{0}”不是标头（名称: 值）。</value>
+  </data>
+  <data name="Form_Run_HostMissing" xml:space="preserve">
+    <value>未指定主机。</value>
+  </data>
+  <data name="Form_Run_HttpStatus" xml:space="preserve">
+    <value>Web 服务返回状态 {0}：{1}</value>
+  </data>
+  <data name="Form_Run_LabelMissing" xml:space="preserve">
+    <value>未指定标签。</value>
+  </data>
+  <data name="Form_Run_LabelUnknown" xml:space="preserve">
+    <value>标签“{0}”既不属于该文件，也不是标签文件。</value>
+  </data>
+  <data name="Form_Run_LanguageMissing" xml:space="preserve">
+    <value>未指定语言。</value>
+  </data>
+  <data name="Form_Run_MethodInvalid" xml:space="preserve">
+    <value>“{0}”不是有效的 Web 服务方法或参数名称。</value>
+  </data>
+  <data name="Form_Run_NoBackSide" xml:space="preserve">
+    <value>标签没有背面。</value>
+  </data>
+  <data name="Form_Run_NoDataFilter" xml:space="preserve">
+    <value>“针对每个数据块”需要外层的数据筛选器。</value>
+  </data>
+  <data name="Form_Run_NoForm" xml:space="preserve">
+    <value>没有正在运行的表单。</value>
+  </data>
+  <data name="Form_Run_NoOpenLabel" xml:space="preserve">
+    <value>此操作只能在“打开标签”内使用。</value>
+  </data>
+  <data name="Form_Run_NoPdfExporter" xml:space="preserve">
+    <value>未安装 PDF 导出。</value>
+  </data>
+  <data name="Form_Run_NoPrinter" xml:space="preserve">
+    <value>未设置打印机。</value>
+  </data>
+  <data name="Form_Run_NoRecords" xml:space="preserve">
+    <value>没有记录。</value>
+  </data>
+  <data name="Form_Run_NoRowSelected" xml:space="preserve">
+    <value>未选择任何行。</value>
+  </data>
+  <data name="Form_Run_NoSender" xml:space="preserve">
+    <value>表单没有发送方，回复不会发回。</value>
+  </data>
+  <data name="Form_Run_NoTranslator" xml:space="preserve">
+    <value>未安装脚本转换；请使用公式。</value>
+  </data>
+  <data name="Form_Run_NotAChoice" xml:space="preserve">
+    <value>“{1}”不是“{0}”的选项之一。</value>
+  </data>
+  <data name="Form_Run_NotANumber" xml:space="preserve">
+    <value>“{1}”不是“{0}”的数字。</value>
+  </data>
+  <data name="Form_Run_NotDate" xml:space="preserve">
+    <value>“{1}”不是“{0}”的有效日期或时间。</value>
+  </data>
+  <data name="Form_Run_NotInteger" xml:space="preserve">
+    <value>“{1}”不是“{0}”的整数。</value>
+  </data>
+  <data name="Form_Run_NotNumber" xml:space="preserve">
+    <value>“{1}”不是“{0}”的数字。</value>
+  </data>
+  <data name="Form_Run_NotPdf" xml:space="preserve">
+    <value>“{0}”不是 PDF 文档。</value>
+  </data>
+  <data name="Form_Run_NotSqlDatabase" xml:space="preserve">
+    <value>数据库“{0}”不支持 SQL（仅 SQL Server、SQLite、PostgreSQL、MySQL、ODBC）。</value>
+  </data>
+  <data name="Form_Run_ObjectUnknown" xml:space="preserve">
+    <value>表单中不存在对象“{0}”。</value>
+  </data>
+  <data name="Form_Run_PaperBinIgnored" xml:space="preserve">
+    <value>纸盒“{0}”被忽略：ZPL 打印机没有纸盒。</value>
+  </data>
+  <data name="Form_Run_PartsNotSupported" xml:space="preserve">
+    <value>单独存储页眉和页脚需要后续版本的批量打印功能；该标签的页眉或页脚上有对象。</value>
+  </data>
+  <data name="Form_Run_PathInvalid" xml:space="preserve">
+    <value>“{0}”不是有效路径。</value>
+  </data>
+  <data name="Form_Run_PatternInvalid" xml:space="preserve">
+    <value>“{0}”不是有效的正则表达式。</value>
+  </data>
+  <data name="Form_Run_PatternTimeout" xml:space="preserve">
+    <value>正则表达式“{0}”耗时过长。</value>
+  </data>
+  <data name="Form_Run_PortMissing" xml:space="preserve">
+    <value>未指定端口。</value>
+  </data>
+  <data name="Form_Run_PreviewFailed" xml:space="preserve">
+    <value>无法生成预览图像。</value>
+  </data>
+  <data name="Form_Run_PreviewTargetMissing" xml:space="preserve">
+    <value>预览需要变量或文件。</value>
+  </data>
+  <data name="Form_Run_PrintToFileDisabled" xml:space="preserve">
+    <value>打印到文件已被策略关闭。</value>
+  </data>
+  <data name="Form_Run_PrinterAddressMissing" xml:space="preserve">
+    <value>打印机需要名称和地址。</value>
+  </data>
+  <data name="Form_Run_PrinterNotAdded" xml:space="preserve">
+    <value>无法添加打印机。</value>
+  </data>
+  <data name="Form_Run_PrinterUnknown" xml:space="preserve">
+    <value>未设置打印机“{0}”。</value>
+  </data>
+  <data name="Form_Run_PropertyUnknown" xml:space="preserve">
+    <value>对象“{1}”没有设置“{0}”。</value>
+  </data>
+  <data name="Form_Run_ReplyTooLarge" xml:space="preserve">
+    <value>回复大于 {0} MB。</value>
+  </data>
+  <data name="Form_Run_Retry" xml:space="preserve">
+    <value>{0}：第 {1} 次尝试失败，正在重试（{2}）。</value>
+  </data>
+  <data name="Form_Run_RowNotFound" xml:space="preserve">
+    <value>未找到匹配的行。</value>
+  </data>
+  <data name="Form_Run_SchemeNotAllowed" xml:space="preserve">
+    <value>不会打开“{0}”类型的地址。</value>
+  </data>
+  <data name="Form_Run_ScriptLanguageUnknown" xml:space="preserve">
+    <value>脚本语言“{0}”不存在。</value>
+  </data>
+  <data name="Form_Run_ScriptNotTranslated" xml:space="preserve">
+    <value>脚本无法转换为公式（{0}）；脚本永远不会被执行。</value>
+  </data>
+  <data name="Form_Run_SecretMissing" xml:space="preserve">
+    <value>登录信息“{0}”不在机密存储中。</value>
+  </data>
+  <data name="Form_Run_SerialUnavailable" xml:space="preserve">
+    <value>串口不可用。</value>
+  </data>
+  <data name="Form_Run_SqlFailed" xml:space="preserve">
+    <value>SQL 语句执行失败：{0}</value>
+  </data>
+  <data name="Form_Run_SqlMissing" xml:space="preserve">
+    <value>SQL 语句不完整。</value>
+  </data>
+  <data name="Form_Run_StatusUnavailable" xml:space="preserve">
+    <value>打印机“{0}”无法报告状态。</value>
+  </data>
+  <data name="Form_Run_StatusUnreadable" xml:space="preserve">
+    <value>无法读取打印机“{0}”的状态。</value>
+  </data>
+  <data name="Form_Run_StepZero" xml:space="preserve">
+    <value>步长不能为 0。</value>
+  </data>
+  <data name="Form_Run_StoreDisabled" xml:space="preserve">
+    <value>存储到打印机已被策略关闭。</value>
+  </data>
+  <data name="Form_Run_StoredNameInvalid" xml:space="preserve">
+    <value>“{0}”不是有效的模板名称（1 到 8 个字符 A–Z、0–9、_）。</value>
+  </data>
+  <data name="Form_Run_SystemVariable" xml:space="preserve">
+    <value>“{0}”是系统变量，无法更改。</value>
+  </data>
+  <data name="Form_Run_TableUnknown" xml:space="preserve">
+    <value>表单中不存在表格“{0}”。</value>
+  </data>
+  <data name="Form_Run_Timeout" xml:space="preserve">
+    <value>{0} 未及时响应。</value>
+  </data>
+  <data name="Form_Run_TooManyRounds" xml:space="preserve">
+    <value>循环将运行 {0} 次（最多 {1} 次）。</value>
+  </data>
+  <data name="Form_Run_Unexpected" xml:space="preserve">
+    <value>意外错误（{0}）。</value>
+  </data>
+  <data name="Form_Run_UnlimitedNeedsDatabase" xml:space="preserve">
+    <value>“无限制”会打印所有记录，需要标签上有数据库。</value>
+  </data>
+  <data name="Form_Run_UrlInvalid" xml:space="preserve">
+    <value>“{0}”不是 http 或 https 地址。</value>
+  </data>
+  <data name="Form_Run_UrlWithCredentials" xml:space="preserve">
+    <value>地址不得包含用户名或密码；请使用操作的登录设置。</value>
+  </data>
+  <data name="Form_Run_VariableMissing" xml:space="preserve">
+    <value>未指定变量。</value>
+  </data>
+  <data name="Form_Run_XsltMissing" xml:space="preserve">
+    <value>未指定 XSLT。</value>
+  </data>
+  <data name="Form_Solution_CopyName" xml:space="preserve">
+    <value>{0}（副本）</value>
+  </data>
+  <data name="Form_Solution_NewFormName" xml:space="preserve">
+    <value>表单 {0}</value>
+  </data>
+  <data name="Form_Solution_NewLabelName" xml:space="preserve">
+    <value>标签 {0}</value>
+  </data>
+  <data name="Form_Status_BufferFull" xml:space="preserve">
+    <value>缓冲区已满</value>
+  </data>
+  <data name="Form_Status_HeadOpen" xml:space="preserve">
+    <value>打印头打开</value>
+  </data>
+  <data name="Form_Status_OverTemperature" xml:space="preserve">
+    <value>温度过高</value>
+  </data>
+  <data name="Form_Status_PaperOut" xml:space="preserve">
+    <value>缺纸</value>
+  </data>
+  <data name="Form_Status_Paused" xml:space="preserve">
+    <value>已暂停</value>
+  </data>
+  <data name="Form_Status_Ready" xml:space="preserve">
+    <value>就绪</value>
+  </data>
+  <data name="Form_Status_RibbonOut" xml:space="preserve">
+    <value>碳带用尽</value>
+  </data>
+  <data name="Form_Trace_Background" xml:space="preserve">
+    <value>后台操作 {0}：{1}</value>
+  </data>
+  <data name="Form_Trace_Caught" xml:space="preserve">
+    <value>{0} 捕获到错误：{1}</value>
+  </data>
+  <data name="Form_Trace_ConditionFalse" xml:space="preserve">
+    <value>已跳过 {0}（条件不满足）</value>
+  </data>
+  <data name="Form_Trace_Disabled" xml:space="preserve">
+    <value>已跳过 {0}（已禁用）</value>
+  </data>
+  <data name="Form_Trace_FormEvent" xml:space="preserve">
+    <value>表单：{0}</value>
+  </data>
+  <data name="Form_Trace_Ignored" xml:space="preserve">
+    <value>已忽略错误：{0}</value>
+  </data>
+  <data name="Form_Trace_LoopEnd" xml:space="preserve">
+    <value>{0}：第 {1} 轮结束</value>
+  </data>
+  <data name="Form_Trace_LoopStart" xml:space="preserve">
+    <value>{0}：第 {1} 轮开始</value>
+  </data>
+  <data name="Form_Trace_ObjectEvent" xml:space="preserve">
+    <value>{0}：{1}</value>
+  </data>
+  <data name="Form_Trace_Value" xml:space="preserve">
+    <value>{0} = {1}</value>
+  </data>
+  <data name="Form_Trace_VariableEvent" xml:space="preserve">
+    <value>变量已更改：{0}</value>
+  </data>
+  <data name="Form_Ui_ActionBackground" xml:space="preserve">
+    <value>在后台运行</value>
+  </data>
+  <data name="Form_Ui_ActionCondition" xml:space="preserve">
+    <value>条件（公式；空 = 始终）</value>
+  </data>
+  <data name="Form_Ui_ActionDescription" xml:space="preserve">
+    <value>说明</value>
+  </data>
+  <data name="Form_Ui_ActionDisabled" xml:space="preserve">
+    <value>{0}（已禁用）</value>
+  </data>
+  <data name="Form_Ui_ActionEnabled" xml:space="preserve">
+    <value>启用</value>
+  </data>
+  <data name="Form_Ui_ActionErrorVariable" xml:space="preserve">
+    <value>错误文本变量</value>
+  </data>
+  <data name="Form_Ui_ActionId" xml:space="preserve">
+    <value>标识：{0}</value>
+  </data>
+  <data name="Form_Ui_ActionIgnoreErrors" xml:space="preserve">
+    <value>忽略错误（记为警告）</value>
+  </data>
+  <data name="Form_Ui_ActionName" xml:space="preserve">
+    <value>名称</value>
+  </data>
+  <data name="Form_Ui_Actions" xml:space="preserve">
+    <value>操作</value>
+  </data>
+  <data name="Form_Ui_AddAction" xml:space="preserve">
+    <value>添加操作</value>
+  </data>
+  <data name="Form_Ui_AddColumn" xml:space="preserve">
+    <value>添加列</value>
+  </data>
+  <data name="Form_Ui_AddDatabase" xml:space="preserve">
+    <value>从标签获取数据库</value>
+  </data>
+  <data name="Form_Ui_AddForm" xml:space="preserve">
+    <value>新建表单</value>
+  </data>
+  <data name="Form_Ui_AddLabel" xml:space="preserve">
+    <value>新建标签</value>
+  </data>
+  <data name="Form_Ui_AddObject" xml:space="preserve">
+    <value>插入对象</value>
+  </data>
+  <data name="Form_Ui_AddPrintForm" xml:space="preserve">
+    <value>添加打印表单</value>
+  </data>
+  <data name="Form_Ui_AddSerial" xml:space="preserve">
+    <value>添加串口</value>
+  </data>
+  <data name="Form_Ui_AddVariable" xml:space="preserve">
+    <value>新建解决方案变量</value>
+  </data>
+  <data name="Form_Ui_Answer_abort" xml:space="preserve">
+    <value>中止</value>
+  </data>
+  <data name="Form_Ui_Answer_cancel" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="Form_Ui_Answer_ignore" xml:space="preserve">
+    <value>忽略</value>
+  </data>
+  <data name="Form_Ui_Answer_no" xml:space="preserve">
+    <value>否</value>
+  </data>
+  <data name="Form_Ui_Answer_ok" xml:space="preserve">
+    <value>确定</value>
+  </data>
+  <data name="Form_Ui_Answer_retry" xml:space="preserve">
+    <value>重试</value>
+  </data>
+  <data name="Form_Ui_Answer_yes" xml:space="preserve">
+    <value>是</value>
+  </data>
+  <data name="Form_Ui_BuiltInDialog" xml:space="preserve">
+    <value>（内置打印对话框）</value>
+  </data>
+  <data name="Form_Ui_ClearTrace" xml:space="preserve">
+    <value>清除</value>
+  </data>
+  <data name="Form_Ui_Close" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="Form_Ui_ColumnAlias" xml:space="preserve">
+    <value>别名</value>
+  </data>
+  <data name="Form_Ui_ColumnField" xml:space="preserve">
+    <value>字段</value>
+  </data>
+  <data name="Form_Ui_ColumnStyle" xml:space="preserve">
+    <value>对齐（left、center、right）</value>
+  </data>
+  <data name="Form_Ui_ColumnTitle" xml:space="preserve">
+    <value>标题</value>
+  </data>
+  <data name="Form_Ui_ColumnVariable" xml:space="preserve">
+    <value>变量</value>
+  </data>
+  <data name="Form_Ui_ColumnVisible" xml:space="preserve">
+    <value>可见</value>
+  </data>
+  <data name="Form_Ui_ColumnWidth" xml:space="preserve">
+    <value>宽度</value>
+  </data>
+  <data name="Form_Ui_Columns" xml:space="preserve">
+    <value>列</value>
+  </data>
+  <data name="Form_Ui_ConfirmText" xml:space="preserve">
+    <value>表单要{0}：{1}。是否允许一次？</value>
+  </data>
+  <data name="Form_Ui_ConfirmTitle" xml:space="preserve">
+    <value>允许此操作？</value>
+  </data>
+  <data name="Form_Ui_Copy" xml:space="preserve">
+    <value>复制</value>
+  </data>
+  <data name="Form_Ui_Cut" xml:space="preserve">
+    <value>剪切</value>
+  </data>
+  <data name="Form_Ui_DatabaseSelectionHint" xml:space="preserve">
+    <value>选择要打印的记录（不选 = 全部）。</value>
+  </data>
+  <data name="Form_Ui_Debugger" xml:space="preserve">
+    <value>调试器</value>
+  </data>
+  <data name="Form_Ui_DefaultPrinter" xml:space="preserve">
+    <value>默认打印机</value>
+  </data>
+  <data name="Form_Ui_DefaultValue" xml:space="preserve">
+    <value>默认值</value>
+  </data>
+  <data name="Form_Ui_DeleteAction" xml:space="preserve">
+    <value>删除操作</value>
+  </data>
+  <data name="Form_Ui_DeleteElement" xml:space="preserve">
+    <value>删除</value>
+  </data>
+  <data name="Form_Ui_DeleteFormQuestion" xml:space="preserve">
+    <value>删除表单“{0}”？</value>
+  </data>
+  <data name="Form_Ui_DeleteLabelQuestion" xml:space="preserve">
+    <value>删除标签“{0}”？</value>
+  </data>
+  <data name="Form_Ui_DeleteObject" xml:space="preserve">
+    <value>删除对象</value>
+  </data>
+  <data name="Form_Ui_Duplicate" xml:space="preserve">
+    <value>复制</value>
+  </data>
+  <data name="Form_Ui_EditPrintForm" xml:space="preserve">
+    <value>编辑打印表单</value>
+  </data>
+  <data name="Form_Ui_EventCount" xml:space="preserve">
+    <value>{0}（{1}）</value>
+  </data>
+  <data name="Form_Ui_EventsMarker" xml:space="preserve">
+    <value>E</value>
+  </data>
+  <data name="Form_Ui_EventsOf" xml:space="preserve">
+    <value>“{0}”的事件</value>
+  </data>
+  <data name="Form_Ui_Export" xml:space="preserve">
+    <value>导出表单</value>
+  </data>
+  <data name="Form_Ui_Exported" xml:space="preserve">
+    <value>表单“{0}”已另存为 {1}。</value>
+  </data>
+  <data name="Form_Ui_FileType" xml:space="preserve">
+    <value>Plakette 文件</value>
+  </data>
+  <data name="Form_Ui_FormDescription" xml:space="preserve">
+    <value>说明（按 F1 显示帮助）</value>
+  </data>
+  <data name="Form_Ui_FormHeader" xml:space="preserve">
+    <value>表单 {0}</value>
+  </data>
+  <data name="Form_Ui_FormLocked" xml:space="preserve">
+    <value>表单已锁定。</value>
+  </data>
+  <data name="Form_Ui_FormName" xml:space="preserve">
+    <value>名称</value>
+  </data>
+  <data name="Form_Ui_FormUnlocked" xml:space="preserve">
+    <value>表单未锁定。</value>
+  </data>
+  <data name="Form_Ui_Forms" xml:space="preserve">
+    <value>表单</value>
+  </data>
+  <data name="Form_Ui_FormulaHint" xml:space="preserve">
+    <value>与电子表格相同的公式，例如 Quantity&gt;0 或 LEN(Batch)=8；Python 和 VBScript 表达式会被转换，绝不执行。</value>
+  </data>
+  <data name="Form_Ui_Group" xml:space="preserve">
+    <value>组合</value>
+  </data>
+  <data name="Form_Ui_GroupAppearance" xml:space="preserve">
+    <value>外观</value>
+  </data>
+  <data name="Form_Ui_GroupBackground" xml:space="preserve">
+    <value>背景</value>
+  </data>
+  <data name="Form_Ui_GroupConditions" xml:space="preserve">
+    <value>可见性和行为</value>
+  </data>
+  <data name="Form_Ui_GroupDatabases" xml:space="preserve">
+    <value>表单的数据库</value>
+  </data>
+  <data name="Form_Ui_GroupGeneral" xml:space="preserve">
+    <value>常规</value>
+  </data>
+  <data name="Form_Ui_GroupLabel" xml:space="preserve">
+    <value>标签</value>
+  </data>
+  <data name="Form_Ui_GroupLayout" xml:space="preserve">
+    <value>位置和大小</value>
+  </data>
+  <data name="Form_Ui_GroupList" xml:space="preserve">
+    <value>列表项</value>
+  </data>
+  <data name="Form_Ui_GroupOther" xml:space="preserve">
+    <value>其他设置</value>
+  </data>
+  <data name="Form_Ui_GroupPrinting" xml:space="preserve">
+    <value>打印</value>
+  </data>
+  <data name="Form_Ui_GroupProtection" xml:space="preserve">
+    <value>保护</value>
+  </data>
+  <data name="Form_Ui_GroupSerial" xml:space="preserve">
+    <value>串口</value>
+  </data>
+  <data name="Form_Ui_GroupTiming" xml:space="preserve">
+    <value>计时器和无操作</value>
+  </data>
+  <data name="Form_Ui_GroupValue" xml:space="preserve">
+    <value>值</value>
+  </data>
+  <data name="Form_Ui_GroupVariable" xml:space="preserve">
+    <value>变量</value>
+  </data>
+  <data name="Form_Ui_GroupVariableEvents" xml:space="preserve">
+    <value>变量事件</value>
+  </data>
+  <data name="Form_Ui_GroupWindow" xml:space="preserve">
+    <value>窗口</value>
+  </data>
+  <data name="Form_Ui_Import" xml:space="preserve">
+    <value>导入标签和表单</value>
+  </data>
+  <data name="Form_Ui_Imported" xml:space="preserve">
+    <value>已从 {1} 导入 {0} 个部分。</value>
+  </data>
+  <data name="Form_Ui_Indent" xml:space="preserve">
+    <value>移入上方操作</value>
+  </data>
+  <data name="Form_Ui_LabelHeader" xml:space="preserve">
+    <value>标签“{0}”</value>
+  </data>
+  <data name="Form_Ui_Labels" xml:space="preserve">
+    <value>标签</value>
+  </data>
+  <data name="Form_Ui_Lock" xml:space="preserve">
+    <value>锁定/解锁</value>
+  </data>
+  <data name="Form_Ui_LockedHint" xml:space="preserve">
+    <value>表单已锁定或受密码保护；解锁后才能编辑。</value>
+  </data>
+  <data name="Form_Ui_MessageTitle" xml:space="preserve">
+    <value>消息</value>
+  </data>
+  <data name="Form_Ui_MoveDown" xml:space="preserve">
+    <value>下移</value>
+  </data>
+  <data name="Form_Ui_MoveUp" xml:space="preserve">
+    <value>上移</value>
+  </data>
+  <data name="Form_Ui_MultipleSelected" xml:space="preserve">
+    <value>已选择 {0} 个对象。</value>
+  </data>
+  <data name="Form_Ui_NavApply" xml:space="preserve">
+    <value>应用</value>
+  </data>
+  <data name="Form_Ui_NavCancel" xml:space="preserve">
+    <value>放弃更改</value>
+  </data>
+  <data name="Form_Ui_NavDelete" xml:space="preserve">
+    <value>删除记录</value>
+  </data>
+  <data name="Form_Ui_NavFirst" xml:space="preserve">
+    <value>第一条记录</value>
+  </data>
+  <data name="Form_Ui_NavInsert" xml:space="preserve">
+    <value>插入记录</value>
+  </data>
+  <data name="Form_Ui_NavLast" xml:space="preserve">
+    <value>最后一条记录</value>
+  </data>
+  <data name="Form_Ui_NavNext" xml:space="preserve">
+    <value>下一条记录</value>
+  </data>
+  <data name="Form_Ui_NavPage" xml:space="preserve">
+    <value>表单</value>
+  </data>
+  <data name="Form_Ui_NavPrevious" xml:space="preserve">
+    <value>上一条记录</value>
+  </data>
+  <data name="Form_Ui_NavRefresh" xml:space="preserve">
+    <value>刷新</value>
+  </data>
+  <data name="Form_Ui_NavSubtitle" xml:space="preserve">
+    <value>表单、操作和解决方案：打印站、操作员界面和打印表单</value>
+  </data>
+  <data name="Form_Ui_NewDeveloperStoreForm" xml:space="preserve">
+    <value>开发人员存储表单</value>
+  </data>
+  <data name="Form_Ui_NewEmptyForm" xml:space="preserve">
+    <value>空白表单</value>
+  </data>
+  <data name="Form_Ui_NewNoFilePrintForm" xml:space="preserve">
+    <value>不含“打印到文件”的打印表单</value>
+  </data>
+  <data name="Form_Ui_NewPassword" xml:space="preserve">
+    <value>新密码（空 = 无）</value>
+  </data>
+  <data name="Form_Ui_NewPrintForm" xml:space="preserve">
+    <value>标签打印表单</value>
+  </data>
+  <data name="Form_Ui_NewPrintStation" xml:space="preserve">
+    <value>打印站</value>
+  </data>
+  <data name="Form_Ui_NewSimplePrintForm" xml:space="preserve">
+    <value>简单打印表单</value>
+  </data>
+  <data name="Form_Ui_NewStoreForm" xml:space="preserve">
+    <value>标签存储表单</value>
+  </data>
+  <data name="Form_Ui_NoDatabases" xml:space="preserve">
+    <value>表单没有自己的数据库。</value>
+  </data>
+  <data name="Form_Ui_NoEvents" xml:space="preserve">
+    <value>该对象没有事件。</value>
+  </data>
+  <data name="Form_Ui_NoForm" xml:space="preserve">
+    <value>文件中还没有表单。</value>
+  </data>
+  <data name="Form_Ui_NoPrintForm" xml:space="preserve">
+    <value>该标签使用内置打印对话框。</value>
+  </data>
+  <data name="Form_Ui_NoSolutionVariables" xml:space="preserve">
+    <value>解决方案中还没有变量。</value>
+  </data>
+  <data name="Form_Ui_ObjectHeader" xml:space="preserve">
+    <value>{0}（{1}）</value>
+  </data>
+  <data name="Form_Ui_ObjectName" xml:space="preserve">
+    <value>名称</value>
+  </data>
+  <data name="Form_Ui_OpenPrintForm" xml:space="preserve">
+    <value>打开打印表单</value>
+  </data>
+  <data name="Form_Ui_OpenStoreForm" xml:space="preserve">
+    <value>打开存储表单</value>
+  </data>
+  <data name="Form_Ui_Outdent" xml:space="preserve">
+    <value>移出容器</value>
+  </data>
+  <data name="Form_Ui_OwnPrintForm" xml:space="preserve">
+    <value>此标签有自己的打印表单“{0}”。</value>
+  </data>
+  <data name="Form_Ui_Parameters" xml:space="preserve">
+    <value>参数</value>
+  </data>
+  <data name="Form_Ui_PasswordPrompt" xml:space="preserve">
+    <value>此表单受保护。密码：</value>
+  </data>
+  <data name="Form_Ui_PasswordTitle" xml:space="preserve">
+    <value>密码</value>
+  </data>
+  <data name="Form_Ui_PasswordWrong" xml:space="preserve">
+    <value>密码错误。</value>
+  </data>
+  <data name="Form_Ui_Paste" xml:space="preserve">
+    <value>粘贴</value>
+  </data>
+  <data name="Form_Ui_PrintForm" xml:space="preserve">
+    <value>打印表单</value>
+  </data>
+  <data name="Form_Ui_PrinterSettingsTitle" xml:space="preserve">
+    <value>打印机设置 – {0}</value>
+  </data>
+  <data name="Form_Ui_RecreatePrintForm" xml:space="preserve">
+    <value>重新创建打印表单</value>
+  </data>
+  <data name="Form_Ui_RemoveColumn" xml:space="preserve">
+    <value>移除列</value>
+  </data>
+  <data name="Form_Ui_RemoveDatabase" xml:space="preserve">
+    <value>移除数据库</value>
+  </data>
+  <data name="Form_Ui_RemoveSerial" xml:space="preserve">
+    <value>移除串口</value>
+  </data>
+  <data name="Form_Ui_Reorder" xml:space="preserve">
+    <value>更改顺序</value>
+  </data>
+  <data name="Form_Ui_Resolution" xml:space="preserve">
+    <value>分辨率（dpi）</value>
+  </data>
+  <data name="Form_Ui_Run" xml:space="preserve">
+    <value>运行表单</value>
+  </data>
+  <data name="Form_Ui_RunDebug" xml:space="preserve">
+    <value>使用调试器运行</value>
+  </data>
+  <data name="Form_Ui_RunEmbedded" xml:space="preserve">
+    <value>在此运行</value>
+  </data>
+  <data name="Form_Ui_ScriptLanguage" xml:space="preserve">
+    <value>脚本语言（仅文本）</value>
+  </data>
+  <data name="Form_Ui_ScriptLanguageHint" xml:space="preserve">
+    <value>formula、python 或 vbscript。脚本永远不会执行；条件为公式，其他语言会被转换。</value>
+  </data>
+  <data name="Form_Ui_SearchWatermark" xml:space="preserve">
+    <value>搜索…</value>
+  </data>
+  <data name="Form_Ui_SecretHint" xml:space="preserve">
+    <value>机密值的键（设置 › 机密值，模块“forms”）；密码本身永远不会存储在文件中。</value>
+  </data>
+  <data name="Form_Ui_SerialOpenFailed" xml:space="preserve">
+    <value>无法打开串口 {0}（{1}）。</value>
+  </data>
+  <data name="Form_Ui_SetLockPassword" xml:space="preserve">
+    <value>设置锁定密码…</value>
+  </data>
+  <data name="Form_Ui_SetPassword" xml:space="preserve">
+    <value>设置表单密码…</value>
+  </data>
+  <data name="Form_Ui_SetStartForm" xml:space="preserve">
+    <value>设为启动表单</value>
+  </data>
+  <data name="Form_Ui_Solution" xml:space="preserve">
+    <value>解决方案</value>
+  </data>
+  <data name="Form_Ui_SolutionSummary" xml:space="preserve">
+    <value>{0}：{1} 个标签，{2} 个表单，{3} 个错误，{4} 个警告，启动表单 {5}</value>
+  </data>
+  <data name="Form_Ui_SolutionVariables" xml:space="preserve">
+    <value>解决方案变量</value>
+  </data>
+  <data name="Form_Ui_StartFormMarker" xml:space="preserve">
+    <value>★ {0}</value>
+  </data>
+  <data name="Form_Ui_StationNoTemplates" xml:space="preserve">
+    <value>工作站模板文件夹中没有标签。</value>
+  </data>
+  <data name="Form_Ui_StopEmbedded" xml:space="preserve">
+    <value>停止</value>
+  </data>
+  <data name="Form_Ui_StoreForm" xml:space="preserve">
+    <value>存储表单</value>
+  </data>
+  <data name="Form_Ui_TabCheck" xml:space="preserve">
+    <value>检查</value>
+  </data>
+  <data name="Form_Ui_TabCheckCount" xml:space="preserve">
+    <value>检查（{0}）</value>
+  </data>
+  <data name="Form_Ui_TabEvents" xml:space="preserve">
+    <value>事件</value>
+  </data>
+  <data name="Form_Ui_TabOrderMarkers" xml:space="preserve">
+    <value>显示 Tab 顺序</value>
+  </data>
+  <data name="Form_Ui_TabProperties" xml:space="preserve">
+    <value>属性</value>
+  </data>
+  <data name="Form_Ui_TableStatus" xml:space="preserve">
+    <value>{0} / {1} 条记录</value>
+  </data>
+  <data name="Form_Ui_TemplateHint" xml:space="preserve">
+    <value>带占位符的文本，例如 Batch {0}；用 {1} 和 {2} 表示花括号。</value>
+  </data>
+  <data name="Form_Ui_ToggleEnabled" xml:space="preserve">
+    <value>启用/禁用</value>
+  </data>
+  <data name="Form_Ui_Trace_Error" xml:space="preserve">
+    <value>错误</value>
+  </data>
+  <data name="Form_Ui_Trace_Event" xml:space="preserve">
+    <value>事件</value>
+  </data>
+  <data name="Form_Ui_Trace_Finished" xml:space="preserve">
+    <value>完成</value>
+  </data>
+  <data name="Form_Ui_Trace_LoopEnd" xml:space="preserve">
+    <value>轮次结束</value>
+  </data>
+  <data name="Form_Ui_Trace_LoopStart" xml:space="preserve">
+    <value>轮次</value>
+  </data>
+  <data name="Form_Ui_Trace_Skipped" xml:space="preserve">
+    <value>已跳过</value>
+  </data>
+  <data name="Form_Ui_Trace_Started" xml:space="preserve">
+    <value>开始</value>
+  </data>
+  <data name="Form_Ui_Trace_Value" xml:space="preserve">
+    <value>值</value>
+  </data>
+  <data name="Form_Ui_Trace_Warning" xml:space="preserve">
+    <value>警告</value>
+  </data>
+  <data name="Form_Ui_UndoAction" xml:space="preserve">
+    <value>编辑操作</value>
+  </data>
+  <data name="Form_Ui_UndoMove" xml:space="preserve">
+    <value>移动</value>
+  </data>
+  <data name="Form_Ui_UndoProperty" xml:space="preserve">
+    <value>更改设置</value>
+  </data>
+  <data name="Form_Ui_Ungroup" xml:space="preserve">
+    <value>取消组合</value>
+  </data>
+  <data name="Form_Ui_UnknownObject" xml:space="preserve">
+    <value>未知对象类型“{0}”</value>
+  </data>
+  <data name="Form_Ui_Unlimited" xml:space="preserve">
+    <value>无限制</value>
+  </data>
+  <data name="Form_Ui_UnlockPrompt" xml:space="preserve">
+    <value>锁定密码：</value>
+  </data>
+  <data name="Form_Ui_VariableActionsButton" xml:space="preserve">
+    <value>更改时的操作（{0}）…</value>
+  </data>
+  <data name="Form_Ui_VariableActionsHint" xml:space="preserve">
+    <value>当变量值改变时（在表单中）运行这些操作。</value>
+  </data>
+  <data name="Form_Ui_VariableActionsTitle" xml:space="preserve">
+    <value>更改时的操作 – {0}</value>
+  </data>
+  <data name="Form_Ui_VariableEvents" xml:space="preserve">
+    <value>{0}：更改时的操作（{1}）</value>
+  </data>
+  <data name="Form_Ui_VariableHeader" xml:space="preserve">
+    <value>变量“{0}”</value>
+  </data>
+  <data name="Form_Ui_Variables" xml:space="preserve">
+    <value>变量</value>
+  </data>
+  <data name="Form_Ui_Versions" xml:space="preserve">
+    <value>程序版本 {0}，文件版本 {1}</value>
+  </data>
+  <data name="Form_Value_abortRetryIgnore" xml:space="preserve">
+    <value>中止、重试、忽略</value>
+  </data>
+  <data name="Form_Value_add" xml:space="preserve">
+    <value>添加到所选内容</value>
+  </data>
+  <data name="Form_Value_aliased" xml:space="preserve">
+    <value>无抗锯齿</value>
+  </data>
+  <data name="Form_Value_alphanumeric" xml:space="preserve">
+    <value>字母和数字</value>
+  </data>
+  <data name="Form_Value_antialiased" xml:space="preserve">
+    <value>抗锯齿</value>
+  </data>
+  <data name="Form_Value_any" xml:space="preserve">
+    <value>任意</value>
+  </data>
+  <data name="Form_Value_ascii" xml:space="preserve">
+    <value>ASCII</value>
+  </data>
+  <data name="Form_Value_ascii7" xml:space="preserve">
+    <value>7 位 ASCII</value>
+  </data>
+  <data name="Form_Value_auto" xml:space="preserve">
+    <value>自动</value>
+  </data>
+  <data name="Form_Value_back" xml:space="preserve">
+    <value>背面</value>
+  </data>
+  <data name="Form_Value_background" xml:space="preserve">
+    <value>后台</value>
+  </data>
+  <data name="Form_Value_bold" xml:space="preserve">
+    <value>粗体</value>
+  </data>
+  <data name="Form_Value_bottom" xml:space="preserve">
+    <value>下</value>
+  </data>
+  <data name="Form_Value_bottomLeft" xml:space="preserve">
+    <value>左下</value>
+  </data>
+  <data name="Form_Value_bottomRight" xml:space="preserve">
+    <value>右下</value>
+  </data>
+  <data name="Form_Value_box" xml:space="preserve">
+    <value>方框</value>
+  </data>
+  <data name="Form_Value_center" xml:space="preserve">
+    <value>居中</value>
+  </data>
+  <data name="Form_Value_clear" xml:space="preserve">
+    <value>清除内容</value>
+  </data>
+  <data name="Form_Value_codabar" xml:space="preserve">
+    <value>Codabar</value>
+  </data>
+  <data name="Form_Value_code128" xml:space="preserve">
+    <value>Code 128</value>
+  </data>
+  <data name="Form_Value_code128A" xml:space="preserve">
+    <value>Code 128 A</value>
+  </data>
+  <data name="Form_Value_code128B" xml:space="preserve">
+    <value>Code 128 B</value>
+  </data>
+  <data name="Form_Value_code128C" xml:space="preserve">
+    <value>Code 128 C</value>
+  </data>
+  <data name="Form_Value_code39" xml:space="preserve">
+    <value>Code 39</value>
+  </data>
+  <data name="Form_Value_custom" xml:space="preserve">
+    <value>自定义</value>
+  </data>
+  <data name="Form_Value_data" xml:space="preserve">
+    <value>自有数据</value>
+  </data>
+  <data name="Form_Value_database" xml:space="preserve">
+    <value>数据库</value>
+  </data>
+  <data name="Form_Value_default" xml:space="preserve">
+    <value>设为默认值</value>
+  </data>
+  <data name="Form_Value_defined" xml:space="preserve">
+    <value>按定义</value>
+  </data>
+  <data name="Form_Value_deleteRecord" xml:space="preserve">
+    <value>删除记录</value>
+  </data>
+  <data name="Form_Value_delimited" xml:space="preserve">
+    <value>分隔字段</value>
+  </data>
+  <data name="Form_Value_desktopCenter" xml:space="preserve">
+    <value>桌面中央</value>
+  </data>
+  <data name="Form_Value_digits" xml:space="preserve">
+    <value>数字 0–9</value>
+  </data>
+  <data name="Form_Value_digitsAndUppercase" xml:space="preserve">
+    <value>数字和大写字母</value>
+  </data>
+  <data name="Form_Value_equal" xml:space="preserve">
+    <value>等于</value>
+  </data>
+  <data name="Form_Value_error" xml:space="preserve">
+    <value>错误</value>
+  </data>
+  <data name="Form_Value_even" xml:space="preserve">
+    <value>偶</value>
+  </data>
+  <data name="Form_Value_execute" xml:space="preserve">
+    <value>执行（修改数据）</value>
+  </data>
+  <data name="Form_Value_field" xml:space="preserve">
+    <value>字段值</value>
+  </data>
+  <data name="Form_Value_file" xml:space="preserve">
+    <value>文件</value>
+  </data>
+  <data name="Form_Value_files" xml:space="preserve">
+    <value>文件名</value>
+  </data>
+  <data name="Form_Value_fill" xml:space="preserve">
+    <value>填充</value>
+  </data>
+  <data name="Form_Value_first" xml:space="preserve">
+    <value>第一个对象</value>
+  </data>
+  <data name="Form_Value_fixed" xml:space="preserve">
+    <value>固定</value>
+  </data>
+  <data name="Form_Value_folder" xml:space="preserve">
+    <value>文件夹</value>
+  </data>
+  <data name="Form_Value_fonts" xml:space="preserve">
+    <value>字体名称</value>
+  </data>
+  <data name="Form_Value_form" xml:space="preserve">
+    <value>相对于表单</value>
+  </data>
+  <data name="Form_Value_forms" xml:space="preserve">
+    <value>表单</value>
+  </data>
+  <data name="Form_Value_formula" xml:space="preserve">
+    <value>公式</value>
+  </data>
+  <data name="Form_Value_frame" xml:space="preserve">
+    <value>框架</value>
+  </data>
+  <data name="Form_Value_front" xml:space="preserve">
+    <value>正面</value>
+  </data>
+  <data name="Form_Value_graphics" xml:space="preserve">
+    <value>图形</value>
+  </data>
+  <data name="Form_Value_hexadecimal" xml:space="preserve">
+    <value>十六进制</value>
+  </data>
+  <data name="Form_Value_horizontal" xml:space="preserve">
+    <value>水平</value>
+  </data>
+  <data name="Form_Value_information" xml:space="preserve">
+    <value>信息</value>
+  </data>
+  <data name="Form_Value_insert" xml:space="preserve">
+    <value>插入</value>
+  </data>
+  <data name="Form_Value_interleaved2of5" xml:space="preserve">
+    <value>交叉 25 码</value>
+  </data>
+  <data name="Form_Value_ip" xml:space="preserve">
+    <value>通过 IP</value>
+  </data>
+  <data name="Form_Value_jobFile" xml:space="preserve">
+    <value>作业文件</value>
+  </data>
+  <data name="Form_Value_labels" xml:space="preserve">
+    <value>标签</value>
+  </data>
+  <data name="Form_Value_latin1" xml:space="preserve">
+    <value>Latin-1（Windows-1252）</value>
+  </data>
+  <data name="Form_Value_left" xml:space="preserve">
+    <value>左</value>
+  </data>
+  <data name="Form_Value_letters" xml:space="preserve">
+    <value>字母 A–Z</value>
+  </data>
+  <data name="Form_Value_lower" xml:space="preserve">
+    <value>小写</value>
+  </data>
+  <data name="Form_Value_mark" xml:space="preserve">
+    <value>标记</value>
+  </data>
+  <data name="Form_Value_maximized" xml:space="preserve">
+    <value>最大化</value>
+  </data>
+  <data name="Form_Value_none" xml:space="preserve">
+    <value>无</value>
+  </data>
+  <data name="Form_Value_normal" xml:space="preserve">
+    <value>正常</value>
+  </data>
+  <data name="Form_Value_notEqual" xml:space="preserve">
+    <value>不等于</value>
+  </data>
+  <data name="Form_Value_numericField" xml:space="preserve">
+    <value>数字和负号</value>
+  </data>
+  <data name="Form_Value_object" xml:space="preserve">
+    <value>相对于对象</value>
+  </data>
+  <data name="Form_Value_odd" xml:space="preserve">
+    <value>奇</value>
+  </data>
+  <data name="Form_Value_ok" xml:space="preserve">
+    <value>确定</value>
+  </data>
+  <data name="Form_Value_okCancel" xml:space="preserve">
+    <value>确定、取消</value>
+  </data>
+  <data name="Form_Value_one" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="Form_Value_onePointFive" xml:space="preserve">
+    <value>1.5</value>
+  </data>
+  <data name="Form_Value_padLeft" xml:space="preserve">
+    <value>左侧填充</value>
+  </data>
+  <data name="Form_Value_padRight" xml:space="preserve">
+    <value>右侧填充</value>
+  </data>
+  <data name="Form_Value_printStream" xml:space="preserve">
+    <value>生成打印数据流</value>
+  </data>
+  <data name="Form_Value_printer" xml:space="preserve">
+    <value>发送到打印机</value>
+  </data>
+  <data name="Form_Value_printers" xml:space="preserve">
+    <value>已设置的打印机</value>
+  </data>
+  <data name="Form_Value_python" xml:space="preserve">
+    <value>Python（已转换）</value>
+  </data>
+  <data name="Form_Value_query" xml:space="preserve">
+    <value>查询（读取数据）</value>
+  </data>
+  <data name="Form_Value_question" xml:space="preserve">
+    <value>问题</value>
+  </data>
+  <data name="Form_Value_raised" xml:space="preserve">
+    <value>凸起</value>
+  </data>
+  <data name="Form_Value_raisedBorder" xml:space="preserve">
+    <value>带边框凸起</value>
+  </data>
+  <data name="Form_Value_regex" xml:space="preserve">
+    <value>正则表达式</value>
+  </data>
+  <data name="Form_Value_remove" xml:space="preserve">
+    <value>移除</value>
+  </data>
+  <data name="Form_Value_replace" xml:space="preserve">
+    <value>替换</value>
+  </data>
+  <data name="Form_Value_requestToSend" xml:space="preserve">
+    <value>RTS/CTS</value>
+  </data>
+  <data name="Form_Value_retryCancel" xml:space="preserve">
+    <value>重试、取消</value>
+  </data>
+  <data name="Form_Value_right" xml:space="preserve">
+    <value>右</value>
+  </data>
+  <data name="Form_Value_rowNumber" xml:space="preserve">
+    <value>行号</value>
+  </data>
+  <data name="Form_Value_screenCenter" xml:space="preserve">
+    <value>屏幕中央</value>
+  </data>
+  <data name="Form_Value_semiBold" xml:space="preserve">
+    <value>半粗体</value>
+  </data>
+  <data name="Form_Value_smart" xml:space="preserve">
+    <value>Smart（代码 1–255）</value>
+  </data>
+  <data name="Form_Value_solution" xml:space="preserve">
+    <value>解决方案元素</value>
+  </data>
+  <data name="Form_Value_space" xml:space="preserve">
+    <value>空格</value>
+  </data>
+  <data name="Form_Value_store" xml:space="preserve">
+    <value>存储</value>
+  </data>
+  <data name="Form_Value_storeRecall" xml:space="preserve">
+    <value>存储并生成调用数据</value>
+  </data>
+  <data name="Form_Value_subpixel" xml:space="preserve">
+    <value>子像素</value>
+  </data>
+  <data name="Form_Value_substring" xml:space="preserve">
+    <value>子字符串</value>
+  </data>
+  <data name="Form_Value_sunken" xml:space="preserve">
+    <value>凹陷</value>
+  </data>
+  <data name="Form_Value_sunkenBorder" xml:space="preserve">
+    <value>带边框凹陷</value>
+  </data>
+  <data name="Form_Value_tab" xml:space="preserve">
+    <value>制表符</value>
+  </data>
+  <data name="Form_Value_tcp" xml:space="preserve">
+    <value>TCP/IP</value>
+  </data>
+  <data name="Form_Value_tile" xml:space="preserve">
+    <value>平铺</value>
+  </data>
+  <data name="Form_Value_top" xml:space="preserve">
+    <value>上</value>
+  </data>
+  <data name="Form_Value_topLeft" xml:space="preserve">
+    <value>左上</value>
+  </data>
+  <data name="Form_Value_topRight" xml:space="preserve">
+    <value>右上</value>
+  </data>
+  <data name="Form_Value_trim" xml:space="preserve">
+    <value>修剪</value>
+  </data>
+  <data name="Form_Value_trimEnd" xml:space="preserve">
+    <value>修剪末尾</value>
+  </data>
+  <data name="Form_Value_trimStart" xml:space="preserve">
+    <value>修剪开头</value>
+  </data>
+  <data name="Form_Value_two" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="Form_Value_uniform" xml:space="preserve">
+    <value>等比</value>
+  </data>
+  <data name="Form_Value_uniformFill" xml:space="preserve">
+    <value>等比填充</value>
+  </data>
+  <data name="Form_Value_unique" xml:space="preserve">
+    <value>唯一名称</value>
+  </data>
+  <data name="Form_Value_unlimited" xml:space="preserve">
+    <value>无限制（所有记录）</value>
+  </data>
+  <data name="Form_Value_updateField" xml:space="preserve">
+    <value>更新字段</value>
+  </data>
+  <data name="Form_Value_upper" xml:space="preserve">
+    <value>大写</value>
+  </data>
+  <data name="Form_Value_variable" xml:space="preserve">
+    <value>来自变量</value>
+  </data>
+  <data name="Form_Value_vbscript" xml:space="preserve">
+    <value>VBScript（已转换）</value>
+  </data>
+  <data name="Form_Value_vertical" xml:space="preserve">
+    <value>垂直</value>
+  </data>
+  <data name="Form_Value_wait" xml:space="preserve">
+    <value>等待响应</value>
+  </data>
+  <data name="Form_Value_warning" xml:space="preserve">
+    <value>警告</value>
+  </data>
+  <data name="Form_Value_windows" xml:space="preserve">
+    <value>Windows</value>
+  </data>
+  <data name="Form_Value_xOnXOff" xml:space="preserve">
+    <value>XON/XOFF</value>
+  </data>
+  <data name="Form_Value_yesNo" xml:space="preserve">
+    <value>是、否</value>
+  </data>
+  <data name="Form_Value_yesNoCancel" xml:space="preserve">
+    <value>是、否、取消</value>
+  </data>
+  <data name="Form_Action_runCommandFile" xml:space="preserve">
+    <value>运行命令文件</value>
+  </data>
+  <data name="Form_Prop_templateFolder" xml:space="preserve">
+    <value>模板文件夹</value>
+  </data>
+  <data name="Form_Prop_defaultTemplate" xml:space="preserve">
+    <value>默认模板</value>
+  </data>
+  <data name="Form_Prop_forceTemplate" xml:space="preserve">
+    <value>始终使用此模板</value>
+  </data>
+  <data name="Form_Value_csv" xml:space="preserve">
+    <value>CSV</value>
+  </data>
+  <data name="Form_Value_json" xml:space="preserve">
+    <value>JSON</value>
+  </data>
+  <data name="Form_Value_job" xml:space="preserve">
+    <value>行命令 (JOB)</value>
+  </data>
+  <data name="Form_Value_oracleXml" xml:space="preserve">
+    <value>Oracle WMS XML</value>
+  </data>
+  <data name="Form_Value_sapXml" xml:space="preserve">
+    <value>SAP AII XML</value>
+  </data>
+  <data name="Form_Value_xmlRecords" xml:space="preserve">
+    <value>XML 作为记录</value>
+  </data>
+  <data name="Form_Value_keyValue" xml:space="preserve">
+    <value>名称=值 块</value>
+  </data>
+  <data name="Form_Policy_Program" xml:space="preserve">
+    <value>{0} [{1}]：{2}，参数为 {3}</value>
+  </data>
+  <data name="Form_Policy_NoArguments" xml:space="preserve">
+    <value>（无）</value>
+  </data>
+  <data name="Form_Policy_Argument" xml:space="preserve">
+    <value>“{0}”</value>
+  </data>
+  <data name="Form_Policy_InterpreterWarning" xml:space="preserve">
+    <value>警告：{0} 会执行命令。只有在信任该表单时才允许。</value>
+  </data>
+  <data name="Form_Run_InterpreterValues" xml:space="preserve">
+    <value>{0} 会执行命令；只有在“启动程序”策略设为“允许”时，其参数中才能使用插入的值。</value>
+  </data>
+  <data name="Form_Run_SecretNeedsHttps" xml:space="preserve">
+    <value>登录信息只通过 https 发送，不会通过 http 发送到 {0}。</value>
+  </data>
+  <data name="Form_Policy_SerialStart" xml:space="preserve">
+    <value>表单启动时打开串口 {0} 并发送“{1}”</value>
+  </data>
+  <data name="Form_Ui_LabelNumber" xml:space="preserve">
+    <value>标签 {0}</value>
+  </data>
+  <data name="Form_BuiltIn_StationReady" xml:space="preserve">
+    <value>就绪 – 扫描或输入值，按 Enter 打印。</value>
+  </data>
+  <data name="Form_BuiltIn_StationPrintedDetail" xml:space="preserve">
+    <value>已打印：{0} 张标签 – 扫描 {1}</value>
+  </data>
+  <data name="Form_BuiltIn_WithKey" xml:space="preserve">
+    <value>{0}（{1}）</value>
+  </data>
+  <data name="Form_FormOnly_NoFile" xml:space="preserve">
+    <value>未指定标签文件。请使用 --form-only 和 .plakette 文件的路径启动 Plakette。</value>
+  </data>
+  <data name="Form_FormOnly_FileMissing" xml:space="preserve">
+    <value>文件 {0} 不存在。它可能已被移动、重命名或删除。</value>
+  </data>
+  <data name="Form_FormOnly_NoForm" xml:space="preserve">
+    <value>文件 {0} 不包含表单。</value>
+  </data>
+  <data name="Form_FormOnly_UnknownForm" xml:space="preserve">
+    <value>文件 {0} 中没有表单“{1}”。</value>
+  </data>
+  <data name="Form_FormOnly_ErrorTitle" xml:space="preserve">
+    <value>Plakette – 表单</value>
+  </data>
+  <data name="Form_FormOnly_ErrorHeading" xml:space="preserve">
+    <value>无法启动表单。</value>
+  </data>
+  <data name="Form_FormOnly_NoStartForm" xml:space="preserve">
+    <value>文件 {0} 没有启动表单。请设置启动表单，或指定表单：--form-only=&lt;id&gt;。</value>
+  </data>
+  <data name="Form_Shortcut_Command" xml:space="preserve">
+    <value>创建快捷方式 …</value>
+  </data>
+  <data name="Form_Shortcut_Title" xml:space="preserve">
+    <value>创建快捷方式</value>
+  </data>
+  <data name="Form_Shortcut_Intro" xml:space="preserve">
+    <value>该快捷方式仅启动 {1} 中的表单“{0}”，不显示 Plakette 主窗口。关闭表单即退出 Plakette。</value>
+  </data>
+  <data name="Form_Shortcut_Name" xml:space="preserve">
+    <value>快捷方式名称</value>
+  </data>
+  <data name="Form_Shortcut_Where" xml:space="preserve">
+    <value>位置：{0}</value>
+  </data>
+  <data name="Form_Shortcut_FileHint" xml:space="preserve">
+    <value>快捷方式会打开当前位置的已保存文件。如果移动或重命名该文件，请重新创建快捷方式。</value>
+  </data>
+  <data name="Form_Shortcut_TempHint" xml:space="preserve">
+    <value>该文件位于临时文件夹（{0}）中。系统可能随时删除其中的文件——请将文件保存到永久文件夹，并从那里创建快捷方式。</value>
+  </data>
+  <data name="Form_Shortcut_Create" xml:space="preserve">
+    <value>创建</value>
+  </data>
+  <data name="Form_Shortcut_SaveFirst" xml:space="preserve">
+    <value>请先保存文件——快捷方式会打开已保存的文件。</value>
+  </data>
+  <data name="Form_Shortcut_NoFolder" xml:space="preserve">
+    <value>未找到用于快捷方式的桌面文件夹。</value>
+  </data>
+  <data name="Form_Shortcut_NameMissing" xml:space="preserve">
+    <value>请输入快捷方式名称。</value>
+  </data>
+  <data name="Form_Shortcut_NoProgram" xml:space="preserve">
+    <value>Plakette 程序的路径未知——无法创建快捷方式。</value>
+  </data>
+  <data name="Form_Shortcut_Failed" xml:space="preserve">
+    <value>无法创建快捷方式：{0}</value>
+  </data>
+  <data name="Form_Shortcut_Created" xml:space="preserve">
+    <value>已创建快捷方式：{0}</value>
+  </data>
+  <data name="Form_Shortcut_Description" xml:space="preserve">
+    <value>在 Plakette 中仅打开表单“{0}”</value>
+  </data>
+</root>

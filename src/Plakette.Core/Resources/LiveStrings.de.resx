@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Live_Protocol_Invalid" xml:space="preserve">
+    <value>Die Live-Verbindung hat eine ungültige Nachricht geschickt.</value>
+  </data>
+  <data name="Live_Error_NoApp" xml:space="preserve">
+    <value>Es läuft keine Plakette mit eingeschalteter Live-Verbindung. Starten Sie Plakette und schalten Sie unter Einstellungen › KI-Assistenten die Live-Verbindung ein.</value>
+  </data>
+  <data name="Live_Error_InstanceUnknown" xml:space="preserve">
+    <value>Es läuft keine Plakette „{0}“. Laufende: {1}.</value>
+  </data>
+  <data name="Live_Error_SeveralInstances" xml:space="preserve">
+    <value>Es laufen mehrere Plakette ({0}). Geben Sie instance an, um eine zu wählen (siehe live_status).</value>
+  </data>
+  <data name="Live_Error_OtherInstance" xml:space="preserve">
+    <value>Die Live-Verbindung besteht zu Plakette „{1}“, nicht zu „{0}“. Verbinden Sie sich zuerst mit live_connect mit „{0}“.</value>
+  </data>
+  <data name="Live_Error_Unreachable" xml:space="preserve">
+    <value>Die laufende Plakette hat auf ihrer Live-Verbindung nicht geantwortet (oder ein anderer KI-Assistent ist mit ihr verbunden). Versuchen Sie es erneut mit live_connect.</value>
+  </data>
+  <data name="Live_Error_Lost" xml:space="preserve">
+    <value>Die Live-Verbindung zu Plakette ist beendet (in Plakette getrennt, abgeschaltet oder Plakette geschlossen). Verbinden Sie sich erneut mit live_connect.</value>
+  </data>
+  <data name="Live_Denied_Token" xml:space="preserve">
+    <value>Plakette hat die Verbindung abgelehnt: Das Token passt nicht.</value>
+  </data>
+  <data name="Live_Denied_Process" xml:space="preserve">
+    <value>Plakette hat die Verbindung abgelehnt: Die Gegenseite ist nicht dieses Plakette-Programm desselben Benutzers auf diesem Rechner.</value>
+  </data>
+  <data name="Live_Denied_Server" xml:space="preserve">
+    <value>Die Live-Verbindung wurde nicht benutzt: Das Programm dahinter ist nicht die in ihrer Datei genannte Plakette dieses Benutzers. Es wurde nichts gesendet.</value>
+  </data>
+  <data name="Live_Denied_Hello" xml:space="preserve">
+    <value>Plakette hat die Verbindung abgelehnt: Sie muss mit hello beginnen.</value>
+  </data>
+  <data name="Live_Denied_Version" xml:space="preserve">
+    <value>Plakette hat die Verbindung abgelehnt: Die Version des Protokolls passt nicht. Nehmen Sie für den MCP-Server die Plakette.exe der laufenden App.</value>
+  </data>
+  <data name="Live_Denied_User" xml:space="preserve">
+    <value>Der Benutzer hat die Verbindung in Plakette nicht zugelassen.</value>
+  </data>
+  <data name="Live_Denied_Timeout" xml:space="preserve">
+    <value>Niemand hat die Verbindung in Plakette innerhalb von {0} Sekunden zugelassen; sie wurde abgelehnt.</value>
+  </data>
+  <data name="Live_Busy_Dialog" xml:space="preserve">
+    <value>Plakette zeigt gerade einen Dialog. Versuchen Sie es erneut, wenn er geschlossen ist.</value>
+  </data>
+  <data name="Live_Busy_Gesture" xml:space="preserve">
+    <value>Der Benutzer verschiebt gerade etwas mit der Maus im Designer. Versuchen Sie es gleich noch einmal.</value>
+  </data>
+  <data name="Live_Busy_Revision" xml:space="preserve">
+    <value>Das Etikett in Plakette hat die Revision {0}, nicht {1}: Es wurde inzwischen geändert. Lesen Sie es erneut (label_get mit document "live").</value>
+  </data>
+  <data name="Live_Busy_Password" xml:space="preserve">
+    <value>In Plakette ist ein Passwortdialog offen. Solange er zu sehen ist, gibt es kein Bild des Fensters.</value>
+  </data>
+  <data name="Live_Protected" xml:space="preserve">
+    <value>Das in Plakette geöffnete Etikett ist geschützt oder zum Bearbeiten gesperrt (Kennwortschutz, Bibliothek); der KI-Assistent kann es nur lesen.</value>
+  </data>
+  <data name="Live_Edit_Remote" xml:space="preserve">
+    <value>Die Änderung nennt Dateien auf anderen Rechnern, die nicht vertrauenswürdig sind ({0}). Plakette übernimmt sie nicht (tragen Sie den Rechner in files.trustedHosts ein, wenn er vertrauenswürdig ist).</value>
+  </data>
+  <data name="Live_Open_Remote" xml:space="preserve">
+    <value>Das Etikett nennt Dateien auf anderen Rechnern, die nicht vertrauenswürdig sind ({0}). Der KI-Assistent darf es nicht in Plakette öffnen; öffnen Sie es selbst, wenn Sie ihm vertrauen.</value>
+  </data>
+  <data name="Live_Open_Failed" xml:space="preserve">
+    <value>Plakette konnte „{0}“ nicht öffnen (siehe die Meldung in Plakette).</value>
+  </data>
+  <data name="Live_Save_Failed" xml:space="preserve">
+    <value>Plakette konnte „{0}“ nicht speichern (siehe die Meldung in Plakette).</value>
+  </data>
+  <data name="Live_Save_NoPath" xml:space="preserve">
+    <value>Das Etikett in Plakette hat noch keine Datei. Geben Sie path an (eine .plakette-Datei in einem Schreibordner).</value>
+  </data>
+  <data name="Live_Page_Unknown" xml:space="preserve">
+    <value>Unbekannte Seite „{0}“. Möglich: {1}.</value>
+  </data>
+  <data name="Live_Label_Unknown" xml:space="preserve">
+    <value>Es gibt kein Etikett {0} in der Datei (sie hat {1}; das erste ist 0).</value>
+  </data>
+  <data name="Live_Capture_CanvasHidden" xml:space="preserve">
+    <value>Die Arbeitsfläche ist nicht zu sehen. Zeigen Sie zuerst den Designer (live_show mit page "designer").</value>
+  </data>
+  <data name="Live_Capture_Target" xml:space="preserve">
+    <value>Unbekanntes Ziel „{0}“. Möglich: window, canvas.</value>
+  </data>
+  <data name="Live_Capture_TooLarge" xml:space="preserve">
+    <value>Das Bild des Fensters hat {0} Bytes, mehr als {1}. Fordern Sie mit maxPx ein kleineres an.</value>
+  </data>
+  <data name="Live_EditPrefix" xml:space="preserve">
+    <value>KI: {0}</value>
+  </data>
+  <data name="Live_EditDefault" xml:space="preserve">
+    <value>Etikett ändern</value>
+  </data>
+  <data name="Live_Notice_Edited" xml:space="preserve">
+    <value>{0} (Rückgängig: Strg+Z)</value>
+  </data>
+  <data name="Live_Notice_EditedMac" xml:space="preserve">
+    <value>{0} (Rückgängig: ⌘Z)</value>
+  </data>
+  <data name="Live_Notice_Disconnected" xml:space="preserve">
+    <value>Der KI-Assistent ist getrennt.</value>
+  </data>
+  <data name="Live_Notice_Idle" xml:space="preserve">
+    <value>Der KI-Assistent wurde nach 30 Minuten ohne Nutzung getrennt.</value>
+  </data>
+  <data name="Live_Notice_NotOffered" xml:space="preserve">
+    <value>Die Live-Verbindung für KI-Assistenten wird nicht angeboten: Der Ordner „{0}“ ließ sich nicht sicher anlegen.</value>
+  </data>
+  <data name="Live_Indicator_Connected" xml:space="preserve">
+    <value>KI verbunden – {0}</value>
+  </data>
+  <data name="Live_Indicator_Disconnect" xml:space="preserve">
+    <value>Trennen</value>
+  </data>
+  <data name="Live_Indicator_Tip" xml:space="preserve">
+    <value>Ein KI-Assistent kann das geöffnete Etikett lesen und ändern, Seiten wechseln und Bilder dieses Fensters aufnehmen. Jede Änderung lässt sich rückgängig machen (Strg+Z). Trennen beendet das.</value>
+  </data>
+  <data name="Live_Consent_Title" xml:space="preserve">
+    <value>KI-Assistent zulassen?</value>
+  </data>
+  <data name="Live_Consent_Text" xml:space="preserve">
+    <value>{0} möchte Plakette bedienen: geöffnetes Etikett lesen und ändern, Seiten wechseln, Bilder dieses Fensters.</value>
+  </data>
+  <data name="Live_Consent_Hint" xml:space="preserve">
+    <value>Lassen Sie es nur zu, wenn Sie das selbst veranlasst haben. Die Erlaubnis endet mit der Verbindung und wird nie gemerkt. Ohne Antwort innerhalb von {0} Sekunden wird die Anfrage abgelehnt.</value>
+  </data>
+  <data name="Live_Consent_Allow" xml:space="preserve">
+    <value>Für diese Sitzung zulassen</value>
+  </data>
+  <data name="Live_Consent_Deny" xml:space="preserve">
+    <value>Ablehnen</value>
+  </data>
+  <data name="Live_Settings_Section" xml:space="preserve">
+    <value>KI-Assistenten</value>
+  </data>
+  <data name="Live_Settings_Note" xml:space="preserve">
+    <value>KI-Assistenten wie Claude Code bedienen Plakette über den MCP-Server Plakette.exe mcp. Diese Schalter sind Leitplanken, keine Sicherheitsgrenze: Ein Assistent, der Programme starten kann, kann auch die Befehlszeile aufrufen.</value>
+  </data>
+  <data name="Live_Settings_Enabled" xml:space="preserve">
+    <value>KI-Assistenten erlauben</value>
+  </data>
+  <data name="Live_Settings_EnabledDesc" xml:space="preserve">
+    <value>Aus: Jede Anfrage eines KI-Assistenten wird abgelehnt, und die Live-Verbindung ist geschlossen.</value>
+  </data>
+  <data name="Live_Settings_Live" xml:space="preserve">
+    <value>Live-Verbindung zu dieser App</value>
+  </data>
+  <data name="Live_Settings_LiveDesc" xml:space="preserve">
+    <value>Ein KI-Assistent darf sich mit der laufenden Plakette verbinden, nachdem Sie es jedes Mal zugelassen haben: geöffnetes Etikett lesen und ändern (jede Änderung ist ein Rückgängig-Schritt), Seiten wechseln, Bilder dieses Fensters. Aus beendet eine Verbindung.</value>
+  </data>
+  <data name="Live_Settings_AllowWrite" xml:space="preserve">
+    <value>Speichern und exportieren</value>
+  </data>
+  <data name="Live_Settings_AllowWriteDesc" xml:space="preserve">
+    <value>KI-Assistenten dürfen Etiketten speichern und Dateien exportieren, nur in die Schreibordner.</value>
+  </data>
+  <data name="Live_Settings_Folders" xml:space="preserve">
+    <value>Schreibordner</value>
+  </data>
+  <data name="Live_Settings_FoldersDesc" xml:space="preserve">
+    <value>Die einzigen Ordner, in die KI-Assistenten schreiben dürfen.</value>
+  </data>
+  <data name="Live_Settings_FoldersDefault" xml:space="preserve">
+    <value>Keine eingestellt: der Etikettenordner (falls eingestellt), der Ordner plakette-ki und der Projektordner von Claude Code.</value>
+  </data>
+  <data name="Live_Settings_FolderAdd" xml:space="preserve">
+    <value>Ordner hinzufügen</value>
+  </data>
+  <data name="Live_Settings_FolderRemove" xml:space="preserve">
+    <value>Entfernen</value>
+  </data>
+  <data name="Live_Settings_ReadData" xml:space="preserve">
+    <value>Datenbankinhalte lesen</value>
+  </data>
+  <data name="Live_Settings_ReadDataDesc" xml:space="preserve">
+    <value>KI-Assistenten dürfen Datensätze aus Datenbanken und den Text verknüpfter Dateien lesen (Vorschau, Daten, Druck).</value>
+  </data>
+  <data name="Live_Settings_AllowPrint" xml:space="preserve">
+    <value>Drucken</value>
+  </data>
+  <data name="Live_Settings_AllowPrintDesc" xml:space="preserve">
+    <value>KI-Assistenten dürfen drucken und den Zustand von Druckern abfragen. Gilt, nachdem der MCP-Server neu gestartet wurde (in Claude Code: /mcp).</value>
+  </data>
+  <data name="Live_Settings_MaxQuantity" xml:space="preserve">
+    <value>Höchstens Etiketten je Druck</value>
+  </data>
+  <data name="Live_Settings_MaxQuantityDesc" xml:space="preserve">
+    <value>Etiketten eines Drucks über einen KI-Assistenten: Menge × Kopien; bei einem Etikett mit Datensatz die Etiketten dieses Datensatzes × Kopien.</value>
+  </data>
+  <data name="Live_Settings_Setup" xml:space="preserve">
+    <value>In Claude Code einrichten</value>
+  </data>
+  <data name="Live_Settings_SetupDesc" xml:space="preserve">
+    <value>Führen Sie den Befehl einmal in einem Terminal aus oder tragen Sie den Ausschnitt in die .mcp.json eines Projekts ein. Plakette ändert selbst keine Konfiguration.</value>
+  </data>
+  <data name="Live_Settings_Copy" xml:space="preserve">
+    <value>Kopieren</value>
+  </data>
+  <data name="Live_Settings_Copied" xml:space="preserve">
+    <value>Die Anleitung ist in der Zwischenablage.</value>
+  </data>
+  <data name="Live_Settings_Privacy" xml:space="preserve">
+    <value>Datenschutz: Plakette selbst sendet nichts und hat keinen Schlüssel für KI-Dienste. Was ein KI-Assistent liest (Etiketten, Bilder dieses Fensters), geht über den Assistenten an seinen Anbieter, bei Claude Code an Anthropic.</value>
+  </data>
+</root>

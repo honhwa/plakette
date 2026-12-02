@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <!-- Spanisch (es): maschinell vorübersetzt (Claude, 2026-12-01), Fachbegriffe nach docs/glossary.csv.
+       NOCH NICHT GEGENGELESEN – vor dem ersten öffentlichen Release liest ein Muttersprachler jede Zeile gegen.
+       Schlüssel und Platzhalter wie in der englischen Datei; LocalizationTests prüft beides. -->
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="PtRaster_Language" xml:space="preserve">
+    <value>Brother P-touch ráster</value>
+  </data>
+  <data name="PtRaster_FileType" xml:space="preserve">
+    <value>Archivo ráster Brother P-touch</value>
+  </data>
+  <data name="PtRaster_Profile_P710bt" xml:space="preserve">
+    <value>Brother PT-P710BT, cintas 6–24 mm</value>
+  </data>
+  <data name="PtRaster_Profile_Hint" xml:space="preserve">
+    <value>Modo ráster, siempre 180 ppp (la resolución de la etiqueta solo cuenta para las fuentes de impresora y los patrones de relleno). La altura de la etiqueta es el ancho de la cinta (TZe 6, 9, 12, 18 o 24 mm), el ancho de la etiqueta es la longitud a lo largo de la cinta (5 a 400 mm). Los bordes de la cinta y 2 mm al principio y al final de cada etiqueta no son imprimibles; una etiqueta de menos de 24,5 mm sale en un trozo de 24,5 mm. Corta después de cada etiqueta o al final del trabajo. Consulta de estado (cinta, errores) solo al enviar directamente por USB.</value>
+  </data>
+  <data name="PtRaster_Error_Setting" xml:space="preserve">
+    <value>Etiqueta: el ajuste «{0}» no se imprime en Brother P-touch ráster: {1}</value>
+  </data>
+  <data name="PtRaster_Reason_Dpi" xml:space="preserve">
+    <value>{1} ppp no es una resolución de etiquetas ({2} ppp); Brother P-touch imprime siempre a {0} ppp.</value>
+  </data>
+  <data name="PtRaster_Reason_Media" xml:space="preserve">
+    <value>Las cintas P-touch son material continuo; ajuste el tipo de material a material continuo.</value>
+  </data>
+  <data name="PtRaster_Reason_Darkness" xml:space="preserve">
+    <value>Los comandos ráster no tienen oscuridad; deje la oscuridad en el ajuste de la impresora.</value>
+  </data>
+  <data name="PtRaster_Reason_Speed" xml:space="preserve">
+    <value>Los comandos ráster no tienen velocidad de impresión; deje la velocidad de impresión en el ajuste de la impresora.</value>
+  </data>
+  <data name="PtRaster_Reason_Tape" xml:space="preserve">
+    <value>La altura de etiqueta {0} mm no corresponde a ninguna cinta. En Brother P-touch la altura de la etiqueta es el ancho de la cinta: {1}.</value>
+  </data>
+  <data name="PtRaster_Reason_Length" xml:space="preserve">
+    <value>Una etiqueta en cinta P-touch debe medir de {0} a {1} mm de largo; su longitud es el ancho de la etiqueta (etiqueta: {2} mm).</value>
+  </data>
+  <data name="PtRaster_Reason_CutMode" xml:space="preserve">
+    <value>Brother PT-P710BT solo corta después de cada etiqueta o al final del trabajo.</value>
+  </data>
+  <data name="PtRaster_Reason_CutCount" xml:space="preserve">
+    <value>Brother PT-P710BT no puede cortar cada {0} etiquetas, solo después de cada etiqueta (1).</value>
+  </data>
+  <data name="PtRaster_Reason_CutCondition" xml:space="preserve">
+    <value>Brother P-touch no puede cortar según una condición.</value>
+  </data>
+  <data name="PtRaster_Tape" xml:space="preserve">
+    <value>cinta de {0} mm</value>
+  </data>
+  <data name="PtRaster_Error_Margin" xml:space="preserve">
+    <value>Brother P-touch ráster: hay algo negro en el margen no imprimible ({0}, a {1} mm de la izquierda y {2} mm de arriba). Solo se imprimen de {3} a {4} mm a lo largo y de {5} a {6} mm a lo ancho de la etiqueta; desplace el contenido hacia dentro.</value>
+  </data>
+  <data name="PtRaster_Error_OffsetOutside" xml:space="preserve">
+    <value>Brother P-touch ráster: el desplazamiento ({1} mm a la derecha, {2} mm hacia abajo) saca de la etiqueta toda el área de impresión de {0}, por lo que no se puede imprimir nada de la etiqueta. Reduzca «Desplazamiento a la derecha» o «Desplazamiento hacia abajo» en la configuración de la etiqueta.</value>
+  </data>
+  <data name="PtRaster_Ui_TestTape" xml:space="preserve">
+    <value>Cinta de la etiqueta de prueba</value>
+  </data>
+  <data name="PtRaster_Ui_TestTapeTip" xml:space="preserve">
+    <value>Ancho de la cinta cargada en la impresora; la etiqueta de prueba se diseña para ella. Aún no se ha comprobado si la impresora rechaza otra cinta, así que cargue esta cinta antes de imprimir la etiqueta de prueba.</value>
+  </data>
+  <data name="PtRaster_Ui_TestTip" xml:space="preserve">
+    <value>Envía una etiqueta de prueba ({0} mm en {1}, {2} ppp) a esta impresora; cargue antes esta cinta</value>
+  </data>
+  <data name="PtRaster_Usb_Media_Laminated" xml:space="preserve">
+    <value>laminada</value>
+  </data>
+  <data name="PtRaster_Usb_Media_NonLaminated" xml:space="preserve">
+    <value>no laminada</value>
+  </data>
+  <data name="PtRaster_Usb_Media_HeatShrink21" xml:space="preserve">
+    <value>tubo termorretráctil 2:1</value>
+  </data>
+  <data name="PtRaster_Usb_Media_HeatShrink31" xml:space="preserve">
+    <value>tubo termorretráctil 3:1</value>
+  </data>
+  <data name="PtRaster_Usb_Media_Unknown" xml:space="preserve">
+    <value>tipo de cinta desconocido ({0})</value>
+  </data>
+  <data name="PtRaster_Usb_Color_White" xml:space="preserve">
+    <value>blanco</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Other" xml:space="preserve">
+    <value>otro color</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Clear" xml:space="preserve">
+    <value>transparente</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Red" xml:space="preserve">
+    <value>rojo</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Blue" xml:space="preserve">
+    <value>azul</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Yellow" xml:space="preserve">
+    <value>amarillo</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Green" xml:space="preserve">
+    <value>verde</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Black" xml:space="preserve">
+    <value>negro</value>
+  </data>
+  <data name="PtRaster_Usb_Color_ClearWhiteText" xml:space="preserve">
+    <value>transparente (texto blanco)</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Gold" xml:space="preserve">
+    <value>dorado</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Silver" xml:space="preserve">
+    <value>plateado</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Orange" xml:space="preserve">
+    <value>naranja</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Pink" xml:space="preserve">
+    <value>rosa</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Gray" xml:space="preserve">
+    <value>gris claro</value>
+  </data>
+  <data name="PtRaster_Usb_Color_LimeGreen" xml:space="preserve">
+    <value>verde lima</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Cleaning" xml:space="preserve">
+    <value>cinta de limpieza</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Stencil" xml:space="preserve">
+    <value>cinta de plantilla</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Incompatible" xml:space="preserve">
+    <value>no compatible</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Unknown" xml:space="preserve">
+    <value>desconocido ({0})</value>
+  </data>
+  <data name="PtRaster_Usb_Style_Matte" xml:space="preserve">
+    <value>{0}, mate</value>
+  </data>
+  <data name="PtRaster_Usb_Style_Satin" xml:space="preserve">
+    <value>{0}, satinado</value>
+  </data>
+  <data name="PtRaster_Usb_Style_Fluorescent" xml:space="preserve">
+    <value>{0}, fluorescente</value>
+  </data>
+  <data name="PtRaster_Usb_Style_HeatShrink" xml:space="preserve">
+    <value>{0} (tubo termorretráctil)</value>
+  </data>
+  <data name="PtRaster_Usb_Style_FlexId" xml:space="preserve">
+    <value>{0} (cinta flexible)</value>
+  </data>
+  <data name="PtRaster_Usb_Error_NoMedia" xml:space="preserve">
+    <value>no hay cinta</value>
+  </data>
+  <data name="PtRaster_Usb_Error_CutterJam" xml:space="preserve">
+    <value>cortador atascado</value>
+  </data>
+  <data name="PtRaster_Usb_Error_WeakBatteries" xml:space="preserve">
+    <value>batería baja</value>
+  </data>
+  <data name="PtRaster_Usb_Error_HighVoltage" xml:space="preserve">
+    <value>adaptador de corriente incorrecto (tensión demasiado alta)</value>
+  </data>
+  <data name="PtRaster_Usb_Error_WrongMedia" xml:space="preserve">
+    <value>cinta incorrecta: cambie la cinta</value>
+  </data>
+  <data name="PtRaster_Usb_Error_CoverOpen" xml:space="preserve">
+    <value>tapa abierta</value>
+  </data>
+  <data name="PtRaster_Usb_Error_Overheating" xml:space="preserve">
+    <value>sobrecalentada</value>
+  </data>
+  <data name="PtRaster_Usb_Error_Other" xml:space="preserve">
+    <value>código de error {0}</value>
+  </data>
+  <data name="PtRaster_Usb_Error_Incompatible" xml:space="preserve">
+    <value>cinta no compatible</value>
+  </data>
+  <data name="PtRaster_Usb_Error_TurnedOff" xml:space="preserve">
+    <value>la impresora se apagó</value>
+  </data>
+  <data name="PtRaster_Usb_Error_DuringPrint" xml:space="preserve">
+    <value>error al imprimir</value>
+  </data>
+  <data name="PtRaster_Usb_PrinterError" xml:space="preserve">
+    <value>La impresora P-touch «{0}» informa: {1}. No se imprimió nada.</value>
+  </data>
+  <data name="PtRaster_Usb_WrongTape" xml:space="preserve">
+    <value>La impresora P-touch «{0}» tiene cargada una {1}, pero la etiqueta necesita una {2}. Cargue esa cinta o adapte la etiqueta a la cinta cargada. No se imprimió nada.</value>
+  </data>
+  <data name="PtRaster_Usb_NotFound" xml:space="preserve">
+    <value>No se encontró la impresora P-touch «{0}» en el puerto USB {1}. Compruebe que esté encendida y conectada con el cable USB. No se imprimió nada.</value>
+  </data>
+  <data name="PtRaster_Usb_UnknownDevice" xml:space="preserve">
+    <value>En el puerto USB {1} de «{0}» hay un dispositivo que Plakette no reconoce como impresora P-touch (fabricante {2}, producto {3}); no se envió nada. Plakette solo envía directamente a la Brother PT-P710BT. Desactive «Enviar directamente por USB» en la tarjeta de la impresora para imprimir mediante la cola de Windows.</value>
+  </data>
+  <data name="PtRaster_Usb_Busy" xml:space="preserve">
+    <value>No se puede abrir la impresora P-touch «{0}» en el puerto USB {1}: {2} ¿La está usando ahora otro programa o la cola de impresión de Windows? No se imprimió nada.</value>
+  </data>
+  <data name="PtRaster_Usb_NoAnswer" xml:space="preserve">
+    <value>La impresora P-touch «{0}» no respondió a la consulta de estado por USB. ¿Está encendida? No se imprimió nada.</value>
+  </data>
+  <data name="PtRaster_Usb_Unreadable" xml:space="preserve">
+    <value>La impresora P-touch «{0}» envió una respuesta que Plakette no puede leer ({1}). No se imprimió nada.</value>
+  </data>
+  <data name="PtRaster_Usb_WriteTimeout" xml:space="preserve">
+    <value>La impresora P-touch «{0}» no aceptó los datos en {1} segundos; el trabajo se detuvo.</value>
+  </data>
+  <data name="PtRaster_Usb_WriteFailed" xml:space="preserve">
+    <value>Error al enviar a la impresora P-touch «{0}» por USB: {1}</value>
+  </data>
+  <data name="PtRaster_Usb_DirectOff" xml:space="preserve">
+    <value>«Enviar directamente por USB» está desactivado para «{0}»; Plakette imprime mediante la cola de Windows y no puede consultar la impresora.</value>
+  </data>
+  <data name="PtRaster_Usb_NotAvailable" xml:space="preserve">
+    <value>El envío directo por USB solo está disponible en Windows; «{0}» se imprime mediante la cola del sistema.</value>
+  </data>
+  <data name="PtRaster_Usb_NotUsbPort" xml:space="preserve">
+    <value>La cola de «{0}» no está en un puerto USB (puerto: {1}); Plakette imprime mediante la cola de Windows y no puede consultar la impresora.</value>
+  </data>
+  <data name="PtRaster_Usb_Report_Device" xml:space="preserve">
+    <value>Directamente por USB ({0}, {1})</value>
+  </data>
+  <data name="PtRaster_Usb_Report_Tape" xml:space="preserve">
+    <value>Cinta: {0}, {1}; color de la cinta {2}, color del texto {3}</value>
+  </data>
+  <data name="PtRaster_Usb_Report_Ready" xml:space="preserve">
+    <value>Lista</value>
+  </data>
+  <data name="PtRaster_Usb_Ui_Direct" xml:space="preserve">
+    <value>Enviar directamente por USB (sin el servicio de impresión de Windows)</value>
+  </data>
+  <data name="PtRaster_Usb_Ui_DirectTip" xml:space="preserve">
+    <value>Para una impresora P-touch en un puerto USB: Plakette escribe el trabajo directamente en la impresora, comprueba antes la cinta cargada y los errores y espera hasta que la etiqueta se imprime. Desactivado: el trabajo pasa por la cola de impresión de Windows y el controlador de Brother.</value>
+  </data>
+  <data name="PtRaster_Usb_Ui_Querying" xml:space="preserve">
+    <value>Consultando la impresora por USB…</value>
+  </data>
+  <data name="PtRaster_Usb_Ui_QueryTip" xml:space="preserve">
+    <value>Lee la cinta cargada (ancho, tipo, colores) y los errores directamente por USB; no se imprime nada. La cinta de la etiqueta de prueba se ajusta a la cinta cargada.</value>
+  </data>
+</root>

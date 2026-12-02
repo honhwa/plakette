@@ -1,0 +1,434 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Canvas_History_Change" xml:space="preserve">
+    <value>Eigenschaft ändern</value>
+  </data>
+  <data name="Canvas_History_Rename" xml:space="preserve">
+    <value>{0} umbenennen</value>
+  </data>
+  <data name="Canvas_History_Add" xml:space="preserve">
+    <value>{0} einfügen</value>
+  </data>
+  <data name="Canvas_History_Delete" xml:space="preserve">
+    <value>{0} löschen</value>
+  </data>
+  <data name="Canvas_History_DeleteMany" xml:space="preserve">
+    <value>{0} Elemente löschen</value>
+  </data>
+  <data name="Canvas_History_Duplicate" xml:space="preserve">
+    <value>{0} duplizieren</value>
+  </data>
+  <data name="Canvas_History_DuplicateMany" xml:space="preserve">
+    <value>{0} Elemente duplizieren</value>
+  </data>
+  <data name="Canvas_History_Move" xml:space="preserve">
+    <value>{0} verschieben</value>
+  </data>
+  <data name="Canvas_History_MoveMany" xml:space="preserve">
+    <value>{0} Elemente verschieben</value>
+  </data>
+  <data name="Canvas_History_Rotate" xml:space="preserve">
+    <value>{0} drehen</value>
+  </data>
+  <data name="Canvas_History_RotateMany" xml:space="preserve">
+    <value>{0} Elemente drehen</value>
+  </data>
+  <data name="Canvas_History_Resize" xml:space="preserve">
+    <value>Größe von {0} ändern</value>
+  </data>
+  <data name="Canvas_History_ResizeMany" xml:space="preserve">
+    <value>Größe von {0} Elementen ändern</value>
+  </data>
+  <data name="Canvas_History_Anchor" xml:space="preserve">
+    <value>Ankerpunkt von {0} setzen</value>
+  </data>
+  <data name="Canvas_History_SetText" xml:space="preserve">
+    <value>Textinhalt setzen</value>
+  </data>
+  <data name="Canvas_History_Cut" xml:space="preserve">
+    <value>{0} ausschneiden</value>
+  </data>
+  <data name="Canvas_History_CutMany" xml:space="preserve">
+    <value>{0} Elemente ausschneiden</value>
+  </data>
+  <data name="Canvas_History_Paste" xml:space="preserve">
+    <value>{0} einfügen (Zwischenablage)</value>
+  </data>
+  <data name="Canvas_History_PasteMany" xml:space="preserve">
+    <value>{0} Elemente einfügen (Zwischenablage)</value>
+  </data>
+  <data name="Canvas_History_PasteText" xml:space="preserve">
+    <value>Text einfügen (Zwischenablage)</value>
+  </data>
+  <data name="Canvas_History_PasteImage" xml:space="preserve">
+    <value>Bild einfügen (Zwischenablage)</value>
+  </data>
+  <data name="Canvas_History_ApplyFormat" xml:space="preserve">
+    <value>Format übertragen</value>
+  </data>
+  <data name="Canvas_Marker_DataSource" xml:space="preserve">
+    <value>{{ }}</value>
+  </data>
+  <data name="Canvas_Marker_Counter" xml:space="preserve">
+    <value>#</value>
+  </data>
+  <data name="Canvas_Marker_PrinterElement" xml:space="preserve">
+    <value>D</value>
+  </data>
+  <data name="Canvas_Marker_Graphic" xml:space="preserve">
+    <value>G</value>
+  </data>
+  <data name="Canvas_Hover_Name" xml:space="preserve">
+    <value>Objektname: {0}</value>
+  </data>
+  <data name="Canvas_Hover_DataSource" xml:space="preserve">
+    <value>Datenquelle: {0}</value>
+  </data>
+  <data name="Canvas_Hint_Constrain" xml:space="preserve">
+    <value>Umschalt halten: nur waagerecht oder senkrecht verschieben.</value>
+  </data>
+  <data name="Canvas_Hint_KeepAspect" xml:space="preserve">
+    <value>Umschalt halten: Seitenverhältnis beim Ändern der Größe beibehalten.</value>
+  </data>
+  <data name="Canvas_Command_UndoList" xml:space="preserve">
+    <value>Mehrere Schritte rückgängig</value>
+  </data>
+  <data name="Canvas_Command_RedoList" xml:space="preserve">
+    <value>Mehrere Schritte wiederholen</value>
+  </data>
+  <data name="Canvas_Command_Cut" xml:space="preserve">
+    <value>Ausschneiden</value>
+  </data>
+  <data name="Canvas_Command_CutTip" xml:space="preserve">
+    <value>Ausschneiden (Strg+X)</value>
+  </data>
+  <data name="Canvas_Command_Copy" xml:space="preserve">
+    <value>Kopieren</value>
+  </data>
+  <data name="Canvas_Command_CopyTip" xml:space="preserve">
+    <value>Kopieren (Strg+C)</value>
+  </data>
+  <data name="Canvas_Command_Paste" xml:space="preserve">
+    <value>Einfügen</value>
+  </data>
+  <data name="Canvas_Command_PasteTip" xml:space="preserve">
+    <value>Einfügen (Strg+V; an der Mausposition)</value>
+  </data>
+  <data name="Canvas_Command_FormatPainter" xml:space="preserve">
+    <value>Format übertragen</value>
+  </data>
+  <data name="Canvas_Command_FormatPainterTip" xml:space="preserve">
+    <value>Format übertragen: Stil des gewählten Objekts aufnehmen und auf andere Objekte klicken (Strg+Umschalt+C / Strg+Umschalt+V, Esc beendet)</value>
+  </data>
+  <data name="Canvas_Command_CopyFormat" xml:space="preserve">
+    <value>Format aufnehmen</value>
+  </data>
+  <data name="Canvas_Command_ApplyFormat" xml:space="preserve">
+    <value>Format übertragen</value>
+  </data>
+  <data name="Canvas_Command_CopyDocument" xml:space="preserve">
+    <value>Ganzes Etikett kopieren</value>
+  </data>
+  <data name="Canvas_Command_EditText" xml:space="preserve">
+    <value>Text bearbeiten</value>
+  </data>
+  <data name="Canvas_Command_Properties" xml:space="preserve">
+    <value>Eigenschaften</value>
+  </data>
+  <data name="Canvas_Command_RotateTip" xml:space="preserve">
+    <value>Um 90° drehen (Strg+R); frei drehen mit dem runden Anfasser</value>
+  </data>
+  <data name="Canvas_Command_DuplicateTip" xml:space="preserve">
+    <value>Duplizieren (Strg+D)</value>
+  </data>
+  <data name="Canvas_Command_DeleteTip" xml:space="preserve">
+    <value>Löschen (Entf)</value>
+  </data>
+  <data name="Canvas_Command_View" xml:space="preserve">
+    <value>Ansicht</value>
+  </data>
+  <data name="Canvas_Command_ZoomIn" xml:space="preserve">
+    <value>Vergrößern</value>
+  </data>
+  <data name="Canvas_Command_ZoomInTip" xml:space="preserve">
+    <value>Vergrößern (Strg+Num+, Strg+Mausrad)</value>
+  </data>
+  <data name="Canvas_Command_ZoomOut" xml:space="preserve">
+    <value>Verkleinern</value>
+  </data>
+  <data name="Canvas_Command_ZoomOutTip" xml:space="preserve">
+    <value>Verkleinern (Strg+Num−, Strg+Mausrad)</value>
+  </data>
+  <data name="Canvas_Command_FitTip" xml:space="preserve">
+    <value>Ganzes Etikett (Strg+0)</value>
+  </data>
+  <data name="Canvas_Command_FitObjects" xml:space="preserve">
+    <value>Alle Objekte</value>
+  </data>
+  <data name="Canvas_Command_RotateView" xml:space="preserve">
+    <value>Ansicht drehen</value>
+  </data>
+  <data name="Canvas_Command_RotateViewTip" xml:space="preserve">
+    <value>Ansicht um 90° drehen (der Druck ändert sich nicht)</value>
+  </data>
+  <data name="Canvas_FormatPainter_PickFirst" xml:space="preserve">
+    <value>Zuerst das Objekt wählen, dessen Format übertragen werden soll.</value>
+  </data>
+  <data name="Canvas_Paste_Nothing" xml:space="preserve">
+    <value>Die Zwischenablage enthält nichts, was sich auf ein Etikett einfügen lässt.</value>
+  </data>
+  <data name="Canvas_Anchor_TopLeft" xml:space="preserve">
+    <value>Oben links</value>
+  </data>
+  <data name="Canvas_Anchor_TopCenter" xml:space="preserve">
+    <value>Oben Mitte</value>
+  </data>
+  <data name="Canvas_Anchor_TopRight" xml:space="preserve">
+    <value>Oben rechts</value>
+  </data>
+  <data name="Canvas_Anchor_MiddleLeft" xml:space="preserve">
+    <value>Mitte links</value>
+  </data>
+  <data name="Canvas_Anchor_Center" xml:space="preserve">
+    <value>Mitte</value>
+  </data>
+  <data name="Canvas_Anchor_MiddleRight" xml:space="preserve">
+    <value>Mitte rechts</value>
+  </data>
+  <data name="Canvas_Anchor_BottomLeft" xml:space="preserve">
+    <value>Unten links</value>
+  </data>
+  <data name="Canvas_Anchor_BottomCenter" xml:space="preserve">
+    <value>Unten Mitte</value>
+  </data>
+  <data name="Canvas_Anchor_BottomRight" xml:space="preserve">
+    <value>Unten rechts</value>
+  </data>
+  <data name="Canvas_Props_Angle" xml:space="preserve">
+    <value>Drehwinkel</value>
+  </data>
+  <data name="Canvas_Props_AngleSlider" xml:space="preserve">
+    <value>Drehwinkel (Schieberegler)</value>
+  </data>
+  <data name="Canvas_Props_Anchor" xml:space="preserve">
+    <value>Ankerpunkt</value>
+  </data>
+  <data name="Canvas_Props_KeepAspect" xml:space="preserve">
+    <value>Seitenverhältnis beibehalten</value>
+  </data>
+  <data name="Canvas_Props_Visible" xml:space="preserve">
+    <value>Sichtbar</value>
+  </data>
+  <data name="Canvas_Props_Printable" xml:space="preserve">
+    <value>Druckbar</value>
+  </data>
+  <data name="Canvas_Props_RelativeHint" xml:space="preserve">
+    <value>Relativ positioniert: X und Y zeigen die berechnete Lage.</value>
+  </data>
+  <data name="Canvas_Props_Shared" xml:space="preserve">
+    <value>Gemeinsame Eigenschaften</value>
+  </data>
+  <data name="Canvas_Props_Mixed" xml:space="preserve">
+    <value>verschieden</value>
+  </data>
+  <data name="Canvas_Props_NoShared" xml:space="preserve">
+    <value>Keine weiteren gemeinsamen Eigenschaften der gewählten Objekte.</value>
+  </data>
+  <data name="Canvas_Hint_Nothing" xml:space="preserve">
+    <value>Nichts gewählt. Ein Objekt oder ein Werkzeug anklicken; die Tastenkürzel stehen in der Anleitung.</value>
+  </data>
+  <data name="Canvas_Hint_Selected" xml:space="preserve">
+    <value>Pfeiltasten verschieben, mit Strg in kleinen Schritten; Umschalt+Pfeiltasten ändern die Größe. Doppelklick oder Eingabe zeigt die Eigenschaften.</value>
+  </data>
+  <data name="Canvas_Hint_Text" xml:space="preserve">
+    <value>F2 bearbeitet den Text direkt auf dem Etikett, ebenso Strg+Doppelklick.</value>
+  </data>
+  <data name="Canvas_Hint_Group" xml:space="preserve">
+    <value>Doppelklick auf die Gruppe wählt ihre Mitglieder; Esc verlässt sie wieder.</value>
+  </data>
+  <data name="Canvas_Hint_Tool" xml:space="preserve">
+    <value>Auf das Etikett klicken zum Einfügen oder einen Rahmen aufziehen; Esc bricht ab.</value>
+  </data>
+  <data name="Canvas_Hint_FormatPainter" xml:space="preserve">
+    <value>Die Objekte anklicken, die das Format bekommen sollen; Esc beendet.</value>
+  </data>
+  <data name="Canvas_Hint_Inline" xml:space="preserve">
+    <value>Eingabe übernimmt den Text, Umschalt+Eingabe beginnt eine neue Zeile, Esc beendet die Bearbeitung.</value>
+  </data>
+  <data name="Canvas_History_AddPage" xml:space="preserve">
+    <value>Seite {0} anlegen</value>
+  </data>
+  <data name="Canvas_History_RemovePage" xml:space="preserve">
+    <value>Seite {0} entfernen</value>
+  </data>
+  <data name="Canvas_History_AddLabel" xml:space="preserve">
+    <value>Etikett anlegen</value>
+  </data>
+  <data name="Canvas_History_RemoveLabel" xml:space="preserve">
+    <value>Etikett entfernen</value>
+  </data>
+  <data name="Canvas_Inline_Name" xml:space="preserve">
+    <value>Text auf dem Etikett</value>
+  </data>
+  <data name="Canvas_Inline_Placeholder" xml:space="preserve">
+    <value>Text eingeben …</value>
+  </data>
+  <data name="Canvas_Markers_Name" xml:space="preserve">
+    <value>Objektname</value>
+  </data>
+  <data name="Canvas_Markers_PrinterElement" xml:space="preserve">
+    <value>Druckerelement oder Grafik</value>
+  </data>
+  <data name="Canvas_Markers_Events" xml:space="preserve">
+    <value>Ereignisse</value>
+  </data>
+  <data name="Canvas_Markers_DataSource" xml:space="preserve">
+    <value>Datenquelle</value>
+  </data>
+  <data name="Canvas_Markers_Counter" xml:space="preserve">
+    <value>Zähler</value>
+  </data>
+  <data name="Canvas_Markers_Locked" xml:space="preserve">
+    <value>Gesperrtes Objekt</value>
+  </data>
+  <data name="Canvas_Pages_Add" xml:space="preserve">
+    <value>Seite oder Etikett hinzufügen</value>
+  </data>
+  <data name="Canvas_Pages_AddLabel" xml:space="preserve">
+    <value>Weiteres Etikett in dieser Datei</value>
+  </data>
+  <data name="Canvas_Pages_Remove" xml:space="preserve">
+    <value>Diese Seite entfernen</value>
+  </data>
+  <data name="Canvas_Pages_RemoveLabel" xml:space="preserve">
+    <value>Dieses Etikett entfernen</value>
+  </data>
+  <data name="Canvas_Pages_Label" xml:space="preserve">
+    <value>Etikett der Datei</value>
+  </data>
+  <data name="Canvas_Pages_LabelName" xml:space="preserve">
+    <value>Etikett {0}</value>
+  </data>
+  <data name="Canvas_Pages_Name" xml:space="preserve">
+    <value>{0} · {1}</value>
+  </data>
+  <data name="Canvas_Pages_Body" xml:space="preserve">
+    <value>Rumpf</value>
+  </data>
+  <data name="Canvas_Pages_Header" xml:space="preserve">
+    <value>Kopf</value>
+  </data>
+  <data name="Canvas_Pages_Footer" xml:space="preserve">
+    <value>Fuß</value>
+  </data>
+  <data name="Canvas_Pages_Front" xml:space="preserve">
+    <value>Vorderseite</value>
+  </data>
+  <data name="Canvas_Pages_Back" xml:space="preserve">
+    <value>Rückseite</value>
+  </data>
+  <data name="Canvas_Ruler_Tip" xml:space="preserve">
+    <value>Aus dem Lineal ziehen legt eine Hilfslinie an; zurück aufs Lineal ziehen entfernt sie.</value>
+  </data>
+  <data name="Canvas_Snap_Objects" xml:space="preserve">
+    <value>An Objekten ausrichten</value>
+  </data>
+  <data name="Canvas_Snap_Grid" xml:space="preserve">
+    <value>Am Raster ausrichten</value>
+  </data>
+  <data name="Canvas_Snap_None" xml:space="preserve">
+    <value>Nicht ausrichten</value>
+  </data>
+  <data name="Canvas_Status_Position" xml:space="preserve">
+    <value>X {0} · Y {1} {2} · Raster {3}</value>
+  </data>
+  <data name="Canvas_Tabs_New" xml:space="preserve">
+    <value>Neues Etikett in neuem Reiter (Strg+Umschalt+N)</value>
+  </data>
+  <data name="Canvas_Tabs_OpenInTab" xml:space="preserve">
+    <value>In neuem Reiter öffnen … (Strg+Umschalt+O)</value>
+  </data>
+  <data name="Canvas_Tabs_Close" xml:space="preserve">
+    <value>{0} schließen (Strg+F4, mittlere Maustaste)</value>
+  </data>
+  <data name="Canvas_Tabs_CloseShort" xml:space="preserve">
+    <value>Reiter schließen</value>
+  </data>
+  <data name="Canvas_Toolbox" xml:space="preserve">
+    <value>Werkzeuge</value>
+  </data>
+  <data name="Canvas_Toolbox_Tip" xml:space="preserve">
+    <value>{0}: klicken und dann aufs Etikett klicken, Rahmen aufziehen oder aufs Etikett ziehen</value>
+  </data>
+  <data name="Canvas_Toolbox_QuickSource" xml:space="preserve">
+    <value>Schnell-Datenquelle</value>
+  </data>
+  <data name="Canvas_Toolbox_QuickSourceFor" xml:space="preserve">
+    <value>Schnell-Datenquelle für {0}</value>
+  </data>
+  <data name="Canvas_Toolbox_PickSource" xml:space="preserve">
+    <value>Vorhandene Datenquelle wählen</value>
+  </data>
+  <data name="Canvas_Toolbox_NewSource" xml:space="preserve">
+    <value>Neue Datenquelle</value>
+  </data>
+  <data name="Canvas_Toolbox_ShowLabels" xml:space="preserve">
+    <value>Beschriftungen anzeigen</value>
+  </data>
+  <data name="Canvas_View_Snap" xml:space="preserve">
+    <value>Ausrichten und Raster</value>
+  </data>
+  <data name="Canvas_View_ShowGrid" xml:space="preserve">
+    <value>Raster anzeigen</value>
+  </data>
+  <data name="Canvas_View_Markers" xml:space="preserve">
+    <value>Objektmarker</value>
+  </data>
+  <data name="Canvas_View_PartialFrame" xml:space="preserve">
+    <value>Rahmen wählt auch angeschnittene Objekte</value>
+  </data>
+  <data name="Canvas_View_PrintArea" xml:space="preserve">
+    <value>Druckbereich anzeigen</value>
+  </data>
+  <data name="Canvas_View_PixelView" xml:space="preserve">
+    <value>Pixelansicht (Druckraster)</value>
+  </data>
+  <data name="Canvas_View_ToolboxLabels" xml:space="preserve">
+    <value>Beschriftungen im Werkzeugkasten</value>
+  </data>
+  <data name="Canvas_View_ClearGuides" xml:space="preserve">
+    <value>Alle Hilfslinien entfernen</value>
+  </data>
+  <data name="Canvas_Palette_Placeholder" xml:space="preserve">
+    <value>Befehl eingeben …</value>
+  </data>
+  <data name="Canvas_Palette_Name" xml:space="preserve">
+    <value>Befehlspalette (Strg+K)</value>
+  </data>
+  <data name="Canvas_Command_Print" xml:space="preserve">
+    <value>Drucken</value>
+  </data>
+  <data name="Canvas_Command_PrintTip" xml:space="preserve">
+    <value>Drucken … (Strg+P)</value>
+  </data>
+  <data name="Canvas_Tabs_Reload" xml:space="preserve">
+    <value>Aus der Datei neu laden</value>
+  </data>
+  <data name="Canvas_Zoom_Slider" xml:space="preserve">
+    <value>Zoom (Schieberegler)</value>
+  </data>
+  <data name="Canvas_Key_Ctrl" xml:space="preserve">
+    <value>Strg</value>
+  </data>
+  <data name="Canvas_Menu_NewObject" xml:space="preserve">
+    <value>Neues Objekt</value>
+  </data>
+  <data name="Canvas_Recovery_Restored" xml:space="preserve">
+    <value>Nach einem unerwarteten Ende wiederhergestellt: {0} Etikett(en) mit ungespeicherten Änderungen, je in einem eigenen Reiter.</value>
+  </data>
+</root>

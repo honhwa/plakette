@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <!-- Chinesisch, vereinfacht (zh-Hans): maschinell vorübersetzt (Claude, 2026-11-27), Fachbegriffe nach docs/glossary.csv.
+       NOCH NICHT GEGENGELESEN – vor dem ersten öffentlichen Release liest ein Muttersprachler jede Zeile gegen.
+       Schlüssel und Platzhalter wie in der englischen Datei; LocalizationTests prüft beides. -->
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Page_Info_Components" xml:space="preserve">
+    <value>所含组件</value>
+  </data>
+  <data name="Page_Info_ComponentsText" xml:space="preserve">
+    <value>Avalonia (MIT) 用于界面，SkiaSharp 和 HarfBuzzSharp (MIT) 用于绘图和文本，zxing-cpp (Apache-2.0) 与 libzint (BSD-3-Clause) 用于条码；Svg.Skia、LibTiff.NET、CoreJ2K 和 PDFium 用于图像；ExcelDataReader、SqlClient、Sqlite、Npgsql、MySqlConnector 和 ODBC 用于数据库；System.IO.Ports 用于串行设备等。包含全部许可证文本的完整列表见 THIRD-PARTY-NOTICES.txt。</value>
+  </data>
+  <data name="Page_Info_License" xml:space="preserve">
+    <value>许可证</value>
+  </data>
+  <data name="Page_Info_LicenseMit" xml:space="preserve">
+    <value>MIT 许可证 – © 2026 ICT Baden GmbH</value>
+  </data>
+  <data name="Page_Info_LicenseOpenName" xml:space="preserve">
+    <value>显示 MIT 许可证文本</value>
+  </data>
+  <data name="Page_Info_LicenseTexts" xml:space="preserve">
+    <value>许可证文本</value>
+  </data>
+  <data name="Page_Info_LicenseTextsName" xml:space="preserve">
+    <value>显示所含库的许可证文本</value>
+  </data>
+  <data name="Page_Info_OpenInBrowser" xml:space="preserve">
+    <value>在浏览器中打开</value>
+  </data>
+  <data name="Page_Info_Publisher" xml:space="preserve">
+    <value>发布者</value>
+  </data>
+  <data name="Page_Info_ShowText" xml:space="preserve">
+    <value>显示</value>
+  </data>
+  <data name="Page_Info_SourceCode" xml:space="preserve">
+    <value>源代码和问题</value>
+  </data>
+  <data name="Page_Info_SourceCodeOpenName" xml:space="preserve">
+    <value>在浏览器中打开 Plakette 代码仓库</value>
+  </data>
+  <data name="Page_Info_Tagline" xml:space="preserve">
+    <value>设计标签并在标签打印机上打印</value>
+  </data>
+  <data name="Page_Info_Version" xml:space="preserve">
+    <value>版本 {0} · .NET {1}</value>
+  </data>
+  <data name="Page_Info_VersionBuild" xml:space="preserve">
+    <value>版本 {0} · 构建 {1} · .NET {2}</value>
+  </data>
+  <data name="Page_Info_Website" xml:space="preserve">
+    <value>网站</value>
+  </data>
+  <data name="Page_Info_WebsiteOpenName" xml:space="preserve">
+    <value>在浏览器中打开 ICT Baden GmbH 网站</value>
+  </data>
+  <data name="Page_Settings_FilesSection" xml:space="preserve">
+    <value>文件</value>
+  </data>
+  <data name="Page_Settings_Folder" xml:space="preserve">
+    <value>默认文件夹</value>
+  </data>
+  <data name="Page_Settings_FolderChoose" xml:space="preserve">
+    <value>选择…</value>
+  </data>
+  <data name="Page_Settings_FolderNone" xml:space="preserve">
+    <value>尚未设置 – 首次打开或保存时会记住。</value>
+  </data>
+  <data name="Page_Settings_FolderText" xml:space="preserve">
+    <value>打开和保存从这里开始：{0}</value>
+  </data>
+  <data name="Page_Settings_GeneralSection" xml:space="preserve">
+    <value>常规</value>
+  </data>
+  <data name="Page_Settings_GridSection" xml:space="preserve">
+    <value>网格</value>
+  </data>
+  <data name="Page_Settings_GridSize" xml:space="preserve">
+    <value>网格大小</value>
+  </data>
+  <data name="Page_Settings_GridSizeText" xml:space="preserve">
+    <value>网格点之间的距离，单位为毫米（{0} 到 {1}）</value>
+  </data>
+  <data name="Page_Settings_Language" xml:space="preserve">
+    <value>语言</value>
+  </data>
+  <data name="Page_Settings_LanguageHint" xml:space="preserve">
+    <value>下次启动 Plakette 时生效。</value>
+  </data>
+  <data name="Page_Settings_OpenLast" xml:space="preserve">
+    <value>启动时打开上次的标签</value>
+  </data>
+  <data name="Page_Settings_OpenLastText" xml:space="preserve">
+    <value>仅在不带文件启动 Plakette 时</value>
+  </data>
+  <data name="Page_Settings_ProblemTitle" xml:space="preserve">
+    <value>设置文件有问题</value>
+  </data>
+  <data name="Page_Settings_ShowGrid" xml:space="preserve">
+    <value>显示网格</value>
+  </data>
+  <data name="Page_Settings_ShowGridText" xml:space="preserve">
+    <value>在设计器中的标签上显示网格点</value>
+  </data>
+  <data name="Page_Settings_Snap" xml:space="preserve">
+    <value>对齐网格</value>
+  </data>
+  <data name="Page_Settings_SnapText" xml:space="preserve">
+    <value>移动的对象会对齐到网格点</value>
+  </data>
+  <data name="Page_Settings_StoreDemo" xml:space="preserve">
+    <value>演示：更改只在关闭 Plakette 之前有效，不会保存。</value>
+  </data>
+  <data name="Page_Settings_StoredIn" xml:space="preserve">
+    <value>保存在 {0}</value>
+  </data>
+  <data name="Page_Settings_Unit" xml:space="preserve">
+    <value>度量单位</value>
+  </data>
+  <data name="Page_Settings_UnitText" xml:space="preserve">
+    <value>标签以毫米保存；此设置只改变显示方式。</value>
+  </data>
+  <data name="Page_Shared_FolderMissing" xml:space="preserve">
+    <value>该文件夹尚不存在 – Plakette 第一次保存时会创建它。</value>
+  </data>
+  <data name="Page_Shared_OpenFolder" xml:space="preserve">
+    <value>打开文件夹</value>
+  </data>
+  <data name="Page_Start_Create" xml:space="preserve">
+    <value>创建标签</value>
+  </data>
+  <data name="Page_Start_Dpi" xml:space="preserve">
+    <value>{0} dpi</value>
+  </data>
+  <data name="Page_Start_Height" xml:space="preserve">
+    <value>高度</value>
+  </data>
+  <data name="Page_Start_NewText" xml:space="preserve">
+    <value>选择尺寸和分辨率，或从常用尺寸开始。</value>
+  </data>
+  <data name="Page_Start_NewTitle" xml:space="preserve">
+    <value>新建标签</value>
+  </data>
+  <data name="Page_Start_NoRecent" xml:space="preserve">
+    <value>尚未打开任何标签。</value>
+  </data>
+  <data name="Page_Start_Open" xml:space="preserve">
+    <value>打开标签</value>
+  </data>
+  <data name="Page_Start_OpenButton" xml:space="preserve">
+    <value>打开…</value>
+  </data>
+  <data name="Page_Start_OpenText" xml:space="preserve">
+    <value>打开 .plakette 文件或来自 ZebraDesigner 3/NiceLabel 或 ZPL 的标签</value>
+  </data>
+  <data name="Page_Start_Recent" xml:space="preserve">
+    <value>最近使用</value>
+  </data>
+  <data name="Page_Start_RecentTip" xml:space="preserve">
+    <value>打开 {0}</value>
+  </data>
+  <data name="Page_Start_Resolution" xml:space="preserve">
+    <value>分辨率</value>
+  </data>
+  <data name="Page_Start_SizeInch" xml:space="preserve">
+    <value>{0} × {1} 英寸</value>
+  </data>
+  <data name="Page_Start_SizeMm" xml:space="preserve">
+    <value>{0} × {1} mm</value>
+  </data>
+  <data name="Page_Start_TemplateTip" xml:space="preserve">
+    <value>使用 {0}</value>
+  </data>
+  <data name="Page_Start_Templates" xml:space="preserve">
+    <value>常用尺寸</value>
+  </data>
+  <data name="Page_Start_Width" xml:space="preserve">
+    <value>宽度</value>
+  </data>
+</root>

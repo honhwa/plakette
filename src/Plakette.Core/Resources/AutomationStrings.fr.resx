@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <!-- Französisch (fr): maschinell vorübersetzt (Claude, 2026-11-30), Fachbegriffe nach docs/glossary.csv.
+       NOCH NICHT GEGENGELESEN – vor dem ersten öffentlichen Release liest ein Muttersprachler jede Zeile gegen.
+       Schlüssel und Platzhalter wie in der englischen Datei; LocalizationTests prüft beides. -->
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Automation_Settings_AiEnabled" xml:space="preserve">
+    <value>Assistants IA</value>
+  </data>
+  <data name="Automation_Settings_AiAllowWrite" xml:space="preserve">
+    <value>Assistants IA : enregistrer et exporter</value>
+  </data>
+  <data name="Automation_Settings_AiFolders" xml:space="preserve">
+    <value>Assistants IA : dossiers d’écriture</value>
+  </data>
+  <data name="Automation_Settings_AiReadData" xml:space="preserve">
+    <value>Assistants IA : lire le contenu des bases de données</value>
+  </data>
+  <data name="Automation_Settings_AiAllowPrint" xml:space="preserve">
+    <value>Assistants IA : imprimer</value>
+  </data>
+  <data name="Automation_Settings_AiMaxQuantity" xml:space="preserve">
+    <value>Assistants IA : nombre maximal d’étiquettes par impression</value>
+  </data>
+  <data name="Automation_Settings_AiLive" xml:space="preserve">
+    <value>Assistants IA : connexion en direct à l’application</value>
+  </data>
+  <data name="Automation_Path_RemoteNotTrusted" xml:space="preserve">
+    <value>Le fichier se trouve sur un autre ordinateur ({0}) ; les assistants IA n’accèdent qu’aux ordinateurs de « files.trustedHosts ».</value>
+  </data>
+  <data name="Automation_Size_Input" xml:space="preserve">
+    <value>La requête est trop volumineuse ({0} octets, au maximum {1}).</value>
+  </data>
+  <data name="Automation_Size_Operations" xml:space="preserve">
+    <value>Trop d’opérations ({0}, au maximum {1} par appel).</value>
+  </data>
+  <data name="Automation_Size_PrinterCode" xml:space="preserve">
+    <value>Le code d’imprimante est trop long ({0} caractères, au maximum {1}).</value>
+  </data>
+  <data name="Automation_Size_Image" xml:space="preserve">
+    <value>L’aperçu est trop volumineux ({0} octets, au maximum {1}) ; choisissez un maxPx plus petit.</value>
+  </data>
+  <data name="Automation_Path_TooLarge" xml:space="preserve">
+    <value>Le fichier « {0} » dépasse {1} Mio.</value>
+  </data>
+  <data name="Automation_Cursor_Invalid" xml:space="preserve">
+    <value>Le curseur n’est pas valide ; recommencez sans curseur.</value>
+  </data>
+  <data name="Automation_Schema_Unknown" xml:space="preserve">
+    <value>Section du schéma inconnue « {0} ». Sections : {1}.</value>
+  </data>
+  <data name="Automation_Document_Limit" xml:space="preserve">
+    <value>Au maximum {0} documents peuvent être ouverts et tous ont des modifications non enregistrées. Enregistrez-en d’abord un ou fermez-le avec label_close.</value>
+  </data>
+  <data name="Automation_Document_Unknown" xml:space="preserve">
+    <value>Document inconnu « {0} ». Les documents expirent après 2 heures sans utilisation et au redémarrage du serveur ; rouvrez l’étiquette.</value>
+  </data>
+  <data name="Automation_Disabled" xml:space="preserve">
+    <value>Les assistants IA sont désactivés pour Plakette (paramètre « ai.enabled », généralement défini par votre organisation).</value>
+  </data>
+  <data name="Automation_Mode" xml:space="preserve">
+    <value>Le mode opérateur « {0} » ne le permet pas.</value>
+  </data>
+  <data name="Automation_Write_Disabled" xml:space="preserve">
+    <value>L’enregistrement et l’exportation par les assistants IA sont désactivés (paramètre « ai.allowWrite »).</value>
+  </data>
+  <data name="Automation_Print_Disabled" xml:space="preserve">
+    <value>L’impression par les assistants IA est désactivée (paramètre « ai.allowPrint »).</value>
+  </data>
+  <data name="Automation_Data_Disabled" xml:space="preserve">
+    <value>La lecture du contenu des bases de données par les assistants IA est désactivée (paramètre « ai.readData »).</value>
+  </data>
+  <data name="Automation_Live_Disabled" xml:space="preserve">
+    <value>La connexion en direct est désactivée. Activez-la dans Plakette sous Paramètres &gt; Assistants IA ; aucun redémarrage n’est nécessaire.</value>
+  </data>
+  <data name="Automation_Path_Extension" xml:space="preserve">
+    <value>Les assistants IA ne peuvent utiliser que des fichiers de ces types : {0}. « {1} » n’en fait pas partie.</value>
+  </data>
+  <data name="Automation_Path_NotInFolders" xml:space="preserve">
+    <value>Les assistants IA ne peuvent écrire que dans ces dossiers : {0}. « {1} » est en dehors.</value>
+  </data>
+  <data name="Automation_Path_LinkOutside" xml:space="preserve">
+    <value>« {0} » sort, par un lien (jonction ou lien symbolique), du dossier d’écriture qui le contient.</value>
+  </data>
+  <data name="Automation_Path_Library" xml:space="preserve">
+    <value>« {0} » se trouve dans une bibliothèque de modèles ; les bibliothèques ne se modifient que par la bibliothèque elle-même.</value>
+  </data>
+  <data name="Automation_Path_IsFolder" xml:space="preserve">
+    <value>« {0} » est un dossier, pas un fichier.</value>
+  </data>
+  <data name="Automation_Path_Exists" xml:space="preserve">
+    <value>« {0} » existe déjà. Activez overwrite pour le remplacer.</value>
+  </data>
+  <data name="Automation_Path_NotFound" xml:space="preserve">
+    <value>Le fichier « {0} » n’existe pas.</value>
+  </data>
+  <data name="Automation_Path_Invalid" xml:space="preserve">
+    <value>« {0} » n’est pas un chemin valide.</value>
+  </data>
+  <data name="Automation_Path_UnsafeFolder" xml:space="preserve">
+    <value>Le dossier « {0} » ne vous appartient pas ou est un lien ; les assistants IA n’y écrivent pas.</value>
+  </data>
+  <data name="Automation_Label_NotFound" xml:space="preserve">
+    <value>Il n’y a pas d’étiquette {0} ; le fichier en a {1} (en comptant à partir de 0).</value>
+  </data>
+  <data name="Automation_Page_NotFound" xml:space="preserve">
+    <value>Il n’y a pas de page « {0} ». Pages : main, back, header, footer ou l’une de {1}.</value>
+  </data>
+  <data name="Automation_Op_ReadOnly" xml:space="preserve">
+    <value>Ce document a été ouvert en lecture seule (modèle d’une bibliothèque) ; les assistants IA ne peuvent pas le modifier.</value>
+  </data>
+  <data name="Automation_Op_Revision" xml:space="preserve">
+    <value>Le document a changé (révision {0}, attendue {1}). Relisez-le et refaites la modification.</value>
+  </data>
+  <data name="Automation_Op_Protected" xml:space="preserve">
+    <value>Le document a une protection par mot de passe contre la modification ; les assistants IA peuvent seulement le lire.</value>
+  </data>
+  <data name="Automation_Op_NotList" xml:space="preserve">
+    <value>« operations » doit être une liste d’opérations.</value>
+  </data>
+  <data name="Automation_History_Edit" xml:space="preserve">
+    <value>Assistant IA : {0} opération(s)</value>
+  </data>
+  <data name="Automation_Op_NotObject" xml:space="preserve">
+    <value>l’opération doit être un objet JSON.</value>
+  </data>
+  <data name="Automation_Op_Missing" xml:space="preserve">
+    <value>« {0} » manque.</value>
+  </data>
+  <data name="Automation_Op_Unknown" xml:space="preserve">
+    <value>opération inconnue « {0} ». Autorisées : {1}.</value>
+  </data>
+  <data name="Automation_Op_IdTaken" xml:space="preserve">
+    <value>l’identifiant « {0} » est déjà utilisé dans cette étiquette.</value>
+  </data>
+  <data name="Automation_Op_InCell" xml:space="preserve">
+    <value>« {0} » est le contenu d’une cellule de tableau ; il ne peut être modifié qu’avec update.</value>
+  </data>
+  <data name="Automation_Op_Value" xml:space="preserve">
+    <value>« {0} » doit être l’un de ceux-ci : {1}.</value>
+  </data>
+  <data name="Automation_Op_SourceNotFound" xml:space="preserve">
+    <value>il n’existe pas de source de données « {0} » de ce type.</value>
+  </data>
+  <data name="Automation_Op_NameInvalid" xml:space="preserve">
+    <value>« {0} » n’est pas un nom valide pour une source de données (d’abord une lettre ou _, puis des lettres, des chiffres et _).</value>
+  </data>
+  <data name="Automation_Op_NameTaken" xml:space="preserve">
+    <value>le nom « {0} » est déjà utilisé par une variable, une fonction ou une base de données de cette étiquette.</value>
+  </data>
+  <data name="Automation_Op_GroupTwo" xml:space="preserve">
+    <value>le regroupement nécessite au moins deux objets différents dans le même conteneur (page ou groupe).</value>
+  </data>
+  <data name="Automation_Op_NotGroup" xml:space="preserve">
+    <value>« {0} » n’est pas un groupe.</value>
+  </data>
+  <data name="Automation_Op_FeatureDisabled" xml:space="preserve">
+    <value>{0} est désactivé par votre organisation.</value>
+  </data>
+  <data name="Automation_Op_Excluded" xml:space="preserve">
+    <value>Les assistants IA ne peuvent pas ajouter ni modifier de commandes d’imprimante personnalisées ni de verrouillages RFID permanents.</value>
+  </data>
+  <data name="Automation_Op_PropertyUnknown" xml:space="preserve">
+    <value>propriété inconnue à {0}. Les propriétés autorisées figurent dans « schema ».</value>
+  </data>
+  <data name="Automation_Op_PropertyMissing" xml:space="preserve">
+    <value>la propriété obligatoire {0} manque.</value>
+  </data>
+  <data name="Automation_Op_PropertyType" xml:space="preserve">
+    <value>type ou valeur incorrect à {0}. Les valeurs autorisées figurent dans « schema ».</value>
+  </data>
+  <data name="Automation_Op_PropertyFixed" xml:space="preserve">
+    <value>{0} ne peut pas être modifié.</value>
+  </data>
+  <data name="Automation_Op_LayerNotFound" xml:space="preserve">
+    <value>il n’y a pas de calque « {0} » sur cette page.</value>
+  </data>
+  <data name="Automation_Op_ItemNotFound" xml:space="preserve">
+    <value>il n’y a pas d’objet avec l’identifiant « {0} ».</value>
+  </data>
+  <data name="Automation_Op_Prefix" xml:space="preserve">
+    <value>Opération {0} : {1}</value>
+  </data>
+  <data name="Automation_Preview_Record" xml:space="preserve">
+    <value>L’enregistrement {0} n’existe pas ({1} enregistrements).</value>
+  </data>
+  <data name="Automation_Size_LiveMessage" xml:space="preserve">
+    <value>Le message de la connexion en direct est trop volumineux ({0} octets, au maximum {1}).</value>
+  </data>
+  <data name="Automation_Preview_Failed" xml:space="preserve">
+    <value>Impossible de dessiner l’aperçu (trop volumineux ou non représentable) ; choisissez un maxPx plus petit.</value>
+  </data>
+  <data name="Automation_Preview_RemoteServer" xml:space="preserve">
+    <value>La base de données « {0} » se trouve sur un serveur d’un autre ordinateur ({1}) ; les assistants IA ne s’y connectent pas.</value>
+  </data>
+  <data name="Automation_LinkedFile_Denied" xml:space="preserve">
+    <value>Le fichier lié de « {0} » n’est pas lu pour les assistants IA : {1}</value>
+  </data>
+  <data name="Automation_LinkedFile_Placeholder" xml:space="preserve">
+    <value>Les assistants IA ne peuvent utiliser que des fichiers liés au nom fixe ; « {0} » contient des espaces réservés.</value>
+  </data>
+  <data name="Automation_LinkedFile_Hidden" xml:space="preserve">
+    <value>Les assistants IA ne peuvent pas utiliser de fichiers cachés ni de fichiers dans des dossiers cachés : « {0} ».</value>
+  </data>
+  <data name="Automation_LinkedFile_ShortName" xml:space="preserve">
+    <value>Les assistants IA ne peuvent pas utiliser de noms de fichier courts (8.3, p. ex. « SSH~1 »), car ils peuvent désigner des dossiers cachés ; indiquez le nom complet : « {0} ».</value>
+  </data>
+  <data name="Automation_Preview_RecordInvalid" xml:space="preserve">
+    <value>Le numéro d’enregistrement doit être 1 ou plus ({0} indiqué).</value>
+  </data>
+  <data name="Automation_Outline_ArrangeFailed" xml:space="preserve">
+    <value>Les objets de cette page n’ont pas pu être disposés ; leurs positions et tailles manquent.</value>
+  </data>
+</root>

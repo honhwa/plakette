@@ -1,0 +1,7 @@
+{
+  "formatVersion": 1,
+  "items": [
+    { "type": "image", "id": "00000030", "x": 9, "y": 10, "imageBase64": "iVBORw0KGgo=", "widthMm": 20, "heightMm": 15, "threshold": 90, "dither": false },
+    { "type": "image", "id": "00000031", "imageBase64": "iVBORw0KGgo=", "dither": true }
+  ]
+}

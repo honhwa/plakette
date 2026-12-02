@@ -1,0 +1,18 @@
+<!-- SPDX-License-Identifier: MIT -->
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>Plakette.Platform.MacOS</RootNamespace>
+    <Description>macOS-Anbindung für Plakette: Druckerliste und Rohdruck über CUPS (lpstat, lp), gemeinsame Logik aus Plakette.Platform.Linux.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Plakette.Core\Plakette.Core.csproj" />
+    <!-- CUPS-Anbindung (CupsPrinters, Befehlsstarter) steht einmal im Linux-Projekt und gilt unverändert für macOS -->
+    <ProjectReference Include="..\Plakette.Platform.Linux\Plakette.Platform.Linux.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="Plakette.Tests" />
+  </ItemGroup>
+</Project>

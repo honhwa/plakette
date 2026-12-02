@@ -1,0 +1,68 @@
+{
+  "formatVersion": 2,
+  "labels": [
+    {
+      "description": "Sample: asset tag 50 × 25 mm with an inventory number that counts up for each label",
+      "setup": {
+        "widthMm": 50,
+        "heightMm": 25
+      },
+      "variables": [
+        {
+          "type": "counter",
+          "name": "Inventory",
+          "start": 1,
+          "digits": 5,
+          "promptForStart": true,
+          "prefix": "INV-"
+        }
+      ],
+      "pages": [
+        {
+          "items": [
+            {
+              "type": "rectangle",
+              "id": "70000001",
+              "name": "Frame",
+              "x": 1,
+              "y": 1,
+              "widthMm": 48,
+              "heightMm": 23,
+              "thicknessMm": 0.5,
+              "rounding": 3
+            },
+            {
+              "type": "text",
+              "id": "70000002",
+              "name": "Owner",
+              "x": 3,
+              "y": 3,
+              "content": "Property of Example Ltd.",
+              "fontHeightMm": 2.5
+            },
+            {
+              "type": "text",
+              "id": "70000003",
+              "name": "Inventory",
+              "x": 3,
+              "y": 9,
+              "content": "{Inventory}",
+              "fontHeightMm": 4
+            },
+            {
+              "type": "barcode",
+              "id": "70000004",
+              "name": "Inventory barcode",
+              "x": 3,
+              "y": 15,
+              "content": "{Inventory}",
+              "heightMm": 7,
+              "moduleWidthDots": 1,
+              "humanReadable": "none"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

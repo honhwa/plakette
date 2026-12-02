@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <!-- Französisch (fr): maschinell vorübersetzt (Claude, 2026-11-30), Fachbegriffe nach docs/glossary.csv.
+       NOCH NICHT GEGENGELESEN – vor dem ersten öffentlichen Release liest ein Muttersprachler jede Zeile gegen.
+       Schlüssel und Platzhalter wie in der englischen Datei; LocalizationTests prüft beides. -->
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Ai_Argument_Unknown" xml:space="preserve">
+    <value>Argument inconnu « {0} ». Autorisés : {1}.</value>
+  </data>
+  <data name="Ai_Argument_NotText" xml:space="preserve">
+    <value>L’argument « {0} » doit être un texte.</value>
+  </data>
+  <data name="Ai_Argument_Missing" xml:space="preserve">
+    <value>L’argument « {0} » est manquant.</value>
+  </data>
+  <data name="Ai_Argument_NotInteger" xml:space="preserve">
+    <value>L’argument « {0} » doit être un nombre entier de {1} à {2}.</value>
+  </data>
+  <data name="Ai_Argument_NotNumber" xml:space="preserve">
+    <value>L’argument « {0} » doit être un nombre de {1} à {2}.</value>
+  </data>
+  <data name="Ai_Argument_NotBoolean" xml:space="preserve">
+    <value>L’argument « {0} » doit être true ou false.</value>
+  </data>
+  <data name="Ai_Argument_OneOf" xml:space="preserve">
+    <value>L’argument « {0} » doit être l’une de ces valeurs : {1}.</value>
+  </data>
+  <data name="Ai_Argument_NotObject" xml:space="preserve">
+    <value>L’argument « {0} » doit être un objet de noms et de valeurs (texte, nombre ou true/false).</value>
+  </data>
+  <data name="Ai_Argument_NotList" xml:space="preserve">
+    <value>L’argument « {0} » doit être une liste de textes.</value>
+  </data>
+  <data name="Ai_Argument_DocumentOrPath" xml:space="preserve">
+    <value>Indiquez soit « document » (l’ID d’un document), soit « path » (un fichier d’étiquette), pas les deux.</value>
+  </data>
+  <data name="Ai_Argument_StockOrSize" xml:space="preserve">
+    <value>Indiquez soit « stockId », soit « widthMm » et « heightMm », pas les deux.</value>
+  </data>
+  <data name="Ai_Tool_Unknown" xml:space="preserve">
+    <value>Outil inconnu « {0} ».</value>
+  </data>
+  <data name="Ai_Client_Unknown" xml:space="preserve">
+    <value>client MCP inconnu</value>
+  </data>
+  <data name="Ai_Failed" xml:space="preserve">
+    <value>L’outil a échoué de manière inattendue ({0}). Veuillez le signaler comme bogue de Plakette.</value>
+  </data>
+  <data name="Ai_Message_More" xml:space="preserve">
+    <value>… et {0} lignes de plus</value>
+  </data>
+  <data name="Ai_Message_MoreOne" xml:space="preserve">
+    <value>… et 1 ligne de plus</value>
+  </data>
+  <data name="Ai_Live_NotConnected" xml:space="preserve">
+    <value>Il n’y a pas de connexion en direct avec une application Plakette en cours d’exécution. Connectez-vous avec live_connect après avoir activé « Assistants IA › Connexion en direct » dans Plakette.</value>
+  </data>
+  <data name="Ai_Live_NotHere" xml:space="preserve">
+    <value>Cet outil ne fonctionne qu’avec les documents ouverts ici, pas avec l’étiquette de l’application en cours (« live »).</value>
+  </data>
+  <data name="Ai_Printer_NotFound" xml:space="preserve">
+    <value>Aucune imprimante avec l’ID « {0} » n’est configurée. Configurées : {1}.</value>
+  </data>
+  <data name="Ai_Stock_NotFound" xml:space="preserve">
+    <value>Il n’existe aucun modèle d’étiquette avec l’ID « {0} ». Recherchez avec stock_search.</value>
+  </data>
+  <data name="Ai_Open_UseImport" xml:space="preserve">
+    <value>« {0} » n’est pas un fichier .plakette. Ouvrez-le avec label_import.</value>
+  </data>
+  <data name="Ai_Import_UseOpen" xml:space="preserve">
+    <value>« {0} » est déjà une étiquette Plakette. Ouvrez-la avec label_open.</value>
+  </data>
+  <data name="Ai_Import_WrongFormat" xml:space="preserve">
+    <value>« {0} » n’a pas été lu comme {1}. Omettez « format » pour laisser Plakette choisir.</value>
+  </data>
+  <data name="Ai_Save_NoPath" xml:space="preserve">
+    <value>Le document n’a pas encore de fichier .plakette. Indiquez « path ».</value>
+  </data>
+  <data name="Ai_Export_SameFile" xml:space="preserve">
+    <value>L’exportation écraserait le fichier qu’elle lit : {0}</value>
+  </data>
+  <data name="Ai_Language_Unknown" xml:space="preserve">
+    <value>Langage d’imprimante inconnu « {0} ». Le code d’imprimante existe pour : {1}.</value>
+  </data>
+  <data name="Ai_Language_Raster" xml:space="preserve">
+    <value>L’impression raster n’a pas de code d’imprimante (elle imprime via le pilote du système). Utilisez label_export avec format pdf.</value>
+  </data>
+  <data name="Ai_Library_None" xml:space="preserve">
+    <value>Aucune bibliothèque de modèles n’est configurée dans Plakette.</value>
+  </data>
+  <data name="Ai_Library_Unknown" xml:space="preserve">
+    <value>La bibliothèque « {0} » n’est pas configurée dans Plakette. Configurées : {1}.</value>
+  </data>
+  <data name="Ai_Resource_Unknown" xml:space="preserve">
+    <value>Ressource inconnue : {0}</value>
+  </data>
+  <data name="Ai_Prompt_Unknown" xml:space="preserve">
+    <value>Prompt inconnu « {0} ».</value>
+  </data>
+  <data name="Ai_Setup_Unknown" xml:space="preserve">
+    <value>option inconnue « {0} »</value>
+  </data>
+  <data name="Ai_Setup_Usage" xml:space="preserve">
+    <value>Utilisation : {0} mcp --setup [--json]</value>
+  </data>
+  <data name="Ai_Setup_Intro" xml:space="preserve">
+    <value>Claude Code et d’autres clients MCP peuvent utiliser Plakette comme serveur MCP (« Plakette mcp », stdio). Seule la configuration est affichée ; rien n’est modifié.</value>
+  </data>
+  <data name="Ai_Setup_Command" xml:space="preserve">
+    <value>Ajouter Plakette à Claude Code pour votre compte utilisateur (à exécuter dans un terminal) :</value>
+  </data>
+  <data name="Ai_Setup_Json" xml:space="preserve">
+    <value>Ou pour un seul projet, dans le fichier .mcp.json du projet :</value>
+  </data>
+  <data name="Ai_Setup_Password" xml:space="preserve">
+    <value>N’inscrivez pas de mots de passe (comme PLAKETTE_NLBL_PASSWORD) dans .mcp.json : Plakette utilise les mots de passe enregistrés par l’application.</value>
+  </data>
+  <data name="Ai_Setup_NothingChanged" xml:space="preserve">
+    <value>Ce que l’IA peut faire se règle dans Plakette sous Paramètres › Assistants IA (paramètres et stratégies ai.*).</value>
+  </data>
+  <data name="Ai_Print_Agent" xml:space="preserve">
+    <value>{0} via MCP</value>
+  </data>
+  <data name="Ai_Print_AgentUnknown" xml:space="preserve">
+    <value>Client MCP via MCP</value>
+  </data>
+  <data name="Ai_Print_AgentCommandLine" xml:space="preserve">
+    <value>Claude Code via la ligne de commande</value>
+  </data>
+  <data name="Ai_Print_Quantity" xml:space="preserve">
+    <value>Trop d’étiquettes pour une impression par un assistant IA : {0} (quantité × copies), au plus {1} (paramètre « ai.maxQuantity »). Imprimez les quantités plus grandes dans Plakette même.</value>
+  </data>
+  <data name="Ai_Print_QuantityConfirm" xml:space="preserve">
+    <value>Trop d’étiquettes pour une impression par un assistant IA : {0}. Au-delà de {1} étiquettes, Plakette demande une confirmation (paramètre « {2} ») qu’un assistant IA ne peut pas donner. Imprimez dans Plakette même.</value>
+  </data>
+  <data name="Ai_Print_Risk" xml:space="preserve">
+    <value>Cette impression nécessite une confirmation qu’un assistant IA ne peut pas donner : {0}. Imprimez-la dans Plakette même.</value>
+  </data>
+  <data name="Ai_Print_Blocked" xml:space="preserve">
+    <value>L’imprimante « {0} » ne peut pas être utilisée : {1}</value>
+  </data>
+  <data name="Ai_Print_NeedsRecord" xml:space="preserve">
+    <value>L’étiquette lit des bases de données ({0}). Indiquez record : le numéro de l’enregistrement à imprimer (nécessite le paramètre « ai.readData »).</value>
+  </data>
+  <data name="Ai_Print_RecordQuantity" xml:space="preserve">
+    <value>Avec un enregistrement, la base de données décide combien d’étiquettes il donne ({0}). Indiquez quantity 1 et utilisez copies pour plus.</value>
+  </data>
+  <data name="Ai_Print_StatusNotQueried" xml:space="preserve">
+    <value>Plakette ne peut pas demander son état à l’imprimante « {0} » : seules les imprimantes réseau sans TLS dont le langage d’imprimante a une requête d’état (comme ZPL ou cab JScript) répondent.</value>
+  </data>
+  <data name="Ai_Cli_Help" xml:space="preserve">
+    <value>Assistants IA (MCP) :
+  {0} mcp
+      Exécute Plakette comme serveur MCP sur l’entrée et la sortie standard pour Claude Code et d’autres assistants IA (voir docs/ai.md). C’est l’assistant IA qui le démarre ; aucune fenêtre ne s’ouvre.
+  {0} mcp --setup|--anleitung [--json]
+      Affiche la commande « claude mcp add » et un extrait .mcp.json pour cette installation ; ne modifie aucune configuration.</value>
+  </data>
+</root>

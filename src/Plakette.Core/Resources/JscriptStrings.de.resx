@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Jscript_DarknessNeedsSpeed" xml:space="preserve">
+    <value>Bei cab-Druckern geht die Schwärzung nur zusammen mit einer Druckgeschwindigkeit: auch die Druckgeschwindigkeit einstellen oder die Schwärzung dem Drucker überlassen.</value>
+  </data>
+  <data name="Jscript_CutCountOneBlock" xml:space="preserve">
+    <value>Bei cab-Druckern zählt „nach je N Etiketten schneiden“ nur innerhalb eines Druckbefehls, dieser Auftrag braucht aber mehrere (Zähler oder mehr als {0} Etiketten). Stattdessen am Ende des Auftrags schneiden oder die Etiketten ohne Zähler in einem Auftrag mit höchstens {0} drucken.</value>
+  </data>
+  <data name="Jscript_Profile_Hint" xml:space="preserve">
+    <value>Druckt in cab JScript: Das ganze Etikett geht als ein Bild. Die Schnittstelle des Druckers darf nicht auf ZPL-Emulation stehen; die Druckart (Thermotransfer oder Thermodirekt) kommt aus dem Druckermenü.</value>
+  </data>
+  <data name="Jscript_Profile_BlockSize" xml:space="preserve">
+    <value>Plakette sendet höchstens {0} Etiketten je Druckbefehl (selbst gewählt; das Handbuch nennt keine Höchstzahl).</value>
+  </data>
+  <data name="Jscript_Profile_4in" xml:space="preserve">
+    <value>cab JScript, 4 Zoll (104 mm)</value>
+  </data>
+  <data name="Jscript_Profile_2in" xml:space="preserve">
+    <value>cab JScript, 2 Zoll (54,1 mm)</value>
+  </data>
+  <data name="Jscript_Profile_6in" xml:space="preserve">
+    <value>cab JScript, 6 Zoll (162,6 mm)</value>
+  </data>
+  <data name="Jscript_Profile_8in" xml:space="preserve">
+    <value>cab JScript, 8 Zoll (216 mm)</value>
+  </data>
+  <data name="Jscript_Status_Offline" xml:space="preserve">
+    <value>Drucker ist offline</value>
+  </data>
+  <data name="Jscript_Status_Error" xml:space="preserve">
+    <value>Druckerfehler {0}: {1}</value>
+  </data>
+  <data name="Jscript_Status_ApplicatorTop" xml:space="preserve">
+    <value>Applikator hat die obere Endlage nicht erreicht</value>
+  </data>
+  <data name="Jscript_Status_ApplicatorBottom" xml:space="preserve">
+    <value>Applikator hat die untere Endlage nicht erreicht</value>
+  </data>
+  <data name="Jscript_Status_VacuumEmpty" xml:space="preserve">
+    <value>auf der Vakuumplatte liegt kein Etikett</value>
+  </data>
+  <data name="Jscript_Status_LabelNotPlaced" xml:space="preserve">
+    <value>das Etikett wurde nicht aufgebracht</value>
+  </data>
+  <data name="Jscript_Status_HostStop" xml:space="preserve">
+    <value>Stopp oder Fehler vom Host gemeldet</value>
+  </data>
+  <data name="Jscript_Status_ReflectiveSensor" xml:space="preserve">
+    <value>der Reflexsensor ist verdeckt</value>
+  </data>
+  <data name="Jscript_Status_TampPad90" xml:space="preserve">
+    <value>Stempel: Fehler in der 90°-Stellung</value>
+  </data>
+  <data name="Jscript_Status_TampPad0" xml:space="preserve">
+    <value>Stempel: Fehler in der 0°-Stellung</value>
+  </data>
+  <data name="Jscript_Status_TableFront" xml:space="preserve">
+    <value>der Tisch steht nicht vorne</value>
+  </data>
+  <data name="Jscript_Status_TableRear" xml:space="preserve">
+    <value>der Tisch steht nicht hinten</value>
+  </data>
+  <data name="Jscript_Status_HeadLifted" xml:space="preserve">
+    <value>Druckkopf ist angehoben</value>
+  </data>
+  <data name="Jscript_Status_HeadLowered" xml:space="preserve">
+    <value>Druckkopf ist abgesenkt</value>
+  </data>
+  <data name="Jscript_Status_ScanNegative" xml:space="preserve">
+    <value>die Barcodeprüfung des Scanners ist fehlgeschlagen</value>
+  </data>
+  <data name="Jscript_Status_Network" xml:space="preserve">
+    <value>Fehler in der Netzwerkverbindung</value>
+  </data>
+  <data name="Jscript_Status_CompressedAir" xml:space="preserve">
+    <value>Fehler der Druckluft</value>
+  </data>
+  <data name="Jscript_Status_Rfid" xml:space="preserve">
+    <value>RFID-Fehler</value>
+  </data>
+  <data name="Jscript_Status_System" xml:space="preserve">
+    <value>interner Systemfehler</value>
+  </data>
+  <data name="Jscript_Status_Usb" xml:space="preserve">
+    <value>Fehler am USB-Anschluss</value>
+  </data>
+  <data name="Jscript_Status_StackerFull" xml:space="preserve">
+    <value>der Stapler ist voll, der Drucker hält an</value>
+  </data>
+  <data name="Jscript_Status_Applicator" xml:space="preserve">
+    <value>Fehler am Applikator</value>
+  </data>
+  <data name="Jscript_Status_InvalidData" xml:space="preserve">
+    <value>die Druckdaten sind nicht verwendbar (Protokollfehler oder ungültiger Barcodeinhalt)</value>
+  </data>
+  <data name="Jscript_Status_MemoryCard" xml:space="preserve">
+    <value>Fehler auf der Speicherkarte</value>
+  </data>
+  <data name="Jscript_Status_HeadOpen" xml:space="preserve">
+    <value>Druckkopf oder Andruckwalze ist offen</value>
+  </data>
+  <data name="Jscript_Status_NoLabelFound" xml:space="preserve">
+    <value>kein Etikett erkannt (Synchronisation)</value>
+  </data>
+  <data name="Jscript_Status_RibbonOut" xml:space="preserve">
+    <value>das Farbband ist zu Ende</value>
+  </data>
+  <data name="Jscript_Status_PppReload" xml:space="preserve">
+    <value>PPP muss neu geladen werden</value>
+  </data>
+  <data name="Jscript_Status_HeatingVoltage" xml:space="preserve">
+    <value>Fehler in der Heizspannung</value>
+  </data>
+  <data name="Jscript_Status_CutterJammed" xml:space="preserve">
+    <value>das Schneidwerk ist blockiert</value>
+  </data>
+  <data name="Jscript_Status_MaterialTooThick" xml:space="preserve">
+    <value>das Material ist zu dick für das Schneidwerk</value>
+  </data>
+  <data name="Jscript_Status_OutOfMemory" xml:space="preserve">
+    <value>der Speicher des Druckers ist voll</value>
+  </data>
+  <data name="Jscript_Status_PaperOut" xml:space="preserve">
+    <value>das Material ist zu Ende</value>
+  </data>
+  <data name="Jscript_Status_RibbonInDirect" xml:space="preserve">
+    <value>Farbband eingelegt, obwohl Thermodirekt eingestellt ist</value>
+  </data>
+  <data name="Jscript_Status_RibbonSaver" xml:space="preserve">
+    <value>Fehler der Farbbandsparautomatik</value>
+  </data>
+  <data name="Jscript_Status_UserError" xml:space="preserve">
+    <value>Benutzerfehler, gesetzt von einem abc-Programm</value>
+  </data>
+  <data name="Jscript_Status_BufferOverflow" xml:space="preserve">
+    <value>der Empfangspuffer ist übergelaufen</value>
+  </data>
+  <data name="Jscript_Status_HeadOverheated" xml:space="preserve">
+    <value>Druckkopf zu heiß</value>
+  </data>
+  <data name="Jscript_Status_ExternalIo" xml:space="preserve">
+    <value>Fehler an der externen E/A-Schnittstelle</value>
+  </data>
+  <data name="Jscript_Status_HeadError" xml:space="preserve">
+    <value>Fehler am Druckkopf</value>
+  </data>
+  <data name="Jscript_Status_HeadDamaged" xml:space="preserve">
+    <value>Druckkopf ist defekt</value>
+  </data>
+  <data name="Jscript_Detail_Paused" xml:space="preserve">
+    <value>Drucker hält an (Pause)</value>
+  </data>
+  <data name="Jscript_Detail_HasJob" xml:space="preserve">
+    <value>Im Drucker liegt ein Auftrag</value>
+  </data>
+  <data name="Jscript_Detail_NotReadyForData" xml:space="preserve">
+    <value>Drucker nimmt gerade keine Druckdaten an</value>
+  </data>
+  <data name="Jscript_Detail_PaperMoving" xml:space="preserve">
+    <value>Material wird bewegt</value>
+  </data>
+  <data name="Jscript_Detail_RibbonWarning" xml:space="preserve">
+    <value>Farbband geht bald zu Ende</value>
+  </data>
+  <data name="Jscript_Detail_PaperEndWarning" xml:space="preserve">
+    <value>Material geht bald zu Ende</value>
+  </data>
+  <data name="Jscript_Detail_LabelAtPeelPosition" xml:space="preserve">
+    <value>Ein Etikett wartet auf Entnahme</value>
+  </data>
+  <data name="Jscript_Detail_LabelOnVacuumPlate" xml:space="preserve">
+    <value>Ein Etikett liegt auf der Vakuumplatte</value>
+  </data>
+  <data name="Jscript_Detail_ApplicatorReady" xml:space="preserve">
+    <value>Applikator ist bereit</value>
+  </data>
+  <data name="Jscript_Detail_ExternalPause" xml:space="preserve">
+    <value>Externes Pausesignal ist an</value>
+  </data>
+  <data name="Jscript_Detail_ExternalPrint" xml:space="preserve">
+    <value>Externes Drucksignal ist an</value>
+  </data>
+  <data name="Jscript_Detail_CleanHead" xml:space="preserve">
+    <value>Druckkopf muss gereinigt werden</value>
+  </data>
+  <data name="Jscript_Detail_CoverOpen" xml:space="preserve">
+    <value>Deckel des Druckers ist offen</value>
+  </data>
+  <data name="Jscript_Detail_Summary" xml:space="preserve">
+    <value>Details: {0}</value>
+  </data>
+</root>

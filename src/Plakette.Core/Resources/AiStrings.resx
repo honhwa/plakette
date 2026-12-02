@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Ai_Argument_Unknown" xml:space="preserve">
+    <value>Unknown argument "{0}". Allowed: {1}.</value>
+  </data>
+  <data name="Ai_Argument_NotText" xml:space="preserve">
+    <value>The argument "{0}" must be a text.</value>
+  </data>
+  <data name="Ai_Argument_Missing" xml:space="preserve">
+    <value>The argument "{0}" is missing.</value>
+  </data>
+  <data name="Ai_Argument_NotInteger" xml:space="preserve">
+    <value>The argument "{0}" must be a whole number from {1} to {2}.</value>
+  </data>
+  <data name="Ai_Argument_NotNumber" xml:space="preserve">
+    <value>The argument "{0}" must be a number from {1} to {2}.</value>
+  </data>
+  <data name="Ai_Argument_NotBoolean" xml:space="preserve">
+    <value>The argument "{0}" must be true or false.</value>
+  </data>
+  <data name="Ai_Argument_OneOf" xml:space="preserve">
+    <value>The argument "{0}" must be one of: {1}.</value>
+  </data>
+  <data name="Ai_Argument_NotObject" xml:space="preserve">
+    <value>The argument "{0}" must be an object of names and values (text, number or true/false).</value>
+  </data>
+  <data name="Ai_Argument_NotList" xml:space="preserve">
+    <value>The argument "{0}" must be a list of texts.</value>
+  </data>
+  <data name="Ai_Argument_DocumentOrPath" xml:space="preserve">
+    <value>Give either "document" (a document ID) or "path" (a label file), not both.</value>
+  </data>
+  <data name="Ai_Argument_StockOrSize" xml:space="preserve">
+    <value>Give either "stockId" or "widthMm" and "heightMm", not both.</value>
+  </data>
+  <data name="Ai_Tool_Unknown" xml:space="preserve">
+    <value>Unknown tool "{0}".</value>
+  </data>
+  <data name="Ai_Client_Unknown" xml:space="preserve">
+    <value>unknown MCP client</value>
+  </data>
+  <data name="Ai_Failed" xml:space="preserve">
+    <value>The tool failed unexpectedly ({0}). Please report this as a bug in Plakette.</value>
+  </data>
+  <data name="Ai_Message_More" xml:space="preserve">
+    <value>… and {0} more lines</value>
+  </data>
+  <data name="Ai_Message_MoreOne" xml:space="preserve">
+    <value>… and 1 more line</value>
+  </data>
+  <data name="Ai_Live_NotConnected" xml:space="preserve">
+    <value>There is no live connection to a running Plakette app. Connect with live_connect after switching on “AI assistants › Live connection” in Plakette.</value>
+  </data>
+  <data name="Ai_Live_NotHere" xml:space="preserve">
+    <value>This tool works only on documents opened here, not on the label of the running app ("live").</value>
+  </data>
+  <data name="Ai_Printer_NotFound" xml:space="preserve">
+    <value>No printer with the ID "{0}" is set up. Set up: {1}.</value>
+  </data>
+  <data name="Ai_Stock_NotFound" xml:space="preserve">
+    <value>There is no label stock entry with the ID "{0}". Search with stock_search.</value>
+  </data>
+  <data name="Ai_Open_UseImport" xml:space="preserve">
+    <value>“{0}” is not a .plakette file. Open it with label_import.</value>
+  </data>
+  <data name="Ai_Import_UseOpen" xml:space="preserve">
+    <value>“{0}” is already a Plakette label. Open it with label_open.</value>
+  </data>
+  <data name="Ai_Import_WrongFormat" xml:space="preserve">
+    <value>“{0}” was not read as {1}. Leave out format to let Plakette choose.</value>
+  </data>
+  <data name="Ai_Save_NoPath" xml:space="preserve">
+    <value>The document has no .plakette file yet. Give "path".</value>
+  </data>
+  <data name="Ai_Export_SameFile" xml:space="preserve">
+    <value>The export would overwrite the file it reads: {0}</value>
+  </data>
+  <data name="Ai_Language_Unknown" xml:space="preserve">
+    <value>Unknown printer language "{0}". Printer code exists for: {1}.</value>
+  </data>
+  <data name="Ai_Language_Raster" xml:space="preserve">
+    <value>Raster printing has no printer code (it prints through the system driver). Use label_export with format pdf.</value>
+  </data>
+  <data name="Ai_Library_None" xml:space="preserve">
+    <value>No template library is set up in Plakette.</value>
+  </data>
+  <data name="Ai_Library_Unknown" xml:space="preserve">
+    <value>The library "{0}" is not set up in Plakette. Set up: {1}.</value>
+  </data>
+  <data name="Ai_Resource_Unknown" xml:space="preserve">
+    <value>Unknown resource: {0}</value>
+  </data>
+  <data name="Ai_Prompt_Unknown" xml:space="preserve">
+    <value>Unknown prompt "{0}".</value>
+  </data>
+  <data name="Ai_Setup_Unknown" xml:space="preserve">
+    <value>unknown option "{0}"</value>
+  </data>
+  <data name="Ai_Setup_Usage" xml:space="preserve">
+    <value>Usage: {0} mcp --setup [--json]</value>
+  </data>
+  <data name="Ai_Setup_Intro" xml:space="preserve">
+    <value>Plakette can be used by Claude Code and other MCP clients as an MCP server ("Plakette mcp", stdio). This only prints the setup; nothing is changed.</value>
+  </data>
+  <data name="Ai_Setup_Command" xml:space="preserve">
+    <value>Add Plakette to Claude Code for your user account (run in a terminal):</value>
+  </data>
+  <data name="Ai_Setup_Json" xml:space="preserve">
+    <value>Or for a single project, in the file .mcp.json of the project:</value>
+  </data>
+  <data name="Ai_Setup_Password" xml:space="preserve">
+    <value>Do not put passwords (such as PLAKETTE_NLBL_PASSWORD) into .mcp.json: Plakette uses the passwords stored by the app.</value>
+  </data>
+  <data name="Ai_Setup_NothingChanged" xml:space="preserve">
+    <value>What the AI may do is set in Plakette under Settings › AI assistants (ai.* settings and policies).</value>
+  </data>
+  <data name="Ai_Print_Agent" xml:space="preserve">
+    <value>{0} via MCP</value>
+  </data>
+  <data name="Ai_Print_AgentUnknown" xml:space="preserve">
+    <value>MCP client via MCP</value>
+  </data>
+  <data name="Ai_Print_AgentCommandLine" xml:space="preserve">
+    <value>Claude Code via command line</value>
+  </data>
+  <data name="Ai_Print_Quantity" xml:space="preserve">
+    <value>Too many labels for printing through an AI assistant: {0} (quantity × copies), at most {1} (setting "ai.maxQuantity"). Print larger quantities in Plakette itself.</value>
+  </data>
+  <data name="Ai_Print_QuantityConfirm" xml:space="preserve">
+    <value>Too many labels for printing through an AI assistant: {0}. Above {1} labels Plakette asks for a confirmation (setting "{2}"), which an AI assistant cannot give. Print in Plakette itself.</value>
+  </data>
+  <data name="Ai_Print_Risk" xml:space="preserve">
+    <value>This print needs a confirmation that an AI assistant cannot give: {0}. Print it in Plakette itself.</value>
+  </data>
+  <data name="Ai_Print_Blocked" xml:space="preserve">
+    <value>The printer "{0}" cannot be used: {1}</value>
+  </data>
+  <data name="Ai_Print_NeedsRecord" xml:space="preserve">
+    <value>The label reads databases ({0}). Give record: the number of the record to print (needs the setting "ai.readData").</value>
+  </data>
+  <data name="Ai_Print_RecordQuantity" xml:space="preserve">
+    <value>With a record, the database decides how many labels the record gives ({0}). Give quantity 1 and use copies for more.</value>
+  </data>
+  <data name="Ai_Print_StatusNotQueried" xml:space="preserve">
+    <value>Plakette cannot ask the printer "{0}" for its status: only network printers without TLS whose printer language has a status query (such as ZPL or cab JScript) answer.</value>
+  </data>
+  <data name="Ai_Cli_Help" xml:space="preserve">
+    <value>AI assistants (MCP):
+  {0} mcp
+      Runs Plakette as an MCP server over standard input and output for Claude Code and other AI assistants (see docs/ai.md). The AI assistant starts it; it does not open a window.
+  {0} mcp --setup|--anleitung [--json]
+      Prints the “claude mcp add” command and a .mcp.json snippet for this installation; changes no configuration.</value>
+  </data>
+</root>

@@ -1,0 +1,72 @@
+{
+  "formatVersion": 2,
+  "labels": [
+    {
+      "description": "Sample: shelf label 100 × 50 mm with location and QR code",
+      "setup": {
+        "widthMm": 100,
+        "heightMm": 50
+      },
+      "variables": [
+        {
+          "type": "prompt",
+          "name": "Location",
+          "prompt": "Storage location",
+          "defaultValue": "A-01-03",
+          "required": true,
+          "maxLength": 12
+        },
+        {
+          "type": "prompt",
+          "name": "Content",
+          "prompt": "Content",
+          "defaultValue": "Cable ties 200 mm",
+          "maxLength": 30
+        }
+      ],
+      "pages": [
+        {
+          "items": [
+            {
+              "type": "text",
+              "id": "5c000001",
+              "name": "Location",
+              "x": 4,
+              "y": 4,
+              "content": "{Location}",
+              "fontHeightMm": 16
+            },
+            {
+              "type": "line",
+              "id": "5c000002",
+              "name": "Separator",
+              "x": 4,
+              "y": 25,
+              "lengthMm": 60,
+              "thicknessMm": 0.6
+            },
+            {
+              "type": "text",
+              "id": "5c000003",
+              "name": "Content",
+              "x": 4,
+              "y": 30,
+              "content": "{Content}",
+              "fontHeightMm": 5
+            },
+            {
+              "type": "barcode",
+              "id": "5c000004",
+              "name": "Location QR",
+              "x": 70,
+              "y": 6,
+              "symbology": "qrCode",
+              "content": "LOC {Location}",
+              "moduleWidthDots": 6
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

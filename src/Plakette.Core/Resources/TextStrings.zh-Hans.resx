@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <!-- Chinesisch, vereinfacht (zh-Hans): maschinell vorübersetzt (Claude, 2026-11-27), Fachbegriffe nach docs/glossary.csv.
+       NOCH NICHT GEGENGELESEN – vor dem ersten öffentlichen Release liest ein Muttersprachler jede Zeile gegen.
+       Schlüssel und Platzhalter wie in der englischen Datei; LocalizationTests prüft beides. -->
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Text_Error_PrinterFontUnknown" xml:space="preserve">
+    <value>打印机字体“{0}”不存在。</value>
+  </data>
+  <data name="Text_Error_PrinterFontNotYetShown" xml:space="preserve">
+    <value>此版本尚不能显示打印机字体“{0}”。</value>
+  </data>
+  <data name="Text_Error_LoadedFontMissing" xml:space="preserve">
+    <value>此计算机上没有已加载字体“{0}”的文件“{1}”，因此预览无法显示。请使用 Plakette 将字体加载到打印机，或将文件复制到“{2}”。</value>
+  </data>
+  <data name="Text_Error_AutoFitNeedsBox" xml:space="preserve">
+    <value>自动适应需要文本框（文本框宽度）。</value>
+  </data>
+  <data name="Text_Error_AutoFitHeight" xml:space="preserve">
+    <value>“高度”自动适应仅适用于文本字段。</value>
+  </data>
+  <data name="Text_Error_Overflow" xml:space="preserve">
+    <value>文本放不进文本字段（可容纳 {0} 行）。请缩小字体或放大字段，选择自动适应或“截断溢出”。</value>
+  </data>
+  <data name="Text_Error_FontSubstituted" xml:space="preserve">
+    <value>此计算机未安装字体“{0}”；由于标签禁止替换字体，打印已停止。</value>
+  </data>
+  <data name="Text_Download_NameInvalid" xml:space="preserve">
+    <value>“{0}”不是打印机中字体的有效名称。请使用驱动器、冒号、最多 16 个字母、数字、_ 或 -，以及 .TTF 或 .OTF，例如 E:ARIAL.TTF。</value>
+  </data>
+  <data name="Text_Download_NotAFont" xml:space="preserve">
+    <value>该文件不是 TrueType 或 OpenType 字体，或大于 {0} MB。</value>
+  </data>
+  <data name="Text_Download_OtfNeedsUnbounded" xml:space="preserve">
+    <value>OpenType 字体（.OTF）使用 ~DU 加载。</value>
+  </data>
+  <data name="Text_Download_AliasInvalid" xml:space="preserve">
+    <value>“{0}”不是有效的字体标识字母（A–Z 或 0–9）。</value>
+  </data>
+  <data name="Text_Download_Failed" xml:space="preserve">
+    <value>字体未加载到“{0}”：{1}</value>
+  </data>
+  <data name="Text_Download_JobName" xml:space="preserve">
+    <value>Plakette 字体</value>
+  </data>
+  <data name="Text_Download_Sent" xml:space="preserve">
+    <value>字体“{0}”已发送到“{1}”。</value>
+  </data>
+  <data name="Text_Download_SentNoCopy" xml:space="preserve">
+    <value>字体“{0}”已发送到“{1}”，但无法在“{2}”中保存用于预览的副本。</value>
+  </data>
+  <data name="Text_Settings_Field_DefaultPrinterFont" xml:space="preserve">
+    <value>新文本的打印机字体</value>
+  </data>
+  <data name="Text_Settings_Field_PrinterFontsOnly" xml:space="preserve">
+    <value>仅显示打印机字体</value>
+  </data>
+  <data name="Text_Settings_Field_SystemFonts" xml:space="preserve">
+    <value>字体列表中的系统字体</value>
+  </data>
+  <data name="Text_Props_FontName" xml:space="preserve">
+    <value>字体</value>
+  </data>
+  <data name="Text_Props_PrinterFontsOnly" xml:space="preserve">
+    <value>仅显示打印机字体</value>
+  </data>
+  <data name="Text_Props_SizePt" xml:space="preserve">
+    <value>大小（pt）</value>
+  </data>
+  <data name="Text_Props_Grow" xml:space="preserve">
+    <value>增大字体</value>
+  </data>
+  <data name="Text_Props_Shrink" xml:space="preserve">
+    <value>减小字体</value>
+  </data>
+  <data name="Text_Props_Scaling" xml:space="preserve">
+    <value>字体缩放（%）</value>
+  </data>
+  <data name="Text_Props_ResetScaling" xml:space="preserve">
+    <value>重置缩放</value>
+  </data>
+  <data name="Text_Props_DownloadFont" xml:space="preserve">
+    <value>将字体加载到打印机…</value>
+  </data>
+  <data name="Text_Props_SetDefault" xml:space="preserve">
+    <value>用于新文本</value>
+  </data>
+  <data name="Text_Props_DefaultSet" xml:space="preserve">
+    <value>“{0}”现在是新文本的打印机字体。</value>
+  </data>
+  <data name="Text_Props_StyleCard" xml:space="preserve">
+    <value>样式</value>
+  </data>
+  <data name="Text_Props_Underline" xml:space="preserve">
+    <value>下划线</value>
+  </data>
+  <data name="Text_Props_Strikeout" xml:space="preserve">
+    <value>删除线</value>
+  </data>
+  <data name="Text_Props_CharacterSpacing" xml:space="preserve">
+    <value>字符间距</value>
+  </data>
+  <data name="Text_Props_LineSpacing" xml:space="preserve">
+    <value>行距</value>
+  </data>
+  <data name="Text_Props_EffectsCard" xml:space="preserve">
+    <value>效果</value>
+  </data>
+  <data name="Text_Props_Mirror" xml:space="preserve">
+    <value>镜像</value>
+  </data>
+  <data name="Text_Props_RightToLeft" xml:space="preserve">
+    <value>从右到左</value>
+  </data>
+  <data name="Text_Props_Stacked" xml:space="preserve">
+    <value>堆叠文本</value>
+  </data>
+  <data name="Text_Props_MaskCard" xml:space="preserve">
+    <value>内容掩码</value>
+  </data>
+  <data name="Text_Props_Mask" xml:space="preserve">
+    <value>掩码</value>
+  </data>
+  <data name="Text_Props_MaskCharacter" xml:space="preserve">
+    <value>掩码字符</value>
+  </data>
+  <data name="Text_Props_MaskCharacterInvalid" xml:space="preserve">
+    <value>请输入恰好一个字符。</value>
+  </data>
+  <data name="Text_Props_MaskHint" xml:space="preserve">
+    <value>每个掩码字符依次替换为内容中的下一个字符，其余字符按原样打印（AB12 配合 **-** 变为 AB-12）。</value>
+  </data>
+  <data name="Text_Props_AutoFit" xml:space="preserve">
+    <value>自动适应</value>
+  </data>
+  <data name="Text_AutoFit_None" xml:space="preserve">
+    <value>无</value>
+  </data>
+  <data name="Text_AutoFit_FontSize" xml:space="preserve">
+    <value>字体大小</value>
+  </data>
+  <data name="Text_AutoFit_FontScale" xml:space="preserve">
+    <value>字体宽度</value>
+  </data>
+  <data name="Text_Props_AutoFitMin" xml:space="preserve">
+    <value>最小字号（pt）</value>
+  </data>
+  <data name="Text_Props_AutoFitMinScale" xml:space="preserve">
+    <value>最小宽度（%）</value>
+  </data>
+  <data name="Text_Info_Graphic" xml:space="preserve">
+    <value>图形字体：作为图形打印，与预览完全一致。</value>
+  </data>
+  <data name="Text_Info_Scalable" xml:space="preserve">
+    <value>可缩放打印机字体，最小 10 点，支持代码页 850 和 1252 的字符。以文本发送：速度快，可在打印机中计数。</value>
+  </data>
+  <data name="Text_Info_Bitmap" xml:space="preserve">
+    <value>位图打印机字体，点阵 {0} × {1} 点，字符间距 {2}；高度 {3} … 点。</value>
+  </data>
+  <data name="Text_Info_Estimated" xml:space="preserve">
+    <value>此分辨率下的间距和基线为估算值（ZPL 参考中未列出）。</value>
+  </data>
+  <data name="Text_Info_UppercaseOnly" xml:space="preserve">
+    <value>仅大写字母。</value>
+  </data>
+  <data name="Text_Info_Loaded" xml:space="preserve">
+    <value>已加载到打印机的字体；预览使用“{0}”。</value>
+  </data>
+  <data name="Text_Info_AsGraphic" xml:space="preserve">
+    <value>此文本作为图形打印：打印机字体无法显示其样式、效果或字符。</value>
+  </data>
+  <data name="Text_Font_PrinterScalable" xml:space="preserve">
+    <value>{0} – 打印机字体，可缩放</value>
+  </data>
+  <data name="Text_Font_PrinterBitmap" xml:space="preserve">
+    <value>{0} – 打印机字体 {1} × {2}（{3}）</value>
+  </data>
+  <data name="Text_Font_PrinterLoaded" xml:space="preserve">
+    <value>{0} – 已加载字体</value>
+  </data>
+  <data name="Text_Font_PrinterNotShown" xml:space="preserve">
+    <value>{0} – 打印机字体（尚不能显示）</value>
+  </data>
+  <data name="Text_Download_Title" xml:space="preserve">
+    <value>将字体加载到打印机</value>
+  </data>
+  <data name="Text_Download_Hint" xml:space="preserve">
+    <value>字体将存入打印机内存（E: 闪存关机后保留，R: 仅保留到关机）。之后文本以该字体作为文本打印；Plakette 保存一份副本用于预览。</value>
+  </data>
+  <data name="Text_Download_File" xml:space="preserve">
+    <value>字体文件</value>
+  </data>
+  <data name="Text_Download_Choose" xml:space="preserve">
+    <value>选择…</value>
+  </data>
+  <data name="Text_Download_NoFile" xml:space="preserve">
+    <value>未选择字体文件。</value>
+  </data>
+  <data name="Text_Download_Name" xml:space="preserve">
+    <value>打印机中的名称</value>
+  </data>
+  <data name="Text_Download_Command" xml:space="preserve">
+    <value>命令</value>
+  </data>
+  <data name="Text_Download_CommandDy" xml:space="preserve">
+    <value>~DY（TrueType）</value>
+  </data>
+  <data name="Text_Download_CommandDu" xml:space="preserve">
+    <value>~DU（大字体、OpenType）</value>
+  </data>
+  <data name="Text_Download_Alias" xml:space="preserve">
+    <value>^CW 字体标识字母（可选）</value>
+  </data>
+  <data name="Text_Download_Printer" xml:space="preserve">
+    <value>打印机</value>
+  </data>
+  <data name="Text_Download_NoPrinters" xml:space="preserve">
+    <value>尚未设置打印机。请在“打印机”页面设置一台。</value>
+  </data>
+  <data name="Text_Download_Send" xml:space="preserve">
+    <value>加载</value>
+  </data>
+  <data name="Text_Download_Close" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="Text_Download_FileType" xml:space="preserve">
+    <value>字体（TrueType、OpenType）</value>
+  </data>
+  <data name="Text_Download_ReadFailed" xml:space="preserve">
+    <value>无法读取文件“{0}”：{1}</value>
+  </data>
+  <data name="Text_Cli_Help" xml:space="preserve">
+    <value>字体：
+  {0} fonts [--printer-only] [--dpi 203|300|600]
+      列出打印机字体（含点阵）和本机的系统字体。
+  {0} load-font &lt;文件&gt; (--printer 名称 | --network 主机[:端口] | --file 路径) [--name E:NAME.TTF] [--command dy|du] [--alias X]
+      将 TrueType/OpenType 字体加载到打印机（~DY 或 ~DU，配合 --alias 使用 ^CW），并保存一份副本用于预览。
+  德语：schriften [--nur-drucker]、schrift-laden …（--drucker、--netzwerk、--datei、--befehl、--kennung）。</value>
+  </data>
+  <data name="Text_Cli_DpiInvalid" xml:space="preserve">
+    <value>“{0}”不是分辨率（203、300 或 600）。</value>
+  </data>
+  <data name="Text_Cli_PrinterFonts" xml:space="preserve">
+    <value>打印机字体：</value>
+  </data>
+  <data name="Text_Cli_FontLine" xml:space="preserve">
+    <value>{0,-14} {1}</value>
+  </data>
+  <data name="Text_Cli_SystemFonts" xml:space="preserve">
+    <value>系统字体（{0}）：</value>
+  </data>
+  <data name="Text_Cli_TooManyFiles" xml:space="preserve">
+    <value>只能有一个字体文件，“{0}”多余。</value>
+  </data>
+  <data name="Text_Cli_CommandInvalid" xml:space="preserve">
+    <value>“{0}”不是命令（dy 或 du）。</value>
+  </data>
+  <data name="Text_Cli_MissingFile" xml:space="preserve">
+    <value>请指定字体文件。</value>
+  </data>
+  <data name="Text_Cli_MissingTarget" xml:space="preserve">
+    <value>请指定且仅指定一个目标：--printer、--network 或 --file。</value>
+  </data>
+  <data name="Text_Cli_PrinterUnknown" xml:space="preserve">
+    <value>设置中没有打印机“{0}”。</value>
+  </data>
+  <data name="Text_Settings_Desc_SystemFonts" xml:space="preserve">
+    <value>可选：由“仅打印机字体”筛选决定。始终隐藏：只提供打印机字体。从不隐藏：始终列出系统字体。</value>
+  </data>
+  <data name="Text_Settings_SystemFonts_Optional" xml:space="preserve">
+    <value>可选</value>
+  </data>
+  <data name="Text_Settings_SystemFonts_AlwaysHide" xml:space="preserve">
+    <value>始终隐藏</value>
+  </data>
+  <data name="Text_Settings_SystemFonts_NeverHide" xml:space="preserve">
+    <value>从不隐藏</value>
+  </data>
+  <data name="Text_Settings_Desc_DefaultPrinterFont" xml:space="preserve">
+    <value>使用打印机字体的新文本默认采用的打印机字体。</value>
+  </data>
+  <data name="Text_Settings_PrinterFont" xml:space="preserve">
+    <value>字体 {0}（{1}）</value>
+  </data>
+</root>

@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <!-- Französisch (fr): maschinell vorübersetzt (Claude, 2026-11-27), Fachbegriffe nach docs/glossary.csv.
+       NOCH NICHT GEGENGELESEN – vor dem ersten öffentlichen Release liest ein Muttersprachler jede Zeile gegen.
+       Schlüssel und Platzhalter wie in der englischen Datei; LocalizationTests prüft beides. -->
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Text_Error_PrinterFontUnknown" xml:space="preserve">
+    <value>La police d’imprimante « {0} » n’existe pas.</value>
+  </data>
+  <data name="Text_Error_PrinterFontNotYetShown" xml:space="preserve">
+    <value>La police d’imprimante « {0} » n’est pas encore affichée dans cette version.</value>
+  </data>
+  <data name="Text_Error_LoadedFontMissing" xml:space="preserve">
+    <value>La police chargée « {0} » n’existe pas sur cet ordinateur sous forme de fichier « {1} » ; l’aperçu ne peut donc pas l’afficher. Chargez la police dans l’imprimante avec Plakette ou copiez le fichier dans « {2} ».</value>
+  </data>
+  <data name="Text_Error_AutoFitNeedsBox" xml:space="preserve">
+    <value>L’ajustement automatique nécessite une zone de texte (largeur de la zone).</value>
+  </data>
+  <data name="Text_Error_AutoFitHeight" xml:space="preserve">
+    <value>L’ajustement automatique « Hauteur » n’existe que pour les champs de texte.</value>
+  </data>
+  <data name="Text_Error_Overflow" xml:space="preserve">
+    <value>Le texte ne tient pas dans le champ de texte ({0} lignes tiennent). Réduisez la police ou agrandissez le champ, choisissez l’ajustement automatique ou « Couper le dépassement ».</value>
+  </data>
+  <data name="Text_Error_FontSubstituted" xml:space="preserve">
+    <value>La police « {0} » n’est pas installée sur cet ordinateur ; l’impression s’arrête car l’étiquette interdit le remplacement des polices.</value>
+  </data>
+  <data name="Text_Download_NameInvalid" xml:space="preserve">
+    <value>« {0} » n’est pas un nom valide pour une police dans l’imprimante. Utilisez un lecteur, deux-points, jusqu’à 16 lettres, chiffres, _ ou - et .TTF ou .OTF, p. ex. E:ARIAL.TTF.</value>
+  </data>
+  <data name="Text_Download_NotAFont" xml:space="preserve">
+    <value>Le fichier n’est pas une police TrueType ou OpenType ou dépasse {0} Mo.</value>
+  </data>
+  <data name="Text_Download_OtfNeedsUnbounded" xml:space="preserve">
+    <value>Les polices OpenType (.OTF) se chargent avec ~DU.</value>
+  </data>
+  <data name="Text_Download_AliasInvalid" xml:space="preserve">
+    <value>« {0} » n’est pas une lettre de police valide (A–Z ou 0–9).</value>
+  </data>
+  <data name="Text_Download_Failed" xml:space="preserve">
+    <value>La police n’a pas été chargée dans « {0} » : {1}</value>
+  </data>
+  <data name="Text_Download_JobName" xml:space="preserve">
+    <value>Police Plakette</value>
+  </data>
+  <data name="Text_Download_Sent" xml:space="preserve">
+    <value>La police « {0} » a été envoyée à « {1} ».</value>
+  </data>
+  <data name="Text_Download_SentNoCopy" xml:space="preserve">
+    <value>La police « {0} » a été envoyée à « {1} », mais la copie pour l’aperçu n’a pas pu être enregistrée dans « {2} ».</value>
+  </data>
+  <data name="Text_Settings_Field_DefaultPrinterFont" xml:space="preserve">
+    <value>Police d’imprimante pour les nouveaux textes</value>
+  </data>
+  <data name="Text_Settings_Field_PrinterFontsOnly" xml:space="preserve">
+    <value>Polices d’imprimante uniquement</value>
+  </data>
+  <data name="Text_Settings_Field_SystemFonts" xml:space="preserve">
+    <value>Polices système dans la liste des polices</value>
+  </data>
+  <data name="Text_Props_FontName" xml:space="preserve">
+    <value>Police</value>
+  </data>
+  <data name="Text_Props_PrinterFontsOnly" xml:space="preserve">
+    <value>Afficher uniquement les polices d’imprimante</value>
+  </data>
+  <data name="Text_Props_SizePt" xml:space="preserve">
+    <value>Taille (pt)</value>
+  </data>
+  <data name="Text_Props_Grow" xml:space="preserve">
+    <value>Police plus grande</value>
+  </data>
+  <data name="Text_Props_Shrink" xml:space="preserve">
+    <value>Police plus petite</value>
+  </data>
+  <data name="Text_Props_Scaling" xml:space="preserve">
+    <value>Mise à l’échelle de la police (%)</value>
+  </data>
+  <data name="Text_Props_ResetScaling" xml:space="preserve">
+    <value>Réinitialiser l’échelle</value>
+  </data>
+  <data name="Text_Props_DownloadFont" xml:space="preserve">
+    <value>Charger la police dans l’imprimante…</value>
+  </data>
+  <data name="Text_Props_SetDefault" xml:space="preserve">
+    <value>Utiliser pour les nouveaux textes</value>
+  </data>
+  <data name="Text_Props_DefaultSet" xml:space="preserve">
+    <value>« {0} » est désormais la police d’imprimante des nouveaux textes.</value>
+  </data>
+  <data name="Text_Props_StyleCard" xml:space="preserve">
+    <value>Style</value>
+  </data>
+  <data name="Text_Props_Underline" xml:space="preserve">
+    <value>Souligné</value>
+  </data>
+  <data name="Text_Props_Strikeout" xml:space="preserve">
+    <value>Barré</value>
+  </data>
+  <data name="Text_Props_CharacterSpacing" xml:space="preserve">
+    <value>Espacement des caractères</value>
+  </data>
+  <data name="Text_Props_LineSpacing" xml:space="preserve">
+    <value>Interligne</value>
+  </data>
+  <data name="Text_Props_EffectsCard" xml:space="preserve">
+    <value>Effets</value>
+  </data>
+  <data name="Text_Props_Mirror" xml:space="preserve">
+    <value>Miroir</value>
+  </data>
+  <data name="Text_Props_RightToLeft" xml:space="preserve">
+    <value>De droite à gauche</value>
+  </data>
+  <data name="Text_Props_Stacked" xml:space="preserve">
+    <value>Texte empilé</value>
+  </data>
+  <data name="Text_Props_MaskCard" xml:space="preserve">
+    <value>Masque de contenu</value>
+  </data>
+  <data name="Text_Props_Mask" xml:space="preserve">
+    <value>Masque</value>
+  </data>
+  <data name="Text_Props_MaskCharacter" xml:space="preserve">
+    <value>Caractère de masque</value>
+  </data>
+  <data name="Text_Props_MaskCharacterInvalid" xml:space="preserve">
+    <value>Saisissez exactement un caractère.</value>
+  </data>
+  <data name="Text_Props_MaskHint" xml:space="preserve">
+    <value>Chaque caractère de masque est remplacé par le caractère suivant du contenu ; le reste est imprimé tel quel (AB12 avec **-** donne AB-12).</value>
+  </data>
+  <data name="Text_Props_AutoFit" xml:space="preserve">
+    <value>Ajustement automatique</value>
+  </data>
+  <data name="Text_AutoFit_None" xml:space="preserve">
+    <value>Aucun</value>
+  </data>
+  <data name="Text_AutoFit_FontSize" xml:space="preserve">
+    <value>Taille de police</value>
+  </data>
+  <data name="Text_AutoFit_FontScale" xml:space="preserve">
+    <value>Largeur de police</value>
+  </data>
+  <data name="Text_Props_AutoFitMin" xml:space="preserve">
+    <value>Taille minimale (pt)</value>
+  </data>
+  <data name="Text_Props_AutoFitMinScale" xml:space="preserve">
+    <value>Largeur minimale (%)</value>
+  </data>
+  <data name="Text_Info_Graphic" xml:space="preserve">
+    <value>Police graphique : imprimée comme graphique, exactement comme l’aperçu.</value>
+  </data>
+  <data name="Text_Info_Scalable" xml:space="preserve">
+    <value>Police d’imprimante vectorielle à partir de 10 points, caractères des pages de codes 850 et 1252. Envoyée en texte : rapide, compteurs dans l’imprimante possibles.</value>
+  </data>
+  <data name="Text_Info_Bitmap" xml:space="preserve">
+    <value>Police d’imprimante bitmap, matrice {0} × {1} points, espacement {2} ; hauteurs {3} … points.</value>
+  </data>
+  <data name="Text_Info_Estimated" xml:space="preserve">
+    <value>L’espacement et la ligne de base à cette résolution sont estimés (absents de la référence ZPL).</value>
+  </data>
+  <data name="Text_Info_UppercaseOnly" xml:space="preserve">
+    <value>Majuscules uniquement.</value>
+  </data>
+  <data name="Text_Info_Loaded" xml:space="preserve">
+    <value>Police chargée dans l’imprimante ; l’aperçu utilise « {0} ».</value>
+  </data>
+  <data name="Text_Info_AsGraphic" xml:space="preserve">
+    <value>Ce texte est imprimé comme graphique : la police d’imprimante ne peut pas afficher son style, son effet ou ses caractères.</value>
+  </data>
+  <data name="Text_Font_PrinterScalable" xml:space="preserve">
+    <value>{0} – police d’imprimante, vectorielle</value>
+  </data>
+  <data name="Text_Font_PrinterBitmap" xml:space="preserve">
+    <value>{0} – police d’imprimante {1} × {2} ({3})</value>
+  </data>
+  <data name="Text_Font_PrinterLoaded" xml:space="preserve">
+    <value>{0} – police chargée</value>
+  </data>
+  <data name="Text_Font_PrinterNotShown" xml:space="preserve">
+    <value>{0} – police d’imprimante (pas encore affichée)</value>
+  </data>
+  <data name="Text_Download_Title" xml:space="preserve">
+    <value>Charger la police dans l’imprimante</value>
+  </data>
+  <data name="Text_Download_Hint" xml:space="preserve">
+    <value>La police est placée dans la mémoire de l’imprimante (E: flash la conserve à l’arrêt, R: seulement jusque-là). Les textes s’impriment ensuite avec elle en texte ; Plakette garde une copie pour l’aperçu.</value>
+  </data>
+  <data name="Text_Download_File" xml:space="preserve">
+    <value>Fichier de police</value>
+  </data>
+  <data name="Text_Download_Choose" xml:space="preserve">
+    <value>Choisir…</value>
+  </data>
+  <data name="Text_Download_NoFile" xml:space="preserve">
+    <value>Aucun fichier de police choisi.</value>
+  </data>
+  <data name="Text_Download_Name" xml:space="preserve">
+    <value>Nom dans l’imprimante</value>
+  </data>
+  <data name="Text_Download_Command" xml:space="preserve">
+    <value>Commande</value>
+  </data>
+  <data name="Text_Download_CommandDy" xml:space="preserve">
+    <value>~DY (TrueType)</value>
+  </data>
+  <data name="Text_Download_CommandDu" xml:space="preserve">
+    <value>~DU (grandes polices, OpenType)</value>
+  </data>
+  <data name="Text_Download_Alias" xml:space="preserve">
+    <value>Lettre de police pour ^CW (facultatif)</value>
+  </data>
+  <data name="Text_Download_Printer" xml:space="preserve">
+    <value>Imprimante</value>
+  </data>
+  <data name="Text_Download_NoPrinters" xml:space="preserve">
+    <value>Aucune imprimante n’est configurée. Configurez-en une dans la page Imprimantes.</value>
+  </data>
+  <data name="Text_Download_Send" xml:space="preserve">
+    <value>Charger</value>
+  </data>
+  <data name="Text_Download_Close" xml:space="preserve">
+    <value>Fermer</value>
+  </data>
+  <data name="Text_Download_FileType" xml:space="preserve">
+    <value>Polices (TrueType, OpenType)</value>
+  </data>
+  <data name="Text_Download_ReadFailed" xml:space="preserve">
+    <value>Impossible de lire le fichier « {0} » : {1}</value>
+  </data>
+  <data name="Text_Cli_Help" xml:space="preserve">
+    <value>Polices :
+  {0} fonts [--printer-only] [--dpi 203|300|600]
+      Liste les polices d’imprimante (avec matrice) et les polices système de cet ordinateur.
+  {0} load-font &lt;fichier&gt; (--printer NOM | --network HÔTE[:PORT] | --file CHEMIN) [--name E:NOM.TTF] [--command dy|du] [--alias X]
+      Charge une police TrueType/OpenType dans l’imprimante (~DY ou ~DU, ^CW avec --alias) et garde une copie pour l’aperçu.
+  En allemand : schriften [--nur-drucker], schrift-laden … (--drucker, --netzwerk, --datei, --befehl, --kennung).</value>
+  </data>
+  <data name="Text_Cli_DpiInvalid" xml:space="preserve">
+    <value>« {0} » n’est pas une résolution (203, 300 ou 600).</value>
+  </data>
+  <data name="Text_Cli_PrinterFonts" xml:space="preserve">
+    <value>Polices d’imprimante :</value>
+  </data>
+  <data name="Text_Cli_FontLine" xml:space="preserve">
+    <value>{0,-14} {1}</value>
+  </data>
+  <data name="Text_Cli_SystemFonts" xml:space="preserve">
+    <value>Polices système ({0}) :</value>
+  </data>
+  <data name="Text_Cli_TooManyFiles" xml:space="preserve">
+    <value>Un seul fichier de police ; « {0} » est de trop.</value>
+  </data>
+  <data name="Text_Cli_CommandInvalid" xml:space="preserve">
+    <value>« {0} » n’est pas une commande (dy ou du).</value>
+  </data>
+  <data name="Text_Cli_MissingFile" xml:space="preserve">
+    <value>Indiquez le fichier de police.</value>
+  </data>
+  <data name="Text_Cli_MissingTarget" xml:space="preserve">
+    <value>Indiquez exactement une cible : --printer, --network ou --file.</value>
+  </data>
+  <data name="Text_Cli_PrinterUnknown" xml:space="preserve">
+    <value>Aucune imprimante « {0} » dans les paramètres.</value>
+  </data>
+  <data name="Text_Settings_Desc_SystemFonts" xml:space="preserve">
+    <value>Au choix : le filtre « Polices d’imprimante uniquement » décide. Toujours masquer : seules les polices d’imprimante sont proposées. Ne jamais masquer : les polices système sont toujours listées.</value>
+  </data>
+  <data name="Text_Settings_SystemFonts_Optional" xml:space="preserve">
+    <value>Au choix</value>
+  </data>
+  <data name="Text_Settings_SystemFonts_AlwaysHide" xml:space="preserve">
+    <value>Toujours masquer</value>
+  </data>
+  <data name="Text_Settings_SystemFonts_NeverHide" xml:space="preserve">
+    <value>Ne jamais masquer</value>
+  </data>
+  <data name="Text_Settings_Desc_DefaultPrinterFont" xml:space="preserve">
+    <value>Police d’imprimante avec laquelle commencent les nouveaux textes en police d’imprimante.</value>
+  </data>
+  <data name="Text_Settings_PrinterFont" xml:space="preserve">
+    <value>Police {0} ({1})</value>
+  </data>
+</root>

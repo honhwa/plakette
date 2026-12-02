@@ -1,0 +1,144 @@
+{
+  "formatVersion": 2,
+  "labels": [
+    {
+      "description": "Sample: batch printing 100 × 50 mm – a header label before and a footer label after every 10 labels of the job",
+      "setup": {
+        "widthMm": 100,
+        "heightMm": 50,
+        "print": {
+          "batch": {
+            "mode": "fixedCount",
+            "count": 10,
+            "action": "feedBlank"
+          }
+        }
+      },
+      "variables": [
+        {
+          "type": "prompt",
+          "name": "Order",
+          "prompt": "Order",
+          "defaultValue": "4711",
+          "required": true,
+          "maxLength": 12
+        },
+        {
+          "type": "counter",
+          "name": "Item",
+          "start": 1,
+          "digits": 4
+        },
+        {
+          "type": "special",
+          "name": "InBatch",
+          "value": "batchQuantity"
+        }
+      ],
+      "pages": [
+        {
+          "items": [
+            {
+              "type": "text",
+              "id": "73000001",
+              "name": "Order",
+              "x": 5,
+              "y": 5,
+              "content": "Order {Order}",
+              "fontHeightMm": 5
+            },
+            {
+              "type": "text",
+              "id": "73000002",
+              "name": "Item",
+              "x": 5,
+              "y": 15,
+              "content": "Item {Item}",
+              "fontHeightMm": 8
+            },
+            {
+              "type": "barcode",
+              "id": "73000003",
+              "name": "Item barcode",
+              "x": 5,
+              "y": 30,
+              "content": "{Order}-{Item}",
+              "heightMm": 12,
+              "moduleWidthDots": 2
+            }
+          ]
+        },
+        {
+          "id": "page-2",
+          "role": "header",
+          "items": [
+            {
+              "type": "rectangle",
+              "id": "73000004",
+              "name": "Header frame",
+              "x": 2,
+              "y": 2,
+              "widthMm": 96,
+              "heightMm": 46,
+              "thicknessMm": 2
+            },
+            {
+              "type": "text",
+              "id": "73000005",
+              "name": "Header",
+              "x": 8,
+              "y": 10,
+              "content": "BATCH START",
+              "fontHeightMm": 8,
+              "bold": true
+            },
+            {
+              "type": "text",
+              "id": "73000006",
+              "name": "Header order",
+              "x": 8,
+              "y": 26,
+              "content": "Order {Order} · from item {Item} · {InBatch} labels",
+              "fontHeightMm": 3.5
+            }
+          ]
+        },
+        {
+          "id": "page-3",
+          "role": "footer",
+          "items": [
+            {
+              "type": "rectangle",
+              "id": "73000007",
+              "name": "Footer frame",
+              "x": 2,
+              "y": 2,
+              "widthMm": 96,
+              "heightMm": 46,
+              "thicknessMm": 2
+            },
+            {
+              "type": "text",
+              "id": "73000008",
+              "name": "Footer",
+              "x": 8,
+              "y": 10,
+              "content": "BATCH END",
+              "fontHeightMm": 8,
+              "bold": true
+            },
+            {
+              "type": "text",
+              "id": "73000009",
+              "name": "Footer order",
+              "x": 8,
+              "y": 26,
+              "content": "Order {Order} · last item {Item}",
+              "fontHeightMm": 3.5
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

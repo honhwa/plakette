@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<!--
+  MSI für Plakette: Programmdateien nach %ProgramFiles%\Plakette, ein Startmenü-Eintrag und die Dateizuordnung .plakette
+  (Symbol, Typ application/x-plakette+json, „Öffnen“ ruft Plakette.exe mit dem Pfad auf, Spezifikation §9.1).
+  Einstellungen liegen pro Benutzer unter %LocalAppData%\Plakette und bleiben beim Deinstallieren.
+  Alle Kennungen (UpgradeCode, Komponenten) sind eigene von Plakette, nicht die von Lupe.
+
+  B18 (Setup): Dialoge Willkommen, Lizenz, Zielordner, Bereit, Fortschritt, Abschluss und Wartung (Reparieren,
+  Entfernen) über WixUI_InstallDir; still mit msiexec /i Plakette.msi /qn und diesen Eigenschaften:
+    INSTALLFOLDER=<ordner>  Zielordner (Standard %ProgramFiles%\Plakette)
+    DESKTOPSHORTCUT=1       Verknüpfung auf dem Desktop aller Benutzer
+    ASSOCIATEZPL=1          Plakette unter „Öffnen mit“ für .zpl und .prn anbieten (übernimmt die Endungen nicht)
+    LANGUAGE=<code>         Vorgabe der Sprache (en, de, es, fr, zh-Hans) unter HKLM\SOFTWARE\ICT-Baden\Plakette\Defaults
+    UPDATECHECK=0|1         0: Versionsabfrage per Richtlinie aus (HKLM\SOFTWARE\Policies\ICT-Baden\Plakette);
+                            1: als Vorgabe eingeschaltet (der Benutzer kann sie abschalten)
+    AIENABLED=0             C8 (0.3): KI-Assistenten per Richtlinie aus (HKLM\SOFTWARE\Policies\ICT-Baden\Plakette, AiEnabled = 0)
+  Ohne Eigenschaft schreibt das MSI keine Vorgaben und keine Richtlinien.
+-->
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs"
+     xmlns:util="http://wixtoolset.org/schemas/v4/wxs/util"
+     xmlns:ui="http://wixtoolset.org/schemas/v4/wxs/ui">
+  <Package Name="Plakette"
+           Manufacturer="ICT Baden GmbH"
+           Version="$(ProductVersion)"
+           UpgradeCode="7F56A9FF-C112-4B33-9DB0-F54A8F2B410C"
+           Scope="perMachine"
+           Compressed="yes">
+
+    <!-- AllowSameVersionUpgrades: CI-Builds unterscheiden sich nur in der 4. Stelle, die Windows Installer beim Vergleich
+         ignoriert. Ohne die Option würden sie nebeneinander statt übereinander installiert.
+         IgnoreLanguage: Ein MSI ersetzt sonst nur Pakete derselben Sprache – so bleibt ein späterer Wechsel der
+         Paketsprache ein normales Update (wie bei Lupe). CI prüft nach jedem Update, dass genau ein Plakette installiert ist. -->
+    <MajorUpgrade AllowSameVersionUpgrades="yes" IgnoreLanguage="yes" DowngradeErrorMessage="A newer version of Plakette is already installed." />
+    <MediaTemplate EmbedCab="yes" />
+
+    <Icon Id="PlaketteIcon" SourceFile="$(AssetsDir)\plakette.ico" />
+    <Property Id="ARPPRODUCTICON" Value="PlaketteIcon" />
+    <!-- Beim Update auch Dateien gleicher Version ersetzen (e statt o im Standard omus), nie neuere durch ältere.
+         Plakettes eigene Dateien tragen die Lauf-Nummer in der Version, Fremd-DLLs nicht: Eine neu signierte ZXing.dll
+         hätte neue Bytes bei gleicher Version und bliebe sonst alt stehen. Alles liegt nur in Program Files\Plakette,
+         nichts wird mit anderen Programmen geteilt. CI prüft nach jedem Update die Prüfsumme jeder Datei. -->
+    <Property Id="REINSTALLMODE" Value="emus" />
+    <Property Id="ARPURLINFOABOUT" Value="https://github.com/ict-baden/plakette" />
+    <Property Id="ARPHELPLINK" Value="https://github.com/ict-baden/plakette/blob/main/SUPPORT.md" />
+    <!-- Kein „Ändern“ in Programme und Features (nur Reparieren und Entfernen; ARPNOMODIFY setzt WixUI_InstallDir):
+         Optionen kommen als Eigenschaften -->
+
+    <!-- Dialoge (B18): Willkommen, Lizenz, Zielordner, Bereit, Fortschritt, Abschluss; still mit /qn ohne Dialoge -->
+    <ui:WixUI Id="WixUI_InstallDir" InstallDirectory="INSTALLFOLDER" />
+    <WixVariable Id="WixUILicenseRtf" Value="$(LicenseRtf)" />
+
+    <!-- Laufende Instanzen vor dem Ersetzen der Dateien schließen. Zuerst die normale Schließen-Nachricht: Hat das Etikett
+         ungespeicherte Änderungen, fragt Plakette wie beim Schließen des Fensters (Speichern / Verwerfen / Abbrechen).
+         Erst wenn Plakette nach 30 s noch läuft, wird es beendet – sonst blieben die Dateien gesperrt. -->
+    <util:CloseApplication Id="ClosePlakette" Target="Plakette.exe" CloseMessage="yes" Timeout="30" TerminateProcess="1" RebootPrompt="no" />
+
+    <StandardDirectory Id="ProgramFiles64Folder">
+      <Directory Id="INSTALLFOLDER" Name="Plakette" />
+    </StandardDirectory>
+    <StandardDirectory Id="ProgramMenuFolder" />
+    <StandardDirectory Id="DesktopFolder" />
+    <!-- SEC-009: %ProgramData%\Plakette für defaults.json und policies.json des Rechners -->
+    <StandardDirectory Id="CommonAppDataFolder">
+      <Directory Id="MACHINESETTINGSFOLDER" Name="Plakette" />
+    </StandardDirectory>
+
+    <Feature Id="Main" Title="Plakette" Level="1">
+      <!-- Alles aus dem Publish-Ordner (native Bibliotheken von Skia, HarfBuzz, ANGLE und zxing-cpp, Lizenztexte) außer
+           Plakette.exe, die unten eine feste Kennung für Dateizuordnung und Symbol bekommt -->
+      <Files Include="$(PublishDir)\**" Directory="INSTALLFOLDER">
+        <Exclude Files="$(PublishDir)\*.pdb" />
+        <Exclude Files="$(PublishDir)\Plakette.exe" />
+      </Files>
+
+      <Component Id="StartMenu" Directory="ProgramMenuFolder" Guid="1A6D8EF2-828C-409F-AFCB-FB386398CEEC">
+        <Shortcut Id="PlaketteShortcut" Name="Plakette" Description="Design labels and print them on label printers"
+                  Target="[INSTALLFOLDER]Plakette.exe" WorkingDirectory="INSTALLFOLDER" Icon="PlaketteIcon" />
+        <RegistryValue Root="HKLM" Key="SOFTWARE\ICT-Baden\Plakette" Name="StartMenuShortcut" Type="integer" Value="1" KeyPath="yes" />
+        <!-- Startmenü: die mitgelieferten Beispiel-Etiketten (Ordner Samples im Programmordner) -->
+        <Shortcut Id="SamplesShortcut" Name="Plakette Samples" Description="Sample labels for Plakette"
+                  Target="[INSTALLFOLDER]Samples" Icon="PlaketteIcon" />
+        <!-- Installationsordner für Skripte und Softwareverteilung -->
+        <RegistryValue Root="HKLM" Key="SOFTWARE\ICT-Baden\Plakette" Name="InstallFolder" Type="string" Value="[INSTALLFOLDER]" />
+      </Component>
+
+      <!-- SEC-009: Ordner der Vorgaben und Richtlinien des Rechners – Besitzer Administratoren, Vererbung von ProgramData
+           aufgehoben (dort dürfen Benutzer Dateien anlegen und werden deren Besitzer), Vollzugriff nur für Administratoren
+           und SYSTEM, Benutzer nur lesen. Plakette prüft die Rechte beim Lesen (MachineFileTrust) und übergeht die
+           Dateien, wenn andere Konten sie ändern können. -->
+      <Component Id="MachineSettingsFolder" Directory="MACHINESETTINGSFOLDER" Guid="B3F1C2D4-7A8E-4F60-9C1B-5D2E3F4A6B7C">
+        <CreateFolder>
+          <PermissionEx Sddl="O:BAG:SYD:PAI(A;OICI;FA;;;BA)(A;OICI;FA;;;SY)(A;OICI;0x1200a9;;;BU)" />
+        </CreateFolder>
+      </Component>
+
+      <!-- DESKTOPSHORTCUT=1: Verknüpfung auf dem Desktop aller Benutzer -->
+      <Component Id="DesktopShortcut" Directory="DesktopFolder" Guid="4C1E0B4E-3A57-4E0C-9D7E-6B1F3E2A9C11" Condition="DESKTOPSHORTCUT = 1">
+        <Shortcut Id="PlaketteDesktop" Name="Plakette" Description="Design labels and print them on label printers"
+                  Target="[INSTALLFOLDER]Plakette.exe" WorkingDirectory="INSTALLFOLDER" Icon="PlaketteIcon" />
+        <RegistryValue Root="HKLM" Key="SOFTWARE\ICT-Baden\Plakette" Name="DesktopShortcut" Type="integer" Value="1" KeyPath="yes" />
+      </Component>
+
+      <!-- ASSOCIATEZPL=1: Plakette unter „Öffnen mit“ für ZPL-Dateien; die Endungen bleiben bei ihrem Programm -->
+      <Component Id="ZplOpenWith" Directory="INSTALLFOLDER" Guid="9E0B6B2A-5F7D-4C3B-8A41-2D6C7E9F0A23" Condition="ASSOCIATEZPL = 1">
+        <RegistryValue Root="HKLM" Key="SOFTWARE\Classes\ICTBaden.Plakette.Zpl" Type="string" Value="ZPL file" KeyPath="yes" />
+        <RegistryValue Root="HKLM" Key="SOFTWARE\Classes\ICTBaden.Plakette.Zpl\DefaultIcon" Type="string" Value="&quot;[INSTALLFOLDER]Plakette.exe&quot;,0" />
+        <RegistryValue Root="HKLM" Key="SOFTWARE\Classes\ICTBaden.Plakette.Zpl\shell\open\command" Type="string" Value="&quot;[INSTALLFOLDER]Plakette.exe&quot; &quot;%1&quot;" />
+        <RegistryValue Root="HKLM" Key="SOFTWARE\Classes\.zpl\OpenWithProgids" Name="ICTBaden.Plakette.Zpl" Type="string" Value="" />
+        <RegistryValue Root="HKLM" Key="SOFTWARE\Classes\.prn\OpenWithProgids" Name="ICTBaden.Plakette.Zpl" Type="string" Value="" />
+        <RegistryValue Root="HKLM" Key="SOFTWARE\Classes\Applications\Plakette.exe\SupportedTypes" Name=".zpl" Type="string" Value="" />
+        <RegistryValue Root="HKLM" Key="SOFTWARE\Classes\Applications\Plakette.exe\SupportedTypes" Name=".prn" Type="string" Value="" />
+      </Component>
+
+      <!-- LANGUAGE=<code>: Vorgabe der Sprache für alle Benutzer (gilt, solange ein Benutzer selbst keine wählt) -->
+      <Component Id="DefaultLanguage" Directory="INSTALLFOLDER" Guid="2B7A9C4D-6E1F-4A3B-9C8D-0E5F6A7B8C9D" Condition="LANGUAGE">
+        <RegistryValue Root="HKLM" Key="SOFTWARE\ICT-Baden\Plakette\Defaults" Name="Language" Type="string" Value="[LANGUAGE]" KeyPath="yes" />
+      </Component>
+
+      <!-- UPDATECHECK=0: Versionsabfrage per Richtlinie aus; UPDATECHECK=1: als Vorgabe ein (Opt-in durch den Verwalter) -->
+      <Component Id="UpdateCheckOff" Directory="INSTALLFOLDER" Guid="7D3E5F1A-2B4C-4D6E-8F0A-1B2C3D4E5F60" Condition="UPDATECHECK = &quot;0&quot;">
+        <RegistryValue Root="HKLM" Key="SOFTWARE\Policies\ICT-Baden\Plakette" Name="CheckForUpdates" Type="integer" Value="0" KeyPath="yes" />
+      </Component>
+      <Component Id="UpdateCheckOn" Directory="INSTALLFOLDER" Guid="5A6B7C8D-9E0F-4123-A456-B789C0D1E2F3" Condition="UPDATECHECK = &quot;1&quot;">
+        <RegistryValue Root="HKLM" Key="SOFTWARE\ICT-Baden\Plakette\Defaults" Name="CheckForUpdates" Type="integer" Value="1" KeyPath="yes" />
+      </Component>
+
+      <!-- C8 (0.3): AIENABLED=0 schaltet KI-Assistenten (MCP-Server, Live-Verbindung) per Richtlinie ab, nach dem Muster von UPDATECHECK=0 -->
+      <Component Id="AiDisabled" Directory="INSTALLFOLDER" Guid="3C9E1A57-4B2D-4F68-9A0C-7E5D2B8F1C46" Condition="AIENABLED = &quot;0&quot;">
+        <RegistryValue Root="HKLM" Key="SOFTWARE\Policies\ICT-Baden\Plakette" Name="AiEnabled" Type="integer" Value="0" KeyPath="yes" />
+      </Component>
+
+      <!-- Plakette.exe mit der Dateizuordnung .plakette für alle Benutzer (HKLM\Software\Classes, perMachine) in einer
+           Komponente: Symbol aus Plakette.exe, Doppelklick und „Öffnen“/„Öffnen mit“ starten Plakette.exe "<pfad>"
+           (Program.cs öffnet die Datei). Das Verb „open“ ohne Command: Explorer zeigt seinen eigenen, in der
+           Sprache des Systems übersetzten Text („Öffnen“, „Open“, „Ouvrir“ …) statt eines festen englischen.
+           Nicht beworben (Advertise="no"): keine Reparatur beim Doppelklick, beim Deinstallieren entfernt das MSI
+           alle Einträge. -->
+      <Component Id="PlaketteExe" Directory="INSTALLFOLDER" Guid="69691E3E-89CA-4329-82A2-6AC7A40BF9D0">
+        <File Id="PlaketteExe" Source="$(PublishDir)\Plakette.exe" KeyPath="yes" />
+        <ProgId Id="ICTBaden.Plakette.Label" Description="Plakette label" Icon="PlaketteExe" IconIndex="0" Advertise="no">
+          <Extension Id="plakette" ContentType="application/x-plakette+json">
+            <Verb Id="open" TargetFile="PlaketteExe" Argument="&quot;%1&quot;" />
+          </Extension>
+        </ProgId>
+        <!-- In „Öffnen mit“ auch dann anbieten, wenn ein anderes Programm die Endung übernommen hat -->
+        <RegistryValue Root="HKLM" Key="SOFTWARE\Classes\.plakette\OpenWithProgids" Name="ICTBaden.Plakette.Label" Type="string" Value="" />
+        <RegistryValue Root="HKLM" Key="SOFTWARE\Classes\Applications\Plakette.exe" Name="FriendlyAppName" Type="string" Value="Plakette" />
+        <RegistryValue Root="HKLM" Key="SOFTWARE\Classes\Applications\Plakette.exe\SupportedTypes" Name=".plakette" Type="string" Value="" />
+        <RegistryValue Root="HKLM" Key="SOFTWARE\Classes\Applications\Plakette.exe\shell\open\command" Type="string" Value="&quot;[#PlaketteExe]&quot; &quot;%1&quot;" />
+      </Component>
+    </Feature>
+  </Package>
+</Wix>

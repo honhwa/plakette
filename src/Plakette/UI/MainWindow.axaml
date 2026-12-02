@@ -1,0 +1,81 @@
+<!-- SPDX-License-Identifier: MIT -->
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:ui="clr-namespace:Plakette.UI"
+        xmlns:l="clr-namespace:Plakette.Core.Resources;assembly=Plakette.Core"
+        x:Class="Plakette.UI.MainWindow"
+        Title="Plakette" Width="1100" Height="740" MinWidth="900" MinHeight="600"
+        WindowStartupLocation="CenterScreen" FontFamily="{DynamicResource UiFont}" Foreground="{DynamicResource TextFillColorPrimaryBrush}"
+        Background="{DynamicResource ApplicationBackgroundBrush}" UseLayoutRounding="True"
+        Icon="avares://Plakette/Assets/plakette.ico">
+    <Grid x:Name="Root" ColumnDefinitions="250,*">
+
+        <!-- ===================== Navigation ===================== -->
+        <DockPanel Margin="12,12,8,12">
+            <!-- Grid statt waagerechtem StackPanel: Die Unterzeile bricht in längeren Sprachen um, statt in die Seite zu laufen -->
+            <Grid DockPanel.Dock="Top" ColumnDefinitions="Auto,*" Margin="12,8,0,20">
+                <Image Source="avares://Plakette/Assets/plakette.png" Width="34" Height="34" RenderOptions.BitmapInterpolationMode="HighQuality" VerticalAlignment="Center"/>
+                <StackPanel Grid.Column="1" Margin="12,0,0,0" VerticalAlignment="Center">
+                    <TextBlock x:Name="AppTitle" Text="Plakette" Classes="bodyStrong" FontSize="16"/>
+                    <TextBlock Text="{x:Static l:Strings.App_Main_Tagline}" Classes="caption" TextWrapping="Wrap"/>
+                </StackPanel>
+            </Grid>
+
+            <!-- Der aktive Drucker (Name und Art); Klick führt zur Seite Drucker -->
+            <Button x:Name="StatusCard" DockPanel.Dock="Top" Classes="card" Margin="4,0,4,14" Click="StatusCard_Click"
+                    ToolTip.Tip="{x:Static l:Strings.App_Main_StatusTip}" AutomationProperties.Name="{x:Static l:Strings.App_Main_StatusTip}">
+                <Grid ColumnDefinitions="Auto,*">
+                    <Border x:Name="StatusCircle" Width="36" Height="36" CornerRadius="18" Background="{DynamicResource AccentFillColorDefaultBrush}">
+                        <TextBlock x:Name="StatusGlyph" Text="&#xE7F4;" Classes="icon" FontSize="16" HorizontalAlignment="Center"
+                                   Foreground="{DynamicResource TextOnAccentFillColorPrimaryBrush}"/>
+                    </Border>
+                    <StackPanel Grid.Column="1" Margin="10,0,0,0" VerticalAlignment="Center">
+                        <TextBlock x:Name="StatusTitle" Classes="bodyStrong" FontSize="13"
+                                   TextTrimming="CharacterEllipsis" TextWrapping="NoWrap"/>
+                        <TextBlock x:Name="StatusDetail" Classes="caption" TextWrapping="Wrap"/>
+                    </StackPanel>
+                </Grid>
+            </Button>
+
+            <StackPanel DockPanel.Dock="Bottom">
+                <ui:NavButton x:Name="NavInfo" Glyph="&#xE946;" Content="{x:Static l:Strings.App_Nav_Info}"/>
+            </StackPanel>
+
+            <StackPanel>
+                <ui:NavButton x:Name="NavStart" Glyph="&#xE8A5;" Content="{x:Static l:Strings.App_Nav_Start}"/>
+                <ui:NavButton x:Name="NavDesigner" Glyph="&#xED14;" Content="{x:Static l:Strings.App_Nav_Designer}"/>
+                <ui:NavButton x:Name="NavForms" Glyph="&#xE8FD;" Content="{x:Static l:FormStrings.Form_Ui_NavPage}"/>
+                <!-- B14: Vorlagenbibliothek (UI/Library/LibraryPage.cs) -->
+                <ui:NavButton x:Name="NavLibrary" Glyph="&#xE838;" Content="{x:Static l:LibraryStrings.Library_Nav}"/>
+                <ui:NavButton x:Name="NavPrint" Glyph="&#xE768;" Content="{x:Static l:Strings.App_Nav_Print}"/>
+                <ui:NavButton x:Name="NavPrinters" Glyph="&#xE7F4;" Content="{x:Static l:Strings.App_Nav_Printers}"/>
+                <!-- B19: Verlauf (Druckprotokoll, Nachdruck, Freigaben, Automatisierung) -->
+                <ui:NavButton x:Name="NavHistory" Glyph="&#xE81C;" Content="{x:Static l:ProductionStrings.Production_Nav_History}"/>
+                <ui:NavButton x:Name="NavSettings" Glyph="&#xE713;" Content="{x:Static l:Strings.App_Nav_Settings}"/>
+            </StackPanel>
+        </DockPanel>
+
+        <!-- ===================== Inhalt ===================== -->
+        <Grid Grid.Column="1" RowDefinitions="Auto,*,Auto">
+            <StackPanel Margin="36,26,36,14">
+                <TextBlock x:Name="PageTitle" Text="{x:Static l:Strings.App_Nav_Start}" Classes="title"/>
+                <TextBlock x:Name="PageSubtitle" Classes="caption" FontSize="13" Margin="1,2,0,0"/>
+            </StackPanel>
+
+            <ContentControl x:Name="PageHost" Grid.Row="1" Focusable="False"/>
+
+            <!-- ===================== Meldungen (Fußleiste) ===================== -->
+            <Border x:Name="InfoBar" Grid.Row="2" IsVisible="False" BorderBrush="{DynamicResource DividerStrokeColorDefaultBrush}"
+                    BorderThickness="0,1,0,0" Padding="36,10,24,10">
+                <Grid ColumnDefinitions="Auto,*,Auto">
+                    <TextBlock x:Name="InfoIcon" Text="&#xE946;" Classes="icon" FontSize="14" Margin="0,2,10,0" VerticalAlignment="Top"/>
+                    <TextBlock x:Name="InfoText" Grid.Column="1" Classes="body" FontSize="13" VerticalAlignment="Center"/>
+                    <Button Grid.Column="2" Classes="ghost" Click="CloseInfo_Click" Margin="12,0,0,0" VerticalAlignment="Center"
+                            ToolTip.Tip="{x:Static l:Strings.App_Main_CloseNotice}" AutomationProperties.Name="{x:Static l:Strings.App_Main_CloseNotice}">
+                        <TextBlock Text="&#xE711;" Classes="icon" FontSize="11"/>
+                    </Button>
+                </Grid>
+            </Border>
+        </Grid>
+    </Grid>
+</Window>

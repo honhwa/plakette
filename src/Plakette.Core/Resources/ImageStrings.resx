@@ -1,0 +1,327 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Image_Error_Damaged" xml:space="preserve">
+    <value>The image data is damaged or incomplete.</value>
+  </data>
+  <data name="Image_Error_Format" xml:space="preserve">
+    <value>The image format is not supported (PNG, JPEG, BMP, GIF, TIFF, WebP, ICO, PCX, PSD, TGA, PNM, JPEG 2000, fax, SVG, PDF, EMF/WMF are supported).</value>
+  </data>
+  <data name="Image_Error_FileTooLarge" xml:space="preserve">
+    <value>The image file is larger than {0} MB.</value>
+  </data>
+  <data name="Image_Error_TooLargeToDecode" xml:space="preserve">
+    <value>The image is too large to read (at most {0} million pixels).</value>
+  </data>
+  <data name="Image_Error_PageMissing" xml:space="preserve">
+    <value>The file has {0} page(s); page {1} does not exist.</value>
+  </data>
+  <data name="Image_Error_PdfPassword" xml:space="preserve">
+    <value>The PDF file is password-protected.</value>
+  </data>
+  <data name="Image_Error_PdfUnavailable" xml:space="preserve">
+    <value>PDF images cannot be shown: the PDF library could not be loaded ({0}).</value>
+  </data>
+  <data name="Image_Error_MetafileWindowsOnly" xml:space="preserve">
+    <value>EMF and WMF images can only be shown on Windows.</value>
+  </data>
+  <data name="Image_Error_SvgUnsafe" xml:space="preserve">
+    <value>The SVG file cannot be used: it is too complex or contains entities.</value>
+  </data>
+  <data name="Image_Error_AssetMissing" xml:space="preserve">
+    <value>The embedded file “{0}” is missing in the label file.</value>
+  </data>
+  <data name="Image_Error_VariableEmpty" xml:space="preserve">
+    <value>The data source delivers no image (empty value).</value>
+  </data>
+  <data name="Image_Error_NoNetwork" xml:space="preserve">
+    <value>Images are not loaded from the network; use a file path.</value>
+  </data>
+  <data name="Image_Error_RelativeUnsaved" xml:space="preserve">
+    <value>The image path “{0}” is relative, but the label has not been saved yet.</value>
+  </data>
+  <data name="Image_Error_FileMissing" xml:space="preserve">
+    <value>The image file “{0}” does not exist.</value>
+  </data>
+  <data name="Image_Error_FileRead" xml:space="preserve">
+    <value>The image file “{0}” cannot be read: {1}</value>
+  </data>
+  <data name="Image_Zpl_BackgroundError" xml:space="preserve">
+    <value>Label background: {0}</value>
+  </data>
+  <data name="Image_Error_Color" xml:space="preserve">
+    <value>Enter the colour as #RRGGBB or #AARRGGBB.</value>
+  </data>
+  <data name="Image_Props_Fit" xml:space="preserve">
+    <value>Fit</value>
+  </data>
+  <data name="Image_Fit_Stretch" xml:space="preserve">
+    <value>Stretch to the designed size</value>
+  </data>
+  <data name="Image_Fit_KeepOriginal" xml:space="preserve">
+    <value>Keep original size</value>
+  </data>
+  <data name="Image_Fit_Proportional" xml:space="preserve">
+    <value>Resize proportionally</value>
+  </data>
+  <data name="Image_Fit_ProportionalFill" xml:space="preserve">
+    <value>Fill proportionally (crop overflow)</value>
+  </data>
+  <data name="Image_Fit_Tile" xml:space="preserve">
+    <value>Tile</value>
+  </data>
+  <data name="Image_Props_KeepAspect" xml:space="preserve">
+    <value>Keep aspect ratio</value>
+  </data>
+  <data name="Image_Props_Clip" xml:space="preserve">
+    <value>Crop to the frame</value>
+  </data>
+  <data name="Image_Props_OriginalSize" xml:space="preserve">
+    <value>Original size: {0} × {1} {2} ({3} × {4} pixels)</value>
+  </data>
+  <data name="Image_Props_OriginalSizeVector" xml:space="preserve">
+    <value>Original size: {0} × {1} {2} (vector)</value>
+  </data>
+  <data name="Image_Props_OriginalSizeStored" xml:space="preserve">
+    <value>Original size when inserted: {0} × {1} {2}</value>
+  </data>
+  <data name="Image_Props_ResetSize" xml:space="preserve">
+    <value>Revert to original picture size</value>
+  </data>
+  <data name="Image_Props_SourceCard" xml:space="preserve">
+    <value>Image source</value>
+  </data>
+  <data name="Image_Props_Source" xml:space="preserve">
+    <value>Source</value>
+  </data>
+  <data name="Image_Source_Embedded" xml:space="preserve">
+    <value>Embedded in the label</value>
+  </data>
+  <data name="Image_Source_Linked" xml:space="preserve">
+    <value>Linked file</value>
+  </data>
+  <data name="Image_Source_DataSource" xml:space="preserve">
+    <value>From a data source (variable image)</value>
+  </data>
+  <data name="Image_Props_Embedded" xml:space="preserve">
+    <value>Embedded: {0} ({1} KB)</value>
+  </data>
+  <data name="Image_Props_NoImage" xml:space="preserve">
+    <value>No image yet.</value>
+  </data>
+  <data name="Image_Props_Paste" xml:space="preserve">
+    <value>Paste from clipboard</value>
+  </data>
+  <data name="Image_Props_SaveEmbedded" xml:space="preserve">
+    <value>Save embedded picture to file …</value>
+  </data>
+  <data name="Image_Props_RemoveEmbedded" xml:space="preserve">
+    <value>Remove embedded picture</value>
+  </data>
+  <data name="Image_Props_Edit" xml:space="preserve">
+    <value>Edit picture …</value>
+  </data>
+  <data name="Image_Props_Path" xml:space="preserve">
+    <value>File</value>
+  </data>
+  <data name="Image_Props_PathHint" xml:space="preserve">
+    <value>Absolute or relative to the label file. A changed file is read again.</value>
+  </data>
+  <data name="Image_Props_ChooseFile" xml:space="preserve">
+    <value>Choose file …</value>
+  </data>
+  <data name="Image_Props_Embed" xml:space="preserve">
+    <value>Embed picture in the label</value>
+  </data>
+  <data name="Image_Props_Value" xml:space="preserve">
+    <value>Image from data</value>
+  </data>
+  <data name="Image_Props_ValueHint" xml:space="preserve">
+    <value>Placeholder such as {0}: the data source delivers a file path or the image as Base64 (also as data: URI).</value>
+  </data>
+  <data name="Image_Props_Page" xml:space="preserve">
+    <value>Page (TIFF, PDF)</value>
+  </data>
+  <data name="Image_Props_PageCount" xml:space="preserve">
+    <value>The file has {0} pages.</value>
+  </data>
+  <data name="Image_Props_StyleCard" xml:space="preserve">
+    <value>Picture style</value>
+  </data>
+  <data name="Image_Props_Dither" xml:space="preserve">
+    <value>Dithering</value>
+  </data>
+  <data name="Image_Dither_FloydSteinberg" xml:space="preserve">
+    <value>Error diffusion (Floyd–Steinberg)</value>
+  </data>
+  <data name="Image_Dither_Threshold" xml:space="preserve">
+    <value>Threshold (black and white)</value>
+  </data>
+  <data name="Image_Dither_Ordered" xml:space="preserve">
+    <value>Ordered (Bayer)</value>
+  </data>
+  <data name="Image_Props_MirrorH" xml:space="preserve">
+    <value>Mirror horizontally</value>
+  </data>
+  <data name="Image_Props_MirrorV" xml:space="preserve">
+    <value>Mirror vertically</value>
+  </data>
+  <data name="Image_Props_Colorize" xml:space="preserve">
+    <value>Force picture colour</value>
+  </data>
+  <data name="Image_Props_Color" xml:space="preserve">
+    <value>Colour (#RRGGBB, empty = black)</value>
+  </data>
+  <data name="Image_Props_Store" xml:space="preserve">
+    <value>Send to the printer</value>
+  </data>
+  <data name="Image_Store_Inline" xml:space="preserve">
+    <value>With every label (^GFA)</value>
+  </data>
+  <data name="Image_Store_Ram" xml:space="preserve">
+    <value>Store once in printer RAM (R:)</value>
+  </data>
+  <data name="Image_Store_Flash" xml:space="preserve">
+    <value>Store once in printer flash (E:)</value>
+  </data>
+  <data name="Image_Store_Card" xml:space="preserve">
+    <value>Store once on the printer memory card (B:)</value>
+  </data>
+  <data name="Image_Background_Card" xml:space="preserve">
+    <value>Background</value>
+  </data>
+  <data name="Image_Background_Enabled" xml:space="preserve">
+    <value>Use a background</value>
+  </data>
+  <data name="Image_Background_Color" xml:space="preserve">
+    <value>Material colour (#RRGGBB, designer only)</value>
+  </data>
+  <data name="Image_Background_Fit" xml:space="preserve">
+    <value>Picture position</value>
+  </data>
+  <data name="Image_BgFit_Center" xml:space="preserve">
+    <value>Centred (original size)</value>
+  </data>
+  <data name="Image_BgFit_Fit" xml:space="preserve">
+    <value>Fit</value>
+  </data>
+  <data name="Image_BgFit_Stretch" xml:space="preserve">
+    <value>Stretched</value>
+  </data>
+  <data name="Image_BgFit_Tile" xml:space="preserve">
+    <value>Tiled</value>
+  </data>
+  <data name="Image_Background_Rotation" xml:space="preserve">
+    <value>Picture rotation</value>
+  </data>
+  <data name="Image_Background_Print" xml:space="preserve">
+    <value>Print background picture</value>
+  </data>
+  <data name="Image_Background_File" xml:space="preserve">
+    <value>Linked file: {0}</value>
+  </data>
+  <data name="Image_Background_LinkFile" xml:space="preserve">
+    <value>Link picture file …</value>
+  </data>
+  <data name="Image_Background_Remove" xml:space="preserve">
+    <value>Remove picture</value>
+  </data>
+  <data name="Image_Designer_NothingToEmbed" xml:space="preserve">
+    <value>There is no linked file that could be embedded.</value>
+  </data>
+  <data name="Image_Designer_Saved" xml:space="preserve">
+    <value>Picture saved: {0}</value>
+  </data>
+  <data name="Image_Designer_SaveTitle" xml:space="preserve">
+    <value>Save picture</value>
+  </data>
+  <data name="Image_Designer_LinkTitle" xml:space="preserve">
+    <value>Link picture file</value>
+  </data>
+  <data name="Image_Designer_FileType" xml:space="preserve">
+    <value>All pictures</value>
+  </data>
+  <data name="Image_Designer_ClipboardEmpty" xml:space="preserve">
+    <value>The clipboard contains no picture.</value>
+  </data>
+  <data name="Image_Designer_ClipboardName" xml:space="preserve">
+    <value>Clipboard.png</value>
+  </data>
+  <data name="Image_Designer_LinkLocalOnly" xml:space="preserve">
+    <value>Only files on this computer or on a network drive can be linked.</value>
+  </data>
+  <data name="Image_Insert_Linked" xml:space="preserve">
+    <value>Linked picture …</value>
+  </data>
+  <data name="Image_Insert_Paste" xml:space="preserve">
+    <value>Picture from clipboard</value>
+  </data>
+  <data name="Image_Editor_Title" xml:space="preserve">
+    <value>Edit picture</value>
+  </data>
+  <data name="Image_Editor_RotateLeft" xml:space="preserve">
+    <value>Rotate left</value>
+  </data>
+  <data name="Image_Editor_RotateRight" xml:space="preserve">
+    <value>Rotate right</value>
+  </data>
+  <data name="Image_Editor_FlipHorizontal" xml:space="preserve">
+    <value>Flip horizontally</value>
+  </data>
+  <data name="Image_Editor_FlipVertical" xml:space="preserve">
+    <value>Flip vertically</value>
+  </data>
+  <data name="Image_Editor_CropLeft" xml:space="preserve">
+    <value>Crop left (%)</value>
+  </data>
+  <data name="Image_Editor_CropTop" xml:space="preserve">
+    <value>Crop top (%)</value>
+  </data>
+  <data name="Image_Editor_CropRight" xml:space="preserve">
+    <value>Crop right (%)</value>
+  </data>
+  <data name="Image_Editor_CropBottom" xml:space="preserve">
+    <value>Crop bottom (%)</value>
+  </data>
+  <data name="Image_Editor_Brightness" xml:space="preserve">
+    <value>Brightness</value>
+  </data>
+  <data name="Image_Editor_Contrast" xml:space="preserve">
+    <value>Contrast</value>
+  </data>
+  <data name="Image_Editor_Grayscale" xml:space="preserve">
+    <value>Grayscale</value>
+  </data>
+  <data name="Image_Editor_Invert" xml:space="preserve">
+    <value>Invert colours</value>
+  </data>
+  <data name="Image_Editor_Apply" xml:space="preserve">
+    <value>Apply</value>
+  </data>
+  <data name="Image_Dither_Auto" xml:space="preserve">
+    <value>Automatic (threshold for line art, error diffusion for photos)</value>
+  </data>
+  <data name="Image_Props_ClipCard" xml:space="preserve">
+    <value>Clip contours</value>
+  </data>
+  <data name="Image_Props_ClipContours" xml:space="preserve">
+    <value>Contours</value>
+  </data>
+  <data name="Image_Props_ClipHint" xml:space="preserve">
+    <value>One corner “x; y” per line in {0}, relative to the picture frame; an empty line starts the next contour. Only what lies inside is shown and printed.</value>
+    <comment>{0} = unit (mm or in)</comment>
+  </data>
+  <data name="Image_Props_ClipInvalid" xml:space="preserve">
+    <value>Each contour needs at least three corners “x; y” within the label.</value>
+  </data>
+  <data name="Image_Props_ClipFrame" xml:space="preserve">
+    <value>Frame as contour</value>
+  </data>
+  <data name="Image_Props_ClipRemove" xml:space="preserve">
+    <value>Remove contours</value>
+  </data>
+</root>

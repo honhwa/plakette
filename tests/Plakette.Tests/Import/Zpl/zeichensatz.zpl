@@ -1,0 +1,8 @@
+^XA
+^PW600
+^LL200
+^CI28
+^FO20,20^A0N,30,30^FH^FDGr_C3_BC_C3_9Fe aus K_C3_B6ln^FS
+^FO20,70^A0N,30,30^FDDirekt: äöü €^FS
+^FO20,120^A0N,30,30^FD{Klammer} <CR> Text^FS
+^XZ

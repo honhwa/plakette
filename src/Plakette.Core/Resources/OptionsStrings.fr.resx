@@ -1,0 +1,1073 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <!-- Französisch (fr): maschinell vorübersetzt (Claude, 2026-11-28), Fachbegriffe nach docs/glossary.csv.
+       NOCH NICHT GEGENGELESEN – vor dem ersten öffentlichen Release liest ein Muttersprachler jede Zeile gegen.
+       Schlüssel und Platzhalter wie in der englischen Datei; LocalizationTests prüft beides. -->
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Options_Accent_Plakette" xml:space="preserve">
+    <value>Pétrole de l’icône Plakette</value>
+  </data>
+  <data name="Options_Accent_System" xml:space="preserve">
+    <value>Couleur d’accentuation du système</value>
+  </data>
+  <data name="Options_Admin_Defaults" xml:space="preserve">
+    <value>Valeurs par défaut provenant de : {0}</value>
+  </data>
+  <data name="Options_Admin_Disabled" xml:space="preserve">
+    <value>Désactivé : {0}</value>
+  </data>
+  <data name="Options_Admin_Locked" xml:space="preserve">
+    <value>Défini par stratégie : {0}</value>
+  </data>
+  <data name="Options_Admin_MachineFolder" xml:space="preserve">
+    <value>Dossier de defaults.json et policies.json : {0}</value>
+  </data>
+  <data name="Options_Admin_NoDefaults" xml:space="preserve">
+    <value>Aucune valeur par défaut de l’ordinateur.</value>
+  </data>
+  <data name="Options_Admin_NoDisabled" xml:space="preserve">
+    <value>Aucune fonction n’est désactivée.</value>
+  </data>
+  <data name="Options_Admin_NoPolicies" xml:space="preserve">
+    <value>Aucune stratégie ne s’applique.</value>
+  </data>
+  <data name="Options_Admin_Note" xml:space="preserve">
+    <value>Les administrateurs peuvent prédéfinir ou imposer des paramètres pour tous les utilisateurs d’un ordinateur : avec defaults.json et policies.json, sous Windows aussi avec les stratégies de groupe (modèles ADMX) et le MSI.</value>
+  </data>
+  <data name="Options_Admin_Policies" xml:space="preserve">
+    <value>Stratégies provenant de : {0}</value>
+  </data>
+  <data name="Options_Admin_Title" xml:space="preserve">
+    <value>Valeurs par défaut et stratégies de cet ordinateur</value>
+  </data>
+  <data name="Options_Cli_StartHelp" xml:space="preserve">
+    <value>Options de démarrage de l’interface (combinables, aussi sous la forme --option=valeur) :
+  {0} [&lt;fichier&gt;] [--new] [--page start|designer|print|printers|settings|about]
+      [--language en|de|es|fr|zh-Hans] [--settings &lt;fichier.json&gt;] [--sample &lt;nom&gt;] [--new-window]
+      --new : commencer par une nouvelle étiquette ; --sample : commencer par une étiquette d’exemple (p. ex. shipping-label-100x150) ;
+      --settings : un autre fichier de paramètres pour cette exécution ; --new-window : ne jamais transmettre à un Plakette ouvert
+      Noms allemands : --neu, --seite, --sprache, --einstellungen, --beispiel, --neues-fenster</value>
+  </data>
+  <data name="Options_Color_Black" xml:space="preserve">
+    <value>#RRGGBB (vide = noir)</value>
+  </data>
+  <data name="Options_Desc_Accent" xml:space="preserve">
+    <value>Couleur des boutons, interrupteurs et sélections.</value>
+  </data>
+  <data name="Options_Desc_AllowStoreInPrinter" xml:space="preserve">
+    <value>Autoriser le stockage d’étiquettes, de graphiques et de polices dans la mémoire de l’imprimante.</value>
+  </data>
+  <data name="Options_Desc_CheckForUpdates" xml:space="preserve">
+    <value>Au démarrage, demander à la page des versions le numéro de version le plus récent (facultatif, désactivé par défaut).</value>
+  </data>
+  <data name="Options_Desc_ConfirmPrintAbove" xml:space="preserve">
+    <value>Demander avant d’imprimer plus d’étiquettes que cela (0 = jamais).</value>
+  </data>
+  <data name="Options_Desc_ConfirmRemovePrinter" xml:space="preserve">
+    <value>Demander avant de retirer une imprimante de la page Imprimantes.</value>
+  </data>
+  <data name="Options_Desc_FirstRunDone" xml:space="preserve">
+    <value>Affiche à nouveau l’accueil avec les étiquettes d’exemple sur la page Accueil.</value>
+  </data>
+  <data name="Options_Desc_GridOffset" xml:space="preserve">
+    <value>Décale la grille par rapport au bord de l’étiquette, p. ex. pour une marge non imprimée.</value>
+  </data>
+  <data name="Options_Desc_GridYMm" xml:space="preserve">
+    <value>Les points de la grille peuvent avoir un autre pas vertical (0,1 à 20 mm).</value>
+  </data>
+  <data name="Options_Desc_Markers" xml:space="preserve">
+    <value>Petites indications sur la surface de conception ; jamais imprimées.</value>
+  </data>
+  <data name="Options_Desc_NewLabel" xml:space="preserve">
+    <value>Taille et résolution pour Nouveau (Ctrl+N) ; la page Accueil mémorise la dernière taille créée.</value>
+  </data>
+  <data name="Options_Desc_NewLabelPrinterId" xml:space="preserve">
+    <value>Les nouvelles étiquettes sont liées à cette imprimante.</value>
+  </data>
+  <data name="Options_Desc_OpenInNewWindow" xml:space="preserve">
+    <value>Si une étiquette est déjà ouverte, Nouveau et Ouvrir lancent une fenêtre Plakette distincte.</value>
+  </data>
+  <data name="Options_Desc_PreviewMaxPages" xml:space="preserve">
+    <value>L’aperçu avant impression affiche au plus ce nombre d’étiquettes (1 à 10 000).</value>
+  </data>
+  <data name="Options_Desc_PrinterFontsOnly" xml:space="preserve">
+    <value>Ne proposer que les polices intégrées à l’imprimante lors du choix.</value>
+  </data>
+  <data name="Options_Desc_PrinterSettingsSource" xml:space="preserve">
+    <value>Si les nouvelles étiquettes envoient leur propre noirceur, vitesse et support, ou les laissent à l’imprimante.</value>
+  </data>
+  <data name="Options_Desc_RecentFolders" xml:space="preserve">
+    <value>Les dix derniers dossiers utilisés pour ouvrir et enregistrer, le plus récent en premier.</value>
+  </data>
+  <data name="Options_Desc_RememberLastStyle" xml:space="preserve">
+    <value>Si vous modifiez la police, le trait ou le remplissage d’un objet, les nouveaux objets de ce type reçoivent les mêmes valeurs.</value>
+  </data>
+  <data name="Options_Desc_RubberBand" xml:space="preserve">
+    <value>Ce que sélectionne un cadre de sélection tracé sur l’étiquette.</value>
+  </data>
+  <data name="Options_Desc_ShowStartPage" xml:space="preserve">
+    <value>Sans fichier, Plakette commence par la page Accueil ; désactivé : directement avec une nouvelle étiquette dans le Concepteur.</value>
+  </data>
+  <data name="Options_Desc_ShowThumbnails" xml:space="preserve">
+    <value>La page Accueil affiche un petit aperçu de chaque étiquette récente (mis en cache sur cet ordinateur).</value>
+  </data>
+  <data name="Options_Desc_ShowToolboxLabels" xml:space="preserve">
+    <value>Afficher le nom des outils à côté de leur symbole.</value>
+  </data>
+  <data name="Options_Desc_SingleInstance" xml:space="preserve">
+    <value>Ouvrir un fichier pendant que Plakette tourne le transmet au Plakette ouvert au lieu d’en lancer un second. Prend effet au prochain démarrage.</value>
+  </data>
+  <data name="Options_Desc_SnapToObjects" xml:space="preserve">
+    <value>Pendant le déplacement, les bords et centres des autres objets attirent l’objet déplacé.</value>
+  </data>
+  <data name="Options_Desc_Theme" xml:space="preserve">
+    <value>Clair, sombre ou selon le système ; s’applique immédiatement.</value>
+  </data>
+  <data name="Options_Desc_VariablePrefix" xml:space="preserve">
+    <value>Les nouvelles variables s’appellent préfixe plus numéro (p. ex. Var1) ; vide : selon le type (Saisie1, Compteur1…).</value>
+  </data>
+  <data name="Options_Drop_NotLabel" xml:space="preserve">
+    <value>« {0} » n’est pas une étiquette que Plakette peut ouvrir.</value>
+  </data>
+  <data name="Options_Feature_Disabled" xml:space="preserve">
+    <value>Impossible d’ouvrir {0} : il utilise des fonctions désactivées par votre organisation ({1}).</value>
+  </data>
+  <data name="Options_Feature_DisabledInsert" xml:space="preserve">
+    <value>Votre organisation a désactivé {0}.</value>
+  </data>
+  <data name="Options_Feature_Group_database" xml:space="preserve">
+    <value>Base de données</value>
+  </data>
+  <data name="Options_Feature_Group_function" xml:space="preserve">
+    <value>Fonction</value>
+  </data>
+  <data name="Options_Feature_Group_object" xml:space="preserve">
+    <value>Objet</value>
+  </data>
+  <data name="Options_Feature_Group_print" xml:space="preserve">
+    <value>Impression</value>
+  </data>
+  <data name="Options_Feature_Group_variable" xml:space="preserve">
+    <value>Variable</value>
+  </data>
+  <data name="Options_Feature_Name" xml:space="preserve">
+    <value>{0} : {1}</value>
+  </data>
+  <data name="Options_Field_Accent" xml:space="preserve">
+    <value>Couleur d’accentuation</value>
+  </data>
+  <data name="Options_Field_AllowStoreInPrinter" xml:space="preserve">
+    <value>Stockage dans l’imprimante</value>
+  </data>
+  <data name="Options_Field_AllowUnprotectedSecrets" xml:space="preserve">
+    <value>Valeurs secrètes sans trousseau</value>
+  </data>
+  <data name="Options_Field_CheckForUpdates" xml:space="preserve">
+    <value>Rechercher les nouvelles versions</value>
+  </data>
+  <data name="Options_Field_ConfirmPrintAbove" xml:space="preserve">
+    <value>Confirmer les gros travaux d’impression</value>
+  </data>
+  <data name="Options_Field_ConfirmRemovePrinter" xml:space="preserve">
+    <value>Confirmer la suppression d’une imprimante</value>
+  </data>
+  <data name="Options_Field_DatabaseFolder" xml:space="preserve">
+    <value>Dossier des bases de données</value>
+  </data>
+  <data name="Options_Field_DisabledFeatures" xml:space="preserve">
+    <value>Fonctions désactivées</value>
+  </data>
+  <data name="Options_Field_FirstRunDone" xml:space="preserve">
+    <value>Premier démarrage effectué</value>
+  </data>
+  <data name="Options_Field_FormsFolder" xml:space="preserve">
+    <value>Dossier des formulaires</value>
+  </data>
+  <data name="Options_Field_GridOffsetXMm" xml:space="preserve">
+    <value>Décalage horizontal de la grille</value>
+  </data>
+  <data name="Options_Field_GridOffsetYMm" xml:space="preserve">
+    <value>Décalage vertical de la grille</value>
+  </data>
+  <data name="Options_Field_GridYMm" xml:space="preserve">
+    <value>Pas vertical de la grille</value>
+  </data>
+  <data name="Options_Field_LabelsFolder" xml:space="preserve">
+    <value>Dossier des étiquettes</value>
+  </data>
+  <data name="Options_Field_Links" xml:space="preserve">
+    <value>Liens d’aide</value>
+  </data>
+  <data name="Options_Field_MainWindow" xml:space="preserve">
+    <value>Position de la fenêtre</value>
+  </data>
+  <data name="Options_Field_NewEllipseFillColor" xml:space="preserve">
+    <value>Couleur de remplissage des nouvelles ellipses</value>
+  </data>
+  <data name="Options_Field_NewEllipseFillStyle" xml:space="preserve">
+    <value>Remplissage des nouvelles ellipses</value>
+  </data>
+  <data name="Options_Field_NewEllipseLineColor" xml:space="preserve">
+    <value>Couleur de trait des nouvelles ellipses</value>
+  </data>
+  <data name="Options_Field_NewEllipseOutlineStyle" xml:space="preserve">
+    <value>Style de trait des nouvelles ellipses</value>
+  </data>
+  <data name="Options_Field_NewEllipseThicknessMm" xml:space="preserve">
+    <value>Épaisseur de trait des nouvelles ellipses</value>
+  </data>
+  <data name="Options_Field_NewLabelDpi" xml:space="preserve">
+    <value>Résolution des nouvelles étiquettes</value>
+  </data>
+  <data name="Options_Field_NewLabelHeightMm" xml:space="preserve">
+    <value>Hauteur des nouvelles étiquettes</value>
+  </data>
+  <data name="Options_Field_NewLabelPrinterId" xml:space="preserve">
+    <value>Imprimante pour les nouvelles étiquettes</value>
+  </data>
+  <data name="Options_Field_NewLabelWidthMm" xml:space="preserve">
+    <value>Largeur des nouvelles étiquettes</value>
+  </data>
+  <data name="Options_Field_NewLineColor" xml:space="preserve">
+    <value>Couleur des nouvelles lignes</value>
+  </data>
+  <data name="Options_Field_NewLineStyle" xml:space="preserve">
+    <value>Style des nouvelles lignes</value>
+  </data>
+  <data name="Options_Field_NewLineThicknessMm" xml:space="preserve">
+    <value>Épaisseur des nouvelles lignes</value>
+  </data>
+  <data name="Options_Field_NewRectangleFillColor" xml:space="preserve">
+    <value>Couleur de remplissage des nouveaux rectangles</value>
+  </data>
+  <data name="Options_Field_NewRectangleFillStyle" xml:space="preserve">
+    <value>Remplissage des nouveaux rectangles</value>
+  </data>
+  <data name="Options_Field_NewRectangleLineColor" xml:space="preserve">
+    <value>Couleur de trait des nouveaux rectangles</value>
+  </data>
+  <data name="Options_Field_NewRectangleOutlineStyle" xml:space="preserve">
+    <value>Style de trait des nouveaux rectangles</value>
+  </data>
+  <data name="Options_Field_NewRectangleRounding" xml:space="preserve">
+    <value>Arrondi des angles des nouveaux rectangles</value>
+  </data>
+  <data name="Options_Field_NewRectangleThicknessMm" xml:space="preserve">
+    <value>Épaisseur de trait des nouveaux rectangles</value>
+  </data>
+  <data name="Options_Field_NewTextBold" xml:space="preserve">
+    <value>Nouveaux textes en gras</value>
+  </data>
+  <data name="Options_Field_NewTextFont" xml:space="preserve">
+    <value>Police des nouveaux textes</value>
+  </data>
+  <data name="Options_Field_NewTextFontFamily" xml:space="preserve">
+    <value>Famille de police des nouveaux textes</value>
+  </data>
+  <data name="Options_Field_NewTextHeightMm" xml:space="preserve">
+    <value>Taille de police des nouveaux textes</value>
+  </data>
+  <data name="Options_Field_NewTextItalic" xml:space="preserve">
+    <value>Nouveaux textes en italique</value>
+  </data>
+  <data name="Options_Field_OpenInNewWindow" xml:space="preserve">
+    <value>Chaque étiquette dans sa propre fenêtre</value>
+  </data>
+  <data name="Options_Field_Panels" xml:space="preserve">
+    <value>Taille des panneaux</value>
+  </data>
+  <data name="Options_Field_PicturesFolder" xml:space="preserve">
+    <value>Dossier des images</value>
+  </data>
+  <data name="Options_Field_PreviewMaxPages" xml:space="preserve">
+    <value>Pages dans l’aperçu avant impression</value>
+  </data>
+  <data name="Options_Field_PrinterFontsOnly" xml:space="preserve">
+    <value>Polices d’imprimante uniquement</value>
+  </data>
+  <data name="Options_Field_PrinterSettingsSource" xml:space="preserve">
+    <value>Réglages d’imprimante des nouvelles étiquettes</value>
+  </data>
+  <data name="Options_Field_ProxyAddress" xml:space="preserve">
+    <value>Proxy</value>
+  </data>
+  <data name="Options_Field_ProxyUser" xml:space="preserve">
+    <value>Utilisateur du proxy</value>
+  </data>
+  <data name="Options_Field_RecentFolders" xml:space="preserve">
+    <value>Dossiers récents</value>
+  </data>
+  <data name="Options_Field_RememberLastStyle" xml:space="preserve">
+    <value>Utiliser le dernier style pour les nouveaux objets</value>
+  </data>
+  <data name="Options_Field_RubberBand" xml:space="preserve">
+    <value>Cadre de sélection</value>
+  </data>
+  <data name="Options_Field_ShowCounterMarker" xml:space="preserve">
+    <value>Repère : compteur</value>
+  </data>
+  <data name="Options_Field_ShowDataSourceMarker" xml:space="preserve">
+    <value>Repère : source de données</value>
+  </data>
+  <data name="Options_Field_ShowEventsMarker" xml:space="preserve">
+    <value>Repère : événements</value>
+  </data>
+  <data name="Options_Field_ShowLockedMarker" xml:space="preserve">
+    <value>Repère : verrouillé</value>
+  </data>
+  <data name="Options_Field_ShowNameMarker" xml:space="preserve">
+    <value>Repère : nom de l’objet</value>
+  </data>
+  <data name="Options_Field_ShowPrinterElementMarker" xml:space="preserve">
+    <value>Repère : élément d’imprimante</value>
+  </data>
+  <data name="Options_Field_ShowStartPage" xml:space="preserve">
+    <value>Commencer par la page Accueil</value>
+  </data>
+  <data name="Options_Field_ShowThumbnails" xml:space="preserve">
+    <value>Miniatures des étiquettes récentes</value>
+  </data>
+  <data name="Options_Field_ShowToolboxLabels" xml:space="preserve">
+    <value>Libellés de la boîte à outils</value>
+  </data>
+  <data name="Options_Field_SingleInstance" xml:space="preserve">
+    <value>Un seul Plakette à la fois</value>
+  </data>
+  <data name="Options_Field_SnapToObjects" xml:space="preserve">
+    <value>Aimanter aux objets</value>
+  </data>
+  <data name="Options_Field_Theme" xml:space="preserve">
+    <value>Thème</value>
+  </data>
+  <data name="Options_Field_UpdateFeedUrl" xml:space="preserve">
+    <value>Adresse de la vérification de version</value>
+  </data>
+  <data name="Options_Field_VariablePrefix" xml:space="preserve">
+    <value>Préfixe de nom des nouvelles variables</value>
+  </data>
+  <data name="Options_FillStyle_Erase" xml:space="preserve">
+    <value>Effacer (blanc)</value>
+  </data>
+  <data name="Options_FillStyle_Gray25" xml:space="preserve">
+    <value>Gris 25 %</value>
+  </data>
+  <data name="Options_FillStyle_Gray50" xml:space="preserve">
+    <value>Gris 50 %</value>
+  </data>
+  <data name="Options_FillStyle_Gray75" xml:space="preserve">
+    <value>Gris 75 %</value>
+  </data>
+  <data name="Options_FillStyle_HatchCross" xml:space="preserve">
+    <value>Quadrillage</value>
+  </data>
+  <data name="Options_FillStyle_HatchDiagonalCross" xml:space="preserve">
+    <value>Croisillons diagonaux</value>
+  </data>
+  <data name="Options_FillStyle_HatchHorizontal" xml:space="preserve">
+    <value>Hachures horizontales</value>
+  </data>
+  <data name="Options_FillStyle_HatchLeftDiagonal" xml:space="preserve">
+    <value>Hachures à gauche</value>
+  </data>
+  <data name="Options_FillStyle_HatchRightDiagonal" xml:space="preserve">
+    <value>Hachures à droite</value>
+  </data>
+  <data name="Options_FillStyle_HatchVertical" xml:space="preserve">
+    <value>Hachures verticales</value>
+  </data>
+  <data name="Options_FillStyle_None" xml:space="preserve">
+    <value>Aucun</value>
+  </data>
+  <data name="Options_FillStyle_Solid" xml:space="preserve">
+    <value>Plein</value>
+  </data>
+  <data name="Options_FirstRun_Show" xml:space="preserve">
+    <value>Afficher l’accueil</value>
+  </data>
+  <data name="Options_Folder_Default" xml:space="preserve">
+    <value>Non défini – le dossier Documents</value>
+  </data>
+  <data name="Options_Folder_Reset" xml:space="preserve">
+    <value>Réinitialiser</value>
+  </data>
+  <data name="Options_Folders_Note" xml:space="preserve">
+    <value>Où les boîtes de dialogue s’ouvrent tant qu’aucun dossier n’a été utilisé, et où Plakette cherche les images, bases de données et formulaires liés absents de leur chemin enregistré.</value>
+  </data>
+  <data name="Options_Group_Ellipse" xml:space="preserve">
+    <value>Nouvelles ellipses</value>
+  </data>
+  <data name="Options_Group_GridOffset" xml:space="preserve">
+    <value>Décalage de la grille</value>
+  </data>
+  <data name="Options_Group_Label" xml:space="preserve">
+    <value>Nouvelles étiquettes</value>
+  </data>
+  <data name="Options_Group_Line" xml:space="preserve">
+    <value>Nouvelles lignes</value>
+  </data>
+  <data name="Options_Group_Markers" xml:space="preserve">
+    <value>Repères sur les objets</value>
+  </data>
+  <data name="Options_Group_Rectangle" xml:space="preserve">
+    <value>Nouveaux rectangles</value>
+  </data>
+  <data name="Options_Group_Text" xml:space="preserve">
+    <value>Nouveaux textes</value>
+  </data>
+  <data name="Options_Help_Link_HomePage" xml:space="preserve">
+    <value>Page d’accueil</value>
+  </data>
+  <data name="Options_Help_Link_KnowledgeBase" xml:space="preserve">
+    <value>Base de connaissances</value>
+  </data>
+  <data name="Options_Help_Link_Support" xml:space="preserve">
+    <value>Assistance technique</value>
+  </data>
+  <data name="Options_Help_Link_Training" xml:space="preserve">
+    <value>Formation</value>
+  </data>
+  <data name="Options_Help_Link_UserGuide" xml:space="preserve">
+    <value>Guide de l’utilisateur</value>
+  </data>
+  <data name="Options_Help_NoMatch" xml:space="preserve">
+    <value>Aucun sujet ne contient ce texte.</value>
+  </data>
+  <data name="Options_Help_Open" xml:space="preserve">
+    <value>Aide</value>
+  </data>
+  <data name="Options_Help_OpenTip" xml:space="preserve">
+    <value>Ouvrir l’aide (F1)</value>
+  </data>
+  <data name="Options_Help_SamplesFolder" xml:space="preserve">
+    <value>Fichiers d’exemple</value>
+  </data>
+  <data name="Options_Help_Search" xml:space="preserve">
+    <value>Rechercher dans l’aide</value>
+  </data>
+  <data name="Options_Help_Topics" xml:space="preserve">
+    <value>Sujets d’aide</value>
+  </data>
+  <data name="Options_Help_WindowTitle" xml:space="preserve">
+    <value>Plakette – Aide</value>
+  </data>
+  <data name="Options_Help_admin_Body" xml:space="preserve">
+    <value>## Installation
+
+Le MSI s’installe en silence avec msiexec /i Plakette.msi /qn. Propriétés : INSTALLFOLDER, DESKTOPSHORTCUT=1, ASSOCIATEZPL=1 (proposer Plakette dans Ouvrir avec pour .zpl et .prn), LANGUAGE=de (langue par défaut), UPDATECHECK=0 (désactiver la vérification de version par stratégie). Linux : .deb ou tar.gz avec install.sh ; macOS : Plakette.app.
+
+## Valeurs par défaut et stratégies
+
+• defaults.json – valeurs pour chaque paramètre qu’un utilisateur n’a pas encore modifié ; à côté du programme, dans le dossier de l’ordinateur (Windows %ProgramData%\Plakette, Linux /etc/plakette, macOS /Library/Application Support/Plakette) ou dans le registre HKLM\SOFTWARE\ICT-Baden\Plakette\Defaults.
+• policies.json et stratégies de groupe – valeurs imposées que l’utilisateur ne peut pas modifier ; Windows : HKLM (avant HKCU) \SOFTWARE\Policies\ICT-Baden\Plakette, les modèles ADMX/ADML accompagnent la version.
+• Les clés sont les noms de einstellungen.json, p. ex. Language, CheckForUpdates, AllowStoreInPrinter, DisabledFeatures, Links.Support.
+
+La page Paramètres › Administration montre ce qui s’applique sur cet ordinateur. Plusieurs utilisateurs d’un serveur de terminaux ont chacun leurs paramètres et leurs valeurs secrètes.</value>
+  </data>
+  <data name="Options_Help_admin_Title" xml:space="preserve">
+    <value>Pour les administrateurs</value>
+  </data>
+  <data name="Options_Help_commandline_Body" xml:space="preserve">
+    <value>Plakette imprime et convertit sans fenêtre :
+
+• plakette print etiquette.plakette --printer Entrepot --quantity 10 --var Article=4711
+• plakette convert etiquette.plakette sortie.zpl
+• plakette --help affiche toutes les commandes et options.
+
+## Démarrer la fenêtre
+
+• plakette etiquette.plakette – ouvrir une étiquette
+• --new – commencer par une nouvelle étiquette, --sample NOM – commencer par un exemple
+• --page NOM – commencer sur une page (start, designer, print, printers, settings, about)
+• --language CODE – langue pour cette exécution (en, de, es, fr, zh-Hans)
+• --settings FICHIER – utiliser un autre fichier de paramètres
+• --new-window – toujours une fenêtre distincte
+
+Chaque option a aussi un nom allemand (--neu, --seite, --sprache, --einstellungen, --beispiel, --neues-fenster).</value>
+  </data>
+  <data name="Options_Help_commandline_Title" xml:space="preserve">
+    <value>Ligne de commande</value>
+  </data>
+  <data name="Options_Help_data_Body" xml:space="preserve">
+    <value>Les variables placent des valeurs changeantes sur l’étiquette. Écrivez {{Nom}} dans un texte ou un code-barres pour insérer la valeur de la variable Nom ; {{{{ et }}}} impriment des accolades.
+
+• Saisie – demandée sur la page Imprimer (ou avec --var en ligne de commande), avec valeur par défaut, longueur maximale et caractères autorisés.
+• Compteur – départ, pas, chiffres ; il compte par étiquette et peut demander sa valeur de départ.
+• Date/heure – format et décalage en jours, un horodatage par travail.
+
+Le préfixe de nom des nouvelles variables se règle dans Paramètres › Nouveaux objets et étiquettes. Un espace réservé inconnu est une erreur sur l’objet et n’est jamais imprimé en silence.</value>
+  </data>
+  <data name="Options_Help_data_Title" xml:space="preserve">
+    <value>Variables et espaces réservés</value>
+  </data>
+  <data name="Options_Help_designer_Body" xml:space="preserve">
+    <value>Le Concepteur montre l’étiquette à sa taille réelle par rapport aux règles. À gauche les objets, à droite les propriétés de la sélection.
+
+• Insérez des objets avec la barre de commandes ; les nouveaux objets reçoivent les valeurs de Paramètres › Nouveaux objets et étiquettes ou le dernier style utilisé.
+• Faites glisser pour déplacer, tirez une poignée pour redimensionner ; grille et aimantation suivent Paramètres › Grille et aimantation.
+• Les flèches déplacent d’un pas de grille, avec Maj de 0,1 mm.
+• Un cadre rouge signale un objet qui ne peut pas être imprimé tel quel ; le message explique pourquoi.
+• Faites glisser les séparateurs entre les listes, la surface et les propriétés ; Plakette mémorise leur position.
+
+Les polices d’imprimante impriment le plus vite ; les polices graphiques, exactement comme affiché. L’aperçu de la page Imprimer correspond toujours au résultat imprimé.</value>
+  </data>
+  <data name="Options_Help_designer_Title" xml:space="preserve">
+    <value>Concevoir des étiquettes</value>
+  </data>
+  <data name="Options_Help_files_Body" xml:space="preserve">
+    <value>Les étiquettes sont enregistrées en fichiers .plakette : JSON ouvert en millimètres, lisible et adapté au contrôle de version. Les anciens fichiers sont convertis à l’ouverture.
+
+• Double-cliquez sur un fichier .plakette, utilisez Ouvrir avec ou faites-le glisser sur la fenêtre de Plakette.
+• Des modules dans le dossier du programme peuvent importer d’autres formats ; sans module, ils ne sont pas proposés.
+• Les étiquettes et dossiers récents figurent sur la page Accueil ; les aperçus restent sur cet ordinateur.
+
+## Exemples
+
+Plakette fournit des étiquettes d’exemple (expédition, produit avec EAN-13, rayonnage, numéro de série, inventaire) et des données d’exemple (articles.csv). Un exemple s’ouvre comme nouvelle étiquette ; l’original reste inchangé. Fichiers d’exemple ouvre leur dossier.</value>
+  </data>
+  <data name="Options_Help_files_Title" xml:space="preserve">
+    <value>Fichiers, formats et exemples</value>
+  </data>
+  <data name="Options_Help_print_Body" xml:space="preserve">
+    <value>La page Imprimer montre l’étiquette exactement comme l’imprimante l’imprimera – la même image que celle d’où provient le ZPL.
+
+• Choisissez l’imprimante, saisissez les entrées, la quantité et les copies par étiquette.
+• Vérifiez la première et la dernière étiquette dans l’aperçu ; les compteurs affichent leurs valeurs.
+• Enregistrer en ZPL écrit le travail dans un fichier au lieu d’une imprimante.
+
+Plakette envoie les données d’impression directement dans le langage de l’imprimante (ZPL par défaut) : à une imprimante réseau (TCP 9100), à une file brute du système ou dans un fichier ; les imprimantes sans langage d’étiquettes impriment en raster via leur pilote. Les problèmes sont signalés avant tout envoi ; rien n’est imprimé à moitié. Les gros travaux peuvent demander une confirmation (Paramètres › Confirmations).</value>
+  </data>
+  <data name="Options_Help_print_Title" xml:space="preserve">
+    <value>Imprimer</value>
+  </data>
+  <data name="Options_Help_printers_Body" xml:space="preserve">
+    <value>Plakette n’a besoin d’aucun pilote d’imprimante. Ajoutez une imprimante sur la page Imprimantes :
+
+• Réseau – l’adresse de l’imprimante (nom d’hôte ou IP, port 9100 sauf indication).
+• Système – une file du système d’exploitation qui transmet les données sans les modifier (sous Windows une imprimante acceptant RAW, sous Linux et macOS une file brute CUPS).
+• Fichier – un fichier .zpl, pratique pour les tests.
+
+L’étiquette de test vérifie la connexion. L’imprimante par défaut sert quand aucune autre n’est choisie ; les nouvelles étiquettes peuvent être liées à une imprimante dans Paramètres › Impression.</value>
+  </data>
+  <data name="Options_Help_printers_Title" xml:space="preserve">
+    <value>Configurer les imprimantes</value>
+  </data>
+  <data name="Options_Help_privacy_Body" xml:space="preserve">
+    <value>Plakette fonctionne hors ligne et n’envoie rien de lui-même : pas de télémétrie, pas de statistiques d’utilisation, pas de serveur de licences, pas de compte.
+
+• Une connexion n’a lieu que si vous imprimez sur une imprimante réseau, ouvrez un lien ou activez la vérification de version.
+• La vérification de version envoie une requête HTTPS sans données sur vous ou l’ordinateur ; elle ne télécharge ni n’installe jamais rien.
+• Les paramètres, fichiers récents et positions de fenêtre restent dans votre dossier utilisateur ; les aperçus des étiquettes récentes sont mis en cache localement.
+• Les valeurs secrètes sont protégées par le système (Windows DPAPI, trousseau macOS, Secret Service sous Linux) et n’apparaissent jamais dans les étiquettes, journaux ou messages. Sans trousseau sous Linux, elles sont stockées dans un fichier lisible par votre seul compte, et Plakette le signale.</value>
+  </data>
+  <data name="Options_Help_privacy_Title" xml:space="preserve">
+    <value>Données et confidentialité</value>
+  </data>
+  <data name="Options_Help_settings_Body" xml:space="preserve">
+    <value>Chaque paramètre s’applique et s’enregistre immédiatement ; il n’y a pas de bouton OK. Les boutons du haut mènent à une section.
+
+• Général – langue (au prochain démarrage), unité de mesure, thème et couleur d’accentuation.
+• Dossiers – où s’ouvrent les boîtes de dialogue et où chercher les fichiers liés manquants.
+• Nouveaux objets et étiquettes – police, trait, remplissage, couleurs et taille des nouveaux objets, dernier style utilisé, noms des variables.
+• Grille et aimantation, Concepteur – grille dans les deux directions avec décalage, aimantation, cadre de sélection, repères.
+• Impression, Démarrage, Confirmations – imprimante des nouvelles étiquettes, aperçu, page d’accueil, fenêtre propre par étiquette, instance unique.
+• Confidentialité et mises à jour – la vérification de version facultative.
+• Valeurs secrètes – mots de passe des modules et sources de données, protégés par le système.
+
+Un cadenas signifie que votre organisation a fixé la valeur par stratégie. Les paramètres sont stockés dans einstellungen.json ; les modifications du fichier faites hors de Plakette sont reprises automatiquement.</value>
+  </data>
+  <data name="Options_Help_settings_Title" xml:space="preserve">
+    <value>Options et paramètres</value>
+  </data>
+  <data name="Options_Help_shortcuts_Body" xml:space="preserve">
+    <value>Sous macOS, Cmd remplace Ctrl.
+
+• F1 – aide de la page ou de la zone actuelle
+• Ctrl+, – Paramètres
+• Ctrl+N – nouvelle étiquette, Ctrl+O – ouvrir, Ctrl+S – enregistrer, Ctrl+Maj+S – enregistrer sous
+• Ctrl+P – page Imprimer
+• Ctrl+Z – annuler, Ctrl+Y ou Ctrl+Maj+Z – rétablir
+• Ctrl+A – tout sélectionner, Ctrl+D – dupliquer, Suppr – supprimer (surface)
+• Flèches – déplacer d’un pas de grille, Maj+flèche – de 0,1 mm
+• F2 – renommer l’objet (liste des objets)
+• Ctrl+molette – zoom
+
+Dans un champ de texte, annuler et rétablir appartiennent au champ.</value>
+  </data>
+  <data name="Options_Help_shortcuts_Title" xml:space="preserve">
+    <value>Raccourcis clavier</value>
+  </data>
+  <data name="Options_Help_start_Body" xml:space="preserve">
+    <value>Plakette conçoit des étiquettes et les imprime sur des imprimantes d’étiquettes (ZPL, EPL2, CPCL, TSPL, DPL, SBPL, cab JScript, Brother QL raster, Brother P-touch raster) – sans pilote pour l’imprimante d’étiquettes, sous Windows, Linux et macOS.
+
+## Votre première étiquette
+
+• Sur la page Accueil, saisissez largeur, hauteur et résolution, ou choisissez une taille courante, puis cliquez sur Créer.
+• Ou ouvrez une étiquette d’exemple : elle s’ouvre comme nouvelle étiquette sans nom, l’exemple reste inchangé.
+• Dans le Concepteur, insérez textes, codes-barres, lignes, rectangles, ellipses et images et faites-les glisser à leur place.
+• Enregistrez avec Ctrl+S, imprimez avec Ctrl+P.
+
+## Pages
+
+• Accueil – nouvelle étiquette, ouvrir, étiquettes récentes avec aperçu, exemples, aide.
+• Concepteur – la surface de travail avec objets, variables et propriétés.
+• Imprimer – saisies, quantité, aperçu identique à l’impression.
+• Imprimantes – imprimantes réseau, files du système et fichiers.
+• Paramètres – toutes les options ; les modifications s’appliquent immédiatement.
+• À propos – version, licences, modules.
+
+F1 ouvre partout l’aide de la page affichée.</value>
+  </data>
+  <data name="Options_Help_start_Title" xml:space="preserve">
+    <value>Premiers pas</value>
+  </data>
+  <data name="Options_Help_support_Body" xml:space="preserve">
+    <value>• Un cadre rouge sur un objet : le message de l’objet indique ce qui ne peut pas être imprimé ; corrigez-le dans les propriétés.
+• L’imprimante n’imprime rien : imprimez l’étiquette de test sur la page Imprimantes ; vérifiez l’adresse, le port 9100 et que la file transmet les données sans modification.
+• Position ou taille incorrecte : comparez la taille et la résolution de l’étiquette avec l’imprimante ; l’aperçu de la page Imprimer est le résultat imprimé.
+• Un problème avec le fichier de paramètres s’affiche en haut de la page Paramètres ; un fichier endommagé est sauvegardé avant d’être remplacé.
+
+La page À propos indique la version, les licences et les modules chargés. L’assistance technique et le guide sont liés ci-dessous ; si votre organisation fournit ses propres liens, demandez d’abord à votre administration.</value>
+  </data>
+  <data name="Options_Help_support_Title" xml:space="preserve">
+    <value>Problèmes et assistance</value>
+  </data>
+  <data name="Options_Import_Done" xml:space="preserve">
+    <value>« {0} » importé comme nouvelle étiquette : {1} repris, {2} approchés, {3} non repris.</value>
+  </data>
+  <data name="Options_Info_Formats" xml:space="preserve">
+    <value>Peut ouvrir : {0}</value>
+  </data>
+  <data name="Options_Info_ModuleList" xml:space="preserve">
+    <value>Installés : {0}</value>
+  </data>
+  <data name="Options_Info_ModuleProblem" xml:space="preserve">
+    <value>Non chargé : {0} – {1}</value>
+  </data>
+  <data name="Options_Info_Modules" xml:space="preserve">
+    <value>Modules</value>
+  </data>
+  <data name="Options_Info_NoModules" xml:space="preserve">
+    <value>Aucun module facultatif installé.</value>
+  </data>
+  <data name="Options_Info_Readme" xml:space="preserve">
+    <value>Lisez-moi</value>
+  </data>
+  <data name="Options_Info_ReadmeOpen" xml:space="preserve">
+    <value>Afficher</value>
+  </data>
+  <data name="Options_Info_ReadmeText" xml:space="preserve">
+    <value>Ce que fait Plakette et comment commencer (aide, hors ligne).</value>
+  </data>
+  <data name="Options_Info_Updates" xml:space="preserve">
+    <value>Mises à jour</value>
+  </data>
+  <data name="Options_Label_Bold" xml:space="preserve">
+    <value>Gras</value>
+  </data>
+  <data name="Options_Label_FillColor" xml:space="preserve">
+    <value>Couleur de remplissage</value>
+  </data>
+  <data name="Options_Label_FillStyle" xml:space="preserve">
+    <value>Remplissage</value>
+  </data>
+  <data name="Options_Label_Horizontal" xml:space="preserve">
+    <value>Horizontal</value>
+  </data>
+  <data name="Options_Label_Italic" xml:space="preserve">
+    <value>Italique</value>
+  </data>
+  <data name="Options_Label_LineColor" xml:space="preserve">
+    <value>Couleur de trait</value>
+  </data>
+  <data name="Options_Label_LineStyle" xml:space="preserve">
+    <value>Style de trait</value>
+  </data>
+  <data name="Options_Label_Rounding" xml:space="preserve">
+    <value>Arrondi (0–8)</value>
+  </data>
+  <data name="Options_Label_SameAsHorizontal" xml:space="preserve">
+    <value>Comme l’horizontale</value>
+  </data>
+  <data name="Options_Label_SizePt" xml:space="preserve">
+    <value>Taille</value>
+  </data>
+  <data name="Options_Label_Thickness" xml:space="preserve">
+    <value>Épaisseur</value>
+  </data>
+  <data name="Options_Label_Vertical" xml:space="preserve">
+    <value>Vertical</value>
+  </data>
+  <data name="Options_LineStyle_DashDot" xml:space="preserve">
+    <value>Tiret-point</value>
+  </data>
+  <data name="Options_LineStyle_DashDotDot" xml:space="preserve">
+    <value>Tiret-point-point</value>
+  </data>
+  <data name="Options_LineStyle_Dashed" xml:space="preserve">
+    <value>Tirets</value>
+  </data>
+  <data name="Options_LineStyle_Dotted" xml:space="preserve">
+    <value>Pointillé</value>
+  </data>
+  <data name="Options_LineStyle_Erase" xml:space="preserve">
+    <value>Effacer (blanc)</value>
+  </data>
+  <data name="Options_LineStyle_None" xml:space="preserve">
+    <value>Aucun</value>
+  </data>
+  <data name="Options_LineStyle_Solid" xml:space="preserve">
+    <value>Continu</value>
+  </data>
+  <data name="Options_Marker_Counter" xml:space="preserve">
+    <value>Compteur</value>
+  </data>
+  <data name="Options_Marker_DataSource" xml:space="preserve">
+    <value>Source de données</value>
+  </data>
+  <data name="Options_Marker_Events" xml:space="preserve">
+    <value>Événements</value>
+  </data>
+  <data name="Options_Marker_Locked" xml:space="preserve">
+    <value>Verrouillé</value>
+  </data>
+  <data name="Options_Marker_Name" xml:space="preserve">
+    <value>Nom</value>
+  </data>
+  <data name="Options_Marker_PrinterElement" xml:space="preserve">
+    <value>Élément d’imprimante</value>
+  </data>
+  <data name="Options_NewLabelPrinter_None" xml:space="preserve">
+    <value>Aucune (à l’impression, l’imprimante par défaut)</value>
+  </data>
+  <data name="Options_NewWindow_Failed" xml:space="preserve">
+    <value>Impossible de lancer une nouvelle fenêtre Plakette : {0}</value>
+  </data>
+  <data name="Options_Policy_Broken" xml:space="preserve">
+    <value>{0} n’est pas un objet JSON valide et est ignoré.</value>
+  </data>
+  <data name="Options_Policy_Invalid" xml:space="preserve">
+    <value>{0} : valeurs inutilisables ignorées pour : {1}</value>
+  </data>
+  <data name="Options_Policy_Locked" xml:space="preserve">
+    <value>Défini par votre organisation</value>
+  </data>
+  <data name="Options_Policy_LockedTip" xml:space="preserve">
+    <value>Une stratégie définit cette valeur ; elle ne peut pas être modifiée ici.</value>
+  </data>
+  <data name="Options_Policy_ReadError" xml:space="preserve">
+    <value>Impossible de lire {0} : {1}</value>
+  </data>
+  <data name="Options_Policy_Unknown" xml:space="preserve">
+    <value>{0} : paramètres inconnus ignorés : {1}</value>
+  </data>
+  <data name="Options_Print_ConfirmLarge" xml:space="preserve">
+    <value>Imprimer {0} étiquettes sur « {1} » ?</value>
+  </data>
+  <data name="Options_Print_ConfirmLargeTitle" xml:space="preserve">
+    <value>Imprimer beaucoup d’étiquettes ?</value>
+  </data>
+  <data name="Options_PrinterSettings_Label" xml:space="preserve">
+    <value>Réglages enregistrés dans l’étiquette</value>
+  </data>
+  <data name="Options_PrinterSettings_Printer" xml:space="preserve">
+    <value>Réglages de l’imprimante</value>
+  </data>
+  <data name="Options_Privacy_Note" xml:space="preserve">
+    <value>Plakette n’envoie rien sur Internet de lui-même : pas de télémétrie, pas de vérification de licence, pas de compte. Seul ce que vous activez ici quitte l’ordinateur.</value>
+  </data>
+  <data name="Options_Proxy_Password" xml:space="preserve">
+    <value>Mot de passe</value>
+  </data>
+  <data name="Options_Proxy_PasswordSaved" xml:space="preserve">
+    <value>Mot de passe du proxy enregistré.</value>
+  </data>
+  <data name="Options_Proxy_System" xml:space="preserve">
+    <value>proxy du système</value>
+  </data>
+  <data name="Options_Proxy_Text" xml:space="preserve">
+    <value>Vide : le proxy du système. Le mot de passe est stocké avec les valeurs secrètes et n’est jamais affiché.</value>
+  </data>
+  <data name="Options_Proxy_Title" xml:space="preserve">
+    <value>Proxy pour la vérification de version</value>
+  </data>
+  <data name="Options_RecentFolders_Clear" xml:space="preserve">
+    <value>Vider la liste</value>
+  </data>
+  <data name="Options_RecentFolders_None" xml:space="preserve">
+    <value>Aucun dossier utilisé pour l’instant.</value>
+  </data>
+  <data name="Options_RubberBand_Enclosed" xml:space="preserve">
+    <value>Objets entièrement inclus</value>
+  </data>
+  <data name="Options_RubberBand_Touching" xml:space="preserve">
+    <value>Objets touchés</value>
+  </data>
+  <data name="Options_SampleText_asset_tag_50x25" xml:space="preserve">
+    <value>Cadre, numéro d’inventaire et code QR</value>
+  </data>
+  <data name="Options_SampleText_product_label_57x32" xml:space="preserve">
+    <value>Nom, prix et EAN-13</value>
+  </data>
+  <data name="Options_SampleText_serial_number_50x25" xml:space="preserve">
+    <value>Compteur, date et Code 128</value>
+  </data>
+  <data name="Options_SampleText_shelf_label_100x50" xml:space="preserve">
+    <value>Grand emplacement avec code QR</value>
+  </data>
+  <data name="Options_SampleText_shipping_label_100x150" xml:space="preserve">
+    <value>Destinataire, numéro d’envoi en Code 128 et code QR</value>
+  </data>
+  <data name="Options_Sample_OpenTip" xml:space="preserve">
+    <value>Ouvrir « {0} » comme nouvelle étiquette</value>
+  </data>
+  <data name="Options_Sample_asset_tag_50x25" xml:space="preserve">
+    <value>Étiquette d’inventaire 50 × 25 mm</value>
+  </data>
+  <data name="Options_Sample_product_label_57x32" xml:space="preserve">
+    <value>Étiquette produit 57 × 32 mm</value>
+  </data>
+  <data name="Options_Sample_serial_number_50x25" xml:space="preserve">
+    <value>Numéro de série 50 × 25 mm</value>
+  </data>
+  <data name="Options_Sample_shelf_label_100x50" xml:space="preserve">
+    <value>Étiquette de rayonnage 100 × 50 mm</value>
+  </data>
+  <data name="Options_Sample_shipping_label_100x150" xml:space="preserve">
+    <value>Étiquette d’expédition 100 × 150 mm</value>
+  </data>
+  <data name="Options_Secrets_Databases" xml:space="preserve">
+    <value>Sources de données (bases de données)</value>
+  </data>
+  <data name="Options_Secrets_FileError" xml:space="preserve">
+    <value>Le fichier des valeurs secrètes {0} est inutilisable : {1}</value>
+  </data>
+  <data name="Options_Secrets_InvalidName" xml:space="preserve">
+    <value>Le module et la clé ne peuvent contenir que des lettres, des chiffres et . _ : - (100 caractères au plus).</value>
+  </data>
+  <data name="Options_Secrets_Key" xml:space="preserve">
+    <value>Clé</value>
+  </data>
+  <data name="Options_Secrets_Module" xml:space="preserve">
+    <value>Pour</value>
+  </data>
+  <data name="Options_Secrets_None" xml:space="preserve">
+    <value>Aucune valeur secrète stockée.</value>
+  </data>
+  <data name="Options_Secrets_Note" xml:space="preserve">
+    <value>Les mots de passe et clés des modules et sources de données sont stockés protégés par le système et jamais réaffichés ; les étiquettes et le fichier de paramètres ne les contiennent jamais.</value>
+  </data>
+  <data name="Options_Secrets_Override" xml:space="preserve">
+    <value>Définir ou remplacer une valeur</value>
+  </data>
+  <data name="Options_Secrets_OverrideText" xml:space="preserve">
+    <value>Le champ ne fait qu’écrire : la valeur n’est jamais affichée, même après l’enregistrement.</value>
+  </data>
+  <data name="Options_Secrets_ProtectFailed" xml:space="preserve">
+    <value>Le système n’a pas pu chiffrer la valeur ({0}).</value>
+  </data>
+  <data name="Options_Secrets_Protection_FileOnly" xml:space="preserve">
+    <value>Dans un fichier lisible uniquement par votre compte (non chiffré)</value>
+  </data>
+  <data name="Options_Secrets_Protection_LinuxSecretService" xml:space="preserve">
+    <value>Dans le trousseau de votre session (Secret Service)</value>
+  </data>
+  <data name="Options_Secrets_Protection_MacKeychain" xml:space="preserve">
+    <value>Dans le trousseau macOS</value>
+  </data>
+  <data name="Options_Secrets_Protection_MemoryOnly" xml:space="preserve">
+    <value>Seulement jusqu’à la fermeture</value>
+  </data>
+  <data name="Options_Secrets_Protection_WindowsDpapi" xml:space="preserve">
+    <value>Chiffré par Windows pour votre compte utilisateur (DPAPI)</value>
+  </data>
+  <data name="Options_Secrets_Remove" xml:space="preserve">
+    <value>Supprimer</value>
+  </data>
+  <data name="Options_Secrets_Save" xml:space="preserve">
+    <value>Enregistrer</value>
+  </data>
+  <data name="Options_Secrets_Saved" xml:space="preserve">
+    <value>Valeur secrète « {0} » enregistrée.</value>
+  </data>
+  <data name="Options_Secrets_Stored" xml:space="preserve">
+    <value>Valeurs stockées</value>
+  </data>
+  <data name="Options_Secrets_Value" xml:space="preserve">
+    <value>Valeur</value>
+  </data>
+  <data name="Options_Secrets_VaultFailed" xml:space="preserve">
+    <value>Le trousseau du système n’a pas accepté la valeur : {0}</value>
+  </data>
+  <data name="Options_Secrets_WarningFileOnly" xml:space="preserve">
+    <value>Aucun trousseau système n’est disponible : les valeurs secrètes sont stockées dans un fichier lisible uniquement par votre compte, mais non chiffré.</value>
+  </data>
+  <data name="Options_Secrets_WarningMemoryOnly" xml:space="preserve">
+    <value>Les valeurs secrètes ne sont conservées que jusqu’à la fermeture de Plakette (pas de trousseau système, et une stratégie interdit un fichier non chiffré).</value>
+  </data>
+  <data name="Options_Section_Administration" xml:space="preserve">
+    <value>Administration</value>
+  </data>
+  <data name="Options_Section_Appearance" xml:space="preserve">
+    <value>Apparence</value>
+  </data>
+  <data name="Options_Section_Confirmations" xml:space="preserve">
+    <value>Confirmations</value>
+  </data>
+  <data name="Options_Section_Defaults" xml:space="preserve">
+    <value>Nouveaux objets et étiquettes</value>
+  </data>
+  <data name="Options_Section_Designer" xml:space="preserve">
+    <value>Concepteur</value>
+  </data>
+  <data name="Options_Section_Folders" xml:space="preserve">
+    <value>Dossiers</value>
+  </data>
+  <data name="Options_Section_GridMore" xml:space="preserve">
+    <value>Grille et aimantation</value>
+  </data>
+  <data name="Options_Section_Printing" xml:space="preserve">
+    <value>Impression</value>
+  </data>
+  <data name="Options_Section_Privacy" xml:space="preserve">
+    <value>Confidentialité et mises à jour</value>
+  </data>
+  <data name="Options_Section_Secrets" xml:space="preserve">
+    <value>Valeurs secrètes</value>
+  </data>
+  <data name="Options_Section_Start" xml:space="preserve">
+    <value>Démarrage</value>
+  </data>
+  <data name="Options_Settings_ChangedOnDisk" xml:space="preserve">
+    <value>Le fichier de paramètres a été modifié en dehors de Plakette – ses paramètres s’appliquent maintenant.</value>
+  </data>
+  <data name="Options_Start_Download" xml:space="preserve">
+    <value>Télécharger</value>
+  </data>
+  <data name="Options_Start_Learn" xml:space="preserve">
+    <value>Apprendre et obtenir de l’aide</value>
+  </data>
+  <data name="Options_Start_LearnText" xml:space="preserve">
+    <value>L’aide fonctionne hors ligne et dans votre langue ; les liens s’ouvrent dans le navigateur.</value>
+  </data>
+  <data name="Options_Start_NewVersion" xml:space="preserve">
+    <value>Nouvelle version disponible : {0}</value>
+  </data>
+  <data name="Options_Start_RecentInfo" xml:space="preserve">
+    <value>{0} · {1}</value>
+  </data>
+  <data name="Options_Start_Samples" xml:space="preserve">
+    <value>Nouveau à partir d’un exemple</value>
+  </data>
+  <data name="Options_Start_Software" xml:space="preserve">
+    <value>Informations sur le logiciel</value>
+  </data>
+  <data name="Options_Start_Version" xml:space="preserve">
+    <value>Plakette {0}</value>
+  </data>
+  <data name="Options_Start_Welcome" xml:space="preserve">
+    <value>Bienvenue dans Plakette</value>
+  </data>
+  <data name="Options_Start_WelcomeClose" xml:space="preserve">
+    <value>Compris</value>
+  </data>
+  <data name="Options_Start_WelcomeText" xml:space="preserve">
+    <value>Créez une étiquette à sa taille ou commencez par l’un des exemples ci-dessous. F1 ouvre l’aide sur chaque page.</value>
+  </data>
+  <data name="Options_Theme_Dark" xml:space="preserve">
+    <value>Sombre</value>
+  </data>
+  <data name="Options_Theme_Light" xml:space="preserve">
+    <value>Clair</value>
+  </data>
+  <data name="Options_Theme_System" xml:space="preserve">
+    <value>Comme le système</value>
+  </data>
+  <data name="Options_Thumbnail_Info" xml:space="preserve">
+    <value>{0} × {1} mm · {2} ppp</value>
+  </data>
+  <data name="Options_Unit_Labels" xml:space="preserve">
+    <value>étiquettes</value>
+  </data>
+  <data name="Options_Update_Available" xml:space="preserve">
+    <value>La version {0} est disponible (installée : {1}).</value>
+  </data>
+  <data name="Options_Update_BadAnswer" xml:space="preserve">
+    <value>la réponse ne contient aucun numéro de version</value>
+  </data>
+  <data name="Options_Update_CheckNow" xml:space="preserve">
+    <value>Vérifier maintenant</value>
+  </data>
+  <data name="Options_Update_Current" xml:space="preserve">
+    <value>Plakette {0} est la version la plus récente.</value>
+  </data>
+  <data name="Options_Update_Disabled" xml:space="preserve">
+    <value>La vérification de version est désactivée.</value>
+  </data>
+  <data name="Options_Update_Failed" xml:space="preserve">
+    <value>La vérification de version a échoué : {0}</value>
+  </data>
+  <data name="Options_Update_HttpStatus" xml:space="preserve">
+    <value>le serveur a répondu avec le statut {0}</value>
+  </data>
+  <data name="Options_Update_NotChecked" xml:space="preserve">
+    <value>Non vérifié pendant cette session.</value>
+  </data>
+  <data name="Options_Update_NotHttps" xml:space="preserve">
+    <value>seules les adresses https sont autorisées</value>
+  </data>
+  <data name="Options_Update_Timeout" xml:space="preserve">
+    <value>pas de réponse en 10 secondes</value>
+  </data>
+  <data name="Options_Update_Title" xml:space="preserve">
+    <value>Vérification de version</value>
+  </data>
+  <data name="Options_Update_WhatIsSent" xml:space="preserve">
+    <value>Une seule requête HTTPS sans aucune donnée sur vous ou cet ordinateur ; Plakette affiche seulement le numéro et un lien, il ne télécharge ni n’installe jamais rien.</value>
+  </data>
+  <data name="Options_VariablePrefix_None" xml:space="preserve">
+    <value>selon le type</value>
+  </data>
+  <data name="Options_Field_ShowPrintArea" xml:space="preserve">
+    <value>Afficher la zone d’impression</value>
+  </data>
+  <data name="Options_Desc_ShowPrintArea" xml:space="preserve">
+    <value>Ligne rouge à la limite de la zone imprimable et marges sur la surface de travail.</value>
+  </data>
+  <data name="Options_Field_Guides" xml:space="preserve">
+    <value>Repères</value>
+  </data>
+  <data name="Options_Desc_Guides" xml:space="preserve">
+    <value>Les repères tirés des règles sont mémorisés pour chaque fichier d’étiquette et réapparaissent à sa prochaine ouverture.</value>
+  </data>
+  <data name="Options_Guides_Count" xml:space="preserve">
+    <value>Repères mémorisés pour {0} fichiers d’étiquette.</value>
+  </data>
+  <data name="Options_Guides_Clear" xml:space="preserve">
+    <value>Oublier les repères mémorisés</value>
+  </data>
+  <data name="Options_Field_SecretNames" xml:space="preserve">
+    <value>Noms des valeurs secrètes</value>
+  </data>
+  <data name="Options_Field_GlobalVariablesPath" xml:space="preserve">
+    <value>Fichier des variables globales</value>
+  </data>
+  <data name="Options_Desc_GlobalVariablesPath" xml:space="preserve">
+    <value>Partagé par toutes les étiquettes qui utilisent des variables globales. Non défini : {0}</value>
+  </data>
+  <data name="Options_GlobalVariables_Choose" xml:space="preserve">
+    <value>Choisir un fichier …</value>
+  </data>
+  <data name="Options_GlobalVariables_FileType" xml:space="preserve">
+    <value>Variables globales</value>
+  </data>
+  <data name="Options_Policy_Unprotected" xml:space="preserve">
+    <value>{0} est ignoré : d’autres comptes que les administrateurs peuvent le modifier ({1}). Seuls les administrateurs doivent pouvoir écrire dans le dossier et le fichier.</value>
+  </data>
+  <data name="Options_Secrets_Forms" xml:space="preserve">
+    <value>Connexions des formulaires (nom : clé:ordinateur:port)</value>
+  </data>
+</root>

@@ -1,0 +1,1058 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <!-- Chinesisch, vereinfacht (zh-Hans): maschinell vorübersetzt (Claude, 2026-11-28), Fachbegriffe nach docs/glossary.csv.
+       NOCH NICHT GEGENGELESEN – vor dem ersten öffentlichen Release liest ein Muttersprachler jede Zeile gegen.
+       Schlüssel und Platzhalter wie in der englischen Datei; LocalizationTests prüft beides. -->
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Database_Error_AccessWindowsOnly" xml:space="preserve">
+    <value>Access 数据库只能在 Windows 上打开（使用 Microsoft 的 Access ODBC 驱动程序）。在 Linux 和 macOS 上，请通过 ODBC 和合适的驱动程序连接数据。</value>
+  </data>
+  <data name="Database_Error_CodePage" xml:space="preserve">
+    <value>此系统上没有代码页 {0}。</value>
+  </data>
+  <data name="Database_Error_ColumnMissing" xml:space="preserve">
+    <value>表中不存在某个字段：{0}</value>
+  </data>
+  <data name="Database_Error_CopiesInvalid" xml:space="preserve">
+    <value>数据库“{0}”：每条记录的标签数“{1}”（第 {2} 条记录）不是 0 到 {3} 之间的整数。</value>
+  </data>
+  <data name="Database_Error_CopiesTemplate" xml:space="preserve">
+    <value>数据库“{0}”：无法确定每条记录的标签数：{1}</value>
+  </data>
+  <data name="Database_Error_CredentialMissing" xml:space="preserve">
+    <value>数据库“{0}”：键“{1}”下没有保存密码。请在数据库连接中输入密码。</value>
+  </data>
+  <data name="Database_Error_FieldExcluded" xml:space="preserve">
+    <value>未读取数据库字段“{0}”（“读取字段”已关闭）。</value>
+  </data>
+  <data name="Database_Error_FieldMissing" xml:space="preserve">
+    <value>数据库“{0}”：表中不存在字段“{1}”（列“{2}”）。</value>
+  </data>
+  <data name="Database_Error_FileNotFound" xml:space="preserve">
+    <value>找不到文件“{0}”。</value>
+  </data>
+  <data name="Database_Error_FileTooLarge" xml:space="preserve">
+    <value>文件“{0}”太大（{1} MB，最多 {2} MB）。</value>
+  </data>
+  <data name="Database_Error_FileUnreadable" xml:space="preserve">
+    <value>无法读取文件“{0}”：{1}</value>
+  </data>
+  <data name="Database_Error_FilterType" xml:space="preserve">
+    <value>筛选值“{1}”与字段“{0}”（{2}）不匹配。</value>
+  </data>
+  <data name="Database_Error_FilterValue" xml:space="preserve">
+    <value>“{0}”的值：{1}</value>
+  </data>
+  <data name="Database_Error_InvalidDatabase" xml:space="preserve">
+    <value>该文件不是有效的数据库：{0}</value>
+  </data>
+  <data name="Database_Error_InvalidFormat" xml:space="preserve">
+    <value>文件“{0}”已损坏或格式无效。</value>
+  </data>
+  <data name="Database_Error_LinkCycle" xml:space="preserve">
+    <value>数据库关联形成了循环；没有数据库主导打印作业。</value>
+  </data>
+  <data name="Database_Error_LoginFailed" xml:space="preserve">
+    <value>登录数据库失败：{0}</value>
+  </data>
+  <data name="Database_Error_LoginRequired" xml:space="preserve">
+    <value>数据库“{0}”：需要用户名和密码。</value>
+  </data>
+  <data name="Database_Error_NoLabels" xml:space="preserve">
+    <value>数据库未生成任何标签（每条记录的标签数均为 0）。</value>
+  </data>
+  <data name="Database_Error_NoRecords" xml:space="preserve">
+    <value>数据库“{0}”没有记录；不会打印任何内容。</value>
+  </data>
+  <data name="Database_Error_NoTable" xml:space="preserve">
+    <value>数据库“{0}”：未选择表。</value>
+  </data>
+  <data name="Database_Error_NoneSelected" xml:space="preserve">
+    <value>数据库“{0}”：未选择任何记录。</value>
+  </data>
+  <data name="Database_Error_NotConnected" xml:space="preserve">
+    <value>无法连接到数据库：{0}</value>
+  </data>
+  <data name="Database_Error_NotOpened" xml:space="preserve">
+    <value>数据库“{0}”未打开。</value>
+  </data>
+  <data name="Database_Error_NotSql" xml:space="preserve">
+    <value>数据库“{0}”不是 SQL 数据库。</value>
+  </data>
+  <data name="Database_Error_OracleOdbc" xml:space="preserve">
+    <value>Oracle 数据库通过 ODBC 连接：请使用 Oracle 的 ODBC 驱动程序设置数据源 (DSN) 并在此处选择。</value>
+  </data>
+  <data name="Database_Error_PackageTooLarge" xml:space="preserve">
+    <value>文件“{0}”解压后的数据或部分过多，因此不会打开（防止被篡改的文件）。</value>
+  </data>
+  <data name="Database_Error_Parameter" xml:space="preserve">
+    <value>数据库“{0}”：连接参数“{1}”对此驱动程序无效。</value>
+  </data>
+  <data name="Database_Error_ProviderNotFound" xml:space="preserve">
+    <value>找不到数据库驱动程序：{0} 对于 Access，请安装 Microsoft Access Database Engine（64 位）；对于 ODBC，请安装数据源的驱动程序。</value>
+  </data>
+  <data name="Database_Error_QuantityExceeds" xml:space="preserve">
+    <value>数量 {0} 超过了数据库生成的标签数 ({1})。</value>
+  </data>
+  <data name="Database_Error_QueryFailed" xml:space="preserve">
+    <value>查询失败：{0}</value>
+  </data>
+  <data name="Database_Error_Reconnect" xml:space="preserve">
+    <value>需要重新选择数据库“{0}”的连接。{1}</value>
+  </data>
+  <data name="Database_Error_RemoteBlocked" xml:space="preserve">
+    <value>“{0}”位于另一台计算机上。只有在您确认后才会打开，以免登录信息发送到陌生计算机。</value>
+  </data>
+  <data name="Database_Error_Required" xml:space="preserve">
+    <value>数据库“{0}”：缺少“{1}”。</value>
+  </data>
+  <data name="Database_Error_SearchNotFound" xml:space="preserve">
+    <value>数据库“{0}”：字段“{2}”中没有值为“{1}”的记录。</value>
+  </data>
+  <data name="Database_Error_SecretParameter" xml:space="preserve">
+    <value>数据库“{0}”：参数“{1}”属于机密信息，不会使用。密码从不保存在标签文件中。</value>
+  </data>
+  <data name="Database_Error_SelectAtPrint" xml:space="preserve">
+    <value>数据库“{0}”：请选择要打印的记录。</value>
+  </data>
+  <data name="Database_Error_SeveralTables" xml:space="preserve">
+    <value>数据库“{0}”包含多个表。每个数据库只读取一个表：请为其他每个表创建一个数据库并将它们关联起来。</value>
+  </data>
+  <data name="Database_Error_SheetMissing" xml:space="preserve">
+    <value>“{1}”中不存在工作表“{0}”。</value>
+  </data>
+  <data name="Database_Error_SingleSelected" xml:space="preserve">
+    <value>数据库“{0}”：必须正好选择一条记录（已选择 {1} 条）。</value>
+  </data>
+  <data name="Database_Error_SkipTooLarge" xml:space="preserve">
+    <value>数据库“{0}”：跳过 {1} 条记录后没有可打印的内容（仅有 {2} 条记录）。</value>
+  </data>
+  <data name="Database_Error_Source" xml:space="preserve">
+    <value>数据库“{0}”：{1}</value>
+  </data>
+  <data name="Database_Error_TableNotOpened" xml:space="preserve">
+    <value>无法打开表：{0}</value>
+  </data>
+  <data name="Database_Error_Timeout" xml:space="preserve">
+    <value>数据库未及时响应：{0}</value>
+  </data>
+  <data name="Database_Error_TooManyLabels" xml:space="preserve">
+    <value>数据库“{0}”生成的标签超过 {1} 个。</value>
+  </data>
+  <data name="Database_Error_TooManyRecords" xml:space="preserve">
+    <value>记录超过 {0} 条：表太大。</value>
+  </data>
+  <data name="Database_Error_UnknownFormat" xml:space="preserve">
+    <value>“{0}”的格式未知。</value>
+  </data>
+  <data name="Database_Name_Data" xml:space="preserve">
+    <value>数据</value>
+  </data>
+  <data name="Database_Name_Field" xml:space="preserve">
+    <value>字段</value>
+  </data>
+  <data name="Database_Type_Text" xml:space="preserve">
+    <value>文本</value>
+  </data>
+  <data name="Database_Type_Number" xml:space="preserve">
+    <value>数字</value>
+  </data>
+  <data name="Database_Type_Date" xml:space="preserve">
+    <value>日期/时间</value>
+  </data>
+  <data name="Database_Type_Boolean" xml:space="preserve">
+    <value>是/否</value>
+  </data>
+  <data name="Database_Type_Binary" xml:space="preserve">
+    <value>二进制</value>
+  </data>
+  <data name="Database_Cli_Help" xml:space="preserve">
+    <value>数据库（使用文本文件/CSV、Excel、ODBC、Access、SQL Server、SQLite、PostgreSQL、MySQL/MariaDB、dBASE 的标签）：
+  不使用 --quantity 时，由记录决定标签数量（按标签中设置的每条记录的标签数）。
+  --records [&lt;数据库&gt;=]&lt;列表&gt;   仅打印这些记录，例如 1-10,15（按筛选和排序后的顺序编号）
+  --search [&lt;数据库&gt;=]&lt;键&gt;      查找搜索字段具有该键的记录（扫描查找）
+  数据库文件的相对路径从标签文件所在文件夹开始计算。密码从不保存在标签文件中：请使用凭据存储或在 Plakette 中设置数据库。
+  不带 &lt;数据库&gt;= 时，该选项适用于每个主数据库。德语关键字：--datensaetze、--suche。
+示例：
+  {0} print shipping.plakette --file out.zpl --search 4711</value>
+  </data>
+  <data name="Database_Cli_Usage" xml:space="preserve">
+    <value>[--records [&lt;数据库&gt;=]&lt;列表&gt;]… [--search [&lt;数据库&gt;=]&lt;键&gt;]…</value>
+  </data>
+  <data name="Database_Cli_RecordsInvalid" xml:space="preserve">
+    <value>{0}：“{1}”不是记录列表（例如 1-10,15）。</value>
+  </data>
+  <data name="Database_Cli_NoDatabases" xml:space="preserve">
+    <value>该标签没有数据库；无法使用 --records 和 --search。</value>
+  </data>
+  <data name="Database_Cli_UnknownDatabase" xml:space="preserve">
+    <value>该标签没有数据库“{0}”（数据库：{1}）。</value>
+  </data>
+  <data name="Database_Kind_Csv" xml:space="preserve">
+    <value>文本文件 (CSV)</value>
+  </data>
+  <data name="Database_Kind_Excel" xml:space="preserve">
+    <value>Excel</value>
+  </data>
+  <data name="Database_Kind_Access" xml:space="preserve">
+    <value>Access</value>
+  </data>
+  <data name="Database_Kind_Odbc" xml:space="preserve">
+    <value>ODBC 数据源</value>
+  </data>
+  <data name="Database_Kind_SqlServer" xml:space="preserve">
+    <value>SQL Server</value>
+  </data>
+  <data name="Database_Kind_Sqlite" xml:space="preserve">
+    <value>SQLite</value>
+  </data>
+  <data name="Database_Kind_PostgreSql" xml:space="preserve">
+    <value>PostgreSQL</value>
+  </data>
+  <data name="Database_Kind_MySql" xml:space="preserve">
+    <value>MySQL/MariaDB</value>
+  </data>
+  <data name="Database_Kind_Oracle" xml:space="preserve">
+    <value>Oracle (ODBC)</value>
+  </data>
+  <data name="Database_Kind_Dbase" xml:space="preserve">
+    <value>dBASE</value>
+  </data>
+  <data name="Database_KindHint_Csv" xml:space="preserve">
+    <value>分隔或固定宽度，任意编码；整个文件为一个表。</value>
+  </data>
+  <data name="Database_KindHint_Excel" xml:space="preserve">
+    <value>无需 Office 即可读取 .xlsx、.xlsm 和 .xls；每个工作表为一个表，第一行为字段名。</value>
+  </data>
+  <data name="Database_KindHint_Access" xml:space="preserve">
+    <value>通过 Microsoft 的 ODBC 驱动程序读取 .accdb 和 .mdb（仅限 Windows）。</value>
+  </data>
+  <data name="Database_KindHint_SqlServer" xml:space="preserve">
+    <value>带数据库的服务器，使用 Windows 登录或用户名和密码；也可以是 .mdf 文件。</value>
+  </data>
+  <data name="Database_KindHint_Odbc" xml:space="preserve">
+    <value>在 ODBC 中设置的数据源 (DSN)——适用于 Windows、Linux (unixODBC) 和 macOS。</value>
+  </data>
+  <data name="Database_KindHint_Sqlite" xml:space="preserve">
+    <value>数据库文件（.db、.sqlite），以只读方式打开。</value>
+  </data>
+  <data name="Database_KindHint_Server" xml:space="preserve">
+    <value>带数据库、用户名和密码的服务器。</value>
+  </data>
+  <data name="Database_KindHint_Dbase" xml:space="preserve">
+    <value>.dbf 文件（dBASE、FoxPro）。</value>
+  </data>
+  <data name="Database_Wizard_Title" xml:space="preserve">
+    <value>数据库向导</value>
+  </data>
+  <data name="Database_Wizard_EditTitle" xml:space="preserve">
+    <value>数据库“{0}”</value>
+  </data>
+  <data name="Database_Wizard_Steps" xml:space="preserve">
+    <value>步骤</value>
+  </data>
+  <data name="Database_Wizard_Back" xml:space="preserve">
+    <value>上一步</value>
+  </data>
+  <data name="Database_Wizard_Next" xml:space="preserve">
+    <value>下一步</value>
+  </data>
+  <data name="Database_Wizard_Finish" xml:space="preserve">
+    <value>完成</value>
+  </data>
+  <data name="Database_Wizard_Cancel" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="Database_Wizard_FileRequired" xml:space="preserve">
+    <value>请选择数据库文件。</value>
+  </data>
+  <data name="Database_Wizard_DsnRequired" xml:space="preserve">
+    <value>请选择或输入 ODBC 数据源 (DSN)。</value>
+  </data>
+  <data name="Database_Wizard_ServerRequired" xml:space="preserve">
+    <value>请输入服务器。</value>
+  </data>
+  <data name="Database_Wizard_TableRequired" xml:space="preserve">
+    <value>请选择一个表或输入自定义查询。</value>
+  </data>
+  <data name="Database_Wizard_FieldsRequired" xml:space="preserve">
+    <value>至少必须读取一个字段。</value>
+  </data>
+  <data name="Database_Step_Welcome" xml:space="preserve">
+    <value>欢迎</value>
+  </data>
+  <data name="Database_Step_Kind" xml:space="preserve">
+    <value>数据库类型</value>
+  </data>
+  <data name="Database_Step_Connection" xml:space="preserve">
+    <value>连接设置</value>
+  </data>
+  <data name="Database_Step_TextStructure" xml:space="preserve">
+    <value>定义文本文件</value>
+  </data>
+  <data name="Database_Step_Tables" xml:space="preserve">
+    <value>表和字段</value>
+  </data>
+  <data name="Database_Step_Data" xml:space="preserve">
+    <value>数据和表设置</value>
+  </data>
+  <data name="Database_Step_Copies" xml:space="preserve">
+    <value>每条记录的标签数</value>
+  </data>
+  <data name="Database_Step_Objects" xml:space="preserve">
+    <value>创建对象</value>
+  </data>
+  <data name="Database_Step_Usage" xml:space="preserve">
+    <value>用途</value>
+  </data>
+  <data name="Database_Welcome_Text" xml:space="preserve">
+    <value>此向导会逐步将标签连接到数据库。之后将字段拖到标签上，Plakette 会为每条记录打印一张标签。</value>
+  </data>
+  <data name="Database_Welcome_Step1" xml:space="preserve">
+    <value>选择类型和连接（文件、服务器或 ODBC 数据源）并进行测试。</value>
+  </data>
+  <data name="Database_Welcome_Step2" xml:space="preserve">
+    <value>选择表和字段，或输入带参数的自定义查询。</value>
+  </data>
+  <data name="Database_Welcome_Step3" xml:space="preserve">
+    <value>设置筛选、排序以及用于扫描查找的搜索字段——并实时预览记录。</value>
+  </data>
+  <data name="Database_Welcome_Step4" xml:space="preserve">
+    <value>设置每条记录打印的标签数，固定值或来自字段。</value>
+  </data>
+  <data name="Database_Welcome_Secrets" xml:space="preserve">
+    <value>密码从不保存在标签文件中：Plakette 会在打开时询问，或从凭据存储中读取。</value>
+  </data>
+  <data name="Database_Connection_Intro" xml:space="preserve">
+    <value>连接到 {0}</value>
+  </data>
+  <data name="Database_Connection_File" xml:space="preserve">
+    <value>文件</value>
+  </data>
+  <data name="Database_Connection_MdfFile" xml:space="preserve">
+    <value>数据库文件（.mdf，可选）</value>
+  </data>
+  <data name="Database_Connection_Browse" xml:space="preserve">
+    <value>浏览…</value>
+  </data>
+  <data name="Database_Connection_AllFiles" xml:space="preserve">
+    <value>所有文件</value>
+  </data>
+  <data name="Database_Connection_RelativeHint" xml:space="preserve">
+    <value>如果文件位于标签所在文件夹或其子文件夹中，路径将相对于标签保存。</value>
+  </data>
+  <data name="Database_Connection_Server" xml:space="preserve">
+    <value>服务器</value>
+  </data>
+  <data name="Database_Connection_HostWatermark" xml:space="preserve">
+    <value>server</value>
+  </data>
+  <data name="Database_Connection_InstanceWatermark" xml:space="preserve">
+    <value>server\instance</value>
+  </data>
+  <data name="Database_Connection_Port" xml:space="preserve">
+    <value>端口</value>
+  </data>
+  <data name="Database_Connection_PortHint" xml:space="preserve">
+    <value>留空 = 数据库的默认端口。</value>
+  </data>
+  <data name="Database_Connection_Database" xml:space="preserve">
+    <value>数据库</value>
+  </data>
+  <data name="Database_Connection_Dsn" xml:space="preserve">
+    <value>数据源 (DSN)</value>
+  </data>
+  <data name="Database_Connection_DsnNone" xml:space="preserve">
+    <value>尚未设置数据源</value>
+  </data>
+  <data name="Database_Connection_DsnName" xml:space="preserve">
+    <value>数据源名称</value>
+  </data>
+  <data name="Database_Connection_DsnManual" xml:space="preserve">
+    <value>或输入名称</value>
+  </data>
+  <data name="Database_Connection_Driver" xml:space="preserve">
+    <value>驱动程序：{0}（{1}）</value>
+  </data>
+  <data name="Database_Connection_SystemDsn" xml:space="preserve">
+    <value>系统数据源</value>
+  </data>
+  <data name="Database_Connection_UserDsn" xml:space="preserve">
+    <value>用户数据源</value>
+  </data>
+  <data name="Database_Connection_OdbcAdmin" xml:space="preserve">
+    <value>管理 ODBC 数据源</value>
+  </data>
+  <data name="Database_Connection_OdbcFiles" xml:space="preserve">
+    <value>unixODBC/iODBC 的数据源在以下位置设置：{0}</value>
+  </data>
+  <data name="Database_Connection_Authentication" xml:space="preserve">
+    <value>登录</value>
+  </data>
+  <data name="Database_Connection_User" xml:space="preserve">
+    <value>用户名</value>
+  </data>
+  <data name="Database_Connection_Password" xml:space="preserve">
+    <value>密码</value>
+  </data>
+  <data name="Database_Connection_PasswordHint" xml:space="preserve">
+    <value>从不保存在标签文件中——仅用于本次会话或保存在凭据存储中。</value>
+  </data>
+  <data name="Database_Connection_CredentialKey" xml:space="preserve">
+    <value>凭据存储中的键</value>
+  </data>
+  <data name="Database_Connection_CredentialKeyHint" xml:space="preserve">
+    <value>标签文件只保存此键。密码与服务器、数据库和用户绑定。</value>
+  </data>
+  <data name="Database_Auth_None" xml:space="preserve">
+    <value>无需登录</value>
+  </data>
+  <data name="Database_Auth_Integrated" xml:space="preserve">
+    <value>操作系统登录（集成）</value>
+  </data>
+  <data name="Database_Auth_Prompt" xml:space="preserve">
+    <value>打开时询问用户名和密码</value>
+  </data>
+  <data name="Database_Auth_CredentialStore" xml:space="preserve">
+    <value>使用凭据存储中的密码</value>
+  </data>
+  <data name="Database_Connection_Advanced" xml:space="preserve">
+    <value>高级</value>
+  </data>
+  <data name="Database_Connection_Timeout" xml:space="preserve">
+    <value>超时（秒）</value>
+  </data>
+  <data name="Database_Connection_TimeoutHint" xml:space="preserve">
+    <value>用于连接和每次查询；留空 = 连接 15 秒，每次查询 30 秒。</value>
+  </data>
+  <data name="Database_Connection_Parameters" xml:space="preserve">
+    <value>其他连接参数</value>
+  </data>
+  <data name="Database_Connection_ParametersHint" xml:space="preserve">
+    <value>每行一个“名称=值”，按驱动程序支持的写法。不得包含密码：会被拒绝。</value>
+  </data>
+  <data name="Database_Connection_ParameterSyntax" xml:space="preserve">
+    <value>“{0}”不是“名称=值”格式。</value>
+  </data>
+  <data name="Database_Connection_ParameterSecret" xml:space="preserve">
+    <value>参数“{0}”属于机密信息；请在上方输入密码（密码从不写入标签文件）。</value>
+  </data>
+  <data name="Database_Connection_Test" xml:space="preserve">
+    <value>测试连接</value>
+  </data>
+  <data name="Database_Connection_Testing" xml:space="preserve">
+    <value>正在测试…</value>
+  </data>
+  <data name="Database_Connection_TestOk" xml:space="preserve">
+    <value>连接正常。</value>
+  </data>
+  <data name="Database_Text_Encoding" xml:space="preserve">
+    <value>编码</value>
+  </data>
+  <data name="Database_Text_EncodingAuto" xml:space="preserve">
+    <value>自动（推荐）</value>
+  </data>
+  <data name="Database_Text_EncodingHint" xml:space="preserve">
+    <value>自动模式可识别 UTF-8 和 UTF-16（包括无字节顺序标记的情况），否则使用 Windows-1252。</value>
+  </data>
+  <data name="Database_Text_Utf16" xml:space="preserve">
+    <value>UTF-16（小端）</value>
+  </data>
+  <data name="Database_Text_Utf16BigEndian" xml:space="preserve">
+    <value>UTF-16（大端）</value>
+  </data>
+  <data name="Database_Text_CodePage" xml:space="preserve">
+    <value>代码页 {0}（{1}）</value>
+  </data>
+  <data name="Database_Text_Structure" xml:space="preserve">
+    <value>结构</value>
+  </data>
+  <data name="Database_Text_Delimited" xml:space="preserve">
+    <value>分隔</value>
+  </data>
+  <data name="Database_Text_FixedWidth" xml:space="preserve">
+    <value>固定宽度</value>
+  </data>
+  <data name="Database_Text_Delimiter" xml:space="preserve">
+    <value>字段分隔符</value>
+  </data>
+  <data name="Database_Text_Tab" xml:space="preserve">
+    <value>制表符</value>
+  </data>
+  <data name="Database_Text_Semicolon" xml:space="preserve">
+    <value>分号</value>
+  </data>
+  <data name="Database_Text_Comma" xml:space="preserve">
+    <value>逗号</value>
+  </data>
+  <data name="Database_Text_Other" xml:space="preserve">
+    <value>其他</value>
+  </data>
+  <data name="Database_Text_Qualifier" xml:space="preserve">
+    <value>文本限定符</value>
+  </data>
+  <data name="Database_Text_QualifierNone" xml:space="preserve">
+    <value>（无）</value>
+  </data>
+  <data name="Database_Text_QualifierHint" xml:space="preserve">
+    <value>限定符中的值可以包含分隔符和换行符；连续两个限定符表示限定符本身。</value>
+  </data>
+  <data name="Database_Text_Breaks" xml:space="preserve">
+    <value>列分隔位置</value>
+  </data>
+  <data name="Database_Text_BreaksHint" xml:space="preserve">
+    <value>新字段开始的字符位置，用逗号分隔（例如 5, 15）。</value>
+  </data>
+  <data name="Database_Text_SuggestBreaks" xml:space="preserve">
+    <value>建议</value>
+  </data>
+  <data name="Database_Text_HeaderRow" xml:space="preserve">
+    <value>第一行包含字段名</value>
+  </data>
+  <data name="Database_Text_StartRow" xml:space="preserve">
+    <value>起始行</value>
+  </data>
+  <data name="Database_Text_Detect" xml:space="preserve">
+    <value>检测设置</value>
+  </data>
+  <data name="Database_Text_Preview" xml:space="preserve">
+    <value>预览</value>
+  </data>
+  <data name="Database_Tables_Available" xml:space="preserve">
+    <value>表</value>
+  </data>
+  <data name="Database_Tables_SeveralHint" xml:space="preserve">
+    <value>多个表会分别成为一个数据库；之后可通过键字段将它们关联。</value>
+  </data>
+  <data name="Database_Tables_Loading" xml:space="preserve">
+    <value>正在加载表…</value>
+  </data>
+  <data name="Database_Tables_None" xml:space="preserve">
+    <value>数据库中没有表。</value>
+  </data>
+  <data name="Database_Tables_FileHasOneTable" xml:space="preserve">
+    <value>整个文件就是一个表；无需选择。</value>
+  </data>
+  <data name="Database_Tables_CustomQuery" xml:space="preserve">
+    <value>自定义 SQL 查询</value>
+  </data>
+  <data name="Database_Tables_Query" xml:space="preserve">
+    <value>查询</value>
+  </data>
+  <data name="Database_Tables_QueryHint" xml:space="preserve">
+    <value>只读。参数写作 @名称（或 :名称），单独传递，绝不插入文本中。</value>
+  </data>
+  <data name="Database_Tables_Parameters" xml:space="preserve">
+    <value>参数</value>
+  </data>
+  <data name="Database_Tables_ParametersHint" xml:space="preserve">
+    <value>每行一个“名称=值”；值可以使用 {0} 之类的占位符。</value>
+  </data>
+  <data name="Database_Tables_ToQuery" xml:space="preserve">
+    <value>将表转换为查询</value>
+  </data>
+  <data name="Database_Tables_ReadFields" xml:space="preserve">
+    <value>从查询读取字段</value>
+  </data>
+  <data name="Database_Fields_Title" xml:space="preserve">
+    <value>字段</value>
+  </data>
+  <data name="Database_Fields_Hint" xml:space="preserve">
+    <value>每个读取的字段都会成为数据源 {0}。可在此重命名；数据库中的列保持不变。</value>
+  </data>
+  <data name="Database_Fields_None" xml:space="preserve">
+    <value>尚无字段。</value>
+  </data>
+  <data name="Database_Fields_Add" xml:space="preserve">
+    <value>添加字段</value>
+  </data>
+  <data name="Database_Fields_Discover" xml:space="preserve">
+    <value>重新读取字段</value>
+  </data>
+  <data name="Database_Fields_Delete" xml:space="preserve">
+    <value>删除字段</value>
+  </data>
+  <data name="Database_Fields_DeleteQuery" xml:space="preserve">
+    <value>使用自定义查询时无法删除字段；请改为关闭“读取字段”。</value>
+  </data>
+  <data name="Database_Fields_DeleteUsed" xml:space="preserve">
+    <value>字段“{0}”在标签中使用，无法删除。</value>
+  </data>
+  <data name="Database_Fields_Up" xml:space="preserve">
+    <value>上移</value>
+  </data>
+  <data name="Database_Fields_Down" xml:space="preserve">
+    <value>下移</value>
+  </data>
+  <data name="Database_Field_Include" xml:space="preserve">
+    <value>读取字段</value>
+  </data>
+  <data name="Database_Field_Name" xml:space="preserve">
+    <value>名称</value>
+  </data>
+  <data name="Database_Field_Column" xml:space="preserve">
+    <value>列</value>
+  </data>
+  <data name="Database_Field_Type" xml:space="preserve">
+    <value>类型</value>
+  </data>
+  <data name="Database_Field_Offset" xml:space="preserve">
+    <value>起始</value>
+  </data>
+  <data name="Database_Field_Width" xml:space="preserve">
+    <value>宽度</value>
+  </data>
+  <data name="Database_Field_DateFormat" xml:space="preserve">
+    <value>日期格式</value>
+  </data>
+  <data name="Database_Tab_Data" xml:space="preserve">
+    <value>数据</value>
+  </data>
+  <data name="Database_Tab_Filter" xml:space="preserve">
+    <value>筛选</value>
+  </data>
+  <data name="Database_Tab_Sort" xml:space="preserve">
+    <value>排序</value>
+  </data>
+  <data name="Database_Tab_Sql" xml:space="preserve">
+    <value>SQL</value>
+  </data>
+  <data name="Database_Tab_Search" xml:space="preserve">
+    <value>搜索和关联</value>
+  </data>
+  <data name="Database_Data_Limited" xml:space="preserve">
+    <value>前 {0} 条记录（预览上限）。</value>
+  </data>
+  <data name="Database_Filter_Enable" xml:space="preserve">
+    <value>使用筛选</value>
+  </data>
+  <data name="Database_Filter_Hint" xml:space="preserve">
+    <value>只打印满足条件的记录。值可以使用 {0} 之类的占位符；它们以查询参数的形式传递。</value>
+  </data>
+  <data name="Database_Filter_Logic" xml:space="preserve">
+    <value>组合方式</value>
+  </data>
+  <data name="Database_Filter_And" xml:space="preserve">
+    <value>满足所有条件时获取数据（与）</value>
+  </data>
+  <data name="Database_Filter_Or" xml:space="preserve">
+    <value>满足任一条件时获取数据（或）</value>
+  </data>
+  <data name="Database_Filter_Xor" xml:space="preserve">
+    <value>满足奇数个条件时获取数据（异或）</value>
+  </data>
+  <data name="Database_Filter_Negate" xml:space="preserve">
+    <value>非（取反结果）</value>
+  </data>
+  <data name="Database_Filter_AddCondition" xml:space="preserve">
+    <value>添加条件</value>
+  </data>
+  <data name="Database_Filter_AddGroup" xml:space="preserve">
+    <value>添加组</value>
+  </data>
+  <data name="Database_Filter_RemoveCondition" xml:space="preserve">
+    <value>删除条件</value>
+  </data>
+  <data name="Database_Filter_RemoveGroup" xml:space="preserve">
+    <value>删除组</value>
+  </data>
+  <data name="Database_Filter_Field" xml:space="preserve">
+    <value>字段</value>
+  </data>
+  <data name="Database_Filter_ChooseField" xml:space="preserve">
+    <value>选择字段</value>
+  </data>
+  <data name="Database_Filter_Operator" xml:space="preserve">
+    <value>比较</value>
+  </data>
+  <data name="Database_Filter_Value" xml:space="preserve">
+    <value>值</value>
+  </data>
+  <data name="Database_Filter_ValueHint" xml:space="preserve">
+    <value>固定值或 {0}</value>
+  </data>
+  <data name="Database_Filter_Like" xml:space="preserve">
+    <value>类似（% 和 _）</value>
+  </data>
+  <data name="Database_Filter_IsEmpty" xml:space="preserve">
+    <value>为空</value>
+  </data>
+  <data name="Database_Filter_IsNotEmpty" xml:space="preserve">
+    <value>不为空</value>
+  </data>
+  <data name="Database_Filter_FieldMissing" xml:space="preserve">
+    <value>某个筛选条件未选择数据库字段。</value>
+  </data>
+  <data name="Database_Sort_Hint" xml:space="preserve">
+    <value>记录按这些字段的先后顺序排序。</value>
+  </data>
+  <data name="Database_Sort_Add" xml:space="preserve">
+    <value>添加排序字段</value>
+  </data>
+  <data name="Database_Sort_Descending" xml:space="preserve">
+    <value>降序</value>
+  </data>
+  <data name="Database_Sort_Remove" xml:space="preserve">
+    <value>删除排序字段</value>
+  </data>
+  <data name="Database_Sql_Hint" xml:space="preserve">
+    <value>Plakette 发送的查询（含预览上限）。值作为参数传递，绝不属于文本的一部分。</value>
+  </data>
+  <data name="Database_Sql_File" xml:space="preserve">
+    <value>文件不通过 SQL 读取；筛选和排序在读取时生效。</value>
+  </data>
+  <data name="Database_Sql_Parameter" xml:space="preserve">
+    <value>参数 {0} = {1}</value>
+  </data>
+  <data name="Database_Search_Field" xml:space="preserve">
+    <value>搜索字段（扫描查找）</value>
+  </data>
+  <data name="Database_Search_Hint" xml:space="preserve">
+    <value>打印时，扫描或输入的键会查找具有该值的记录。</value>
+  </data>
+  <data name="Database_Search_None" xml:space="preserve">
+    <value>（无）</value>
+  </data>
+  <data name="Database_Search_PreviewLimit" xml:space="preserve">
+    <value>预览中的最多记录数</value>
+  </data>
+  <data name="Database_Search_PreviewLimitHint" xml:space="preserve">
+    <value>仅限制设计器中的预览和记录浏览器，不限制打印作业。</value>
+  </data>
+  <data name="Database_Link_Title" xml:space="preserve">
+    <value>与其他数据库关联</value>
+  </data>
+  <data name="Database_Link_Hint" xml:space="preserve">
+    <value>对于主数据库的每条记录，此数据库提供键相同的记录（例如每个订单的订单项）。</value>
+  </data>
+  <data name="Database_Link_Master" xml:space="preserve">
+    <value>主数据库</value>
+  </data>
+  <data name="Database_Link_MasterField" xml:space="preserve">
+    <value>主数据库的键字段</value>
+  </data>
+  <data name="Database_Link_DetailField" xml:space="preserve">
+    <value>此数据库的键字段</value>
+  </data>
+  <data name="Database_Copies_Title" xml:space="preserve">
+    <value>每条记录的标签数</value>
+  </data>
+  <data name="Database_Copies_Hint" xml:space="preserve">
+    <value>0 表示跳过该记录。作业中的标签数为所有记录之和。</value>
+  </data>
+  <data name="Database_Copies_Fixed" xml:space="preserve">
+    <value>固定数量</value>
+  </data>
+  <data name="Database_Copies_FromField" xml:space="preserve">
+    <value>来自记录的字段</value>
+  </data>
+  <data name="Database_Copies_FromSource" xml:space="preserve">
+    <value>来自数据源（占位符）</value>
+  </data>
+  <data name="Database_Copies_Changeable" xml:space="preserve">
+    <value>打印时可更改数量</value>
+  </data>
+  <data name="Database_Copies_SameRecord" xml:space="preserve">
+    <value>整个打印作业使用同一条记录</value>
+  </data>
+  <data name="Database_Records_Mode" xml:space="preserve">
+    <value>默认打印</value>
+  </data>
+  <data name="Database_Records_ShowAtPrint" xml:space="preserve">
+    <value>打印时显示记录选择</value>
+  </data>
+  <data name="Database_Records_Skip" xml:space="preserve">
+    <value>跳过前几条记录</value>
+  </data>
+  <data name="Database_Mode_All" xml:space="preserve">
+    <value>所有记录</value>
+  </data>
+  <data name="Database_Mode_First" xml:space="preserve">
+    <value>仅第一条记录</value>
+  </data>
+  <data name="Database_Mode_Last" xml:space="preserve">
+    <value>仅最后一条记录</value>
+  </data>
+  <data name="Database_Mode_Selected" xml:space="preserve">
+    <value>打印时选择的记录</value>
+  </data>
+  <data name="Database_Mode_SingleSelected" xml:space="preserve">
+    <value>恰好一条选定记录</value>
+  </data>
+  <data name="Database_Collect_Enable" xml:space="preserve">
+    <value>将多条记录汇总到一个标签</value>
+  </data>
+  <data name="Database_Collect_Limit" xml:space="preserve">
+    <value>每个标签最多</value>
+  </data>
+  <data name="Database_Collect_LimitHint" xml:space="preserve">
+    <value>0 = 所有记录放在一个标签上。</value>
+  </data>
+  <data name="Database_Collect_Delimiter" xml:space="preserve">
+    <value>值之间的分隔符</value>
+  </data>
+  <data name="Database_Collect_Span" xml:space="preserve">
+    <value>分布到多个标签</value>
+  </data>
+  <data name="Database_Objects_Name" xml:space="preserve">
+    <value>数据库名称</value>
+  </data>
+  <data name="Database_Objects_NameHint" xml:space="preserve">
+    <value>字段以 {0} 形式使用。</value>
+  </data>
+  <data name="Database_Objects_Create" xml:space="preserve">
+    <value>为每个字段创建一个文本对象</value>
+  </data>
+  <data name="Database_Objects_None" xml:space="preserve">
+    <value>不创建对象</value>
+  </data>
+  <data name="Database_Objects_Hint" xml:space="preserve">
+    <value>您随时可以将字段从“数据库”列表拖到标签上。</value>
+  </data>
+  <data name="Database_Usage_Title" xml:space="preserve">
+    <value>在标签中的使用</value>
+  </data>
+  <data name="Database_Usage_None" xml:space="preserve">
+    <value>没有对象使用此数据库的字段。</value>
+  </data>
+  <data name="Database_Usage_Item" xml:space="preserve">
+    <value>“{1}”中的 {0}</value>
+  </data>
+  <data name="Database_Usage_Link" xml:space="preserve">
+    <value>关联：{0}.{1} = {2}.{3}</value>
+  </data>
+  <data name="Database_Usage_RenameHint" xml:space="preserve">
+    <value>重命名会更新标签中的所有占位符。</value>
+  </data>
+  <data name="Database_Panel_Title" xml:space="preserve">
+    <value>数据库</value>
+  </data>
+  <data name="Database_Panel_Empty" xml:space="preserve">
+    <value>没有数据库。点击 + 添加。</value>
+  </data>
+  <data name="Database_Panel_Add" xml:space="preserve">
+    <value>添加数据库</value>
+  </data>
+  <data name="Database_Panel_AddKind" xml:space="preserve">
+    <value>{0}…</value>
+  </data>
+  <data name="Database_Panel_AddAll" xml:space="preserve">
+    <value>所有数据库…</value>
+  </data>
+  <data name="Database_Panel_Edit" xml:space="preserve">
+    <value>编辑数据库</value>
+  </data>
+  <data name="Database_Panel_Delete" xml:space="preserve">
+    <value>删除数据库</value>
+  </data>
+  <data name="Database_Panel_Records" xml:space="preserve">
+    <value>显示记录</value>
+  </data>
+  <data name="Database_Panel_Open" xml:space="preserve">
+    <value>打开数据库</value>
+  </data>
+  <data name="Database_Panel_OpenTip" xml:space="preserve">
+    <value>关闭：设计器显示占位符，而不是第一条记录的数据。</value>
+  </data>
+  <data name="Database_Panel_State" xml:space="preserve">
+    <value>{0} · {1} 条记录</value>
+  </data>
+  <data name="Database_Panel_Reconnect" xml:space="preserve">
+    <value>重新选择连接</value>
+  </data>
+  <data name="Database_Panel_FieldTip" xml:space="preserve">
+    <value>{0}（{1}）——拖到标签上或双击</value>
+  </data>
+  <data name="Database_Panel_DeleteConfirm" xml:space="preserve">
+    <value>要从标签中删除数据库“{0}”吗？文件或数据库本身保持不变。</value>
+  </data>
+  <data name="Database_Panel_DeleteUsed" xml:space="preserve">
+    <value>数据库“{0}”在标签中使用（{1}），无法删除。</value>
+  </data>
+  <data name="Database_Browser_Title" xml:space="preserve">
+    <value>记录</value>
+  </data>
+  <data name="Database_Browser_SelectTitle" xml:space="preserve">
+    <value>选择要打印的记录</value>
+  </data>
+  <data name="Database_Browser_Database" xml:space="preserve">
+    <value>数据库</value>
+  </data>
+  <data name="Database_Browser_Search" xml:space="preserve">
+    <value>在记录中搜索</value>
+  </data>
+  <data name="Database_Browser_Refresh" xml:space="preserve">
+    <value>刷新</value>
+  </data>
+  <data name="Database_Browser_First" xml:space="preserve">
+    <value>第一条记录</value>
+  </data>
+  <data name="Database_Browser_Previous" xml:space="preserve">
+    <value>上一条记录</value>
+  </data>
+  <data name="Database_Browser_Next" xml:space="preserve">
+    <value>下一条记录</value>
+  </data>
+  <data name="Database_Browser_Last" xml:space="preserve">
+    <value>最后一条记录</value>
+  </data>
+  <data name="Database_Browser_Position" xml:space="preserve">
+    <value>第 {0} 条，共 {1} 条</value>
+  </data>
+  <data name="Database_Browser_Checked" xml:space="preserve">
+    <value>已选择 {0} 条</value>
+  </data>
+  <data name="Database_Browser_Count" xml:space="preserve">
+    <value>{0} 条记录</value>
+  </data>
+  <data name="Database_Browser_CountLimited" xml:space="preserve">
+    <value>{1} 条记录中的前 {0} 条</value>
+  </data>
+  <data name="Database_Browser_Loading" xml:space="preserve">
+    <value>正在加载…</value>
+  </data>
+  <data name="Database_Browser_NoDatabase" xml:space="preserve">
+    <value>该标签没有数据库。</value>
+  </data>
+  <data name="Database_Browser_From" xml:space="preserve">
+    <value>从</value>
+  </data>
+  <data name="Database_Browser_To" xml:space="preserve">
+    <value>到</value>
+  </data>
+  <data name="Database_Browser_AddRange" xml:space="preserve">
+    <value>选择范围</value>
+  </data>
+  <data name="Database_Browser_All" xml:space="preserve">
+    <value>全部</value>
+  </data>
+  <data name="Database_Browser_None" xml:space="preserve">
+    <value>无</value>
+  </data>
+  <data name="Database_Browser_Apply" xml:space="preserve">
+    <value>应用</value>
+  </data>
+  <data name="Database_Browser_Close" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="Database_Browser_UseForPreview" xml:space="preserve">
+    <value>在设计器中显示</value>
+  </data>
+  <data name="Database_Card_Title" xml:space="preserve">
+    <value>记录</value>
+  </data>
+  <data name="Database_Card_Loading" xml:space="preserve">
+    <value>正在加载数据库…</value>
+  </data>
+  <data name="Database_Card_Summary" xml:space="preserve">
+    <value>{0}：{1} 条记录 · {2}</value>
+  </data>
+  <data name="Database_Card_Chosen" xml:space="preserve">
+    <value>已选择 {0} 条</value>
+  </data>
+  <data name="Database_Card_Search" xml:space="preserve">
+    <value>已查找：“{0}”</value>
+  </data>
+  <data name="Database_Card_Detail" xml:space="preserve">
+    <value>{0}（已关联）：{1} 条记录</value>
+  </data>
+  <data name="Database_Card_ChooseHint" xml:space="preserve">
+    <value>请选择要打印的记录。</value>
+  </data>
+  <data name="Database_Card_Choose" xml:space="preserve">
+    <value>选择记录…</value>
+  </data>
+  <data name="Database_Card_Reset" xml:space="preserve">
+    <value>按标签设置全部</value>
+  </data>
+  <data name="Database_Card_Lookup" xml:space="preserve">
+    <value>查找（扫描或输入后按 Enter）</value>
+  </data>
+  <data name="Database_Card_SearchHint" xml:space="preserve">
+    <value>{0} 的值</value>
+  </data>
+  <data name="Database_Card_Copies" xml:space="preserve">
+    <value>每条记录的标签数</value>
+  </data>
+  <data name="Database_Login_Title" xml:space="preserve">
+    <value>登录数据库</value>
+  </data>
+  <data name="Database_Login_Text" xml:space="preserve">
+    <value>数据库“{0}”需要用户名和密码。</value>
+  </data>
+  <data name="Database_Login_Hint" xml:space="preserve">
+    <value>仅保留到 Plakette 关闭为止，从不写入标签文件。</value>
+  </data>
+  <data name="Database_Login_Button" xml:space="preserve">
+    <value>登录</value>
+  </data>
+  <data name="Database_Remote_Title" xml:space="preserve">
+    <value>打开另一台计算机上的数据？</value>
+  </data>
+  <data name="Database_Remote_Text" xml:space="preserve">
+    <value>数据库“{1}”位于另一台计算机上：{0}。打开时，您的计算机可能会将您的登录信息发送到该计算机。仅在您信任该标签和计算机时才打开。</value>
+  </data>
+  <data name="Database_Remote_Allow" xml:space="preserve">
+    <value>允许访问</value>
+  </data>
+  <data name="Database_Secret_Part" xml:space="preserve">
+    <value>{0}：{1}</value>
+  </data>
+  <data name="Database_Error_ParameterNotAllowed" xml:space="preserve">
+    <value>数据库“{0}”：不会从文件中采用参数“{1}”。服务器、文件、驱动程序、登录、加密和模式只来自连接设置。</value>
+  </data>
+  <data name="Database_Error_QueryNotConfirmed" xml:space="preserve">
+    <value>数据库“{0}”：标签运行自己的 SQL 查询。只有在您确认后才会运行。</value>
+  </data>
+  <data name="Database_Error_QueryNotReadOnly" xml:space="preserve">
+    <value>只允许单个 SELECT 或 WITH 查询。</value>
+  </data>
+  <data name="Database_Error_QueryForbiddenWord" xml:space="preserve">
+    <value>只读查询中不允许使用“{0}”。</value>
+  </data>
+  <data name="Database_Error_QueryRejected" xml:space="preserve">
+    <value>数据库“{0}”：不使用其自己的查询。{1}</value>
+  </data>
+  <data name="Database_Error_TooManyColumns" xml:space="preserve">
+    <value>数据超过 {0} 列。</value>
+  </data>
+  <data name="Database_Error_RecordTooLong" xml:space="preserve">
+    <value>记录 {0} 超过 {1} MB。</value>
+  </data>
+  <data name="Database_Error_FixedWidthInvalid" xml:space="preserve">
+    <value>字段“{0}”：起始位置和宽度不能为负数。</value>
+  </data>
+  <data name="Database_Error_FilterTimeout" xml:space="preserve">
+    <value>数据库“{0}”：筛选耗时过长（LIKE 模式过于复杂）。</value>
+  </data>
+  <data name="Database_Error_IdentifierInvalid" xml:space="preserve">
+    <value>名称“{0}”不能用于 SQL（包含控制字符或此数据库无法加引号的字符）。</value>
+  </data>
+  <data name="Database_Query_Title" xml:space="preserve">
+    <value>运行标签自己的 SQL 查询吗？</value>
+  </data>
+  <data name="Database_Query_Text" xml:space="preserve">
+    <value>数据库“{0}”在 {1} 上运行自己的 SQL 查询：
+
+{2}
+
+Plakette 只读取（在会回滚的事务中），但查询以您在数据库上的权限运行。只有在您信任该标签时才运行它。</value>
+  </data>
+  <data name="Database_Query_Allow" xml:space="preserve">
+    <value>运行查询</value>
+  </data>
+  <data name="Database_Login_Server" xml:space="preserve">
+    <value>服务器：{0}</value>
+  </data>
+  <data name="Database_Cli_HelpTrust" xml:space="preserve">
+    <value>来自他人的标签：其他计算机上的文件和不是本机的服务器只有使用 --allow-remote
+  （德语 --netz-erlauben）才会打开；标签自己的 SQL 查询只有使用 --allow-sql（--sql-erlauben）才会运行，并且只读。</value>
+  </data>
+  <data name="Database_Cli_UsageTrust" xml:space="preserve">
+    <value>[--allow-remote] [--allow-sql]</value>
+  </data>
+</root>

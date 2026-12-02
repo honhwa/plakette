@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <!-- Spanisch (es): maschinell vorübersetzt (Claude, 2026-11-30), Fachbegriffe nach docs/glossary.csv.
+       NOCH NICHT GEGENGELESEN – vor dem ersten öffentlichen Release liest ein Muttersprachler jede Zeile gegen.
+       Schlüssel und Platzhalter wie in der englischen Datei; LocalizationTests prüft beides. -->
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="QlRaster_Profile_62mm" xml:space="preserve">
+    <value>Brother QL-800/810W/820NWB, 62 mm</value>
+  </data>
+  <data name="QlRaster_Profile_Hint" xml:space="preserve">
+    <value>Modo ráster, solo 300 dpi. El tamaño de la etiqueta debe coincidir con un rollo de la tabla de soportes (material continuo de 12–62 mm o etiquetas troqueladas); unos 1,5 mm en los lados y 3 mm al principio y al final de cada etiqueta no se pueden imprimir. Sin consulta de estado.</value>
+  </data>
+  <data name="QlRaster_Error_Setting" xml:space="preserve">
+    <value>Etiqueta: el ajuste «{0}» no se imprime en Brother QL ráster: {1}</value>
+  </data>
+  <data name="QlRaster_Reason_Dpi" xml:space="preserve">
+    <value>Brother QL solo imprime a {0} dpi (etiqueta: {1} dpi).</value>
+  </data>
+  <data name="QlRaster_Reason_BlackMark" xml:space="preserve">
+    <value>Brother QL no tiene material con marca negra; elija material continuo o etiquetas troqueladas (separación).</value>
+  </data>
+  <data name="QlRaster_Reason_Darkness" xml:space="preserve">
+    <value>Los comandos ráster no tienen oscuridad; deje la oscuridad en el ajuste de la impresora.</value>
+  </data>
+  <data name="QlRaster_Reason_Speed" xml:space="preserve">
+    <value>Los comandos ráster no tienen velocidad de impresión; deje la velocidad de impresión en el ajuste de la impresora.</value>
+  </data>
+  <data name="QlRaster_Reason_Format" xml:space="preserve">
+    <value>Este formato de etiqueta no existe para Brother QL ({0} × {1} mm, {2}). Formatos: {3}.</value>
+  </data>
+  <data name="QlRaster_Kind_Continuous" xml:space="preserve">
+    <value>material continuo</value>
+  </data>
+  <data name="QlRaster_Kind_DieCut" xml:space="preserve">
+    <value>etiquetas troqueladas</value>
+  </data>
+  <data name="QlRaster_Reason_Length" xml:space="preserve">
+    <value>El material continuo debe medir de {0} a {1} mm de largo (etiqueta: {2} mm).</value>
+  </data>
+  <data name="QlRaster_Reason_CutMode" xml:space="preserve">
+    <value>Brother QL solo corta cada n etiquetas o al final del trabajo.</value>
+  </data>
+  <data name="QlRaster_Reason_CutCondition" xml:space="preserve">
+    <value>Brother QL no puede cortar en función de una condición.</value>
+  </data>
+  <data name="QlRaster_Reason_CutCount" xml:space="preserve">
+    <value>Brother QL corta cada 1 a {0} etiquetas (ajuste: {1}).</value>
+  </data>
+  <data name="QlRaster_Media_Continuous" xml:space="preserve">
+    <value>material continuo de {0} mm</value>
+  </data>
+  <data name="QlRaster_Media_DieCut" xml:space="preserve">
+    <value>etiquetas troqueladas de {0} × {1} mm</value>
+  </data>
+  <data name="QlRaster_Media_Round" xml:space="preserve">
+    <value>etiquetas redondas de {0} mm</value>
+  </data>
+  <data name="QlRaster_Error_Margin" xml:space="preserve">
+    <value>Brother QL ráster: algo negro está en el margen no imprimible ({0}, a {1} mm de la izquierda y {2} mm de arriba). Solo se imprimen de {3} a {4} mm a lo ancho y de {5} a {6} mm a lo largo de la etiqueta; mueva el contenido hacia dentro.</value>
+  </data>
+  <data name="QlRaster_Error_OffsetOutside" xml:space="preserve">
+    <value>Brother QL ráster: el desplazamiento ({1} mm a la derecha, {2} mm hacia abajo) saca de la etiqueta toda el área de impresión de {0}, por lo que no se puede imprimir nada de la etiqueta. Reduzca «Desplazamiento a la derecha» o «Desplazamiento hacia abajo» en la configuración de la etiqueta.</value>
+  </data>
+</root>

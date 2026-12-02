@@ -1,0 +1,2933 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Form_Action_addNetworkPrinter" xml:space="preserve">
+    <value>Netzwerkdrucker einrichten</value>
+  </data>
+  <data name="Form_Action_browseFile" xml:space="preserve">
+    <value>Datei oder Ordner auswählen</value>
+  </data>
+  <data name="Form_Action_clearVariables" xml:space="preserve">
+    <value>Variablen leeren</value>
+  </data>
+  <data name="Form_Action_createLabelVariant" xml:space="preserve">
+    <value>Etikett-Variante erzeugen</value>
+  </data>
+  <data name="Form_Action_definePrinterSettings" xml:space="preserve">
+    <value>Druckereinstellungen festlegen</value>
+  </data>
+  <data name="Form_Action_deleteFile" xml:space="preserve">
+    <value>Datei löschen</value>
+  </data>
+  <data name="Form_Action_executeScript" xml:space="preserve">
+    <value>Skript ausführen (Formel)</value>
+  </data>
+  <data name="Form_Action_executeSql" xml:space="preserve">
+    <value>SQL-Anweisung ausführen</value>
+  </data>
+  <data name="Form_Action_executeTriggerSql" xml:space="preserve">
+    <value>Datensatz ändern oder löschen</value>
+  </data>
+  <data name="Form_Action_forEachDataBlock" xml:space="preserve">
+    <value>Für jeden Datenblock</value>
+  </data>
+  <data name="Form_Action_forEachRecord" xml:space="preserve">
+    <value>Für jeden Datensatz</value>
+  </data>
+  <data name="Form_Action_forEveryTableRecord" xml:space="preserve">
+    <value>Für jede Tabellenzeile</value>
+  </data>
+  <data name="Form_Action_forLoop" xml:space="preserve">
+    <value>Zählschleife</value>
+  </data>
+  <data name="Form_Action_getLabelInfo" xml:space="preserve">
+    <value>Etikettangaben abrufen</value>
+  </data>
+  <data name="Form_Action_getSelectedTableRow" xml:space="preserve">
+    <value>Gewählte Tabellenzeile abrufen</value>
+  </data>
+  <data name="Form_Action_group" xml:space="preserve">
+    <value>Gruppe</value>
+  </data>
+  <data name="Form_Action_httpRequest" xml:space="preserve">
+    <value>HTTP-Anfrage</value>
+  </data>
+  <data name="Form_Action_importIntoTable" xml:space="preserve">
+    <value>Daten in Tabelle importieren</value>
+  </data>
+  <data name="Form_Action_loadVariableData" xml:space="preserve">
+    <value>Variablenwerte laden</value>
+  </data>
+  <data name="Form_Action_message" xml:space="preserve">
+    <value>Meldung</value>
+  </data>
+  <data name="Form_Action_moveFocus" xml:space="preserve">
+    <value>Fokus verschieben</value>
+  </data>
+  <data name="Form_Action_openDocument" xml:space="preserve">
+    <value>Dokument oder Programm öffnen</value>
+  </data>
+  <data name="Form_Action_openForm" xml:space="preserve">
+    <value>Anderes Formular öffnen</value>
+  </data>
+  <data name="Form_Action_openLabel" xml:space="preserve">
+    <value>Etikett öffnen</value>
+  </data>
+  <data name="Form_Action_previewLabel" xml:space="preserve">
+    <value>Etikettenvorschau erzeugen</value>
+  </data>
+  <data name="Form_Action_printLabel" xml:space="preserve">
+    <value>Etikett drucken</value>
+  </data>
+  <data name="Form_Action_printPdf" xml:space="preserve">
+    <value>PDF-Dokument drucken</value>
+  </data>
+  <data name="Form_Action_printerStatus" xml:space="preserve">
+    <value>Druckerstatus</value>
+  </data>
+  <data name="Form_Action_quit" xml:space="preserve">
+    <value>Beenden</value>
+  </data>
+  <data name="Form_Action_readFile" xml:space="preserve">
+    <value>Daten aus Datei lesen</value>
+  </data>
+  <data name="Form_Action_readSerial" xml:space="preserve">
+    <value>Daten von serieller Schnittstelle lesen</value>
+  </data>
+  <data name="Form_Action_redirectToFile" xml:space="preserve">
+    <value>Druck in Datei umleiten</value>
+  </data>
+  <data name="Form_Action_redirectToPdf" xml:space="preserve">
+    <value>Druck in PDF umleiten</value>
+  </data>
+  <data name="Form_Action_refreshTable" xml:space="preserve">
+    <value>Tabelle aktualisieren</value>
+  </data>
+  <data name="Form_Action_saveFile" xml:space="preserve">
+    <value>Daten in Datei speichern</value>
+  </data>
+  <data name="Form_Action_saveVariableData" xml:space="preserve">
+    <value>Variablenwerte speichern</value>
+  </data>
+  <data name="Form_Action_selectTableRow" xml:space="preserve">
+    <value>Tabellenzeile auswählen</value>
+  </data>
+  <data name="Form_Action_sendCustomCommands" xml:space="preserve">
+    <value>Eigene Befehle senden</value>
+  </data>
+  <data name="Form_Action_sendDataToPrinter" xml:space="preserve">
+    <value>Daten an Drucker senden</value>
+  </data>
+  <data name="Form_Action_sendSerial" xml:space="preserve">
+    <value>Daten an serielle Schnittstelle senden</value>
+  </data>
+  <data name="Form_Action_sendTcp" xml:space="preserve">
+    <value>Daten an TCP/IP-Port senden</value>
+  </data>
+  <data name="Form_Action_sessionPrint" xml:space="preserve">
+    <value>Sitzungsdruck</value>
+  </data>
+  <data name="Form_Action_setObjectProperty" xml:space="preserve">
+    <value>Objekteigenschaft setzen</value>
+  </data>
+  <data name="Form_Action_setPrintJobName" xml:space="preserve">
+    <value>Druckauftragsnamen setzen</value>
+  </data>
+  <data name="Form_Action_setPrintParameter" xml:space="preserve">
+    <value>Druckparameter setzen</value>
+  </data>
+  <data name="Form_Action_setPrinter" xml:space="preserve">
+    <value>Drucker setzen</value>
+  </data>
+  <data name="Form_Action_setVariable" xml:space="preserve">
+    <value>Variable setzen</value>
+  </data>
+  <data name="Form_Action_storeLabel" xml:space="preserve">
+    <value>Etikett im Drucker speichern</value>
+  </data>
+  <data name="Form_Action_stringManipulation" xml:space="preserve">
+    <value>Zeichenkette bearbeiten</value>
+  </data>
+  <data name="Form_Action_translateForm" xml:space="preserve">
+    <value>Formular übersetzen</value>
+  </data>
+  <data name="Form_Action_try" xml:space="preserve">
+    <value>Versuchen</value>
+  </data>
+  <data name="Form_Action_tryDo" xml:space="preserve">
+    <value>Ausführen</value>
+  </data>
+  <data name="Form_Action_tryOnError" xml:space="preserve">
+    <value>Bei Fehler</value>
+  </data>
+  <data name="Form_Action_useDataFilter" xml:space="preserve">
+    <value>Datenfilter verwenden</value>
+  </data>
+  <data name="Form_Action_webService" xml:space="preserve">
+    <value>Webdienst</value>
+  </data>
+  <data name="Form_Action_xmlTransform" xml:space="preserve">
+    <value>XML umwandeln</value>
+  </data>
+  <data name="Form_BuiltIn_AddPrinter" xml:space="preserve">
+    <value>Netzwerkdrucker hinzufügen</value>
+  </data>
+  <data name="Form_BuiltIn_Browse" xml:space="preserve">
+    <value>Durchsuchen …</value>
+  </data>
+  <data name="Form_BuiltIn_Data" xml:space="preserve">
+    <value>Daten</value>
+  </data>
+  <data name="Form_BuiltIn_DeveloperHelp" xml:space="preserve">
+    <value>Speichert das Etikett im Drucker, in einer Datei oder über IP. Aktion, Methode und Format wählen, Vorlagenname eingeben (höchstens 8 Zeichen A–Z, 0–9) und „Ausführen“ drücken.</value>
+  </data>
+  <data name="Form_BuiltIn_DeveloperStoreName" xml:space="preserve">
+    <value>Speichern für Entwickler – {0}</value>
+  </data>
+  <data name="Form_BuiltIn_Done" xml:space="preserve">
+    <value>Erledigt.</value>
+  </data>
+  <data name="Form_BuiltIn_Execute" xml:space="preserve">
+    <value>Ausführen</value>
+  </data>
+  <data name="Form_BuiltIn_Help" xml:space="preserve">
+    <value>Hilfe</value>
+  </data>
+  <data name="Form_BuiltIn_HintRecall" xml:space="preserve">
+    <value>Speichert die Vorlage und erzeugt die Daten zum Abrufen.</value>
+  </data>
+  <data name="Form_BuiltIn_HintStore" xml:space="preserve">
+    <value>Speichert die Vorlage im Drucker.</value>
+  </data>
+  <data name="Form_BuiltIn_HintStream" xml:space="preserve">
+    <value>Erzeugt den Druckdatenstrom, ohne zu speichern.</value>
+  </data>
+  <data name="Form_BuiltIn_JobBody" xml:space="preserve">
+    <value>Auftragsname Rumpf</value>
+  </data>
+  <data name="Form_BuiltIn_JobFooter" xml:space="preserve">
+    <value>Auftragsname Fuß</value>
+  </data>
+  <data name="Form_BuiltIn_JobHeader" xml:space="preserve">
+    <value>Auftragsname Kopf</value>
+  </data>
+  <data name="Form_BuiltIn_NameMissing" xml:space="preserve">
+    <value>Bitte einen Vorlagennamen eingeben.</value>
+  </data>
+  <data name="Form_BuiltIn_Print" xml:space="preserve">
+    <value>Drucken</value>
+  </data>
+  <data name="Form_BuiltIn_PrintFormName" xml:space="preserve">
+    <value>Druckformular – {0}</value>
+  </data>
+  <data name="Form_BuiltIn_PrintToFile" xml:space="preserve">
+    <value>In Datei drucken</value>
+  </data>
+  <data name="Form_BuiltIn_Printer" xml:space="preserve">
+    <value>Drucker</value>
+  </data>
+  <data name="Form_BuiltIn_PrinterSettings" xml:space="preserve">
+    <value>Druckereinstellungen</value>
+  </data>
+  <data name="Form_BuiltIn_Quantity" xml:space="preserve">
+    <value>Menge</value>
+  </data>
+  <data name="Form_BuiltIn_RecallFormat" xml:space="preserve">
+    <value>Format zum Abrufen</value>
+  </data>
+  <data name="Form_BuiltIn_Reprint" xml:space="preserve">
+    <value>Nachdruck</value>
+  </data>
+  <data name="Form_BuiltIn_StationName" xml:space="preserve">
+    <value>Druckstation</value>
+  </data>
+  <data name="Form_BuiltIn_StationPrinted" xml:space="preserve">
+    <value>Gedruckt.</value>
+  </data>
+  <data name="Form_BuiltIn_StationScan" xml:space="preserve">
+    <value>Scan</value>
+  </data>
+  <data name="Form_BuiltIn_StationTemplate" xml:space="preserve">
+    <value>Vorlage</value>
+  </data>
+  <data name="Form_BuiltIn_Store" xml:space="preserve">
+    <value>Im Drucker speichern</value>
+  </data>
+  <data name="Form_BuiltIn_StoreAction" xml:space="preserve">
+    <value>Aktion</value>
+  </data>
+  <data name="Form_BuiltIn_StoreButton" xml:space="preserve">
+    <value>Speichern</value>
+  </data>
+  <data name="Form_BuiltIn_StoreFile" xml:space="preserve">
+    <value>Datei</value>
+  </data>
+  <data name="Form_BuiltIn_StoreFonts" xml:space="preserve">
+    <value>Schriften mitspeichern</value>
+  </data>
+  <data name="Form_BuiltIn_StoreFormName" xml:space="preserve">
+    <value>Store-Formular – {0}</value>
+  </data>
+  <data name="Form_BuiltIn_StoreHost" xml:space="preserve">
+    <value>IP-Adresse</value>
+  </data>
+  <data name="Form_BuiltIn_StoreMethod" xml:space="preserve">
+    <value>Methode</value>
+  </data>
+  <data name="Form_BuiltIn_StoreName" xml:space="preserve">
+    <value>Vorlagenname</value>
+  </data>
+  <data name="Form_BuiltIn_StorePort" xml:space="preserve">
+    <value>Port</value>
+  </data>
+  <data name="Form_BuiltIn_StoreVariant" xml:space="preserve">
+    <value>Store-Variante</value>
+  </data>
+  <data name="Form_BuiltIn_Timeout" xml:space="preserve">
+    <value>Zeitlimit (s)</value>
+  </data>
+  <data name="Form_Category_BatchPrint" xml:space="preserve">
+    <value>Stapeldruck</value>
+  </data>
+  <data name="Form_Category_Connectivity" xml:space="preserve">
+    <value>Konnektivität</value>
+  </data>
+  <data name="Form_Category_FileOperations" xml:space="preserve">
+    <value>Dateioperationen</value>
+  </data>
+  <data name="Form_Category_FlowControl" xml:space="preserve">
+    <value>Ablaufsteuerung</value>
+  </data>
+  <data name="Form_Category_Form" xml:space="preserve">
+    <value>Formular</value>
+  </data>
+  <data name="Form_Category_General" xml:space="preserve">
+    <value>Allgemein</value>
+  </data>
+  <data name="Form_Category_Other" xml:space="preserve">
+    <value>Sonstige</value>
+  </data>
+  <data name="Form_Category_Printer" xml:space="preserve">
+    <value>Drucker</value>
+  </data>
+  <data name="Form_Category_Variables" xml:space="preserve">
+    <value>Variablen</value>
+  </data>
+  <data name="Form_Check_ActionTypeUnknown" xml:space="preserve">
+    <value>Die Aktionsart „{0}“ an „{1}“ gibt es nicht.</value>
+  </data>
+  <data name="Form_Check_AssetUnknown" xml:space="preserve">
+    <value>Die eingebettete Datei „{0}“ von „{1}“ gibt es nicht.</value>
+  </data>
+  <data name="Form_Check_BranchOutsideTry" xml:space="preserve">
+    <value>„{0}“ ist ein fester Zweig und gehört direkt in „Versuchen“.</value>
+  </data>
+  <data name="Form_Check_ButtonNoActions" xml:space="preserve">
+    <value>Die Schaltfläche „{0}“ hat keine Aktionen für „Klick“.</value>
+  </data>
+  <data name="Form_Check_ChoiceInvalid" xml:space="preserve">
+    <value>{0}: „{2}“ ist kein gültiger Wert für „{1}“.</value>
+  </data>
+  <data name="Form_Check_ColorInvalid" xml:space="preserve">
+    <value>{0}: „{2}“ ist keine Farbe (#RRGGBB oder #AARRGGBB) für „{1}“.</value>
+  </data>
+  <data name="Form_Check_ColumnNoField" xml:space="preserve">
+    <value>Eine Spalte der Tabelle „{0}“ hat kein Feld.</value>
+  </data>
+  <data name="Form_Check_Condition" xml:space="preserve">
+    <value>Bedingung von „{0}“: {1}</value>
+  </data>
+  <data name="Form_Check_DatabaseUnknown" xml:space="preserve">
+    <value>Die Datenbank „{0}“ ({1}) gibt es nicht.</value>
+  </data>
+  <data name="Form_Check_DefaultItem" xml:space="preserve">
+    <value>Der Standardeintrag „{0}“ von „{1}“ steht nicht in der Liste.</value>
+  </data>
+  <data name="Form_Check_DuplicateFormName" xml:space="preserve">
+    <value>Zwei Formulare heißen „{0}“.</value>
+  </data>
+  <data name="Form_Check_DuplicateId" xml:space="preserve">
+    <value>Die Kennung „{0}“ kommt im Formular zweimal vor.</value>
+  </data>
+  <data name="Form_Check_EventUnknown" xml:space="preserve">
+    <value>Das Ereignis „{0}“ gibt es für „{1}“ nicht.</value>
+  </data>
+  <data name="Form_Check_FormOnly" xml:space="preserve">
+    <value>„{0}“ ist eine Formularaktion und kann an „{1}“ nicht laufen.</value>
+  </data>
+  <data name="Form_Check_FormPrefix" xml:space="preserve">
+    <value>Formular</value>
+  </data>
+  <data name="Form_Check_FormSize" xml:space="preserve">
+    <value>Das Formular „{0}“ ist kleiner als 50 × 50 Pixel.</value>
+  </data>
+  <data name="Form_Check_FormUnknown" xml:space="preserve">
+    <value>Das Formular „{0}“ ({1}) gibt es nicht.</value>
+  </data>
+  <data name="Form_Check_FrameLine" xml:space="preserve">
+    <value>Der Rahmen „{0}“ zeigt einen Rand mit Linienbreite 0.</value>
+  </data>
+  <data name="Form_Check_LabelMissing" xml:space="preserve">
+    <value>„{0}“ braucht ein Etikett.</value>
+  </data>
+  <data name="Form_Check_LabelUnknown" xml:space="preserve">
+    <value>Das Etikett „{0}“ ist weder Teil der Datei noch eine Etikettdatei.</value>
+  </data>
+  <data name="Form_Check_MaskLonger" xml:space="preserve">
+    <value>Die Eingabemaske von „{0}“ ist länger als die Höchstlänge.</value>
+  </data>
+  <data name="Form_Check_MaxLength" xml:space="preserve">
+    <value>Die Höchstlänge von „{0}“ darf nicht negativ sein.</value>
+  </data>
+  <data name="Form_Check_NoBinding" xml:space="preserve">
+    <value>„{0}“ ist an keine Variable gebunden; die Eingabe geht nirgendwohin.</value>
+  </data>
+  <data name="Form_Check_NotANumber" xml:space="preserve">
+    <value>{0}: „{2}“ ist keine Zahl für „{1}“.</value>
+  </data>
+  <data name="Form_Check_NotContainer" xml:space="preserve">
+    <value>„{0}“ kann keine anderen Aktionen enthalten.</value>
+  </data>
+  <data name="Form_Check_ObjectPrefix" xml:space="preserve">
+    <value>Objekt „{0}“</value>
+  </data>
+  <data name="Form_Check_ObjectSize" xml:space="preserve">
+    <value>Das Objekt „{0}“ hat keine Größe.</value>
+  </data>
+  <data name="Form_Check_ObjectTypeUnknown" xml:space="preserve">
+    <value>Die Objektart „{0}“ von „{1}“ gibt es nicht.</value>
+  </data>
+  <data name="Form_Check_ObjectUnknown" xml:space="preserve">
+    <value>Das Objekt „{0}“ ({1}) gibt es im Formular nicht.</value>
+  </data>
+  <data name="Form_Check_ParameterUnknown" xml:space="preserve">
+    <value>Der Parameter „{0}“ von „{1}“ ist unbekannt und bleibt unverändert.</value>
+  </data>
+  <data name="Form_Check_PictureEmpty" xml:space="preserve">
+    <value>Das Bild „{0}“ hat keine Bilddatei.</value>
+  </data>
+  <data name="Form_Check_Placeholder" xml:space="preserve">
+    <value>{0}: {1}</value>
+  </data>
+  <data name="Form_Check_PositionReference" xml:space="preserve">
+    <value>„{0}“ liegt relativ zum Objekt „{1}“, das es nicht gibt.</value>
+  </data>
+  <data name="Form_Check_PropertyUnknown" xml:space="preserve">
+    <value>Die Einstellung „{0}“ von „{1}“ ist unbekannt und bleibt unverändert.</value>
+  </data>
+  <data name="Form_Check_QuantityVariable" xml:space="preserve">
+    <value>Die Druckmenge „{0}“ braucht eine Variable für die Menge.</value>
+  </data>
+  <data name="Form_Check_Required" xml:space="preserve">
+    <value>{0}: „{1}“ ist Pflicht.</value>
+  </data>
+  <data name="Form_Check_RequiresFilter" xml:space="preserve">
+    <value>„{0}“ wirkt nur innerhalb von „Datenfilter verwenden“.</value>
+  </data>
+  <data name="Form_Check_RequiresOpenLabel" xml:space="preserve">
+    <value>„{0}“ wirkt nur innerhalb von „Etikett öffnen“.</value>
+  </data>
+  <data name="Form_Check_SearchField" xml:space="preserve">
+    <value>Die Datenbanksuche „{0}“ hat kein Suchfeld.</value>
+  </data>
+  <data name="Form_Check_SerialPort" xml:space="preserve">
+    <value>Eine serielle Schnittstelle des Formulars „{0}“ hat keinen Namen.</value>
+  </data>
+  <data name="Form_Check_SerialVariable" xml:space="preserve">
+    <value>Die serielle Schnittstelle „{0}“ schreibt in die Variable „{1}“, die es nicht gibt.</value>
+  </data>
+  <data name="Form_Check_ShortcutInvalid" xml:space="preserve">
+    <value>„{0}“ ist kein gültiges Tastenkürzel für „{1}“ (z. B. F5, Strg+P).</value>
+  </data>
+  <data name="Form_Check_TabOrder" xml:space="preserve">
+    <value>Die Tab-Reihenfolge {0} kommt mehrfach vor: {1}.</value>
+  </data>
+  <data name="Form_Check_TableNoColumns" xml:space="preserve">
+    <value>Die Tabelle „{0}“ hat keine Spalten; alle Felder werden gezeigt.</value>
+  </data>
+  <data name="Form_Check_TextEmpty" xml:space="preserve">
+    <value>Der Text „{0}“ hat weder Beschriftung noch Variable.</value>
+  </data>
+  <data name="Form_Check_TryBranches" xml:space="preserve">
+    <value>„{0}“ muss genau die Zweige „Ausführen“ und „Bei Fehler“ enthalten.</value>
+  </data>
+  <data name="Form_Check_ValuesDuplicate" xml:space="preserve">
+    <value>Die Liste von „{0}“ enthält Doppelte, obwohl sie nicht erlaubt sind.</value>
+  </data>
+  <data name="Form_Check_ValuesEmpty" xml:space="preserve">
+    <value>Die Liste von „{0}“ ist leer.</value>
+  </data>
+  <data name="Form_Check_VariableUnknown" xml:space="preserve">
+    <value>Die Variable „{0}“ ({1}) gibt es nicht.</value>
+  </data>
+  <data name="Form_Event_change" xml:space="preserve">
+    <value>Änderung</value>
+  </data>
+  <data name="Form_Event_click" xml:space="preserve">
+    <value>Klick</value>
+  </data>
+  <data name="Form_Event_closing" xml:space="preserve">
+    <value>Formular schließen</value>
+  </data>
+  <data name="Form_Event_focus" xml:space="preserve">
+    <value>Fokus erhalten</value>
+  </data>
+  <data name="Form_Event_inactivity" xml:space="preserve">
+    <value>Inaktivität</value>
+  </data>
+  <data name="Form_Event_leave" xml:space="preserve">
+    <value>Verlassen</value>
+  </data>
+  <data name="Form_Event_loaded" xml:space="preserve">
+    <value>Formular geladen</value>
+  </data>
+  <data name="Form_Event_mouseEnter" xml:space="preserve">
+    <value>Maus betritt</value>
+  </data>
+  <data name="Form_Event_mouseLeave" xml:space="preserve">
+    <value>Maus verlässt</value>
+  </data>
+  <data name="Form_Event_selectionChanged" xml:space="preserve">
+    <value>Auswahl geändert</value>
+  </data>
+  <data name="Form_Event_serialData" xml:space="preserve">
+    <value>Serielle Daten empfangen</value>
+  </data>
+  <data name="Form_Event_timer" xml:space="preserve">
+    <value>Zeitgeber</value>
+  </data>
+  <data name="Form_Object_button" xml:space="preserve">
+    <value>Schaltfläche</value>
+  </data>
+  <data name="Form_Object_buttonGroup" xml:space="preserve">
+    <value>Schaltflächengruppe</value>
+  </data>
+  <data name="Form_Object_checkBox" xml:space="preserve">
+    <value>Kontrollkästchen</value>
+  </data>
+  <data name="Form_Object_comboBox" xml:space="preserve">
+    <value>Kombinationsfeld</value>
+  </data>
+  <data name="Form_Object_dataInitialization" xml:space="preserve">
+    <value>Daten-Initialisierung</value>
+  </data>
+  <data name="Form_Object_databaseNavigator" xml:space="preserve">
+    <value>Datenbank-Navigator</value>
+  </data>
+  <data name="Form_Object_databaseSearch" xml:space="preserve">
+    <value>Datenbanksuche</value>
+  </data>
+  <data name="Form_Object_databaseTable" xml:space="preserve">
+    <value>Datenbanktabelle</value>
+  </data>
+  <data name="Form_Object_editField" xml:space="preserve">
+    <value>Eingabefeld</value>
+  </data>
+  <data name="Form_Object_frame" xml:space="preserve">
+    <value>Rahmen</value>
+  </data>
+  <data name="Form_Object_group" xml:space="preserve">
+    <value>Gruppe</value>
+  </data>
+  <data name="Form_Object_labelPreview" xml:space="preserve">
+    <value>Etikettenvorschau</value>
+  </data>
+  <data name="Form_Object_listBox" xml:space="preserve">
+    <value>Listenfeld</value>
+  </data>
+  <data name="Form_Object_memoField" xml:space="preserve">
+    <value>Memofeld</value>
+  </data>
+  <data name="Form_Object_picture" xml:space="preserve">
+    <value>Bild</value>
+  </data>
+  <data name="Form_Object_printQuantity" xml:space="preserve">
+    <value>Druckmenge</value>
+  </data>
+  <data name="Form_Object_printerSettings" xml:space="preserve">
+    <value>Druckereinstellungen</value>
+  </data>
+  <data name="Form_Object_radioGroup" xml:space="preserve">
+    <value>Optionsgruppe</value>
+  </data>
+  <data name="Form_Object_text" xml:space="preserve">
+    <value>Text</value>
+  </data>
+  <data name="Form_Options_Allow" xml:space="preserve">
+    <value>Erlauben</value>
+  </data>
+  <data name="Form_Options_Confirm" xml:space="preserve">
+    <value>Bediener fragen</value>
+  </data>
+  <data name="Form_Options_Deny" xml:space="preserve">
+    <value>Nie</value>
+  </data>
+  <data name="Form_Options_Font" xml:space="preserve">
+    <value>Schrift neuer Formularobjekte</value>
+  </data>
+  <data name="Form_Options_FontDesc" xml:space="preserve">
+    <value>Gilt für Objekte neuer, leerer Formulare.</value>
+  </data>
+  <data name="Form_Options_GridDesc" xml:space="preserve">
+    <value>Der Formular-Designer hat ein eigenes Raster in Pixeln, getrennt vom Raster der Etiketten.</value>
+  </data>
+  <data name="Form_Options_GridX" xml:space="preserve">
+    <value>Raster der Formulare waagerecht</value>
+  </data>
+  <data name="Form_Options_GridY" xml:space="preserve">
+    <value>Raster der Formulare senkrecht</value>
+  </data>
+  <data name="Form_Options_PolicyNote" xml:space="preserve">
+    <value>Formularaktionen mit Wirkung nach außen laufen nur wie hier eingestellt; ein Administrator kann diese Einstellungen per Richtlinie festlegen.</value>
+  </data>
+  <data name="Form_Options_Section" xml:space="preserve">
+    <value>Formulare</value>
+  </data>
+  <data name="Form_Options_StationFolder" xml:space="preserve">
+    <value>Vorlagenordner der Station (Druckstation; nur ein Ordner – freigegeben wird in der Bibliothek)</value>
+  </data>
+  <data name="Form_Policy_Declined" xml:space="preserve">
+    <value>Der Bediener hat die Aktion abgelehnt ({0}).</value>
+  </data>
+  <data name="Form_Policy_Denied" xml:space="preserve">
+    <value>Eine Richtlinie erlaubt diese Aktion nicht ({0}).</value>
+  </data>
+  <data name="Form_Policy_Target" xml:space="preserve">
+    <value>{0}: {1}</value>
+  </data>
+  <data name="Form_Prop_alignment" xml:space="preserve">
+    <value>Ausrichtung</value>
+  </data>
+  <data name="Form_Prop_allFollowing" xml:space="preserve">
+    <value>Für alle folgenden Druckaktionen</value>
+  </data>
+  <data name="Form_Prop_allowClose" xml:space="preserve">
+    <value>Schließen erlauben</value>
+  </data>
+  <data name="Form_Prop_allowDuplicates" xml:space="preserve">
+    <value>Doppelte erlaubt</value>
+  </data>
+  <data name="Form_Prop_allowFreeInput" xml:space="preserve">
+    <value>Freie Eingabe beim Ausführen</value>
+  </data>
+  <data name="Form_Prop_allowNonExisting" xml:space="preserve">
+    <value>Nicht vorhandene Datei erlauben</value>
+  </data>
+  <data name="Form_Prop_allowResize" xml:space="preserve">
+    <value>Größe ändern erlauben</value>
+  </data>
+  <data name="Form_Prop_allowUnlimited" xml:space="preserve">
+    <value>„Unbegrenzt“ anbieten</value>
+  </data>
+  <data name="Form_Prop_allowed" xml:space="preserve">
+    <value>Erlaubte Zeichen</value>
+  </data>
+  <data name="Form_Prop_anchor" xml:space="preserve">
+    <value>Ankerpunkt</value>
+  </data>
+  <data name="Form_Prop_append" xml:space="preserve">
+    <value>Anhängen</value>
+  </data>
+  <data name="Form_Prop_arguments" xml:space="preserve">
+    <value>Argumente</value>
+  </data>
+  <data name="Form_Prop_askFileName" xml:space="preserve">
+    <value>Nach Dateinamen fragen</value>
+  </data>
+  <data name="Form_Prop_autoAdvance" xml:space="preserve">
+    <value>Bei voller Länge zum nächsten Feld</value>
+  </data>
+  <data name="Form_Prop_autoButtonSize" xml:space="preserve">
+    <value>Automatische Schaltflächengröße</value>
+  </data>
+  <data name="Form_Prop_autoSize" xml:space="preserve">
+    <value>Automatische Größe</value>
+  </data>
+  <data name="Form_Prop_backSide" xml:space="preserve">
+    <value>Rückseite</value>
+  </data>
+  <data name="Form_Prop_backgroundAsset" xml:space="preserve">
+    <value>Eingebettetes Hintergrundbild</value>
+  </data>
+  <data name="Form_Prop_backgroundColor" xml:space="preserve">
+    <value>Hintergrundfarbe</value>
+  </data>
+  <data name="Form_Prop_backgroundImage" xml:space="preserve">
+    <value>Hintergrundbild</value>
+  </data>
+  <data name="Form_Prop_backgroundStyle" xml:space="preserve">
+    <value>Stil des Hintergrundbilds</value>
+  </data>
+  <data name="Form_Prop_baudRate" xml:space="preserve">
+    <value>Baudrate</value>
+  </data>
+  <data name="Form_Prop_borderColor" xml:space="preserve">
+    <value>Randfarbe</value>
+  </data>
+  <data name="Form_Prop_borderStyle" xml:space="preserve">
+    <value>Rahmenstil</value>
+  </data>
+  <data name="Form_Prop_borderWidth" xml:space="preserve">
+    <value>Randbreite</value>
+  </data>
+  <data name="Form_Prop_buttonHeight" xml:space="preserve">
+    <value>Höhe der Schaltflächen</value>
+  </data>
+  <data name="Form_Prop_buttonWidth" xml:space="preserve">
+    <value>Breite der Schaltflächen</value>
+  </data>
+  <data name="Form_Prop_buttons" xml:space="preserve">
+    <value>Schaltflächen</value>
+  </data>
+  <data name="Form_Prop_caption" xml:space="preserve">
+    <value>Beschriftung</value>
+  </data>
+  <data name="Form_Prop_caseSensitiveSort" xml:space="preserve">
+    <value>Sortieren mit Groß-/Kleinschreibung</value>
+  </data>
+  <data name="Form_Prop_cellStyle" xml:space="preserve">
+    <value>Zellenstil</value>
+  </data>
+  <data name="Form_Prop_checkboxSelection" xml:space="preserve">
+    <value>Auswahl per Kontrollkästchen</value>
+  </data>
+  <data name="Form_Prop_checkedValue" xml:space="preserve">
+    <value>Wert angehakt</value>
+  </data>
+  <data name="Form_Prop_commands" xml:space="preserve">
+    <value>Befehle</value>
+  </data>
+  <data name="Form_Prop_content" xml:space="preserve">
+    <value>Inhalt</value>
+  </data>
+  <data name="Form_Prop_contentType" xml:space="preserve">
+    <value>Inhaltstyp</value>
+  </data>
+  <data name="Form_Prop_copies" xml:space="preserve">
+    <value>Kopien</value>
+  </data>
+  <data name="Form_Prop_copiesVariable" xml:space="preserve">
+    <value>Variable für Kopien</value>
+  </data>
+  <data name="Form_Prop_createNew" xml:space="preserve">
+    <value>Neue Datei anlegen</value>
+  </data>
+  <data name="Form_Prop_credentialKey" xml:space="preserve">
+    <value>Anmeldung (geheime Werte)</value>
+  </data>
+  <data name="Form_Prop_customCharacters" xml:space="preserve">
+    <value>Eigener Zeichenvorrat</value>
+  </data>
+  <data name="Form_Prop_darkness" xml:space="preserve">
+    <value>Schwärzung</value>
+  </data>
+  <data name="Form_Prop_darknessVariable" xml:space="preserve">
+    <value>Variable für Schwärzung</value>
+  </data>
+  <data name="Form_Prop_data" xml:space="preserve">
+    <value>Daten</value>
+  </data>
+  <data name="Form_Prop_dataBits" xml:space="preserve">
+    <value>Datenbits</value>
+  </data>
+  <data name="Form_Prop_dataField" xml:space="preserve">
+    <value>Datenfeld</value>
+  </data>
+  <data name="Form_Prop_database" xml:space="preserve">
+    <value>Datenbank</value>
+  </data>
+  <data name="Form_Prop_databaseRecord" xml:space="preserve">
+    <value>Datensatz der Datenbank</value>
+  </data>
+  <data name="Form_Prop_defaultChecked" xml:space="preserve">
+    <value>Standardmäßig angehakt</value>
+  </data>
+  <data name="Form_Prop_defaultItem" xml:space="preserve">
+    <value>Standardeintrag</value>
+  </data>
+  <data name="Form_Prop_defaultValue" xml:space="preserve">
+    <value>Standardwert</value>
+  </data>
+  <data name="Form_Prop_description" xml:space="preserve">
+    <value>Beschreibung</value>
+  </data>
+  <data name="Form_Prop_directPrint" xml:space="preserve">
+    <value>Direktdruck</value>
+  </data>
+  <data name="Form_Prop_disconnectDelayMs" xml:space="preserve">
+    <value>Trennverzögerung (ms)</value>
+  </data>
+  <data name="Form_Prop_displayField" xml:space="preserve">
+    <value>Anzeigefeld</value>
+  </data>
+  <data name="Form_Prop_distributedPrinting" xml:space="preserve">
+    <value>Verteiltes Drucken</value>
+  </data>
+  <data name="Form_Prop_dpi" xml:space="preserve">
+    <value>Auflösung (dpi)</value>
+  </data>
+  <data name="Form_Prop_driverSettings" xml:space="preserve">
+    <value>Block der Treibereinstellungen</value>
+  </data>
+  <data name="Form_Prop_enabled" xml:space="preserve">
+    <value>Aktiviert</value>
+  </data>
+  <data name="Form_Prop_enabledOperator" xml:space="preserve">
+    <value>Aktiviert wenn: Operator</value>
+  </data>
+  <data name="Form_Prop_enabledValue" xml:space="preserve">
+    <value>Aktiviert wenn: Wert</value>
+  </data>
+  <data name="Form_Prop_enabledVariable" xml:space="preserve">
+    <value>Aktiviert wenn: Variable</value>
+  </data>
+  <data name="Form_Prop_encoding" xml:space="preserve">
+    <value>Kodierung</value>
+  </data>
+  <data name="Form_Prop_end" xml:space="preserve">
+    <value>Endwert</value>
+  </data>
+  <data name="Form_Prop_enforceDefaults" xml:space="preserve">
+    <value>Standardwerte erzwingen</value>
+  </data>
+  <data name="Form_Prop_enterAsTab" xml:space="preserve">
+    <value>Enter wie Tab</value>
+  </data>
+  <data name="Form_Prop_exactSearch" xml:space="preserve">
+    <value>Exakte Suche</value>
+  </data>
+  <data name="Form_Prop_executionMode" xml:space="preserve">
+    <value>Ausführungsart</value>
+  </data>
+  <data name="Form_Prop_exitCodeVariable" xml:space="preserve">
+    <value>Variable für Exitcode</value>
+  </data>
+  <data name="Form_Prop_field" xml:space="preserve">
+    <value>Feld</value>
+  </data>
+  <data name="Form_Prop_file" xml:space="preserve">
+    <value>Datei</value>
+  </data>
+  <data name="Form_Prop_fileExtension" xml:space="preserve">
+    <value>Dateiendung</value>
+  </data>
+  <data name="Form_Prop_fileName" xml:space="preserve">
+    <value>Dateiname</value>
+  </data>
+  <data name="Form_Prop_filePath" xml:space="preserve">
+    <value>Ordner</value>
+  </data>
+  <data name="Form_Prop_fileVersion" xml:space="preserve">
+    <value>Dateiversion</value>
+  </data>
+  <data name="Form_Prop_filter" xml:space="preserve">
+    <value>Filter</value>
+  </data>
+  <data name="Form_Prop_filterEnd" xml:space="preserve">
+    <value>Daten enden vor</value>
+  </data>
+  <data name="Form_Prop_filterKind" xml:space="preserve">
+    <value>Art des Filters</value>
+  </data>
+  <data name="Form_Prop_filterStart" xml:space="preserve">
+    <value>Daten beginnen nach</value>
+  </data>
+  <data name="Form_Prop_focusVariable" xml:space="preserve">
+    <value>Fokus auf Variable</value>
+  </data>
+  <data name="Form_Prop_fontColor" xml:space="preserve">
+    <value>Schriftfarbe</value>
+  </data>
+  <data name="Form_Prop_fontItalic" xml:space="preserve">
+    <value>Kursiv</value>
+  </data>
+  <data name="Form_Prop_fontName" xml:space="preserve">
+    <value>Schrift</value>
+  </data>
+  <data name="Form_Prop_fontSize" xml:space="preserve">
+    <value>Schriftgröße (pt)</value>
+  </data>
+  <data name="Form_Prop_fontStrikeout" xml:space="preserve">
+    <value>Durchgestrichen</value>
+  </data>
+  <data name="Form_Prop_fontUnderline" xml:space="preserve">
+    <value>Unterstrichen</value>
+  </data>
+  <data name="Form_Prop_fontWeight" xml:space="preserve">
+    <value>Schriftstärke</value>
+  </data>
+  <data name="Form_Prop_footerLabel" xml:space="preserve">
+    <value>Fußetikett</value>
+  </data>
+  <data name="Form_Prop_form" xml:space="preserve">
+    <value>Formular</value>
+  </data>
+  <data name="Form_Prop_format" xml:space="preserve">
+    <value>Bildformat</value>
+  </data>
+  <data name="Form_Prop_formattedColumnWidth" xml:space="preserve">
+    <value>Breite der formatierten Spalte</value>
+  </data>
+  <data name="Form_Prop_growHorizontal" xml:space="preserve">
+    <value>Waagerecht mit dem Fenster wachsen</value>
+  </data>
+  <data name="Form_Prop_growVertical" xml:space="preserve">
+    <value>Senkrecht mit dem Fenster wachsen</value>
+  </data>
+  <data name="Form_Prop_handshake" xml:space="preserve">
+    <value>Flusssteuerung</value>
+  </data>
+  <data name="Form_Prop_hasHeader" xml:space="preserve">
+    <value>Erste Zeile enthält Namen</value>
+  </data>
+  <data name="Form_Prop_headOpenVariable" xml:space="preserve">
+    <value>Variable für Kopf offen</value>
+  </data>
+  <data name="Form_Prop_header" xml:space="preserve">
+    <value>Kopfzeile speichern</value>
+  </data>
+  <data name="Form_Prop_headerLabel" xml:space="preserve">
+    <value>Kopfetikett</value>
+  </data>
+  <data name="Form_Prop_headerStyle" xml:space="preserve">
+    <value>Kopfstil</value>
+  </data>
+  <data name="Form_Prop_headers" xml:space="preserve">
+    <value>Zusätzliche Kopffelder</value>
+  </data>
+  <data name="Form_Prop_height" xml:space="preserve">
+    <value>Höhe</value>
+  </data>
+  <data name="Form_Prop_hideWindow" xml:space="preserve">
+    <value>Fenster verbergen</value>
+  </data>
+  <data name="Form_Prop_host" xml:space="preserve">
+    <value>Host</value>
+  </data>
+  <data name="Form_Prop_icon" xml:space="preserve">
+    <value>Symbol</value>
+  </data>
+  <data name="Form_Prop_image" xml:space="preserve">
+    <value>Bilddatei</value>
+  </data>
+  <data name="Form_Prop_imageAsset" xml:space="preserve">
+    <value>Eingebettetes Bild</value>
+  </data>
+  <data name="Form_Prop_imagePosition" xml:space="preserve">
+    <value>Bildposition</value>
+  </data>
+  <data name="Form_Prop_inactivitySeconds" xml:space="preserve">
+    <value>Inaktivität nach (s)</value>
+  </data>
+  <data name="Form_Prop_incrementalSearch" xml:space="preserve">
+    <value>Inkrementelle Suche</value>
+  </data>
+  <data name="Form_Prop_indexVariable" xml:space="preserve">
+    <value>Variable für Datensatznummer</value>
+  </data>
+  <data name="Form_Prop_initData" xml:space="preserve">
+    <value>Initialisierungsdaten</value>
+  </data>
+  <data name="Form_Prop_inputMask" xml:space="preserve">
+    <value>Eingabemaske</value>
+  </data>
+  <data name="Form_Prop_isCancel" xml:space="preserve">
+    <value>Abbrechen-Schaltfläche (Esc)</value>
+  </data>
+  <data name="Form_Prop_isDefault" xml:space="preserve">
+    <value>Standardschaltfläche (Enter)</value>
+  </data>
+  <data name="Form_Prop_itemsPerSection" xml:space="preserve">
+    <value>Einträge je Abschnitt</value>
+  </data>
+  <data name="Form_Prop_jobFileName" xml:space="preserve">
+    <value>Name der Job-Datei</value>
+  </data>
+  <data name="Form_Prop_jobFileNameKind" xml:space="preserve">
+    <value>Art des Job-Dateinamens</value>
+  </data>
+  <data name="Form_Prop_jobFolder" xml:space="preserve">
+    <value>Ordner der Job-Dateien</value>
+  </data>
+  <data name="Form_Prop_jobHost" xml:space="preserve">
+    <value>Host des Druckservers</value>
+  </data>
+  <data name="Form_Prop_jobName" xml:space="preserve">
+    <value>Auftragsname</value>
+  </data>
+  <data name="Form_Prop_jobNameBody" xml:space="preserve">
+    <value>Auftragsname Rumpf</value>
+  </data>
+  <data name="Form_Prop_jobNameFooter" xml:space="preserve">
+    <value>Auftragsname Fuß</value>
+  </data>
+  <data name="Form_Prop_jobNameHeader" xml:space="preserve">
+    <value>Auftragsname Kopf</value>
+  </data>
+  <data name="Form_Prop_jobPort" xml:space="preserve">
+    <value>Port des Druckservers</value>
+  </data>
+  <data name="Form_Prop_keepAspectRatio" xml:space="preserve">
+    <value>Seitenverhältnis beibehalten</value>
+  </data>
+  <data name="Form_Prop_keyField" xml:space="preserve">
+    <value>Schlüsselfeld</value>
+  </data>
+  <data name="Form_Prop_keyValue" xml:space="preserve">
+    <value>Schlüsselwert</value>
+  </data>
+  <data name="Form_Prop_kind" xml:space="preserve">
+    <value>Art</value>
+  </data>
+  <data name="Form_Prop_label" xml:space="preserve">
+    <value>Etikett</value>
+  </data>
+  <data name="Form_Prop_language" xml:space="preserve">
+    <value>Sprache</value>
+  </data>
+  <data name="Form_Prop_left" xml:space="preserve">
+    <value>Links</value>
+  </data>
+  <data name="Form_Prop_length" xml:space="preserve">
+    <value>Länge</value>
+  </data>
+  <data name="Form_Prop_lineWidth" xml:space="preserve">
+    <value>Linienbreite</value>
+  </data>
+  <data name="Form_Prop_link" xml:space="preserve">
+    <value>Link (Adresse)</value>
+  </data>
+  <data name="Form_Prop_loadProvisionalValues" xml:space="preserve">
+    <value>Vorläufige Werte laden</value>
+  </data>
+  <data name="Form_Prop_lockPasswordHash" xml:space="preserve">
+    <value>Sperr-Kennwort</value>
+  </data>
+  <data name="Form_Prop_lockPosition" xml:space="preserve">
+    <value>Position sperren</value>
+  </data>
+  <data name="Form_Prop_locked" xml:space="preserve">
+    <value>Gesperrt</value>
+  </data>
+  <data name="Form_Prop_mapping" xml:space="preserve">
+    <value>Zuordnung (Feld=Variable)</value>
+  </data>
+  <data name="Form_Prop_maskCharacter" xml:space="preserve">
+    <value>Maskenzeichen</value>
+  </data>
+  <data name="Form_Prop_maxLength" xml:space="preserve">
+    <value>Höchstlänge</value>
+  </data>
+  <data name="Form_Prop_maximum" xml:space="preserve">
+    <value>Maximum</value>
+  </data>
+  <data name="Form_Prop_metadata" xml:space="preserve">
+    <value>Metadaten</value>
+  </data>
+  <data name="Form_Prop_method" xml:space="preserve">
+    <value>Methode</value>
+  </data>
+  <data name="Form_Prop_minLength" xml:space="preserve">
+    <value>Mindestlänge</value>
+  </data>
+  <data name="Form_Prop_minimum" xml:space="preserve">
+    <value>Minimum</value>
+  </data>
+  <data name="Form_Prop_mode" xml:space="preserve">
+    <value>Modus</value>
+  </data>
+  <data name="Form_Prop_multiSelect" xml:space="preserve">
+    <value>Mehrfachauswahl</value>
+  </data>
+  <data name="Form_Prop_name" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <data name="Form_Prop_namespace" xml:space="preserve">
+    <value>Namensraum</value>
+  </data>
+  <data name="Form_Prop_object" xml:space="preserve">
+    <value>Objekt</value>
+  </data>
+  <data name="Form_Prop_offsetX" xml:space="preserve">
+    <value>Versatz X</value>
+  </data>
+  <data name="Form_Prop_offsetY" xml:space="preserve">
+    <value>Versatz Y</value>
+  </data>
+  <data name="Form_Prop_operation" xml:space="preserve">
+    <value>Operation</value>
+  </data>
+  <data name="Form_Prop_orientation" xml:space="preserve">
+    <value>Ausrichtung</value>
+  </data>
+  <data name="Form_Prop_originalSize" xml:space="preserve">
+    <value>Originalgröße</value>
+  </data>
+  <data name="Form_Prop_padCharacter" xml:space="preserve">
+    <value>Füllzeichen</value>
+  </data>
+  <data name="Form_Prop_pageView" xml:space="preserve">
+    <value>Seitenansicht</value>
+  </data>
+  <data name="Form_Prop_paperBin" xml:space="preserve">
+    <value>Papierfach</value>
+  </data>
+  <data name="Form_Prop_paperOutVariable" xml:space="preserve">
+    <value>Variable für Papier leer</value>
+  </data>
+  <data name="Form_Prop_parameters" xml:space="preserve">
+    <value>Parameter (Name=Wert)</value>
+  </data>
+  <data name="Form_Prop_parity" xml:space="preserve">
+    <value>Parität</value>
+  </data>
+  <data name="Form_Prop_passwordChar" xml:space="preserve">
+    <value>Kennwortzeichen</value>
+  </data>
+  <data name="Form_Prop_passwordHash" xml:space="preserve">
+    <value>Formular-Kennwort</value>
+  </data>
+  <data name="Form_Prop_pattern" xml:space="preserve">
+    <value>Regulärer Ausdruck</value>
+  </data>
+  <data name="Form_Prop_pausedVariable" xml:space="preserve">
+    <value>Variable für angehalten</value>
+  </data>
+  <data name="Form_Prop_port" xml:space="preserve">
+    <value>Port</value>
+  </data>
+  <data name="Form_Prop_position" xml:space="preserve">
+    <value>Position</value>
+  </data>
+  <data name="Form_Prop_positionX" xml:space="preserve">
+    <value>Waagerechte Lage</value>
+  </data>
+  <data name="Form_Prop_positionXEdge" xml:space="preserve">
+    <value>Waagerechte Bezugskante</value>
+  </data>
+  <data name="Form_Prop_positionXObject" xml:space="preserve">
+    <value>Waagerechtes Bezugsobjekt</value>
+  </data>
+  <data name="Form_Prop_positionXOffset" xml:space="preserve">
+    <value>Waagerechter Abstand</value>
+  </data>
+  <data name="Form_Prop_positionY" xml:space="preserve">
+    <value>Senkrechte Lage</value>
+  </data>
+  <data name="Form_Prop_positionYEdge" xml:space="preserve">
+    <value>Senkrechte Bezugskante</value>
+  </data>
+  <data name="Form_Prop_positionYObject" xml:space="preserve">
+    <value>Senkrechtes Bezugsobjekt</value>
+  </data>
+  <data name="Form_Prop_positionYOffset" xml:space="preserve">
+    <value>Senkrechter Abstand</value>
+  </data>
+  <data name="Form_Prop_previewPrinter" xml:space="preserve">
+    <value>Drucker der Vorschau</value>
+  </data>
+  <data name="Form_Prop_printTimeVariables" xml:space="preserve">
+    <value>Beim Druck befüllte Datenquellen</value>
+  </data>
+  <data name="Form_Prop_printer" xml:space="preserve">
+    <value>Drucker</value>
+  </data>
+  <data name="Form_Prop_printerVariable" xml:space="preserve">
+    <value>Variable für Drucker</value>
+  </data>
+  <data name="Form_Prop_programVersion" xml:space="preserve">
+    <value>Programmversion</value>
+  </data>
+  <data name="Form_Prop_promptColumnWidth" xml:space="preserve">
+    <value>Breite der Spalte Abfrage</value>
+  </data>
+  <data name="Form_Prop_property" xml:space="preserve">
+    <value>Eigenschaft</value>
+  </data>
+  <data name="Form_Prop_provisional" xml:space="preserve">
+    <value>Vorläufige Werte</value>
+  </data>
+  <data name="Form_Prop_quantity" xml:space="preserve">
+    <value>Menge</value>
+  </data>
+  <data name="Form_Prop_quantityMode" xml:space="preserve">
+    <value>Menge</value>
+  </data>
+  <data name="Form_Prop_quantityVariable" xml:space="preserve">
+    <value>Variable für Menge</value>
+  </data>
+  <data name="Form_Prop_readOnly" xml:space="preserve">
+    <value>Schreibgeschützt</value>
+  </data>
+  <data name="Form_Prop_readyVariable" xml:space="preserve">
+    <value>Variable für bereit</value>
+  </data>
+  <data name="Form_Prop_recallFormat" xml:space="preserve">
+    <value>Format zum Abrufen</value>
+  </data>
+  <data name="Form_Prop_repeat" xml:space="preserve">
+    <value>Wiederholungen</value>
+  </data>
+  <data name="Form_Prop_replaceWith" xml:space="preserve">
+    <value>Ersetzen durch</value>
+  </data>
+  <data name="Form_Prop_replyToSender" xml:space="preserve">
+    <value>Antwort an Absender</value>
+  </data>
+  <data name="Form_Prop_replyVariable" xml:space="preserve">
+    <value>Variable für Antwort</value>
+  </data>
+  <data name="Form_Prop_required" xml:space="preserve">
+    <value>Pflicht</value>
+  </data>
+  <data name="Form_Prop_resetAfterPrint" xml:space="preserve">
+    <value>Nach dem Druck zurücksetzen</value>
+  </data>
+  <data name="Form_Prop_resetValues" xml:space="preserve">
+    <value>Datenwerte zurücksetzen</value>
+  </data>
+  <data name="Form_Prop_responseVariable" xml:space="preserve">
+    <value>Variable für Antwort</value>
+  </data>
+  <data name="Form_Prop_resultVariable" xml:space="preserve">
+    <value>Variable für Ergebnis</value>
+  </data>
+  <data name="Form_Prop_retries" xml:space="preserve">
+    <value>Wiederholversuche</value>
+  </data>
+  <data name="Form_Prop_retryIntervalMs" xml:space="preserve">
+    <value>Abstand der Versuche (ms)</value>
+  </data>
+  <data name="Form_Prop_returnToPrevious" xml:space="preserve">
+    <value>Zum vorherigen Formular zurückkehren</value>
+  </data>
+  <data name="Form_Prop_ribbonOutVariable" xml:space="preserve">
+    <value>Variable für Farbband leer</value>
+  </data>
+  <data name="Form_Prop_rightToLeft" xml:space="preserve">
+    <value>Text von rechts nach links</value>
+  </data>
+  <data name="Form_Prop_rowNumber" xml:space="preserve">
+    <value>Zeilennummer</value>
+  </data>
+  <data name="Form_Prop_rowNumberVariable" xml:space="preserve">
+    <value>Variable für Zeilennummer</value>
+  </data>
+  <data name="Form_Prop_sampleValue" xml:space="preserve">
+    <value>Beispielwert</value>
+  </data>
+  <data name="Form_Prop_scanField" xml:space="preserve">
+    <value>Scan-Feld</value>
+  </data>
+  <data name="Form_Prop_schema" xml:space="preserve">
+    <value>Schema</value>
+  </data>
+  <data name="Form_Prop_script" xml:space="preserve">
+    <value>Skript (Formel)</value>
+  </data>
+  <data name="Form_Prop_scriptLanguage" xml:space="preserve">
+    <value>Skriptsprache</value>
+  </data>
+  <data name="Form_Prop_scrollMinHeight" xml:space="preserve">
+    <value>Bildlaufleisten unter Höhe</value>
+  </data>
+  <data name="Form_Prop_scrollMinWidth" xml:space="preserve">
+    <value>Bildlaufleisten unter Breite</value>
+  </data>
+  <data name="Form_Prop_searchField" xml:space="preserve">
+    <value>Suchfeld</value>
+  </data>
+  <data name="Form_Prop_selectedOnly" xml:space="preserve">
+    <value>Nur gewählte Zeilen</value>
+  </data>
+  <data name="Form_Prop_selectedVariables" xml:space="preserve">
+    <value>Nur diese Variablen</value>
+  </data>
+  <data name="Form_Prop_selection" xml:space="preserve">
+    <value>Auswahl</value>
+  </data>
+  <data name="Form_Prop_separateParts" xml:space="preserve">
+    <value>Getrennte Aufträge für Kopf, Rumpf und Fuß</value>
+  </data>
+  <data name="Form_Prop_separator" xml:space="preserve">
+    <value>Trennzeichen</value>
+  </data>
+  <data name="Form_Prop_sets" xml:space="preserve">
+    <value>Etikettensätze</value>
+  </data>
+  <data name="Form_Prop_setsVariable" xml:space="preserve">
+    <value>Variable für Sätze</value>
+  </data>
+  <data name="Form_Prop_shape" xml:space="preserve">
+    <value>Rahmenform</value>
+  </data>
+  <data name="Form_Prop_shortcut" xml:space="preserve">
+    <value>Tastenkürzel</value>
+  </data>
+  <data name="Form_Prop_showAdditional" xml:space="preserve">
+    <value>Zusatzeinstellungen anzeigen</value>
+  </data>
+  <data name="Form_Prop_showApply" xml:space="preserve">
+    <value>„Übernehmen“ anzeigen</value>
+  </data>
+  <data name="Form_Prop_showBackgroundImage" xml:space="preserve">
+    <value>Hintergrundbild anzeigen</value>
+  </data>
+  <data name="Form_Prop_showBorder" xml:space="preserve">
+    <value>Rand anzeigen</value>
+  </data>
+  <data name="Form_Prop_showCancel" xml:space="preserve">
+    <value>„Abbrechen“ anzeigen</value>
+  </data>
+  <data name="Form_Prop_showDarkness" xml:space="preserve">
+    <value>Schwärzung anzeigen</value>
+  </data>
+  <data name="Form_Prop_showDatabaseTables" xml:space="preserve">
+    <value>Initialisierung der Datenbanktabellen anzeigen</value>
+  </data>
+  <data name="Form_Prop_showDelete" xml:space="preserve">
+    <value>„Löschen“ anzeigen</value>
+  </data>
+  <data name="Form_Prop_showExtension" xml:space="preserve">
+    <value>Endung anzeigen</value>
+  </data>
+  <data name="Form_Prop_showFirst" xml:space="preserve">
+    <value>„Erster“ anzeigen</value>
+  </data>
+  <data name="Form_Prop_showFormattedColumn" xml:space="preserve">
+    <value>Formatierte Spalte anzeigen</value>
+  </data>
+  <data name="Form_Prop_showInsert" xml:space="preserve">
+    <value>„Einfügen“ anzeigen</value>
+  </data>
+  <data name="Form_Prop_showLabelSelection" xml:space="preserve">
+    <value>Etikettauswahl anzeigen</value>
+  </data>
+  <data name="Form_Prop_showLast" xml:space="preserve">
+    <value>„Letzter“ anzeigen</value>
+  </data>
+  <data name="Form_Prop_showNavigator" xml:space="preserve">
+    <value>Navigator anzeigen</value>
+  </data>
+  <data name="Form_Prop_showNext" xml:space="preserve">
+    <value>„Nächster“ anzeigen</value>
+  </data>
+  <data name="Form_Prop_showPath" xml:space="preserve">
+    <value>Pfad anzeigen</value>
+  </data>
+  <data name="Form_Prop_showPrevious" xml:space="preserve">
+    <value>„Vorheriger“ anzeigen</value>
+  </data>
+  <data name="Form_Prop_showProgress" xml:space="preserve">
+    <value>Fortschritt anzeigen</value>
+  </data>
+  <data name="Form_Prop_showRefresh" xml:space="preserve">
+    <value>„Aktualisieren“ anzeigen</value>
+  </data>
+  <data name="Form_Prop_showSearch" xml:space="preserve">
+    <value>Suchleiste anzeigen</value>
+  </data>
+  <data name="Form_Prop_showSpeed" xml:space="preserve">
+    <value>Geschwindigkeit anzeigen</value>
+  </data>
+  <data name="Form_Prop_showStatus" xml:space="preserve">
+    <value>Statuszeile anzeigen</value>
+  </data>
+  <data name="Form_Prop_showTitleBar" xml:space="preserve">
+    <value>Titelleiste anzeigen</value>
+  </data>
+  <data name="Form_Prop_side" xml:space="preserve">
+    <value>Seite</value>
+  </data>
+  <data name="Form_Prop_sizeMode" xml:space="preserve">
+    <value>Größenmodus</value>
+  </data>
+  <data name="Form_Prop_skip" xml:space="preserve">
+    <value>Übersprungene Etiketten</value>
+  </data>
+  <data name="Form_Prop_skipVariable" xml:space="preserve">
+    <value>Variable für übersprungene Etiketten</value>
+  </data>
+  <data name="Form_Prop_soapAction" xml:space="preserve">
+    <value>SOAP-Aktion</value>
+  </data>
+  <data name="Form_Prop_solutionElements" xml:space="preserve">
+    <value>Elemente der Solution</value>
+  </data>
+  <data name="Form_Prop_sorted" xml:space="preserve">
+    <value>Sortiert</value>
+  </data>
+  <data name="Form_Prop_source" xml:space="preserve">
+    <value>Quelle</value>
+  </data>
+  <data name="Form_Prop_sourceFile" xml:space="preserve">
+    <value>Quelldatei</value>
+  </data>
+  <data name="Form_Prop_spacingX" xml:space="preserve">
+    <value>Abstand waagerecht</value>
+  </data>
+  <data name="Form_Prop_spacingY" xml:space="preserve">
+    <value>Abstand senkrecht</value>
+  </data>
+  <data name="Form_Prop_speed" xml:space="preserve">
+    <value>Geschwindigkeit</value>
+  </data>
+  <data name="Form_Prop_speedVariable" xml:space="preserve">
+    <value>Variable für Geschwindigkeit</value>
+  </data>
+  <data name="Form_Prop_spellCheck" xml:space="preserve">
+    <value>Rechtschreibprüfung</value>
+  </data>
+  <data name="Form_Prop_sql" xml:space="preserve">
+    <value>SQL-Anweisung</value>
+  </data>
+  <data name="Form_Prop_start" xml:space="preserve">
+    <value>Startwert</value>
+  </data>
+  <data name="Form_Prop_startFolder" xml:space="preserve">
+    <value>Startordner</value>
+  </data>
+  <data name="Form_Prop_statusVariable" xml:space="preserve">
+    <value>Variable für Status</value>
+  </data>
+  <data name="Form_Prop_step" xml:space="preserve">
+    <value>Schrittweite</value>
+  </data>
+  <data name="Form_Prop_stopBits" xml:space="preserve">
+    <value>Stoppbits</value>
+  </data>
+  <data name="Form_Prop_storeFonts" xml:space="preserve">
+    <value>Schriften mitspeichern</value>
+  </data>
+  <data name="Form_Prop_storeVariant" xml:space="preserve">
+    <value>Store-Variante (Speicher)</value>
+  </data>
+  <data name="Form_Prop_storedName" xml:space="preserve">
+    <value>Name im Drucker</value>
+  </data>
+  <data name="Form_Prop_tabOrder" xml:space="preserve">
+    <value>Tab-Reihenfolge</value>
+  </data>
+  <data name="Form_Prop_tabStop" xml:space="preserve">
+    <value>Mit Tab erreichbar</value>
+  </data>
+  <data name="Form_Prop_table" xml:space="preserve">
+    <value>Tabelle</value>
+  </data>
+  <data name="Form_Prop_tableAlignment" xml:space="preserve">
+    <value>Tabellenausrichtung</value>
+  </data>
+  <data name="Form_Prop_target" xml:space="preserve">
+    <value>Ziel</value>
+  </data>
+  <data name="Form_Prop_targetPlatform" xml:space="preserve">
+    <value>Zielplattform</value>
+  </data>
+  <data name="Form_Prop_text" xml:space="preserve">
+    <value>Text</value>
+  </data>
+  <data name="Form_Prop_textAlignment" xml:space="preserve">
+    <value>Textausrichtung</value>
+  </data>
+  <data name="Form_Prop_textRendering" xml:space="preserve">
+    <value>Textdarstellung</value>
+  </data>
+  <data name="Form_Prop_timeoutSeconds" xml:space="preserve">
+    <value>Zeitlimit (s)</value>
+  </data>
+  <data name="Form_Prop_timerInterval" xml:space="preserve">
+    <value>Intervall des Zeitgebers (ms)</value>
+  </data>
+  <data name="Form_Prop_title" xml:space="preserve">
+    <value>Titel</value>
+  </data>
+  <data name="Form_Prop_tooltip" xml:space="preserve">
+    <value>Tooltip</value>
+  </data>
+  <data name="Form_Prop_top" xml:space="preserve">
+    <value>Oben</value>
+  </data>
+  <data name="Form_Prop_topBorderColor" xml:space="preserve">
+    <value>Farbe des oberen Rands</value>
+  </data>
+  <data name="Form_Prop_translations" xml:space="preserve">
+    <value>Übersetzungen</value>
+  </data>
+  <data name="Form_Prop_type" xml:space="preserve">
+    <value>Art</value>
+  </data>
+  <data name="Form_Prop_uncheckedValue" xml:space="preserve">
+    <value>Wert nicht angehakt</value>
+  </data>
+  <data name="Form_Prop_url" xml:space="preserve">
+    <value>Adresse (URL)</value>
+  </data>
+  <data name="Form_Prop_user" xml:space="preserve">
+    <value>Benutzername</value>
+  </data>
+  <data name="Form_Prop_value" xml:space="preserve">
+    <value>Wert</value>
+  </data>
+  <data name="Form_Prop_valueColumnWidth" xml:space="preserve">
+    <value>Breite der Spalte Wert</value>
+  </data>
+  <data name="Form_Prop_valueDatabase" xml:space="preserve">
+    <value>Datenbank der Werte</value>
+  </data>
+  <data name="Form_Prop_valueSource" xml:space="preserve">
+    <value>Wertequelle</value>
+  </data>
+  <data name="Form_Prop_values" xml:space="preserve">
+    <value>Werte (einer je Zeile)</value>
+  </data>
+  <data name="Form_Prop_variable" xml:space="preserve">
+    <value>Variable</value>
+  </data>
+  <data name="Form_Prop_variables" xml:space="preserve">
+    <value>Variablen</value>
+  </data>
+  <data name="Form_Prop_visible" xml:space="preserve">
+    <value>Sichtbar</value>
+  </data>
+  <data name="Form_Prop_visibleOperator" xml:space="preserve">
+    <value>Sichtbar wenn: Operator</value>
+  </data>
+  <data name="Form_Prop_visibleValue" xml:space="preserve">
+    <value>Sichtbar wenn: Wert</value>
+  </data>
+  <data name="Form_Prop_visibleVariable" xml:space="preserve">
+    <value>Sichtbar wenn: Variable</value>
+  </data>
+  <data name="Form_Prop_waitForExit" xml:space="preserve">
+    <value>Auf Ende warten</value>
+  </data>
+  <data name="Form_Prop_waitForReply" xml:space="preserve">
+    <value>Auf Antwort warten</value>
+  </data>
+  <data name="Form_Prop_waitMs" xml:space="preserve">
+    <value>Wartezeit (ms)</value>
+  </data>
+  <data name="Form_Prop_width" xml:space="preserve">
+    <value>Breite</value>
+  </data>
+  <data name="Form_Prop_windowPosition" xml:space="preserve">
+    <value>Fensterposition</value>
+  </data>
+  <data name="Form_Prop_windowState" xml:space="preserve">
+    <value>Fensterzustand</value>
+  </data>
+  <data name="Form_Prop_wordWrap" xml:space="preserve">
+    <value>Zeilenumbruch</value>
+  </data>
+  <data name="Form_Prop_wsdl" xml:space="preserve">
+    <value>WSDL-Adresse</value>
+  </data>
+  <data name="Form_Prop_xslt" xml:space="preserve">
+    <value>XSLT</value>
+  </data>
+  <data name="Form_Prop_xsltFile" xml:space="preserve">
+    <value>XSLT-Datei</value>
+  </data>
+  <data name="Form_Risk_Database" xml:space="preserve">
+    <value>Datenbanken verändern</value>
+  </data>
+  <data name="Form_Risk_Device" xml:space="preserve">
+    <value>Geräte ansprechen (serielle Schnittstelle)</value>
+  </data>
+  <data name="Form_Risk_Network" xml:space="preserve">
+    <value>Zugriff aufs Netz</value>
+  </data>
+  <data name="Form_Risk_None" xml:space="preserve">
+    <value>keine Wirkung nach außen</value>
+  </data>
+  <data name="Form_Risk_Printer" xml:space="preserve">
+    <value>Drucker umstellen und Befehle senden</value>
+  </data>
+  <data name="Form_Risk_StartProgram" xml:space="preserve">
+    <value>Programme starten und Dokumente öffnen</value>
+  </data>
+  <data name="Form_Risk_WriteFiles" xml:space="preserve">
+    <value>Dateien schreiben und löschen</value>
+  </data>
+  <data name="Form_Run_ActionFailed" xml:space="preserve">
+    <value>Aktion konnte nicht ausgeführt werden: {0}. {1}</value>
+  </data>
+  <data name="Form_Run_ActionName" xml:space="preserve">
+    <value>{0} ({1})</value>
+  </data>
+  <data name="Form_Run_ActionUnknown" xml:space="preserve">
+    <value>Die Aktionsart „{0}“ gibt es nicht.</value>
+  </data>
+  <data name="Form_Run_AmountRange" xml:space="preserve">
+    <value>„{0}“ muss zwischen 1 und {2} liegen (ist {1}).</value>
+  </data>
+  <data name="Form_Run_ChangeLoop" xml:space="preserve">
+    <value>Die Änderungsaktionen von „{0}“ lösen sich zu oft gegenseitig aus und wurden angehalten.</value>
+  </data>
+  <data name="Form_Run_ChoiceInvalid" xml:space="preserve">
+    <value>„{0}“ ist kein gültiger Wert für „{1}“.</value>
+  </data>
+  <data name="Form_Run_ConnectFailed" xml:space="preserve">
+    <value>Verbindung zu {0} fehlgeschlagen ({1}).</value>
+  </data>
+  <data name="Form_Run_CustomZplDisabled" xml:space="preserve">
+    <value>Eigene Druckerbefehle sind per Richtlinie abgeschaltet.</value>
+  </data>
+  <data name="Form_Run_DatabaseUnknown" xml:space="preserve">
+    <value>Die Datenbank „{0}“ gibt es nicht.</value>
+  </data>
+  <data name="Form_Run_DpiInvalid" xml:space="preserve">
+    <value>Die Auflösung {0} dpi gibt es nicht (203, 300 oder 600).</value>
+  </data>
+  <data name="Form_Run_ErrorTitle" xml:space="preserve">
+    <value>Fehler im Formular</value>
+  </data>
+  <data name="Form_Run_FieldUnknown" xml:space="preserve">
+    <value>Das Feld „{0}“ gibt es in der Datenbank „{1}“ nicht.</value>
+  </data>
+  <data name="Form_Run_FileMissing" xml:space="preserve">
+    <value>Es ist keine Datei angegeben.</value>
+  </data>
+  <data name="Form_Run_FileNotFound" xml:space="preserve">
+    <value>Die Datei „{0}“ gibt es nicht.</value>
+  </data>
+  <data name="Form_Run_FileTooLarge" xml:space="preserve">
+    <value>Die Datei „{0}“ ist größer als {1} MB.</value>
+  </data>
+  <data name="Form_Run_FormUnknown" xml:space="preserve">
+    <value>Das Formular „{0}“ gibt es nicht.</value>
+  </data>
+  <data name="Form_Run_HeaderInvalid" xml:space="preserve">
+    <value>„{0}“ ist kein Kopffeld (Name: Wert).</value>
+  </data>
+  <data name="Form_Run_HostMissing" xml:space="preserve">
+    <value>Es ist kein Host angegeben.</value>
+  </data>
+  <data name="Form_Run_HttpStatus" xml:space="preserve">
+    <value>Der Webdienst antwortete mit Status {0}: {1}</value>
+  </data>
+  <data name="Form_Run_LabelMissing" xml:space="preserve">
+    <value>Es ist kein Etikett angegeben.</value>
+  </data>
+  <data name="Form_Run_LabelUnknown" xml:space="preserve">
+    <value>Das Etikett „{0}“ ist weder Teil der Datei noch eine Etikettdatei.</value>
+  </data>
+  <data name="Form_Run_LanguageMissing" xml:space="preserve">
+    <value>Es ist keine Sprache angegeben.</value>
+  </data>
+  <data name="Form_Run_MethodInvalid" xml:space="preserve">
+    <value>„{0}“ ist kein gültiger Name für eine Methode oder einen Parameter des Webdienstes.</value>
+  </data>
+  <data name="Form_Run_NoBackSide" xml:space="preserve">
+    <value>Das Etikett hat keine Rückseite.</value>
+  </data>
+  <data name="Form_Run_NoDataFilter" xml:space="preserve">
+    <value>„Für jeden Datenblock“ braucht einen Datenfilter darum herum.</value>
+  </data>
+  <data name="Form_Run_NoForm" xml:space="preserve">
+    <value>Es läuft kein Formular.</value>
+  </data>
+  <data name="Form_Run_NoOpenLabel" xml:space="preserve">
+    <value>Diese Aktion wirkt nur innerhalb von „Etikett öffnen“.</value>
+  </data>
+  <data name="Form_Run_NoPdfExporter" xml:space="preserve">
+    <value>Es ist kein PDF-Export installiert.</value>
+  </data>
+  <data name="Form_Run_NoPrinter" xml:space="preserve">
+    <value>Es ist kein Drucker eingerichtet.</value>
+  </data>
+  <data name="Form_Run_NoRecords" xml:space="preserve">
+    <value>Es gibt keine Datensätze.</value>
+  </data>
+  <data name="Form_Run_NoRowSelected" xml:space="preserve">
+    <value>Es ist keine Zeile gewählt.</value>
+  </data>
+  <data name="Form_Run_NoSender" xml:space="preserve">
+    <value>Formulare haben keinen Absender; die Antwort wird nicht zurückgeschickt.</value>
+  </data>
+  <data name="Form_Run_NoTranslator" xml:space="preserve">
+    <value>Es ist keine Übersetzung von Skripten installiert; bitte eine Formel verwenden.</value>
+  </data>
+  <data name="Form_Run_NotAChoice" xml:space="preserve">
+    <value>„{1}“ ist keine der Auswahlen von „{0}“.</value>
+  </data>
+  <data name="Form_Run_NotANumber" xml:space="preserve">
+    <value>„{1}“ ist keine Zahl für „{0}“.</value>
+  </data>
+  <data name="Form_Run_NotDate" xml:space="preserve">
+    <value>„{1}“ ist kein gültiges Datum bzw. keine gültige Uhrzeit für „{0}“.</value>
+  </data>
+  <data name="Form_Run_NotInteger" xml:space="preserve">
+    <value>„{1}“ ist keine ganze Zahl für „{0}“.</value>
+  </data>
+  <data name="Form_Run_NotNumber" xml:space="preserve">
+    <value>„{1}“ ist keine Zahl für „{0}“.</value>
+  </data>
+  <data name="Form_Run_NotPdf" xml:space="preserve">
+    <value>„{0}“ ist kein PDF-Dokument.</value>
+  </data>
+  <data name="Form_Run_NotSqlDatabase" xml:space="preserve">
+    <value>Die Datenbank „{0}“ versteht kein SQL (nur SQL Server, SQLite, PostgreSQL, MySQL, ODBC).</value>
+  </data>
+  <data name="Form_Run_ObjectUnknown" xml:space="preserve">
+    <value>Das Objekt „{0}“ gibt es im Formular nicht.</value>
+  </data>
+  <data name="Form_Run_PaperBinIgnored" xml:space="preserve">
+    <value>Papierfach „{0}“ wird nicht verwendet: ZPL-Drucker haben keine Papierfächer.</value>
+  </data>
+  <data name="Form_Run_PartsNotSupported" xml:space="preserve">
+    <value>Kopf und Fuß getrennt zu speichern braucht den Stapeldruck einer späteren Version; das Etikett hat Objekte auf Kopf oder Fuß.</value>
+  </data>
+  <data name="Form_Run_PathInvalid" xml:space="preserve">
+    <value>„{0}“ ist kein gültiger Pfad.</value>
+  </data>
+  <data name="Form_Run_PatternInvalid" xml:space="preserve">
+    <value>„{0}“ ist kein gültiger regulärer Ausdruck.</value>
+  </data>
+  <data name="Form_Run_PatternTimeout" xml:space="preserve">
+    <value>Der reguläre Ausdruck „{0}“ hat zu lange gebraucht.</value>
+  </data>
+  <data name="Form_Run_PortMissing" xml:space="preserve">
+    <value>Es ist keine Schnittstelle angegeben.</value>
+  </data>
+  <data name="Form_Run_PreviewFailed" xml:space="preserve">
+    <value>Das Vorschaubild konnte nicht erzeugt werden.</value>
+  </data>
+  <data name="Form_Run_PreviewTargetMissing" xml:space="preserve">
+    <value>Die Vorschau braucht eine Variable oder eine Datei.</value>
+  </data>
+  <data name="Form_Run_PrintToFileDisabled" xml:space="preserve">
+    <value>Der Druck in Dateien ist per Richtlinie abgeschaltet.</value>
+  </data>
+  <data name="Form_Run_PrinterAddressMissing" xml:space="preserve">
+    <value>Der Drucker braucht einen Namen und eine Adresse.</value>
+  </data>
+  <data name="Form_Run_PrinterNotAdded" xml:space="preserve">
+    <value>Der Drucker konnte nicht eingerichtet werden.</value>
+  </data>
+  <data name="Form_Run_PrinterUnknown" xml:space="preserve">
+    <value>Der Drucker „{0}“ ist nicht eingerichtet.</value>
+  </data>
+  <data name="Form_Run_PropertyUnknown" xml:space="preserve">
+    <value>Das Objekt „{1}“ hat keine Einstellung „{0}“.</value>
+  </data>
+  <data name="Form_Run_ReplyTooLarge" xml:space="preserve">
+    <value>Die Antwort ist größer als {0} MB.</value>
+  </data>
+  <data name="Form_Run_Retry" xml:space="preserve">
+    <value>{0}: Versuch {1} gescheitert, neuer Versuch ({2}).</value>
+  </data>
+  <data name="Form_Run_RowNotFound" xml:space="preserve">
+    <value>Es wurde keine passende Zeile gefunden.</value>
+  </data>
+  <data name="Form_Run_SchemeNotAllowed" xml:space="preserve">
+    <value>Adressen der Art „{0}“ werden nicht geöffnet.</value>
+  </data>
+  <data name="Form_Run_ScriptLanguageUnknown" xml:space="preserve">
+    <value>Die Skriptsprache „{0}“ gibt es nicht.</value>
+  </data>
+  <data name="Form_Run_ScriptNotTranslated" xml:space="preserve">
+    <value>Das Skript lässt sich nicht in eine Formel übersetzen ({0}); Skripte werden nie ausgeführt.</value>
+  </data>
+  <data name="Form_Run_SecretMissing" xml:space="preserve">
+    <value>Die Anmeldung „{0}“ steht nicht bei den geheimen Werten.</value>
+  </data>
+  <data name="Form_Run_SerialUnavailable" xml:space="preserve">
+    <value>Serielle Schnittstellen sind nicht verfügbar.</value>
+  </data>
+  <data name="Form_Run_SqlFailed" xml:space="preserve">
+    <value>Die SQL-Anweisung ist gescheitert: {0}</value>
+  </data>
+  <data name="Form_Run_SqlMissing" xml:space="preserve">
+    <value>Die SQL-Anweisung ist unvollständig.</value>
+  </data>
+  <data name="Form_Run_StatusUnavailable" xml:space="preserve">
+    <value>Der Drucker „{0}“ kann seinen Status nicht melden.</value>
+  </data>
+  <data name="Form_Run_StatusUnreadable" xml:space="preserve">
+    <value>Der Status des Druckers „{0}“ ist nicht lesbar.</value>
+  </data>
+  <data name="Form_Run_StepZero" xml:space="preserve">
+    <value>Die Schrittweite darf nicht 0 sein.</value>
+  </data>
+  <data name="Form_Run_StoreDisabled" xml:space="preserve">
+    <value>Speichern im Drucker ist per Richtlinie abgeschaltet.</value>
+  </data>
+  <data name="Form_Run_StoredNameInvalid" xml:space="preserve">
+    <value>„{0}“ ist kein gültiger Vorlagenname (1 bis 8 Zeichen A–Z, 0–9, _).</value>
+  </data>
+  <data name="Form_Run_SystemVariable" xml:space="preserve">
+    <value>„{0}“ ist eine Systemvariable und lässt sich nicht ändern.</value>
+  </data>
+  <data name="Form_Run_TableUnknown" xml:space="preserve">
+    <value>Die Tabelle „{0}“ gibt es im Formular nicht.</value>
+  </data>
+  <data name="Form_Run_Timeout" xml:space="preserve">
+    <value>{0} hat nicht rechtzeitig geantwortet.</value>
+  </data>
+  <data name="Form_Run_TooManyRounds" xml:space="preserve">
+    <value>Die Schleife liefe {0}-mal (höchstens {1}).</value>
+  </data>
+  <data name="Form_Run_Unexpected" xml:space="preserve">
+    <value>Unerwarteter Fehler ({0}).</value>
+  </data>
+  <data name="Form_Run_UnlimitedNeedsDatabase" xml:space="preserve">
+    <value>„Unbegrenzt“ druckt alle Datensätze und braucht eine Datenbank am Etikett.</value>
+  </data>
+  <data name="Form_Run_UrlInvalid" xml:space="preserve">
+    <value>„{0}“ ist keine http- oder https-Adresse.</value>
+  </data>
+  <data name="Form_Run_UrlWithCredentials" xml:space="preserve">
+    <value>Die Adresse darf keinen Benutzernamen und kein Kennwort enthalten; bitte die Anmeldung der Aktion verwenden.</value>
+  </data>
+  <data name="Form_Run_VariableMissing" xml:space="preserve">
+    <value>Es ist keine Variable angegeben.</value>
+  </data>
+  <data name="Form_Run_XsltMissing" xml:space="preserve">
+    <value>Es ist kein XSLT angegeben.</value>
+  </data>
+  <data name="Form_Solution_CopyName" xml:space="preserve">
+    <value>{0} (Kopie)</value>
+  </data>
+  <data name="Form_Solution_NewFormName" xml:space="preserve">
+    <value>Formular {0}</value>
+  </data>
+  <data name="Form_Solution_NewLabelName" xml:space="preserve">
+    <value>Etikett {0}</value>
+  </data>
+  <data name="Form_Status_BufferFull" xml:space="preserve">
+    <value>Puffer voll</value>
+  </data>
+  <data name="Form_Status_HeadOpen" xml:space="preserve">
+    <value>Kopf offen</value>
+  </data>
+  <data name="Form_Status_OverTemperature" xml:space="preserve">
+    <value>Übertemperatur</value>
+  </data>
+  <data name="Form_Status_PaperOut" xml:space="preserve">
+    <value>Papier leer</value>
+  </data>
+  <data name="Form_Status_Paused" xml:space="preserve">
+    <value>angehalten</value>
+  </data>
+  <data name="Form_Status_Ready" xml:space="preserve">
+    <value>bereit</value>
+  </data>
+  <data name="Form_Status_RibbonOut" xml:space="preserve">
+    <value>Farbband leer</value>
+  </data>
+  <data name="Form_Trace_Background" xml:space="preserve">
+    <value>Hintergrundaktion {0}: {1}</value>
+  </data>
+  <data name="Form_Trace_Caught" xml:space="preserve">
+    <value>{0} hat einen Fehler abgefangen: {1}</value>
+  </data>
+  <data name="Form_Trace_ConditionFalse" xml:space="preserve">
+    <value>{0} übersprungen (Bedingung nicht erfüllt)</value>
+  </data>
+  <data name="Form_Trace_Disabled" xml:space="preserve">
+    <value>{0} übersprungen (inaktiv)</value>
+  </data>
+  <data name="Form_Trace_FormEvent" xml:space="preserve">
+    <value>Formular: {0}</value>
+  </data>
+  <data name="Form_Trace_Ignored" xml:space="preserve">
+    <value>Fehler ignoriert: {0}</value>
+  </data>
+  <data name="Form_Trace_LoopEnd" xml:space="preserve">
+    <value>{0}: Ende der Runde {1}</value>
+  </data>
+  <data name="Form_Trace_LoopStart" xml:space="preserve">
+    <value>{0}: Beginn der Runde {1}</value>
+  </data>
+  <data name="Form_Trace_ObjectEvent" xml:space="preserve">
+    <value>{0}: {1}</value>
+  </data>
+  <data name="Form_Trace_Value" xml:space="preserve">
+    <value>{0} = {1}</value>
+  </data>
+  <data name="Form_Trace_VariableEvent" xml:space="preserve">
+    <value>Variable geändert: {0}</value>
+  </data>
+  <data name="Form_Ui_ActionBackground" xml:space="preserve">
+    <value>Im Hintergrund ausführen</value>
+  </data>
+  <data name="Form_Ui_ActionCondition" xml:space="preserve">
+    <value>Bedingung (Formel; leer = immer)</value>
+  </data>
+  <data name="Form_Ui_ActionDescription" xml:space="preserve">
+    <value>Beschreibung</value>
+  </data>
+  <data name="Form_Ui_ActionDisabled" xml:space="preserve">
+    <value>{0} (inaktiv)</value>
+  </data>
+  <data name="Form_Ui_ActionEnabled" xml:space="preserve">
+    <value>Aktiv</value>
+  </data>
+  <data name="Form_Ui_ActionErrorVariable" xml:space="preserve">
+    <value>Variable für den Fehlertext</value>
+  </data>
+  <data name="Form_Ui_ActionId" xml:space="preserve">
+    <value>Kennung: {0}</value>
+  </data>
+  <data name="Form_Ui_ActionIgnoreErrors" xml:space="preserve">
+    <value>Fehler ignorieren (als Warnung)</value>
+  </data>
+  <data name="Form_Ui_ActionName" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <data name="Form_Ui_Actions" xml:space="preserve">
+    <value>Aktionen</value>
+  </data>
+  <data name="Form_Ui_AddAction" xml:space="preserve">
+    <value>Aktion hinzufügen</value>
+  </data>
+  <data name="Form_Ui_AddColumn" xml:space="preserve">
+    <value>Spalte hinzufügen</value>
+  </data>
+  <data name="Form_Ui_AddDatabase" xml:space="preserve">
+    <value>Datenbank aus Etikett übernehmen</value>
+  </data>
+  <data name="Form_Ui_AddForm" xml:space="preserve">
+    <value>Neues Formular</value>
+  </data>
+  <data name="Form_Ui_AddLabel" xml:space="preserve">
+    <value>Neues Etikett</value>
+  </data>
+  <data name="Form_Ui_AddObject" xml:space="preserve">
+    <value>Objekt einfügen</value>
+  </data>
+  <data name="Form_Ui_AddPrintForm" xml:space="preserve">
+    <value>Druckformular hinzufügen</value>
+  </data>
+  <data name="Form_Ui_AddSerial" xml:space="preserve">
+    <value>Serielle Schnittstelle hinzufügen</value>
+  </data>
+  <data name="Form_Ui_AddVariable" xml:space="preserve">
+    <value>Neue Variable der Solution</value>
+  </data>
+  <data name="Form_Ui_Answer_abort" xml:space="preserve">
+    <value>Abbrechen</value>
+  </data>
+  <data name="Form_Ui_Answer_cancel" xml:space="preserve">
+    <value>Abbrechen</value>
+  </data>
+  <data name="Form_Ui_Answer_ignore" xml:space="preserve">
+    <value>Ignorieren</value>
+  </data>
+  <data name="Form_Ui_Answer_no" xml:space="preserve">
+    <value>Nein</value>
+  </data>
+  <data name="Form_Ui_Answer_ok" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Form_Ui_Answer_retry" xml:space="preserve">
+    <value>Wiederholen</value>
+  </data>
+  <data name="Form_Ui_Answer_yes" xml:space="preserve">
+    <value>Ja</value>
+  </data>
+  <data name="Form_Ui_BuiltInDialog" xml:space="preserve">
+    <value>(eingebauter Druckdialog)</value>
+  </data>
+  <data name="Form_Ui_ClearTrace" xml:space="preserve">
+    <value>Leeren</value>
+  </data>
+  <data name="Form_Ui_Close" xml:space="preserve">
+    <value>Schließen</value>
+  </data>
+  <data name="Form_Ui_ColumnAlias" xml:space="preserve">
+    <value>Alias</value>
+  </data>
+  <data name="Form_Ui_ColumnField" xml:space="preserve">
+    <value>Feld</value>
+  </data>
+  <data name="Form_Ui_ColumnStyle" xml:space="preserve">
+    <value>Ausrichtung (left, center, right)</value>
+  </data>
+  <data name="Form_Ui_ColumnTitle" xml:space="preserve">
+    <value>Titel</value>
+  </data>
+  <data name="Form_Ui_ColumnVariable" xml:space="preserve">
+    <value>Variable</value>
+  </data>
+  <data name="Form_Ui_ColumnVisible" xml:space="preserve">
+    <value>Sichtbar</value>
+  </data>
+  <data name="Form_Ui_ColumnWidth" xml:space="preserve">
+    <value>Breite</value>
+  </data>
+  <data name="Form_Ui_Columns" xml:space="preserve">
+    <value>Spalten</value>
+  </data>
+  <data name="Form_Ui_ConfirmText" xml:space="preserve">
+    <value>Das Formular möchte {0}: {1}. Einmal erlauben?</value>
+  </data>
+  <data name="Form_Ui_ConfirmTitle" xml:space="preserve">
+    <value>Aktion erlauben?</value>
+  </data>
+  <data name="Form_Ui_Copy" xml:space="preserve">
+    <value>Kopieren</value>
+  </data>
+  <data name="Form_Ui_Cut" xml:space="preserve">
+    <value>Ausschneiden</value>
+  </data>
+  <data name="Form_Ui_DatabaseSelectionHint" xml:space="preserve">
+    <value>Datensätze für den Druck wählen (keine = alle).</value>
+  </data>
+  <data name="Form_Ui_Debugger" xml:space="preserve">
+    <value>Debugger</value>
+  </data>
+  <data name="Form_Ui_DefaultPrinter" xml:space="preserve">
+    <value>Standarddrucker</value>
+  </data>
+  <data name="Form_Ui_DefaultValue" xml:space="preserve">
+    <value>Standardwert</value>
+  </data>
+  <data name="Form_Ui_DeleteAction" xml:space="preserve">
+    <value>Aktion löschen</value>
+  </data>
+  <data name="Form_Ui_DeleteElement" xml:space="preserve">
+    <value>Löschen</value>
+  </data>
+  <data name="Form_Ui_DeleteFormQuestion" xml:space="preserve">
+    <value>Formular „{0}“ löschen?</value>
+  </data>
+  <data name="Form_Ui_DeleteLabelQuestion" xml:space="preserve">
+    <value>Etikett „{0}“ löschen?</value>
+  </data>
+  <data name="Form_Ui_DeleteObject" xml:space="preserve">
+    <value>Objekt löschen</value>
+  </data>
+  <data name="Form_Ui_Duplicate" xml:space="preserve">
+    <value>Verdoppeln</value>
+  </data>
+  <data name="Form_Ui_EditPrintForm" xml:space="preserve">
+    <value>Druckformular bearbeiten</value>
+  </data>
+  <data name="Form_Ui_EventCount" xml:space="preserve">
+    <value>{0} ({1})</value>
+  </data>
+  <data name="Form_Ui_EventsMarker" xml:space="preserve">
+    <value>E</value>
+  </data>
+  <data name="Form_Ui_EventsOf" xml:space="preserve">
+    <value>Ereignisse von „{0}“</value>
+  </data>
+  <data name="Form_Ui_Export" xml:space="preserve">
+    <value>Formular exportieren</value>
+  </data>
+  <data name="Form_Ui_Exported" xml:space="preserve">
+    <value>Formular „{0}“ als {1} gespeichert.</value>
+  </data>
+  <data name="Form_Ui_FileType" xml:space="preserve">
+    <value>Plakette-Dateien</value>
+  </data>
+  <data name="Form_Ui_FormDescription" xml:space="preserve">
+    <value>Beschreibung (Hilfe mit F1)</value>
+  </data>
+  <data name="Form_Ui_FormHeader" xml:space="preserve">
+    <value>Formular {0}</value>
+  </data>
+  <data name="Form_Ui_FormLocked" xml:space="preserve">
+    <value>Das Formular ist gesperrt.</value>
+  </data>
+  <data name="Form_Ui_FormName" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <data name="Form_Ui_FormUnlocked" xml:space="preserve">
+    <value>Das Formular ist nicht gesperrt.</value>
+  </data>
+  <data name="Form_Ui_Forms" xml:space="preserve">
+    <value>Formulare</value>
+  </data>
+  <data name="Form_Ui_FormulaHint" xml:space="preserve">
+    <value>Formel wie in einer Tabellenkalkulation, z. B. Menge&gt;0 oder LEN(Charge)=8; Python- und VBScript-Ausdrücke werden übersetzt, nie ausgeführt.</value>
+  </data>
+  <data name="Form_Ui_Group" xml:space="preserve">
+    <value>Gruppieren</value>
+  </data>
+  <data name="Form_Ui_GroupAppearance" xml:space="preserve">
+    <value>Darstellung</value>
+  </data>
+  <data name="Form_Ui_GroupBackground" xml:space="preserve">
+    <value>Hintergrund</value>
+  </data>
+  <data name="Form_Ui_GroupConditions" xml:space="preserve">
+    <value>Sichtbarkeit und Verhalten</value>
+  </data>
+  <data name="Form_Ui_GroupDatabases" xml:space="preserve">
+    <value>Datenbanken des Formulars</value>
+  </data>
+  <data name="Form_Ui_GroupGeneral" xml:space="preserve">
+    <value>Allgemein</value>
+  </data>
+  <data name="Form_Ui_GroupLabel" xml:space="preserve">
+    <value>Etikett</value>
+  </data>
+  <data name="Form_Ui_GroupLayout" xml:space="preserve">
+    <value>Lage und Größe</value>
+  </data>
+  <data name="Form_Ui_GroupList" xml:space="preserve">
+    <value>Listeneinträge</value>
+  </data>
+  <data name="Form_Ui_GroupOther" xml:space="preserve">
+    <value>Weitere Einstellungen</value>
+  </data>
+  <data name="Form_Ui_GroupPrinting" xml:space="preserve">
+    <value>Drucken</value>
+  </data>
+  <data name="Form_Ui_GroupProtection" xml:space="preserve">
+    <value>Schutz</value>
+  </data>
+  <data name="Form_Ui_GroupSerial" xml:space="preserve">
+    <value>Serielle Schnittstellen</value>
+  </data>
+  <data name="Form_Ui_GroupTiming" xml:space="preserve">
+    <value>Zeitgeber und Inaktivität</value>
+  </data>
+  <data name="Form_Ui_GroupValue" xml:space="preserve">
+    <value>Wert</value>
+  </data>
+  <data name="Form_Ui_GroupVariable" xml:space="preserve">
+    <value>Variable</value>
+  </data>
+  <data name="Form_Ui_GroupVariableEvents" xml:space="preserve">
+    <value>Variablen-Ereignisse</value>
+  </data>
+  <data name="Form_Ui_GroupWindow" xml:space="preserve">
+    <value>Fenster</value>
+  </data>
+  <data name="Form_Ui_Import" xml:space="preserve">
+    <value>Etiketten und Formulare importieren</value>
+  </data>
+  <data name="Form_Ui_Imported" xml:space="preserve">
+    <value>{0} Teile aus {1} übernommen.</value>
+  </data>
+  <data name="Form_Ui_Indent" xml:space="preserve">
+    <value>In die Aktion darüber verschieben</value>
+  </data>
+  <data name="Form_Ui_LabelHeader" xml:space="preserve">
+    <value>Etikett „{0}“</value>
+  </data>
+  <data name="Form_Ui_Labels" xml:space="preserve">
+    <value>Etiketten</value>
+  </data>
+  <data name="Form_Ui_Lock" xml:space="preserve">
+    <value>Sperren / entsperren</value>
+  </data>
+  <data name="Form_Ui_LockedHint" xml:space="preserve">
+    <value>Das Formular ist gesperrt bzw. kennwortgeschützt; zum Bearbeiten entsperren.</value>
+  </data>
+  <data name="Form_Ui_MessageTitle" xml:space="preserve">
+    <value>Meldung</value>
+  </data>
+  <data name="Form_Ui_MoveDown" xml:space="preserve">
+    <value>Nach unten</value>
+  </data>
+  <data name="Form_Ui_MoveUp" xml:space="preserve">
+    <value>Nach oben</value>
+  </data>
+  <data name="Form_Ui_MultipleSelected" xml:space="preserve">
+    <value>{0} Objekte gewählt.</value>
+  </data>
+  <data name="Form_Ui_NavApply" xml:space="preserve">
+    <value>Übernehmen</value>
+  </data>
+  <data name="Form_Ui_NavCancel" xml:space="preserve">
+    <value>Änderungen verwerfen</value>
+  </data>
+  <data name="Form_Ui_NavDelete" xml:space="preserve">
+    <value>Datensatz löschen</value>
+  </data>
+  <data name="Form_Ui_NavFirst" xml:space="preserve">
+    <value>Erster Datensatz</value>
+  </data>
+  <data name="Form_Ui_NavInsert" xml:space="preserve">
+    <value>Datensatz einfügen</value>
+  </data>
+  <data name="Form_Ui_NavLast" xml:space="preserve">
+    <value>Letzter Datensatz</value>
+  </data>
+  <data name="Form_Ui_NavNext" xml:space="preserve">
+    <value>Nächster Datensatz</value>
+  </data>
+  <data name="Form_Ui_NavPage" xml:space="preserve">
+    <value>Formulare</value>
+  </data>
+  <data name="Form_Ui_NavPrevious" xml:space="preserve">
+    <value>Vorheriger Datensatz</value>
+  </data>
+  <data name="Form_Ui_NavRefresh" xml:space="preserve">
+    <value>Aktualisieren</value>
+  </data>
+  <data name="Form_Ui_NavSubtitle" xml:space="preserve">
+    <value>Formulare, Aktionen und Solutions: Druckstationen, Bedienermasken und Druckformulare</value>
+  </data>
+  <data name="Form_Ui_NewDeveloperStoreForm" xml:space="preserve">
+    <value>Store-Formular für Entwickler</value>
+  </data>
+  <data name="Form_Ui_NewEmptyForm" xml:space="preserve">
+    <value>Leeres Formular</value>
+  </data>
+  <data name="Form_Ui_NewNoFilePrintForm" xml:space="preserve">
+    <value>Druckformular ohne „In Datei drucken“</value>
+  </data>
+  <data name="Form_Ui_NewPassword" xml:space="preserve">
+    <value>Neues Kennwort (leer = keins)</value>
+  </data>
+  <data name="Form_Ui_NewPrintForm" xml:space="preserve">
+    <value>Druckformular für das Etikett</value>
+  </data>
+  <data name="Form_Ui_NewPrintStation" xml:space="preserve">
+    <value>Druckstation</value>
+  </data>
+  <data name="Form_Ui_NewSimplePrintForm" xml:space="preserve">
+    <value>Einfaches Druckformular</value>
+  </data>
+  <data name="Form_Ui_NewStoreForm" xml:space="preserve">
+    <value>Store-Formular für das Etikett</value>
+  </data>
+  <data name="Form_Ui_NoDatabases" xml:space="preserve">
+    <value>Das Formular hat keine eigenen Datenbanken.</value>
+  </data>
+  <data name="Form_Ui_NoEvents" xml:space="preserve">
+    <value>Dieses Objekt hat keine Ereignisse.</value>
+  </data>
+  <data name="Form_Ui_NoForm" xml:space="preserve">
+    <value>Die Datei hat noch kein Formular.</value>
+  </data>
+  <data name="Form_Ui_NoPrintForm" xml:space="preserve">
+    <value>Das Etikett verwendet den eingebauten Druckdialog.</value>
+  </data>
+  <data name="Form_Ui_NoSolutionVariables" xml:space="preserve">
+    <value>Die Solution hat noch keine Variablen.</value>
+  </data>
+  <data name="Form_Ui_ObjectHeader" xml:space="preserve">
+    <value>{0} ({1})</value>
+  </data>
+  <data name="Form_Ui_ObjectName" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <data name="Form_Ui_OpenPrintForm" xml:space="preserve">
+    <value>Druckformular öffnen</value>
+  </data>
+  <data name="Form_Ui_OpenStoreForm" xml:space="preserve">
+    <value>Store-Formular öffnen</value>
+  </data>
+  <data name="Form_Ui_Outdent" xml:space="preserve">
+    <value>Aus dem Behälter herausnehmen</value>
+  </data>
+  <data name="Form_Ui_OwnPrintForm" xml:space="preserve">
+    <value>Dieses Etikett hat ein eigenes Druckformular „{0}“.</value>
+  </data>
+  <data name="Form_Ui_Parameters" xml:space="preserve">
+    <value>Parameter</value>
+  </data>
+  <data name="Form_Ui_PasswordPrompt" xml:space="preserve">
+    <value>Dieses Formular ist geschützt. Kennwort:</value>
+  </data>
+  <data name="Form_Ui_PasswordTitle" xml:space="preserve">
+    <value>Kennwort</value>
+  </data>
+  <data name="Form_Ui_PasswordWrong" xml:space="preserve">
+    <value>Das Kennwort ist falsch.</value>
+  </data>
+  <data name="Form_Ui_Paste" xml:space="preserve">
+    <value>Einfügen</value>
+  </data>
+  <data name="Form_Ui_PrintForm" xml:space="preserve">
+    <value>Druckformular</value>
+  </data>
+  <data name="Form_Ui_PrinterSettingsTitle" xml:space="preserve">
+    <value>Druckereinstellungen – {0}</value>
+  </data>
+  <data name="Form_Ui_RecreatePrintForm" xml:space="preserve">
+    <value>Druckformular neu erzeugen</value>
+  </data>
+  <data name="Form_Ui_RemoveColumn" xml:space="preserve">
+    <value>Spalte entfernen</value>
+  </data>
+  <data name="Form_Ui_RemoveDatabase" xml:space="preserve">
+    <value>Datenbank entfernen</value>
+  </data>
+  <data name="Form_Ui_RemoveSerial" xml:space="preserve">
+    <value>Serielle Schnittstelle entfernen</value>
+  </data>
+  <data name="Form_Ui_Reorder" xml:space="preserve">
+    <value>Reihenfolge ändern</value>
+  </data>
+  <data name="Form_Ui_Resolution" xml:space="preserve">
+    <value>Auflösung (dpi)</value>
+  </data>
+  <data name="Form_Ui_Run" xml:space="preserve">
+    <value>Formular ausführen</value>
+  </data>
+  <data name="Form_Ui_RunDebug" xml:space="preserve">
+    <value>Mit Debugger ausführen</value>
+  </data>
+  <data name="Form_Ui_RunEmbedded" xml:space="preserve">
+    <value>Hier ausführen</value>
+  </data>
+  <data name="Form_Ui_ScriptLanguage" xml:space="preserve">
+    <value>Skriptsprache (nur Text)</value>
+  </data>
+  <data name="Form_Ui_ScriptLanguageHint" xml:space="preserve">
+    <value>formula, python oder vbscript. Skripte werden nie ausgeführt; Bedingungen sind Formeln, andere Sprachen werden übersetzt.</value>
+  </data>
+  <data name="Form_Ui_SearchWatermark" xml:space="preserve">
+    <value>Suchen …</value>
+  </data>
+  <data name="Form_Ui_SecretHint" xml:space="preserve">
+    <value>Schlüssel eines geheimen Werts (Einstellungen › Geheime Werte, Modul „forms“); das Kennwort selbst steht nie in der Datei.</value>
+  </data>
+  <data name="Form_Ui_SerialOpenFailed" xml:space="preserve">
+    <value>Die serielle Schnittstelle {0} ließ sich nicht öffnen ({1}).</value>
+  </data>
+  <data name="Form_Ui_SetLockPassword" xml:space="preserve">
+    <value>Sperr-Kennwort setzen …</value>
+  </data>
+  <data name="Form_Ui_SetPassword" xml:space="preserve">
+    <value>Formular-Kennwort setzen …</value>
+  </data>
+  <data name="Form_Ui_SetStartForm" xml:space="preserve">
+    <value>Als Startformular festlegen</value>
+  </data>
+  <data name="Form_Ui_Solution" xml:space="preserve">
+    <value>Solution</value>
+  </data>
+  <data name="Form_Ui_SolutionSummary" xml:space="preserve">
+    <value>{0}: {1} Etiketten, {2} Formulare, {3} Fehler, {4} Warnungen, Startformular {5}</value>
+  </data>
+  <data name="Form_Ui_SolutionVariables" xml:space="preserve">
+    <value>Variablen der Solution</value>
+  </data>
+  <data name="Form_Ui_StartFormMarker" xml:space="preserve">
+    <value>★ {0}</value>
+  </data>
+  <data name="Form_Ui_StationNoTemplates" xml:space="preserve">
+    <value>Der Vorlagenordner der Station enthält keine Etiketten.</value>
+  </data>
+  <data name="Form_Ui_StopEmbedded" xml:space="preserve">
+    <value>Beenden</value>
+  </data>
+  <data name="Form_Ui_StoreForm" xml:space="preserve">
+    <value>Store-Formular</value>
+  </data>
+  <data name="Form_Ui_TabCheck" xml:space="preserve">
+    <value>Prüfung</value>
+  </data>
+  <data name="Form_Ui_TabCheckCount" xml:space="preserve">
+    <value>Prüfung ({0})</value>
+  </data>
+  <data name="Form_Ui_TabEvents" xml:space="preserve">
+    <value>Ereignisse</value>
+  </data>
+  <data name="Form_Ui_TabOrderMarkers" xml:space="preserve">
+    <value>Tab-Reihenfolge zeigen</value>
+  </data>
+  <data name="Form_Ui_TabProperties" xml:space="preserve">
+    <value>Eigenschaften</value>
+  </data>
+  <data name="Form_Ui_TableStatus" xml:space="preserve">
+    <value>{0} von {1} Datensätzen</value>
+  </data>
+  <data name="Form_Ui_TemplateHint" xml:space="preserve">
+    <value>Text mit Platzhaltern, z. B. Charge {0}; {1} und {2} für Klammern.</value>
+  </data>
+  <data name="Form_Ui_ToggleEnabled" xml:space="preserve">
+    <value>Aktivieren / deaktivieren</value>
+  </data>
+  <data name="Form_Ui_Trace_Error" xml:space="preserve">
+    <value>Fehler</value>
+  </data>
+  <data name="Form_Ui_Trace_Event" xml:space="preserve">
+    <value>Ereignis</value>
+  </data>
+  <data name="Form_Ui_Trace_Finished" xml:space="preserve">
+    <value>Fertig</value>
+  </data>
+  <data name="Form_Ui_Trace_LoopEnd" xml:space="preserve">
+    <value>Rundenende</value>
+  </data>
+  <data name="Form_Ui_Trace_LoopStart" xml:space="preserve">
+    <value>Runde</value>
+  </data>
+  <data name="Form_Ui_Trace_Skipped" xml:space="preserve">
+    <value>Übersprungen</value>
+  </data>
+  <data name="Form_Ui_Trace_Started" xml:space="preserve">
+    <value>Beginn</value>
+  </data>
+  <data name="Form_Ui_Trace_Value" xml:space="preserve">
+    <value>Wert</value>
+  </data>
+  <data name="Form_Ui_Trace_Warning" xml:space="preserve">
+    <value>Warnung</value>
+  </data>
+  <data name="Form_Ui_UndoAction" xml:space="preserve">
+    <value>Aktion bearbeiten</value>
+  </data>
+  <data name="Form_Ui_UndoMove" xml:space="preserve">
+    <value>Verschieben</value>
+  </data>
+  <data name="Form_Ui_UndoProperty" xml:space="preserve">
+    <value>Einstellung ändern</value>
+  </data>
+  <data name="Form_Ui_Ungroup" xml:space="preserve">
+    <value>Gruppierung aufheben</value>
+  </data>
+  <data name="Form_Ui_UnknownObject" xml:space="preserve">
+    <value>Unbekannte Objektart „{0}“</value>
+  </data>
+  <data name="Form_Ui_Unlimited" xml:space="preserve">
+    <value>Unbegrenzt</value>
+  </data>
+  <data name="Form_Ui_UnlockPrompt" xml:space="preserve">
+    <value>Sperr-Kennwort:</value>
+  </data>
+  <data name="Form_Ui_VariableActionsButton" xml:space="preserve">
+    <value>Aktionen bei Änderung ({0}) …</value>
+  </data>
+  <data name="Form_Ui_VariableActionsHint" xml:space="preserve">
+    <value>Diese Aktionen laufen, wenn sich der Wert der Variablen ändert (in Formularen).</value>
+  </data>
+  <data name="Form_Ui_VariableActionsTitle" xml:space="preserve">
+    <value>Aktionen bei Änderung – {0}</value>
+  </data>
+  <data name="Form_Ui_VariableEvents" xml:space="preserve">
+    <value>{0}: Aktionen bei Änderung ({1})</value>
+  </data>
+  <data name="Form_Ui_VariableHeader" xml:space="preserve">
+    <value>Variable „{0}“</value>
+  </data>
+  <data name="Form_Ui_Variables" xml:space="preserve">
+    <value>Variablen</value>
+  </data>
+  <data name="Form_Ui_Versions" xml:space="preserve">
+    <value>Programmversion {0}, Dateiversion {1}</value>
+  </data>
+  <data name="Form_Value_abortRetryIgnore" xml:space="preserve">
+    <value>Abbrechen, Wiederholen, Ignorieren</value>
+  </data>
+  <data name="Form_Value_add" xml:space="preserve">
+    <value>Zur Auswahl hinzufügen</value>
+  </data>
+  <data name="Form_Value_aliased" xml:space="preserve">
+    <value>Ohne Kantenglättung</value>
+  </data>
+  <data name="Form_Value_alphanumeric" xml:space="preserve">
+    <value>Buchstaben und Ziffern</value>
+  </data>
+  <data name="Form_Value_antialiased" xml:space="preserve">
+    <value>Kantenglättung</value>
+  </data>
+  <data name="Form_Value_any" xml:space="preserve">
+    <value>Alle</value>
+  </data>
+  <data name="Form_Value_ascii" xml:space="preserve">
+    <value>ASCII</value>
+  </data>
+  <data name="Form_Value_ascii7" xml:space="preserve">
+    <value>7-Bit-ASCII</value>
+  </data>
+  <data name="Form_Value_auto" xml:space="preserve">
+    <value>Automatisch</value>
+  </data>
+  <data name="Form_Value_back" xml:space="preserve">
+    <value>Rückseite</value>
+  </data>
+  <data name="Form_Value_background" xml:space="preserve">
+    <value>Im Hintergrund</value>
+  </data>
+  <data name="Form_Value_bold" xml:space="preserve">
+    <value>Fett</value>
+  </data>
+  <data name="Form_Value_bottom" xml:space="preserve">
+    <value>Unten</value>
+  </data>
+  <data name="Form_Value_bottomLeft" xml:space="preserve">
+    <value>Unten links</value>
+  </data>
+  <data name="Form_Value_bottomRight" xml:space="preserve">
+    <value>Unten rechts</value>
+  </data>
+  <data name="Form_Value_box" xml:space="preserve">
+    <value>Kasten</value>
+  </data>
+  <data name="Form_Value_center" xml:space="preserve">
+    <value>Mitte</value>
+  </data>
+  <data name="Form_Value_clear" xml:space="preserve">
+    <value>Inhalt leeren</value>
+  </data>
+  <data name="Form_Value_codabar" xml:space="preserve">
+    <value>Codabar</value>
+  </data>
+  <data name="Form_Value_code128" xml:space="preserve">
+    <value>Code 128</value>
+  </data>
+  <data name="Form_Value_code128A" xml:space="preserve">
+    <value>Code 128 A</value>
+  </data>
+  <data name="Form_Value_code128B" xml:space="preserve">
+    <value>Code 128 B</value>
+  </data>
+  <data name="Form_Value_code128C" xml:space="preserve">
+    <value>Code 128 C</value>
+  </data>
+  <data name="Form_Value_code39" xml:space="preserve">
+    <value>Code 39</value>
+  </data>
+  <data name="Form_Value_custom" xml:space="preserve">
+    <value>Eigene</value>
+  </data>
+  <data name="Form_Value_data" xml:space="preserve">
+    <value>Eigene Daten</value>
+  </data>
+  <data name="Form_Value_database" xml:space="preserve">
+    <value>Datenbank</value>
+  </data>
+  <data name="Form_Value_default" xml:space="preserve">
+    <value>Auf Standardwert setzen</value>
+  </data>
+  <data name="Form_Value_defined" xml:space="preserve">
+    <value>Wie definiert</value>
+  </data>
+  <data name="Form_Value_deleteRecord" xml:space="preserve">
+    <value>Datensatz löschen</value>
+  </data>
+  <data name="Form_Value_delimited" xml:space="preserve">
+    <value>Getrennte Felder</value>
+  </data>
+  <data name="Form_Value_desktopCenter" xml:space="preserve">
+    <value>Mitte des Desktops</value>
+  </data>
+  <data name="Form_Value_digits" xml:space="preserve">
+    <value>Ziffern 0–9</value>
+  </data>
+  <data name="Form_Value_digitsAndUppercase" xml:space="preserve">
+    <value>Ziffern und Großbuchstaben</value>
+  </data>
+  <data name="Form_Value_equal" xml:space="preserve">
+    <value>gleich</value>
+  </data>
+  <data name="Form_Value_error" xml:space="preserve">
+    <value>Fehler</value>
+  </data>
+  <data name="Form_Value_even" xml:space="preserve">
+    <value>Gerade</value>
+  </data>
+  <data name="Form_Value_execute" xml:space="preserve">
+    <value>Ausführen (Daten ändern)</value>
+  </data>
+  <data name="Form_Value_field" xml:space="preserve">
+    <value>Feldwert</value>
+  </data>
+  <data name="Form_Value_file" xml:space="preserve">
+    <value>Datei</value>
+  </data>
+  <data name="Form_Value_files" xml:space="preserve">
+    <value>Dateinamen</value>
+  </data>
+  <data name="Form_Value_fill" xml:space="preserve">
+    <value>Füllen</value>
+  </data>
+  <data name="Form_Value_first" xml:space="preserve">
+    <value>Erstes Objekt</value>
+  </data>
+  <data name="Form_Value_fixed" xml:space="preserve">
+    <value>Fest</value>
+  </data>
+  <data name="Form_Value_folder" xml:space="preserve">
+    <value>Ordner</value>
+  </data>
+  <data name="Form_Value_fonts" xml:space="preserve">
+    <value>Schriftnamen</value>
+  </data>
+  <data name="Form_Value_form" xml:space="preserve">
+    <value>Relativ zum Formular</value>
+  </data>
+  <data name="Form_Value_forms" xml:space="preserve">
+    <value>Formulare</value>
+  </data>
+  <data name="Form_Value_formula" xml:space="preserve">
+    <value>Formel</value>
+  </data>
+  <data name="Form_Value_frame" xml:space="preserve">
+    <value>Rahmen</value>
+  </data>
+  <data name="Form_Value_front" xml:space="preserve">
+    <value>Vorderseite</value>
+  </data>
+  <data name="Form_Value_graphics" xml:space="preserve">
+    <value>Grafiken</value>
+  </data>
+  <data name="Form_Value_hexadecimal" xml:space="preserve">
+    <value>Hexadezimal</value>
+  </data>
+  <data name="Form_Value_horizontal" xml:space="preserve">
+    <value>Waagerecht</value>
+  </data>
+  <data name="Form_Value_information" xml:space="preserve">
+    <value>Information</value>
+  </data>
+  <data name="Form_Value_insert" xml:space="preserve">
+    <value>Einfügen</value>
+  </data>
+  <data name="Form_Value_interleaved2of5" xml:space="preserve">
+    <value>Interleaved 2 aus 5</value>
+  </data>
+  <data name="Form_Value_ip" xml:space="preserve">
+    <value>Über IP</value>
+  </data>
+  <data name="Form_Value_jobFile" xml:space="preserve">
+    <value>Job-Datei</value>
+  </data>
+  <data name="Form_Value_labels" xml:space="preserve">
+    <value>Etiketten</value>
+  </data>
+  <data name="Form_Value_latin1" xml:space="preserve">
+    <value>Latin-1 (Windows-1252)</value>
+  </data>
+  <data name="Form_Value_left" xml:space="preserve">
+    <value>Links</value>
+  </data>
+  <data name="Form_Value_letters" xml:space="preserve">
+    <value>Buchstaben A–Z</value>
+  </data>
+  <data name="Form_Value_lower" xml:space="preserve">
+    <value>Kleinbuchstaben</value>
+  </data>
+  <data name="Form_Value_mark" xml:space="preserve">
+    <value>Markierung</value>
+  </data>
+  <data name="Form_Value_maximized" xml:space="preserve">
+    <value>Maximiert</value>
+  </data>
+  <data name="Form_Value_none" xml:space="preserve">
+    <value>Keine</value>
+  </data>
+  <data name="Form_Value_normal" xml:space="preserve">
+    <value>Normal</value>
+  </data>
+  <data name="Form_Value_notEqual" xml:space="preserve">
+    <value>ungleich</value>
+  </data>
+  <data name="Form_Value_numericField" xml:space="preserve">
+    <value>Ziffern und Minus</value>
+  </data>
+  <data name="Form_Value_object" xml:space="preserve">
+    <value>Relativ zu Objekt</value>
+  </data>
+  <data name="Form_Value_odd" xml:space="preserve">
+    <value>Ungerade</value>
+  </data>
+  <data name="Form_Value_ok" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Form_Value_okCancel" xml:space="preserve">
+    <value>OK, Abbrechen</value>
+  </data>
+  <data name="Form_Value_one" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="Form_Value_onePointFive" xml:space="preserve">
+    <value>1,5</value>
+  </data>
+  <data name="Form_Value_padLeft" xml:space="preserve">
+    <value>Links auffüllen</value>
+  </data>
+  <data name="Form_Value_padRight" xml:space="preserve">
+    <value>Rechts auffüllen</value>
+  </data>
+  <data name="Form_Value_printStream" xml:space="preserve">
+    <value>Druckdatenstrom erzeugen</value>
+  </data>
+  <data name="Form_Value_printer" xml:space="preserve">
+    <value>An den Drucker</value>
+  </data>
+  <data name="Form_Value_printers" xml:space="preserve">
+    <value>Eingerichtete Drucker</value>
+  </data>
+  <data name="Form_Value_python" xml:space="preserve">
+    <value>Python (übersetzt)</value>
+  </data>
+  <data name="Form_Value_query" xml:space="preserve">
+    <value>Abfrage (Daten lesen)</value>
+  </data>
+  <data name="Form_Value_question" xml:space="preserve">
+    <value>Frage</value>
+  </data>
+  <data name="Form_Value_raised" xml:space="preserve">
+    <value>Erhaben</value>
+  </data>
+  <data name="Form_Value_raisedBorder" xml:space="preserve">
+    <value>Erhaben mit Rand</value>
+  </data>
+  <data name="Form_Value_regex" xml:space="preserve">
+    <value>Regulärer Ausdruck</value>
+  </data>
+  <data name="Form_Value_remove" xml:space="preserve">
+    <value>Entfernen</value>
+  </data>
+  <data name="Form_Value_replace" xml:space="preserve">
+    <value>Ersetzen</value>
+  </data>
+  <data name="Form_Value_requestToSend" xml:space="preserve">
+    <value>RTS/CTS</value>
+  </data>
+  <data name="Form_Value_retryCancel" xml:space="preserve">
+    <value>Wiederholen, Abbrechen</value>
+  </data>
+  <data name="Form_Value_right" xml:space="preserve">
+    <value>Rechts</value>
+  </data>
+  <data name="Form_Value_rowNumber" xml:space="preserve">
+    <value>Zeilennummer</value>
+  </data>
+  <data name="Form_Value_screenCenter" xml:space="preserve">
+    <value>Bildschirmmitte</value>
+  </data>
+  <data name="Form_Value_semiBold" xml:space="preserve">
+    <value>Halbfett</value>
+  </data>
+  <data name="Form_Value_smart" xml:space="preserve">
+    <value>Smart (Zeichencodes 1–255)</value>
+  </data>
+  <data name="Form_Value_solution" xml:space="preserve">
+    <value>Elemente der Solution</value>
+  </data>
+  <data name="Form_Value_space" xml:space="preserve">
+    <value>Leerzeichen</value>
+  </data>
+  <data name="Form_Value_store" xml:space="preserve">
+    <value>Speichern</value>
+  </data>
+  <data name="Form_Value_storeRecall" xml:space="preserve">
+    <value>Speichern und Daten zum Abrufen erzeugen</value>
+  </data>
+  <data name="Form_Value_subpixel" xml:space="preserve">
+    <value>Subpixel</value>
+  </data>
+  <data name="Form_Value_substring" xml:space="preserve">
+    <value>Teilstring</value>
+  </data>
+  <data name="Form_Value_sunken" xml:space="preserve">
+    <value>Vertieft</value>
+  </data>
+  <data name="Form_Value_sunkenBorder" xml:space="preserve">
+    <value>Vertieft mit Rand</value>
+  </data>
+  <data name="Form_Value_tab" xml:space="preserve">
+    <value>Tabulator</value>
+  </data>
+  <data name="Form_Value_tcp" xml:space="preserve">
+    <value>TCP/IP</value>
+  </data>
+  <data name="Form_Value_tile" xml:space="preserve">
+    <value>Kacheln</value>
+  </data>
+  <data name="Form_Value_top" xml:space="preserve">
+    <value>Oben</value>
+  </data>
+  <data name="Form_Value_topLeft" xml:space="preserve">
+    <value>Oben links</value>
+  </data>
+  <data name="Form_Value_topRight" xml:space="preserve">
+    <value>Oben rechts</value>
+  </data>
+  <data name="Form_Value_trim" xml:space="preserve">
+    <value>Trimmen</value>
+  </data>
+  <data name="Form_Value_trimEnd" xml:space="preserve">
+    <value>Ende trimmen</value>
+  </data>
+  <data name="Form_Value_trimStart" xml:space="preserve">
+    <value>Anfang trimmen</value>
+  </data>
+  <data name="Form_Value_two" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="Form_Value_uniform" xml:space="preserve">
+    <value>Einheitlich</value>
+  </data>
+  <data name="Form_Value_uniformFill" xml:space="preserve">
+    <value>Einheitlich füllend</value>
+  </data>
+  <data name="Form_Value_unique" xml:space="preserve">
+    <value>Eindeutiger Name</value>
+  </data>
+  <data name="Form_Value_unlimited" xml:space="preserve">
+    <value>Unbegrenzt (alle Datensätze)</value>
+  </data>
+  <data name="Form_Value_updateField" xml:space="preserve">
+    <value>Feld setzen</value>
+  </data>
+  <data name="Form_Value_upper" xml:space="preserve">
+    <value>Großbuchstaben</value>
+  </data>
+  <data name="Form_Value_variable" xml:space="preserve">
+    <value>Aus Variable</value>
+  </data>
+  <data name="Form_Value_vbscript" xml:space="preserve">
+    <value>VBScript (übersetzt)</value>
+  </data>
+  <data name="Form_Value_vertical" xml:space="preserve">
+    <value>Senkrecht</value>
+  </data>
+  <data name="Form_Value_wait" xml:space="preserve">
+    <value>Auf Antwort warten</value>
+  </data>
+  <data name="Form_Value_warning" xml:space="preserve">
+    <value>Warnung</value>
+  </data>
+  <data name="Form_Value_windows" xml:space="preserve">
+    <value>Windows</value>
+  </data>
+  <data name="Form_Value_xOnXOff" xml:space="preserve">
+    <value>XON/XOFF</value>
+  </data>
+  <data name="Form_Value_yesNo" xml:space="preserve">
+    <value>Ja, Nein</value>
+  </data>
+  <data name="Form_Value_yesNoCancel" xml:space="preserve">
+    <value>Ja, Nein, Abbrechen</value>
+  </data>
+  <data name="Form_Action_runCommandFile" xml:space="preserve">
+    <value>Befehlsdatei ausführen</value>
+  </data>
+  <data name="Form_Prop_templateFolder" xml:space="preserve">
+    <value>Vorlagenordner</value>
+  </data>
+  <data name="Form_Prop_defaultTemplate" xml:space="preserve">
+    <value>Standardvorlage</value>
+  </data>
+  <data name="Form_Prop_forceTemplate" xml:space="preserve">
+    <value>Immer diese Vorlage verwenden</value>
+  </data>
+  <data name="Form_Value_csv" xml:space="preserve">
+    <value>CSV</value>
+  </data>
+  <data name="Form_Value_json" xml:space="preserve">
+    <value>JSON</value>
+  </data>
+  <data name="Form_Value_job" xml:space="preserve">
+    <value>Zeilenbefehle (JOB)</value>
+  </data>
+  <data name="Form_Value_oracleXml" xml:space="preserve">
+    <value>Oracle WMS XML</value>
+  </data>
+  <data name="Form_Value_sapXml" xml:space="preserve">
+    <value>SAP AII XML</value>
+  </data>
+  <data name="Form_Value_xmlRecords" xml:space="preserve">
+    <value>XML als Datensätze</value>
+  </data>
+  <data name="Form_Value_keyValue" xml:space="preserve">
+    <value>Name=Wert-Blöcke</value>
+  </data>
+  <data name="Form_Policy_Program" xml:space="preserve">
+    <value>{0} [{1}]: {2} mit den Argumenten {3}</value>
+  </data>
+  <data name="Form_Policy_NoArguments" xml:space="preserve">
+    <value>(keine)</value>
+  </data>
+  <data name="Form_Policy_Argument" xml:space="preserve">
+    <value>„{0}“</value>
+  </data>
+  <data name="Form_Policy_InterpreterWarning" xml:space="preserve">
+    <value>Achtung: {0} führt Befehle aus. Nur erlauben, wenn Sie dem Formular vertrauen.</value>
+  </data>
+  <data name="Form_Run_InterpreterValues" xml:space="preserve">
+    <value>{0} führt Befehle aus; eingesetzte Werte in seinen Argumenten sind nur mit der Richtlinie „Erlauben“ für das Starten von Programmen zulässig.</value>
+  </data>
+  <data name="Form_Run_SecretNeedsHttps" xml:space="preserve">
+    <value>Anmeldungen gehen nur über https, nicht über http an {0}.</value>
+  </data>
+  <data name="Form_Policy_SerialStart" xml:space="preserve">
+    <value>Beim Start des Formulars die serielle Schnittstelle {0} öffnen und „{1}“ senden</value>
+  </data>
+  <data name="Form_Ui_LabelNumber" xml:space="preserve">
+    <value>Etikett {0}</value>
+  </data>
+  <data name="Form_BuiltIn_StationReady" xml:space="preserve">
+    <value>Bereit – scannen oder Wert eingeben, Enter druckt.</value>
+  </data>
+  <data name="Form_BuiltIn_StationPrintedDetail" xml:space="preserve">
+    <value>Gedruckt: {0} Etikett(en) – Scan {1}</value>
+  </data>
+  <data name="Form_BuiltIn_WithKey" xml:space="preserve">
+    <value>{0} ({1})</value>
+  </data>
+  <data name="Form_FormOnly_NoFile" xml:space="preserve">
+    <value>Es wurde keine Etikettendatei angegeben. Starten Sie Plakette mit --nur-formular und dem Pfad einer .plakette-Datei.</value>
+  </data>
+  <data name="Form_FormOnly_FileMissing" xml:space="preserve">
+    <value>Die Datei {0} gibt es nicht. Vielleicht wurde sie verschoben, umbenannt oder gelöscht.</value>
+  </data>
+  <data name="Form_FormOnly_NoForm" xml:space="preserve">
+    <value>Die Datei {0} enthält kein Formular.</value>
+  </data>
+  <data name="Form_FormOnly_UnknownForm" xml:space="preserve">
+    <value>Die Datei {0} hat kein Formular „{1}“.</value>
+  </data>
+  <data name="Form_FormOnly_ErrorTitle" xml:space="preserve">
+    <value>Plakette – Formular</value>
+  </data>
+  <data name="Form_FormOnly_ErrorHeading" xml:space="preserve">
+    <value>Das Formular kann nicht gestartet werden.</value>
+  </data>
+  <data name="Form_FormOnly_NoStartForm" xml:space="preserve">
+    <value>Die Datei {0} hat kein Startformular. Legen Sie ein Startformular fest oder nennen Sie das Formular: --nur-formular=&lt;Kennung&gt;.</value>
+  </data>
+  <data name="Form_Shortcut_Command" xml:space="preserve">
+    <value>Verknüpfung erstellen …</value>
+  </data>
+  <data name="Form_Shortcut_Title" xml:space="preserve">
+    <value>Verknüpfung erstellen</value>
+  </data>
+  <data name="Form_Shortcut_Intro" xml:space="preserve">
+    <value>Die Verknüpfung startet nur das Formular „{0}“ aus {1} – ohne das Hauptfenster von Plakette. Wer das Formular schließt, beendet Plakette.</value>
+  </data>
+  <data name="Form_Shortcut_Name" xml:space="preserve">
+    <value>Name der Verknüpfung</value>
+  </data>
+  <data name="Form_Shortcut_Where" xml:space="preserve">
+    <value>Ort: {0}</value>
+  </data>
+  <data name="Form_Shortcut_FileHint" xml:space="preserve">
+    <value>Die Verknüpfung öffnet die gespeicherte Datei an ihrem jetzigen Ort. Wer die Datei verschiebt oder umbenennt, erstellt die Verknüpfung neu.</value>
+  </data>
+  <data name="Form_Shortcut_TempHint" xml:space="preserve">
+    <value>Die Datei liegt im Temp-Ordner ({0}). Dort kann das System Dateien jederzeit löschen – speichern Sie die Datei in einem dauerhaften Ordner und erstellen Sie die Verknüpfung von dort.</value>
+  </data>
+  <data name="Form_Shortcut_Create" xml:space="preserve">
+    <value>Erstellen</value>
+  </data>
+  <data name="Form_Shortcut_SaveFirst" xml:space="preserve">
+    <value>Speichern Sie die Datei zuerst – die Verknüpfung öffnet die gespeicherte Datei.</value>
+  </data>
+  <data name="Form_Shortcut_NoFolder" xml:space="preserve">
+    <value>Für die Verknüpfung wurde kein Desktop-Ordner gefunden.</value>
+  </data>
+  <data name="Form_Shortcut_NameMissing" xml:space="preserve">
+    <value>Geben Sie einen Namen für die Verknüpfung ein.</value>
+  </data>
+  <data name="Form_Shortcut_NoProgram" xml:space="preserve">
+    <value>Der Pfad des Programms Plakette ist unbekannt – die Verknüpfung kann nicht erstellt werden.</value>
+  </data>
+  <data name="Form_Shortcut_Failed" xml:space="preserve">
+    <value>Die Verknüpfung konnte nicht erstellt werden: {0}</value>
+  </data>
+  <data name="Form_Shortcut_Created" xml:space="preserve">
+    <value>Verknüpfung erstellt: {0}</value>
+  </data>
+  <data name="Form_Shortcut_Description" xml:space="preserve">
+    <value>Öffnet nur das Formular „{0}“ in Plakette</value>
+  </data>
+</root>

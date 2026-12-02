@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <!-- Chinesisch, vereinfacht (zh-Hans): maschinell vorübersetzt (Claude, 2026-11-27), Fachbegriffe nach docs/glossary.csv.
+       NOCH NICHT GEGENGELESEN – vor dem ersten öffentlichen Release liest ein Muttersprachler jede Zeile gegen.
+       Schlüssel und Platzhalter wie in der englischen Datei; LocalizationTests prüft beides. -->
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Print_Zpl_QuantityInvalid" xml:space="preserve">
+    <value>数量 {0} 超出允许范围 1 … {1}。</value>
+  </data>
+  <data name="Print_Zpl_CopiesInvalid" xml:space="preserve">
+    <value>份数 {0} 超出允许范围 1 … {1}。</value>
+  </data>
+  <data name="Print_Zpl_SetupMissing" xml:space="preserve">
+    <value>标签没有设置（尺寸、分辨率）。</value>
+  </data>
+  <data name="Print_Zpl_DpiInvalid" xml:space="preserve">
+    <value>不支持分辨率 {0} dpi（203、300 或 600 dpi）。</value>
+  </data>
+  <data name="Print_Zpl_SizeInvalid" xml:space="preserve">
+    <value>标签尺寸 {0} × {1} mm 超出允许范围（宽 {2} … {3} mm，高 {4} … {5} mm）。</value>
+  </data>
+  <data name="Print_Zpl_MediaInvalid" xml:space="preserve">
+    <value>标签的介质类型未知。</value>
+  </data>
+  <data name="Print_Zpl_DarknessInvalid" xml:space="preserve">
+    <value>打印浓度 {0} 超出允许范围 0 … {1}。</value>
+  </data>
+  <data name="Print_Zpl_SpeedInvalid" xml:space="preserve">
+    <value>打印速度 {0} 英寸/秒 超出允许范围 {1} … {2} 英寸/秒。</value>
+  </data>
+  <data name="Print_Zpl_OffsetInvalid" xml:space="preserve">
+    <value>标签偏移 {0} × {1} mm 超出允许范围 0 … {2} mm。</value>
+  </data>
+  <data name="Print_Zpl_ItemOutside" xml:space="preserve">
+    <value>位置 x = {0}、y = {1} 点无法发送到打印机（允许范围为从标签左上角起 0 … {2} 点）。</value>
+  </data>
+  <data name="Print_Service_JobIncomplete" xml:space="preserve">
+    <value>打印作业不完整（缺少标签、输入或计数器起始值）。</value>
+  </data>
+  <data name="Print_Service_NotPrinted" xml:space="preserve">
+    <value>未打印任何内容：
+{0}</value>
+  </data>
+  <data name="Print_Service_Failed" xml:space="preserve">
+    <value>在“{0}”上打印失败：{1}</value>
+  </data>
+  <data name="Print_Service_NoQueue" xml:space="preserve">
+    <value>此打印机未设置系统队列。</value>
+  </data>
+  <data name="Print_Service_KindUnknown" xml:space="preserve">
+    <value>此打印机的类型未知。</value>
+  </data>
+  <data name="Print_Service_JobName" xml:space="preserve">
+    <value>Plakette 标签</value>
+  </data>
+  <data name="Print_Service_Saved" xml:space="preserve">
+    <value>已将 {0} 个标签以 ZPL 格式保存到“{1}”。</value>
+  </data>
+  <data name="Print_Service_Sent" xml:space="preserve">
+    <value>已将 {0} 个标签发送到“{1}”。</value>
+  </data>
+  <data name="Print_Zpl_JobTooLarge" xml:space="preserve">
+    <value>打印作业将超过 {0} MB。请一次打印较少的标签，或在带计数器的标签上使用较小的图像和较少的图形字体文本。</value>
+  </data>
+  <data name="Print_Service_OutOfMemory" xml:space="preserve">
+    <value>内存不足，无法创建打印作业。请一次打印较少的标签，或使用较小的图像。</value>
+  </data>
+  <data name="Print_Service_Unexpected" xml:space="preserve">
+    <value>发生意外错误（{0}）。</value>
+  </data>
+  <data name="Print_Page_Printer" xml:space="preserve">
+    <value>打印机</value>
+  </data>
+  <data name="Print_Page_PrinterDetail" xml:space="preserve">
+    <value>{0} · {1} dpi</value>
+  </data>
+  <data name="Print_Page_Quantity" xml:space="preserve">
+    <value>数量</value>
+  </data>
+  <data name="Print_Page_Copies" xml:space="preserve">
+    <value>每个标签的份数</value>
+  </data>
+  <data name="Print_Page_QuantityInvalid" xml:space="preserve">
+    <value>请输入 1 到 {0} 之间的数量。</value>
+  </data>
+  <data name="Print_Page_CopiesInvalid" xml:space="preserve">
+    <value>请输入 1 到 {0} 之间的份数。</value>
+  </data>
+  <data name="Print_Page_DpiMismatch" xml:space="preserve">
+    <value>标签按 {0} dpi 设计，打印机为 {1} dpi。打印时使用标签的 {0} dpi。</value>
+  </data>
+  <data name="Print_Page_NoPrinterTitle" xml:space="preserve">
+    <value>未设置打印机</value>
+  </data>
+  <data name="Print_Page_NoPrinterText" xml:space="preserve">
+    <value>请在“打印机”页面设置打印机。另存为 ZPL 无需打印机。</value>
+  </data>
+  <data name="Print_Page_Print" xml:space="preserve">
+    <value>打印</value>
+  </data>
+  <data name="Print_Page_Cancel" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="Print_Page_SaveZpl" xml:space="preserve">
+    <value>另存为 ZPL …</value>
+  </data>
+  <data name="Print_Page_SaveZplTitle" xml:space="preserve">
+    <value>另存为 ZPL</value>
+  </data>
+  <data name="Print_Page_ZplFileType" xml:space="preserve">
+    <value>ZPL 文件</value>
+  </data>
+  <data name="Print_Page_Summary" xml:space="preserve">
+    <value>共 {0} 个标签：{1} × {2} 份</value>
+  </data>
+  <data name="Print_Page_Printing" xml:space="preserve">
+    <value>正在创建并发送打印作业…</value>
+  </data>
+  <data name="Print_Page_Saving" xml:space="preserve">
+    <value>正在创建 ZPL…</value>
+  </data>
+  <data name="Print_Page_PrintCancelled" xml:space="preserve">
+    <value>打印已取消。部分作业可能已发送到打印机。</value>
+  </data>
+  <data name="Print_Page_SaveCancelled" xml:space="preserve">
+    <value>已取消另存为 ZPL，未保存任何内容。</value>
+  </data>
+  <data name="Print_Page_NotSaved" xml:space="preserve">
+    <value>未保存任何内容：
+{0}</value>
+  </data>
+  <data name="Print_Page_FixErrors" xml:space="preserve">
+    <value>未打印或保存任何内容：请先更正页面上显示的错误。</value>
+  </data>
+  <data name="Print_Page_ErrorsTitle" xml:space="preserve">
+    <value>打印前请更正</value>
+  </data>
+  <data name="Print_Page_Preview" xml:space="preserve">
+    <value>预览</value>
+  </data>
+  <data name="Print_Page_PreviewPosition" xml:space="preserve">
+    <value>第 {0} 个标签，共 {1} 个</value>
+  </data>
+  <data name="Print_Page_PreviewPrevious" xml:space="preserve">
+    <value>上一个标签</value>
+  </data>
+  <data name="Print_Page_PreviewNext" xml:space="preserve">
+    <value>下一个标签</value>
+  </data>
+  <data name="Print_Page_PreviewLimit" xml:space="preserve">
+    <value>预览显示 {1} 个标签中的前 {0} 个。</value>
+  </data>
+  <data name="Print_Page_PreviewFailed" xml:space="preserve">
+    <value>无法预览：{0}</value>
+  </data>
+  <data name="Print_Page_Inputs" xml:space="preserve">
+    <value>输入</value>
+  </data>
+  <data name="Print_Page_NoInputs" xml:space="preserve">
+    <value>此标签在打印时无需输入。</value>
+  </data>
+  <data name="Print_Page_HintRequired" xml:space="preserve">
+    <value>必填</value>
+  </data>
+  <data name="Print_Page_HintMaxLength" xml:space="preserve">
+    <value>最多 {0} 个字符</value>
+  </data>
+  <data name="Print_Page_HintDigits" xml:space="preserve">
+    <value>仅限数字</value>
+  </data>
+  <data name="Print_Page_HintAlphanumeric" xml:space="preserve">
+    <value>仅限字母和数字</value>
+  </data>
+  <data name="Print_Page_CounterStart" xml:space="preserve">
+    <value>计数器 {0} 的起始值</value>
+  </data>
+  <data name="Print_Page_HintStep" xml:space="preserve">
+    <value>步长 {0}</value>
+  </data>
+  <data name="Print_Page_HintRepeat" xml:space="preserve">
+    <value>每个值用于 {0} 个标签</value>
+  </data>
+  <data name="Print_Page_StartInvalid" xml:space="preserve">
+    <value>请输入整数作为起始值。</value>
+  </data>
+  <data name="Print_Page_PreviewConvertFailed" xml:space="preserve">
+    <value>无法转换图像以供显示。</value>
+  </data>
+  <data name="Print_Page_InputReverted" xml:space="preserve">
+    <value>{0}：“{1}”无效，已恢复为 {2}。</value>
+  </data>
+  <data name="Print_Page_CloseWhileBusyTitle" xml:space="preserve">
+    <value>作业仍在进行</value>
+  </data>
+  <data name="Print_Page_CloseWhileBusy" xml:space="preserve">
+    <value>Plakette 仍在打印或保存 ZPL。要取消作业并关闭吗？对于网络打印机，部分作业可能已发送到打印机。</value>
+  </data>
+  <data name="Print_Zpl_SettingNotYetSupported" xml:space="preserve">
+    <value>标签：此版本尚不能打印设置“{0}”。</value>
+  </data>
+  <data name="Print_Zpl_ElementImpossible" xml:space="preserve">
+    <value>无法作为打印机元素打印（打印优化“始终使用打印机元素”）。</value>
+  </data>
+  <data name="Print_Gate_NoConfirmation" xml:space="preserve">
+    <value>{0}：这需要确认，但此处无法确认——未发送任何内容。</value>
+  </data>
+  <data name="Print_Gate_NotConfirmed" xml:space="preserve">
+    <value>{0}：未确认——未发送任何内容。</value>
+  </data>
+  <data name="Print_Transport_Partial" xml:space="preserve">
+    <value>与打印机 {0} 的连接在发送 {2} 字节中的 {1} 字节后中断；作业的其余部分未发送。Plakette 已请求打印机丢弃不完整的作业（~JA）。再次打印前请检查打印机。</value>
+  </data>
+  <data name="Print_Service_PrinterError" xml:space="preserve">
+    <value>打印机报告：{0}。未发送任何内容 – 请排除打印机故障后重新打印（可通过设置 CheckPrinterStatus 或 --no-status-check 关闭打印前检查）。</value>
+  </data>
+  <data name="Print_Service_StatusUnknown" xml:space="preserve">
+    <value>打印机未响应状态查询：标签已发送，但打印未得到确认。</value>
+  </data>
+  <data name="Print_Service_SentButError" xml:space="preserve">
+    <value>{0} 发送后打印机报告：{1}。请检查打印机；标签可能未打印。</value>
+  </data>
+  <data name="Print_Settings_CheckStatus" xml:space="preserve">
+    <value>打印前检查打印机状态</value>
+  </data>
+</root>

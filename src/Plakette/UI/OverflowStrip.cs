@@ -1,0 +1,150 @@
+// SPDX-License-Identifier: MIT
+using Avalonia;
+using Avalonia.Automation;
+using Avalonia.Controls;
+using Avalonia.Controls.Primitives;
+using Avalonia.Interactivity;
+using Avalonia.Layout;
+using Plakette.Core.Resources;
+
+namespace Plakette.UI;
+
+/// <summary>
+/// Befehlsleiste in einer Zeile (UX-005): Was nicht mehr hineinpasst, rückt in das Menü „Weitere Befehle“ (…) am Ende –
+/// statt dass die Leiste in mehrere Zeilen umbricht und der Arbeitsfläche Höhe nimmt. Knöpfe erscheinen dort mit ihrem
+/// zugänglichen Namen bzw. Tooltip, Klappknöpfe öffnen ihr Menü am „…“-Knopf, Trenner werden zu Trennlinien.
+/// </summary>
+internal sealed class OverflowStrip : Panel
+{
+    private readonly DropDownButton _more;
+    private readonly MenuFlyout _menu = new() { Placement = PlacementMode.BottomEdgeAlignedRight };
+    private readonly List<Control> _hidden = [];
+
+    /// <summary>Leere Leiste mit dem Knopf „Weitere Befehle“.</summary>
+    public OverflowStrip()
+    {
+        ClipToBounds = true;
+        _more = new DropDownButton
+        {
+            Content = new TextBlock { Text = "", Classes = { "icon" }, FontSize = 14 },
+            Flyout = _menu,
+            VerticalAlignment = VerticalAlignment.Center,
+        };
+        _more.Classes.Add("tool");
+        ToolTip.SetTip(_more, Strings.App_Command_More);
+        AutomationProperties.SetName(_more, Strings.App_Command_More);
+        _menu.Opening += (_, _) => FillMenu();
+        Children.Add(_more);
+    }
+
+    /// <summary>Der Knopf „Weitere Befehle“ (Tests).</summary>
+    internal DropDownButton MoreButton => _more;
+
+    /// <summary>Die Befehle, die gerade im Menü „Weitere Befehle“ stehen (Tests).</summary>
+    internal IReadOnlyList<Control> Hidden => _hidden;
+
+    /// <inheritdoc/>
+    protected override Size MeasureOverride(Size availableSize)
+    {
+        double total = 0, height = 0;
+        foreach (var child in Children)
+        {
+            child.Measure(Size.Infinity);
+            if (ReferenceEquals(child, _more) || !child.IsVisible) continue;
+            total += child.DesiredSize.Width;
+            height = Math.Max(height, child.DesiredSize.Height);
+        }
+        height = Math.Max(height, _more.DesiredSize.Height);
+        _hidden.Clear();
+        if (double.IsFinite(availableSize.Width) && total > availableSize.Width)
+        {
+            double limit = availableSize.Width - _more.DesiredSize.Width, x = 0;
+            bool full = false;
+            foreach (var child in Children)
+            {
+                if (ReferenceEquals(child, _more) || !child.IsVisible) continue;
+                if (!full && x + child.DesiredSize.Width <= limit) x += child.DesiredSize.Width;
+                else
+                {
+                    full = true;
+                    _hidden.Add(child);
+                }
+            }
+            // Ein Trenner am Ende der sichtbaren Befehle wäre ohne Nachbarn
+            var visible = Children.Where(c => !ReferenceEquals(c, _more) && c.IsVisible && !_hidden.Contains(c)).ToList();
+            if (visible.Count > 0 && visible[^1] is Border) _hidden.Insert(0, visible[^1]);
+            return new Size(availableSize.Width, height);
+        }
+        return new Size(total, height);
+    }
+
+    /// <inheritdoc/>
+    protected override Size ArrangeOverride(Size finalSize)
+    {
+        double x = 0;
+        foreach (var child in Children)
+        {
+            if (ReferenceEquals(child, _more)) continue;
+            var size = child.DesiredSize;
+            if (_hidden.Contains(child))
+            {
+                // Außerhalb der Leiste (abgeschnitten): nicht zu sehen und nicht anklickbar
+                child.Arrange(new Rect(-100_000, 0, size.Width, size.Height));
+                continue;
+            }
+            child.Arrange(new Rect(x, (finalSize.Height - size.Height) / 2, size.Width, size.Height));
+            x += size.Width;
+        }
+        var more = _more.DesiredSize;
+        _more.Arrange(_hidden.Count > 0 ? new Rect(x, (finalSize.Height - more.Height) / 2, more.Width, more.Height) : new Rect(-100_000, 0, more.Width, more.Height));
+        return finalSize;
+    }
+
+    private void FillMenu()
+    {
+        _menu.Items.Clear();
+        foreach (var child in _hidden)
+        {
+            if (child is Border)
+            {
+                if (_menu.Items.Count > 0 && _menu.Items[^1] is not Separator) _menu.Items.Add(new Separator());
+                continue;
+            }
+            if (Entry(child) is { } entry) _menu.Items.Add(entry);
+        }
+        if (_menu.Items.Count > 0 && _menu.Items[^1] is Separator) _menu.Items.RemoveAt(_menu.Items.Count - 1);
+    }
+
+    /// <summary>Ein Eintrag für einen ausgeblendeten Befehl; null, wenn er keinen Namen hat.</summary>
+    private MenuItem? Entry(Control child)
+    {
+        string? header = AutomationProperties.GetName(child) is { Length: > 0 } name ? name : ToolTip.GetTip(child) as string;
+        if (string.IsNullOrWhiteSpace(header)) return null;
+        var item = new MenuItem { Header = header, IsEnabled = child.IsEnabled };
+        switch (child)
+        {
+            case DropDownButton { Flyout: { } flyout }:
+                // Das Menü des Klappknopfs (auch eines, das sich beim Öffnen füllt) erscheint am „…“-Knopf
+                item.Click += (_, _) => flyout.ShowAt(_more);
+                break;
+            case ToggleButton toggle:
+                item.ToggleType = MenuItemToggleType.CheckBox;
+                item.IsChecked = toggle.IsChecked == true;
+                item.Click += (_, _) =>
+                {
+                    toggle.IsChecked = toggle.IsChecked != true;
+                    toggle.RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
+                };
+                break;
+            case Button { Flyout: { } attached }:
+                item.Click += (_, _) => attached.ShowAt(_more);
+                break;
+            case Button button:
+                item.Click += (_, _) => button.RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
+                break;
+            default:
+                return null;
+        }
+        return item;
+    }
+}

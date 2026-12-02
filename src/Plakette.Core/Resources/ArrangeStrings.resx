@@ -1,0 +1,368 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Arrange_Layer_DefaultName" xml:space="preserve">
+    <value>Layer {0}</value>
+  </data>
+  <data name="Arrange_Layer_CopyName" xml:space="preserve">
+    <value>{0} (copy)</value>
+  </data>
+  <data name="Arrange_History_AddLayer" xml:space="preserve">
+    <value>Add layer {0}</value>
+  </data>
+  <data name="Arrange_History_DeleteLayer" xml:space="preserve">
+    <value>Delete layer {0}</value>
+  </data>
+  <data name="Arrange_History_RenameLayer" xml:space="preserve">
+    <value>Rename layer {0}</value>
+  </data>
+  <data name="Arrange_History_LayerProperty" xml:space="preserve">
+    <value>Change layer {0}</value>
+  </data>
+  <data name="Arrange_History_DuplicateLayer" xml:space="preserve">
+    <value>Duplicate layer {0}</value>
+  </data>
+  <data name="Arrange_History_HideOthers" xml:space="preserve">
+    <value>Hide other layers</value>
+  </data>
+  <data name="Arrange_History_ShowAll" xml:space="preserve">
+    <value>Show all layers</value>
+  </data>
+  <data name="Arrange_History_LockOthers" xml:space="preserve">
+    <value>Lock other layers</value>
+  </data>
+  <data name="Arrange_History_UnlockAll" xml:space="preserve">
+    <value>Unlock all layers</value>
+  </data>
+  <data name="Arrange_History_MoveLayer" xml:space="preserve">
+    <value>Move layer {0}</value>
+  </data>
+  <data name="Arrange_History_MergeDown" xml:space="preserve">
+    <value>Merge layer {0} down</value>
+  </data>
+  <data name="Arrange_History_MergeVisible" xml:space="preserve">
+    <value>Merge visible unlocked layers</value>
+  </data>
+  <data name="Arrange_History_MoveToLayer" xml:space="preserve">
+    <value>Move to layer {0}</value>
+  </data>
+  <data name="Arrange_History_Lock" xml:space="preserve">
+    <value>Lock {0}</value>
+  </data>
+  <data name="Arrange_History_Unlock" xml:space="preserve">
+    <value>Unlock {0}</value>
+  </data>
+  <data name="Arrange_History_LockMany" xml:space="preserve">
+    <value>Lock {0} elements</value>
+  </data>
+  <data name="Arrange_History_UnlockMany" xml:space="preserve">
+    <value>Unlock {0} elements</value>
+  </data>
+  <data name="Arrange_History_Show" xml:space="preserve">
+    <value>Show {0}</value>
+  </data>
+  <data name="Arrange_History_Hide" xml:space="preserve">
+    <value>Hide {0}</value>
+  </data>
+  <data name="Arrange_History_Print" xml:space="preserve">
+    <value>Print {0}</value>
+  </data>
+  <data name="Arrange_History_NoPrint" xml:space="preserve">
+    <value>Do not print {0}</value>
+  </data>
+  <data name="Arrange_History_Order" xml:space="preserve">
+    <value>Change order of {0}</value>
+  </data>
+  <data name="Arrange_History_OrderMany" xml:space="preserve">
+    <value>Change order of {0} elements</value>
+  </data>
+  <data name="Arrange_History_Group" xml:space="preserve">
+    <value>Group {0} elements</value>
+  </data>
+  <data name="Arrange_History_Ungroup" xml:space="preserve">
+    <value>Ungroup {0}</value>
+  </data>
+  <data name="Arrange_History_UngroupMany" xml:space="preserve">
+    <value>Ungroup {0} groups</value>
+  </data>
+  <data name="Arrange_History_AlignLeft" xml:space="preserve">
+    <value>Align elements left</value>
+  </data>
+  <data name="Arrange_History_AlignCenterH" xml:space="preserve">
+    <value>Align elements center horizontally</value>
+  </data>
+  <data name="Arrange_History_AlignRight" xml:space="preserve">
+    <value>Align elements right</value>
+  </data>
+  <data name="Arrange_History_AlignTop" xml:space="preserve">
+    <value>Align elements top</value>
+  </data>
+  <data name="Arrange_History_AlignCenterV" xml:space="preserve">
+    <value>Align elements center vertically</value>
+  </data>
+  <data name="Arrange_History_AlignBottom" xml:space="preserve">
+    <value>Align elements bottom</value>
+  </data>
+  <data name="Arrange_History_DistributeH" xml:space="preserve">
+    <value>Distribute horizontally</value>
+  </data>
+  <data name="Arrange_History_DistributeV" xml:space="preserve">
+    <value>Distribute vertically</value>
+  </data>
+  <data name="Arrange_History_Relative" xml:space="preserve">
+    <value>Set relative position of {0}</value>
+  </data>
+  <data name="Arrange_Align_Tip" xml:space="preserve">
+    <value>Align and distribute (Ctrl+click: relative to the label)</value>
+  </data>
+  <data name="Arrange_Command_Arrange" xml:space="preserve">
+    <value>Arrange</value>
+  </data>
+  <data name="Arrange_Command_Front" xml:space="preserve">
+    <value>Bring to front</value>
+  </data>
+  <data name="Arrange_Command_Back" xml:space="preserve">
+    <value>Send to back</value>
+  </data>
+  <data name="Arrange_Command_ForwardTip" xml:space="preserve">
+    <value>Bring forward (Page Up; Ctrl+Page Up: to front)</value>
+  </data>
+  <data name="Arrange_Command_BackwardTip" xml:space="preserve">
+    <value>Send backward (Page Down; Ctrl+Page Down: to back)</value>
+  </data>
+  <data name="Arrange_Command_Group" xml:space="preserve">
+    <value>Group</value>
+  </data>
+  <data name="Arrange_Command_GroupTip" xml:space="preserve">
+    <value>Group objects (Ctrl+G)</value>
+  </data>
+  <data name="Arrange_Command_Ungroup" xml:space="preserve">
+    <value>Ungroup</value>
+  </data>
+  <data name="Arrange_Command_UngroupTip" xml:space="preserve">
+    <value>Ungroup (Ctrl+Shift+G)</value>
+  </data>
+  <data name="Arrange_Command_Lock" xml:space="preserve">
+    <value>Lock</value>
+  </data>
+  <data name="Arrange_Command_Unlock" xml:space="preserve">
+    <value>Unlock</value>
+  </data>
+  <data name="Arrange_Command_MoveToLayer" xml:space="preserve">
+    <value>Move to layer</value>
+  </data>
+  <data name="Arrange_Command_DistributeH" xml:space="preserve">
+    <value>Distribute horizontally</value>
+  </data>
+  <data name="Arrange_Command_DistributeV" xml:space="preserve">
+    <value>Distribute vertically</value>
+  </data>
+  <data name="Arrange_Command_ToLabel" xml:space="preserve">
+    <value>Relative to the label</value>
+  </data>
+  <data name="Arrange_Command_NewLayer" xml:space="preserve">
+    <value>New layer</value>
+  </data>
+  <data name="Arrange_Command_DeleteLayer" xml:space="preserve">
+    <value>Delete layer</value>
+  </data>
+  <data name="Arrange_Command_DuplicateLayer" xml:space="preserve">
+    <value>Duplicate</value>
+  </data>
+  <data name="Arrange_Command_HideOthers" xml:space="preserve">
+    <value>Hide other layers</value>
+  </data>
+  <data name="Arrange_Command_ShowAll" xml:space="preserve">
+    <value>Show all layers</value>
+  </data>
+  <data name="Arrange_Command_LockOthers" xml:space="preserve">
+    <value>Lock other layers</value>
+  </data>
+  <data name="Arrange_Command_UnlockAll" xml:space="preserve">
+    <value>Unlock all layers</value>
+  </data>
+  <data name="Arrange_Command_LayerUp" xml:space="preserve">
+    <value>Move up</value>
+  </data>
+  <data name="Arrange_Command_LayerDown" xml:space="preserve">
+    <value>Move down</value>
+  </data>
+  <data name="Arrange_Command_MergeDown" xml:space="preserve">
+    <value>Merge down</value>
+  </data>
+  <data name="Arrange_Command_MergeVisible" xml:space="preserve">
+    <value>Merge visible unlocked layers</value>
+  </data>
+  <data name="Arrange_Tree_Visible" xml:space="preserve">
+    <value>Visible (hidden objects are neither shown nor printed)</value>
+  </data>
+  <data name="Arrange_Tree_Printable" xml:space="preserve">
+    <value>Printable</value>
+  </data>
+  <data name="Arrange_Tree_Locked" xml:space="preserve">
+    <value>Locked</value>
+  </data>
+  <data name="Arrange_Tree_Layer" xml:space="preserve">
+    <value>Layer</value>
+  </data>
+  <data name="Arrange_Tree_LayerVisible" xml:space="preserve">
+    <value>Visible in the designer</value>
+  </data>
+  <data name="Arrange_Tree_LayerPrinted" xml:space="preserve">
+    <value>Printed (off: design only)</value>
+  </data>
+  <data name="Arrange_Tree_LayerLocked" xml:space="preserve">
+    <value>Locked (objects cannot be selected)</value>
+  </data>
+  <data name="Arrange_Tree_Expand" xml:space="preserve">
+    <value>Expand</value>
+  </data>
+  <data name="Arrange_Tree_Collapse" xml:space="preserve">
+    <value>Collapse</value>
+  </data>
+  <data name="Arrange_Layer_DesignOnly" xml:space="preserve">
+    <value>design only</value>
+  </data>
+  <data name="Arrange_Layer_Conditional" xml:space="preserve">
+    <value>with print condition</value>
+  </data>
+  <data name="Arrange_Layer_Count" xml:space="preserve">
+    <value>Objects on this layer: {0}</value>
+  </data>
+  <data name="Arrange_Props_Layer" xml:space="preserve">
+    <value>Layer</value>
+  </data>
+  <data name="Arrange_Props_Color" xml:space="preserve">
+    <value>Colour</value>
+  </data>
+  <data name="Arrange_Props_VisibleInDesigner" xml:space="preserve">
+    <value>Visible in the designer</value>
+  </data>
+  <data name="Arrange_Props_LayerLocked" xml:space="preserve">
+    <value>Locked (objects cannot be selected)</value>
+  </data>
+  <data name="Arrange_Props_DesignOnly" xml:space="preserve">
+    <value>Design only (never printed or exported)</value>
+  </data>
+  <data name="Arrange_Props_Condition" xml:space="preserve">
+    <value>Print only if …</value>
+  </data>
+  <data name="Arrange_Props_ConditionCard" xml:space="preserve">
+    <value>Print condition</value>
+  </data>
+  <data name="Arrange_Props_ConditionHint" xml:space="preserve">
+    <value>The layer is printed on a label only if the comparison holds; both sides may contain placeholders such as {{Name}}.</value>
+  </data>
+  <data name="Arrange_Condition_Left" xml:space="preserve">
+    <value>Value</value>
+  </data>
+  <data name="Arrange_Condition_Operator" xml:space="preserve">
+    <value>Comparison</value>
+  </data>
+  <data name="Arrange_Condition_Right" xml:space="preserve">
+    <value>Compared with</value>
+  </data>
+  <data name="Arrange_Condition_IgnoreCase" xml:space="preserve">
+    <value>Ignore upper and lower case</value>
+  </data>
+  <data name="Arrange_Op_Equal" xml:space="preserve">
+    <value>is equal to</value>
+  </data>
+  <data name="Arrange_Op_NotEqual" xml:space="preserve">
+    <value>is not equal to</value>
+  </data>
+  <data name="Arrange_Op_Empty" xml:space="preserve">
+    <value>is empty</value>
+  </data>
+  <data name="Arrange_Op_NotEmpty" xml:space="preserve">
+    <value>is not empty</value>
+  </data>
+  <data name="Arrange_Op_Contains" xml:space="preserve">
+    <value>contains</value>
+  </data>
+  <data name="Arrange_Op_NotContains" xml:space="preserve">
+    <value>does not contain</value>
+  </data>
+  <data name="Arrange_Color_None" xml:space="preserve">
+    <value>None</value>
+  </data>
+  <data name="Arrange_Color_Red" xml:space="preserve">
+    <value>Red</value>
+  </data>
+  <data name="Arrange_Color_Orange" xml:space="preserve">
+    <value>Orange</value>
+  </data>
+  <data name="Arrange_Color_Yellow" xml:space="preserve">
+    <value>Yellow</value>
+  </data>
+  <data name="Arrange_Color_Green" xml:space="preserve">
+    <value>Green</value>
+  </data>
+  <data name="Arrange_Color_Blue" xml:space="preserve">
+    <value>Blue</value>
+  </data>
+  <data name="Arrange_Color_Purple" xml:space="preserve">
+    <value>Purple</value>
+  </data>
+  <data name="Arrange_Color_Gray" xml:space="preserve">
+    <value>Grey</value>
+  </data>
+  <data name="Arrange_Relative_Card" xml:space="preserve">
+    <value>Relative position</value>
+  </data>
+  <data name="Arrange_Relative_Horizontal" xml:space="preserve">
+    <value>Horizontal</value>
+  </data>
+  <data name="Arrange_Relative_Vertical" xml:space="preserve">
+    <value>Vertical</value>
+  </data>
+  <data name="Arrange_Relative_Absolute" xml:space="preserve">
+    <value>Absolute (X/Y)</value>
+  </data>
+  <data name="Arrange_Relative_Label" xml:space="preserve">
+    <value>Edge of the label</value>
+  </data>
+  <data name="Arrange_Relative_Group" xml:space="preserve">
+    <value>Frame of the group</value>
+  </data>
+  <data name="Arrange_Relative_Object" xml:space="preserve">
+    <value>Another object</value>
+  </data>
+  <data name="Arrange_Relative_Target" xml:space="preserve">
+    <value>Object</value>
+  </data>
+  <data name="Arrange_Relative_Edge" xml:space="preserve">
+    <value>Edge</value>
+  </data>
+  <data name="Arrange_Relative_Offset" xml:space="preserve">
+    <value>Distance</value>
+  </data>
+  <data name="Arrange_Relative_Hint" xml:space="preserve">
+    <value>The anchor point keeps this distance from the edge, also when the referenced object grows or is hidden.</value>
+  </data>
+  <data name="Arrange_Edge_Left" xml:space="preserve">
+    <value>Left</value>
+  </data>
+  <data name="Arrange_Edge_Right" xml:space="preserve">
+    <value>Right</value>
+  </data>
+  <data name="Arrange_Edge_Top" xml:space="preserve">
+    <value>Top</value>
+  </data>
+  <data name="Arrange_Edge_Bottom" xml:space="preserve">
+    <value>Bottom</value>
+  </data>
+  <data name="Arrange_Group_Count" xml:space="preserve">
+    <value>Objects in the group: {0}</value>
+  </data>
+  <data name="Arrange_Group_Enter" xml:space="preserve">
+    <value>Edit members</value>
+  </data>
+  <data name="Arrange_Group_ScaleHint" xml:space="preserve">
+    <value>Changing the size scales all objects of the group.</value>
+  </data>
+</root>

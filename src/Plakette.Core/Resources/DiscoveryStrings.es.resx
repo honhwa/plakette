@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <!-- Spanisch (es): maschinell vorübersetzt (Claude, 2026-11-30), Fachbegriffe nach docs/glossary.csv.
+       NOCH NICHT GEGENGELESEN – vor dem ersten öffentlichen Release liest ein Muttersprachler jede Zeile gegen.
+       Schlüssel und Platzhalter wie in der englischen Datei; LocalizationTests prüft beides. -->
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Discovery_Source_Driver" xml:space="preserve">
+    <value>controlador</value>
+  </data>
+  <data name="Discovery_Source_Mdns" xml:space="preserve">
+    <value>mDNS</value>
+  </data>
+  <data name="Discovery_Source_Snmp" xml:space="preserve">
+    <value>SNMP</value>
+  </data>
+  <data name="Discovery_Source_Zpl" xml:space="preserve">
+    <value>~HI</value>
+  </data>
+  <data name="Discovery_Reason_Driver" xml:space="preserve">
+    <value>«{0}» en el nombre del controlador</value>
+  </data>
+  <data name="Discovery_Reason_CommandSet" xml:space="preserve">
+    <value>conjunto de comandos {0} ({1})</value>
+  </data>
+  <data name="Discovery_Reason_ZplAnswer" xml:space="preserve">
+    <value>respuesta a ~HI ({0})</value>
+  </data>
+  <data name="Discovery_Reason_ZplAnswerNoModel" xml:space="preserve">
+    <value>respuesta a ~HI</value>
+  </data>
+  <data name="Discovery_Reason_Manufacturer" xml:space="preserve">
+    <value>fabricante {0} ({1})</value>
+  </data>
+  <data name="Discovery_Reason_ManufacturerNoLanguage" xml:space="preserve">
+    <value>fabricante {0} ({1}), lenguaje no reconocido</value>
+  </data>
+  <data name="Discovery_Reason_None" xml:space="preserve">
+    <value>ningún indicio del lenguaje de impresora</value>
+  </data>
+  <data name="Discovery_Reason_List" xml:space="preserve">
+    <value>{0}, {1}</value>
+  </data>
+  <data name="Discovery_LanguageWithProfile" xml:space="preserve">
+    <value>{0} ({1})</value>
+  </data>
+  <data name="Discovery_Ui_Suggestion" xml:space="preserve">
+    <value>Sugerencia: {0} – porque: {1}</value>
+  </data>
+  <data name="Discovery_Ui_NotQueried" xml:space="preserve">
+    <value>Identificación no consultada – active mDNS o SNMP</value>
+  </data>
+  <data name="Discovery_Ui_NotQueriedMdns" xml:space="preserve">
+    <value>Identificación no consultada – active mDNS</value>
+  </data>
+  <data name="Discovery_Ui_NotQueriedSnmp" xml:space="preserve">
+    <value>Identificación no consultada – active SNMP</value>
+  </data>
+  <data name="Discovery_Ui_IdentityRule" xml:space="preserve">
+    <value>La identificación (~HI) solo se consulta a dispositivos que, según mDNS o SNMP, hablan ZPL.</value>
+  </data>
+  <data name="Discovery_Ui_AlreadySetUp" xml:space="preserve">
+    <value>Ya configurada como «{0}»: no se modifica.</value>
+  </data>
+  <data name="Discovery_Cli_Help" xml:space="preserve">
+    <value>      Cada línea: dirección, nombre, modelo, lenguaje sugerido, motivo (separados por tabulador). La identificación (~HI) solo se envía a dispositivos con indicio de ZPL (mDNS, SNMP); --query-zpl-all la envía a todos los dispositivos encontrados. --json muestra todos los campos.</value>
+  </data>
+</root>

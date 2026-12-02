@@ -1,0 +1,402 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <!-- Französisch (fr): maschinell vorübersetzt (Claude, 2026-11-28), Fachbegriffe nach docs/glossary.csv.
+       NOCH NICHT GEGENGELESEN – vor dem ersten öffentlichen Release liest ein Muttersprachler jede Zeile gegen.
+       Schlüssel und Platzhalter wie in der englischen Datei; LocalizationTests prüft beides. -->
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Export_Cli_Done" xml:space="preserve">
+    <value>{0} étiquette(s) exportée(s) vers « {1} » ({2}).</value>
+  </data>
+  <data name="Export_Cli_DoneFiles" xml:space="preserve">
+    <value>{0} étiquette(s) exportée(s) en {1} fichiers vers « {2} » ({3}).</value>
+  </data>
+  <data name="Export_Cli_DpiInvalid" xml:space="preserve">
+    <value>{0} « {1} » : la résolution doit être {2} ppp.</value>
+  </data>
+  <data name="Export_Cli_FormatMissing" xml:space="preserve">
+    <value>Le format manque : indiquez --format ou un fichier de sortie avec l’extension .pdf, .png ou .svg.</value>
+  </data>
+  <data name="Export_Cli_FormatUnknown" xml:space="preserve">
+    <value>Aucun exportateur pour « {0} » (disponibles : {1}).</value>
+  </data>
+  <data name="Export_Cli_Help" xml:space="preserve">
+    <value>Exporter (PDF, PNG, SVG) :
+  {0} export &lt;fichier&gt; &lt;sortie.pdf|.png|.svg|-&gt; [options]
+      exporte une étiquette avec les mêmes données que convert (quantité, copies, --var, --start, --values, enregistrements).
+      PDF : une page par étiquette ou plusieurs étiquettes sur une planche ; PNG : exactement la trame d’impression 1 bit ;
+      SVG : graphique vectoriel. PNG et SVG avec plusieurs étiquettes écrivent nom-0001.png, nom-0002.png …
+      Un fichier qu’un module d’importation sait ouvrir (p. ex. ZPL) est exporté de la même façon.
+  --format &lt;pdf|png|svg&gt;      format (sinon d’après l’extension ; obligatoire avec « - »)
+  --dpi &lt;203|300|600&gt;         résolution (par défaut : celle de l’étiquette)
+  --label &lt;n&gt;                 étiquette n du fichier (par défaut 1)
+  --mode &lt;vector|printed&gt;     PDF/SVG en vectoriel (polices incorporées) ou tel qu’imprimé (trame 1 bit)
+  --color &lt;#RRGGBB&gt;, --background &lt;#RRGGBB&gt;   couleurs d’impression et de fond (PDF, PNG)
+  --sheet &lt;label|single|A4|A5|A3|Letter|Legal|&lt;l&gt;x&lt;h&gt;&gt;   planche pour le PDF (par défaut : selon la configuration de l’étiquette)
+  --orientation &lt;portrait|landscape&gt;, --columns &lt;n&gt;, --rows &lt;n&gt;
+  --margin-left &lt;mm&gt;, --margin-top &lt;mm&gt;, --gap-x &lt;mm&gt;, --gap-y &lt;mm&gt;
+  --outline                   dessine le contour de chaque étiquette (PDF)
+  --proof [--proof-date &lt;texte&gt;] [--title &lt;texte&gt;]   ligne d’épreuve sous chaque étiquette (PDF)
+  --pdfa                      PDF/A-2b pour l’archivage
+  --setting &lt;clé&gt;=&lt;valeur&gt;    paramètre pour l’exportateur d’un module (répétable)
+  --password-file &lt;fichier&gt;  mot de passe des fichiers ZebraDesigner 3/NiceLabel depuis un fichier (ou PLAKETTE_NLBL_PASSWORD_FILE / PLAKETTE_NLBL_PASSWORD)
+  --values &lt;fichier&gt;          valeurs d’impression depuis un fichier (.values, .defaults : XML ou lignes nom=valeur ; .plakette-values) ; aussi pour print et convert
+Exemple :
+  {0} export envoi.plakette epreuve.pdf --quantity 3 --sheet A4 --outline --proof</value>
+  </data>
+  <data name="Export_Cli_Imported" xml:space="preserve">
+    <value>« {0} » a été lu avec un module d’importation : {1} approché(s), {2} non repris.</value>
+  </data>
+  <data name="Export_Cli_LabelInvalid" xml:space="preserve">
+    <value>{0} « {1} » : indiquez le numéro de l’étiquette (1, 2, …).</value>
+  </data>
+  <data name="Export_Cli_NoOutput" xml:space="preserve">
+    <value>Le fichier de sortie (.pdf, .png, .svg ou « - » pour stdout) manque.</value>
+  </data>
+  <data name="Export_Cli_NotExported" xml:space="preserve">
+    <value>Rien n’a été exporté :</value>
+  </data>
+  <data name="Export_Cli_StdoutOneFile" xml:space="preserve">
+    <value>{0} contient une étiquette ; pour {1} étiquettes, indiquez un fichier de sortie (un par étiquette) ou utilisez le PDF.</value>
+  </data>
+  <data name="Export_Cli_Usage" xml:space="preserve">
+    <value>Utilisation : {0} export &lt;fichier&gt; &lt;sortie.pdf|.png|.svg|-&gt; [--format &lt;id&gt;] [--dpi &lt;n&gt;] [--label &lt;n&gt;] [--mode vector|printed] [--sheet &lt;planche&gt;] [--quantity &lt;n&gt;] [--copies &lt;n&gt;] [--var &lt;nom&gt;=&lt;valeur&gt;]… [--start &lt;compteur&gt;=&lt;n&gt;]… [--values &lt;fichier&gt;] [--password-file &lt;fichier&gt;]</value>
+  </data>
+  <data name="Export_Data_BadName" xml:space="preserve">
+    <value>{0} : le nom manque ou n’est pas un nom valide.</value>
+  </data>
+  <data name="Export_Data_DuplicateName" xml:space="preserve">
+    <value>{0} : le nom « {1} » apparaît plusieurs fois.</value>
+  </data>
+  <data name="Export_Data_Invalid" xml:space="preserve">
+    <value>Structure non valide pour l’importation des sources de données dans « {0} » : {1}</value>
+  </data>
+  <data name="Export_Data_Missing" xml:space="preserve">
+    <value>Le fichier « {0} » n’existe pas.</value>
+  </data>
+  <data name="Export_Data_NoMarker" xml:space="preserve">
+    <value>ni un fichier de données Plakette (« {0} ») ni une étiquette.</value>
+  </data>
+  <data name="Export_Data_NoType" xml:space="preserve">
+    <value>{0} : le type (« type ») manque.</value>
+  </data>
+  <data name="Export_Data_NotList" xml:space="preserve">
+    <value>{0} doit être une liste.</value>
+  </data>
+  <data name="Export_Data_NotObject" xml:space="preserve">
+    <value>le fichier ne contient pas d’objet JSON.</value>
+  </data>
+  <data name="Export_Data_NotObjectAt" xml:space="preserve">
+    <value>{0} doit être un objet.</value>
+  </data>
+  <data name="Export_Data_TooLarge" xml:space="preserve">
+    <value>Le fichier « {0} » dépasse {1} Mo.</value>
+  </data>
+  <data name="Export_Data_Unreadable" xml:space="preserve">
+    <value>Impossible de lire le fichier « {0} » : {1}</value>
+  </data>
+  <data name="Export_Data_Version" xml:space="preserve">
+    <value>« {0} » doit valoir 1 (cette Plakette lit la version 1).</value>
+  </data>
+  <data name="Export_DpiInvalid" xml:space="preserve">
+    <value>La résolution {0} ppp n’est pas prise en charge ({1} ppp).</value>
+  </data>
+  <data name="Export_FolderMissing" xml:space="preserve">
+    <value>Le dossier « {0} » n’existe pas.</value>
+  </data>
+  <data name="Export_Format_Pdf" xml:space="preserve">
+    <value>Document PDF</value>
+  </data>
+  <data name="Export_Format_Png" xml:space="preserve">
+    <value>Image PNG (trame d’impression)</value>
+  </data>
+  <data name="Export_Format_Svg" xml:space="preserve">
+    <value>Graphique SVG</value>
+  </data>
+  <data name="Export_IsLabelFile" xml:space="preserve">
+    <value>Une exportation n’est jamais écrite dans un fichier d’étiquette .plakette (« {0} »).</value>
+  </data>
+  <data name="Export_ItemErrors" xml:space="preserve">
+    <value>Non exporté, objets avec erreurs :
+{0}</value>
+  </data>
+  <data name="Export_LabelIndexInvalid" xml:space="preserve">
+    <value>Il n’y a pas d’étiquette {0} dans ce fichier (il en contient {1}).</value>
+  </data>
+  <data name="Export_NoLabels" xml:space="preserve">
+    <value>Il n’y a rien à exporter.</value>
+  </data>
+  <data name="Export_OneLabelOnly" xml:space="preserve">
+    <value>{0} contient une étiquette ; {1} étiquettes sont écrites chacune dans un fichier.</value>
+  </data>
+  <data name="Export_Pdf_Unavailable" xml:space="preserve">
+    <value>La sortie PDF de la bibliothèque graphique n’est pas disponible.</value>
+  </data>
+  <data name="Export_Png_AlwaysPrinted" xml:space="preserve">
+    <value>PNG est toujours la trame d’impression 1 bit.</value>
+  </data>
+  <data name="Export_Print_LoadValues" xml:space="preserve">
+    <value>Charger les valeurs …</value>
+  </data>
+  <data name="Export_Print_LoadValuesTip" xml:space="preserve">
+    <value>Remplir les saisies depuis un fichier (.values, .defaults : XML ou lignes nom=valeur ; .plakette-values)</value>
+  </data>
+  <data name="Export_Print_SavePdf" xml:space="preserve">
+    <value>Enregistrer en PDF …</value>
+  </data>
+  <data name="Export_Print_SaveValues" xml:space="preserve">
+    <value>Enregistrer les valeurs …</value>
+  </data>
+  <data name="Export_Print_SaveValuesTip" xml:space="preserve">
+    <value>Enregistrer les saisies et les valeurs de départ dans un fichier (.plakette-values)</value>
+  </data>
+  <data name="Export_Print_Saving" xml:space="preserve">
+    <value>Enregistrement en PDF …</value>
+  </data>
+  <data name="Export_Print_ValuesFileType" xml:space="preserve">
+    <value>Valeurs d’impression</value>
+  </data>
+  <data name="Export_Print_ValuesLoaded" xml:space="preserve">
+    <value>{0} valeur(s) chargée(s) depuis « {1} ».</value>
+  </data>
+  <data name="Export_Print_ValuesSaved" xml:space="preserve">
+    <value>Valeurs enregistrées dans « {0} ».</value>
+  </data>
+  <data name="Export_Proof_Number" xml:space="preserve">
+    <value>Étiquette {0} sur {1}</value>
+  </data>
+  <data name="Export_Proof_Separator" xml:space="preserve">
+    <value> · </value>
+  </data>
+  <data name="Export_Proof_Size" xml:space="preserve">
+    <value>{0} × {1} mm, {2} ppp</value>
+  </data>
+  <data name="Export_Setting_Bool" xml:space="preserve">
+    <value>Paramètre d’exportation « {0} » : « {1} » n’est ni true ni false.</value>
+  </data>
+  <data name="Export_Setting_Color" xml:space="preserve">
+    <value>Paramètre d’exportation « {0} » : « {1} » n’est pas une couleur (#RRGGBB).</value>
+  </data>
+  <data name="Export_Setting_Count" xml:space="preserve">
+    <value>Paramètre d’exportation « {0} » : « {1} » n’est pas un nombre entier de 1 à {2}.</value>
+  </data>
+  <data name="Export_Setting_Length" xml:space="preserve">
+    <value>Paramètre d’exportation « {0} » : « {1} » n’est pas une longueur de 0 à {2} mm.</value>
+  </data>
+  <data name="Export_Setting_Mode" xml:space="preserve">
+    <value>Le mode d’exportation « {0} » est inconnu (vector ou printed).</value>
+  </data>
+  <data name="Export_Setting_Orientation" xml:space="preserve">
+    <value>L’orientation « {0} » est inconnue (portrait ou landscape).</value>
+  </data>
+  <data name="Export_Setting_Sheet" xml:space="preserve">
+    <value>La feuille « {0} » est inconnue : label, single, {1} ou largeur x hauteur en mm (jusqu’à {2}).</value>
+  </data>
+  <data name="Export_Setting_Unknown" xml:space="preserve">
+    <value>Le paramètre d’exportation « {0} » est inconnu ({1}).</value>
+  </data>
+  <data name="Export_Setting_Unused" xml:space="preserve">
+    <value>Le paramètre d’exportation « {0} » n’a pas d’effet pour {1}.</value>
+  </data>
+  <data name="Export_Sheet_DoesNotFit" xml:space="preserve">
+    <value>Des étiquettes de {0} × {1} mm ne tiennent pas en {4} × {5} sur une feuille de {2} × {3} mm.</value>
+  </data>
+  <data name="Export_Svg_TextKept" xml:space="preserve">
+    <value>SVG : le texte dans la police « {0} » reste du texte (la police n’a pas pu être résolue) ; il ne s’affiche correctement que là où la police est installée.</value>
+  </data>
+  <data name="Export_TooManyLabels" xml:space="preserve">
+    <value>{0} étiquettes, c’est trop pour une exportation ({1} au maximum).</value>
+  </data>
+  <data name="Export_Ui_AllLabels" xml:space="preserve">
+    <value>Toutes les étiquettes du fichier</value>
+  </data>
+  <data name="Export_Ui_AsFormat" xml:space="preserve">
+    <value>En {0} …</value>
+  </data>
+  <data name="Export_Ui_Background" xml:space="preserve">
+    <value>Fond</value>
+  </data>
+  <data name="Export_Ui_Cancel" xml:space="preserve">
+    <value>Annuler</value>
+  </data>
+  <data name="Export_Ui_ColorRow" xml:space="preserve">
+    <value>Couleurs</value>
+  </data>
+  <data name="Export_Ui_Colors" xml:space="preserve">
+    <value>Couleurs personnalisées</value>
+  </data>
+  <data name="Export_Ui_Columns" xml:space="preserve">
+    <value>Colonnes</value>
+  </data>
+  <data name="Export_Ui_Copied" xml:space="preserve">
+    <value>L’étiquette est dans le presse-papiers en tant qu’image (trame d’impression).</value>
+  </data>
+  <data name="Export_Ui_CopyImage" xml:space="preserve">
+    <value>Copier en tant qu’image</value>
+  </data>
+  <data name="Export_Ui_CsvExported" xml:space="preserve">
+    <value>{0} variable(s) enregistrée(s) en liste CSV dans « {1} ».</value>
+  </data>
+  <data name="Export_Ui_CsvFileType" xml:space="preserve">
+    <value>Liste CSV</value>
+  </data>
+  <data name="Export_Ui_DataDefaultName" xml:space="preserve">
+    <value>Données</value>
+  </data>
+  <data name="Export_Ui_DataExportCsv" xml:space="preserve">
+    <value>Exporter les variables en liste CSV</value>
+  </data>
+  <data name="Export_Ui_DataExportIndependent" xml:space="preserve">
+    <value>Exporter les sources de données sans références</value>
+  </data>
+  <data name="Export_Ui_DataExported" xml:space="preserve">
+    <value>{0} source(s) de données exportée(s) vers « {1} ».</value>
+  </data>
+  <data name="Export_Ui_DataFileType" xml:space="preserve">
+    <value>Sources de données</value>
+  </data>
+  <data name="Export_Ui_DataImportReplace" xml:space="preserve">
+    <value>Importer les sources de données et remplacer</value>
+  </data>
+  <data name="Export_Ui_DataImported" xml:space="preserve">
+    <value>{0} source(s) de données ajoutée(s) et {1} remplacée(s) depuis « {2} ».</value>
+  </data>
+  <data name="Export_Ui_DataRenamed" xml:space="preserve">
+    <value>Renommées car le nom existe déjà avec un autre type : {0}.</value>
+  </data>
+  <data name="Export_Ui_DataSkipped" xml:space="preserve">
+    <value>Non exportées (font référence à d’autres sources de données) : {0}.</value>
+  </data>
+  <data name="Export_Ui_DataSkippedEntry" xml:space="preserve">
+    <value>{0} ({1})</value>
+  </data>
+  <data name="Export_Ui_Dialog" xml:space="preserve">
+    <value>Exporter</value>
+  </data>
+  <data name="Export_Ui_Done" xml:space="preserve">
+    <value>Exporté vers « {0} ».</value>
+  </data>
+  <data name="Export_Ui_DoneFiles" xml:space="preserve">
+    <value>{0} fichiers exportés vers « {1} ».</value>
+  </data>
+  <data name="Export_Ui_Dpi" xml:space="preserve">
+    <value>Résolution</value>
+  </data>
+  <data name="Export_Ui_DpiLabel" xml:space="preserve">
+    <value>Comme l’étiquette</value>
+  </data>
+  <data name="Export_Ui_Export" xml:space="preserve">
+    <value>Exporter …</value>
+  </data>
+  <data name="Export_Ui_Failed" xml:space="preserve">
+    <value>Non exporté : {0}</value>
+  </data>
+  <data name="Export_Ui_Foreground" xml:space="preserve">
+    <value>Impression</value>
+  </data>
+  <data name="Export_Ui_Format" xml:space="preserve">
+    <value>Format</value>
+  </data>
+  <data name="Export_Ui_GapX" xml:space="preserve">
+    <value>horizontal</value>
+  </data>
+  <data name="Export_Ui_GapY" xml:space="preserve">
+    <value>vertical</value>
+  </data>
+  <data name="Export_Ui_Gaps" xml:space="preserve">
+    <value>Espacements (mm)</value>
+  </data>
+  <data name="Export_Ui_Grid" xml:space="preserve">
+    <value>Étiquettes par planche</value>
+  </data>
+  <data name="Export_Ui_Hint" xml:space="preserve">
+    <value>Vectoriel : formes, codes-barres et texte nets à toute taille, polices incorporées. Tel qu’imprimé : exactement la trame 1 bit que l’imprimante imprime. Les champs vides reprennent la configuration de l’étiquette ou autant d’étiquettes qu’il en tient.</value>
+  </data>
+  <data name="Export_Ui_Landscape" xml:space="preserve">
+    <value>Paysage</value>
+  </data>
+  <data name="Export_Ui_MarginLeft" xml:space="preserve">
+    <value>gauche</value>
+  </data>
+  <data name="Export_Ui_MarginTop" xml:space="preserve">
+    <value>haut</value>
+  </data>
+  <data name="Export_Ui_Margins" xml:space="preserve">
+    <value>Marges (mm)</value>
+  </data>
+  <data name="Export_Ui_Menu" xml:space="preserve">
+    <value>Exporter</value>
+  </data>
+  <data name="Export_Ui_MenuTip" xml:space="preserve">
+    <value>Exporter en PDF, PNG ou SVG, ou copier en tant qu’image (Ctrl+E)</value>
+  </data>
+  <data name="Export_Ui_Mode" xml:space="preserve">
+    <value>Rendu</value>
+  </data>
+  <data name="Export_Ui_ModePrinted" xml:space="preserve">
+    <value>Tel qu’imprimé (trame 1 bit)</value>
+  </data>
+  <data name="Export_Ui_ModeVector" xml:space="preserve">
+    <value>Vectoriel (polices incorporées)</value>
+  </data>
+  <data name="Export_Ui_Outline" xml:space="preserve">
+    <value>Contour de chaque étiquette</value>
+  </data>
+  <data name="Export_Ui_PdfA" xml:space="preserve">
+    <value>PDF/A pour l’archivage</value>
+  </data>
+  <data name="Export_Ui_Proof" xml:space="preserve">
+    <value>Ligne d’épreuve (nom, taille, numéro, date)</value>
+  </data>
+  <data name="Export_Ui_Rows" xml:space="preserve">
+    <value>Lignes</value>
+  </data>
+  <data name="Export_Ui_Sheet" xml:space="preserve">
+    <value>Planche</value>
+  </data>
+  <data name="Export_Ui_SheetLabel" xml:space="preserve">
+    <value>Selon la configuration de l’étiquette</value>
+  </data>
+  <data name="Export_Ui_SheetSingle" xml:space="preserve">
+    <value>Une étiquette par page</value>
+  </data>
+  <data name="Export_Ui_Title" xml:space="preserve">
+    <value>Exporter</value>
+  </data>
+  <data name="Export_Values_Empty" xml:space="preserve">
+    <value>le fichier ne contient aucune valeur.</value>
+  </data>
+  <data name="Export_Values_Invalid" xml:space="preserve">
+    <value>Le fichier de valeurs « {0} » est inutilisable : {1}</value>
+  </data>
+  <data name="Export_Values_JsonShape" xml:space="preserve">
+    <value>le JSON doit être un objet de noms et de valeurs.</value>
+  </data>
+  <data name="Export_Values_JsonValue" xml:space="preserve">
+    <value>la valeur de « {0} » n’est ni un texte ni un nombre.</value>
+  </data>
+  <data name="Export_Values_LineInvalid" xml:space="preserve">
+    <value>la ligne {0} n’a pas la forme nom=valeur.</value>
+  </data>
+  <data name="Export_Values_Missing" xml:space="preserve">
+    <value>Le fichier de valeurs « {0} » n’existe pas.</value>
+  </data>
+  <data name="Export_Values_TooLarge" xml:space="preserve">
+    <value>Le fichier de valeurs « {0} » dépasse {1} Mo.</value>
+  </data>
+  <data name="Export_Values_Unreadable" xml:space="preserve">
+    <value>Impossible de lire le fichier de valeurs « {0} » : {1}</value>
+  </data>
+  <data name="Export_Values_Unused" xml:space="preserve">
+    <value>valeurs sans saisie ni compteur correspondant ignorées : {0}</value>
+  </data>
+  <data name="Export_Values_XmlNoName" xml:space="preserve">
+    <value>un élément « variable » n’a pas de nom.</value>
+  </data>
+  <data name="Export_WriteFailed" xml:space="preserve">
+    <value>Impossible d’écrire « {0} » : {1}</value>
+  </data>
+</root>

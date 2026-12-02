@@ -1,0 +1,311 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <!-- Spanisch (es): maschinell vorübersetzt (Claude, 2026-12-01), Fachbegriffe nach docs/glossary.csv.
+       NOCH NICHT GEGENGELESEN – vor dem ersten öffentlichen Release liest ein Muttersprachler jede Zeile gegen.
+       Schlüssel und Platzhalter wie in der englischen Datei; LocalizationTests prüft beides. -->
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Symbol_Library_safety" xml:space="preserve">
+    <value>Advertencia y seguridad</value>
+  </data>
+  <data name="Symbol_Library_electrical" xml:space="preserve">
+    <value>Electricidad e informática</value>
+  </data>
+  <data name="Symbol_Library_marks" xml:space="preserve">
+    <value>Marcas (visto, info)</value>
+  </data>
+  <data name="Symbol_Library_tools" xml:space="preserve">
+    <value>Herramientas</value>
+  </data>
+  <data name="Symbol_Library_building" xml:space="preserve">
+    <value>Edificio y salas</value>
+  </data>
+  <data name="Symbol_Library_communication" xml:space="preserve">
+    <value>Comunicación</value>
+  </data>
+  <data name="Symbol_warning_general" xml:space="preserve">
+    <value>Peligro general</value>
+  </data>
+  <data name="Symbol_warning_voltage" xml:space="preserve">
+    <value>Tensión eléctrica</value>
+  </data>
+  <data name="Symbol_warning_hot" xml:space="preserve">
+    <value>Superficie caliente</value>
+  </data>
+  <data name="Symbol_warning_laser" xml:space="preserve">
+    <value>Rayo láser</value>
+  </data>
+  <data name="Symbol_warning_crush" xml:space="preserve">
+    <value>Peligro de aplastamiento (mano)</value>
+  </data>
+  <data name="Symbol_warning_magnet" xml:space="preserve">
+    <value>Campo magnético</value>
+  </data>
+  <data name="Symbol_prohibited" xml:space="preserve">
+    <value>Prohibido</value>
+  </data>
+  <data name="Symbol_no_touching" xml:space="preserve">
+    <value>No tocar</value>
+  </data>
+  <data name="Symbol_read_manual" xml:space="preserve">
+    <value>Leer las instrucciones</value>
+  </data>
+  <data name="Symbol_wear_goggles" xml:space="preserve">
+    <value>Usar gafas de protección</value>
+  </data>
+  <data name="Symbol_plug" xml:space="preserve">
+    <value>Enchufe</value>
+  </data>
+  <data name="Symbol_socket" xml:space="preserve">
+    <value>Toma de corriente</value>
+  </data>
+  <data name="Symbol_network_port" xml:space="preserve">
+    <value>Puerto de red (LAN)</value>
+  </data>
+  <data name="Symbol_wifi" xml:space="preserve">
+    <value>Wi-Fi</value>
+  </data>
+  <data name="Symbol_usb" xml:space="preserve">
+    <value>Conector USB</value>
+  </data>
+  <data name="Symbol_fiber_optic" xml:space="preserve">
+    <value>Fibra óptica</value>
+  </data>
+  <data name="Symbol_server" xml:space="preserve">
+    <value>Servidor</value>
+  </data>
+  <data name="Symbol_earth" xml:space="preserve">
+    <value>Toma de tierra</value>
+  </data>
+  <data name="Symbol_fuse" xml:space="preserve">
+    <value>Fusible</value>
+  </data>
+  <data name="Symbol_battery" xml:space="preserve">
+    <value>Batería</value>
+  </data>
+  <data name="Symbol_power" xml:space="preserve">
+    <value>Encendido/apagado</value>
+  </data>
+  <data name="Symbol_lightning" xml:space="preserve">
+    <value>Electricidad (rayo)</value>
+  </data>
+  <data name="Symbol_monitor" xml:space="preserve">
+    <value>Monitor</value>
+  </data>
+  <data name="Symbol_light_bulb" xml:space="preserve">
+    <value>Bombilla</value>
+  </data>
+  <data name="Symbol_check" xml:space="preserve">
+    <value>Marca de verificación</value>
+  </data>
+  <data name="Symbol_check_circle" xml:space="preserve">
+    <value>Marca de verificación en círculo</value>
+  </data>
+  <data name="Symbol_cross" xml:space="preserve">
+    <value>Cruz</value>
+  </data>
+  <data name="Symbol_cross_circle" xml:space="preserve">
+    <value>Cruz en círculo</value>
+  </data>
+  <data name="Symbol_info" xml:space="preserve">
+    <value>Información</value>
+  </data>
+  <data name="Symbol_question" xml:space="preserve">
+    <value>Signo de interrogación</value>
+  </data>
+  <data name="Symbol_attention" xml:space="preserve">
+    <value>Atención (signo de exclamación)</value>
+  </data>
+  <data name="Symbol_plus_circle" xml:space="preserve">
+    <value>Más en círculo</value>
+  </data>
+  <data name="Symbol_star" xml:space="preserve">
+    <value>Estrella</value>
+  </data>
+  <data name="Symbol_flag" xml:space="preserve">
+    <value>Bandera</value>
+  </data>
+  <data name="Symbol_wrench" xml:space="preserve">
+    <value>Llave fija</value>
+  </data>
+  <data name="Symbol_screwdriver" xml:space="preserve">
+    <value>Destornillador</value>
+  </data>
+  <data name="Symbol_hammer" xml:space="preserve">
+    <value>Martillo</value>
+  </data>
+  <data name="Symbol_gear" xml:space="preserve">
+    <value>Engranaje (ajustes)</value>
+  </data>
+  <data name="Symbol_ruler" xml:space="preserve">
+    <value>Regla</value>
+  </data>
+  <data name="Symbol_toolbox" xml:space="preserve">
+    <value>Caja de herramientas</value>
+  </data>
+  <data name="Symbol_house" xml:space="preserve">
+    <value>Casa</value>
+  </data>
+  <data name="Symbol_door" xml:space="preserve">
+    <value>Puerta</value>
+  </data>
+  <data name="Symbol_stairs" xml:space="preserve">
+    <value>Escalera</value>
+  </data>
+  <data name="Symbol_elevator" xml:space="preserve">
+    <value>Ascensor</value>
+  </data>
+  <data name="Symbol_key" xml:space="preserve">
+    <value>Llave</value>
+  </data>
+  <data name="Symbol_lock" xml:space="preserve">
+    <value>Cerrado (candado)</value>
+  </data>
+  <data name="Symbol_lock_open" xml:space="preserve">
+    <value>Abierto (candado)</value>
+  </data>
+  <data name="Symbol_phone" xml:space="preserve">
+    <value>Teléfono</value>
+  </data>
+  <data name="Symbol_mobile_phone" xml:space="preserve">
+    <value>Teléfono móvil</value>
+  </data>
+  <data name="Symbol_mail" xml:space="preserve">
+    <value>Correo (sobre)</value>
+  </data>
+  <data name="Symbol_at_sign" xml:space="preserve">
+    <value>Arroba (correo electrónico)</value>
+  </data>
+  <data name="Symbol_chat" xml:space="preserve">
+    <value>Bocadillo (chat)</value>
+  </data>
+  <data name="Symbol_location" xml:space="preserve">
+    <value>Ubicación (chincheta)</value>
+  </data>
+  <data name="Symbol_clock" xml:space="preserve">
+    <value>Reloj</value>
+  </data>
+  <data name="Symbol_calendar" xml:space="preserve">
+    <value>Calendario</value>
+  </data>
+  <data name="Symbol_globe" xml:space="preserve">
+    <value>Globo (web)</value>
+  </data>
+  <data name="Symbol_person" xml:space="preserve">
+    <value>Persona</value>
+  </data>
+  <data name="Symbol_arrow_up_right" xml:space="preserve">
+    <value>Flecha arriba a la derecha</value>
+  </data>
+  <data name="Symbol_arrow_down_right" xml:space="preserve">
+    <value>Flecha abajo a la derecha</value>
+  </data>
+  <data name="Symbol_arrow_down_left" xml:space="preserve">
+    <value>Flecha abajo a la izquierda</value>
+  </data>
+  <data name="Symbol_arrow_up_left" xml:space="preserve">
+    <value>Flecha arriba a la izquierda</value>
+  </data>
+  <data name="Symbol_rotate_right" xml:space="preserve">
+    <value>Girar en sentido horario</value>
+  </data>
+  <data name="Symbol_rotate_left" xml:space="preserve">
+    <value>Girar en sentido antihorario</value>
+  </data>
+  <data name="Symbol_do_not_stack" xml:space="preserve">
+    <value>No apilar</value>
+  </data>
+  <data name="Symbol_keep_from_heat" xml:space="preserve">
+    <value>Proteger del calor</value>
+  </data>
+  <data name="Symbol_no_hooks" xml:space="preserve">
+    <value>No usar ganchos</value>
+  </data>
+  <data name="Symbol_temperature_limit" xml:space="preserve">
+    <value>Límites de temperatura</value>
+  </data>
+  <data name="Symbol_waste_bin" xml:space="preserve">
+    <value>Papelera</value>
+  </data>
+  <data name="Symbol_no_household_waste" xml:space="preserve">
+    <value>No tirar a la basura doméstica</value>
+  </data>
+  <data name="Symbol_compost" xml:space="preserve">
+    <value>Compostable (hoja)</value>
+  </data>
+  <data name="Symbol_Picker_Title" xml:space="preserve">
+    <value>Insertar símbolo</value>
+  </data>
+  <data name="Symbol_Picker_ReplaceTitle" xml:space="preserve">
+    <value>Elegir símbolo</value>
+  </data>
+  <data name="Symbol_Picker_Search" xml:space="preserve">
+    <value>Buscar por nombre en cualquier idioma …</value>
+  </data>
+  <data name="Symbol_Picker_SearchName" xml:space="preserve">
+    <value>Buscar símbolos</value>
+  </data>
+  <data name="Symbol_Picker_All" xml:space="preserve">
+    <value>Todos los símbolos</value>
+  </data>
+  <data name="Symbol_Picker_Categories" xml:space="preserve">
+    <value>Categorías</value>
+  </data>
+  <data name="Symbol_Picker_None" xml:space="preserve">
+    <value>No se encontró ningún símbolo. Pruebe con otra palabra: valen los nombres en todos los idiomas de Plakette.</value>
+  </data>
+  <data name="Symbol_Picker_Results" xml:space="preserve">
+    <value>{0} símbolos</value>
+  </data>
+  <data name="Symbol_Picker_Size" xml:space="preserve">
+    <value>Tamaño (mm)</value>
+  </data>
+  <data name="Symbol_Picker_SizeHint" xml:space="preserve">
+    <value>Longitud del lado del cuadrado. Para esta etiqueta ({0} × {1} mm) se proponen {2} mm.</value>
+  </data>
+  <data name="Symbol_Picker_Look" xml:space="preserve">
+    <value>Apariencia</value>
+  </data>
+  <data name="Symbol_Picker_Black" xml:space="preserve">
+    <value>Negro</value>
+  </data>
+  <data name="Symbol_Picker_WhiteOnBlack" xml:space="preserve">
+    <value>Blanco sobre fondo negro</value>
+  </data>
+  <data name="Symbol_Picker_WhiteOnBlackTip" xml:space="preserve">
+    <value>Inserta un rectángulo relleno de negro con el símbolo invertido encima, como un grupo. Se imprime igual en todos los lenguajes de impresora.</value>
+  </data>
+  <data name="Symbol_Picker_Insert" xml:space="preserve">
+    <value>Insertar</value>
+  </data>
+  <data name="Symbol_Picker_Apply" xml:space="preserve">
+    <value>Aplicar</value>
+  </data>
+  <data name="Symbol_Picker_Note" xml:space="preserve">
+    <value>Todos los símbolos son dibujos propios de Plakette. No son señales de seguridad normalizadas (ISO 7010) ni marcas de manipulación (ISO 780); cuando una norma exija tal señal, compruebe la etiqueta impresa con la norma.</value>
+  </data>
+  <data name="Symbol_Props_Choose" xml:space="preserve">
+    <value>Elegir símbolo …</value>
+  </data>
+  <data name="Symbol_Props_ChooseTip" xml:space="preserve">
+    <value>Elegir otro símbolo de la biblioteca, con búsqueda y vista previa; la posición, el tamaño y el color se mantienen.</value>
+  </data>
+  <data name="Symbol_History_Replace" xml:space="preserve">
+    <value>Cambiar símbolo</value>
+  </data>
+  <data name="Symbol_History_Insert" xml:space="preserve">
+    <value>Insertar símbolo «{0}»</value>
+  </data>
+  <data name="Symbol_Error_ItemGone" xml:space="preserve">
+    <value>El símbolo ya no existe (la etiqueta se modificó mientras la biblioteca estaba abierta). No se ha cambiado nada.</value>
+  </data>
+  <data name="Symbol_Demo_Text" xml:space="preserve">
+    <value>Sala de servidores 2 · panel de parcheo A</value>
+  </data>
+  <data name="Symbol_Picker_ResultOne" xml:space="preserve">
+    <value>1 símbolo</value>
+  </data>
+</root>

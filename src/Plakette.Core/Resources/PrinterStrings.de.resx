@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Printers_Demo_Name" xml:space="preserve">
+    <value>Demo-Drucker (Datei)</value>
+  </data>
+  <data name="Printers_Kind_File" xml:space="preserve">
+    <value>Datei</value>
+  </data>
+  <data name="Printers_Kind_Network" xml:space="preserve">
+    <value>Netzwerk</value>
+  </data>
+  <data name="Printers_Kind_System" xml:space="preserve">
+    <value>System-Warteschlange</value>
+  </data>
+  <data name="Printers_None" xml:space="preserve">
+    <value>Kein Drucker</value>
+  </data>
+  <data name="Printers_Platform_Unsupported" xml:space="preserve">
+    <value>Drucken über System-Warteschlangen ist unter {0} nicht verfügbar.</value>
+  </data>
+  <data name="Printers_SetUp" xml:space="preserve">
+    <value>Drucker einrichten</value>
+  </data>
+  <data name="Transport_Queue_Missing" xml:space="preserve">
+    <value>Für diesen Drucker ist keine System-Warteschlange eingetragen.</value>
+  </data>
+  <data name="Transport_Network_InvalidAddress" xml:space="preserve">
+    <value>„{0}“ ist keine gültige Netzwerkadresse – erlaubt sind Host, Host:Port oder [IPv6]:Port mit einem Port von 1 bis 65535.</value>
+  </data>
+  <data name="Transport_Network_HostNotFound" xml:space="preserve">
+    <value>Die Druckeradresse „{0}“ wurde nicht gefunden (Name im Netzwerk unbekannt).</value>
+  </data>
+  <data name="Transport_Network_Refused" xml:space="preserve">
+    <value>Der Drucker {0} hat die Verbindung abgelehnt – Adresse und Port prüfen und ob der Drucker eingeschaltet ist.</value>
+  </data>
+  <data name="Transport_Network_Unreachable" xml:space="preserve">
+    <value>Der Drucker {0} ist über das Netzwerk nicht erreichbar.</value>
+  </data>
+  <data name="Transport_Network_Timeout" xml:space="preserve">
+    <value>Der Drucker {0} hat nicht innerhalb von {1} Sekunden geantwortet.</value>
+  </data>
+  <data name="Transport_Network_ConnectionLost" xml:space="preserve">
+    <value>Die Verbindung zum Drucker {0} wurde beim Senden unterbrochen.</value>
+  </data>
+  <data name="Transport_Network_Failed" xml:space="preserve">
+    <value>Senden an den Drucker {0} fehlgeschlagen: {1} (Fehler {2}).</value>
+  </data>
+  <data name="Transport_File_NoPath" xml:space="preserve">
+    <value>Für diesen Drucker ist kein Dateipfad eingetragen.</value>
+  </data>
+  <data name="Transport_File_FolderMissing" xml:space="preserve">
+    <value>Der Ordner „{0}“ existiert nicht.</value>
+  </data>
+  <data name="Transport_File_IsLabelFile" xml:space="preserve">
+    <value>ZPL wird nie in eine Etikettdatei (.plakette) geschrieben („{0}“) – eine Datei mit der Endung .zpl wählen.</value>
+  </data>
+  <data name="Transport_File_Failed" xml:space="preserve">
+    <value>Die Datei „{0}“ konnte nicht geschrieben werden: {1}</value>
+  </data>
+  <data name="Spooler_QueueNotFound" xml:space="preserve">
+    <value>Die System-Warteschlange „{0}“ gibt es nicht (Fehler {1}).</value>
+  </data>
+  <data name="Spooler_AccessDenied" xml:space="preserve">
+    <value>Zugriff auf die System-Warteschlange „{0}“ verweigert (Fehler {1}).</value>
+  </data>
+  <data name="Spooler_OpenFailed" xml:space="preserve">
+    <value>Die System-Warteschlange „{0}“ konnte nicht geöffnet werden: {1} (Fehler {2}).</value>
+  </data>
+  <data name="Spooler_ServiceNotRunning" xml:space="preserve">
+    <value>Der Windows-Druckdienst (Druckwarteschlange) läuft nicht – er ist vermutlich abgestürzt. Starten Sie ihn neu (Dienste › Druckwarteschlange) und löschen Sie vorher offene Aufträge (die Dateien im Ordner {0}, nur mit Administratorrechten), sonst werden sie erneut gedruckt.</value>
+  </data>
+  <data name="Spooler_StartFailed" xml:space="preserve">
+    <value>Der Druckauftrag konnte auf „{0}“ nicht gestartet werden: {1} (Fehler {2}).</value>
+  </data>
+  <data name="Spooler_WriteFailed" xml:space="preserve">
+    <value>Senden an die System-Warteschlange „{0}“ fehlgeschlagen: {1} (Fehler {2}).</value>
+  </data>
+  <data name="Spooler_EndFailed" xml:space="preserve">
+    <value>Der Druckauftrag auf „{0}“ konnte nicht abgeschlossen werden: {1} (Fehler {2}).</value>
+  </data>
+  <data name="Spooler_ListFailed" xml:space="preserve">
+    <value>Die System-Warteschlangen konnten nicht aufgelistet werden: {0} (Fehler {1}).</value>
+  </data>
+  <data name="Cups_NotInstalled" xml:space="preserve">
+    <value>System-Warteschlangen unter {0} brauchen CUPS (die Befehle lp und lpstat wurden nicht gefunden) – Netzwerkdrucker und Dateien brauchen es nicht.</value>
+  </data>
+  <data name="Cups_StartFailed" xml:space="preserve">
+    <value>Der Befehl „{0}“ konnte nicht gestartet werden: {1}</value>
+  </data>
+  <data name="Cups_Timeout" xml:space="preserve">
+    <value>Der Befehl „{0}“ wurde nicht innerhalb von {1} Sekunden fertig.</value>
+  </data>
+  <data name="Cups_SendFailed" xml:space="preserve">
+    <value>CUPS hat den Druckauftrag für „{0}“ nicht angenommen: {1} (Exitcode {2}).</value>
+  </data>
+  <data name="Cups_ListFailed" xml:space="preserve">
+    <value>Die CUPS-Warteschlangen konnten nicht aufgelistet werden: {0} (Exitcode {1}).</value>
+  </data>
+  <data name="Cups_NoDetails" xml:space="preserve">
+    <value>keine weiteren Angaben</value>
+  </data>
+  <data name="Cups_InvalidQueueName" xml:space="preserve">
+    <value>„{0}“ ist kein gültiger Name für eine CUPS-Warteschlange.</value>
+  </data>
+  <data name="Cups_SchedulerNotRunning" xml:space="preserve">
+    <value>Der CUPS-Druckdienst (cupsd) läuft nicht – System-Warteschlangen unter {0} gibt es erst, wenn er gestartet ist.</value>
+  </data>
+  <data name="Transport_Network_ResetAfterSend" xml:space="preserve">
+    <value>Der Drucker {0} hat die Verbindung nach dem Senden zurückgesetzt – ob der Auftrag vollständig angekommen ist, ist unklar. Bitte am Drucker prüfen, bevor erneut gedruckt wird.</value>
+  </data>
+  <data name="Printers_Section_List" xml:space="preserve">
+    <value>Eingerichtete Drucker</value>
+  </data>
+  <data name="Printers_Section_Add" xml:space="preserve">
+    <value>Drucker hinzufügen</value>
+  </data>
+  <data name="Printers_Empty_Title" xml:space="preserve">
+    <value>Noch kein Drucker eingerichtet</value>
+  </data>
+  <data name="Printers_Empty_Text" xml:space="preserve">
+    <value>Unten eine System-Warteschlange, einen Netzwerkdrucker oder eine Datei hinzufügen. Plakette erzeugt das ZPL selbst – ein Druckertreiber ist nicht nötig.</value>
+  </data>
+  <data name="Printers_Name" xml:space="preserve">
+    <value>Name des Druckers</value>
+  </data>
+  <data name="Printers_NameTip" xml:space="preserve">
+    <value>Name in Plakette – mit der Eingabetaste oder beim Verlassen des Feldes gespeichert.</value>
+  </data>
+  <data name="Printers_NameEmpty" xml:space="preserve">
+    <value>Ein Drucker braucht einen Namen – der bisherige Name bleibt.</value>
+  </data>
+  <data name="Printers_Default" xml:space="preserve">
+    <value>Standard</value>
+  </data>
+  <data name="Printers_SetDefault" xml:space="preserve">
+    <value>Als Standard festlegen</value>
+  </data>
+  <data name="Printers_SetDefaultTip" xml:space="preserve">
+    <value>Plakette druckt auf dem Standarddrucker, wenn kein anderer gewählt ist; die Statuskarte zeigt ihn.</value>
+  </data>
+  <data name="Printers_DefaultSet" xml:space="preserve">
+    <value>„{0}“ ist jetzt der Standarddrucker.</value>
+  </data>
+  <data name="Printers_Resolution" xml:space="preserve">
+    <value>Auflösung</value>
+  </data>
+  <data name="Printers_Dpi" xml:space="preserve">
+    <value>{0} dpi</value>
+  </data>
+  <data name="Printers_Target" xml:space="preserve">
+    <value>{0} · {1}</value>
+  </data>
+  <data name="Printers_DpiMismatch" xml:space="preserve">
+    <value>Etikett ist für {0} dpi angelegt, Drucker hat {1} dpi</value>
+  </data>
+  <data name="Printers_DpiMismatchTip" xml:space="preserve">
+    <value>Gedruckt wird mit der Auflösung des Etiketts – auf diesem Drucker erscheint es deshalb in anderer Größe. Die Auflösung lässt sich im Designer ändern (Etiketteneigenschaften).</value>
+  </data>
+  <data name="Printers_Test" xml:space="preserve">
+    <value>Testetikett drucken</value>
+  </data>
+  <data name="Printers_TestTip" xml:space="preserve">
+    <value>Sendet ein kleines, festes Testetikett (50 × 25 mm, {0} dpi) an diesen Drucker</value>
+  </data>
+  <data name="Printers_TestBusy" xml:space="preserve">
+    <value>Wird gedruckt …</value>
+  </data>
+  <data name="Printers_TestResult" xml:space="preserve">
+    <value>Testetikett: {0}</value>
+  </data>
+  <data name="Printers_TestLabel_Title" xml:space="preserve">
+    <value>Plakette-Testetikett</value>
+  </data>
+  <data name="Printers_TestLabel_Details" xml:space="preserve">
+    <value>{0} dpi · {1}</value>
+  </data>
+  <data name="Printers_Remove" xml:space="preserve">
+    <value>Entfernen</value>
+  </data>
+  <data name="Printers_RemoveTip" xml:space="preserve">
+    <value>„{0}“ aus den Druckern entfernen</value>
+  </data>
+  <data name="Printers_RemoveTitle" xml:space="preserve">
+    <value>Drucker entfernen?</value>
+  </data>
+  <data name="Printers_RemoveQuestion" xml:space="preserve">
+    <value>„{0}“ wird aus den in Plakette eingerichteten Druckern entfernt. Etiketten, Dateien und der Drucker selbst bleiben unverändert.</value>
+  </data>
+  <data name="Printers_Removed" xml:space="preserve">
+    <value>„{0}“ wurde entfernt.</value>
+  </data>
+  <data name="Printers_Added" xml:space="preserve">
+    <value>„{0}“ wurde hinzugefügt.</value>
+  </data>
+  <data name="Printers_AlreadySetUp" xml:space="preserve">
+    <value>„{0}“ ist schon als „{1}“ eingerichtet.</value>
+  </data>
+  <data name="Printers_Add" xml:space="preserve">
+    <value>Hinzufügen</value>
+  </data>
+  <data name="Printers_System_Text" xml:space="preserve">
+    <value>Ein im Betriebssystem eingerichteter Drucker (Windows-Spooler oder CUPS). Plakette sendet das ZPL unverändert (roh).</value>
+  </data>
+  <data name="Printers_System_Choose" xml:space="preserve">
+    <value>System-Warteschlange wählen</value>
+  </data>
+  <data name="Printers_System_Loading" xml:space="preserve">
+    <value>System-Warteschlangen werden gelesen …</value>
+  </data>
+  <data name="Printers_System_Empty" xml:space="preserve">
+    <value>Auf diesem Computer wurden keine System-Warteschlangen gefunden.</value>
+  </data>
+  <data name="Printers_System_Refresh" xml:space="preserve">
+    <value>Liste neu lesen</value>
+  </data>
+  <data name="Printers_System_IsDefault" xml:space="preserve">
+    <value>{0} (Standard des Systems)</value>
+  </data>
+  <data name="Printers_Network_Title" xml:space="preserve">
+    <value>Netzwerkdrucker</value>
+  </data>
+  <data name="Printers_Network_Text" xml:space="preserve">
+    <value>Ein Drucker mit eigenem Netzwerkanschluss. Plakette sendet das ZPL über TCP, an Port 9100, wenn kein anderer angegeben ist.</value>
+  </data>
+  <data name="Printers_Network_Host" xml:space="preserve">
+    <value>Host-Name oder IP-Adresse</value>
+  </data>
+  <data name="Printers_Network_HostPlaceholder" xml:space="preserve">
+    <value>z. B. 192.168.1.50 oder drucker.local</value>
+  </data>
+  <data name="Printers_Network_Port" xml:space="preserve">
+    <value>Port</value>
+  </data>
+  <data name="Printers_Network_HostMissing" xml:space="preserve">
+    <value>Bitte Host-Namen oder IP-Adresse des Druckers eingeben.</value>
+  </data>
+  <data name="Printers_File_Title" xml:space="preserve">
+    <value>ZPL-Datei</value>
+  </data>
+  <data name="Printers_File_Text" xml:space="preserve">
+    <value>Schreibt das ZPL in eine Datei statt an einen Drucker – zum Testen oder für andere Programme. Jeder Druck ersetzt die Datei.</value>
+  </data>
+  <data name="Printers_File_Path" xml:space="preserve">
+    <value>Pfad der .zpl-Datei</value>
+  </data>
+  <data name="Printers_File_Browse" xml:space="preserve">
+    <value>Durchsuchen …</value>
+  </data>
+  <data name="Printers_File_DialogTitle" xml:space="preserve">
+    <value>Datei für die ZPL-Ausgabe wählen</value>
+  </data>
+  <data name="Printers_File_SuggestedName" xml:space="preserve">
+    <value>etiketten.zpl</value>
+  </data>
+  <data name="Printers_File_PathMissing" xml:space="preserve">
+    <value>Bitte den Pfad der .zpl-Datei eingeben.</value>
+  </data>
+  <data name="Printers_File_PathInvalid" xml:space="preserve">
+    <value>„{0}“ ist kein gültiger Dateipfad.</value>
+  </data>
+  <data name="Printers_File_IsFolder" xml:space="preserve">
+    <value>„{0}“ ist ein Ordner – bitte den Pfad einer Datei eingeben, z. B. mit „.zpl“ am Ende.</value>
+  </data>
+  <data name="Printers_Demo_PlatformName" xml:space="preserve">
+    <value>Demo</value>
+  </data>
+  <data name="Printers_Demo_QueueShipping" xml:space="preserve">
+    <value>Etikettendrucker Versand</value>
+  </data>
+  <data name="Printers_Demo_QueueStock" xml:space="preserve">
+    <value>Etikettendrucker Lager</value>
+  </data>
+  <data name="Printers_Demo_NoSend" xml:space="preserve">
+    <value>Demo-Warteschlangen drucken nicht – es gibt sie nur für die Screenshots.</value>
+  </data>
+  <data name="Printers_File_PathRelative" xml:space="preserve">
+    <value>„{0}“ ist kein vollständiger Pfad – bitte den ganzen Pfad mit Laufwerk bzw. ab „/“ eingeben, z. B. über „Durchsuchen“.</value>
+  </data>
+  <data name="Printers_Demo_NetworkName" xml:space="preserve">
+    <value>Etikettendrucker Büro</value>
+  </data>
+  <data name="Printers_TestCancelled" xml:space="preserve">
+    <value>Das Testetikett wurde abgebrochen. Ein Teil davon kann den Drucker schon erreicht haben.</value>
+  </data>
+</root>

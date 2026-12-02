@@ -1,0 +1,186 @@
+<!-- SPDX-License-Identifier: MIT -->
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:print="clr-namespace:Plakette.UI.Print"
+             xmlns:l="clr-namespace:Plakette.Core.Resources;assembly=Plakette.Core"
+             x:Class="Plakette.UI.Pages.PrintPage">
+    <ScrollViewer x:Name="Scroller" Classes="page">
+        <StackPanel MaxWidth="1000">
+
+            <!-- ========== Drucker, Menge, Kopien ========== -->
+            <Border x:Name="OptionsCard" Classes="card" Padding="16,12,16,14">
+                <StackPanel>
+                    <Grid ColumnDefinitions="*,Auto,Auto" RowDefinitions="Auto,Auto">
+                        <TextBlock Text="{x:Static l:PrintStrings.Print_Page_Printer}" Classes="caption" Margin="0,0,0,4"/>
+                        <TextBlock Grid.Column="1" Text="{x:Static l:PrintStrings.Print_Page_Quantity}" Classes="caption" Margin="16,0,0,4"/>
+                        <TextBlock Grid.Column="2" Text="{x:Static l:PrintStrings.Print_Page_Copies}" Classes="caption" Margin="16,0,0,4"/>
+                        <ComboBox x:Name="PrinterBox" Grid.Row="1" HorizontalAlignment="Stretch" MinWidth="200" MinHeight="44"
+                                  PlaceholderText="{x:Static l:PrinterStrings.Printers_None}" SelectionChanged="Printer_SelectionChanged"
+                                  AutomationProperties.Name="{x:Static l:PrintStrings.Print_Page_Printer}">
+                            <ComboBox.ItemTemplate>
+                                <DataTemplate x:DataType="print:PrinterChoice">
+                                    <StackPanel>
+                                        <TextBlock Text="{Binding Label}" TextTrimming="CharacterEllipsis"/>
+                                        <TextBlock Text="{Binding Detail}" Classes="caption" TextTrimming="CharacterEllipsis" TextWrapping="NoWrap"/>
+                                    </StackPanel>
+                                </DataTemplate>
+                            </ComboBox.ItemTemplate>
+                        </ComboBox>
+                        <NumericUpDown x:Name="QuantityBox" Grid.Row="1" Grid.Column="1" Width="140" Margin="16,0,0,0" VerticalAlignment="Center"
+                                       Minimum="1" Maximum="99999" Increment="1" Value="1" FormatString="0"
+                                       AutomationProperties.Name="{x:Static l:PrintStrings.Print_Page_Quantity}"/>
+                        <NumericUpDown x:Name="CopiesBox" Grid.Row="1" Grid.Column="2" Width="140" Margin="16,0,0,0" VerticalAlignment="Center"
+                                       Minimum="1" Maximum="999" Increment="1" Value="1" FormatString="0"
+                                       AutomationProperties.Name="{x:Static l:PrintStrings.Print_Page_Copies}"/>
+                    </Grid>
+                    <!-- B10: Mengenart, weitere Mengen, Einstellungen nur für diesen Auftrag, Store/Recall (PrintPage.Job.cs) -->
+                    <ContentControl x:Name="JobHost" Focusable="False"/>
+                    <TextBlock x:Name="AmountError" Classes="caption" Margin="0,8,0,0" IsVisible="False"
+                               Foreground="{DynamicResource SystemFillColorCriticalBrush}"/>
+                    <!-- Drucker hat ein anderes dpi als das Etikett: gedruckt wird mit dem dpi des Etiketts -->
+                    <Grid x:Name="DpiNotice" ColumnDefinitions="Auto,*" Margin="0,10,0,0" IsVisible="False">
+                        <TextBlock Text="&#xE7BA;" Classes="icon" FontSize="14" Margin="0,1,10,0" VerticalAlignment="Top"
+                                   Foreground="{DynamicResource SystemFillColorCautionBrush}"/>
+                        <TextBlock x:Name="DpiText" Grid.Column="1" Classes="caption" FontSize="13"/>
+                    </Grid>
+                </StackPanel>
+            </Border>
+
+            <!-- ========== Kein Drucker eingerichtet ========== -->
+            <Border x:Name="NoPrinterNotice" Classes="card caution" IsVisible="False">
+                <Grid ColumnDefinitions="Auto,*,Auto">
+                    <TextBlock Text="&#xE7BA;" Classes="icon" Foreground="{DynamicResource SystemFillColorCautionBrush}" Margin="0,0,14,0"/>
+                    <StackPanel Grid.Column="1" VerticalAlignment="Center">
+                        <TextBlock Text="{x:Static l:PrintStrings.Print_Page_NoPrinterTitle}" Classes="bodyStrong"/>
+                        <TextBlock x:Name="NoPrinterText" Text="{x:Static l:PrintStrings.Print_Page_NoPrinterText}" Classes="caption" FontSize="13" Margin="0,2,0,0"/>
+                    </StackPanel>
+                    <Button x:Name="SetUpPrinterButton" Grid.Column="2" Margin="14,0,0,0" VerticalAlignment="Center" Click="SetUpPrinter_Click"
+                            AutomationProperties.Name="{x:Static l:PrinterStrings.Printers_SetUp}">
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="&#xE7F4;" Classes="glyph"/>
+                            <TextBlock Text="{x:Static l:PrinterStrings.Printers_SetUp}" VerticalAlignment="Center"/>
+                        </StackPanel>
+                    </Button>
+                </Grid>
+            </Border>
+
+            <!-- ========== B19: Nur-lesen-Modus, Freigabesperre (UI/Production/PrintPage.Production.cs) ========== -->
+            <Border x:Name="ProductionNotice" Classes="card caution" IsVisible="False">
+                <Grid ColumnDefinitions="Auto,*,Auto">
+                    <TextBlock Text="&#xE7BA;" Classes="icon" Foreground="{DynamicResource SystemFillColorCautionBrush}" Margin="0,0,14,0"/>
+                    <TextBlock x:Name="ProductionNoticeText" Grid.Column="1" Classes="caption" FontSize="13" TextWrapping="Wrap" VerticalAlignment="Center"/>
+                    <Button Grid.Column="2" Margin="14,0,0,0" VerticalAlignment="Center" Click="History_Click"
+                            AutomationProperties.Name="{x:Static l:ProductionStrings.Production_Nav_History}">
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="&#xE81C;" Classes="glyph"/>
+                            <TextBlock Text="{x:Static l:ProductionStrings.Production_Nav_History}" VerticalAlignment="Center"/>
+                        </StackPanel>
+                    </Button>
+                </Grid>
+            </Border>
+
+            <!-- ========== Drucken, Als ZPL speichern ========== -->
+            <Grid ColumnDefinitions="*,Auto,Auto,Auto,Auto" Margin="2,8,0,4">
+                <StackPanel VerticalAlignment="Center" Margin="0,0,12,0">
+                    <TextBlock x:Name="SummaryText" Classes="caption" FontSize="13"/>
+                    <ProgressBar x:Name="BusyBar" IsIndeterminate="True" IsVisible="False" Margin="0,6,0,0" MaxWidth="260" HorizontalAlignment="Left"/>
+                </StackPanel>
+                <!-- B13: Druck nach PDF umleiten (derselbe Auftrag als PDF) -->
+                <Button x:Name="SavePdfButton" Grid.Column="1" Margin="0,0,8,0" VerticalAlignment="Center" Click="SavePdf_Click"
+                        AutomationProperties.Name="{x:Static l:ExportStrings.Export_Print_SavePdf}">
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock Text="&#xE74E;" Classes="glyph"/>
+                        <TextBlock Text="{x:Static l:ExportStrings.Export_Print_SavePdf}" VerticalAlignment="Center"/>
+                    </StackPanel>
+                </Button>
+                <Button x:Name="SaveZplButton" Grid.Column="2" VerticalAlignment="Center" Click="SaveZpl_Click"
+                        AutomationProperties.Name="{x:Static l:PrintStrings.Print_Page_SaveZpl}">
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock Text="&#xE74E;" Classes="glyph"/>
+                        <TextBlock x:Name="SaveZplText" Text="{x:Static l:PrintStrings.Print_Page_SaveZpl}" VerticalAlignment="Center"/>
+                    </StackPanel>
+                </Button>
+                <Button x:Name="CancelButton" Grid.Column="3" Margin="8,0,0,0" VerticalAlignment="Center" IsVisible="False" Click="Cancel_Click"
+                        AutomationProperties.Name="{x:Static l:PrintStrings.Print_Page_Cancel}">
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock Text="&#xE711;" Classes="glyph"/>
+                        <TextBlock Text="{x:Static l:PrintStrings.Print_Page_Cancel}" VerticalAlignment="Center"/>
+                    </StackPanel>
+                </Button>
+                <Button x:Name="PrintButton" Grid.Column="4" Classes="accent" Margin="8,0,0,0" MinWidth="120" VerticalAlignment="Center" Click="Print_Click"
+                        AutomationProperties.Name="{x:Static l:PrintStrings.Print_Page_Print}">
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock Text="&#xE768;" Classes="glyph"/>
+                        <TextBlock Text="{x:Static l:PrintStrings.Print_Page_Print}" VerticalAlignment="Center"/>
+                    </StackPanel>
+                </Button>
+            </Grid>
+
+            <!-- ========== Fehler, die nicht an einer Eingabekarte stehen ========== -->
+            <Border x:Name="ErrorCard" Classes="card" Margin="0,8,0,4" IsVisible="False"
+                    Background="{DynamicResource SystemFillColorCriticalBackgroundBrush}">
+                <Grid ColumnDefinitions="Auto,*">
+                    <TextBlock Text="&#xE783;" Classes="icon" Foreground="{DynamicResource SystemFillColorCriticalBrush}" Margin="0,1,14,0" VerticalAlignment="Top"/>
+                    <StackPanel Grid.Column="1">
+                        <TextBlock Text="{x:Static l:PrintStrings.Print_Page_ErrorsTitle}" Classes="bodyStrong"/>
+                        <ItemsControl x:Name="ErrorList" Margin="0,4,0,0" Focusable="False">
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate x:DataType="x:String">
+                                    <Grid ColumnDefinitions="Auto,*" Margin="0,2,0,0">
+                                        <TextBlock Text="•" Classes="caption" FontSize="13" Margin="0,0,8,0"/>
+                                        <TextBlock Grid.Column="1" Text="{Binding}" Classes="caption" FontSize="13"/>
+                                    </Grid>
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                    </StackPanel>
+                </Grid>
+            </Border>
+
+            <!-- ========== Vorschau (links) und Eingaben (rechts) ========== -->
+            <Grid ColumnDefinitions="3*,2*">
+                <StackPanel Margin="0,0,16,0">
+                    <Grid ColumnDefinitions="*,Auto,Auto,Auto,Auto">
+                        <TextBlock Text="{x:Static l:PrintStrings.Print_Page_Preview}" Classes="section" VerticalAlignment="Center"/>
+                        <!-- B10: Vorderseite, Rückseite, Kopf, Fuß -->
+                        <ContentControl x:Name="PreviewPartHost" Grid.Column="1" Focusable="False"/>
+                        <Button x:Name="PreviousButton" Grid.Column="2" Classes="ghost" Content="‹" FontSize="18" Padding="10,0,10,2" Margin="0,14,0,0"
+                                VerticalAlignment="Center" Click="Previous_Click"
+                                ToolTip.Tip="{x:Static l:PrintStrings.Print_Page_PreviewPrevious}" AutomationProperties.Name="{x:Static l:PrintStrings.Print_Page_PreviewPrevious}"/>
+                        <TextBlock x:Name="PositionText" Grid.Column="3" Classes="caption" FontSize="13" VerticalAlignment="Center" Margin="4,14,4,0"/>
+                        <Button x:Name="NextButton" Grid.Column="4" Classes="ghost" Content="›" FontSize="18" Padding="10,0,10,2" Margin="0,14,0,0"
+                                VerticalAlignment="Center" Click="Next_Click"
+                                ToolTip.Tip="{x:Static l:PrintStrings.Print_Page_PreviewNext}" AutomationProperties.Name="{x:Static l:PrintStrings.Print_Page_PreviewNext}"/>
+                    </Grid>
+                    <Border CornerRadius="8" Background="{DynamicResource ViewfinderBackground}" ClipToBounds="True" Height="280">
+                        <Panel Margin="20">
+                            <!-- Das Etikett selbst ist weiß (wie gedruckt) -->
+                            <Image x:Name="PreviewImage" Stretch="Uniform" StretchDirection="Both"
+                                   RenderOptions.BitmapInterpolationMode="HighQuality"
+                                   AutomationProperties.Name="{x:Static l:PrintStrings.Print_Page_Preview}"/>
+                            <TextBlock x:Name="PreviewMessage" IsVisible="False" FontSize="13" TextWrapping="Wrap" TextAlignment="Center"
+                                       HorizontalAlignment="Center" VerticalAlignment="Center" MaxWidth="380"
+                                       Foreground="{DynamicResource ViewfinderTextSecondary}"/>
+                        </Panel>
+                    </Border>
+                    <TextBlock x:Name="PreviewLimitText" Classes="caption" Margin="2,6,0,0" IsVisible="False"/>
+                </StackPanel>
+
+                <StackPanel Grid.Column="1">
+                    <!-- B9: Datensätze der Datenbanken (Auswahl, Nachschlagen per Scan) -->
+                    <ContentControl x:Name="DatabaseHost" Focusable="False"/>
+                    <TextBlock Text="{x:Static l:PrintStrings.Print_Page_Inputs}" Classes="section"/>
+                    <!-- B13: Druckwerte aus einer Datei laden bzw. speichern -->
+                    <StackPanel Orientation="Horizontal" Spacing="8" Margin="0,0,0,8">
+                        <Button x:Name="LoadValuesButton" Classes="ghost" Click="LoadValues_Click" Content="{x:Static l:ExportStrings.Export_Print_LoadValues}"
+                                ToolTip.Tip="{x:Static l:ExportStrings.Export_Print_LoadValuesTip}" AutomationProperties.Name="{x:Static l:ExportStrings.Export_Print_LoadValues}"/>
+                        <Button x:Name="SaveValuesButton" Classes="ghost" Click="SaveValues_Click" Content="{x:Static l:ExportStrings.Export_Print_SaveValues}"
+                                ToolTip.Tip="{x:Static l:ExportStrings.Export_Print_SaveValuesTip}" AutomationProperties.Name="{x:Static l:ExportStrings.Export_Print_SaveValues}"/>
+                    </StackPanel>
+                    <TextBlock x:Name="NoInputsText" Text="{x:Static l:PrintStrings.Print_Page_NoInputs}" Classes="caption" FontSize="13" Margin="2,0,0,0"/>
+                    <StackPanel x:Name="InputPanel"/>
+                </StackPanel>
+            </Grid>
+        </StackPanel>
+    </ScrollViewer>
+</UserControl>

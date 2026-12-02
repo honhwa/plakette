@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <!-- Französisch (fr): maschinell vorübersetzt (Claude, 2026-11-30), Fachbegriffe nach docs/glossary.csv.
+       NOCH NICHT GEGENGELESEN – vor dem ersten öffentlichen Release liest ein Muttersprachler jede Zeile gegen.
+       Schlüssel und Platzhalter wie in der englischen Datei; LocalizationTests prüft beides. -->
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Emulation_Profile_CabZpl" xml:space="preserve">
+    <value>cab – émulation ZPL</value>
+  </data>
+  <data name="Emulation_Profile_HoneywellZsim" xml:space="preserve">
+    <value>Honeywell – ZSim (émulation ZPL)</value>
+  </data>
+  <data name="Emulation_Profile_HoneywellDsim" xml:space="preserve">
+    <value>Honeywell – DSim (émulation DPL)</value>
+  </data>
+  <data name="Emulation_Profile_BrotherTdZpl" xml:space="preserve">
+    <value>Brother TD/RJ – émulation ZPL</value>
+  </data>
+  <data name="Emulation_Profile_BixolonBplz" xml:space="preserve">
+    <value>Bixolon – BPL-Z (émulation ZPL)</value>
+  </data>
+  <data name="Emulation_Profile_GodexGzpl" xml:space="preserve">
+    <value>Godex – GZPL (émulation ZPL)</value>
+  </data>
+  <data name="Emulation_Profile_CitizenZpl" xml:space="preserve">
+    <value>Citizen – émulation ZPL II</value>
+  </data>
+  <data name="Emulation_Profile_ToshibaBa400Zpl" xml:space="preserve">
+    <value>Toshiba BA400 – émulation ZPL</value>
+  </data>
+  <data name="Emulation_Profile_SatoSzpl" xml:space="preserve">
+    <value>SATO – SZPL (émulation ZPL)</value>
+  </data>
+  <data name="Emulation_Profile_PrintronixZgl" xml:space="preserve">
+    <value>Printronix – ZGL (émulation ZPL)</value>
+  </data>
+  <data name="Emulation_Hint_CabZpl" xml:space="preserve">
+    <value>Émulation ZPL des imprimantes cab à partir du firmware 5.35, uniquement pour la génération X4 (SQUIX, MACH 4S, EOS2, EOS5, HERMES Q, PX Q, AXON, XC Q, XD Q). Réglez l’interpréteur de l’interface sur ZPL sur l’imprimante. Les commandes sans équivalent sont ignorées sans avertissement. Les imprimantes cab plus anciennes (X2, X3, Ax) utilisent cab JScript.</value>
+  </data>
+  <data name="Emulation_Hint_HoneywellZsim" xml:space="preserve">
+    <value>Émulation ZPL (ZSim) des imprimantes Honeywell : réglez le langage de commande de l’imprimante sur ZSim. Les commandes sans équivalent peuvent être ignorées sans avertissement.</value>
+  </data>
+  <data name="Emulation_Hint_HoneywellDsim" xml:space="preserve">
+    <value>Émulation DPL (DSim) des imprimantes Honeywell : réglez le langage de commande de l’imprimante sur DSim. Les commandes sans équivalent peuvent être ignorées sans avertissement.</value>
+  </data>
+  <data name="Emulation_Hint_BrotherTdZpl" xml:space="preserve">
+    <value>Émulation ZPL II des imprimantes Brother TD-2, TD-4 et RJ : mettez l’imprimante en mode P-touch Template. La vitesse d’impression, la pause et l’action en fin de lot, la commande de massicot ^XB, les décalages de l’horloge de l’imprimante, les codes-barres Plessey et les codes-barres PLANET ne sont pas évalués ; les codes QR utilisent un masque fixe.</value>
+  </data>
+  <data name="Emulation_Hint_BixolonBplz" xml:space="preserve">
+    <value>Émulation ZPL (BPL-Z) des imprimantes Bixolon : réglez le langage de l’imprimante sur BPL-Z.</value>
+  </data>
+  <data name="Emulation_Hint_GodexGzpl" xml:space="preserve">
+    <value>Émulation ZPL (GZPL) des imprimantes Godex : l’imprimante détecte le langage automatiquement ; sinon, réglez-le sur GZPL.</value>
+  </data>
+  <data name="Emulation_Hint_CitizenZpl" xml:space="preserve">
+    <value>Émulation ZPL II des imprimantes Citizen : l’imprimante bascule automatiquement entre ses émulations (Cross-Emulation) ; l’émulation Zebra peut aussi être fixée sur l’imprimante.</value>
+  </data>
+  <data name="Emulation_Hint_ToshibaBa400Zpl" xml:space="preserve">
+    <value>Émulation ZPL de la série Toshiba BA400 : réglez le langage ZPL II sur l’imprimante ; l’étendue de l’émulation dépend du modèle et du firmware.</value>
+  </data>
+  <data name="Emulation_Hint_SatoSzpl" xml:space="preserve">
+    <value>Émulation ZPL (SZPL) des imprimantes SATO comme CL4NX Plus et CL6NX Plus : réglez l’émulation sur SZPL ou sur la détection automatique.</value>
+  </data>
+  <data name="Emulation_Hint_PrintronixZgl" xml:space="preserve">
+    <value>Émulation ZPL (ZGL) des imprimantes Printronix : réglez le langage de l’imprimante sur ZGL.</value>
+  </data>
+  <data name="Emulation_Hint_Limited" xml:space="preserve">
+    <value>Avec ce profil, Plakette envoie les graphiques non compressés et n’interroge pas l’état de l’imprimante. Plakette suppose que cette famille n’a ni RFID ni compteurs de l’imprimante : ces commandes sont envoyées telles que l’étiquette les définit, et chacune est signalée par un avertissement. Il n’existe pas de liste publique complète des commandes, les codes-barres natifs et les autres commandes ne sont donc pas vérifiés.</value>
+  </data>
+  <data name="Emulation_Hint_Uncompressed" xml:space="preserve">
+    <value>Plakette envoie les graphiques non compressés et vérifie chaque travail par rapport à la liste publique des commandes du fabricant.</value>
+  </data>
+  <data name="Emulation_Warning_Compression" xml:space="preserve">
+    <value>Cette imprimante n’accepte pas les graphiques compressés ; les graphiques sont envoyés non compressés au lieu de « {0} ».</value>
+  </data>
+  <data name="Emulation_Warning_CommandItem" xml:space="preserve">
+    <value>La commande « {0} » de l’objet « {1} » n’est pas évaluée par cette imprimante.</value>
+  </data>
+  <data name="Emulation_Warning_CommandSetting" xml:space="preserve">
+    <value>La commande « {0} » pour « {1} » n’est pas évaluée par cette imprimante.</value>
+  </data>
+  <data name="Emulation_Warning_CommandJob" xml:space="preserve">
+    <value>La commande « {0} » n’est pas évaluée par cette imprimante.</value>
+  </data>
+  <data name="Emulation_Warning_RestrictionItem" xml:space="preserve">
+    <value>Objet « {0} » ({1}) : {2}</value>
+  </data>
+  <data name="Emulation_Warning_RestrictionSetting" xml:space="preserve">
+    <value>« {0} » ({1}) : {2}</value>
+  </data>
+  <data name="Emulation_Warning_RestrictionJob" xml:space="preserve">
+    <value>{0} : {1}</value>
+  </data>
+  <data name="Emulation_Restriction_QrMask" xml:space="preserve">
+    <value>l’imprimante utilise un masque fixe et aucun mode mixte pour les codes QR ; le code imprimé peut différer de l’aperçu.</value>
+  </data>
+  <data name="Emulation_Restriction_UpcGuardBars" xml:space="preserve">
+    <value>sans texte lisible, l’imprimante peut imprimer l’UPC-A sans les barres de garde allongées.</value>
+  </data>
+  <data name="Emulation_Restriction_VerticalText" xml:space="preserve">
+    <value>le texte vertical dans les blocs de champ n’est pas pris en charge.</value>
+  </data>
+  <data name="Emulation_Restriction_CompressedBinary" xml:space="preserve">
+    <value>les données graphiques binaires compressées ne sont pas prises en charge.</value>
+  </data>
+  <data name="Emulation_Restriction_Pause" xml:space="preserve">
+    <value>l’imprimante ne s’arrête pas après le nombre d’étiquettes défini.</value>
+  </data>
+  <data name="Emulation_Restriction_Postal" xml:space="preserve">
+    <value>l’imprimante ignore la largeur de module, le rapport et la hauteur des codes-barres postaux et n’imprime pas de texte lisible.</value>
+  </data>
+  <data name="Emulation_Restriction_Planet" xml:space="preserve">
+    <value>l’imprimante n’imprime que POSTNET ; ce type de code-barres postal n’est pas pris en charge.</value>
+  </data>
+  <data name="Emulation_Restriction_PostalBrother" xml:space="preserve">
+    <value>l’imprimante n’imprime que POSTNET et Intelligent Mail ; ce type de code-barres postal n’est pas pris en charge.</value>
+  </data>
+  <data name="Emulation_Restriction_ClockWeek" xml:space="preserve">
+    <value>la semaine calendaire de l’horloge de l’imprimante n’est pas prise en charge.</value>
+  </data>
+  <data name="Emulation_Restriction_FieldTypeset" xml:space="preserve">
+    <value>l’imprimante ignore la position de Field Typeset et place le champ après le précédent.</value>
+  </data>
+  <data name="Emulation_Restriction_CharacterSetReplacements" xml:space="preserve">
+    <value>l’imprimante ignore les remplacements de caractères après le jeu de caractères.</value>
+  </data>
+  <data name="Emulation_Restriction_PrintMode" xml:space="preserve">
+    <value>l’imprimante utilise « {1} » au lieu du mode d’impression « {0} ».</value>
+  </data>
+  <data name="Emulation_Restriction_RfidBlockLock" xml:space="preserve">
+    <value>le verrouillage de blocs individuels de la mémoire utilisateur d’une étiquette RFID n’est pas pris en charge.</value>
+  </data>
+  <data name="Emulation_Restriction_RfidTagType" xml:space="preserve">
+    <value>seules les étiquettes RFID du type EPC Class 1 Gen 2 sont prises en charge.</value>
+  </data>
+</root>

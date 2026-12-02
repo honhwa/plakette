@@ -1,0 +1,293 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <!-- Spanisch (es): maschinell vorübersetzt (Claude, 2026-11-27), Fachbegriffe nach docs/glossary.csv.
+       NOCH NICHT GEGENGELESEN – vor dem ersten öffentlichen Release liest ein Muttersprachler jede Zeile gegen.
+       Schlüssel und Platzhalter wie in der englischen Datei; LocalizationTests prüft beides. -->
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Printers_Demo_Name" xml:space="preserve">
+    <value>Impresora demo</value>
+  </data>
+  <data name="Printers_Kind_File" xml:space="preserve">
+    <value>Archivo</value>
+  </data>
+  <data name="Printers_Kind_Network" xml:space="preserve">
+    <value>Red</value>
+  </data>
+  <data name="Printers_Kind_System" xml:space="preserve">
+    <value>Cola del sistema</value>
+  </data>
+  <data name="Printers_None" xml:space="preserve">
+    <value>Ninguna impresora</value>
+  </data>
+  <data name="Printers_Platform_Unsupported" xml:space="preserve">
+    <value>La impresión mediante colas del sistema no está disponible en {0}.</value>
+  </data>
+  <data name="Printers_SetUp" xml:space="preserve">
+    <value>Configurar una impresora</value>
+  </data>
+  <data name="Transport_Queue_Missing" xml:space="preserve">
+    <value>No hay ninguna cola del sistema configurada para esta impresora.</value>
+  </data>
+  <data name="Transport_Network_InvalidAddress" xml:space="preserve">
+    <value>“{0}” no es una dirección de red válida: use host, host:puerto o [IPv6]:puerto con un puerto de 1 a 65535.</value>
+  </data>
+  <data name="Transport_Network_HostNotFound" xml:space="preserve">
+    <value>No se encontró la dirección de impresora “{0}” (nombre desconocido en la red).</value>
+  </data>
+  <data name="Transport_Network_Refused" xml:space="preserve">
+    <value>La impresora {0} rechazó la conexión: compruebe la dirección y el puerto y si la impresora está encendida.</value>
+  </data>
+  <data name="Transport_Network_Unreachable" xml:space="preserve">
+    <value>No se puede acceder a la impresora {0} a través de la red.</value>
+  </data>
+  <data name="Transport_Network_Timeout" xml:space="preserve">
+    <value>La impresora {0} no respondió en {1} segundos.</value>
+  </data>
+  <data name="Transport_Network_ConnectionLost" xml:space="preserve">
+    <value>La conexión con la impresora {0} se interrumpió durante el envío.</value>
+  </data>
+  <data name="Transport_Network_Failed" xml:space="preserve">
+    <value>Error al enviar a la impresora {0}: {1} (error {2}).</value>
+  </data>
+  <data name="Transport_File_NoPath" xml:space="preserve">
+    <value>No hay ninguna ruta de archivo configurada para esta impresora.</value>
+  </data>
+  <data name="Transport_File_FolderMissing" xml:space="preserve">
+    <value>La carpeta “{0}” no existe.</value>
+  </data>
+  <data name="Transport_File_IsLabelFile" xml:space="preserve">
+    <value>El ZPL nunca se escribe en un archivo de etiqueta .plakette (“{0}”): elija un archivo con la extensión .zpl.</value>
+  </data>
+  <data name="Transport_File_Failed" xml:space="preserve">
+    <value>No se pudo escribir el archivo “{0}”: {1}</value>
+  </data>
+  <data name="Spooler_QueueNotFound" xml:space="preserve">
+    <value>La cola del sistema “{0}” no existe (error {1}).</value>
+  </data>
+  <data name="Spooler_AccessDenied" xml:space="preserve">
+    <value>Se denegó el acceso a la cola del sistema “{0}” (error {1}).</value>
+  </data>
+  <data name="Spooler_OpenFailed" xml:space="preserve">
+    <value>No se pudo abrir la cola del sistema “{0}”: {1} (error {2}).</value>
+  </data>
+  <data name="Spooler_ServiceNotRunning" xml:space="preserve">
+    <value>El servicio de impresión de Windows (Cola de impresión) no se está ejecutando; probablemente se ha bloqueado. Reinícielo (Servicios › Cola de impresión), pero antes elimine los trabajos de impresión pendientes (los archivos de la carpeta {0}, se necesitan derechos de administrador); de lo contrario, se volverán a imprimir.</value>
+  </data>
+  <data name="Spooler_StartFailed" xml:space="preserve">
+    <value>No se pudo iniciar el trabajo de impresión en “{0}”: {1} (error {2}).</value>
+  </data>
+  <data name="Spooler_WriteFailed" xml:space="preserve">
+    <value>Error al enviar a la cola del sistema “{0}”: {1} (error {2}).</value>
+  </data>
+  <data name="Spooler_EndFailed" xml:space="preserve">
+    <value>No se pudo completar el trabajo de impresión en “{0}”: {1} (error {2}).</value>
+  </data>
+  <data name="Spooler_ListFailed" xml:space="preserve">
+    <value>No se pudieron enumerar las colas del sistema: {0} (error {1}).</value>
+  </data>
+  <data name="Cups_NotInstalled" xml:space="preserve">
+    <value>Las colas del sistema en {0} necesitan CUPS (no se encontraron los comandos lp y lpstat); las impresoras de red y los archivos no lo necesitan.</value>
+  </data>
+  <data name="Cups_StartFailed" xml:space="preserve">
+    <value>No se pudo iniciar el comando “{0}”: {1}</value>
+  </data>
+  <data name="Cups_Timeout" xml:space="preserve">
+    <value>El comando “{0}” no terminó en {1} segundos.</value>
+  </data>
+  <data name="Cups_SendFailed" xml:space="preserve">
+    <value>CUPS no aceptó el trabajo de impresión para “{0}”: {1} (código de salida {2}).</value>
+  </data>
+  <data name="Cups_ListFailed" xml:space="preserve">
+    <value>No se pudieron enumerar las colas de CUPS: {0} (código de salida {1}).</value>
+  </data>
+  <data name="Cups_NoDetails" xml:space="preserve">
+    <value>sin más detalles</value>
+  </data>
+  <data name="Cups_InvalidQueueName" xml:space="preserve">
+    <value>“{0}” no es un nombre válido para una cola de CUPS.</value>
+  </data>
+  <data name="Cups_SchedulerNotRunning" xml:space="preserve">
+    <value>El servicio de impresión CUPS (cupsd) no está en ejecución; las colas del sistema en {0} solo están disponibles cuando se haya iniciado.</value>
+  </data>
+  <data name="Transport_Network_ResetAfterSend" xml:space="preserve">
+    <value>La impresora {0} restableció la conexión después del envío; no está claro si el trabajo llegó completo. Compruebe la impresora antes de volver a imprimir.</value>
+  </data>
+  <data name="Printers_Section_List" xml:space="preserve">
+    <value>Impresoras configuradas</value>
+  </data>
+  <data name="Printers_Section_Add" xml:space="preserve">
+    <value>Añadir impresora</value>
+  </data>
+  <data name="Printers_Empty_Title" xml:space="preserve">
+    <value>Todavía no hay ninguna impresora configurada</value>
+  </data>
+  <data name="Printers_Empty_Text" xml:space="preserve">
+    <value>Añada a continuación una cola del sistema, una impresora de red o un archivo. Plakette genera el ZPL por sí mismo: no se necesita ningún controlador de impresora.</value>
+  </data>
+  <data name="Printers_Name" xml:space="preserve">
+    <value>Nombre de la impresora</value>
+  </data>
+  <data name="Printers_NameTip" xml:space="preserve">
+    <value>Nombre que se muestra en Plakette: se guarda con Intro o al salir del campo.</value>
+  </data>
+  <data name="Printers_NameEmpty" xml:space="preserve">
+    <value>Una impresora necesita un nombre: se mantiene el nombre anterior.</value>
+  </data>
+  <data name="Printers_Default" xml:space="preserve">
+    <value>Predeterminada</value>
+  </data>
+  <data name="Printers_SetDefault" xml:space="preserve">
+    <value>Establecer como predeterminada</value>
+  </data>
+  <data name="Printers_SetDefaultTip" xml:space="preserve">
+    <value>Plakette imprime en la impresora predeterminada si no se elige otra; la tarjeta de estado la muestra.</value>
+  </data>
+  <data name="Printers_DefaultSet" xml:space="preserve">
+    <value>“{0}” es ahora la impresora predeterminada.</value>
+  </data>
+  <data name="Printers_Resolution" xml:space="preserve">
+    <value>Resolución</value>
+  </data>
+  <data name="Printers_Dpi" xml:space="preserve">
+    <value>{0} ppp</value>
+  </data>
+  <data name="Printers_Target" xml:space="preserve">
+    <value>{0} · {1}</value>
+  </data>
+  <data name="Printers_DpiMismatch" xml:space="preserve">
+    <value>La etiqueta está creada para {0} ppp, la impresora tiene {1} ppp</value>
+  </data>
+  <data name="Printers_DpiMismatchTip" xml:space="preserve">
+    <value>Se imprime con la resolución de la etiqueta, por lo que en esta impresora sale con otro tamaño. La resolución se puede cambiar en el diseñador (propiedades de la etiqueta).</value>
+  </data>
+  <data name="Printers_Test" xml:space="preserve">
+    <value>Imprimir etiqueta de prueba</value>
+  </data>
+  <data name="Printers_TestTip" xml:space="preserve">
+    <value>Envía una pequeña etiqueta de prueba fija (50 × 25 mm, {0} ppp) a esta impresora</value>
+  </data>
+  <data name="Printers_TestBusy" xml:space="preserve">
+    <value>Imprimiendo …</value>
+  </data>
+  <data name="Printers_TestResult" xml:space="preserve">
+    <value>Etiqueta de prueba: {0}</value>
+  </data>
+  <data name="Printers_TestLabel_Title" xml:space="preserve">
+    <value>Etiqueta de prueba de Plakette</value>
+  </data>
+  <data name="Printers_TestLabel_Details" xml:space="preserve">
+    <value>{0} ppp · {1}</value>
+  </data>
+  <data name="Printers_Remove" xml:space="preserve">
+    <value>Quitar</value>
+  </data>
+  <data name="Printers_RemoveTip" xml:space="preserve">
+    <value>Quitar “{0}” de las impresoras</value>
+  </data>
+  <data name="Printers_RemoveTitle" xml:space="preserve">
+    <value>¿Quitar la impresora?</value>
+  </data>
+  <data name="Printers_RemoveQuestion" xml:space="preserve">
+    <value>“{0}” se quitará de las impresoras configuradas en Plakette. Las etiquetas, los archivos y la propia impresora no se modifican.</value>
+  </data>
+  <data name="Printers_Removed" xml:space="preserve">
+    <value>Se ha quitado “{0}”.</value>
+  </data>
+  <data name="Printers_Added" xml:space="preserve">
+    <value>Se ha añadido “{0}”.</value>
+  </data>
+  <data name="Printers_AlreadySetUp" xml:space="preserve">
+    <value>“{0}” ya está configurada como “{1}”.</value>
+  </data>
+  <data name="Printers_Add" xml:space="preserve">
+    <value>Añadir</value>
+  </data>
+  <data name="Printers_System_Text" xml:space="preserve">
+    <value>Una impresora configurada en el sistema operativo (cola de impresión de Windows o CUPS). Plakette envía el ZPL sin cambios (en bruto).</value>
+  </data>
+  <data name="Printers_System_Choose" xml:space="preserve">
+    <value>Elegir una cola del sistema</value>
+  </data>
+  <data name="Printers_System_Loading" xml:space="preserve">
+    <value>Leyendo las colas del sistema …</value>
+  </data>
+  <data name="Printers_System_Empty" xml:space="preserve">
+    <value>No se encontraron colas del sistema en este equipo.</value>
+  </data>
+  <data name="Printers_System_Refresh" xml:space="preserve">
+    <value>Volver a leer la lista</value>
+  </data>
+  <data name="Printers_System_IsDefault" xml:space="preserve">
+    <value>{0} (predeterminada del sistema)</value>
+  </data>
+  <data name="Printers_Network_Title" xml:space="preserve">
+    <value>Impresora de red</value>
+  </data>
+  <data name="Printers_Network_Text" xml:space="preserve">
+    <value>Una impresora con su propia conexión de red. Plakette envía el ZPL por TCP, al puerto 9100 si no se indica otro.</value>
+  </data>
+  <data name="Printers_Network_Host" xml:space="preserve">
+    <value>Nombre de host o dirección IP</value>
+  </data>
+  <data name="Printers_Network_HostPlaceholder" xml:space="preserve">
+    <value>p. ej. 192.168.1.50 o impresora.local</value>
+  </data>
+  <data name="Printers_Network_Port" xml:space="preserve">
+    <value>Puerto</value>
+  </data>
+  <data name="Printers_Network_HostMissing" xml:space="preserve">
+    <value>Introduzca el nombre de host o la dirección IP de la impresora.</value>
+  </data>
+  <data name="Printers_File_Title" xml:space="preserve">
+    <value>Archivo ZPL</value>
+  </data>
+  <data name="Printers_File_Text" xml:space="preserve">
+    <value>Escribe el ZPL en un archivo en lugar de en una impresora, para pruebas o para otros programas. Cada impresión reemplaza el archivo.</value>
+  </data>
+  <data name="Printers_File_Path" xml:space="preserve">
+    <value>Ruta del archivo .zpl</value>
+  </data>
+  <data name="Printers_File_Browse" xml:space="preserve">
+    <value>Examinar …</value>
+  </data>
+  <data name="Printers_File_DialogTitle" xml:space="preserve">
+    <value>Elegir el archivo para la salida ZPL</value>
+  </data>
+  <data name="Printers_File_SuggestedName" xml:space="preserve">
+    <value>etiquetas.zpl</value>
+  </data>
+  <data name="Printers_File_PathMissing" xml:space="preserve">
+    <value>Introduzca la ruta del archivo .zpl.</value>
+  </data>
+  <data name="Printers_File_PathInvalid" xml:space="preserve">
+    <value>“{0}” no es una ruta de archivo válida.</value>
+  </data>
+  <data name="Printers_File_IsFolder" xml:space="preserve">
+    <value>“{0}” es una carpeta: introduzca la ruta de un archivo, p. ej. terminada en “.zpl”.</value>
+  </data>
+  <data name="Printers_Demo_PlatformName" xml:space="preserve">
+    <value>Demo</value>
+  </data>
+  <data name="Printers_Demo_QueueShipping" xml:space="preserve">
+    <value>Impresora de etiquetas envíos</value>
+  </data>
+  <data name="Printers_Demo_QueueStock" xml:space="preserve">
+    <value>Impresora de etiquetas almacén</value>
+  </data>
+  <data name="Printers_Demo_NoSend" xml:space="preserve">
+    <value>Las colas demo no imprimen: solo existen para las capturas de pantalla.</value>
+  </data>
+  <data name="Printers_File_PathRelative" xml:space="preserve">
+    <value>“{0}” no es una ruta completa: introduzca la ruta entera con la unidad o desde “/”, p. ej. con “Examinar”.</value>
+  </data>
+  <data name="Printers_Demo_NetworkName" xml:space="preserve">
+    <value>Impresora de etiquetas oficina</value>
+  </data>
+  <data name="Printers_TestCancelled" xml:space="preserve">
+    <value>Se canceló la etiqueta de prueba. Es posible que una parte ya haya llegado a la impresora.</value>
+  </data>
+</root>

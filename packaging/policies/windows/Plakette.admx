@@ -1,0 +1,399 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<!-- Richtlinien für Plakette (B18): HKLM bzw. HKCU\Software\Policies\ICT-Baden\Plakette, Namen wie in einstellungen.json.
+     Erzeugt; die Texte stehen in den ADML-Dateien je Sprache. -->
+<policyDefinitions xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" revision="1.0" schemaVersion="1.0" xmlns="http://schemas.microsoft.com/GroupPolicy/2006/07/PolicyDefinitions">
+  <policyNamespaces>
+    <target prefix="plakette" namespace="ICTBaden.Policies.Plakette" />
+  </policyNamespaces>
+  <resources minRequiredRevision="1.0" />
+  <supportedOn>
+    <definitions>
+      <definition name="SUPPORTED_Plakette02" displayName="$(string.Supported)" />
+      <definition name="SUPPORTED_Plakette03" displayName="$(string.Supported03)" />
+    </definitions>
+  </supportedOn>
+  <categories>
+    <category name="Cat_ICTBaden" displayName="$(string.Cat_ICTBaden)" />
+    <category name="Cat_Plakette" displayName="$(string.Cat_Plakette)">
+      <parentCategory ref="Cat_ICTBaden" />
+    </category>
+    <category name="Cat_General" displayName="$(string.Cat_General)">
+      <parentCategory ref="Cat_Plakette" />
+    </category>
+    <category name="Cat_Folders" displayName="$(string.Cat_Folders)">
+      <parentCategory ref="Cat_Plakette" />
+    </category>
+    <category name="Cat_Printing" displayName="$(string.Cat_Printing)">
+      <parentCategory ref="Cat_Plakette" />
+    </category>
+    <category name="Cat_Functions" displayName="$(string.Cat_Functions)">
+      <parentCategory ref="Cat_Plakette" />
+    </category>
+    <category name="Cat_Privacy" displayName="$(string.Cat_Privacy)">
+      <parentCategory ref="Cat_Plakette" />
+    </category>
+    <category name="Cat_Links" displayName="$(string.Cat_Links)">
+      <parentCategory ref="Cat_Plakette" />
+    </category>
+    <category name="Cat_Library" displayName="$(string.Cat_Library)">
+      <parentCategory ref="Cat_Plakette" />
+    </category>
+    <category name="Cat_Security" displayName="$(string.Cat_Security)">
+      <parentCategory ref="Cat_Plakette" />
+    </category>
+    <category name="Cat_Ai" displayName="$(string.Cat_Ai)">
+      <parentCategory ref="Cat_Plakette" />
+    </category>
+  </categories>
+  <policies>
+    <policy name="CheckForUpdates" class="Both" displayName="$(string.CheckForUpdates)" explainText="$(string.CheckForUpdates_Help)" key="Software\Policies\ICT-Baden\Plakette" valueName="CheckForUpdates">
+      <parentCategory ref="Cat_Privacy" />
+      <supportedOn ref="SUPPORTED_Plakette02" />
+      <enabledValue><decimal value="1" /></enabledValue>
+      <disabledValue><decimal value="0" /></disabledValue>
+    </policy>
+    <policy name="UpdateFeedUrl" class="Both" displayName="$(string.UpdateFeedUrl)" explainText="$(string.UpdateFeedUrl_Help)" key="Software\Policies\ICT-Baden\Plakette" presentation="$(presentation.UpdateFeedUrl)">
+      <parentCategory ref="Cat_Privacy" />
+      <supportedOn ref="SUPPORTED_Plakette02" />
+      <elements>
+        <text id="UpdateFeedUrl" valueName="UpdateFeedUrl" />
+      </elements>
+    </policy>
+    <policy name="AllowUnprotectedSecrets" class="Both" displayName="$(string.AllowUnprotectedSecrets)" explainText="$(string.AllowUnprotectedSecrets_Help)" key="Software\Policies\ICT-Baden\Plakette" valueName="AllowUnprotectedSecrets">
+      <parentCategory ref="Cat_Privacy" />
+      <supportedOn ref="SUPPORTED_Plakette02" />
+      <enabledValue><decimal value="1" /></enabledValue>
+      <disabledValue><decimal value="0" /></disabledValue>
+    </policy>
+    <policy name="Language" class="Both" displayName="$(string.Language)" explainText="$(string.Language_Help)" key="Software\Policies\ICT-Baden\Plakette" presentation="$(presentation.Language)">
+      <parentCategory ref="Cat_General" />
+      <supportedOn ref="SUPPORTED_Plakette02" />
+      <elements>
+        <enum id="Language" valueName="Language">
+          <item displayName="$(string.Language_en)"><value><string>en</string></value></item>
+          <item displayName="$(string.Language_de)"><value><string>de</string></value></item>
+          <item displayName="$(string.Language_es)"><value><string>es</string></value></item>
+          <item displayName="$(string.Language_fr)"><value><string>fr</string></value></item>
+          <item displayName="$(string.Language_zh)"><value><string>zh-Hans</string></value></item>
+        </enum>
+      </elements>
+    </policy>
+    <policy name="Unit" class="Both" displayName="$(string.Unit)" explainText="$(string.Unit_Help)" key="Software\Policies\ICT-Baden\Plakette" presentation="$(presentation.Unit)">
+      <parentCategory ref="Cat_General" />
+      <supportedOn ref="SUPPORTED_Plakette02" />
+      <elements>
+        <enum id="Unit" valueName="Unit">
+          <item displayName="$(string.Unit_mm)"><value><string>Millimeter</string></value></item>
+          <item displayName="$(string.Unit_inch)"><value><string>Inch</string></value></item>
+        </enum>
+      </elements>
+    </policy>
+    <policy name="Theme" class="Both" displayName="$(string.Theme)" explainText="$(string.Theme_Help)" key="Software\Policies\ICT-Baden\Plakette" presentation="$(presentation.Theme)">
+      <parentCategory ref="Cat_General" />
+      <supportedOn ref="SUPPORTED_Plakette02" />
+      <elements>
+        <enum id="Theme" valueName="Theme">
+          <item displayName="$(string.Theme_system)"><value><string>System</string></value></item>
+          <item displayName="$(string.Theme_light)"><value><string>Light</string></value></item>
+          <item displayName="$(string.Theme_dark)"><value><string>Dark</string></value></item>
+        </enum>
+      </elements>
+    </policy>
+    <policy name="ShowStartPage" class="Both" displayName="$(string.ShowStartPage)" explainText="$(string.ShowStartPage_Help)" key="Software\Policies\ICT-Baden\Plakette" valueName="ShowStartPage">
+      <parentCategory ref="Cat_General" />
+      <supportedOn ref="SUPPORTED_Plakette02" />
+      <enabledValue><decimal value="1" /></enabledValue>
+      <disabledValue><decimal value="0" /></disabledValue>
+    </policy>
+    <policy name="SingleInstance" class="Both" displayName="$(string.SingleInstance)" explainText="$(string.SingleInstance_Help)" key="Software\Policies\ICT-Baden\Plakette" valueName="SingleInstance">
+      <parentCategory ref="Cat_General" />
+      <supportedOn ref="SUPPORTED_Plakette02" />
+      <enabledValue><decimal value="1" /></enabledValue>
+      <disabledValue><decimal value="0" /></disabledValue>
+    </policy>
+    <policy name="OpenInNewWindow" class="Both" displayName="$(string.OpenInNewWindow)" explainText="$(string.OpenInNewWindow_Help)" key="Software\Policies\ICT-Baden\Plakette" valueName="OpenInNewWindow">
+      <parentCategory ref="Cat_General" />
+      <supportedOn ref="SUPPORTED_Plakette02" />
+      <enabledValue><decimal value="1" /></enabledValue>
+      <disabledValue><decimal value="0" /></disabledValue>
+    </policy>
+    <policy name="LabelsFolder" class="Both" displayName="$(string.LabelsFolder)" explainText="$(string.Folder_Help)" key="Software\Policies\ICT-Baden\Plakette" presentation="$(presentation.LabelsFolder)">
+      <parentCategory ref="Cat_Folders" />
+      <supportedOn ref="SUPPORTED_Plakette02" />
+      <elements>
+        <text id="LabelsFolder" valueName="LabelsFolder" expandable="true" />
+      </elements>
+    </policy>
+    <policy name="PicturesFolder" class="Both" displayName="$(string.PicturesFolder)" explainText="$(string.Folder_Help)" key="Software\Policies\ICT-Baden\Plakette" presentation="$(presentation.PicturesFolder)">
+      <parentCategory ref="Cat_Folders" />
+      <supportedOn ref="SUPPORTED_Plakette02" />
+      <elements>
+        <text id="PicturesFolder" valueName="PicturesFolder" expandable="true" />
+      </elements>
+    </policy>
+    <policy name="DatabaseFolder" class="Both" displayName="$(string.DatabaseFolder)" explainText="$(string.Folder_Help)" key="Software\Policies\ICT-Baden\Plakette" presentation="$(presentation.DatabaseFolder)">
+      <parentCategory ref="Cat_Folders" />
+      <supportedOn ref="SUPPORTED_Plakette02" />
+      <elements>
+        <text id="DatabaseFolder" valueName="DatabaseFolder" expandable="true" />
+      </elements>
+    </policy>
+    <policy name="FormsFolder" class="Both" displayName="$(string.FormsFolder)" explainText="$(string.Folder_Help)" key="Software\Policies\ICT-Baden\Plakette" presentation="$(presentation.FormsFolder)">
+      <parentCategory ref="Cat_Folders" />
+      <supportedOn ref="SUPPORTED_Plakette02" />
+      <elements>
+        <text id="FormsFolder" valueName="FormsFolder" expandable="true" />
+      </elements>
+    </policy>
+    <policy name="AllowStoreInPrinter" class="Both" displayName="$(string.AllowStoreInPrinter)" explainText="$(string.AllowStoreInPrinter_Help)" key="Software\Policies\ICT-Baden\Plakette" valueName="AllowStoreInPrinter">
+      <parentCategory ref="Cat_Printing" />
+      <supportedOn ref="SUPPORTED_Plakette02" />
+      <enabledValue><decimal value="1" /></enabledValue>
+      <disabledValue><decimal value="0" /></disabledValue>
+    </policy>
+    <policy name="FormActionsStartPrograms" class="Both" displayName="$(string.FormActionsStartPrograms)" explainText="$(string.FormActionsStartPrograms_Help)" key="Software\Policies\ICT-Baden\Plakette" presentation="$(presentation.FormActionsStartPrograms)">
+      <parentCategory ref="Cat_Printing" />
+      <supportedOn ref="SUPPORTED_Plakette02" />
+      <elements>
+        <enum id="FormActionsStartPrograms" valueName="FormActionsStartPrograms">
+          <item displayName="$(string.FormActions_confirm)"><value><string>Confirm</string></value></item>
+          <item displayName="$(string.FormActions_allow)"><value><string>Allow</string></value></item>
+          <item displayName="$(string.FormActions_deny)"><value><string>Deny</string></value></item>
+        </enum>
+      </elements>
+    </policy>
+    <policy name="FormActionsWriteFiles" class="Both" displayName="$(string.FormActionsWriteFiles)" explainText="$(string.FormActionsWriteFiles_Help)" key="Software\Policies\ICT-Baden\Plakette" presentation="$(presentation.FormActionsWriteFiles)">
+      <parentCategory ref="Cat_Printing" />
+      <supportedOn ref="SUPPORTED_Plakette02" />
+      <elements>
+        <enum id="FormActionsWriteFiles" valueName="FormActionsWriteFiles">
+          <item displayName="$(string.FormActions_confirm)"><value><string>Confirm</string></value></item>
+          <item displayName="$(string.FormActions_allow)"><value><string>Allow</string></value></item>
+          <item displayName="$(string.FormActions_deny)"><value><string>Deny</string></value></item>
+        </enum>
+      </elements>
+    </policy>
+    <policy name="FormActionsNetwork" class="Both" displayName="$(string.FormActionsNetwork)" explainText="$(string.FormActionsNetwork_Help)" key="Software\Policies\ICT-Baden\Plakette" presentation="$(presentation.FormActionsNetwork)">
+      <parentCategory ref="Cat_Printing" />
+      <supportedOn ref="SUPPORTED_Plakette02" />
+      <elements>
+        <enum id="FormActionsNetwork" valueName="FormActionsNetwork">
+          <item displayName="$(string.FormActions_confirm)"><value><string>Confirm</string></value></item>
+          <item displayName="$(string.FormActions_allow)"><value><string>Allow</string></value></item>
+          <item displayName="$(string.FormActions_deny)"><value><string>Deny</string></value></item>
+        </enum>
+      </elements>
+    </policy>
+    <policy name="FormActionsPrinter" class="Both" displayName="$(string.FormActionsPrinter)" explainText="$(string.FormActionsPrinter_Help)" key="Software\Policies\ICT-Baden\Plakette" presentation="$(presentation.FormActionsPrinter)">
+      <parentCategory ref="Cat_Printing" />
+      <supportedOn ref="SUPPORTED_Plakette02" />
+      <elements>
+        <enum id="FormActionsPrinter" valueName="FormActionsPrinter">
+          <item displayName="$(string.FormActions_confirm)"><value><string>Confirm</string></value></item>
+          <item displayName="$(string.FormActions_allow)"><value><string>Allow</string></value></item>
+          <item displayName="$(string.FormActions_deny)"><value><string>Deny</string></value></item>
+        </enum>
+      </elements>
+    </policy>
+    <policy name="FormActionsDevices" class="Both" displayName="$(string.FormActionsDevices)" explainText="$(string.FormActionsDevices_Help)" key="Software\Policies\ICT-Baden\Plakette" presentation="$(presentation.FormActionsDevices)">
+      <parentCategory ref="Cat_Printing" />
+      <supportedOn ref="SUPPORTED_Plakette02" />
+      <elements>
+        <enum id="FormActionsDevices" valueName="FormActionsDevices">
+          <item displayName="$(string.FormActions_confirm)"><value><string>Confirm</string></value></item>
+          <item displayName="$(string.FormActions_allow)"><value><string>Allow</string></value></item>
+          <item displayName="$(string.FormActions_deny)"><value><string>Deny</string></value></item>
+        </enum>
+      </elements>
+    </policy>
+    <policy name="FormActionsDatabases" class="Both" displayName="$(string.FormActionsDatabases)" explainText="$(string.FormActionsDatabases_Help)" key="Software\Policies\ICT-Baden\Plakette" presentation="$(presentation.FormActionsDatabases)">
+      <parentCategory ref="Cat_Printing" />
+      <supportedOn ref="SUPPORTED_Plakette02" />
+      <elements>
+        <enum id="FormActionsDatabases" valueName="FormActionsDatabases">
+          <item displayName="$(string.FormActions_confirm)"><value><string>Confirm</string></value></item>
+          <item displayName="$(string.FormActions_allow)"><value><string>Allow</string></value></item>
+          <item displayName="$(string.FormActions_deny)"><value><string>Deny</string></value></item>
+        </enum>
+      </elements>
+    </policy>
+    <policy name="PrintStationFolder" class="Both" displayName="$(string.PrintStationFolder)" explainText="$(string.PrintStationFolder_Help)" key="Software\Policies\ICT-Baden\Plakette" presentation="$(presentation.PrintStationFolder)">
+      <parentCategory ref="Cat_Printing" />
+      <supportedOn ref="SUPPORTED_Plakette02" />
+      <elements>
+        <text id="PrintStationFolder" valueName="PrintStationFolder" expandable="true" />
+      </elements>
+    </policy>
+    <policy name="ConfirmPrintAbove" class="Both" displayName="$(string.ConfirmPrintAbove)" explainText="$(string.ConfirmPrintAbove_Help)" key="Software\Policies\ICT-Baden\Plakette" presentation="$(presentation.ConfirmPrintAbove)">
+      <parentCategory ref="Cat_Printing" />
+      <supportedOn ref="SUPPORTED_Plakette02" />
+      <elements>
+        <decimal id="ConfirmPrintAbove" valueName="ConfirmPrintAbove" minValue="0" maxValue="1000000" />
+      </elements>
+    </policy>
+    <policy name="Printers" class="Both" displayName="$(string.Printers)" explainText="$(string.Printers_Help)" key="Software\Policies\ICT-Baden\Plakette" presentation="$(presentation.Printers)">
+      <parentCategory ref="Cat_Printing" />
+      <supportedOn ref="SUPPORTED_Plakette02" />
+      <elements>
+        <text id="Printers" valueName="Printers" maxLength="16000" />
+      </elements>
+    </policy>
+    <policy name="DefaultPrinterId" class="Both" displayName="$(string.DefaultPrinterId)" explainText="$(string.DefaultPrinterId_Help)" key="Software\Policies\ICT-Baden\Plakette" presentation="$(presentation.DefaultPrinterId)">
+      <parentCategory ref="Cat_Printing" />
+      <supportedOn ref="SUPPORTED_Plakette02" />
+      <elements>
+        <text id="DefaultPrinterId" valueName="DefaultPrinterId" />
+      </elements>
+    </policy>
+    <policy name="DisabledFeatures" class="Both" displayName="$(string.DisabledFeatures)" explainText="$(string.DisabledFeatures_Help)" key="Software\Policies\ICT-Baden\Plakette" presentation="$(presentation.DisabledFeatures)">
+      <parentCategory ref="Cat_Functions" />
+      <supportedOn ref="SUPPORTED_Plakette02" />
+      <elements>
+        <text id="DisabledFeatures" valueName="DisabledFeatures" maxLength="16000" />
+      </elements>
+    </policy>
+    <policy name="Links_UserGuide" class="Both" displayName="$(string.Links_UserGuide)" explainText="$(string.Link_Help)" key="Software\Policies\ICT-Baden\Plakette" presentation="$(presentation.Links_UserGuide)">
+      <parentCategory ref="Cat_Links" />
+      <supportedOn ref="SUPPORTED_Plakette02" />
+      <elements>
+        <text id="Links_UserGuide" valueName="Links.UserGuide" />
+      </elements>
+    </policy>
+    <policy name="Links_Training" class="Both" displayName="$(string.Links_Training)" explainText="$(string.Link_Help)" key="Software\Policies\ICT-Baden\Plakette" presentation="$(presentation.Links_Training)">
+      <parentCategory ref="Cat_Links" />
+      <supportedOn ref="SUPPORTED_Plakette02" />
+      <elements>
+        <text id="Links_Training" valueName="Links.Training" />
+      </elements>
+    </policy>
+    <policy name="Links_KnowledgeBase" class="Both" displayName="$(string.Links_KnowledgeBase)" explainText="$(string.Link_Help)" key="Software\Policies\ICT-Baden\Plakette" presentation="$(presentation.Links_KnowledgeBase)">
+      <parentCategory ref="Cat_Links" />
+      <supportedOn ref="SUPPORTED_Plakette02" />
+      <elements>
+        <text id="Links_KnowledgeBase" valueName="Links.KnowledgeBase" />
+      </elements>
+    </policy>
+    <policy name="Links_Support" class="Both" displayName="$(string.Links_Support)" explainText="$(string.Link_Help)" key="Software\Policies\ICT-Baden\Plakette" presentation="$(presentation.Links_Support)">
+      <parentCategory ref="Cat_Links" />
+      <supportedOn ref="SUPPORTED_Plakette02" />
+      <elements>
+        <text id="Links_Support" valueName="Links.Support" />
+      </elements>
+    </policy>
+    <policy name="Links_HomePage" class="Both" displayName="$(string.Links_HomePage)" explainText="$(string.Link_Help)" key="Software\Policies\ICT-Baden\Plakette" presentation="$(presentation.Links_HomePage)">
+      <parentCategory ref="Cat_Links" />
+      <supportedOn ref="SUPPORTED_Plakette02" />
+      <elements>
+        <text id="Links_HomePage" valueName="Links.HomePage" />
+      </elements>
+    </policy>
+    <policy name="CompanyStockCatalog" class="Both" displayName="$(string.CompanyStockCatalog)" explainText="$(string.CompanyStockCatalog_Help)" key="Software\Policies\ICT-Baden\Plakette" presentation="$(presentation.CompanyStockCatalog)">
+      <parentCategory ref="Cat_Folders" />
+      <supportedOn ref="SUPPORTED_Plakette02" />
+      <elements>
+        <text id="CompanyStockCatalog" valueName="CompanyStockCatalog" />
+      </elements>
+    </policy>
+    <policy name="OperatorMode" class="Both" displayName="$(string.OperatorMode)" explainText="$(string.OperatorMode_Help)" key="Software\Policies\ICT-Baden\Plakette" presentation="$(presentation.OperatorMode)">
+      <parentCategory ref="Cat_Library" />
+      <supportedOn ref="SUPPORTED_Plakette02" />
+      <elements>
+        <enum id="OperatorMode" valueName="OperatorMode">
+          <item displayName="$(string.OperatorMode_Full)"><value><string>Full</string></value></item>
+          <item displayName="$(string.OperatorMode_NoSave)"><value><string>NoSave</string></value></item>
+          <item displayName="$(string.OperatorMode_ReadOnly)"><value><string>ReadOnly</string></value></item>
+          <item displayName="$(string.OperatorMode_PrintOnly)"><value><string>PrintOnly</string></value></item>
+        </enum>
+      </elements>
+    </policy>
+    <policy name="LibraryFolders" class="Both" displayName="$(string.LibraryFolders)" explainText="$(string.LibraryFolders_Help)" key="Software\Policies\ICT-Baden\Plakette" presentation="$(presentation.LibraryFolders)">
+      <parentCategory ref="Cat_Library" />
+      <supportedOn ref="SUPPORTED_Plakette02" />
+      <elements>
+        <text id="LibraryFolders" valueName="LibraryFolders" />
+      </elements>
+    </policy>
+    <policy name="LibraryRequireCheckOut" class="Both" displayName="$(string.LibraryRequireCheckOut)" explainText="$(string.LibraryRequireCheckOut_Help)" key="Software\Policies\ICT-Baden\Plakette" valueName="LibraryRequireCheckOut">
+      <parentCategory ref="Cat_Library" />
+      <supportedOn ref="SUPPORTED_Plakette02" />
+      <enabledValue><decimal value="1" /></enabledValue>
+      <disabledValue><decimal value="0" /></disabledValue>
+    </policy>
+    <policy name="RemoteFiles" class="Both" displayName="$(string.RemoteFiles)" explainText="$(string.RemoteFiles_Help)" key="Software\Policies\ICT-Baden\Plakette" presentation="$(presentation.RemoteFiles)">
+      <parentCategory ref="Cat_Security" />
+      <supportedOn ref="SUPPORTED_Plakette02" />
+      <elements>
+        <enum id="RemoteFiles" valueName="RemoteFiles">
+          <item displayName="$(string.RemoteFiles_Ask)"><value><string>Ask</string></value></item>
+          <item displayName="$(string.RemoteFiles_Allow)"><value><string>Allow</string></value></item>
+          <item displayName="$(string.RemoteFiles_Deny)"><value><string>Deny</string></value></item>
+        </enum>
+      </elements>
+    </policy>
+    <policy name="TrustedFileHosts" class="Both" displayName="$(string.TrustedFileHosts)" explainText="$(string.TrustedFileHosts_Help)" key="Software\Policies\ICT-Baden\Plakette" presentation="$(presentation.TrustedFileHosts)">
+      <parentCategory ref="Cat_Security" />
+      <supportedOn ref="SUPPORTED_Plakette02" />
+      <elements>
+        <text id="TrustedFileHosts" valueName="TrustedFileHosts" maxLength="16000" />
+      </elements>
+    </policy>
+    <policy name="AllowUnencryptedDatabases" class="Both" displayName="$(string.AllowUnencryptedDatabases)" explainText="$(string.AllowUnencryptedDatabases_Help)" key="Software\Policies\ICT-Baden\Plakette" valueName="AllowUnencryptedDatabases">
+      <parentCategory ref="Cat_Security" />
+      <supportedOn ref="SUPPORTED_Plakette02" />
+      <enabledValue><decimal value="1" /></enabledValue>
+      <disabledValue><decimal value="0" /></disabledValue>
+    </policy>
+    <policy name="ApproverKeys" class="Machine" displayName="$(string.ApproverKeys)" explainText="$(string.ApproverKeys_Help)" key="Software\Policies\ICT-Baden\Plakette" presentation="$(presentation.ApproverKeys)">
+      <parentCategory ref="Cat_Security" />
+      <supportedOn ref="SUPPORTED_Plakette02" />
+      <elements>
+        <text id="ApproverKeys" valueName="ApproverKeys" maxLength="16000" />
+      </elements>
+    </policy>
+    <policy name="AiEnabled" class="Both" displayName="$(string.AiEnabled)" explainText="$(string.AiEnabled_Help)" key="Software\Policies\ICT-Baden\Plakette" valueName="AiEnabled">
+      <parentCategory ref="Cat_Ai" />
+      <supportedOn ref="SUPPORTED_Plakette03" />
+      <enabledValue><decimal value="1" /></enabledValue>
+      <disabledValue><decimal value="0" /></disabledValue>
+    </policy>
+    <policy name="AiAllowWrite" class="Both" displayName="$(string.AiAllowWrite)" explainText="$(string.AiAllowWrite_Help)" key="Software\Policies\ICT-Baden\Plakette" valueName="AiAllowWrite">
+      <parentCategory ref="Cat_Ai" />
+      <supportedOn ref="SUPPORTED_Plakette03" />
+      <enabledValue><decimal value="1" /></enabledValue>
+      <disabledValue><decimal value="0" /></disabledValue>
+    </policy>
+    <policy name="AiFolders" class="Both" displayName="$(string.AiFolders)" explainText="$(string.AiFolders_Help)" key="Software\Policies\ICT-Baden\Plakette" presentation="$(presentation.AiFolders)">
+      <parentCategory ref="Cat_Ai" />
+      <supportedOn ref="SUPPORTED_Plakette03" />
+      <elements>
+        <text id="AiFolders" valueName="AiFolders" maxLength="16000" />
+      </elements>
+    </policy>
+    <policy name="AiReadData" class="Both" displayName="$(string.AiReadData)" explainText="$(string.AiReadData_Help)" key="Software\Policies\ICT-Baden\Plakette" valueName="AiReadData">
+      <parentCategory ref="Cat_Ai" />
+      <supportedOn ref="SUPPORTED_Plakette03" />
+      <enabledValue><decimal value="1" /></enabledValue>
+      <disabledValue><decimal value="0" /></disabledValue>
+    </policy>
+    <policy name="AiAllowPrint" class="Both" displayName="$(string.AiAllowPrint)" explainText="$(string.AiAllowPrint_Help)" key="Software\Policies\ICT-Baden\Plakette" valueName="AiAllowPrint">
+      <parentCategory ref="Cat_Ai" />
+      <supportedOn ref="SUPPORTED_Plakette03" />
+      <enabledValue><decimal value="1" /></enabledValue>
+      <disabledValue><decimal value="0" /></disabledValue>
+    </policy>
+    <policy name="AiMaxQuantity" class="Both" displayName="$(string.AiMaxQuantity)" explainText="$(string.AiMaxQuantity_Help)" key="Software\Policies\ICT-Baden\Plakette" presentation="$(presentation.AiMaxQuantity)">
+      <parentCategory ref="Cat_Ai" />
+      <supportedOn ref="SUPPORTED_Plakette03" />
+      <elements>
+        <decimal id="AiMaxQuantity" valueName="AiMaxQuantity" minValue="1" maxValue="1000000" />
+      </elements>
+    </policy>
+    <policy name="AiLive" class="Both" displayName="$(string.AiLive)" explainText="$(string.AiLive_Help)" key="Software\Policies\ICT-Baden\Plakette" valueName="AiLive">
+      <parentCategory ref="Cat_Ai" />
+      <supportedOn ref="SUPPORTED_Plakette03" />
+      <enabledValue><decimal value="1" /></enabledValue>
+      <disabledValue><decimal value="0" /></disabledValue>
+    </policy>
+  </policies>
+</policyDefinitions>

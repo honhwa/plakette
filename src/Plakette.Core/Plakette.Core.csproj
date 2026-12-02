@@ -1,0 +1,174 @@
+<!-- SPDX-License-Identifier: MIT -->
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <!-- Plattformneutral: alles Systemnahe steckt in Plakette.Platform.Windows/.Linux/.MacOS -->
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>Plakette.Core</RootNamespace>
+    <Description>Modell, Daten, Dateiformat, ZPL, Rendering, Barcodes, Druck-Transport, Einstellungen, Sprachen und Plattform-Schnittstellen für Plakette – ohne Oberfläche und ohne Systemaufrufe.</Description>
+  </PropertyGroup>
+
+  <!-- Texte: je Bereich eine eigene Familie (Spezifikation §10). Datei ohne Sprachkürzel = Englisch (Rückfallsprache).
+       Die Klassen Plakette.Core.Resources.* erzeugt der Build, keine Designer-Dateien im Repo. -->
+  <ItemGroup>
+    <EmbeddedResource Update="Resources\Strings.resx" StronglyTypedLanguage="CSharp" StronglyTypedNamespace="Plakette.Core.Resources"
+                      StronglyTypedClassName="Strings" StronglyTypedFileName="$(IntermediateOutputPath)Strings.g.cs" PublicClass="true" />
+    <EmbeddedResource Update="Resources\DesignerStrings.resx" StronglyTypedLanguage="CSharp" StronglyTypedNamespace="Plakette.Core.Resources"
+                      StronglyTypedClassName="DesignerStrings" StronglyTypedFileName="$(IntermediateOutputPath)DesignerStrings.g.cs" PublicClass="true" />
+    <EmbeddedResource Update="Resources\PrintStrings.resx" StronglyTypedLanguage="CSharp" StronglyTypedNamespace="Plakette.Core.Resources"
+                      StronglyTypedClassName="PrintStrings" StronglyTypedFileName="$(IntermediateOutputPath)PrintStrings.g.cs" PublicClass="true" />
+    <EmbeddedResource Update="Resources\PrinterStrings.resx" StronglyTypedLanguage="CSharp" StronglyTypedNamespace="Plakette.Core.Resources"
+                      StronglyTypedClassName="PrinterStrings" StronglyTypedFileName="$(IntermediateOutputPath)PrinterStrings.g.cs" PublicClass="true" />
+    <EmbeddedResource Update="Resources\PageStrings.resx" StronglyTypedLanguage="CSharp" StronglyTypedNamespace="Plakette.Core.Resources"
+                      StronglyTypedClassName="PageStrings" StronglyTypedFileName="$(IntermediateOutputPath)PageStrings.g.cs" PublicClass="true" />
+    <EmbeddedResource Update="Resources\CliStrings.resx" StronglyTypedLanguage="CSharp" StronglyTypedNamespace="Plakette.Core.Resources"
+                      StronglyTypedClassName="CliStrings" StronglyTypedFileName="$(IntermediateOutputPath)CliStrings.g.cs" PublicClass="true" />
+    <!-- Je Funktionsbereich eine eigene Familie, damit Änderungen an verschiedenen Bereichen keine gemeinsamen Sprachdateien berühren -->
+    <!-- B2 Ebenen und Anordnung -->
+    <EmbeddedResource Update="Resources\ArrangeStrings.resx" StronglyTypedLanguage="CSharp" StronglyTypedNamespace="Plakette.Core.Resources"
+                      StronglyTypedClassName="ArrangeStrings" StronglyTypedFileName="$(IntermediateOutputPath)ArrangeStrings.g.cs" PublicClass="true" />
+    <!-- B3 Arbeitsfläche -->
+    <EmbeddedResource Update="Resources\CanvasStrings.resx" StronglyTypedLanguage="CSharp" StronglyTypedNamespace="Plakette.Core.Resources"
+                      StronglyTypedClassName="CanvasStrings" StronglyTypedFileName="$(IntermediateOutputPath)CanvasStrings.g.cs" PublicClass="true" />
+    <!-- B4 Objekte -->
+    <EmbeddedResource Update="Resources\ObjectStrings.resx" StronglyTypedLanguage="CSharp" StronglyTypedNamespace="Plakette.Core.Resources"
+                      StronglyTypedClassName="ObjectStrings" StronglyTypedFileName="$(IntermediateOutputPath)ObjectStrings.g.cs" PublicClass="true" />
+    <!-- B5 Text und Schriften -->
+    <EmbeddedResource Update="Resources\TextStrings.resx" StronglyTypedLanguage="CSharp" StronglyTypedNamespace="Plakette.Core.Resources"
+                      StronglyTypedClassName="TextStrings" StronglyTypedFileName="$(IntermediateOutputPath)TextStrings.g.cs" PublicClass="true" />
+    <!-- B6 Barcodes -->
+    <EmbeddedResource Update="Resources\BarcodeStrings.resx" StronglyTypedLanguage="CSharp" StronglyTypedNamespace="Plakette.Core.Resources"
+                      StronglyTypedClassName="BarcodeStrings" StronglyTypedFileName="$(IntermediateOutputPath)BarcodeStrings.g.cs" PublicClass="true" />
+    <!-- B7 Bilder -->
+    <EmbeddedResource Update="Resources\ImageStrings.resx" StronglyTypedLanguage="CSharp" StronglyTypedNamespace="Plakette.Core.Resources"
+                      StronglyTypedClassName="ImageStrings" StronglyTypedFileName="$(IntermediateOutputPath)ImageStrings.g.cs" PublicClass="true" />
+    <!-- B8 Variablen und Funktionen -->
+    <EmbeddedResource Update="Resources\DataStrings.resx" StronglyTypedLanguage="CSharp" StronglyTypedNamespace="Plakette.Core.Resources"
+                      StronglyTypedClassName="DataStrings" StronglyTypedFileName="$(IntermediateOutputPath)DataStrings.g.cs" PublicClass="true" />
+    <!-- B9 Datenbanken -->
+    <EmbeddedResource Update="Resources\DatabaseStrings.resx" StronglyTypedLanguage="CSharp" StronglyTypedNamespace="Plakette.Core.Resources"
+                      StronglyTypedClassName="DatabaseStrings" StronglyTypedFileName="$(IntermediateOutputPath)DatabaseStrings.g.cs" PublicClass="true" />
+    <!-- B10 Druck -->
+    <EmbeddedResource Update="Resources\JobStrings.resx" StronglyTypedLanguage="CSharp" StronglyTypedNamespace="Plakette.Core.Resources"
+                      StronglyTypedClassName="JobStrings" StronglyTypedFileName="$(IntermediateOutputPath)JobStrings.g.cs" PublicClass="true" />
+    <!-- B11 Etikett, Katalog, Prüfung -->
+    <EmbeddedResource Update="Resources\CatalogStrings.resx" StronglyTypedLanguage="CSharp" StronglyTypedNamespace="Plakette.Core.Resources"
+                      StronglyTypedClassName="CatalogStrings" StronglyTypedFileName="$(IntermediateOutputPath)CatalogStrings.g.cs" PublicClass="true" />
+    <!-- B12 ZPL-Import -->
+    <EmbeddedResource Update="Resources\ZplImportStrings.resx" StronglyTypedLanguage="CSharp" StronglyTypedNamespace="Plakette.Core.Resources"
+                      StronglyTypedClassName="ZplImportStrings" StronglyTypedFileName="$(IntermediateOutputPath)ZplImportStrings.g.cs" PublicClass="true" />
+    <!-- B13 Export und Austausch -->
+    <EmbeddedResource Update="Resources\ExportStrings.resx" StronglyTypedLanguage="CSharp" StronglyTypedNamespace="Plakette.Core.Resources"
+                      StronglyTypedClassName="ExportStrings" StronglyTypedFileName="$(IntermediateOutputPath)ExportStrings.g.cs" PublicClass="true" />
+    <!-- B14 Bibliothek und Betrieb -->
+    <EmbeddedResource Update="Resources\LibraryStrings.resx" StronglyTypedLanguage="CSharp" StronglyTypedNamespace="Plakette.Core.Resources"
+                      StronglyTypedClassName="LibraryStrings" StronglyTypedFileName="$(IntermediateOutputPath)LibraryStrings.g.cs" PublicClass="true" />
+    <!-- B16 Formulare und Aktionen -->
+    <EmbeddedResource Update="Resources\FormStrings.resx" StronglyTypedLanguage="CSharp" StronglyTypedNamespace="Plakette.Core.Resources"
+                      StronglyTypedClassName="FormStrings" StronglyTypedFileName="$(IntermediateOutputPath)FormStrings.g.cs" PublicClass="true" />
+    <!-- B17 Druckwege und Hardware -->
+    <EmbeddedResource Update="Resources\DeviceStrings.resx" StronglyTypedLanguage="CSharp" StronglyTypedNamespace="Plakette.Core.Resources"
+                      StronglyTypedClassName="DeviceStrings" StronglyTypedFileName="$(IntermediateOutputPath)DeviceStrings.g.cs" PublicClass="true" />
+    <!-- B18 Optionen, Einstellungen, Setup, Hilfe -->
+    <EmbeddedResource Update="Resources\OptionsStrings.resx" StronglyTypedLanguage="CSharp" StronglyTypedNamespace="Plakette.Core.Resources"
+                      StronglyTypedClassName="OptionsStrings" StronglyTypedFileName="$(IntermediateOutputPath)OptionsStrings.g.cs" PublicClass="true" />
+    <!-- Import von ZebraDesigner-3-/NiceLabel-Dateien: Passwortabfrage (Oberfläche, Einstellungen, Befehlszeile) -->
+    <EmbeddedResource Update="Resources\ImportPasswordStrings.resx" StronglyTypedLanguage="CSharp" StronglyTypedNamespace="Plakette.Core.Resources"
+                      StronglyTypedClassName="ImportPasswordStrings" StronglyTypedFileName="$(IntermediateOutputPath)ImportPasswordStrings.g.cs" PublicClass="true" />
+    <!-- B19 Produktion, IT, regulierte Umgebungen -->
+    <EmbeddedResource Update="Resources\ProductionStrings.resx" StronglyTypedLanguage="CSharp" StronglyTypedNamespace="Plakette.Core.Resources"
+                      StronglyTypedClassName="ProductionStrings" StronglyTypedFileName="$(IntermediateOutputPath)ProductionStrings.g.cs" PublicClass="true" />
+    <!-- Druckersprachen, Druckersuche, KI-Assistenten, Drucker-Erlebnis und Symbole: ebenfalls je Bereich eine Familie -->
+    <!-- C2 cab JScript -->
+    <EmbeddedResource Update="Resources\JscriptStrings.resx" StronglyTypedLanguage="CSharp" StronglyTypedNamespace="Plakette.Core.Resources"
+                      StronglyTypedClassName="JscriptStrings" StronglyTypedFileName="$(IntermediateOutputPath)JscriptStrings.g.cs" PublicClass="true" />
+    <!-- C4 Brother QL-Raster -->
+    <EmbeddedResource Update="Resources\QlRasterStrings.resx" StronglyTypedLanguage="CSharp" StronglyTypedNamespace="Plakette.Core.Resources"
+                      StronglyTypedClassName="QlRasterStrings" StronglyTypedFileName="$(IntermediateOutputPath)QlRasterStrings.g.cs" PublicClass="true" />
+    <!-- C5 Profile für Emulationen anderer Hersteller -->
+    <EmbeddedResource Update="Resources\EmulationStrings.resx" StronglyTypedLanguage="CSharp" StronglyTypedNamespace="Plakette.Core.Resources"
+                      StronglyTypedClassName="EmulationStrings" StronglyTypedFileName="$(IntermediateOutputPath)EmulationStrings.g.cs" PublicClass="true" />
+    <!-- C6 Hersteller-Erkennung und Sprachvorschlag -->
+    <EmbeddedResource Update="Resources\DiscoveryStrings.resx" StronglyTypedLanguage="CSharp" StronglyTypedNamespace="Plakette.Core.Resources"
+                      StronglyTypedClassName="DiscoveryStrings" StronglyTypedFileName="$(IntermediateOutputPath)DiscoveryStrings.g.cs" PublicClass="true" />
+    <!-- C8 Automationskern -->
+    <EmbeddedResource Update="Resources\AutomationStrings.resx" StronglyTypedLanguage="CSharp" StronglyTypedNamespace="Plakette.Core.Resources"
+                      StronglyTypedClassName="AutomationStrings" StronglyTypedFileName="$(IntermediateOutputPath)AutomationStrings.g.cs" PublicClass="true" />
+    <!-- C9 MCP-Server, danach C11 Drucken über KI -->
+    <EmbeddedResource Update="Resources\AiStrings.resx" StronglyTypedLanguage="CSharp" StronglyTypedNamespace="Plakette.Core.Resources"
+                      StronglyTypedClassName="AiStrings" StronglyTypedFileName="$(IntermediateOutputPath)AiStrings.g.cs" PublicClass="true" />
+    <!-- C10 Live-Verbindung zur laufenden App -->
+    <EmbeddedResource Update="Resources\LiveStrings.resx" StronglyTypedLanguage="CSharp" StronglyTypedNamespace="Plakette.Core.Resources"
+                      StronglyTypedClassName="LiveStrings" StronglyTypedFileName="$(IntermediateOutputPath)LiveStrings.g.cs" PublicClass="true" />
+    <!-- C14 Brother P-touch-Raster (Nachtrag 0.3) -->
+    <EmbeddedResource Update="Resources\PtRasterStrings.resx" StronglyTypedLanguage="CSharp" StronglyTypedNamespace="Plakette.Core.Resources"
+                      StronglyTypedClassName="PtRasterStrings" StronglyTypedFileName="$(IntermediateOutputPath)PtRasterStrings.g.cs" PublicClass="true" />
+    <!-- C15 Drucker-Erlebnis (Nachtrag 0.3) -->
+    <EmbeddedResource Update="Resources\PrinterUxStrings.resx" StronglyTypedLanguage="CSharp" StronglyTypedNamespace="Plakette.Core.Resources"
+                      StronglyTypedClassName="PrinterUxStrings" StronglyTypedFileName="$(IntermediateOutputPath)PrinterUxStrings.g.cs" PublicClass="true" />
+    <!-- C16b Symbole fürs Etikett (Nachtrag 0.3) -->
+    <EmbeddedResource Update="Resources\SymbolStrings.resx" StronglyTypedLanguage="CSharp" StronglyTypedNamespace="Plakette.Core.Resources"
+                      StronglyTypedClassName="SymbolStrings" StronglyTypedFileName="$(IntermediateOutputPath)SymbolStrings.g.cs" PublicClass="true" />
+    <!-- C18 Import der übrigen Druckersprachen (Nachtrag 1.0; C18a legt an, C18b/C18c ergänzen) -->
+    <EmbeddedResource Update="Resources\PrinterImportStrings.resx" StronglyTypedLanguage="CSharp" StronglyTypedNamespace="Plakette.Core.Resources"
+                      StronglyTypedClassName="PrinterImportStrings" StronglyTypedFileName="$(IntermediateOutputPath)PrinterImportStrings.g.cs" PublicClass="true" />
+  </ItemGroup>
+
+  <!-- Versionen wie Avalonia 12.1.6 (SkiaSharp 3.119.4), damit die App nur eine Fassung lädt. Native Skia-Bibliotheken
+       bringt in der App Avalonia.Skia mit, unter Linux zusätzlich Plakette.Platform.Linux. -->
+  <ItemGroup>
+    <PackageReference Include="SkiaSharp" Version="3.119.4" />
+    <PackageReference Include="ZXingCpp" Version="0.5.3" />
+    <!-- Textformung (rechts nach links, Ligaturschriften) für die Grafikschrift, Version wie Avalonia.HarfBuzz 12.1.6 -->
+    <PackageReference Include="HarfBuzzSharp" Version="8.3.1.3" />
+  </ItemGroup>
+
+  <!-- B7 Bilder: SVG (Svg.Skia, MIT, passend zu SkiaSharp 3.119), TIFF und Fax (LibTiff.Net, BSD-3-Clause), JPEG 2000
+       (CoreJ2K, BSD-3-Clause), PDF-Seiten (PDFium, BSD-3-Clause/Apache-2.0, vorgebaut von bblanchon/pdfium-binaries für
+       Windows, Linux und macOS; 151 ist die letzte Fassung für macOS 12). Alle übrigen Formate liest Skia bzw. Plakette selbst (Rendering/Images). -->
+  <ItemGroup>
+    <PackageReference Include="Svg.Skia" Version="5.1.1" />
+    <PackageReference Include="BitMiracle.LibTiff.NET" Version="2.4.660" />
+    <PackageReference Include="CoreJ2K" Version="2.4.1.108" />
+    <PackageReference Include="bblanchon.PDFium.Win32" Version="151.0.7920" />
+    <PackageReference Include="bblanchon.PDFium.Linux" Version="151.0.7920" />
+    <PackageReference Include="bblanchon.PDFium.macOS" Version="151.0.7920" />
+  </ItemGroup>
+
+  <!-- B9 Datenbanken: nur Treiber mit freizügiger Lizenz (THIRD-PARTY-NOTICES.txt). Excel ohne Office, ODBC unter allen
+       Systemen (Access über ODBC nur unter Windows), SQL Server, SQLite, PostgreSQL, MySQL/MariaDB. -->
+  <ItemGroup>
+    <PackageReference Include="ExcelDataReader" Version="3.9.0" />
+    <PackageReference Include="ExcelNumberFormat" Version="1.1.0" />
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="7.1.2" />
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="10.0.13" />
+    <PackageReference Include="MySqlConnector" Version="2.6.2" />
+    <PackageReference Include="Npgsql" Version="10.0.4" />
+    <PackageReference Include="System.Data.Odbc" Version="10.0.13" />
+  </ItemGroup>
+
+  <!-- B17 Druckwege und Hardware: serielle Schnittstellen (Waage, Scanner, serielle und Bluetooth-Drucker) unter allen
+       Systemen (MIT, THIRD-PARTY-NOTICES.txt) -->
+  <ItemGroup>
+    <PackageReference Include="System.IO.Ports" Version="10.0.13" />
+  </ItemGroup>
+
+  <!-- Inter (SIL OFL 1.1, aus Avalonia.Fonts.Inter 12.1.6): Vorschau der Druckerschrift, Grafikschrift und Klarschrift
+       der Barcodes – das Rendering braucht so keine Systemschriften (Spezifikation §6.2) -->
+  <ItemGroup>
+    <EmbeddedResource Include="Rendering\Fonts\Inter-Bold.ttf" LogicalName="Plakette.Core.Rendering.Fonts.Inter-Bold.ttf" />
+    <EmbeddedResource Include="Rendering\Fonts\Inter-Regular.ttf" LogicalName="Plakette.Core.Rendering.Fonts.Inter-Regular.ttf" />
+  </ItemGroup>
+
+  <!-- B11: eingebauter Etikettenkatalog (E7), eigene generische Einträge -->
+  <ItemGroup>
+    <EmbeddedResource Include="Catalog\BuiltInStocks.json" LogicalName="Plakette.Core.Catalog.BuiltInStocks.json" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="Plakette.Tests" />
+    <InternalsVisibleTo Include="Plakette" />
+    <InternalsVisibleTo Include="Plakette.Platform.Windows" />
+    <InternalsVisibleTo Include="Plakette.Platform.Linux" />
+    <InternalsVisibleTo Include="Plakette.Platform.MacOS" />
+  </ItemGroup>
+</Project>

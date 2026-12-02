@@ -1,0 +1,293 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <!-- Französisch (fr): maschinell vorübersetzt (Claude, 2026-11-27), Fachbegriffe nach docs/glossary.csv.
+       NOCH NICHT GEGENGELESEN – vor dem ersten öffentlichen Release liest ein Muttersprachler jede Zeile gegen.
+       Schlüssel und Platzhalter wie in der englischen Datei; LocalizationTests prüft beides. -->
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Printers_Demo_Name" xml:space="preserve">
+    <value>Imprimante démo</value>
+  </data>
+  <data name="Printers_Kind_File" xml:space="preserve">
+    <value>Fichier</value>
+  </data>
+  <data name="Printers_Kind_Network" xml:space="preserve">
+    <value>Réseau</value>
+  </data>
+  <data name="Printers_Kind_System" xml:space="preserve">
+    <value>File d’attente du système</value>
+  </data>
+  <data name="Printers_None" xml:space="preserve">
+    <value>Aucune imprimante</value>
+  </data>
+  <data name="Printers_Platform_Unsupported" xml:space="preserve">
+    <value>L’impression via les files d’attente du système n’est pas disponible sous {0}.</value>
+  </data>
+  <data name="Printers_SetUp" xml:space="preserve">
+    <value>Configurer une imprimante</value>
+  </data>
+  <data name="Transport_Queue_Missing" xml:space="preserve">
+    <value>Aucune file d’attente du système n’est définie pour cette imprimante.</value>
+  </data>
+  <data name="Transport_Network_InvalidAddress" xml:space="preserve">
+    <value>« {0} » n’est pas une adresse réseau valide – utilisez hôte, hôte:port ou [IPv6]:port avec un port de 1 à 65535.</value>
+  </data>
+  <data name="Transport_Network_HostNotFound" xml:space="preserve">
+    <value>L’adresse d’imprimante « {0} » est introuvable (nom inconnu sur le réseau).</value>
+  </data>
+  <data name="Transport_Network_Refused" xml:space="preserve">
+    <value>L’imprimante {0} a refusé la connexion – vérifiez l’adresse et le port et que l’imprimante est allumée.</value>
+  </data>
+  <data name="Transport_Network_Unreachable" xml:space="preserve">
+    <value>L’imprimante {0} n’est pas joignable sur le réseau.</value>
+  </data>
+  <data name="Transport_Network_Timeout" xml:space="preserve">
+    <value>L’imprimante {0} n’a pas répondu dans les {1} secondes.</value>
+  </data>
+  <data name="Transport_Network_ConnectionLost" xml:space="preserve">
+    <value>La connexion à l’imprimante {0} a été interrompue pendant l’envoi.</value>
+  </data>
+  <data name="Transport_Network_Failed" xml:space="preserve">
+    <value>L’envoi à l’imprimante {0} a échoué : {1} (erreur {2}).</value>
+  </data>
+  <data name="Transport_File_NoPath" xml:space="preserve">
+    <value>Aucun chemin de fichier n’est défini pour cette imprimante.</value>
+  </data>
+  <data name="Transport_File_FolderMissing" xml:space="preserve">
+    <value>Le dossier « {0} » n’existe pas.</value>
+  </data>
+  <data name="Transport_File_IsLabelFile" xml:space="preserve">
+    <value>Le ZPL n’est jamais écrit dans un fichier d’étiquette .plakette (« {0} ») – choisissez un fichier avec l’extension .zpl.</value>
+  </data>
+  <data name="Transport_File_Failed" xml:space="preserve">
+    <value>Impossible d’écrire le fichier « {0} » : {1}</value>
+  </data>
+  <data name="Spooler_QueueNotFound" xml:space="preserve">
+    <value>La file d’attente du système « {0} » n’existe pas (erreur {1}).</value>
+  </data>
+  <data name="Spooler_AccessDenied" xml:space="preserve">
+    <value>Accès refusé à la file d’attente du système « {0} » (erreur {1}).</value>
+  </data>
+  <data name="Spooler_OpenFailed" xml:space="preserve">
+    <value>Impossible d’ouvrir la file d’attente du système « {0} » : {1} (erreur {2}).</value>
+  </data>
+  <data name="Spooler_ServiceNotRunning" xml:space="preserve">
+    <value>Le service d’impression de Windows (Spouleur d’impression) ne fonctionne pas – il a probablement planté. Redémarrez-le (Services › Spouleur d’impression), mais supprimez d’abord les travaux d’impression en attente (les fichiers du dossier {0}, droits d’administrateur requis), sinon ils seront imprimés à nouveau.</value>
+  </data>
+  <data name="Spooler_StartFailed" xml:space="preserve">
+    <value>Impossible de démarrer la tâche d’impression sur « {0} » : {1} (erreur {2}).</value>
+  </data>
+  <data name="Spooler_WriteFailed" xml:space="preserve">
+    <value>L’envoi à la file d’attente du système « {0} » a échoué : {1} (erreur {2}).</value>
+  </data>
+  <data name="Spooler_EndFailed" xml:space="preserve">
+    <value>Impossible de terminer la tâche d’impression sur « {0} » : {1} (erreur {2}).</value>
+  </data>
+  <data name="Spooler_ListFailed" xml:space="preserve">
+    <value>Impossible de lister les files d’attente du système : {0} (erreur {1}).</value>
+  </data>
+  <data name="Cups_NotInstalled" xml:space="preserve">
+    <value>Les files d’attente du système sous {0} nécessitent CUPS (les commandes lp et lpstat sont introuvables) – les imprimantes réseau et les fichiers n’en ont pas besoin.</value>
+  </data>
+  <data name="Cups_StartFailed" xml:space="preserve">
+    <value>Impossible de lancer la commande « {0} » : {1}</value>
+  </data>
+  <data name="Cups_Timeout" xml:space="preserve">
+    <value>La commande « {0} » ne s’est pas terminée dans les {1} secondes.</value>
+  </data>
+  <data name="Cups_SendFailed" xml:space="preserve">
+    <value>CUPS n’a pas accepté la tâche d’impression pour « {0} » : {1} (code de sortie {2}).</value>
+  </data>
+  <data name="Cups_ListFailed" xml:space="preserve">
+    <value>Impossible de lister les files d’attente CUPS : {0} (code de sortie {1}).</value>
+  </data>
+  <data name="Cups_NoDetails" xml:space="preserve">
+    <value>aucun détail supplémentaire</value>
+  </data>
+  <data name="Cups_InvalidQueueName" xml:space="preserve">
+    <value>« {0} » n’est pas un nom valide pour une file d’attente CUPS.</value>
+  </data>
+  <data name="Cups_SchedulerNotRunning" xml:space="preserve">
+    <value>Le service d’impression CUPS (cupsd) n’est pas démarré – les files d’attente du système sous {0} ne sont disponibles qu’une fois qu’il a été lancé.</value>
+  </data>
+  <data name="Transport_Network_ResetAfterSend" xml:space="preserve">
+    <value>L’imprimante {0} a réinitialisé la connexion après l’envoi – on ne sait pas si le travail est arrivé en entier. Vérifiez l’imprimante avant de réimprimer.</value>
+  </data>
+  <data name="Printers_Section_List" xml:space="preserve">
+    <value>Imprimantes configurées</value>
+  </data>
+  <data name="Printers_Section_Add" xml:space="preserve">
+    <value>Ajouter une imprimante</value>
+  </data>
+  <data name="Printers_Empty_Title" xml:space="preserve">
+    <value>Aucune imprimante configurée pour l’instant</value>
+  </data>
+  <data name="Printers_Empty_Text" xml:space="preserve">
+    <value>Ajoutez ci-dessous une file d’attente du système, une imprimante réseau ou un fichier. Plakette génère lui-même le ZPL – aucun pilote d’imprimante n’est nécessaire.</value>
+  </data>
+  <data name="Printers_Name" xml:space="preserve">
+    <value>Nom de l’imprimante</value>
+  </data>
+  <data name="Printers_NameTip" xml:space="preserve">
+    <value>Nom affiché dans Plakette – enregistré avec Entrée ou en quittant le champ.</value>
+  </data>
+  <data name="Printers_NameEmpty" xml:space="preserve">
+    <value>Une imprimante a besoin d’un nom – l’ancien nom est conservé.</value>
+  </data>
+  <data name="Printers_Default" xml:space="preserve">
+    <value>Par défaut</value>
+  </data>
+  <data name="Printers_SetDefault" xml:space="preserve">
+    <value>Définir par défaut</value>
+  </data>
+  <data name="Printers_SetDefaultTip" xml:space="preserve">
+    <value>Plakette imprime sur l’imprimante par défaut si aucune autre n’est choisie ; la carte d’état l’affiche.</value>
+  </data>
+  <data name="Printers_DefaultSet" xml:space="preserve">
+    <value>« {0} » est maintenant l’imprimante par défaut.</value>
+  </data>
+  <data name="Printers_Resolution" xml:space="preserve">
+    <value>Résolution</value>
+  </data>
+  <data name="Printers_Dpi" xml:space="preserve">
+    <value>{0} ppp</value>
+  </data>
+  <data name="Printers_Target" xml:space="preserve">
+    <value>{0} · {1}</value>
+  </data>
+  <data name="Printers_DpiMismatch" xml:space="preserve">
+    <value>L’étiquette est conçue pour {0} ppp, l’imprimante a {1} ppp</value>
+  </data>
+  <data name="Printers_DpiMismatchTip" xml:space="preserve">
+    <value>L’impression utilise la résolution de l’étiquette ; sur cette imprimante, elle sort donc dans une autre taille. La résolution se modifie dans le concepteur (propriétés de l’étiquette).</value>
+  </data>
+  <data name="Printers_Test" xml:space="preserve">
+    <value>Imprimer une étiquette de test</value>
+  </data>
+  <data name="Printers_TestTip" xml:space="preserve">
+    <value>Envoie une petite étiquette de test fixe (50 × 25 mm, {0} ppp) à cette imprimante</value>
+  </data>
+  <data name="Printers_TestBusy" xml:space="preserve">
+    <value>Impression …</value>
+  </data>
+  <data name="Printers_TestResult" xml:space="preserve">
+    <value>Étiquette de test : {0}</value>
+  </data>
+  <data name="Printers_TestLabel_Title" xml:space="preserve">
+    <value>Étiquette de test Plakette</value>
+  </data>
+  <data name="Printers_TestLabel_Details" xml:space="preserve">
+    <value>{0} ppp · {1}</value>
+  </data>
+  <data name="Printers_Remove" xml:space="preserve">
+    <value>Supprimer</value>
+  </data>
+  <data name="Printers_RemoveTip" xml:space="preserve">
+    <value>Supprimer « {0} » des imprimantes</value>
+  </data>
+  <data name="Printers_RemoveTitle" xml:space="preserve">
+    <value>Supprimer l’imprimante ?</value>
+  </data>
+  <data name="Printers_RemoveQuestion" xml:space="preserve">
+    <value>« {0} » sera supprimée des imprimantes configurées dans Plakette. Les étiquettes, les fichiers et l’imprimante elle-même ne sont pas modifiés.</value>
+  </data>
+  <data name="Printers_Removed" xml:space="preserve">
+    <value>« {0} » a été supprimée.</value>
+  </data>
+  <data name="Printers_Added" xml:space="preserve">
+    <value>« {0} » a été ajoutée.</value>
+  </data>
+  <data name="Printers_AlreadySetUp" xml:space="preserve">
+    <value>« {0} » est déjà configurée sous le nom « {1} ».</value>
+  </data>
+  <data name="Printers_Add" xml:space="preserve">
+    <value>Ajouter</value>
+  </data>
+  <data name="Printers_System_Text" xml:space="preserve">
+    <value>Une imprimante configurée dans le système d’exploitation (spouleur Windows ou CUPS). Plakette envoie le ZPL tel quel (brut).</value>
+  </data>
+  <data name="Printers_System_Choose" xml:space="preserve">
+    <value>Choisir une file d’attente du système</value>
+  </data>
+  <data name="Printers_System_Loading" xml:space="preserve">
+    <value>Lecture des files d’attente du système …</value>
+  </data>
+  <data name="Printers_System_Empty" xml:space="preserve">
+    <value>Aucune file d’attente du système n’a été trouvée sur cet ordinateur.</value>
+  </data>
+  <data name="Printers_System_Refresh" xml:space="preserve">
+    <value>Relire la liste</value>
+  </data>
+  <data name="Printers_System_IsDefault" xml:space="preserve">
+    <value>{0} (par défaut du système)</value>
+  </data>
+  <data name="Printers_Network_Title" xml:space="preserve">
+    <value>Imprimante réseau</value>
+  </data>
+  <data name="Printers_Network_Text" xml:space="preserve">
+    <value>Une imprimante avec sa propre connexion réseau. Plakette envoie le ZPL via TCP, au port 9100 si aucun autre n’est indiqué.</value>
+  </data>
+  <data name="Printers_Network_Host" xml:space="preserve">
+    <value>Nom d’hôte ou adresse IP</value>
+  </data>
+  <data name="Printers_Network_HostPlaceholder" xml:space="preserve">
+    <value>p. ex. 192.168.1.50 ou imprimante.local</value>
+  </data>
+  <data name="Printers_Network_Port" xml:space="preserve">
+    <value>Port</value>
+  </data>
+  <data name="Printers_Network_HostMissing" xml:space="preserve">
+    <value>Saisissez le nom d’hôte ou l’adresse IP de l’imprimante.</value>
+  </data>
+  <data name="Printers_File_Title" xml:space="preserve">
+    <value>Fichier ZPL</value>
+  </data>
+  <data name="Printers_File_Text" xml:space="preserve">
+    <value>Écrit le ZPL dans un fichier au lieu d’une imprimante – pour les tests ou pour d’autres programmes. Chaque impression remplace le fichier.</value>
+  </data>
+  <data name="Printers_File_Path" xml:space="preserve">
+    <value>Chemin du fichier .zpl</value>
+  </data>
+  <data name="Printers_File_Browse" xml:space="preserve">
+    <value>Parcourir …</value>
+  </data>
+  <data name="Printers_File_DialogTitle" xml:space="preserve">
+    <value>Choisir le fichier pour la sortie ZPL</value>
+  </data>
+  <data name="Printers_File_SuggestedName" xml:space="preserve">
+    <value>etiquettes.zpl</value>
+  </data>
+  <data name="Printers_File_PathMissing" xml:space="preserve">
+    <value>Saisissez le chemin du fichier .zpl.</value>
+  </data>
+  <data name="Printers_File_PathInvalid" xml:space="preserve">
+    <value>« {0} » n’est pas un chemin de fichier valide.</value>
+  </data>
+  <data name="Printers_File_IsFolder" xml:space="preserve">
+    <value>« {0} » est un dossier – saisissez le chemin d’un fichier, p. ex. se terminant par « .zpl ».</value>
+  </data>
+  <data name="Printers_Demo_PlatformName" xml:space="preserve">
+    <value>Démo</value>
+  </data>
+  <data name="Printers_Demo_QueueShipping" xml:space="preserve">
+    <value>Imprimante d’étiquettes expédition</value>
+  </data>
+  <data name="Printers_Demo_QueueStock" xml:space="preserve">
+    <value>Imprimante d’étiquettes entrepôt</value>
+  </data>
+  <data name="Printers_Demo_NoSend" xml:space="preserve">
+    <value>Les files d’attente démo n’impriment pas – elles n’existent que pour les captures d’écran.</value>
+  </data>
+  <data name="Printers_File_PathRelative" xml:space="preserve">
+    <value>« {0} » n’est pas un chemin complet – saisissez le chemin entier avec le lecteur ou à partir de « / », p. ex. via « Parcourir ».</value>
+  </data>
+  <data name="Printers_Demo_NetworkName" xml:space="preserve">
+    <value>Imprimante d’étiquettes bureau</value>
+  </data>
+  <data name="Printers_TestCancelled" xml:space="preserve">
+    <value>L’étiquette de test a été annulée. Une partie peut déjà avoir atteint l’imprimante.</value>
+  </data>
+</root>

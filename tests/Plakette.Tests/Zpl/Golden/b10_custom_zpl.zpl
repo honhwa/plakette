@@ -1,0 +1,21 @@
+^XA
+^CI28
+^PW320
+^LL160
+^LH0,0
+^MNY
+^PON
+^MD5
+^FX vor N
+^FO16,16
+^A0N,24,24
+^FH\
+^FDNr 7^FS
+^FX nach N
+^FO8,80
+^FX Feld
+^GB40,24,24,B,0
+^FS
+^FX Ende
+^PQ1,0,1,Y
+^XZ

@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <!-- Französisch (fr): maschinell vorübersetzt (Claude, 2026-12-01), Fachbegriffe nach docs/glossary.csv.
+       NOCH NICHT GEGENGELESEN – vor dem ersten öffentlichen Release liest ein Muttersprachler jede Zeile gegen.
+       Schlüssel und Platzhalter wie in der englischen Datei; LocalizationTests prüft beides. -->
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="PtRaster_Language" xml:space="preserve">
+    <value>Brother P-touch raster</value>
+  </data>
+  <data name="PtRaster_FileType" xml:space="preserve">
+    <value>Fichier raster Brother P-touch</value>
+  </data>
+  <data name="PtRaster_Profile_P710bt" xml:space="preserve">
+    <value>Brother PT-P710BT, rubans 6–24 mm</value>
+  </data>
+  <data name="PtRaster_Profile_Hint" xml:space="preserve">
+    <value>Mode raster, toujours 180 ppp (la résolution de l’étiquette ne compte que pour les polices d’imprimante et les motifs de remplissage). La hauteur de l’étiquette est la largeur du ruban (TZe 6, 9, 12, 18 ou 24 mm), la largeur de l’étiquette est la longueur le long du ruban (5 à 400 mm). Les bords du ruban et 2 mm au début et à la fin de chaque étiquette ne sont pas imprimables ; une étiquette de moins de 24,5 mm sort sur un morceau de 24,5 mm. Coupe après chaque étiquette ou à la fin du travail. Interrogation d’état (ruban, erreurs) uniquement en envoi direct par USB.</value>
+  </data>
+  <data name="PtRaster_Error_Setting" xml:space="preserve">
+    <value>Étiquette : le paramètre « {0} » n’est pas imprimé en Brother P-touch raster : {1}</value>
+  </data>
+  <data name="PtRaster_Reason_Dpi" xml:space="preserve">
+    <value>{1} ppp n’est pas une résolution d’étiquette ({2} ppp) ; Brother P-touch imprime toujours à {0} ppp.</value>
+  </data>
+  <data name="PtRaster_Reason_Media" xml:space="preserve">
+    <value>Les rubans P-touch sont un support continu ; réglez le type de support sur support continu.</value>
+  </data>
+  <data name="PtRaster_Reason_Darkness" xml:space="preserve">
+    <value>Les commandes raster n’ont pas de noirceur ; laissez la noirceur au réglage de l’imprimante.</value>
+  </data>
+  <data name="PtRaster_Reason_Speed" xml:space="preserve">
+    <value>Les commandes raster n’ont pas de vitesse d’impression ; laissez la vitesse d’impression au réglage de l’imprimante.</value>
+  </data>
+  <data name="PtRaster_Reason_Tape" xml:space="preserve">
+    <value>La hauteur d’étiquette {0} mm ne correspond à aucun ruban. Sur Brother P-touch, la hauteur de l’étiquette est la largeur du ruban : {1}.</value>
+  </data>
+  <data name="PtRaster_Reason_Length" xml:space="preserve">
+    <value>Une étiquette sur ruban P-touch doit mesurer {0} à {1} mm de long ; sa longueur est la largeur de l’étiquette (étiquette : {2} mm).</value>
+  </data>
+  <data name="PtRaster_Reason_CutMode" xml:space="preserve">
+    <value>Brother PT-P710BT ne coupe qu’après chaque étiquette ou à la fin du travail.</value>
+  </data>
+  <data name="PtRaster_Reason_CutCount" xml:space="preserve">
+    <value>Brother PT-P710BT ne peut pas couper toutes les {0} étiquettes, seulement après chaque étiquette (1).</value>
+  </data>
+  <data name="PtRaster_Reason_CutCondition" xml:space="preserve">
+    <value>Brother P-touch ne peut pas couper selon une condition.</value>
+  </data>
+  <data name="PtRaster_Tape" xml:space="preserve">
+    <value>ruban de {0} mm</value>
+  </data>
+  <data name="PtRaster_Error_Margin" xml:space="preserve">
+    <value>Brother P-touch raster : quelque chose de noir se trouve dans la marge non imprimable ({0}, à {1} mm de la gauche et {2} mm du haut). Seuls {3} à {4} mm dans la longueur et {5} à {6} mm dans la largeur de l’étiquette sont imprimés ; déplacez le contenu vers l’intérieur.</value>
+  </data>
+  <data name="PtRaster_Error_OffsetOutside" xml:space="preserve">
+    <value>Brother P-touch raster : le décalage ({1} mm à droite, {2} mm vers le bas) place toute la zone d’impression de {0} hors de l’étiquette ; rien de l’étiquette ne peut être imprimé. Réduisez « Décalage à droite » ou « Décalage vers le bas » dans la configuration de l’étiquette.</value>
+  </data>
+  <data name="PtRaster_Ui_TestTape" xml:space="preserve">
+    <value>Ruban de l’étiquette de test</value>
+  </data>
+  <data name="PtRaster_Ui_TestTapeTip" xml:space="preserve">
+    <value>Largeur du ruban chargé dans l’imprimante ; l’étiquette de test est conçue pour lui. On n’a pas encore vérifié si l’imprimante refuse un autre ruban : chargez ce ruban avant d’imprimer l’étiquette de test.</value>
+  </data>
+  <data name="PtRaster_Ui_TestTip" xml:space="preserve">
+    <value>Envoie une étiquette de test ({0} mm sur {1}, {2} ppp) à cette imprimante ; chargez d’abord ce ruban</value>
+  </data>
+  <data name="PtRaster_Usb_Media_Laminated" xml:space="preserve">
+    <value>laminé</value>
+  </data>
+  <data name="PtRaster_Usb_Media_NonLaminated" xml:space="preserve">
+    <value>non laminé</value>
+  </data>
+  <data name="PtRaster_Usb_Media_HeatShrink21" xml:space="preserve">
+    <value>gaine thermorétractable 2:1</value>
+  </data>
+  <data name="PtRaster_Usb_Media_HeatShrink31" xml:space="preserve">
+    <value>gaine thermorétractable 3:1</value>
+  </data>
+  <data name="PtRaster_Usb_Media_Unknown" xml:space="preserve">
+    <value>type de ruban inconnu ({0})</value>
+  </data>
+  <data name="PtRaster_Usb_Color_White" xml:space="preserve">
+    <value>blanc</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Other" xml:space="preserve">
+    <value>autre couleur</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Clear" xml:space="preserve">
+    <value>transparent</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Red" xml:space="preserve">
+    <value>rouge</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Blue" xml:space="preserve">
+    <value>bleu</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Yellow" xml:space="preserve">
+    <value>jaune</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Green" xml:space="preserve">
+    <value>vert</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Black" xml:space="preserve">
+    <value>noir</value>
+  </data>
+  <data name="PtRaster_Usb_Color_ClearWhiteText" xml:space="preserve">
+    <value>transparent (texte blanc)</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Gold" xml:space="preserve">
+    <value>doré</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Silver" xml:space="preserve">
+    <value>argenté</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Orange" xml:space="preserve">
+    <value>orange</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Pink" xml:space="preserve">
+    <value>rose</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Gray" xml:space="preserve">
+    <value>gris clair</value>
+  </data>
+  <data name="PtRaster_Usb_Color_LimeGreen" xml:space="preserve">
+    <value>vert citron</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Cleaning" xml:space="preserve">
+    <value>ruban de nettoyage</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Stencil" xml:space="preserve">
+    <value>ruban pochoir</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Incompatible" xml:space="preserve">
+    <value>non pris en charge</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Unknown" xml:space="preserve">
+    <value>inconnu ({0})</value>
+  </data>
+  <data name="PtRaster_Usb_Style_Matte" xml:space="preserve">
+    <value>{0}, mat</value>
+  </data>
+  <data name="PtRaster_Usb_Style_Satin" xml:space="preserve">
+    <value>{0}, satiné</value>
+  </data>
+  <data name="PtRaster_Usb_Style_Fluorescent" xml:space="preserve">
+    <value>{0}, fluo</value>
+  </data>
+  <data name="PtRaster_Usb_Style_HeatShrink" xml:space="preserve">
+    <value>{0} (gaine thermorétractable)</value>
+  </data>
+  <data name="PtRaster_Usb_Style_FlexId" xml:space="preserve">
+    <value>{0} (ruban flexible)</value>
+  </data>
+  <data name="PtRaster_Usb_Error_NoMedia" xml:space="preserve">
+    <value>aucun ruban inséré</value>
+  </data>
+  <data name="PtRaster_Usb_Error_CutterJam" xml:space="preserve">
+    <value>massicot bloqué</value>
+  </data>
+  <data name="PtRaster_Usb_Error_WeakBatteries" xml:space="preserve">
+    <value>batterie faible</value>
+  </data>
+  <data name="PtRaster_Usb_Error_HighVoltage" xml:space="preserve">
+    <value>adaptateur secteur incorrect (tension trop élevée)</value>
+  </data>
+  <data name="PtRaster_Usb_Error_WrongMedia" xml:space="preserve">
+    <value>ruban incorrect – remplacez le ruban</value>
+  </data>
+  <data name="PtRaster_Usb_Error_CoverOpen" xml:space="preserve">
+    <value>capot ouvert</value>
+  </data>
+  <data name="PtRaster_Usb_Error_Overheating" xml:space="preserve">
+    <value>surchauffe</value>
+  </data>
+  <data name="PtRaster_Usb_Error_Other" xml:space="preserve">
+    <value>code d’erreur {0}</value>
+  </data>
+  <data name="PtRaster_Usb_Error_Incompatible" xml:space="preserve">
+    <value>ruban non pris en charge</value>
+  </data>
+  <data name="PtRaster_Usb_Error_TurnedOff" xml:space="preserve">
+    <value>l’imprimante a été éteinte</value>
+  </data>
+  <data name="PtRaster_Usb_Error_DuringPrint" xml:space="preserve">
+    <value>erreur pendant l’impression</value>
+  </data>
+  <data name="PtRaster_Usb_PrinterError" xml:space="preserve">
+    <value>L’imprimante P-touch « {0} » signale : {1}. Rien n’a été imprimé.</value>
+  </data>
+  <data name="PtRaster_Usb_WrongTape" xml:space="preserve">
+    <value>L’imprimante P-touch « {0} » contient un {1}, mais l’étiquette nécessite un {2}. Insérez ce ruban ou adaptez l’étiquette au ruban inséré. Rien n’a été imprimé.</value>
+  </data>
+  <data name="PtRaster_Usb_NotFound" xml:space="preserve">
+    <value>L’imprimante P-touch « {0} » est introuvable sur le port USB {1}. Vérifiez qu’elle est allumée et reliée par le câble USB. Rien n’a été imprimé.</value>
+  </data>
+  <data name="PtRaster_Usb_UnknownDevice" xml:space="preserve">
+    <value>Sur le port USB {1} de « {0} » se trouve un appareil que Plakette ne reconnaît pas comme imprimante P-touch (fabricant {2}, produit {3}) ; rien n’a été envoyé. Plakette n’envoie directement qu’à la Brother PT-P710BT. Désactivez « Envoyer directement par USB » sur la carte de l’imprimante pour imprimer via la file d’attente Windows.</value>
+  </data>
+  <data name="PtRaster_Usb_Busy" xml:space="preserve">
+    <value>Impossible d’ouvrir l’imprimante P-touch « {0} » sur le port USB {1} : {2} Un autre programme ou la file d’attente Windows l’utilise-t-il en ce moment ? Rien n’a été imprimé.</value>
+  </data>
+  <data name="PtRaster_Usb_NoAnswer" xml:space="preserve">
+    <value>L’imprimante P-touch « {0} » n’a pas répondu à l’interrogation d’état par USB. Est-elle allumée ? Rien n’a été imprimé.</value>
+  </data>
+  <data name="PtRaster_Usb_Unreadable" xml:space="preserve">
+    <value>L’imprimante P-touch « {0} » a envoyé une réponse que Plakette ne peut pas lire ({1}). Rien n’a été imprimé.</value>
+  </data>
+  <data name="PtRaster_Usb_WriteTimeout" xml:space="preserve">
+    <value>L’imprimante P-touch « {0} » n’a pas accepté les données en {1} secondes ; le travail a été arrêté.</value>
+  </data>
+  <data name="PtRaster_Usb_WriteFailed" xml:space="preserve">
+    <value>Échec de l’envoi à l’imprimante P-touch « {0} » par USB : {1}</value>
+  </data>
+  <data name="PtRaster_Usb_DirectOff" xml:space="preserve">
+    <value>« Envoyer directement par USB » est désactivé pour « {0} » ; Plakette imprime via la file d’attente Windows et ne peut pas interroger l’imprimante.</value>
+  </data>
+  <data name="PtRaster_Usb_NotAvailable" xml:space="preserve">
+    <value>L’envoi direct par USB n’est disponible que sous Windows ; « {0} » est imprimé via la file d’attente du système.</value>
+  </data>
+  <data name="PtRaster_Usb_NotUsbPort" xml:space="preserve">
+    <value>La file d’attente de « {0} » n’est pas sur un port USB (port : {1}) ; Plakette imprime via la file d’attente Windows et ne peut pas interroger l’imprimante.</value>
+  </data>
+  <data name="PtRaster_Usb_Report_Device" xml:space="preserve">
+    <value>Directement par USB ({0}, {1})</value>
+  </data>
+  <data name="PtRaster_Usb_Report_Tape" xml:space="preserve">
+    <value>Ruban : {0}, {1} ; couleur du ruban {2}, couleur du texte {3}</value>
+  </data>
+  <data name="PtRaster_Usb_Report_Ready" xml:space="preserve">
+    <value>Prête</value>
+  </data>
+  <data name="PtRaster_Usb_Ui_Direct" xml:space="preserve">
+    <value>Envoyer directement par USB (sans le service d’impression Windows)</value>
+  </data>
+  <data name="PtRaster_Usb_Ui_DirectTip" xml:space="preserve">
+    <value>Pour une imprimante P-touch sur un port USB : Plakette écrit le travail directement sur l’imprimante, vérifie d’abord le ruban inséré et les erreurs, puis attend que l’étiquette soit imprimée. Désactivé : le travail passe par la file d’attente Windows et le pilote Brother.</value>
+  </data>
+  <data name="PtRaster_Usb_Ui_Querying" xml:space="preserve">
+    <value>Interrogation de l’imprimante par USB…</value>
+  </data>
+  <data name="PtRaster_Usb_Ui_QueryTip" xml:space="preserve">
+    <value>Lit le ruban inséré (largeur, type, couleurs) et les erreurs directement par USB ; rien n’est imprimé. Le ruban de l’étiquette de test est réglé sur le ruban inséré.</value>
+  </data>
+</root>

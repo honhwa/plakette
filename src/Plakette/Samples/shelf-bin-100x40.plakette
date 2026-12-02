@@ -1,0 +1,89 @@
+{
+  "formatVersion": 2,
+  "labels": [
+    {
+      "description": "Sample: shelf bin label 100 × 40 mm – large bin code readable from a distance, barcode and direction arrow",
+      "setup": {
+        "widthMm": 100,
+        "heightMm": 40
+      },
+      "variables": [
+        {
+          "type": "prompt",
+          "name": "Bin",
+          "prompt": "Bin",
+          "defaultValue": "A-12-03",
+          "required": true,
+          "maxLength": 10
+        },
+        {
+          "type": "prompt",
+          "name": "Direction",
+          "prompt": "Arrow up (up/down)",
+          "defaultValue": "up",
+          "choices": [
+            "up",
+            "down"
+          ]
+        }
+      ],
+      "pages": [
+        {
+          "items": [
+            {
+              "type": "text",
+              "id": "6c000001",
+              "name": "Bin",
+              "x": 3,
+              "y": 3,
+              "content": "{Bin}",
+              "fontHeightMm": 16,
+              "bold": true
+            },
+            {
+              "type": "symbol",
+              "id": "6c000002",
+              "name": "Arrow up",
+              "x": 82,
+              "y": 3,
+              "library": "arrows",
+              "symbolId": "arrow-up",
+              "widthMm": 15,
+              "heightMm": 15,
+              "condition": {
+                "left": "{Direction}",
+                "right": "up"
+              }
+            },
+            {
+              "type": "symbol",
+              "id": "6c000003",
+              "name": "Arrow down",
+              "x": 82,
+              "y": 3,
+              "library": "arrows",
+              "symbolId": "arrow-down",
+              "widthMm": 15,
+              "heightMm": 15,
+              "condition": {
+                "left": "{Direction}",
+                "right": "down"
+              }
+            },
+            {
+              "type": "barcode",
+              "id": "6c000004",
+              "name": "Bin barcode",
+              "x": 3,
+              "y": 24,
+              "content": "{Bin}",
+              "heightMm": 12,
+              "moduleWidthDots": 3,
+              "humanReadable": "none"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

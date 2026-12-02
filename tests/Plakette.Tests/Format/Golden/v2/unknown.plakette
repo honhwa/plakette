@@ -1,0 +1,48 @@
+{
+  "formatVersion": 2,
+  "labels": [
+    {
+      "setup": {
+        "dpi": 600,
+        "papier": "glänzend"
+      },
+      "variables": [
+        {
+          "type": "counter",
+          "name": "N",
+          "quelle": {
+            "db": "x"
+          },
+          "$values": [
+            1,
+            2
+          ]
+        }
+      ],
+      "pages": [
+        {
+          "items": [
+            {
+              "type": "text",
+              "id": "00000040",
+              "angle": 90,
+              "content": "A",
+              "farbe": "rot",
+              "$comment": "Titel"
+            },
+            {
+              "type": "line",
+              "id": "00000041",
+              "lengthMm": 12,
+              "$type": "x"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "$schema": "https://example.org/plakette.json",
+  "zukunft": {
+    "a": 1
+  }
+}

@@ -1,0 +1,28 @@
+# SPDX-License-Identifier: MIT
+version: 2
+updates:
+  - package-ecosystem: nuget
+    directory: "/"
+    schedule:
+      interval: weekly
+    groups:
+      nuget:
+        patterns: ["*"]
+    ignore:
+      # Avalonia 12 bindet SkiaSharp 3.119.x und HarfBuzzSharp 8.x; eine neue Hauptversion nur zusammen mit Avalonia
+      # (sonst passen verwaltete und native Teile nicht zusammen). Plakette.Core nutzt SkiaSharp direkt, dieselbe Version.
+      - dependency-name: "SkiaSharp*"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "HarfBuzzSharp*"
+        update-types: ["version-update:semver-major"]
+      # ZXingCpp: Ein Update braucht auch packaging/zxing/versions.env (Tag und Commit der nativen Bibliothek) und
+      # THIRD-PARTY-NOTICES.txt (Eintrag 1) – die CI-Prüfung packaging/zxing/check.sh schlägt sonst fehl
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule:
+      interval: monthly
+  # Banner-Werkzeug (playwright-core); läuft nur auf dem Entwicklerrechner, nicht in der CI
+  - package-ecosystem: npm
+    directory: "/tools/banner"
+    schedule:
+      interval: monthly

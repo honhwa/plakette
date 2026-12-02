@@ -1,0 +1,311 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <!-- Chinesisch, vereinfacht (zh-Hans): maschinell vorübersetzt (Claude, 2026-12-01), Fachbegriffe nach docs/glossary.csv.
+       NOCH NICHT GEGENGELESEN – vor dem ersten öffentlichen Release liest ein Muttersprachler jede Zeile gegen.
+       Schlüssel und Platzhalter wie in der englischen Datei; LocalizationTests prüft beides. -->
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Symbol_Library_safety" xml:space="preserve">
+    <value>警告与安全</value>
+  </data>
+  <data name="Symbol_Library_electrical" xml:space="preserve">
+    <value>电气与信息技术</value>
+  </data>
+  <data name="Symbol_Library_marks" xml:space="preserve">
+    <value>标记（勾、叉、信息）</value>
+  </data>
+  <data name="Symbol_Library_tools" xml:space="preserve">
+    <value>工具</value>
+  </data>
+  <data name="Symbol_Library_building" xml:space="preserve">
+    <value>建筑与房间</value>
+  </data>
+  <data name="Symbol_Library_communication" xml:space="preserve">
+    <value>通信</value>
+  </data>
+  <data name="Symbol_warning_general" xml:space="preserve">
+    <value>一般危险</value>
+  </data>
+  <data name="Symbol_warning_voltage" xml:space="preserve">
+    <value>电压危险</value>
+  </data>
+  <data name="Symbol_warning_hot" xml:space="preserve">
+    <value>表面高温</value>
+  </data>
+  <data name="Symbol_warning_laser" xml:space="preserve">
+    <value>激光束</value>
+  </data>
+  <data name="Symbol_warning_crush" xml:space="preserve">
+    <value>挤压危险（手）</value>
+  </data>
+  <data name="Symbol_warning_magnet" xml:space="preserve">
+    <value>磁场</value>
+  </data>
+  <data name="Symbol_prohibited" xml:space="preserve">
+    <value>禁止</value>
+  </data>
+  <data name="Symbol_no_touching" xml:space="preserve">
+    <value>禁止触摸</value>
+  </data>
+  <data name="Symbol_read_manual" xml:space="preserve">
+    <value>阅读说明书</value>
+  </data>
+  <data name="Symbol_wear_goggles" xml:space="preserve">
+    <value>佩戴护目镜</value>
+  </data>
+  <data name="Symbol_plug" xml:space="preserve">
+    <value>插头</value>
+  </data>
+  <data name="Symbol_socket" xml:space="preserve">
+    <value>插座</value>
+  </data>
+  <data name="Symbol_network_port" xml:space="preserve">
+    <value>网络端口（LAN）</value>
+  </data>
+  <data name="Symbol_wifi" xml:space="preserve">
+    <value>无线网络（Wi-Fi）</value>
+  </data>
+  <data name="Symbol_usb" xml:space="preserve">
+    <value>USB 插头</value>
+  </data>
+  <data name="Symbol_fiber_optic" xml:space="preserve">
+    <value>光纤</value>
+  </data>
+  <data name="Symbol_server" xml:space="preserve">
+    <value>服务器</value>
+  </data>
+  <data name="Symbol_earth" xml:space="preserve">
+    <value>接地</value>
+  </data>
+  <data name="Symbol_fuse" xml:space="preserve">
+    <value>保险丝</value>
+  </data>
+  <data name="Symbol_battery" xml:space="preserve">
+    <value>电池</value>
+  </data>
+  <data name="Symbol_power" xml:space="preserve">
+    <value>电源开关</value>
+  </data>
+  <data name="Symbol_lightning" xml:space="preserve">
+    <value>电（闪电）</value>
+  </data>
+  <data name="Symbol_monitor" xml:space="preserve">
+    <value>显示器</value>
+  </data>
+  <data name="Symbol_light_bulb" xml:space="preserve">
+    <value>灯泡</value>
+  </data>
+  <data name="Symbol_check" xml:space="preserve">
+    <value>勾号</value>
+  </data>
+  <data name="Symbol_check_circle" xml:space="preserve">
+    <value>圆圈内勾号</value>
+  </data>
+  <data name="Symbol_cross" xml:space="preserve">
+    <value>叉号</value>
+  </data>
+  <data name="Symbol_cross_circle" xml:space="preserve">
+    <value>圆圈内叉号</value>
+  </data>
+  <data name="Symbol_info" xml:space="preserve">
+    <value>信息</value>
+  </data>
+  <data name="Symbol_question" xml:space="preserve">
+    <value>问号</value>
+  </data>
+  <data name="Symbol_attention" xml:space="preserve">
+    <value>注意（感叹号）</value>
+  </data>
+  <data name="Symbol_plus_circle" xml:space="preserve">
+    <value>圆圈内加号</value>
+  </data>
+  <data name="Symbol_star" xml:space="preserve">
+    <value>星形</value>
+  </data>
+  <data name="Symbol_flag" xml:space="preserve">
+    <value>旗帜</value>
+  </data>
+  <data name="Symbol_wrench" xml:space="preserve">
+    <value>扳手</value>
+  </data>
+  <data name="Symbol_screwdriver" xml:space="preserve">
+    <value>螺丝刀</value>
+  </data>
+  <data name="Symbol_hammer" xml:space="preserve">
+    <value>锤子</value>
+  </data>
+  <data name="Symbol_gear" xml:space="preserve">
+    <value>齿轮（设置）</value>
+  </data>
+  <data name="Symbol_ruler" xml:space="preserve">
+    <value>尺子</value>
+  </data>
+  <data name="Symbol_toolbox" xml:space="preserve">
+    <value>工具箱</value>
+  </data>
+  <data name="Symbol_house" xml:space="preserve">
+    <value>房屋</value>
+  </data>
+  <data name="Symbol_door" xml:space="preserve">
+    <value>门</value>
+  </data>
+  <data name="Symbol_stairs" xml:space="preserve">
+    <value>楼梯</value>
+  </data>
+  <data name="Symbol_elevator" xml:space="preserve">
+    <value>电梯</value>
+  </data>
+  <data name="Symbol_key" xml:space="preserve">
+    <value>钥匙</value>
+  </data>
+  <data name="Symbol_lock" xml:space="preserve">
+    <value>已锁定（锁）</value>
+  </data>
+  <data name="Symbol_lock_open" xml:space="preserve">
+    <value>已解锁（锁）</value>
+  </data>
+  <data name="Symbol_phone" xml:space="preserve">
+    <value>电话</value>
+  </data>
+  <data name="Symbol_mobile_phone" xml:space="preserve">
+    <value>手机</value>
+  </data>
+  <data name="Symbol_mail" xml:space="preserve">
+    <value>邮件（信封）</value>
+  </data>
+  <data name="Symbol_at_sign" xml:space="preserve">
+    <value>@ 符号（电子邮件）</value>
+  </data>
+  <data name="Symbol_chat" xml:space="preserve">
+    <value>对话气泡（聊天）</value>
+  </data>
+  <data name="Symbol_location" xml:space="preserve">
+    <value>位置（图钉）</value>
+  </data>
+  <data name="Symbol_clock" xml:space="preserve">
+    <value>时钟</value>
+  </data>
+  <data name="Symbol_calendar" xml:space="preserve">
+    <value>日历</value>
+  </data>
+  <data name="Symbol_globe" xml:space="preserve">
+    <value>地球（网络）</value>
+  </data>
+  <data name="Symbol_person" xml:space="preserve">
+    <value>人员</value>
+  </data>
+  <data name="Symbol_arrow_up_right" xml:space="preserve">
+    <value>右上箭头</value>
+  </data>
+  <data name="Symbol_arrow_down_right" xml:space="preserve">
+    <value>右下箭头</value>
+  </data>
+  <data name="Symbol_arrow_down_left" xml:space="preserve">
+    <value>左下箭头</value>
+  </data>
+  <data name="Symbol_arrow_up_left" xml:space="preserve">
+    <value>左上箭头</value>
+  </data>
+  <data name="Symbol_rotate_right" xml:space="preserve">
+    <value>顺时针旋转</value>
+  </data>
+  <data name="Symbol_rotate_left" xml:space="preserve">
+    <value>逆时针旋转</value>
+  </data>
+  <data name="Symbol_do_not_stack" xml:space="preserve">
+    <value>禁止堆叠</value>
+  </data>
+  <data name="Symbol_keep_from_heat" xml:space="preserve">
+    <value>远离热源</value>
+  </data>
+  <data name="Symbol_no_hooks" xml:space="preserve">
+    <value>禁用手钩</value>
+  </data>
+  <data name="Symbol_temperature_limit" xml:space="preserve">
+    <value>温度极限</value>
+  </data>
+  <data name="Symbol_waste_bin" xml:space="preserve">
+    <value>垃圾桶</value>
+  </data>
+  <data name="Symbol_no_household_waste" xml:space="preserve">
+    <value>勿丢入生活垃圾</value>
+  </data>
+  <data name="Symbol_compost" xml:space="preserve">
+    <value>可堆肥（叶子）</value>
+  </data>
+  <data name="Symbol_Picker_Title" xml:space="preserve">
+    <value>插入符号</value>
+  </data>
+  <data name="Symbol_Picker_ReplaceTitle" xml:space="preserve">
+    <value>选择符号</value>
+  </data>
+  <data name="Symbol_Picker_Search" xml:space="preserve">
+    <value>用任意语言按名称搜索…</value>
+  </data>
+  <data name="Symbol_Picker_SearchName" xml:space="preserve">
+    <value>搜索符号</value>
+  </data>
+  <data name="Symbol_Picker_All" xml:space="preserve">
+    <value>全部符号</value>
+  </data>
+  <data name="Symbol_Picker_Categories" xml:space="preserve">
+    <value>类别</value>
+  </data>
+  <data name="Symbol_Picker_None" xml:space="preserve">
+    <value>未找到符号。请尝试其他词语——Plakette 所有语言的名称都可使用。</value>
+  </data>
+  <data name="Symbol_Picker_Results" xml:space="preserve">
+    <value>{0} 个符号</value>
+  </data>
+  <data name="Symbol_Picker_Size" xml:space="preserve">
+    <value>尺寸（毫米）</value>
+  </data>
+  <data name="Symbol_Picker_SizeHint" xml:space="preserve">
+    <value>正方形的边长。对于此标签（{0} × {1} 毫米），建议 {2} 毫米。</value>
+  </data>
+  <data name="Symbol_Picker_Look" xml:space="preserve">
+    <value>外观</value>
+  </data>
+  <data name="Symbol_Picker_Black" xml:space="preserve">
+    <value>黑色</value>
+  </data>
+  <data name="Symbol_Picker_WhiteOnBlack" xml:space="preserve">
+    <value>黑底白色</value>
+  </data>
+  <data name="Symbol_Picker_WhiteOnBlackTip" xml:space="preserve">
+    <value>插入一个黑色填充矩形，其上为反色符号，作为一个组。在每种打印机语言中打印效果相同。</value>
+  </data>
+  <data name="Symbol_Picker_Insert" xml:space="preserve">
+    <value>插入</value>
+  </data>
+  <data name="Symbol_Picker_Apply" xml:space="preserve">
+    <value>应用</value>
+  </data>
+  <data name="Symbol_Picker_Note" xml:space="preserve">
+    <value>所有符号均为 Plakette 自绘图形。它们不是标准化的安全标志（ISO 7010）或搬运标志（ISO 780）；如法规要求此类标志，请对照标准检查打印的标签。</value>
+  </data>
+  <data name="Symbol_Props_Choose" xml:space="preserve">
+    <value>选择符号…</value>
+  </data>
+  <data name="Symbol_Props_ChooseTip" xml:space="preserve">
+    <value>从符号库中选择其他符号（可搜索和预览）；位置、尺寸和颜色保持不变。</value>
+  </data>
+  <data name="Symbol_History_Replace" xml:space="preserve">
+    <value>更改符号</value>
+  </data>
+  <data name="Symbol_History_Insert" xml:space="preserve">
+    <value>插入符号“{0}”</value>
+  </data>
+  <data name="Symbol_Error_ItemGone" xml:space="preserve">
+    <value>该符号已不存在（符号库打开期间标签已被更改）。未做任何更改。</value>
+  </data>
+  <data name="Symbol_Demo_Text" xml:space="preserve">
+    <value>服务器机房 2 · 配线架 A</value>
+  </data>
+  <data name="Symbol_Picker_ResultOne" xml:space="preserve">
+    <value>1 个符号</value>
+  </data>
+</root>

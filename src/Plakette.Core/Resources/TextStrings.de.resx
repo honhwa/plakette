@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Text_Error_PrinterFontUnknown" xml:space="preserve">
+    <value>Die Druckerschrift „{0}“ gibt es nicht.</value>
+  </data>
+  <data name="Text_Error_PrinterFontNotYetShown" xml:space="preserve">
+    <value>Die Druckerschrift „{0}“ wird in dieser Version noch nicht dargestellt.</value>
+  </data>
+  <data name="Text_Error_LoadedFontMissing" xml:space="preserve">
+    <value>Die geladene Schrift „{0}“ gibt es auf diesem Rechner nicht als Datei „{1}“, die Vorschau kann sie deshalb nicht zeigen. Laden Sie die Schrift mit Plakette in den Drucker oder legen Sie die Datei in den Ordner „{2}“.</value>
+  </data>
+  <data name="Text_Error_AutoFitNeedsBox" xml:space="preserve">
+    <value>Auto-Fit braucht eine Textbox (Boxbreite).</value>
+  </data>
+  <data name="Text_Error_AutoFitHeight" xml:space="preserve">
+    <value>Auto-Fit „Höhe“ gibt es nur beim Textfeld.</value>
+  </data>
+  <data name="Text_Error_Overflow" xml:space="preserve">
+    <value>Der Text passt nicht in das Textfeld (es passen {0} Zeilen). Verkleinern Sie die Schrift oder vergrößern Sie das Feld, wählen Sie Auto-Fit oder „Überlauf abschneiden“.</value>
+  </data>
+  <data name="Text_Error_FontSubstituted" xml:space="preserve">
+    <value>Die Schrift „{0}“ ist auf diesem Rechner nicht installiert; der Druck bricht ab, weil das Etikett das Ersetzen von Schriften verbietet.</value>
+  </data>
+  <data name="Text_Download_NameInvalid" xml:space="preserve">
+    <value>„{0}“ ist kein gültiger Name für eine Schrift im Drucker. Verwenden Sie ein Laufwerk, einen Doppelpunkt, bis zu 16 Buchstaben, Ziffern, _ oder - und .TTF oder .OTF, z. B. E:ARIAL.TTF.</value>
+  </data>
+  <data name="Text_Download_NotAFont" xml:space="preserve">
+    <value>Die Datei ist keine TrueType- oder OpenType-Schrift oder größer als {0} MB.</value>
+  </data>
+  <data name="Text_Download_OtfNeedsUnbounded" xml:space="preserve">
+    <value>OpenType-Schriften (.OTF) werden mit ~DU geladen.</value>
+  </data>
+  <data name="Text_Download_AliasInvalid" xml:space="preserve">
+    <value>„{0}“ ist kein gültiger Kennbuchstabe (A–Z oder 0–9).</value>
+  </data>
+  <data name="Text_Download_Failed" xml:space="preserve">
+    <value>Die Schrift wurde nicht in „{0}“ geladen: {1}</value>
+  </data>
+  <data name="Text_Download_JobName" xml:space="preserve">
+    <value>Plakette-Schrift</value>
+  </data>
+  <data name="Text_Download_Sent" xml:space="preserve">
+    <value>Die Schrift „{0}“ wurde an „{1}“ gesendet.</value>
+  </data>
+  <data name="Text_Download_SentNoCopy" xml:space="preserve">
+    <value>Die Schrift „{0}“ wurde an „{1}“ gesendet, die Kopie für die Vorschau ließ sich aber nicht in „{2}“ ablegen.</value>
+  </data>
+  <data name="Text_Settings_Field_DefaultPrinterFont" xml:space="preserve">
+    <value>Druckerschrift für neue Texte</value>
+  </data>
+  <data name="Text_Settings_Field_PrinterFontsOnly" xml:space="preserve">
+    <value>Nur Druckerschriften</value>
+  </data>
+  <data name="Text_Settings_Field_SystemFonts" xml:space="preserve">
+    <value>Systemschriften in der Schriftliste</value>
+  </data>
+  <data name="Text_Props_FontName" xml:space="preserve">
+    <value>Schrift</value>
+  </data>
+  <data name="Text_Props_PrinterFontsOnly" xml:space="preserve">
+    <value>Nur Druckerschriften zeigen</value>
+  </data>
+  <data name="Text_Props_SizePt" xml:space="preserve">
+    <value>Größe (pt)</value>
+  </data>
+  <data name="Text_Props_Grow" xml:space="preserve">
+    <value>Schrift größer</value>
+  </data>
+  <data name="Text_Props_Shrink" xml:space="preserve">
+    <value>Schrift kleiner</value>
+  </data>
+  <data name="Text_Props_Scaling" xml:space="preserve">
+    <value>Schriftbreite (%)</value>
+  </data>
+  <data name="Text_Props_ResetScaling" xml:space="preserve">
+    <value>Breite zurücksetzen</value>
+  </data>
+  <data name="Text_Props_DownloadFont" xml:space="preserve">
+    <value>Schrift in den Drucker laden …</value>
+  </data>
+  <data name="Text_Props_SetDefault" xml:space="preserve">
+    <value>Für neue Texte verwenden</value>
+  </data>
+  <data name="Text_Props_DefaultSet" xml:space="preserve">
+    <value>„{0}“ ist jetzt die Druckerschrift für neue Texte.</value>
+  </data>
+  <data name="Text_Props_StyleCard" xml:space="preserve">
+    <value>Stil</value>
+  </data>
+  <data name="Text_Props_Underline" xml:space="preserve">
+    <value>Unterstrichen</value>
+  </data>
+  <data name="Text_Props_Strikeout" xml:space="preserve">
+    <value>Durchgestrichen</value>
+  </data>
+  <data name="Text_Props_CharacterSpacing" xml:space="preserve">
+    <value>Zeichenabstand</value>
+  </data>
+  <data name="Text_Props_LineSpacing" xml:space="preserve">
+    <value>Zeilenabstand</value>
+  </data>
+  <data name="Text_Props_EffectsCard" xml:space="preserve">
+    <value>Effekte</value>
+  </data>
+  <data name="Text_Props_Mirror" xml:space="preserve">
+    <value>Spiegeln</value>
+  </data>
+  <data name="Text_Props_RightToLeft" xml:space="preserve">
+    <value>Rechts nach links</value>
+  </data>
+  <data name="Text_Props_Stacked" xml:space="preserve">
+    <value>Gestapelter Text</value>
+  </data>
+  <data name="Text_Props_MaskCard" xml:space="preserve">
+    <value>Inhaltsmaske</value>
+  </data>
+  <data name="Text_Props_Mask" xml:space="preserve">
+    <value>Maske</value>
+  </data>
+  <data name="Text_Props_MaskCharacter" xml:space="preserve">
+    <value>Maskenzeichen</value>
+  </data>
+  <data name="Text_Props_MaskCharacterInvalid" xml:space="preserve">
+    <value>Geben Sie genau ein Zeichen ein.</value>
+  </data>
+  <data name="Text_Props_MaskHint" xml:space="preserve">
+    <value>Jedes Maskenzeichen wird durch das nächste Zeichen des Inhalts ersetzt, alles andere wird so gedruckt, wie es dasteht (AB12 mit **-** wird AB-12).</value>
+  </data>
+  <data name="Text_Props_AutoFit" xml:space="preserve">
+    <value>Auto-Fit</value>
+  </data>
+  <data name="Text_AutoFit_None" xml:space="preserve">
+    <value>Keine</value>
+  </data>
+  <data name="Text_AutoFit_FontSize" xml:space="preserve">
+    <value>Schriftgröße</value>
+  </data>
+  <data name="Text_AutoFit_FontScale" xml:space="preserve">
+    <value>Schriftbreite</value>
+  </data>
+  <data name="Text_Props_AutoFitMin" xml:space="preserve">
+    <value>Kleinste Größe (pt)</value>
+  </data>
+  <data name="Text_Props_AutoFitMinScale" xml:space="preserve">
+    <value>Schmalste Breite (%)</value>
+  </data>
+  <data name="Text_Info_Graphic" xml:space="preserve">
+    <value>Grafikschrift: wird als Grafik gedruckt, genau wie die Vorschau.</value>
+  </data>
+  <data name="Text_Info_Scalable" xml:space="preserve">
+    <value>Skalierbare Druckerschrift ab 10 Punkten, Zeichen der Codepages 850 und 1252. Geht als Text: schnell, Zähler im Drucker möglich.</value>
+  </data>
+  <data name="Text_Info_Bitmap" xml:space="preserve">
+    <value>Bitmap-Druckerschrift, Matrix {0} × {1} Punkte, Zeichenabstand {2}; Höhen {3} … Punkte.</value>
+  </data>
+  <data name="Text_Info_Estimated" xml:space="preserve">
+    <value>Abstand und Grundlinie sind bei dieser Auflösung geschätzt (nicht in der ZPL-Referenz).</value>
+  </data>
+  <data name="Text_Info_UppercaseOnly" xml:space="preserve">
+    <value>Nur Großbuchstaben.</value>
+  </data>
+  <data name="Text_Info_Loaded" xml:space="preserve">
+    <value>In den Drucker geladene Schrift; die Vorschau nimmt „{0}“.</value>
+  </data>
+  <data name="Text_Info_AsGraphic" xml:space="preserve">
+    <value>Dieser Text geht als Grafik: Die Druckerschrift kann seinen Stil, Effekt oder seine Zeichen nicht.</value>
+  </data>
+  <data name="Text_Font_PrinterScalable" xml:space="preserve">
+    <value>{0} – Druckerschrift, skalierbar</value>
+  </data>
+  <data name="Text_Font_PrinterBitmap" xml:space="preserve">
+    <value>{0} – Druckerschrift {1} × {2} ({3})</value>
+  </data>
+  <data name="Text_Font_PrinterLoaded" xml:space="preserve">
+    <value>{0} – geladene Schrift</value>
+  </data>
+  <data name="Text_Font_PrinterNotShown" xml:space="preserve">
+    <value>{0} – Druckerschrift (noch nicht dargestellt)</value>
+  </data>
+  <data name="Text_Download_Title" xml:space="preserve">
+    <value>Schrift in den Drucker laden</value>
+  </data>
+  <data name="Text_Download_Hint" xml:space="preserve">
+    <value>Die Schrift kommt in den Speicher des Druckers (E: Flash behält sie beim Ausschalten, R: nur bis dahin). Texte drucken danach mit ihr als Text; Plakette legt eine Kopie für die Vorschau ab.</value>
+  </data>
+  <data name="Text_Download_File" xml:space="preserve">
+    <value>Schriftdatei</value>
+  </data>
+  <data name="Text_Download_Choose" xml:space="preserve">
+    <value>Wählen …</value>
+  </data>
+  <data name="Text_Download_NoFile" xml:space="preserve">
+    <value>Keine Schriftdatei gewählt.</value>
+  </data>
+  <data name="Text_Download_Name" xml:space="preserve">
+    <value>Name im Drucker</value>
+  </data>
+  <data name="Text_Download_Command" xml:space="preserve">
+    <value>Befehl</value>
+  </data>
+  <data name="Text_Download_CommandDy" xml:space="preserve">
+    <value>~DY (TrueType)</value>
+  </data>
+  <data name="Text_Download_CommandDu" xml:space="preserve">
+    <value>~DU (große Schriften, OpenType)</value>
+  </data>
+  <data name="Text_Download_Alias" xml:space="preserve">
+    <value>Kennbuchstabe für ^CW (optional)</value>
+  </data>
+  <data name="Text_Download_Printer" xml:space="preserve">
+    <value>Drucker</value>
+  </data>
+  <data name="Text_Download_NoPrinters" xml:space="preserve">
+    <value>Es ist kein Drucker eingerichtet. Richten Sie auf der Seite Drucker einen ein.</value>
+  </data>
+  <data name="Text_Download_Send" xml:space="preserve">
+    <value>Laden</value>
+  </data>
+  <data name="Text_Download_Close" xml:space="preserve">
+    <value>Schließen</value>
+  </data>
+  <data name="Text_Download_FileType" xml:space="preserve">
+    <value>Schriften (TrueType, OpenType)</value>
+  </data>
+  <data name="Text_Download_ReadFailed" xml:space="preserve">
+    <value>Die Datei „{0}“ ließ sich nicht lesen: {1}</value>
+  </data>
+  <data name="Text_Cli_Help" xml:space="preserve">
+    <value>Schriften:
+  {0} schriften [--nur-drucker] [--dpi 203|300|600]
+      Listet die Druckerschriften (mit Matrix) und die Systemschriften dieses Rechners.
+  {0} schrift-laden &lt;datei&gt; (--drucker NAME | --netzwerk HOST[:PORT] | --datei PFAD) [--name E:NAME.TTF] [--befehl dy|du] [--kennung X]
+      Lädt eine TrueType-/OpenType-Schrift in den Drucker (~DY oder ~DU, ^CW mit --kennung) und legt eine Kopie für die Vorschau ab.
+  Englisch: fonts [--printer-only], load-font … (--printer, --network, --file, --command, --alias).</value>
+  </data>
+  <data name="Text_Cli_DpiInvalid" xml:space="preserve">
+    <value>„{0}“ ist keine Auflösung (203, 300 oder 600).</value>
+  </data>
+  <data name="Text_Cli_PrinterFonts" xml:space="preserve">
+    <value>Druckerschriften:</value>
+  </data>
+  <data name="Text_Cli_FontLine" xml:space="preserve">
+    <value>{0,-14} {1}</value>
+  </data>
+  <data name="Text_Cli_SystemFonts" xml:space="preserve">
+    <value>Systemschriften ({0}):</value>
+  </data>
+  <data name="Text_Cli_TooManyFiles" xml:space="preserve">
+    <value>Nur eine Schriftdatei, „{0}“ ist zu viel.</value>
+  </data>
+  <data name="Text_Cli_CommandInvalid" xml:space="preserve">
+    <value>„{0}“ ist kein Befehl (dy oder du).</value>
+  </data>
+  <data name="Text_Cli_MissingFile" xml:space="preserve">
+    <value>Nennen Sie die Schriftdatei.</value>
+  </data>
+  <data name="Text_Cli_MissingTarget" xml:space="preserve">
+    <value>Nennen Sie genau ein Ziel: --drucker, --netzwerk oder --datei.</value>
+  </data>
+  <data name="Text_Cli_PrinterUnknown" xml:space="preserve">
+    <value>Einen Drucker „{0}“ gibt es in den Einstellungen nicht.</value>
+  </data>
+  <data name="Text_Settings_Desc_SystemFonts" xml:space="preserve">
+    <value>Wahlweise: der Filter „Nur Druckerschriften“ entscheidet. Immer ausblenden: nur Druckerschriften stehen zur Wahl. Nie ausblenden: Systemschriften stehen immer in der Liste.</value>
+  </data>
+  <data name="Text_Settings_SystemFonts_Optional" xml:space="preserve">
+    <value>Wahlweise</value>
+  </data>
+  <data name="Text_Settings_SystemFonts_AlwaysHide" xml:space="preserve">
+    <value>Immer ausblenden</value>
+  </data>
+  <data name="Text_Settings_SystemFonts_NeverHide" xml:space="preserve">
+    <value>Nie ausblenden</value>
+  </data>
+  <data name="Text_Settings_Desc_DefaultPrinterFont" xml:space="preserve">
+    <value>Druckerschrift, mit der neue Texte mit Druckerschrift beginnen.</value>
+  </data>
+  <data name="Text_Settings_PrinterFont" xml:space="preserve">
+    <value>Schrift {0} ({1})</value>
+  </data>
+</root>

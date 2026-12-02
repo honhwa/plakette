@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Discovery_Source_Driver" xml:space="preserve">
+    <value>Treiber</value>
+  </data>
+  <data name="Discovery_Source_Mdns" xml:space="preserve">
+    <value>mDNS</value>
+  </data>
+  <data name="Discovery_Source_Snmp" xml:space="preserve">
+    <value>SNMP</value>
+  </data>
+  <data name="Discovery_Source_Zpl" xml:space="preserve">
+    <value>~HI</value>
+  </data>
+  <data name="Discovery_Reason_Driver" xml:space="preserve">
+    <value>„{0}“ im Treibernamen</value>
+  </data>
+  <data name="Discovery_Reason_CommandSet" xml:space="preserve">
+    <value>Befehlssatz {0} ({1})</value>
+  </data>
+  <data name="Discovery_Reason_ZplAnswer" xml:space="preserve">
+    <value>Antwort auf ~HI ({0})</value>
+  </data>
+  <data name="Discovery_Reason_ZplAnswerNoModel" xml:space="preserve">
+    <value>Antwort auf ~HI</value>
+  </data>
+  <data name="Discovery_Reason_Manufacturer" xml:space="preserve">
+    <value>Hersteller {0} ({1})</value>
+  </data>
+  <data name="Discovery_Reason_ManufacturerNoLanguage" xml:space="preserve">
+    <value>Hersteller {0} ({1}), Sprache nicht erkannt</value>
+  </data>
+  <data name="Discovery_Reason_None" xml:space="preserve">
+    <value>kein Hinweis auf die Druckersprache</value>
+  </data>
+  <data name="Discovery_Reason_List" xml:space="preserve">
+    <value>{0}, {1}</value>
+  </data>
+  <data name="Discovery_LanguageWithProfile" xml:space="preserve">
+    <value>{0} ({1})</value>
+  </data>
+  <data name="Discovery_Ui_Suggestion" xml:space="preserve">
+    <value>Vorschlag: {0} – weil: {1}</value>
+  </data>
+  <data name="Discovery_Ui_NotQueried" xml:space="preserve">
+    <value>Kennung nicht abgefragt – mDNS oder SNMP einschalten</value>
+  </data>
+  <data name="Discovery_Ui_NotQueriedMdns" xml:space="preserve">
+    <value>Kennung nicht abgefragt – mDNS einschalten</value>
+  </data>
+  <data name="Discovery_Ui_NotQueriedSnmp" xml:space="preserve">
+    <value>Kennung nicht abgefragt – SNMP einschalten</value>
+  </data>
+  <data name="Discovery_Ui_IdentityRule" xml:space="preserve">
+    <value>Die Kennung (~HI) wird nur von Geräten abgefragt, die laut mDNS oder SNMP ZPL sprechen.</value>
+  </data>
+  <data name="Discovery_Ui_AlreadySetUp" xml:space="preserve">
+    <value>Schon eingerichtet als „{0}“ – bleibt unverändert.</value>
+  </data>
+  <data name="Discovery_Cli_Help" xml:space="preserve">
+    <value>      Je Zeile: Adresse, Name, Modell, vorgeschlagene Sprache, Begründung (durch Tabulator getrennt). Die Kennung (~HI) geht nur an Geräte mit einem Hinweis auf ZPL (mDNS, SNMP); --zpl-alle sendet sie an jedes gefundene Gerät. --json gibt alle Felder aus.</value>
+  </data>
+</root>

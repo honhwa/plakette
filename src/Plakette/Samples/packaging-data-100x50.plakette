@@ -1,0 +1,91 @@
+{
+  "formatVersion": 2,
+  "labels": [
+    {
+      "description": "Sample: packaging information 100 × 50 mm – material, sorting note, recycling symbol and a QR code to the packaging data",
+      "setup": {
+        "widthMm": 100,
+        "heightMm": 50
+      },
+      "variables": [
+        {
+          "type": "prompt",
+          "name": "Material",
+          "prompt": "Material",
+          "defaultValue": "PP 5 – polypropylene",
+          "maxLength": 30
+        },
+        {
+          "type": "prompt",
+          "name": "Sorting",
+          "prompt": "Sorting note",
+          "defaultValue": "Lid and tray: plastic collection",
+          "maxLength": 50
+        },
+        {
+          "type": "prompt",
+          "name": "DataLink",
+          "prompt": "Link to packaging data",
+          "defaultValue": "https://example.com/p/4012345678901",
+          "maxLength": 100
+        }
+      ],
+      "pages": [
+        {
+          "items": [
+            {
+              "type": "symbol",
+              "id": "72000001",
+              "name": "Recycling",
+              "x": 3,
+              "y": 3,
+              "library": "recycling",
+              "symbolId": "recycling",
+              "widthMm": 20,
+              "heightMm": 20
+            },
+            {
+              "type": "text",
+              "id": "72000002",
+              "name": "Material",
+              "x": 27,
+              "y": 5,
+              "content": "{Material}",
+              "fontHeightMm": 4
+            },
+            {
+              "type": "textBox",
+              "id": "72000003",
+              "name": "Sorting",
+              "x": 27,
+              "y": 13,
+              "content": "{Sorting}",
+              "fontHeightMm": 3,
+              "widthMm": 45,
+              "heightMm": 12
+            },
+            {
+              "type": "barcode",
+              "id": "72000004",
+              "name": "Packaging data",
+              "x": 75,
+              "y": 3,
+              "content": "{DataLink}",
+              "symbology": "qrCode",
+              "moduleWidthDots": 3
+            },
+            {
+              "type": "text",
+              "id": "72000005",
+              "name": "Note",
+              "x": 3,
+              "y": 40,
+              "content": "Packaging data: scan the QR code",
+              "fontHeightMm": 2.5
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

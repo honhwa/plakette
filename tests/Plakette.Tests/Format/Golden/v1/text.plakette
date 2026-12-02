@@ -1,0 +1,10 @@
+{
+  "formatVersion": 1,
+  "setup": { "widthMm": 60, "heightMm": 40 },
+  "items": [
+    { "type": "text", "id": "00000001", "name": "Titel", "x": 5, "y": 4, "rotation": "r90", "content": "Art. {Nr}", "font": "printer", "fontHeightMm": 5 },
+    { "type": "text", "id": "00000002", "x": 10, "y": 20, "rotation": "r0", "content": "Zeile 1\nZeile 2", "font": "graphic", "fontFamily": "DejaVu Sans", "bold": true, "italic": true, "boxWidthMm": 40, "maxLines": 2, "alignment": "justify", "inverted": true, "locked": true },
+    { "type": "text", "id": "00000003", "rotation": 2, "content": "Zahl als Drehung" }
+  ],
+  "variables": [ { "type": "prompt", "name": "Nr", "defaultValue": "4711" } ]
+}

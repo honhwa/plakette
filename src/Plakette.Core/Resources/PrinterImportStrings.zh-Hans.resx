@@ -1,0 +1,865 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <!-- Chinesisch, vereinfacht (zh-Hans): maschinell vorübersetzt (Claude, 2026-12-02), Fachbegriffe nach docs/glossary.csv.
+       NOCH NICHT GEGENGELESEN – vor dem ersten öffentlichen Release liest ein Muttersprachler jede Zeile gegen. -->
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="PrinterImport_Common_Location" xml:space="preserve">
+    <value>第 {0} 行，{1}</value>
+  </data>
+  <data name="PrinterImport_Common_LabelName" xml:space="preserve">
+    <value>标签 {0}</value>
+  </data>
+  <data name="PrinterImport_Common_Error_Dpi" xml:space="preserve">
+    <value>不支持分辨率“{0}”（203、300 或 600 dpi）。</value>
+  </data>
+  <data name="PrinterImport_Common_Error_Label" xml:space="preserve">
+    <value>标签 {0} 不存在；文件包含 {1} 个标签。</value>
+  </data>
+  <data name="PrinterImport_Common_Error_NoLabel" xml:space="preserve">
+    <value>“{0}”不包含已打印的标签（{1}）：未找到打印命令。</value>
+  </data>
+  <data name="PrinterImport_Common_Error_Resources" xml:space="preserve">
+    <value>“{0}”所需内存超过导入可使用的限制（图形过大）；未导入任何内容。</value>
+  </data>
+  <data name="PrinterImport_Epl2_DisplayName" xml:space="preserve">
+    <value>EPL2 文件</value>
+  </data>
+  <data name="PrinterImport_Cpcl_DisplayName" xml:space="preserve">
+    <value>CPCL 文件</value>
+  </data>
+  <data name="PrinterImport_Tspl_DisplayName" xml:space="preserve">
+    <value>TSPL 文件</value>
+  </data>
+  <data name="PrinterImport_Common_Report_label" xml:space="preserve">
+    <value>标签“{0}”，含 {1} 个对象</value>
+  </data>
+  <data name="PrinterImport_Common_Report_setup" xml:space="preserve">
+    <value>设置 {0}</value>
+  </data>
+  <data name="PrinterImport_Common_Report_setup_dpi" xml:space="preserve">
+    <value>文件未注明分辨率：假定为 {0} dpi（可在开始页的“导入打印数据”›“文件分辨率”中选择）</value>
+  </data>
+  <data name="PrinterImport_Common_Report_setup_size" xml:space="preserve">
+    <value>文件中没有标签尺寸：根据内容估算（{0} × {1} mm）</value>
+  </data>
+  <data name="PrinterImport_Common_Report_setup_clamped" xml:space="preserve">
+    <value>尺寸 {0} mm 被限制为 {1} mm</value>
+  </data>
+  <data name="PrinterImport_Common_Report_setup_media" xml:space="preserve">
+    <value>介质类型 {0} 已近似处理</value>
+  </data>
+  <data name="PrinterImport_Common_Report_setup_speed" xml:space="preserve">
+    <value>速度 {0} 按英寸/秒导入（档位取决于打印机型号）</value>
+  </data>
+  <data name="PrinterImport_Common_Report_setup_darkness" xml:space="preserve">
+    <value>{0}：未导入打印浓度</value>
+  </data>
+  <data name="PrinterImport_Common_Report_setup_rotate" xml:space="preserve">
+    <value>{0}：旋转 180° 打印</value>
+  </data>
+  <data name="PrinterImport_Common_Report_setup_offset" xml:space="preserve">
+    <value>原点（{0}）已作为标签偏移导入</value>
+  </data>
+  <data name="PrinterImport_Common_Report_setup_language" xml:space="preserve">
+    <value>标签已绑定到打印机语言 {0}：设置为 ZPL 的打印机也会以 {0} 接收此标签（可在设计器的 打印路径 › 标签的打印机语言 中更改）</value>
+  </data>
+  <data name="PrinterImport_Common_Report_quantity" xml:space="preserve">
+    <value>打印数量 {0} 在打印时选择</value>
+  </data>
+  <data name="PrinterImport_Common_Report_comment" xml:space="preserve">
+    <value>注释已导入标签注释</value>
+  </data>
+  <data name="PrinterImport_Common_Report_encoding" xml:space="preserve">
+    <value>字符集 {0} 已近似处理</value>
+  </data>
+  <data name="PrinterImport_Common_Report_unknown" xml:space="preserve">
+    <value>未知命令 {0}</value>
+  </data>
+  <data name="PrinterImport_Common_Report_ignored" xml:space="preserve">
+    <value>{0} 涉及打印机而非标签：未导入</value>
+  </data>
+  <data name="PrinterImport_Common_Report_notPrinted" xml:space="preserve">
+    <value>最后一个打印命令之后的 {0} 个对象未导入（不打印任何标签）</value>
+  </data>
+  <data name="PrinterImport_Common_Report_report_truncated" xml:space="preserve">
+    <value>省略了另外 {0} 条报告条目</value>
+  </data>
+  <data name="PrinterImport_Common_Report_limit_labels" xml:space="preserve">
+    <value>超过 {0} 个标签：其余部分不导入</value>
+  </data>
+  <data name="PrinterImport_Common_Report_limit_items" xml:space="preserve">
+    <value>超过 {0} 个对象：其余部分不导入</value>
+  </data>
+  <data name="PrinterImport_Common_Report_text" xml:space="preserve">
+    <value>文本“{0}”</value>
+  </data>
+  <data name="PrinterImport_Common_Report_text_font" xml:space="preserve">
+    <value>打印机字体 {0} 已替换为相同大小的字体 0</value>
+  </data>
+  <data name="PrinterImport_Common_Report_text_fontSize" xml:space="preserve">
+    <value>字号 {0} 点被限制为 {1} mm</value>
+  </data>
+  <data name="PrinterImport_Common_Report_text_align" xml:space="preserve">
+    <value>对齐方式 {0} 已近似处理</value>
+  </data>
+  <data name="PrinterImport_Common_Report_barcode" xml:space="preserve">
+    <value>条码 {0}“{1}”</value>
+  </data>
+  <data name="PrinterImport_Common_Report_barcode_unsupported" xml:space="preserve">
+    <value>条码类型 {0} 在 Plakette 中没有对应项</value>
+  </data>
+  <data name="PrinterImport_Common_Report_barcode_approximated" xml:space="preserve">
+    <value>{0}：尺寸或选项已近似处理</value>
+  </data>
+  <data name="PrinterImport_Common_Report_barcode_ratio" xml:space="preserve">
+    <value>比例 {0}:1 被限制为 2:1 … 3:1</value>
+  </data>
+  <data name="PrinterImport_Common_Report_line" xml:space="preserve">
+    <value>线条</value>
+  </data>
+  <data name="PrinterImport_Common_Report_box" xml:space="preserve">
+    <value>矩形</value>
+  </data>
+  <data name="PrinterImport_Common_Report_filled" xml:space="preserve">
+    <value>填充矩形</value>
+  </data>
+  <data name="PrinterImport_Common_Report_diagonal" xml:space="preserve">
+    <value>斜线</value>
+  </data>
+  <data name="PrinterImport_Common_Report_circle" xml:space="preserve">
+    <value>圆</value>
+  </data>
+  <data name="PrinterImport_Common_Report_ellipse" xml:space="preserve">
+    <value>椭圆</value>
+  </data>
+  <data name="PrinterImport_Common_Report_inverse" xml:space="preserve">
+    <value>反色区域</value>
+  </data>
+  <data name="PrinterImport_Common_Report_erase" xml:space="preserve">
+    <value>白色区域（擦除下方内容）</value>
+  </data>
+  <data name="PrinterImport_Common_Report_graphic" xml:space="preserve">
+    <value>图形 {0} × {1} 点作为图像</value>
+  </data>
+  <data name="PrinterImport_Common_Report_graphic_mode" xml:space="preserve">
+    <value>图形模式 {0}（{1}）已近似处理：仅绘制黑点</value>
+  </data>
+  <data name="PrinterImport_Common_Report_graphic_tooLarge" xml:space="preserve">
+    <value>图形 {0} × {1} 点过大（最多 {2} × {3}），已拒绝</value>
+  </data>
+  <data name="PrinterImport_Common_Report_graphic_invalid" xml:space="preserve">
+    <value>图形数据无效或不完整</value>
+  </data>
+  <data name="PrinterImport_Common_Report_graphic_budget" xml:space="preserve">
+    <value>总计超过 {0} 百万点的图形将被拒绝</value>
+  </data>
+  <data name="PrinterImport_Common_Report_graphic_stored" xml:space="preserve">
+    <value>存储在打印机中的图形“{0}”不在文件中：未导入</value>
+  </data>
+  <data name="PrinterImport_Common_Report_variable" xml:space="preserve">
+    <value>变量 {0}</value>
+  </data>
+  <data name="PrinterImport_Common_Report_counter" xml:space="preserve">
+    <value>计数器 {0}（起始值取自文件，否则在打印时询问）</value>
+  </data>
+  <data name="PrinterImport_Common_Report_expression" xml:space="preserve">
+    <value>表达式 {0} 不会被计算（保留为文本或省略）</value>
+  </data>
+  <data name="PrinterImport_Common_Report_syntax" xml:space="preserve">
+    <value>无法读取该命令：未导入</value>
+  </data>
+  <data name="PrinterImport_Common_Report_syntax_part" xml:space="preserve">
+    <value>无法读取部分 {0}：保留为文本或近似处理</value>
+  </data>
+  <data name="PrinterImport_Epl2_Report_form" xml:space="preserve">
+    <value>表单“{0}”</value>
+  </data>
+  <data name="PrinterImport_Epl2_Report_form_stored" xml:space="preserve">
+    <value>已存储的表单“{0}”从未被调用：作为带变量的标签导入</value>
+  </data>
+  <data name="PrinterImport_Epl2_Report_form_missing" xml:space="preserve">
+    <value>表单“{0}”不在文件中：未导入</value>
+  </data>
+  <data name="PrinterImport_Epl2_Report_form_values" xml:space="preserve">
+    <value>表单变量的 {0} 个值</value>
+  </data>
+  <data name="PrinterImport_Epl2_Report_form_value" xml:space="preserve">
+    <value>{0} 的值无法使用</value>
+  </data>
+  <data name="PrinterImport_Epl2_Report_form_unterminated" xml:space="preserve">
+    <value>表单“{0}”没有 FE：在文件末尾结束</value>
+  </data>
+  <data name="PrinterImport_Cpcl_Report_session" xml:space="preserve">
+    <value>标签会话</value>
+  </data>
+  <data name="PrinterImport_Cpcl_Report_session_unterminated" xml:space="preserve">
+    <value>标签会话没有 PRINT：在下一个会话或文件末尾结束</value>
+  </data>
+  <data name="PrinterImport_Cpcl_Report_outsideSession" xml:space="preserve">
+    <value>{0} 位于标签会话之外：未导入</value>
+  </data>
+  <data name="PrinterImport_Cpcl_Report_utility" xml:space="preserve">
+    <value>打印机管理命令 {0}：未导入</value>
+  </data>
+  <data name="PrinterImport_Cpcl_Report_units" xml:space="preserve">
+    <value>单位 {0} 已换算为点</value>
+  </data>
+  <data name="PrinterImport_Cpcl_Report_block" xml:space="preserve">
+    <value>不支持 {0}：未导入</value>
+  </data>
+  <data name="PrinterImport_Tspl_Report_block" xml:space="preserve">
+    <value>文本块“{0}”</value>
+  </data>
+  <data name="PrinterImport_Tspl_Report_program" xml:space="preserve">
+    <value>程序“{0}”：读取其命令，不执行变量和循环</value>
+  </data>
+  <data name="PrinterImport_Tspl_Report_file" xml:space="preserve">
+    <value>存储在打印机中的文件“{0}”：未导入</value>
+  </data>
+  <data name="PrinterImport_Common_Error_Invalid" xml:space="preserve">
+    <value>“{0}”包含 Plakette 无法读取的值（例如远超任何标签范围的位置）；未导入任何内容。</value>
+  </data>
+  <data name="PrinterImport_Common_Report_field_truncated" xml:space="preserve">
+    <value>字段内容超过 {0} 个字符，已截断（占位符作为固定文本导入）</value>
+  </data>
+  <data name="PrinterImport_Ui_FileType" xml:space="preserve">
+    <value>其他语言的打印机数据</value>
+  </data>
+  <data name="PrinterImport_Dpl_DisplayName" xml:space="preserve">
+    <value>DPL 文件</value>
+  </data>
+  <data name="PrinterImport_Dpl_Error_NoLabel" xml:space="preserve">
+    <value>“{0}”不包含 DPL 标签（&lt;STX&gt;L … E）。</value>
+  </data>
+  <data name="PrinterImport_Dpl_Error_Dpi" xml:space="preserve">
+    <value>不支持分辨率“{0}”（203、300 或 600 dpi）。</value>
+  </data>
+  <data name="PrinterImport_Dpl_Error_Label" xml:space="preserve">
+    <value>标签 {0} 不存在；文件包含 {1} 个标签。</value>
+  </data>
+  <data name="PrinterImport_Dpl_Error_Resources" xml:space="preserve">
+    <value>无法读取“{0}”：图像或文件过大或已损坏。</value>
+  </data>
+  <data name="PrinterImport_Dpl_LabelName" xml:space="preserve">
+    <value>标签 {0}</value>
+  </data>
+  <data name="PrinterImport_Dpl_Location" xml:space="preserve">
+    <value>第 {0} 行，{1}</value>
+  </data>
+  <data name="PrinterImport_Dpl_LocationLabel" xml:space="preserve">
+    <value>标签 {0}，第 {1} 行，{2}</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_label" xml:space="preserve">
+    <value>标签“{0}”，含 {1} 个对象</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_setup_dpi" xml:space="preserve">
+    <value>文件未说明分辨率：假定为 {0} dpi（设置“dpi”）</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_setup_dpiFile" xml:space="preserve">
+    <value>分辨率 {0} dpi 取自图像头</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_setup_dpiSetting" xml:space="preserve">
+    <value>分辨率 {0} dpi 取自图像头；未使用设置中的 {1} dpi</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_setup_size" xml:space="preserve">
+    <value>文件中没有标签尺寸：根据内容估算（{0} × {1} mm）</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_setup_clamped" xml:space="preserve">
+    <value>尺寸 {0} mm 被限制为 {1} mm</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_setup_media" xml:space="preserve">
+    <value>材料和标签尺寸：{0}</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_setup_darkness" xml:space="preserve">
+    <value>打印浓度 {0} 换算为 {1}（0–30 刻度）</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_setup_speed" xml:space="preserve">
+    <value>打印速度 {0} 英寸/秒</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_setup_cutter" xml:space="preserve">
+    <value>切刀：{0}</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_setup_printMode" xml:space="preserve">
+    <value>打印模式：{0}</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_setup_offset" xml:space="preserve">
+    <value>偏移“{0}”已应用于位置</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_setup_rotate180" xml:space="preserve">
+    <value>“{0}”：标签旋转 180°</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_setup_units" xml:space="preserve">
+    <value>尺寸采用公制单位（“{0}”）</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_quantity" xml:space="preserve">
+    <value>打印数量 {0} 在打印时选择</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_encoding" xml:space="preserve">
+    <value>文本按 {0} 读取</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_text" xml:space="preserve">
+    <value>文本“{0}”</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_text_font" xml:space="preserve">
+    <value>打印机字体“{0}”已替换为大小相近的打印机字体 0</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_text_rotated" xml:space="preserve">
+    <value>旋转 {0}°（方向按解读，未在真实打印机上检查）</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_text_functions" xml:space="preserve">
+    <value>“{0}”中的打印机函数保留为文本</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_barcode" xml:space="preserve">
+    <value>条码 {0}“{1}”</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_barcode_unsupported" xml:space="preserve">
+    <value>不支持条码类型“{0}”</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_barcode_approximated" xml:space="preserve">
+    <value>未采用条码选项“{0}”</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_line" xml:space="preserve">
+    <value>线条长 {0} mm，粗 {1} mm</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_box" xml:space="preserve">
+    <value>矩形 {0} × {1} mm</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_circle" xml:space="preserve">
+    <value>椭圆 {0} × {1} mm</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_inverse" xml:space="preserve">
+    <value>反色区域 {0} × {1} mm</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_graphic" xml:space="preserve">
+    <value>图像 {0} × {1} 点</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_graphic_stored" xml:space="preserve">
+    <value>已载入图像“{0}”（{1} × {2} 点）</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_graphic_missing" xml:space="preserve">
+    <value>此文件未载入图像“{0}”</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_graphic_format" xml:space="preserve">
+    <value>无法读取“{0}”的图像格式</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_graphic_invalid" xml:space="preserve">
+    <value>“{0}”的图像数据已损坏或不完整</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_graphic_tooLarge" xml:space="preserve">
+    <value>图像 {0} × {1} 点过大</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_counter" xml:space="preserve">
+    <value>已根据递增字段创建计数器“{0}”</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_counter_approximated" xml:space="preserve">
+    <value>计数“{0}”未精确采用（字段保留为文本）</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_printer" xml:space="preserve">
+    <value>“{0}”是打印机设置或命令，不属于标签</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_unknown" xml:space="preserve">
+    <value>无法理解“{0}”——未采用</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_stray" xml:space="preserve">
+    <value>已忽略命令之外的 {0} 个字节</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_format_unterminated" xml:space="preserve">
+    <value>标签缺少结束命令——已采用至末尾</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_report_truncated" xml:space="preserve">
+    <value>已省略另外 {0} 条记录</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_limit_labels" xml:space="preserve">
+    <value>仅采用前 {0} 个标签</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_limit_items" xml:space="preserve">
+    <value>仅采用 {0} 个对象</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_field_truncated" xml:space="preserve">
+    <value>字段数据已缩短为 {0} 个字符</value>
+  </data>
+  <data name="PrinterImport_Sbpl_DisplayName" xml:space="preserve">
+    <value>SBPL 文件</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Error_NoLabel" xml:space="preserve">
+    <value>“{0}”不包含 SBPL 标签（ESC A … ESC Z）。</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Error_Dpi" xml:space="preserve">
+    <value>不支持分辨率“{0}”（203、300 或 600 dpi）。</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Error_Label" xml:space="preserve">
+    <value>标签 {0} 不存在；文件包含 {1} 个标签。</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Error_Resources" xml:space="preserve">
+    <value>无法读取“{0}”：图像或文件过大或已损坏。</value>
+  </data>
+  <data name="PrinterImport_Sbpl_LabelName" xml:space="preserve">
+    <value>标签 {0}</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Location" xml:space="preserve">
+    <value>第 {0} 条命令，{1}</value>
+  </data>
+  <data name="PrinterImport_Sbpl_LocationLabel" xml:space="preserve">
+    <value>标签 {0}，第 {1} 条命令，{2}</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_label" xml:space="preserve">
+    <value>标签“{0}”，含 {1} 个对象</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_setup_dpi" xml:space="preserve">
+    <value>文件未说明分辨率：假定为 {0} dpi（设置“dpi”）</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_setup_dpiFile" xml:space="preserve">
+    <value>分辨率 {0} dpi 取自图像头</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_setup_dpiSetting" xml:space="preserve">
+    <value>分辨率 {0} dpi 取自图像头；未使用设置中的 {1} dpi</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_setup_size" xml:space="preserve">
+    <value>文件中没有标签尺寸：根据内容估算（{0} × {1} mm）</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_setup_clamped" xml:space="preserve">
+    <value>尺寸 {0} mm 被限制为 {1} mm</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_setup_media" xml:space="preserve">
+    <value>材料和标签尺寸：{0}</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_setup_darkness" xml:space="preserve">
+    <value>打印浓度 {0} 换算为 {1}（0–30 刻度）</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_setup_speed" xml:space="preserve">
+    <value>打印速度 {0} 英寸/秒</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_setup_cutter" xml:space="preserve">
+    <value>切刀：{0}</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_setup_printMode" xml:space="preserve">
+    <value>打印模式：{0}</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_setup_offset" xml:space="preserve">
+    <value>偏移“{0}”已应用于位置</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_setup_rotate180" xml:space="preserve">
+    <value>“{0}”：标签旋转 180°</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_setup_units" xml:space="preserve">
+    <value>尺寸采用公制单位（“{0}”）</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_quantity" xml:space="preserve">
+    <value>打印数量 {0} 在打印时选择</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_encoding" xml:space="preserve">
+    <value>文本按 {0} 读取</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_text" xml:space="preserve">
+    <value>文本“{0}”</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_text_font" xml:space="preserve">
+    <value>打印机字体“{0}”已替换为大小相近的打印机字体 0</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_text_rotated" xml:space="preserve">
+    <value>旋转 {0}°（方向按解读，未在真实打印机上检查）</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_text_functions" xml:space="preserve">
+    <value>“{0}”中的打印机函数保留为文本</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_barcode" xml:space="preserve">
+    <value>条码 {0}“{1}”</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_barcode_unsupported" xml:space="preserve">
+    <value>不支持条码类型“{0}”</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_barcode_approximated" xml:space="preserve">
+    <value>未采用条码选项“{0}”</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_line" xml:space="preserve">
+    <value>线条长 {0} mm，粗 {1} mm</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_box" xml:space="preserve">
+    <value>矩形 {0} × {1} mm</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_circle" xml:space="preserve">
+    <value>椭圆 {0} × {1} mm</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_inverse" xml:space="preserve">
+    <value>反色区域 {0} × {1} mm</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_graphic" xml:space="preserve">
+    <value>图像 {0} × {1} 点</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_graphic_stored" xml:space="preserve">
+    <value>已载入图像“{0}”（{1} × {2} 点）</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_graphic_missing" xml:space="preserve">
+    <value>此文件未载入图像“{0}”</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_graphic_format" xml:space="preserve">
+    <value>无法读取“{0}”的图像格式</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_graphic_invalid" xml:space="preserve">
+    <value>“{0}”的图像数据已损坏或不完整</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_graphic_tooLarge" xml:space="preserve">
+    <value>图像 {0} × {1} 点过大</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_counter" xml:space="preserve">
+    <value>已根据递增字段创建计数器“{0}”</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_counter_approximated" xml:space="preserve">
+    <value>计数“{0}”未精确采用（字段保留为文本）</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_printer" xml:space="preserve">
+    <value>“{0}”是打印机设置或命令，不属于标签</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_unknown" xml:space="preserve">
+    <value>无法理解“{0}”——未采用</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_stray" xml:space="preserve">
+    <value>已忽略命令之外的 {0} 个字节</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_format_unterminated" xml:space="preserve">
+    <value>标签缺少结束命令——已采用至末尾</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_report_truncated" xml:space="preserve">
+    <value>已省略另外 {0} 条记录</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_limit_labels" xml:space="preserve">
+    <value>仅采用前 {0} 个标签</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_limit_items" xml:space="preserve">
+    <value>仅采用 {0} 个对象</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_field_truncated" xml:space="preserve">
+    <value>字段数据已缩短为 {0} 个字符</value>
+  </data>
+  <data name="PrinterImport_Jscript_DisplayName" xml:space="preserve">
+    <value>cab JScript 文件</value>
+  </data>
+  <data name="PrinterImport_Jscript_Error_NoLabel" xml:space="preserve">
+    <value>“{0}”不包含 cab JScript 标签（J … A）。</value>
+  </data>
+  <data name="PrinterImport_Jscript_Error_Dpi" xml:space="preserve">
+    <value>不支持分辨率“{0}”（203、300 或 600 dpi）。</value>
+  </data>
+  <data name="PrinterImport_Jscript_Error_Label" xml:space="preserve">
+    <value>标签 {0} 不存在；文件包含 {1} 个标签。</value>
+  </data>
+  <data name="PrinterImport_Jscript_Error_Resources" xml:space="preserve">
+    <value>无法读取“{0}”：图像或文件过大或已损坏。</value>
+  </data>
+  <data name="PrinterImport_Jscript_LabelName" xml:space="preserve">
+    <value>标签 {0}</value>
+  </data>
+  <data name="PrinterImport_Jscript_Location" xml:space="preserve">
+    <value>第 {0} 行，{1}</value>
+  </data>
+  <data name="PrinterImport_Jscript_LocationLabel" xml:space="preserve">
+    <value>标签 {0}，第 {1} 行，{2}</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_label" xml:space="preserve">
+    <value>标签“{0}”，含 {1} 个对象</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_setup_dpi" xml:space="preserve">
+    <value>文件未说明分辨率：假定为 {0} dpi（设置“dpi”）</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_setup_dpiFile" xml:space="preserve">
+    <value>分辨率 {0} dpi 取自图像头</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_setup_dpiSetting" xml:space="preserve">
+    <value>分辨率 {0} dpi 取自图像头；未使用设置中的 {1} dpi</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_setup_size" xml:space="preserve">
+    <value>文件中没有标签尺寸：根据内容估算（{0} × {1} mm）</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_setup_clamped" xml:space="preserve">
+    <value>尺寸 {0} mm 被限制为 {1} mm</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_setup_media" xml:space="preserve">
+    <value>材料和标签尺寸：{0}</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_setup_darkness" xml:space="preserve">
+    <value>打印浓度 {0} 换算为 {1}（0–30 刻度）</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_setup_speed" xml:space="preserve">
+    <value>打印速度 {0} 英寸/秒</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_setup_cutter" xml:space="preserve">
+    <value>切刀：{0}</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_setup_printMode" xml:space="preserve">
+    <value>打印模式：{0}</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_setup_offset" xml:space="preserve">
+    <value>偏移“{0}”已应用于位置</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_setup_rotate180" xml:space="preserve">
+    <value>“{0}”：标签旋转 180°</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_setup_units" xml:space="preserve">
+    <value>尺寸采用公制单位（“{0}”）</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_quantity" xml:space="preserve">
+    <value>打印数量 {0} 在打印时选择</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_encoding" xml:space="preserve">
+    <value>文本按 {0} 读取</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_text" xml:space="preserve">
+    <value>文本“{0}”</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_text_font" xml:space="preserve">
+    <value>打印机字体“{0}”已替换为大小相近的打印机字体 0</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_text_rotated" xml:space="preserve">
+    <value>旋转 {0}°（方向按解读，未在真实打印机上检查）</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_text_functions" xml:space="preserve">
+    <value>“{0}”中的打印机函数保留为文本</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_barcode" xml:space="preserve">
+    <value>条码 {0}“{1}”</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_barcode_unsupported" xml:space="preserve">
+    <value>不支持条码类型“{0}”</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_barcode_approximated" xml:space="preserve">
+    <value>未采用条码选项“{0}”</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_line" xml:space="preserve">
+    <value>线条长 {0} mm，粗 {1} mm</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_box" xml:space="preserve">
+    <value>矩形 {0} × {1} mm</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_circle" xml:space="preserve">
+    <value>椭圆 {0} × {1} mm</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_inverse" xml:space="preserve">
+    <value>反色区域 {0} × {1} mm</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_graphic" xml:space="preserve">
+    <value>图像 {0} × {1} 点</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_graphic_stored" xml:space="preserve">
+    <value>已载入图像“{0}”（{1} × {2} 点）</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_graphic_missing" xml:space="preserve">
+    <value>此文件未载入图像“{0}”</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_graphic_format" xml:space="preserve">
+    <value>无法读取“{0}”的图像格式</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_graphic_invalid" xml:space="preserve">
+    <value>“{0}”的图像数据已损坏或不完整</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_graphic_tooLarge" xml:space="preserve">
+    <value>图像 {0} × {1} 点过大</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_counter" xml:space="preserve">
+    <value>已根据递增字段创建计数器“{0}”</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_counter_approximated" xml:space="preserve">
+    <value>计数“{0}”未精确采用（字段保留为文本）</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_printer" xml:space="preserve">
+    <value>“{0}”是打印机设置或命令，不属于标签</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_unknown" xml:space="preserve">
+    <value>无法理解“{0}”——未采用</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_stray" xml:space="preserve">
+    <value>已忽略命令之外的 {0} 个字节</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_format_unterminated" xml:space="preserve">
+    <value>标签缺少结束命令——已采用至末尾</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_report_truncated" xml:space="preserve">
+    <value>已省略另外 {0} 条记录</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_limit_labels" xml:space="preserve">
+    <value>仅采用前 {0} 个标签</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_limit_items" xml:space="preserve">
+    <value>仅采用 {0} 个对象</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_field_truncated" xml:space="preserve">
+    <value>字段数据已缩短为 {0} 个字符</value>
+  </data>
+  <data name="PrinterImport_Image_DisplayName" xml:space="preserve">
+    <value>图像（作为新标签）</value>
+  </data>
+  <data name="PrinterImport_Image_Error_Dpi" xml:space="preserve">
+    <value>无效的分辨率“{0}”：可用 203、300 或 600 dpi。</value>
+  </data>
+  <data name="PrinterImport_Image_Error_Label" xml:space="preserve">
+    <value>文件中没有第“{0}”页（共有 {1} 页）。</value>
+  </data>
+  <data name="PrinterImport_Image_Error_Read" xml:space="preserve">
+    <value>无法将“{0}”作为图像读取：{1}</value>
+  </data>
+  <data name="PrinterImport_Image_LabelNamePage" xml:space="preserve">
+    <value>{0} – 第 {1} 页</value>
+  </data>
+  <data name="PrinterImport_Image_LocationPage" xml:space="preserve">
+    <value>第 {0} 页</value>
+  </data>
+  <data name="PrinterImport_Image_Report_dpi_assumed" xml:space="preserve">
+    <value>文件未注明分辨率：假定为 {0} dpi（命令行：--dpi）</value>
+  </data>
+  <data name="PrinterImport_Image_Report_dpi_file" xml:space="preserve">
+    <value>分辨率 {0} dpi 取自文件</value>
+  </data>
+  <data name="PrinterImport_Image_Report_image" xml:space="preserve">
+    <value>图像 {0} × {1} 像素（{2}），作为 {3} × {4} mm 标签</value>
+  </data>
+  <data name="PrinterImport_Image_Report_limit_pages" xml:space="preserve">
+    <value>仅导入 {1} 页中的前 {0} 页</value>
+  </data>
+  <data name="PrinterImport_Image_Report_scaled" xml:space="preserve">
+    <value>图像 {0} × {1} mm 大于最大标签：已缩小为 {2} × {3} mm</value>
+  </data>
+  <data name="PrinterImport_Image_Report_small" xml:space="preserve">
+    <value>图像 {0} × {1} mm 小于最小标签：标签为 {2} × {3} mm</value>
+  </data>
+  <data name="PrinterImport_Image_Report_vector" xml:space="preserve">
+    <value>页面（{2}），作为 {3} × {4} mm 标签</value>
+  </data>
+  <data name="PrinterImport_Raster_DisplayName" xml:space="preserve">
+    <value>Brother 光栅数据（QL、P-touch）</value>
+  </data>
+  <data name="PrinterImport_Raster_Error_Dpi" xml:space="preserve">
+    <value>无效的分辨率“{0}”：可用 203、300 或 600 dpi。</value>
+  </data>
+  <data name="PrinterImport_Raster_Error_Empty" xml:space="preserve">
+    <value>“{0}”不包含任何带光栅行的页面。</value>
+  </data>
+  <data name="PrinterImport_Raster_Error_Label" xml:space="preserve">
+    <value>文件中没有标签“{0}”（共有 {1} 个标签）。</value>
+  </data>
+  <data name="PrinterImport_Raster_Error_NotRaster" xml:space="preserve">
+    <value>“{0}”不包含 Brother 光栅数据。</value>
+  </data>
+  <data name="PrinterImport_Raster_Error_Resources" xml:space="preserve">
+    <value>无法读取“{0}”：光栅图像内存不足。</value>
+  </data>
+  <data name="PrinterImport_Raster_LabelName" xml:space="preserve">
+    <value>第 {0} 页</value>
+  </data>
+  <data name="PrinterImport_Raster_LocationCommand" xml:space="preserve">
+    <value>字节 {0}，{1}</value>
+  </data>
+  <data name="PrinterImport_Raster_LocationPage" xml:space="preserve">
+    <value>第 {0} 页</value>
+  </data>
+  <data name="PrinterImport_Raster_LocationPageCommand" xml:space="preserve">
+    <value>第 {0} 页，字节 {1}，{2}</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_compression" xml:space="preserve">
+    <value>未知压缩模式 {0}：按未压缩读取光栅行</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_cut_chain" xml:space="preserve">
+    <value>无自动切割的连续打印：按无切刀设置导入（Plakette 在最后一个标签后进纸并切割）</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_cut_count" xml:space="preserve">
+    <value>每 {0} 个标签切割：Plakette 在此打印机上每个标签后切割</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_cut_endOfJob" xml:space="preserve">
+    <value>在作业结束时切割</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_cut_everyN" xml:space="preserve">
+    <value>每 {0} 个标签切割一次</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_halfCut" xml:space="preserve">
+    <value>未导入半切</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_highResolution" xml:space="preserve">
+    <value>高分辨率打印（进纸方向双倍分辨率）：图像保持尺寸，Plakette 以正常分辨率打印</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_image" xml:space="preserve">
+    <value>光栅图像 {0} × {1} 点，作为图像</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_label" xml:space="preserve">
+    <value>用于 {0} 的标签，{1} × {2} mm</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_length" xml:space="preserve">
+    <value>标签长度 {0} mm 短于允许值（{1} 至 {2} mm）：已设为 {3} mm</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_limit_pages" xml:space="preserve">
+    <value>超过 {0} 页：其余部分未导入</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_limit_raster" xml:space="preserve">
+    <value>光栅数据超过 {0} MB：其余部分未导入</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_lines_count" xml:space="preserve">
+    <value>打印信息声明 {0} 行光栅，该页有 {1} 行</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_margin" xml:space="preserve">
+    <value>边距为 {0} 点：Plakette 始终进纸 {1} 点</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_medium_unknown" xml:space="preserve">
+    <value>介质类型 {0}、宽度 {1} mm 不在介质表中：假定为 {2}</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_mirror" xml:space="preserve">
+    <value>镜像打印：图像按打印效果镜像导入</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_mixed" xml:space="preserve">
+    <value>未导入另一种打印机语言的光栅行 {0}</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_mode" xml:space="preserve">
+    <value>命令模式 {0} 不是光栅模式（ESC/P 或模板模式）：文件其余部分未导入</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_noEnd" xml:space="preserve">
+    <value>该页没有打印命令：仍已导入</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_page_empty" xml:space="preserve">
+    <value>已跳过没有光栅行的页面</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_pages_repeated" xml:space="preserve">
+    <value>第 {0} 至 {1} 页相同：作为一个标签导入（打印 {2} 次）</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_rasterParameter" xml:space="preserve">
+    <value>光栅行中有意外参数 {0}：已忽略</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_raster_cropped" xml:space="preserve">
+    <value>未导入超出最长标签的 {0} 行光栅</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_raster_margin" xml:space="preserve">
+    <value>未导入打印区域外边距针上的 {0} 个黑点</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_specialTape" xml:space="preserve">
+    <value>未导入特殊标签带（不切割）</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_tape_unknown" xml:space="preserve">
+    <value>在 Plakette 中无法选择标签带宽度 {0} mm：假定为 {1}</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_truncated" xml:space="preserve">
+    <value>文件在命令 {0} 中间结束</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_twoColor" xml:space="preserve">
+    <value>双色打印（黑色和红色）：两种颜色均按黑色导入</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_unknown" xml:space="preserve">
+    <value>未知命令 {0}：已跳过 {1} 字节</value>
+  </data>
+  <data name="PrinterImport_Image_Error_NoDataSources" xml:space="preserve">
+    <value>“{0}”是图像或光栅数据，不包含数据源。</value>
+  </data>
+  <data name="PrinterImport_Image_Error_Resources" xml:space="preserve">
+    <value>无法将“{0}”作为图像读取：内存不足或图像过大。</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_dpi_assumed" xml:space="preserve">
+    <value>光栅数据未注明标签分辨率：假定为 {0} dpi（打印机以 {1} dpi 打印；命令行：--dpi）</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_limit_report" xml:space="preserve">
+    <value>报告条目超过 {0} 条：另有 {1} 条未列出</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_line_long" xml:space="preserve">
+    <value>{0} 字节的光栅行长于打印头（{1} 字节）：其余部分被截断</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_repeated" xml:space="preserve">
+    <value>关于 {1} 的相同提示另出现 {0} 次</value>
+  </data>
+</root>

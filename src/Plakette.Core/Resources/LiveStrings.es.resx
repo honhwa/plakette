@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <!-- Spanisch (es): maschinell vorübersetzt (Claude, 2026-12-01), Fachbegriffe nach docs/glossary.csv.
+       NOCH NICHT GEGENGELESEN – vor dem ersten öffentlichen Release liest ein Muttersprachler jede Zeile gegen.
+       Schlüssel und Platzhalter wie in der englischen Datei; LocalizationTests prüft beides. -->
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Live_Protocol_Invalid" xml:space="preserve">
+    <value>La conexión en directo envió un mensaje no válido.</value>
+  </data>
+  <data name="Live_Error_NoApp" xml:space="preserve">
+    <value>No se encontró ningún Plakette en ejecución con la conexión en directo activada. Inicie Plakette y active Configuración › Asistentes de IA › Conexión en directo.</value>
+  </data>
+  <data name="Live_Error_InstanceUnknown" xml:space="preserve">
+    <value>No hay ninguna aplicación Plakette «{0}» en ejecución. En ejecución: {1}.</value>
+  </data>
+  <data name="Live_Error_SeveralInstances" xml:space="preserve">
+    <value>Hay varias aplicaciones Plakette en ejecución ({0}). Indique instance para elegir una (véase live_status).</value>
+  </data>
+  <data name="Live_Error_OtherInstance" xml:space="preserve">
+    <value>La conexión en directo es con Plakette «{1}», no con «{0}». Conéctese primero a «{0}» con live_connect.</value>
+  </data>
+  <data name="Live_Error_Unreachable" xml:space="preserve">
+    <value>El Plakette en ejecución no respondió en su conexión en directo (o hay otro asistente de IA conectado). Vuelva a intentarlo con live_connect.</value>
+  </data>
+  <data name="Live_Error_Lost" xml:space="preserve">
+    <value>La conexión en directo con Plakette ha terminado (desconectada en Plakette, desactivada o Plakette cerrado). Vuelva a conectarse con live_connect.</value>
+  </data>
+  <data name="Live_Denied_Token" xml:space="preserve">
+    <value>Plakette rechazó la conexión: el token no coincide.</value>
+  </data>
+  <data name="Live_Denied_Process" xml:space="preserve">
+    <value>Plakette rechazó la conexión: el otro extremo no es este programa Plakette del mismo usuario en este equipo.</value>
+  </data>
+  <data name="Live_Denied_Server" xml:space="preserve">
+    <value>No se usó la conexión en directo: el programa que hay detrás no es la aplicación Plakette de este usuario indicada en su archivo. No se envió nada.</value>
+  </data>
+  <data name="Live_Denied_Hello" xml:space="preserve">
+    <value>Plakette rechazó la conexión: debe empezar con hello.</value>
+  </data>
+  <data name="Live_Denied_Version" xml:space="preserve">
+    <value>Plakette rechazó la conexión: la versión del protocolo no coincide. Use para el servidor MCP el Plakette.exe de la aplicación en ejecución.</value>
+  </data>
+  <data name="Live_Denied_User" xml:space="preserve">
+    <value>El usuario no permitió la conexión en Plakette.</value>
+  </data>
+  <data name="Live_Denied_Timeout" xml:space="preserve">
+    <value>Nadie permitió la conexión en Plakette en {0} segundos, por lo que se rechazó.</value>
+  </data>
+  <data name="Live_Busy_Dialog" xml:space="preserve">
+    <value>Plakette está mostrando un cuadro de diálogo. Vuelva a intentarlo cuando esté cerrado.</value>
+  </data>
+  <data name="Live_Busy_Gesture" xml:space="preserve">
+    <value>El usuario está moviendo algo con el ratón en el diseñador. Vuelva a intentarlo en un momento.</value>
+  </data>
+  <data name="Live_Busy_Revision" xml:space="preserve">
+    <value>La etiqueta en Plakette tiene la revisión {0}, no {1}: se ha modificado entretanto. Vuelva a leerla (label_get con document "live").</value>
+  </data>
+  <data name="Live_Busy_Password" xml:space="preserve">
+    <value>Hay un cuadro de diálogo de contraseña abierto en Plakette. Mientras se muestre no hay imagen de la ventana.</value>
+  </data>
+  <data name="Live_Protected" xml:space="preserve">
+    <value>La etiqueta abierta en Plakette está protegida o bloqueada para la edición (protección con contraseña, biblioteca); el asistente de IA solo puede leerla.</value>
+  </data>
+  <data name="Live_Edit_Remote" xml:space="preserve">
+    <value>El cambio indica archivos en otros equipos que no son de confianza ({0}). Plakette no lo aplica (añada el equipo a files.trustedHosts si es de confianza).</value>
+  </data>
+  <data name="Live_Open_Remote" xml:space="preserve">
+    <value>La etiqueta indica archivos en otros equipos que no son de confianza ({0}). El asistente de IA no puede abrirla en Plakette; ábrala usted mismo si confía en ella.</value>
+  </data>
+  <data name="Live_Open_Failed" xml:space="preserve">
+    <value>Plakette no pudo abrir «{0}» (véase el mensaje en Plakette).</value>
+  </data>
+  <data name="Live_Save_Failed" xml:space="preserve">
+    <value>Plakette no pudo guardar «{0}» (véase el mensaje en Plakette).</value>
+  </data>
+  <data name="Live_Save_NoPath" xml:space="preserve">
+    <value>La etiqueta en Plakette todavía no tiene archivo. Indique path (un archivo .plakette en una carpeta de escritura).</value>
+  </data>
+  <data name="Live_Page_Unknown" xml:space="preserve">
+    <value>Página desconocida «{0}». Posibles: {1}.</value>
+  </data>
+  <data name="Live_Label_Unknown" xml:space="preserve">
+    <value>No hay ninguna etiqueta {0} en el archivo (tiene {1}; la primera es 0).</value>
+  </data>
+  <data name="Live_Capture_CanvasHidden" xml:space="preserve">
+    <value>El área de diseño no está visible. Muestre primero el diseñador (live_show con page "designer").</value>
+  </data>
+  <data name="Live_Capture_Target" xml:space="preserve">
+    <value>Destino desconocido «{0}». Posibles: window, canvas.</value>
+  </data>
+  <data name="Live_Capture_TooLarge" xml:space="preserve">
+    <value>La imagen de la ventana tiene {0} bytes, más de {1}. Pida una más pequeña con maxPx.</value>
+  </data>
+  <data name="Live_EditPrefix" xml:space="preserve">
+    <value>IA: {0}</value>
+  </data>
+  <data name="Live_EditDefault" xml:space="preserve">
+    <value>cambiar la etiqueta</value>
+  </data>
+  <data name="Live_Notice_Edited" xml:space="preserve">
+    <value>{0} (Deshacer: Ctrl+Z)</value>
+  </data>
+  <data name="Live_Notice_EditedMac" xml:space="preserve">
+    <value>{0} (Deshacer: ⌘Z)</value>
+  </data>
+  <data name="Live_Notice_Disconnected" xml:space="preserve">
+    <value>El asistente de IA está desconectado.</value>
+  </data>
+  <data name="Live_Notice_Idle" xml:space="preserve">
+    <value>El asistente de IA se desconectó tras 30 minutos sin uso.</value>
+  </data>
+  <data name="Live_Notice_NotOffered" xml:space="preserve">
+    <value>La conexión en directo para asistentes de IA no se ofrece: no se pudo crear de forma segura la carpeta «{0}».</value>
+  </data>
+  <data name="Live_Indicator_Connected" xml:space="preserve">
+    <value>IA conectada – {0}</value>
+  </data>
+  <data name="Live_Indicator_Disconnect" xml:space="preserve">
+    <value>Desconectar</value>
+  </data>
+  <data name="Live_Indicator_Tip" xml:space="preserve">
+    <value>Un asistente de IA puede leer y cambiar la etiqueta abierta, cambiar de página y tomar imágenes de esta ventana. Cada cambio se puede deshacer (Ctrl+Z). Desconectar lo termina.</value>
+  </data>
+  <data name="Live_Consent_Title" xml:space="preserve">
+    <value>¿Permitir el asistente de IA?</value>
+  </data>
+  <data name="Live_Consent_Text" xml:space="preserve">
+    <value>{0} quiere manejar Plakette: leer y cambiar la etiqueta abierta, cambiar de página, tomar imágenes de esta ventana.</value>
+  </data>
+  <data name="Live_Consent_Hint" xml:space="preserve">
+    <value>Permítalo solo si lo ha iniciado usted mismo. El permiso termina con la conexión y nunca se recuerda. Sin respuesta en {0} segundos, la solicitud se rechaza.</value>
+  </data>
+  <data name="Live_Consent_Allow" xml:space="preserve">
+    <value>Permitir para esta sesión</value>
+  </data>
+  <data name="Live_Consent_Deny" xml:space="preserve">
+    <value>Rechazar</value>
+  </data>
+  <data name="Live_Settings_Section" xml:space="preserve">
+    <value>Asistentes de IA</value>
+  </data>
+  <data name="Live_Settings_Note" xml:space="preserve">
+    <value>Los asistentes de IA como Claude Code manejan Plakette a través del servidor MCP Plakette.exe mcp. Estos interruptores son barreras de protección, no un límite de seguridad: un asistente que puede ejecutar programas también puede usar la línea de comandos.</value>
+  </data>
+  <data name="Live_Settings_Enabled" xml:space="preserve">
+    <value>Permitir asistentes de IA</value>
+  </data>
+  <data name="Live_Settings_EnabledDesc" xml:space="preserve">
+    <value>Desactivado: se rechaza cualquier solicitud de un asistente de IA y la conexión en directo está cerrada.</value>
+  </data>
+  <data name="Live_Settings_Live" xml:space="preserve">
+    <value>Conexión en directo con esta aplicación</value>
+  </data>
+  <data name="Live_Settings_LiveDesc" xml:space="preserve">
+    <value>Un asistente de IA puede conectarse al Plakette en ejecución después de que usted lo permita cada vez: leer y cambiar la etiqueta abierta (cada cambio es un paso de deshacer), cambiar de página, tomar imágenes de esta ventana. Desactivado termina una conexión.</value>
+  </data>
+  <data name="Live_Settings_AllowWrite" xml:space="preserve">
+    <value>Guardar y exportar</value>
+  </data>
+  <data name="Live_Settings_AllowWriteDesc" xml:space="preserve">
+    <value>Los asistentes de IA pueden guardar etiquetas y exportar archivos, solo en las carpetas de escritura.</value>
+  </data>
+  <data name="Live_Settings_Folders" xml:space="preserve">
+    <value>Carpetas de escritura</value>
+  </data>
+  <data name="Live_Settings_FoldersDesc" xml:space="preserve">
+    <value>Las únicas carpetas en las que los asistentes de IA pueden escribir.</value>
+  </data>
+  <data name="Live_Settings_FoldersDefault" xml:space="preserve">
+    <value>Ninguna configurada: la carpeta de etiquetas (si está configurada), la carpeta plakette-ki y la carpeta del proyecto de Claude Code.</value>
+  </data>
+  <data name="Live_Settings_FolderAdd" xml:space="preserve">
+    <value>Añadir carpeta</value>
+  </data>
+  <data name="Live_Settings_FolderRemove" xml:space="preserve">
+    <value>Quitar</value>
+  </data>
+  <data name="Live_Settings_ReadData" xml:space="preserve">
+    <value>Leer el contenido de bases de datos</value>
+  </data>
+  <data name="Live_Settings_ReadDataDesc" xml:space="preserve">
+    <value>Los asistentes de IA pueden leer registros de bases de datos y el texto de archivos vinculados (vista previa, datos, impresión).</value>
+  </data>
+  <data name="Live_Settings_AllowPrint" xml:space="preserve">
+    <value>Imprimir</value>
+  </data>
+  <data name="Live_Settings_AllowPrintDesc" xml:space="preserve">
+    <value>Los asistentes de IA pueden imprimir y consultar el estado de las impresoras. Surte efecto tras reiniciar el servidor MCP (en Claude Code: /mcp).</value>
+  </data>
+  <data name="Live_Settings_MaxQuantity" xml:space="preserve">
+    <value>Máximo de etiquetas por impresión</value>
+  </data>
+  <data name="Live_Settings_MaxQuantityDesc" xml:space="preserve">
+    <value>Etiquetas de una impresión a través de un asistente de IA: cantidad × copias; en una etiqueta con registro, las etiquetas de ese registro × copias.</value>
+  </data>
+  <data name="Live_Settings_Setup" xml:space="preserve">
+    <value>Configurar en Claude Code</value>
+  </data>
+  <data name="Live_Settings_SetupDesc" xml:space="preserve">
+    <value>Ejecute el comando una vez en un terminal o añada el fragmento al .mcp.json de un proyecto. Plakette no cambia ninguna configuración por sí mismo.</value>
+  </data>
+  <data name="Live_Settings_Copy" xml:space="preserve">
+    <value>Copiar</value>
+  </data>
+  <data name="Live_Settings_Copied" xml:space="preserve">
+    <value>Las instrucciones están en el portapapeles.</value>
+  </data>
+  <data name="Live_Settings_Privacy" xml:space="preserve">
+    <value>Privacidad: Plakette por sí mismo no envía nada y no tiene ninguna clave para servicios de IA. Lo que lee un asistente de IA (etiquetas, imágenes de esta ventana) llega a través del asistente a su proveedor; en el caso de Claude Code, a Anthropic.</value>
+  </data>
+</root>

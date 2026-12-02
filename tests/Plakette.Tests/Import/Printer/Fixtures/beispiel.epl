@@ -1,0 +1,18 @@
+; Eigene Beispieldatei fuer den Import von EPL2 (nach dem EPL Programming Guide, ohne Fremddateien)
+I8,A,001
+q400
+Q240,24
+N
+V00,10,N,"Artikel"
+C0,4,N,+1,"Nummer"
+A20,10,0,3,1,1,N,"Plakette"
+A20,40,0,4,2,2,N,V00
+A380,20,1,2,1,1,N,"Drehung"
+B20,100,0,1,2,6,60,B,"ABC-123"
+B20,180,0,E30,2,4,40,N,"400638133393"
+b250,100,Q,s4,eM,"https://example.com"
+b330,100,D,h5,"DM-Inhalt"
+A20,220,0,1,1,1,N,"Nr. "C0
+LO10,5,380,2
+X5,2,3,395,235
+P1

@@ -1,0 +1,14 @@
+^XA
+^CI28
+^PW800
+^LL400
+^LH0,0
+^MNY
+^PON
+^FO40,40
+^BY2,2.5,32
+^BXN,2,200,16,16,,,1
+^FH\
+^FDPlakette 0.1^FS
+^PQ1,0,1,Y
+^XZ

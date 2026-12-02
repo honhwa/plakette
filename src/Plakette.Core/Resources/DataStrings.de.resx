@@ -1,0 +1,1064 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Data_Allowed_Alphanumeric" xml:space="preserve">
+    <value>Buchstaben und Ziffern</value>
+  </data>
+  <data name="Data_Allowed_Any" xml:space="preserve">
+    <value>Alle Zeichen</value>
+  </data>
+  <data name="Data_Allowed_Ascii7" xml:space="preserve">
+    <value>7-Bit-ASCII</value>
+  </data>
+  <data name="Data_Allowed_Codabar" xml:space="preserve">
+    <value>Codabar</value>
+  </data>
+  <data name="Data_Allowed_Code128" xml:space="preserve">
+    <value>Code 128 (automatisch)</value>
+  </data>
+  <data name="Data_Allowed_Code128A" xml:space="preserve">
+    <value>Code 128, Codesatz A</value>
+  </data>
+  <data name="Data_Allowed_Code128B" xml:space="preserve">
+    <value>Code 128, Codesatz B</value>
+  </data>
+  <data name="Data_Allowed_Code128C" xml:space="preserve">
+    <value>Code 128, Codesatz C</value>
+  </data>
+  <data name="Data_Allowed_Code39" xml:space="preserve">
+    <value>Code 39</value>
+  </data>
+  <data name="Data_Allowed_Custom" xml:space="preserve">
+    <value>Eigener Zeichenvorrat</value>
+  </data>
+  <data name="Data_Allowed_Digits" xml:space="preserve">
+    <value>Ziffern 0–9</value>
+  </data>
+  <data name="Data_Allowed_DigitsAndUppercase" xml:space="preserve">
+    <value>Ziffern und Großbuchstaben</value>
+  </data>
+  <data name="Data_Allowed_Hexadecimal" xml:space="preserve">
+    <value>Hexadezimal 0–9, A–F</value>
+  </data>
+  <data name="Data_Allowed_Interleaved2of5" xml:space="preserve">
+    <value>Interleaved 2 of 5</value>
+  </data>
+  <data name="Data_Allowed_Letters" xml:space="preserve">
+    <value>Buchstaben A–Z, a–z</value>
+  </data>
+  <data name="Data_Allowed_NumericField" xml:space="preserve">
+    <value>Numerisches Feld (Ziffern und Minus)</value>
+  </data>
+  <data name="Data_Allowed_Smart" xml:space="preserve">
+    <value>Zeichencodes 1–255</value>
+  </data>
+  <data name="Data_Counter_AboveMaximum" xml:space="preserve">
+    <value>Zähler „{0}“ überschreitet bei Etikett {1} das Maximum {2}.</value>
+  </data>
+  <data name="Data_Counter_BelowMinimum" xml:space="preserve">
+    <value>Zähler „{0}“ unterschreitet bei Etikett {1} das Minimum {2}.</value>
+  </data>
+  <data name="Data_Counter_NoAlphabet" xml:space="preserve">
+    <value>Zähler „{0}“: Der Zeichensatz „{1}“ hat keinen festen Zeichenvorrat zum Zählen.</value>
+  </data>
+  <data name="Data_Counter_NotCountable" xml:space="preserve">
+    <value>Zähler „{0}“: „{1}“ enthält Zeichen außerhalb des Zeichenvorrats.</value>
+  </data>
+  <data name="Data_Counter_StartInvalid" xml:space="preserve">
+    <value>Zähler „{0}“: Mit dem Startwert „{1}“ lässt sich nicht zählen.</value>
+  </data>
+  <data name="Data_Cycle" xml:space="preserve">
+    <value>Die Datenquellen hängen im Kreis voneinander ab: {0}.</value>
+  </data>
+  <data name="Data_Date_TimeZoneUnknown" xml:space="preserve">
+    <value>Datum „{0}“: Die Zeitzone „{1}“ ist unbekannt.</value>
+  </data>
+  <data name="Data_Formula_ArgumentCount" xml:space="preserve">
+    <value>Falsche Zahl von Argumenten für {0}: {1}</value>
+  </data>
+  <data name="Data_Formula_ArgumentInvalid" xml:space="preserve">
+    <value>Ungültiges Argument für {0}.</value>
+  </data>
+  <data name="Data_Formula_DateOutOfRange" xml:space="preserve">
+    <value>Das Datum liegt außerhalb des darstellbaren Bereichs.</value>
+  </data>
+  <data name="Data_Formula_DivideByZero" xml:space="preserve">
+    <value>Division durch null.</value>
+  </data>
+  <data name="Data_Formula_Empty" xml:space="preserve">
+    <value>Die Formel ist leer.</value>
+  </data>
+  <data name="Data_Formula_NameInvalid" xml:space="preserve">
+    <value>„{0}“ ist kein gültiger Name einer Datenquelle.</value>
+  </data>
+  <data name="Data_Formula_NotABoolean" xml:space="preserve">
+    <value>„{0}“ ist kein Wahrheitswert (WAHR oder FALSCH).</value>
+  </data>
+  <data name="Data_Formula_NotADate" xml:space="preserve">
+    <value>„{0}“ ist kein Datum.</value>
+  </data>
+  <data name="Data_Formula_NotANumber" xml:space="preserve">
+    <value>„{0}“ ist keine Zahl.</value>
+  </data>
+  <data name="Data_Formula_Overflow" xml:space="preserve">
+    <value>Das Ergebnis der Formel ist zu groß.</value>
+  </data>
+  <data name="Data_Formula_TextTooLong" xml:space="preserve">
+    <value>Ein Text der Formel würde länger als {0} Zeichen.</value>
+  </data>
+  <data name="Data_Formula_Timeout" xml:space="preserve">
+    <value>Die Formel hat zu lange gedauert und wurde abgebrochen.</value>
+  </data>
+  <data name="Data_Formula_TooComplex" xml:space="preserve">
+    <value>Die Formel braucht mehr als {0} Rechenschritte.</value>
+  </data>
+  <data name="Data_Formula_TooDeep" xml:space="preserve">
+    <value>Die Formel ist tiefer als {0} Ebenen verschachtelt.</value>
+  </data>
+  <data name="Data_Formula_TooLong" xml:space="preserve">
+    <value>Die Formel ist länger als {0} Zeichen.</value>
+  </data>
+  <data name="Data_Formula_UnclosedText" xml:space="preserve">
+    <value>Ein Text in der Formel ist nicht mit einem Anführungszeichen geschlossen.</value>
+  </data>
+  <data name="Data_Formula_Unexpected" xml:space="preserve">
+    <value>Unerwartetes Zeichen „{0}“ an Stelle {1} der Formel.</value>
+  </data>
+  <data name="Data_Formula_UnexpectedEnd" xml:space="preserve">
+    <value>Die Formel endet zu früh (eine Klammer oder ein Argument fehlt).</value>
+  </data>
+  <data name="Data_Formula_UnknownFunction" xml:space="preserve">
+    <value>Die Funktion „{0}“ ist unbekannt.</value>
+  </data>
+  <data name="Data_Formula_UnknownName" xml:space="preserve">
+    <value>Die Formel verwendet die unbekannte Datenquelle „{0}“.</value>
+  </data>
+  <data name="Data_Function_DateOutOfRange" xml:space="preserve">
+    <value>Das verschobene Datum liegt außerhalb des darstellbaren Bereichs.</value>
+  </data>
+  <data name="Data_Function_DivideByZero" xml:space="preserve">
+    <value>Der Divisor ist null.</value>
+  </data>
+  <data name="Data_Function_Error" xml:space="preserve">
+    <value>Funktion „{0}“: {1}</value>
+  </data>
+  <data name="Data_Function_FileMissing" xml:space="preserve">
+    <value>Die Datei „{0}“ gibt es nicht.</value>
+  </data>
+  <data name="Data_Function_FileNameEmpty" xml:space="preserve">
+    <value>Der Dateiname ist leer.</value>
+  </data>
+  <data name="Data_Function_FileTooLarge" xml:space="preserve">
+    <value>Die Datei „{0}“ ist größer als {1} MB.</value>
+  </data>
+  <data name="Data_Function_FileUnreadable" xml:space="preserve">
+    <value>Die Datei „{0}“ lässt sich nicht lesen.</value>
+  </data>
+  <data name="Data_Function_FormatInvalid" xml:space="preserve">
+    <value>Das Ausgabeformat „{0}“ ist ungültig.</value>
+  </data>
+  <data name="Data_Function_NoFormulaEngine" xml:space="preserve">
+    <value>Formeln sind nicht verfügbar.</value>
+  </data>
+  <data name="Data_Function_NotADate" xml:space="preserve">
+    <value>„{0}“ ist kein Datum (Eingabeformat „{1}“).</value>
+  </data>
+  <data name="Data_Function_NotANumber" xml:space="preserve">
+    <value>„{0}“ ist keine Zahl.</value>
+  </data>
+  <data name="Data_Function_NotAnInteger" xml:space="preserve">
+    <value>„{0}“ ist keine ganze Zahl.</value>
+  </data>
+  <data name="Data_Function_ObjectUnknown" xml:space="preserve">
+    <value>Ein Objekt mit der Kennung „{0}“ gibt es auf dem Etikett nicht.</value>
+  </data>
+  <data name="Data_Function_Overflow" xml:space="preserve">
+    <value>Das Ergebnis ist zu groß.</value>
+  </data>
+  <data name="Data_Global_NotLoaded" xml:space="preserve">
+    <value>Variable „{0}“: Die globalen Variablen sind nicht geladen (globale Variable „{1}“).</value>
+  </data>
+  <data name="Data_Global_StoreInvalid" xml:space="preserve">
+    <value>Die globalen Variablen „{0}“ lassen sich nicht lesen: {1}</value>
+  </data>
+  <data name="Data_Global_StoreLocked" xml:space="preserve">
+    <value>Die globalen Variablen „{0}“ lassen sich nicht öffnen (gesperrt oder kein Zugriff).</value>
+  </data>
+  <data name="Data_Global_StoreTooNew" xml:space="preserve">
+    <value>Die globalen Variablen „{0}“ stammen von einer neueren Plakette.</value>
+  </data>
+  <data name="Data_Global_Unknown" xml:space="preserve">
+    <value>Variable „{0}“: Eine globale Variable „{1}“ gibt es nicht.</value>
+  </data>
+  <data name="Data_Gs1_AiInvalid" xml:space="preserve">
+    <value>Der Datenbezeichner „{0}“ ist ungültig (2 bis 4 Ziffern).</value>
+  </data>
+  <data name="Data_Gs1_CheckDigitDigits" xml:space="preserve">
+    <value>Der Wert „{1}“ zu AI {0} muss für die Prüfziffer aus Ziffern bestehen.</value>
+  </data>
+  <data name="Data_Hibc_CharacterInvalid" xml:space="preserve">
+    <value>Das Zeichen „{0}“ ist in HIBC (Code 39) nicht erlaubt.</value>
+  </data>
+  <data name="Data_Hibc_DateNeeds26" xml:space="preserve">
+    <value>Das Datumsformat YYYYMMDD braucht HIBC-Version 2.6.</value>
+  </data>
+  <data name="Data_Hibc_LabelerInvalid" xml:space="preserve">
+    <value>Die Hersteller-Kennung „{0}“ muss 4 Zeichen haben und mit einem Buchstaben beginnen.</value>
+  </data>
+  <data name="Data_Hibc_ProductInvalid" xml:space="preserve">
+    <value>Die Produktnummer „{0}“ muss 1 bis 18 Buchstaben oder Ziffern haben.</value>
+  </data>
+  <data name="Data_Hibc_QuantityInvalid" xml:space="preserve">
+    <value>Die Menge „{0}“ darf höchstens 5 Ziffern haben.</value>
+  </data>
+  <data name="Data_Hibc_UnitInvalid" xml:space="preserve">
+    <value>Die Mengeneinheit „{0}“ muss eine Ziffer sein.</value>
+  </data>
+  <data name="Data_Mh10_IdentifierInvalid" xml:space="preserve">
+    <value>Der Datenbezeichner „{0}“ ist ungültig (bis zu drei Ziffern und ein Buchstabe).</value>
+  </data>
+  <data name="Data_Nfc_AddressInvalid" xml:space="preserve">
+    <value>Die Geräteadresse „{0}“ muss die Form HH:HH:HH:HH:HH:HH haben.</value>
+  </data>
+  <data name="Data_Nfc_HexInvalid" xml:space="preserve">
+    <value>„{0}“ sind keine gültigen Hex-Daten.</value>
+  </data>
+  <data name="Data_Nfc_SecurePairing" xml:space="preserve">
+    <value>Sichere Kopplung (Hash und Zufallswert) wird nicht unterstützt; bitte ausschalten.</value>
+  </data>
+  <data name="Data_Printer_Charset" xml:space="preserve">
+    <value>Der Drucker kann den Zeichensatz {0} nicht (nur Ziffern oder hexadezimal).</value>
+  </data>
+  <data name="Data_Printer_ClockFormat" xml:space="preserve">
+    <value>Die Druckeruhr kann das Format „{0}“ nicht (keine einstelligen Felder, Kalenderwoche, Wochentagsnummer oder Namen in anderen Sprachen als Englisch).</value>
+  </data>
+  <data name="Data_Printer_ClockImpossible" xml:space="preserve">
+    <value>Datum „{0}“ kann die Druckeruhr nicht verwenden: {1}</value>
+  </data>
+  <data name="Data_Printer_ClockOffsets" xml:space="preserve">
+    <value>Ein Etikett kann höchstens zwei verschiedene Versätze der Druckeruhr verwenden.</value>
+  </data>
+  <data name="Data_Printer_CounterImpossible" xml:space="preserve">
+    <value>Zähler „{0}“ kann nicht im Drucker zählen: {1}</value>
+  </data>
+  <data name="Data_Printer_FixedWidth" xml:space="preserve">
+    <value>Präfix, Suffix oder hexadezimales Zählen brauchen eine feste Stellenzahl, die sich im Auftrag nicht ändert.</value>
+  </data>
+  <data name="Data_Printer_Length" xml:space="preserve">
+    <value>Der Drucker zählt mit höchstens {0} Stellen.</value>
+  </data>
+  <data name="Data_Printer_MixedRepeat" xml:space="preserve">
+    <value>Druckerzähler eines Etiketts brauchen dieselbe Wiederholung und beginnen am Anfang einer Wiederholung.</value>
+  </data>
+  <data name="Data_Printer_Negative" xml:space="preserve">
+    <value>Der Drucker zählt keine negativen Werte.</value>
+  </data>
+  <data name="Data_Printer_NotElement" xml:space="preserve">
+    <value>Der Wert steht nicht allein in einem Text in Druckerschrift (mindestens 10 Punkte, ohne Box).</value>
+  </data>
+  <data name="Data_Printer_Padding" xml:space="preserve">
+    <value>Der Drucker füllt nur mit führenden Nullen auf und druckt eine Zeile.</value>
+  </data>
+  <data name="Data_Printer_PerLabel" xml:space="preserve">
+    <value>Ein anderer Wert des Etiketts ändert sich von Etikett zu Etikett.</value>
+  </data>
+  <data name="Data_Printer_Prefix" xml:space="preserve">
+    <value>Der Drucker kann dieses Präfix nicht (nur beim Aufwärtszählen und mit einfachen Zeichen).</value>
+  </data>
+  <data name="Data_Printer_Reset" xml:space="preserve">
+    <value>Der Drucker kann nicht zurücksetzen, wenn sich eine andere Datenquelle ändert.</value>
+  </data>
+  <data name="Data_Printer_Rollover" xml:space="preserve">
+    <value>Der Drucker kann bei Minimum und Maximum nicht neu beginnen.</value>
+  </data>
+  <data name="Data_Printer_Suffix" xml:space="preserve">
+    <value>Der Drucker kann dieses Suffix nicht (nur beim Aufwärtszählen und mit einfachen Zeichen).</value>
+  </data>
+  <data name="Data_Printer_TimeZone" xml:space="preserve">
+    <value>Die Druckeruhr kennt keine eigene Zeitzone.</value>
+  </data>
+  <data name="Data_Rule_AboveMaximum" xml:space="preserve">
+    <value>„{0}“: Der Wert „{1}“ liegt außerhalb des Bereichs, das Maximum ist {2}.</value>
+  </data>
+  <data name="Data_Rule_BelowMinimum" xml:space="preserve">
+    <value>„{0}“: Der Wert „{1}“ liegt außerhalb des Bereichs, das Minimum ist {2}.</value>
+  </data>
+  <data name="Data_Rule_CultureUnknown" xml:space="preserve">
+    <value>Variable „{0}“: Die Sprache „{1}“ ist unbekannt.</value>
+  </data>
+  <data name="Data_Rule_CustomEmpty" xml:space="preserve">
+    <value>Variable „{0}“: Der eigene Zeichenvorrat ist leer.</value>
+  </data>
+  <data name="Data_Rule_FixedLength" xml:space="preserve">
+    <value>„{0}“: Der Wert hat {1} Zeichen, die geforderte Länge ist {2}.</value>
+  </data>
+  <data name="Data_Rule_FixedWithoutLength" xml:space="preserve">
+    <value>Variable „{0}“: Eine feste Länge braucht eine Länge.</value>
+  </data>
+  <data name="Data_Rule_InvalidCharacters" xml:space="preserve">
+    <value>„{0}“: Der Wert hat ein ungültiges Format (erlaubt: {1}).</value>
+  </data>
+  <data name="Data_Rule_MaskCharacter" xml:space="preserve">
+    <value>Variable „{0}“: Das Maskenzeichen muss genau ein Zeichen sein (ist „{1}“).</value>
+  </data>
+  <data name="Data_Rule_MaximumBelowMinimum" xml:space="preserve">
+    <value>Variable „{0}“: Das Maximum „{1}“ ist kleiner als das Minimum „{2}“.</value>
+  </data>
+  <data name="Data_Rule_MaximumEmpty" xml:space="preserve">
+    <value>Variable „{0}“: Das Maximum ist eingeschaltet, aber leer.</value>
+  </data>
+  <data name="Data_Rule_MinLengthInvalid" xml:space="preserve">
+    <value>Variable „{0}“: Die Mindestlänge {1} ist größer als die Höchstlänge.</value>
+  </data>
+  <data name="Data_Rule_MinimumEmpty" xml:space="preserve">
+    <value>Variable „{0}“: Das Minimum ist eingeschaltet, aber leer.</value>
+  </data>
+  <data name="Data_Rule_NotADate" xml:space="preserve">
+    <value>„{0}“: „{1}“ ist kein Datum (Format „{2}“).</value>
+  </data>
+  <data name="Data_Rule_NotANumber" xml:space="preserve">
+    <value>„{0}“: „{1}“ ist keine Zahl.</value>
+  </data>
+  <data name="Data_Rule_NotATime" xml:space="preserve">
+    <value>„{0}“: „{1}“ ist keine Uhrzeit (Format „{2}“).</value>
+  </data>
+  <data name="Data_Rule_NotAnInteger" xml:space="preserve">
+    <value>„{0}“: „{1}“ ist keine ganze Zahl.</value>
+  </data>
+  <data name="Data_Rule_NotInChoices" xml:space="preserve">
+    <value>„{0}“: „{1}“ ist keiner der Werte der Auswahlliste.</value>
+  </data>
+  <data name="Data_Rule_PadCharacter" xml:space="preserve">
+    <value>Variable „{0}“: Das Füllzeichen muss genau ein Zeichen sein (ist „{1}“).</value>
+  </data>
+  <data name="Data_Rule_PadWithoutLength" xml:space="preserve">
+    <value>Variable „{0}“: Auffüllen braucht eine Höchstlänge.</value>
+  </data>
+  <data name="Data_Rule_TooShort" xml:space="preserve">
+    <value>„{0}“: Der Wert hat {1} Zeichen und ist kürzer als die Mindestlänge ({2}).</value>
+  </data>
+  <data name="Data_Ui_Addend" xml:space="preserve">
+    <value>Summand b</value>
+  </data>
+  <data name="Data_Ui_AskAtPrint" xml:space="preserve">
+    <value>Beim Druck abfragen</value>
+  </data>
+  <data name="Data_Ui_Automatic" xml:space="preserve">
+    <value>Automatisch</value>
+  </data>
+  <data name="Data_Ui_Cancel" xml:space="preserve">
+    <value>Abbrechen</value>
+  </data>
+  <data name="Data_Ui_CapabilityContainer" xml:space="preserve">
+    <value>Capability Container einschließen</value>
+  </data>
+  <data name="Data_Ui_Category_Code" xml:space="preserve">
+    <value>Codes und Prüfziffern</value>
+  </data>
+  <data name="Data_Ui_Category_Date" xml:space="preserve">
+    <value>Datum und Uhrzeit</value>
+  </data>
+  <data name="Data_Ui_Category_Logical" xml:space="preserve">
+    <value>Logik</value>
+  </data>
+  <data name="Data_Ui_Category_Math" xml:space="preserve">
+    <value>Mathematik</value>
+  </data>
+  <data name="Data_Ui_Category_Text" xml:space="preserve">
+    <value>Text</value>
+  </data>
+  <data name="Data_Ui_Check" xml:space="preserve">
+    <value>Prüfen</value>
+  </data>
+  <data name="Data_Ui_CheckOk" xml:space="preserve">
+    <value>Die Formel ist gültig.</value>
+  </data>
+  <data name="Data_Ui_Choices" xml:space="preserve">
+    <value>Werte zur Auswahl (einer je Zeile)</value>
+  </data>
+  <data name="Data_Ui_ChoicesCard" xml:space="preserve">
+    <value>Auswahlliste</value>
+  </data>
+  <data name="Data_Ui_ChoicesHint" xml:space="preserve">
+    <value>Der Druckdialog bietet die Werte als Liste an.</value>
+  </data>
+  <data name="Data_Ui_ChoicesOnly" xml:space="preserve">
+    <value>Nur Werte aus der Liste</value>
+  </data>
+  <data name="Data_Ui_ConstantHint" xml:space="preserve">
+    <value>Ein fester Wert; mit Platzhaltern {0} folgt er anderen Datenquellen (verknüpfte Datenquelle).</value>
+  </data>
+  <data name="Data_Ui_Copy" xml:space="preserve">
+    <value>Kopieren</value>
+  </data>
+  <data name="Data_Ui_CounterMode" xml:space="preserve">
+    <value>Zählart</value>
+  </data>
+  <data name="Data_Ui_Culture" xml:space="preserve">
+    <value>Sprache des Programms</value>
+  </data>
+  <data name="Data_Ui_CurrencySymbol" xml:space="preserve">
+    <value>Währungssymbol</value>
+  </data>
+  <data name="Data_Ui_CustomCharacters" xml:space="preserve">
+    <value>Erlaubte Zeichen</value>
+  </data>
+  <data name="Data_Ui_Cut" xml:space="preserve">
+    <value>Ausschneiden</value>
+  </data>
+  <data name="Data_Ui_DataType" xml:space="preserve">
+    <value>Datentyp</value>
+  </data>
+  <data name="Data_Ui_DateKind" xml:space="preserve">
+    <value>Zeigt</value>
+  </data>
+  <data name="Data_Ui_DateKind_Date" xml:space="preserve">
+    <value>Aktuelles Datum</value>
+  </data>
+  <data name="Data_Ui_DateKind_DateTime" xml:space="preserve">
+    <value>Datum und Uhrzeit</value>
+  </data>
+  <data name="Data_Ui_DateKind_Time" xml:space="preserve">
+    <value>Aktuelle Uhrzeit</value>
+  </data>
+  <data name="Data_Ui_DateReset" xml:space="preserve">
+    <value>Rücksetzen mit Datum/Uhrzeit</value>
+  </data>
+  <data name="Data_Ui_Days" xml:space="preserve">
+    <value>Tage</value>
+  </data>
+  <data name="Data_Ui_DecimalSeparator" xml:space="preserve">
+    <value>Dezimaltrenner</value>
+  </data>
+  <data name="Data_Ui_Decimals" xml:space="preserve">
+    <value>Nachkommastellen</value>
+  </data>
+  <data name="Data_Ui_Delimiter" xml:space="preserve">
+    <value>Feldtrenner</value>
+  </data>
+  <data name="Data_Ui_DigitalLinkBase" xml:space="preserve">
+    <value>Basis-URI (Digital Link)</value>
+  </data>
+  <data name="Data_Ui_EditInFile" xml:space="preserve">
+    <value>Diese Funktion bleibt in der Datei erhalten; ihre Felder bearbeitet der Editor für Barcodes bzw. RFID.</value>
+  </data>
+  <data name="Data_Ui_Enabled" xml:space="preserve">
+    <value>Aktiv</value>
+  </data>
+  <data name="Data_Ui_Encoding" xml:space="preserve">
+    <value>Kodierung</value>
+  </data>
+  <data name="Data_Ui_Export" xml:space="preserve">
+    <value>Datenquellen exportieren</value>
+  </data>
+  <data name="Data_Ui_Exported" xml:space="preserve">
+    <value>Datenquellen nach „{0}“ exportiert.</value>
+  </data>
+  <data name="Data_Ui_Expression" xml:space="preserve">
+    <value>Formel</value>
+  </data>
+  <data name="Data_Ui_Factor" xml:space="preserve">
+    <value>Faktor a</value>
+  </data>
+  <data name="Data_Ui_FieldNumber" xml:space="preserve">
+    <value>Feldnummer</value>
+  </data>
+  <data name="Data_Ui_FileContent" xml:space="preserve">
+    <value>Inhalt</value>
+  </data>
+  <data name="Data_Ui_FileContent_Graphic" xml:space="preserve">
+    <value>Datei als Grafik</value>
+  </data>
+  <data name="Data_Ui_FileContent_Text" xml:space="preserve">
+    <value>Text der Datei</value>
+  </data>
+  <data name="Data_Ui_FileName" xml:space="preserve">
+    <value>Dateiname</value>
+  </data>
+  <data name="Data_Ui_FixedLength" xml:space="preserve">
+    <value>Feste Länge</value>
+  </data>
+  <data name="Data_Ui_FormatTokens" xml:space="preserve">
+    <value>d dd ddd dddd · M MM MMM MMMM · yy yyyy · J JJJ (Tag im Jahr) · W WW (Kalenderwoche) · N (Wochentag 1–7) · H HH h hh mm ss · {0} · Text in Anführungszeichen</value>
+  </data>
+  <data name="Data_Ui_Formats" xml:space="preserve">
+    <value>Formate</value>
+  </data>
+  <data name="Data_Ui_FormulaEditor" xml:space="preserve">
+    <value>Formeleditor</value>
+  </data>
+  <data name="Data_Ui_FormulaHint" xml:space="preserve">
+    <value>Wie in einer Tabellenkalkulation, z. B. WENN([Menge] &gt; 10; "viel"; "wenig") oder LINKS([Artikel]; 4); deutsche und englische Funktionsnamen; es wird kein Code ausgeführt.</value>
+  </data>
+  <data name="Data_Ui_FunctionCard" xml:space="preserve">
+    <value>Eingänge</value>
+  </data>
+  <data name="Data_Ui_Function_Concatenate" xml:space="preserve">
+    <value>Verketten</value>
+  </data>
+  <data name="Data_Ui_Function_DateOffset" xml:space="preserve">
+    <value>Datumsversatz</value>
+  </data>
+  <data name="Data_Ui_Function_FileLink" xml:space="preserve">
+    <value>Mit Datei verknüpfen</value>
+  </data>
+  <data name="Data_Ui_Function_Formula" xml:space="preserve">
+    <value>Formel</value>
+  </data>
+  <data name="Data_Ui_Function_Gs1" xml:space="preserve">
+    <value>GS1-Daten</value>
+  </data>
+  <data name="Data_Ui_Function_Linear" xml:space="preserve">
+    <value>Linear</value>
+  </data>
+  <data name="Data_Ui_Function_Nfc" xml:space="preserve">
+    <value>NFC (NDEF)</value>
+  </data>
+  <data name="Data_Ui_Function_ObjectLink" xml:space="preserve">
+    <value>Mit Objekt verknüpfen</value>
+  </data>
+  <data name="Data_Ui_Function_Substring" xml:space="preserve">
+    <value>Teilstring</value>
+  </data>
+  <data name="Data_Ui_Function_TransferSyntax" xml:space="preserve">
+    <value>Transfer Data Syntax</value>
+  </data>
+  <data name="Data_Ui_Functions" xml:space="preserve">
+    <value>Funktion</value>
+  </data>
+  <data name="Data_Ui_GlobalAdd" xml:space="preserve">
+    <value>Hinzufügen</value>
+  </data>
+  <data name="Data_Ui_GlobalFile" xml:space="preserve">
+    <value>Datei der globalen Variablen</value>
+  </data>
+  <data name="Data_Ui_GlobalHint" xml:space="preserve">
+    <value>Globale Variablen gelten für alle Etiketten und behalten ihren Wert; verwaltet werden sie über „Globale Variablen …“ im Menü der Datenquellen.</value>
+  </data>
+  <data name="Data_Ui_GlobalHintStore" xml:space="preserve">
+    <value>Die Datei wird bei jedem Zugriff gesperrt; mehrere Rechner können sie auf einer Freigabe gemeinsam nutzen.</value>
+  </data>
+  <data name="Data_Ui_GlobalKind" xml:space="preserve">
+    <value>Art</value>
+  </data>
+  <data name="Data_Ui_GlobalKind_Counter" xml:space="preserve">
+    <value>Zähler</value>
+  </data>
+  <data name="Data_Ui_GlobalKind_Value" xml:space="preserve">
+    <value>Wert</value>
+  </data>
+  <data name="Data_Ui_GlobalLength" xml:space="preserve">
+    <value>Länge mit führenden Nullen</value>
+  </data>
+  <data name="Data_Ui_GlobalName" xml:space="preserve">
+    <value>Name der globalen Variablen</value>
+  </data>
+  <data name="Data_Ui_GlobalRemove" xml:space="preserve">
+    <value>Entfernen</value>
+  </data>
+  <data name="Data_Ui_GlobalSaved" xml:space="preserve">
+    <value>{0} globale Variablen in „{1}“ gespeichert.</value>
+  </data>
+  <data name="Data_Ui_GlobalVariables" xml:space="preserve">
+    <value>Globale Variablen</value>
+  </data>
+  <data name="Data_Ui_Gs1Elements" xml:space="preserve">
+    <value>Datenbezeichner (AI=Wert je Zeile)</value>
+  </data>
+  <data name="Data_Ui_Gs1Hint" xml:space="preserve">
+    <value>„01*=…“ hängt die Prüfziffer an, „3103x1000=…“ multipliziert den Wert.</value>
+  </data>
+  <data name="Data_Ui_Gs1Output" xml:space="preserve">
+    <value>Ausgabe</value>
+  </data>
+  <data name="Data_Ui_Gs1Output_Bracketed" xml:space="preserve">
+    <value>Mit Klammern</value>
+  </data>
+  <data name="Data_Ui_Gs1Output_Raw" xml:space="preserve">
+    <value>Unformatiert mit FNC1</value>
+  </data>
+  <data name="Data_Ui_HibcDate" xml:space="preserve">
+    <value>Datumsformat</value>
+  </data>
+  <data name="Data_Ui_HibcMode" xml:space="preserve">
+    <value>Modus</value>
+  </data>
+  <data name="Data_Ui_HibcSecondary" xml:space="preserve">
+    <value>Sekundärformat</value>
+  </data>
+  <data name="Data_Ui_HibcVersion" xml:space="preserve">
+    <value>Version</value>
+  </data>
+  <data name="Data_Ui_IgnoreEmpty" xml:space="preserve">
+    <value>Leere Werte ignorieren</value>
+  </data>
+  <data name="Data_Ui_Import" xml:space="preserve">
+    <value>Datenquellen importieren</value>
+  </data>
+  <data name="Data_Ui_ImportFailed" xml:space="preserve">
+    <value>„{0}“ enthält keine Datenquellen.</value>
+  </data>
+  <data name="Data_Ui_Imported" xml:space="preserve">
+    <value>{0} Datenquellen aus „{1}“ importiert.</value>
+  </data>
+  <data name="Data_Ui_Input" xml:space="preserve">
+    <value>Eingang</value>
+  </data>
+  <data name="Data_Ui_InputFormat" xml:space="preserve">
+    <value>Eingabeformat</value>
+  </data>
+  <data name="Data_Ui_InputNumberFormat" xml:space="preserve">
+    <value>Zahlenformat der Eingabe</value>
+  </data>
+  <data name="Data_Ui_InputRules" xml:space="preserve">
+    <value>Eingaberegeln</value>
+  </data>
+  <data name="Data_Ui_InsertCharacter" xml:space="preserve">
+    <value>Sonderzeichen einfügen</value>
+  </data>
+  <data name="Data_Ui_InsertFunction" xml:space="preserve">
+    <value>Funktion einfügen</value>
+  </data>
+  <data name="Data_Ui_InsertSource" xml:space="preserve">
+    <value>Datenquelle einfügen</value>
+  </data>
+  <data name="Data_Ui_InsertSourceOrCharacter" xml:space="preserve">
+    <value>Datenquelle oder Sonderzeichen einfügen</value>
+  </data>
+  <data name="Data_Ui_Kind_Constant" xml:space="preserve">
+    <value>Fester Wert</value>
+  </data>
+  <data name="Data_Ui_Kind_Global" xml:space="preserve">
+    <value>Globale Variable</value>
+  </data>
+  <data name="Data_Ui_Kind_Special" xml:space="preserve">
+    <value>Sondervariable</value>
+  </data>
+  <data name="Data_Ui_Language" xml:space="preserve">
+    <value>Ausgabesprache (z. B. de-DE)</value>
+  </data>
+  <data name="Data_Ui_LeftBracket" xml:space="preserve">
+    <value>Linke Klammer</value>
+  </data>
+  <data name="Data_Ui_Length" xml:space="preserve">
+    <value>Länge (0 = bis zum Ende)</value>
+  </data>
+  <data name="Data_Ui_LineLength" xml:space="preserve">
+    <value>Zeichen je Zeile</value>
+  </data>
+  <data name="Data_Ui_Lines" xml:space="preserve">
+    <value>Zeilen</value>
+  </data>
+  <data name="Data_Ui_ListOrder" xml:space="preserve">
+    <value>Reihenfolge der Liste</value>
+  </data>
+  <data name="Data_Ui_LocalZone" xml:space="preserve">
+    <value>Zeitzone des Rechners</value>
+  </data>
+  <data name="Data_Ui_Mask" xml:space="preserve">
+    <value>Inhaltsmaske</value>
+  </data>
+  <data name="Data_Ui_MaskCharacter" xml:space="preserve">
+    <value>Maskenzeichen</value>
+  </data>
+  <data name="Data_Ui_Maximum" xml:space="preserve">
+    <value>Maximum</value>
+  </data>
+  <data name="Data_Ui_Mh10Elements" xml:space="preserve">
+    <value>Datenbezeichner (DI=Wert je Zeile)</value>
+  </data>
+  <data name="Data_Ui_MinLength" xml:space="preserve">
+    <value>Mindestlänge</value>
+  </data>
+  <data name="Data_Ui_Minimum" xml:space="preserve">
+    <value>Minimum</value>
+  </data>
+  <data name="Data_Ui_Mode_CharacterSet" xml:space="preserve">
+    <value>Über die erlaubten Zeichen</value>
+  </data>
+  <data name="Data_Ui_Mode_Numeric" xml:space="preserve">
+    <value>Numerisch</value>
+  </data>
+  <data name="Data_Ui_Mode_Smart" xml:space="preserve">
+    <value>Smart (Ziffern und Buchstaben mit Übertrag)</value>
+  </data>
+  <data name="Data_Ui_Months" xml:space="preserve">
+    <value>Monate</value>
+  </data>
+  <data name="Data_Ui_MoveDown" xml:space="preserve">
+    <value>Nach unten</value>
+  </data>
+  <data name="Data_Ui_MoveUp" xml:space="preserve">
+    <value>Nach oben</value>
+  </data>
+  <data name="Data_Ui_Multiline" xml:space="preserve">
+    <value>Mehrzeilig</value>
+  </data>
+  <data name="Data_Ui_NegativePattern" xml:space="preserve">
+    <value>Muster negativer Werte</value>
+  </data>
+  <data name="Data_Ui_NewConstant" xml:space="preserve">
+    <value>Wert</value>
+  </data>
+  <data name="Data_Ui_NewGlobal" xml:space="preserve">
+    <value>Global</value>
+  </data>
+  <data name="Data_Ui_NfcUris" xml:space="preserve">
+    <value>URI-Datensätze (einer je Zeile)</value>
+  </data>
+  <data name="Data_Ui_None" xml:space="preserve">
+    <value>(keine)</value>
+  </data>
+  <data name="Data_Ui_NowHint" xml:space="preserve">
+    <value>Ein Punkt „.“ als Wert bedeutet das aktuelle Datum bzw. die aktuelle Uhrzeit.</value>
+  </data>
+  <data name="Data_Ui_Object" xml:space="preserve">
+    <value>Objekt</value>
+  </data>
+  <data name="Data_Ui_Offset" xml:space="preserve">
+    <value>Zeichen überspringen</value>
+  </data>
+  <data name="Data_Ui_OffsetHours" xml:space="preserve">
+    <value>Stunden</value>
+  </data>
+  <data name="Data_Ui_OffsetMinutes" xml:space="preserve">
+    <value>Minuten</value>
+  </data>
+  <data name="Data_Ui_OffsetMonths" xml:space="preserve">
+    <value>Monate</value>
+  </data>
+  <data name="Data_Ui_OffsetSeconds" xml:space="preserve">
+    <value>Sekunden</value>
+  </data>
+  <data name="Data_Ui_OffsetYears" xml:space="preserve">
+    <value>Jahre</value>
+  </data>
+  <data name="Data_Ui_Ok" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Data_Ui_OnChange" xml:space="preserve">
+    <value>Bei Wechsel</value>
+  </data>
+  <data name="Data_Ui_Operation" xml:space="preserve">
+    <value>Rechenart</value>
+  </data>
+  <data name="Data_Ui_OutputFormat" xml:space="preserve">
+    <value>Ausgabeformat</value>
+  </data>
+  <data name="Data_Ui_OutputNumberFormat" xml:space="preserve">
+    <value>Zahlenformat der Ausgabe</value>
+  </data>
+  <data name="Data_Ui_OutputRules" xml:space="preserve">
+    <value>Ausgaberegeln</value>
+  </data>
+  <data name="Data_Ui_PadCharacter" xml:space="preserve">
+    <value>Füllzeichen</value>
+  </data>
+  <data name="Data_Ui_Padding" xml:space="preserve">
+    <value>Auffüllen</value>
+  </data>
+  <data name="Data_Ui_Padding_Both" xml:space="preserve">
+    <value>Beidseitig</value>
+  </data>
+  <data name="Data_Ui_Padding_Left" xml:space="preserve">
+    <value>Links</value>
+  </data>
+  <data name="Data_Ui_Padding_None" xml:space="preserve">
+    <value>Nicht auffüllen</value>
+  </data>
+  <data name="Data_Ui_Padding_Right" xml:space="preserve">
+    <value>Rechts</value>
+  </data>
+  <data name="Data_Ui_Parts" xml:space="preserve">
+    <value>Teile (einer je Zeile)</value>
+  </data>
+  <data name="Data_Ui_PartsHint" xml:space="preserve">
+    <value>Jeder Teil ist fester Text, ein Platzhalter {0} oder beides; &lt;FNC1&gt;, &lt;CR&gt; usw. sind erlaubt.</value>
+  </data>
+  <data name="Data_Ui_Paste" xml:space="preserve">
+    <value>Einfügen</value>
+  </data>
+  <data name="Data_Ui_PositivePattern" xml:space="preserve">
+    <value>Muster positiver Werte</value>
+  </data>
+  <data name="Data_Ui_Prefix" xml:space="preserve">
+    <value>Präfix</value>
+  </data>
+  <data name="Data_Ui_PrintAffixes" xml:space="preserve">
+    <value>Gedruckt als „{0}…{1}“</value>
+  </data>
+  <data name="Data_Ui_PrinterClock" xml:space="preserve">
+    <value>Druckeruhr</value>
+  </data>
+  <data name="Data_Ui_PrinterClockHint" xml:space="preserve">
+    <value>Der Drucker druckt sein eigenes Datum (^FC) – Formate mit zweistelligen Feldern, Versatz über ^SO.</value>
+  </data>
+  <data name="Data_Ui_PrinterCounter" xml:space="preserve">
+    <value>Druckerzähler</value>
+  </data>
+  <data name="Data_Ui_PrinterCounterHint" xml:space="preserve">
+    <value>Der Drucker zählt selbst (^SN/^SF): numerisch oder hexadezimal, allein in einem Text in Druckerschrift.</value>
+  </data>
+  <data name="Data_Ui_Printer_Always" xml:space="preserve">
+    <value>Immer Druckerzähler</value>
+  </data>
+  <data name="Data_Ui_Printer_AlwaysClock" xml:space="preserve">
+    <value>Immer Druckeruhr</value>
+  </data>
+  <data name="Data_Ui_Printer_IfSupported" xml:space="preserve">
+    <value>Druckerzähler, falls unterstützt</value>
+  </data>
+  <data name="Data_Ui_Printer_IfSupportedClock" xml:space="preserve">
+    <value>Druckeruhr, falls unterstützt</value>
+  </data>
+  <data name="Data_Ui_Printer_NeverClock" xml:space="preserve">
+    <value>Immer Uhr des Rechners</value>
+  </data>
+  <data name="Data_Ui_Printer_NeverCounter" xml:space="preserve">
+    <value>Rechner zählt</value>
+  </data>
+  <data name="Data_Ui_Private" xml:space="preserve">
+    <value>intern</value>
+  </data>
+  <data name="Data_Ui_PromptOrder" xml:space="preserve">
+    <value>Abfragereihenfolge</value>
+  </data>
+  <data name="Data_Ui_PromptOrderHint" xml:space="preserve">
+    <value>In dieser Reihenfolge werden die Eingaben beim Druck abgefragt.</value>
+  </data>
+  <data name="Data_Ui_Qualifier" xml:space="preserve">
+    <value>Textqualifizierer</value>
+  </data>
+  <data name="Data_Ui_RememberHint" xml:space="preserve">
+    <value>Wird neben dem gespeicherten Etikett gemerkt (.dvv); Zähler zählen im nächsten Auftrag weiter.</value>
+  </data>
+  <data name="Data_Ui_RememberLastValue" xml:space="preserve">
+    <value>Letzten Wert merken</value>
+  </data>
+  <data name="Data_Ui_ResetDay" xml:space="preserve">
+    <value>Tag (1–31 bzw. Wochentag 1 = Montag)</value>
+  </data>
+  <data name="Data_Ui_ResetOnChange" xml:space="preserve">
+    <value>Zurücksetzen bei Änderung von</value>
+  </data>
+  <data name="Data_Ui_ResetTime" xml:space="preserve">
+    <value>Tageszeit (HH:mm:ss)</value>
+  </data>
+  <data name="Data_Ui_Reset_Date" xml:space="preserve">
+    <value>Bei Datumswechsel</value>
+  </data>
+  <data name="Data_Ui_Reset_DayOfMonth" xml:space="preserve">
+    <value>An einem Tag des Monats</value>
+  </data>
+  <data name="Data_Ui_Reset_Hour" xml:space="preserve">
+    <value>Jede Stunde</value>
+  </data>
+  <data name="Data_Ui_Reset_Minute" xml:space="preserve">
+    <value>Jede Minute</value>
+  </data>
+  <data name="Data_Ui_Reset_Month" xml:space="preserve">
+    <value>Bei Monatswechsel</value>
+  </data>
+  <data name="Data_Ui_Reset_Second" xml:space="preserve">
+    <value>Jede Sekunde</value>
+  </data>
+  <data name="Data_Ui_Reset_TimeOfDay" xml:space="preserve">
+    <value>Zu einer Tageszeit</value>
+  </data>
+  <data name="Data_Ui_Reset_Weekday" xml:space="preserve">
+    <value>Kalenderwoche bzw. Wochentag</value>
+  </data>
+  <data name="Data_Ui_Reset_Year" xml:space="preserve">
+    <value>Bei Jahreswechsel</value>
+  </data>
+  <data name="Data_Ui_RightBracket" xml:space="preserve">
+    <value>Rechte Klammer</value>
+  </data>
+  <data name="Data_Ui_Rollover" xml:space="preserve">
+    <value>Bei Minimum/Maximum neu beginnen</value>
+  </data>
+  <data name="Data_Ui_SampleValue" xml:space="preserve">
+    <value>Beispielwert für die Vorschau</value>
+  </data>
+  <data name="Data_Ui_Separator" xml:space="preserve">
+    <value>Trennzeichen</value>
+  </data>
+  <data name="Data_Ui_Special_BatchQuantity" xml:space="preserve">
+    <value>Menge des Stapels</value>
+  </data>
+  <data name="Data_Ui_Special_ComputerName" xml:space="preserve">
+    <value>Rechnername</value>
+  </data>
+  <data name="Data_Ui_Special_Copies" xml:space="preserve">
+    <value>Kopien je Etikett</value>
+  </data>
+  <data name="Data_Ui_Special_CutQuantity" xml:space="preserve">
+    <value>Etiketten je Schnitt</value>
+  </data>
+  <data name="Data_Ui_Special_DataFileName" xml:space="preserve">
+    <value>Dateiname der Eingangsdaten</value>
+  </data>
+  <data name="Data_Ui_Special_Date" xml:space="preserve">
+    <value>Datum</value>
+  </data>
+  <data name="Data_Ui_Special_DateDay" xml:space="preserve">
+    <value>Tag</value>
+  </data>
+  <data name="Data_Ui_Special_DateMonth" xml:space="preserve">
+    <value>Monat</value>
+  </data>
+  <data name="Data_Ui_Special_DateYear" xml:space="preserve">
+    <value>Jahr</value>
+  </data>
+  <data name="Data_Ui_Special_DefaultPrinterName" xml:space="preserve">
+    <value>Standarddrucker</value>
+  </data>
+  <data name="Data_Ui_Special_FormName" xml:space="preserve">
+    <value>Formularname</value>
+  </data>
+  <data name="Data_Ui_Special_HostName" xml:space="preserve">
+    <value>Hostname</value>
+  </data>
+  <data name="Data_Ui_Special_HttpQuery" xml:space="preserve">
+    <value>HTTP-Abfragezeichenfolge</value>
+  </data>
+  <data name="Data_Ui_Special_LabelFileName" xml:space="preserve">
+    <value>Etikettdatei mit Pfad</value>
+  </data>
+  <data name="Data_Ui_Special_LabelNumber" xml:space="preserve">
+    <value>Etikett-Nr. im Auftrag</value>
+  </data>
+  <data name="Data_Ui_Special_LabelRevision" xml:space="preserve">
+    <value>Revision des Etiketts</value>
+  </data>
+  <data name="Data_Ui_Special_LastActionError" xml:space="preserve">
+    <value>Fehler der letzten Aktion</value>
+  </data>
+  <data name="Data_Ui_Special_Port" xml:space="preserve">
+    <value>Port</value>
+  </data>
+  <data name="Data_Ui_Special_PrinterName" xml:space="preserve">
+    <value>Druckername</value>
+  </data>
+  <data name="Data_Ui_Special_Quantity" xml:space="preserve">
+    <value>Angeforderte Menge</value>
+  </data>
+  <data name="Data_Ui_Special_RemoteIp" xml:space="preserve">
+    <value>Entfernte IP-Adresse</value>
+  </data>
+  <data name="Data_Ui_Special_RowsReturned" xml:space="preserve">
+    <value>Zurückgegebene Zeilen</value>
+  </data>
+  <data name="Data_Ui_Special_ShortLabelName" xml:space="preserve">
+    <value>Kurzer Etikettname</value>
+  </data>
+  <data name="Data_Ui_Special_ShortSolutionFileName" xml:space="preserve">
+    <value>Kurzer Solution-Name</value>
+  </data>
+  <data name="Data_Ui_Special_SolutionFileName" xml:space="preserve">
+    <value>Solution-Datei mit Pfad</value>
+  </data>
+  <data name="Data_Ui_Special_SolutionFilePath" xml:space="preserve">
+    <value>Ordner der Solution</value>
+  </data>
+  <data name="Data_Ui_Special_SystemUserName" xml:space="preserve">
+    <value>Benutzername des Systems</value>
+  </data>
+  <data name="Data_Ui_Special_TableName" xml:space="preserve">
+    <value>Tabellenname</value>
+  </data>
+  <data name="Data_Ui_Special_Time" xml:space="preserve">
+    <value>Uhrzeit</value>
+  </data>
+  <data name="Data_Ui_Special_TimeHour" xml:space="preserve">
+    <value>Stunde</value>
+  </data>
+  <data name="Data_Ui_Special_TimeMinute" xml:space="preserve">
+    <value>Minute</value>
+  </data>
+  <data name="Data_Ui_Special_TimeSecond" xml:space="preserve">
+    <value>Sekunde</value>
+  </data>
+  <data name="Data_Ui_Special_TotalPrinted" xml:space="preserve">
+    <value>Insgesamt gedruckt</value>
+  </data>
+  <data name="Data_Ui_Special_TriggerName" xml:space="preserve">
+    <value>Name des Auslösers</value>
+  </data>
+  <data name="Data_Ui_Special_UserName" xml:space="preserve">
+    <value>Benutzername</value>
+  </data>
+  <data name="Data_Ui_StartText" xml:space="preserve">
+    <value>Startwert</value>
+  </data>
+  <data name="Data_Ui_SubstringMode" xml:space="preserve">
+    <value>Art</value>
+  </data>
+  <data name="Data_Ui_Substring_Delimited" xml:space="preserve">
+    <value>Getrennt</value>
+  </data>
+  <data name="Data_Ui_Substring_Fixed" xml:space="preserve">
+    <value>Feste Position</value>
+  </data>
+  <data name="Data_Ui_Suffix" xml:space="preserve">
+    <value>Suffix</value>
+  </data>
+  <data name="Data_Ui_ThousandsSeparator" xml:space="preserve">
+    <value>Tausendertrenner</value>
+  </data>
+  <data name="Data_Ui_TimeZone" xml:space="preserve">
+    <value>Zeitzone</value>
+  </data>
+  <data name="Data_Ui_TransferElements" xml:space="preserve">
+    <value>Datenelemente des ersten Blocks (eines je Zeile)</value>
+  </data>
+  <data name="Data_Ui_TransferFormat" xml:space="preserve">
+    <value>Format</value>
+  </data>
+  <data name="Data_Ui_Type_Currency" xml:space="preserve">
+    <value>Währung</value>
+  </data>
+  <data name="Data_Ui_Type_Date" xml:space="preserve">
+    <value>Datum</value>
+  </data>
+  <data name="Data_Ui_Type_Integer" xml:space="preserve">
+    <value>Ganzzahl</value>
+  </data>
+  <data name="Data_Ui_Type_Number" xml:space="preserve">
+    <value>Gleitkommazahl</value>
+  </data>
+  <data name="Data_Ui_Type_Text" xml:space="preserve">
+    <value>Text</value>
+  </data>
+  <data name="Data_Ui_Type_Time" xml:space="preserve">
+    <value>Uhrzeit</value>
+  </data>
+  <data name="Data_Ui_UseThousands" xml:space="preserve">
+    <value>Tausendertrenner verwenden</value>
+  </data>
+  <data name="Data_Ui_Value" xml:space="preserve">
+    <value>Wert</value>
+  </data>
+  <data name="Data_Ui_ValueFrom" xml:space="preserve">
+    <value>Wert aus anderer Datenquelle</value>
+  </data>
+  <data name="Data_Ui_WordWrap" xml:space="preserve">
+    <value>An Wortgrenzen umbrechen</value>
+  </data>
+  <data name="Data_Ui_Years" xml:space="preserve">
+    <value>Jahre</value>
+  </data>
+  <data name="Data_Printer_FontNotNative" xml:space="preserve">
+    <value>Den Wert von Druckerzähler oder Druckeruhr bildet der Drucker; dafür braucht der Text eine Druckerschrift ohne Stile und Effekte, die der Drucker wie die Vorschau druckt.</value>
+  </data>
+  <data name="Data_Ui_SetSource" xml:space="preserve">
+    <value>Datenquelle von {0} setzen</value>
+  </data>
+  <data name="Data_TooDeep" xml:space="preserve">
+    <value>Die Datenquellen sind zu tief verschachtelt (mehr als {0} Ebenen).</value>
+  </data>
+</root>

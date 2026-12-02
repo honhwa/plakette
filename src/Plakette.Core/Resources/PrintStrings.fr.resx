@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <!-- Französisch (fr): maschinell vorübersetzt (Claude, 2026-11-27), Fachbegriffe nach docs/glossary.csv.
+       NOCH NICHT GEGENGELESEN – vor dem ersten öffentlichen Release liest ein Muttersprachler jede Zeile gegen.
+       Schlüssel und Platzhalter wie in der englischen Datei; LocalizationTests prüft beides. -->
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Print_Zpl_QuantityInvalid" xml:space="preserve">
+    <value>La quantité {0} est hors de la plage autorisée 1 … {1}.</value>
+  </data>
+  <data name="Print_Zpl_CopiesInvalid" xml:space="preserve">
+    <value>Le nombre de copies {0} est hors de la plage autorisée 1 … {1}.</value>
+  </data>
+  <data name="Print_Zpl_SetupMissing" xml:space="preserve">
+    <value>L’étiquette n’a pas de configuration (taille, résolution).</value>
+  </data>
+  <data name="Print_Zpl_DpiInvalid" xml:space="preserve">
+    <value>La résolution de {0} ppp n’est pas prise en charge (203, 300 ou 600 ppp).</value>
+  </data>
+  <data name="Print_Zpl_SizeInvalid" xml:space="preserve">
+    <value>La taille d’étiquette {0} × {1} mm est hors de la plage autorisée ({2} … {3} mm de large, {4} … {5} mm de haut).</value>
+  </data>
+  <data name="Print_Zpl_MediaInvalid" xml:space="preserve">
+    <value>Le type de support de l’étiquette est inconnu.</value>
+  </data>
+  <data name="Print_Zpl_DarknessInvalid" xml:space="preserve">
+    <value>La noirceur {0} est hors de la plage autorisée 0 … {1}.</value>
+  </data>
+  <data name="Print_Zpl_SpeedInvalid" xml:space="preserve">
+    <value>La vitesse d’impression de {0} po/s est hors de la plage autorisée {1} … {2} po/s.</value>
+  </data>
+  <data name="Print_Zpl_OffsetInvalid" xml:space="preserve">
+    <value>Le décalage de l’étiquette {0} × {1} mm est hors de la plage autorisée 0 … {2} mm.</value>
+  </data>
+  <data name="Print_Zpl_ItemOutside" xml:space="preserve">
+    <value>La position x = {0}, y = {1} points ne peut pas être envoyée à l’imprimante (autorisé 0 … {2} points depuis le coin supérieur gauche de l’étiquette).</value>
+  </data>
+  <data name="Print_Service_JobIncomplete" xml:space="preserve">
+    <value>Le travail d’impression est incomplet (étiquette, saisies ou valeurs de départ des compteurs manquantes).</value>
+  </data>
+  <data name="Print_Service_NotPrinted" xml:space="preserve">
+    <value>Rien n’a été imprimé :
+{0}</value>
+  </data>
+  <data name="Print_Service_Failed" xml:space="preserve">
+    <value>L’impression sur « {0} » a échoué : {1}</value>
+  </data>
+  <data name="Print_Service_NoQueue" xml:space="preserve">
+    <value>Aucune file d’attente du système n’est définie pour cette imprimante.</value>
+  </data>
+  <data name="Print_Service_KindUnknown" xml:space="preserve">
+    <value>Le type de cette imprimante est inconnu.</value>
+  </data>
+  <data name="Print_Service_JobName" xml:space="preserve">
+    <value>Étiquette Plakette</value>
+  </data>
+  <data name="Print_Service_Saved" xml:space="preserve">
+    <value>{0} étiquette(s) enregistrée(s) en ZPL dans « {1} ».</value>
+  </data>
+  <data name="Print_Service_Sent" xml:space="preserve">
+    <value>{0} étiquette(s) envoyée(s) à « {1} ».</value>
+  </data>
+  <data name="Print_Zpl_JobTooLarge" xml:space="preserve">
+    <value>Le travail d’impression dépasserait {0} Mo. Imprimez moins d’étiquettes à la fois ou utilisez des images plus petites et moins de texte en police graphique sur les étiquettes avec compteur.</value>
+  </data>
+  <data name="Print_Service_OutOfMemory" xml:space="preserve">
+    <value>La mémoire est insuffisante pour créer le travail d’impression. Imprimez moins d’étiquettes à la fois ou utilisez des images plus petites.</value>
+  </data>
+  <data name="Print_Service_Unexpected" xml:space="preserve">
+    <value>Une erreur inattendue s’est produite ({0}).</value>
+  </data>
+  <data name="Print_Page_Printer" xml:space="preserve">
+    <value>Imprimante</value>
+  </data>
+  <data name="Print_Page_PrinterDetail" xml:space="preserve">
+    <value>{0} · {1} dpi</value>
+  </data>
+  <data name="Print_Page_Quantity" xml:space="preserve">
+    <value>Quantité</value>
+  </data>
+  <data name="Print_Page_Copies" xml:space="preserve">
+    <value>Copies par étiquette</value>
+  </data>
+  <data name="Print_Page_QuantityInvalid" xml:space="preserve">
+    <value>Saisissez une quantité de 1 à {0}.</value>
+  </data>
+  <data name="Print_Page_CopiesInvalid" xml:space="preserve">
+    <value>Saisissez un nombre de copies de 1 à {0}.</value>
+  </data>
+  <data name="Print_Page_DpiMismatch" xml:space="preserve">
+    <value>L’étiquette est conçue pour {0} dpi, l’imprimante a {1} dpi. L’impression utilise les {0} dpi de l’étiquette.</value>
+  </data>
+  <data name="Print_Page_NoPrinterTitle" xml:space="preserve">
+    <value>Aucune imprimante configurée</value>
+  </data>
+  <data name="Print_Page_NoPrinterText" xml:space="preserve">
+    <value>Configurez une imprimante sur la page Imprimantes. L’enregistrement en ZPL fonctionne sans imprimante.</value>
+  </data>
+  <data name="Print_Page_Print" xml:space="preserve">
+    <value>Imprimer</value>
+  </data>
+  <data name="Print_Page_Cancel" xml:space="preserve">
+    <value>Annuler</value>
+  </data>
+  <data name="Print_Page_SaveZpl" xml:space="preserve">
+    <value>Enregistrer en ZPL …</value>
+  </data>
+  <data name="Print_Page_SaveZplTitle" xml:space="preserve">
+    <value>Enregistrer en ZPL</value>
+  </data>
+  <data name="Print_Page_ZplFileType" xml:space="preserve">
+    <value>Fichier ZPL</value>
+  </data>
+  <data name="Print_Page_Summary" xml:space="preserve">
+    <value>{0} étiquette(s) au total : {1} × {2} copie(s)</value>
+  </data>
+  <data name="Print_Page_Printing" xml:space="preserve">
+    <value>Création et envoi de la tâche d’impression …</value>
+  </data>
+  <data name="Print_Page_Saving" xml:space="preserve">
+    <value>Création du ZPL …</value>
+  </data>
+  <data name="Print_Page_PrintCancelled" xml:space="preserve">
+    <value>L’impression a été annulée. Une partie de la tâche a peut-être déjà atteint l’imprimante.</value>
+  </data>
+  <data name="Print_Page_SaveCancelled" xml:space="preserve">
+    <value>L’enregistrement en ZPL a été annulé ; rien n’a été enregistré.</value>
+  </data>
+  <data name="Print_Page_NotSaved" xml:space="preserve">
+    <value>Rien n’a été enregistré :
+{0}</value>
+  </data>
+  <data name="Print_Page_FixErrors" xml:space="preserve">
+    <value>Rien n’a été imprimé ni enregistré : corrigez d’abord les erreurs affichées sur la page.</value>
+  </data>
+  <data name="Print_Page_ErrorsTitle" xml:space="preserve">
+    <value>À corriger avant l’impression</value>
+  </data>
+  <data name="Print_Page_Preview" xml:space="preserve">
+    <value>Aperçu</value>
+  </data>
+  <data name="Print_Page_PreviewPosition" xml:space="preserve">
+    <value>Étiquette {0} sur {1}</value>
+  </data>
+  <data name="Print_Page_PreviewPrevious" xml:space="preserve">
+    <value>Étiquette précédente</value>
+  </data>
+  <data name="Print_Page_PreviewNext" xml:space="preserve">
+    <value>Étiquette suivante</value>
+  </data>
+  <data name="Print_Page_PreviewLimit" xml:space="preserve">
+    <value>L’aperçu affiche les {0} premières étiquettes sur {1}.</value>
+  </data>
+  <data name="Print_Page_PreviewFailed" xml:space="preserve">
+    <value>Pas d’aperçu : {0}</value>
+  </data>
+  <data name="Print_Page_Inputs" xml:space="preserve">
+    <value>Saisies</value>
+  </data>
+  <data name="Print_Page_NoInputs" xml:space="preserve">
+    <value>Cette étiquette ne demande rien à l’impression.</value>
+  </data>
+  <data name="Print_Page_HintRequired" xml:space="preserve">
+    <value>obligatoire</value>
+  </data>
+  <data name="Print_Page_HintMaxLength" xml:space="preserve">
+    <value>{0} caractères au maximum</value>
+  </data>
+  <data name="Print_Page_HintDigits" xml:space="preserve">
+    <value>chiffres uniquement</value>
+  </data>
+  <data name="Print_Page_HintAlphanumeric" xml:space="preserve">
+    <value>lettres et chiffres uniquement</value>
+  </data>
+  <data name="Print_Page_CounterStart" xml:space="preserve">
+    <value>Valeur de départ du compteur {0}</value>
+  </data>
+  <data name="Print_Page_HintStep" xml:space="preserve">
+    <value>pas {0}</value>
+  </data>
+  <data name="Print_Page_HintRepeat" xml:space="preserve">
+    <value>chaque valeur pour {0} étiquettes</value>
+  </data>
+  <data name="Print_Page_StartInvalid" xml:space="preserve">
+    <value>Saisissez un nombre entier comme valeur de départ.</value>
+  </data>
+  <data name="Print_Page_PreviewConvertFailed" xml:space="preserve">
+    <value>Impossible de convertir l’image pour l’affichage.</value>
+  </data>
+  <data name="Print_Page_InputReverted" xml:space="preserve">
+    <value>{0} : « {1} » n’est pas valide ; valeur rétablie à {2}.</value>
+  </data>
+  <data name="Print_Page_CloseWhileBusyTitle" xml:space="preserve">
+    <value>La tâche est toujours en cours</value>
+  </data>
+  <data name="Print_Page_CloseWhileBusy" xml:space="preserve">
+    <value>Plakette est encore en train d’imprimer ou d’enregistrer le ZPL. Annuler la tâche et fermer ? Avec une imprimante réseau, une partie de la tâche a peut-être déjà atteint l’imprimante.</value>
+  </data>
+  <data name="Print_Zpl_SettingNotYetSupported" xml:space="preserve">
+    <value>Étiquette : le paramètre « {0} » n’est pas encore imprimé dans cette version.</value>
+  </data>
+  <data name="Print_Zpl_ElementImpossible" xml:space="preserve">
+    <value>Impossible d’imprimer comme élément d’imprimante (optimisation d’impression « toujours élément d’imprimante »).</value>
+  </data>
+  <data name="Print_Gate_NoConfirmation" xml:space="preserve">
+    <value>{0} : cela nécessite une confirmation impossible ici – rien n’a été envoyé.</value>
+  </data>
+  <data name="Print_Gate_NotConfirmed" xml:space="preserve">
+    <value>{0} : non confirmé – rien n’a été envoyé.</value>
+  </data>
+  <data name="Print_Transport_Partial" xml:space="preserve">
+    <value>La connexion à l’imprimante {0} a été interrompue après {1} octets sur {2} ; le reste de la tâche n’a pas été envoyé. Plakette a demandé à l’imprimante d’abandonner la tâche incomplète (~JA). Vérifiez l’imprimante avant de réimprimer.</value>
+  </data>
+  <data name="Print_Service_PrinterError" xml:space="preserve">
+    <value>l’imprimante signale : {0}. Rien n’a été envoyé – corrigez l’imprimante et imprimez à nouveau (le contrôle avant impression se désactive avec le paramètre CheckPrinterStatus ou --no-status-check).</value>
+  </data>
+  <data name="Print_Service_StatusUnknown" xml:space="preserve">
+    <value>L’imprimante n’a pas répondu à la demande d’état : les étiquettes ont été envoyées, mais l’impression n’est pas confirmée.</value>
+  </data>
+  <data name="Print_Service_SentButError" xml:space="preserve">
+    <value>{0} Après l’envoi, l’imprimante signale : {1}. Vérifiez l’imprimante ; les étiquettes n’ont peut-être pas été imprimées.</value>
+  </data>
+  <data name="Print_Settings_CheckStatus" xml:space="preserve">
+    <value>Vérifier l’état de l’imprimante avant l’impression</value>
+  </data>
+</root>

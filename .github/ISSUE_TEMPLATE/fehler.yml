@@ -1,0 +1,62 @@
+# SPDX-License-Identifier: MIT
+name: Fehler melden / Bug report
+description: Etwas funktioniert nicht wie beschrieben. / Something does not work as documented.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Danke! Bitte keine Passwörter, internen Hostnamen, IP-Adressen oder Kundendaten einfügen – dieses Issue ist öffentlich.
+        Hängen Sie ein Etikett (.plakette) oder ZPL nur an, wenn es keine vertraulichen Inhalte hat.
+        Thanks! Please do not paste passwords, internal host names, IP addresses or customer data – this issue is public.
+        Attach a label (.plakette) or ZPL only if it contains nothing confidential.
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Von der Seite Info oder aus `--version`. / From the Info page or `--version`.
+      placeholder: 1.0.0
+    validations:
+      required: true
+  - type: dropdown
+    id: variante
+    attributes:
+      label: Variante / Package
+      options: [MSI, Einzeldatei / single exe (Windows), ZIP (framework), Linux .deb, Linux tar.gz, macOS, aus dem Quellcode / from source]
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Betriebssystem / OS
+      placeholder: Windows 11 24H2, Ubuntu 24.04, macOS 15
+  - type: dropdown
+    id: bereich
+    attributes:
+      label: Bereich / Area
+      options: [Designer, Drucken / Printing, Drucker / Printers, Befehlszeile / Command line, Datei .plakette / .plakette file, Installation, Anderes / Other]
+  - type: textarea
+    id: schritte
+    attributes:
+      label: Schritte zum Nachstellen / Steps to reproduce
+      placeholder: |
+        1. …
+        2. …
+    validations:
+      required: true
+  - type: textarea
+    id: erwartet
+    attributes:
+      label: Erwartet und tatsächlich / Expected and actual
+    validations:
+      required: true
+  - type: textarea
+    id: drucker
+    attributes:
+      label: Drucker, Firmware, Anbindung, dpi (falls zutreffend) / Printer, firmware, connection, dpi (if relevant)
+      description: Z. B. Druckermodell, 203 dpi, Netzwerk (TCP 9100), System-Warteschlange oder Datei. / E.g. printer model, 203 dpi, network (TCP 9100), system queue or file.
+  - type: textarea
+    id: protokoll
+    attributes:
+      label: Meldung, Exitcode oder ZPL-Ausschnitt (anonymisiert) / Message, exit code or ZPL excerpt (anonymised)
+      render: text

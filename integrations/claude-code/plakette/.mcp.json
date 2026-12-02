@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "plakette": {
+      "type": "stdio",
+      "command": "${user_config.plakette_path}",
+      "args": ["mcp"]
+    }
+  }
+}

@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Emulation_Profile_CabZpl" xml:space="preserve">
+    <value>cab – ZPL emulation</value>
+  </data>
+  <data name="Emulation_Profile_HoneywellZsim" xml:space="preserve">
+    <value>Honeywell – ZSim (ZPL emulation)</value>
+  </data>
+  <data name="Emulation_Profile_HoneywellDsim" xml:space="preserve">
+    <value>Honeywell – DSim (DPL emulation)</value>
+  </data>
+  <data name="Emulation_Profile_BrotherTdZpl" xml:space="preserve">
+    <value>Brother TD/RJ – ZPL emulation</value>
+  </data>
+  <data name="Emulation_Profile_BixolonBplz" xml:space="preserve">
+    <value>Bixolon – BPL-Z (ZPL emulation)</value>
+  </data>
+  <data name="Emulation_Profile_GodexGzpl" xml:space="preserve">
+    <value>Godex – GZPL (ZPL emulation)</value>
+  </data>
+  <data name="Emulation_Profile_CitizenZpl" xml:space="preserve">
+    <value>Citizen – ZPL II emulation</value>
+  </data>
+  <data name="Emulation_Profile_ToshibaBa400Zpl" xml:space="preserve">
+    <value>Toshiba BA400 – ZPL emulation</value>
+  </data>
+  <data name="Emulation_Profile_SatoSzpl" xml:space="preserve">
+    <value>SATO – SZPL (ZPL emulation)</value>
+  </data>
+  <data name="Emulation_Profile_PrintronixZgl" xml:space="preserve">
+    <value>Printronix – ZGL (ZPL emulation)</value>
+  </data>
+  <data name="Emulation_Hint_CabZpl" xml:space="preserve">
+    <value>ZPL emulation of cab printers from firmware 5.35, only for the X4 generation (SQUIX, MACH 4S, EOS2, EOS5, HERMES Q, PX Q, AXON, XC Q, XD Q). Set the interpreter of the interface to ZPL on the printer. Commands without an equivalent are ignored silently. Older cab printers (X2, X3, Ax) use cab JScript.</value>
+  </data>
+  <data name="Emulation_Hint_HoneywellZsim" xml:space="preserve">
+    <value>ZPL emulation (ZSim) of Honeywell printers: set the command language of the printer to ZSim. Commands without an equivalent can be ignored silently.</value>
+  </data>
+  <data name="Emulation_Hint_HoneywellDsim" xml:space="preserve">
+    <value>DPL emulation (DSim) of Honeywell printers: set the command language of the printer to DSim. Commands without an equivalent can be ignored silently.</value>
+  </data>
+  <data name="Emulation_Hint_BrotherTdZpl" xml:space="preserve">
+    <value>ZPL II emulation of the Brother TD-2, TD-4 and RJ printers: set the printer to P-touch Template mode. Print speed, the pause and the action at the end of a batch, the cutter command ^XB, clock offsets, Plessey barcodes and PLANET barcodes are not evaluated; QR codes use a fixed mask pattern.</value>
+  </data>
+  <data name="Emulation_Hint_BixolonBplz" xml:space="preserve">
+    <value>ZPL emulation (BPL-Z) of Bixolon printers: set the printer language to BPL-Z.</value>
+  </data>
+  <data name="Emulation_Hint_GodexGzpl" xml:space="preserve">
+    <value>ZPL emulation (GZPL) of Godex printers: the printer detects the language automatically; otherwise set it to GZPL.</value>
+  </data>
+  <data name="Emulation_Hint_CitizenZpl" xml:space="preserve">
+    <value>ZPL II emulation of Citizen printers: the printer switches between its emulations automatically (Cross-Emulation); the Zebra emulation can also be set on the printer.</value>
+  </data>
+  <data name="Emulation_Hint_ToshibaBa400Zpl" xml:space="preserve">
+    <value>ZPL emulation of the Toshiba BA400 series: set the printer language to ZPL II on the printer; the extent of the emulation depends on model and firmware.</value>
+  </data>
+  <data name="Emulation_Hint_SatoSzpl" xml:space="preserve">
+    <value>ZPL emulation (SZPL) of SATO printers such as CL4NX Plus and CL6NX Plus: set the emulation to SZPL or to automatic detection.</value>
+  </data>
+  <data name="Emulation_Hint_PrintronixZgl" xml:space="preserve">
+    <value>ZPL emulation (ZGL) of Printronix printers: set the printer language to ZGL.</value>
+  </data>
+  <data name="Emulation_Hint_Limited" xml:space="preserve">
+    <value>With this profile Plakette sends graphics uncompressed and does not query the printer status. Plakette assumes that this family has no RFID and no printer counters: such commands are sent as the label defines them, and each one is reported as a warning. There is no complete public command list, so native barcodes and other commands are unchecked.</value>
+  </data>
+  <data name="Emulation_Hint_Uncompressed" xml:space="preserve">
+    <value>Plakette sends graphics uncompressed and checks every job against the manufacturer's public command list.</value>
+  </data>
+  <data name="Emulation_Warning_Compression" xml:space="preserve">
+    <value>This printer does not take compressed graphics; graphics are sent uncompressed instead of “{0}”.</value>
+  </data>
+  <data name="Emulation_Warning_CommandItem" xml:space="preserve">
+    <value>Command “{0}” of object “{1}” is not evaluated by this printer.</value>
+  </data>
+  <data name="Emulation_Warning_CommandSetting" xml:space="preserve">
+    <value>Command “{0}” for “{1}” is not evaluated by this printer.</value>
+  </data>
+  <data name="Emulation_Warning_CommandJob" xml:space="preserve">
+    <value>Command “{0}” is not evaluated by this printer.</value>
+  </data>
+  <data name="Emulation_Warning_RestrictionItem" xml:space="preserve">
+    <value>Object “{0}” ({1}): {2}</value>
+  </data>
+  <data name="Emulation_Warning_RestrictionSetting" xml:space="preserve">
+    <value>“{0}” ({1}): {2}</value>
+  </data>
+  <data name="Emulation_Warning_RestrictionJob" xml:space="preserve">
+    <value>{0}: {1}</value>
+  </data>
+  <data name="Emulation_Restriction_QrMask" xml:space="preserve">
+    <value>the printer uses a fixed mask pattern and no mixed mode for QR codes; the printed code can look different from the preview.</value>
+  </data>
+  <data name="Emulation_Restriction_UpcGuardBars" xml:space="preserve">
+    <value>without human-readable line the printer can print UPC-A without the longer guard bars.</value>
+  </data>
+  <data name="Emulation_Restriction_VerticalText" xml:space="preserve">
+    <value>vertical text in field blocks is not supported.</value>
+  </data>
+  <data name="Emulation_Restriction_CompressedBinary" xml:space="preserve">
+    <value>compressed binary graphic data is not supported.</value>
+  </data>
+  <data name="Emulation_Restriction_Pause" xml:space="preserve">
+    <value>the printer does not pause after the set number of labels.</value>
+  </data>
+  <data name="Emulation_Restriction_Postal" xml:space="preserve">
+    <value>the printer ignores module width, ratio and height of postal barcodes and prints no human-readable line.</value>
+  </data>
+  <data name="Emulation_Restriction_Planet" xml:space="preserve">
+    <value>the printer only prints POSTNET; this postal barcode type is not supported.</value>
+  </data>
+  <data name="Emulation_Restriction_PostalBrother" xml:space="preserve">
+    <value>the printer only prints POSTNET and Intelligent Mail; this postal barcode type is not supported.</value>
+  </data>
+  <data name="Emulation_Restriction_ClockWeek" xml:space="preserve">
+    <value>the calendar week of the printer clock is not supported.</value>
+  </data>
+  <data name="Emulation_Restriction_FieldTypeset" xml:space="preserve">
+    <value>the printer ignores the position of field typeset and places the field after the previous one.</value>
+  </data>
+  <data name="Emulation_Restriction_CharacterSetReplacements" xml:space="preserve">
+    <value>the printer ignores the character replacements after the character set.</value>
+  </data>
+  <data name="Emulation_Restriction_PrintMode" xml:space="preserve">
+    <value>the printer uses “{1}” instead of print mode “{0}”.</value>
+  </data>
+  <data name="Emulation_Restriction_RfidBlockLock" xml:space="preserve">
+    <value>locking single blocks of the user memory of an RFID tag is not supported.</value>
+  </data>
+  <data name="Emulation_Restriction_RfidTagType" xml:space="preserve">
+    <value>only RFID tags of type EPC Class 1 Gen 2 are supported.</value>
+  </data>
+</root>

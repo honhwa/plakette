@@ -1,0 +1,76 @@
+{
+  "formatVersion": 2,
+  "labels": [
+    {
+      "description": "Sample: cable and patch panel label 50 × 12 mm – from/to with rack, panel and port; the port counts up for each label",
+      "setup": {
+        "widthMm": 50,
+        "heightMm": 12
+      },
+      "variables": [
+        {
+          "type": "prompt",
+          "name": "FromRack",
+          "prompt": "From rack",
+          "defaultValue": "RZ1-A03",
+          "maxLength": 12
+        },
+        {
+          "type": "prompt",
+          "name": "ToRack",
+          "prompt": "To rack",
+          "defaultValue": "RZ1-B07",
+          "maxLength": 12
+        },
+        {
+          "type": "prompt",
+          "name": "Panel",
+          "prompt": "Patch panel",
+          "defaultValue": "PP02",
+          "maxLength": 8
+        },
+        {
+          "type": "counter",
+          "name": "Port",
+          "start": 1,
+          "digits": 2,
+          "promptForStart": true
+        }
+      ],
+      "pages": [
+        {
+          "items": [
+            {
+              "type": "text",
+              "id": "6b000001",
+              "name": "From",
+              "x": 1,
+              "y": 1,
+              "content": "{FromRack}/{Panel}-{Port}",
+              "fontHeightMm": 3.2
+            },
+            {
+              "type": "text",
+              "id": "6b000002",
+              "name": "To",
+              "x": 1,
+              "y": 6.5,
+              "content": "→ {ToRack}/{Panel}-{Port}",
+              "fontHeightMm": 3.2
+            },
+            {
+              "type": "barcode",
+              "id": "6b000003",
+              "name": "Port code",
+              "x": 36,
+              "y": 1,
+              "content": "{FromRack}{Panel}{Port}",
+              "symbology": "dataMatrix",
+              "moduleWidthDots": 2
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

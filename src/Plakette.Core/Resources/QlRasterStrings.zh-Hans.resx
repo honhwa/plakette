@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <!-- Chinesisch, vereinfacht (zh-Hans): maschinell vorübersetzt (Claude, 2026-11-30), Fachbegriffe nach docs/glossary.csv.
+       NOCH NICHT GEGENGELESEN – vor dem ersten öffentlichen Release liest ein Muttersprachler jede Zeile gegen.
+       Schlüssel und Platzhalter wie in der englischen Datei; LocalizationTests prüft beides. -->
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="QlRaster_Profile_62mm" xml:space="preserve">
+    <value>Brother QL-800/810W/820NWB，62 毫米</value>
+  </data>
+  <data name="QlRaster_Profile_Hint" xml:space="preserve">
+    <value>光栅模式，仅 300 dpi。标签尺寸必须与介质表中的一种卷材相符（12–62 毫米连续介质或模切标签）；每张标签两侧约 1.5 毫米、首尾各 3 毫米不可打印。不支持状态查询。</value>
+  </data>
+  <data name="QlRaster_Error_Setting" xml:space="preserve">
+    <value>标签：设置“{0}”在 Brother QL 光栅上不打印：{1}</value>
+  </data>
+  <data name="QlRaster_Reason_Dpi" xml:space="preserve">
+    <value>Brother QL 仅以 {0} dpi 打印（标签：{1} dpi）。</value>
+  </data>
+  <data name="QlRaster_Reason_BlackMark" xml:space="preserve">
+    <value>Brother QL 没有黑标介质；请选择连续介质或模切标签（间隙）。</value>
+  </data>
+  <data name="QlRaster_Reason_Darkness" xml:space="preserve">
+    <value>光栅命令没有打印浓度；请将打印浓度保留为打印机设置。</value>
+  </data>
+  <data name="QlRaster_Reason_Speed" xml:space="preserve">
+    <value>光栅命令没有打印速度；请将打印速度保留为打印机设置。</value>
+  </data>
+  <data name="QlRaster_Reason_Format" xml:space="preserve">
+    <value>Brother QL 没有此标签格式（{0} × {1} 毫米，{2}）。格式：{3}。</value>
+  </data>
+  <data name="QlRaster_Kind_Continuous" xml:space="preserve">
+    <value>连续介质</value>
+  </data>
+  <data name="QlRaster_Kind_DieCut" xml:space="preserve">
+    <value>模切标签</value>
+  </data>
+  <data name="QlRaster_Reason_Length" xml:space="preserve">
+    <value>连续介质长度必须为 {0} 至 {1} 毫米（标签：{2} 毫米）。</value>
+  </data>
+  <data name="QlRaster_Reason_CutMode" xml:space="preserve">
+    <value>Brother QL 仅在每 n 张标签后或作业结束时裁切。</value>
+  </data>
+  <data name="QlRaster_Reason_CutCondition" xml:space="preserve">
+    <value>Brother QL 无法根据条件裁切。</value>
+  </data>
+  <data name="QlRaster_Reason_CutCount" xml:space="preserve">
+    <value>Brother QL 每 1 至 {0} 张标签裁切一次（设置：{1}）。</value>
+  </data>
+  <data name="QlRaster_Media_Continuous" xml:space="preserve">
+    <value>{0} 毫米连续介质</value>
+  </data>
+  <data name="QlRaster_Media_DieCut" xml:space="preserve">
+    <value>{0} × {1} 毫米模切标签</value>
+  </data>
+  <data name="QlRaster_Media_Round" xml:space="preserve">
+    <value>{0} 毫米圆形标签</value>
+  </data>
+  <data name="QlRaster_Error_Margin" xml:space="preserve">
+    <value>Brother QL 光栅：有黑色内容位于不可打印边距内（{0}，距左侧 {1} 毫米、距顶部 {2} 毫米）。仅打印标签横向 {3} 至 {4} 毫米、纵向 {5} 至 {6} 毫米的范围；请将内容向内移动。</value>
+  </data>
+  <data name="QlRaster_Error_OffsetOutside" xml:space="preserve">
+    <value>Brother QL 光栅：偏移（向右 {1} 毫米、向下 {2} 毫米）使 {0} 的整个打印区域移出标签，标签上的内容都无法打印。请在标签设置中减小“向右偏移”或“向下偏移”。</value>
+  </data>
+</root>

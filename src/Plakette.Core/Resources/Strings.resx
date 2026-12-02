@@ -1,0 +1,597 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="App_Command_ChooseFolder" xml:space="preserve">
+    <value>Choose folder</value>
+    <comment>Name of the action in error messages</comment>
+  </data>
+  <data name="App_Command_Close" xml:space="preserve">
+    <value>Close</value>
+    <comment>Name of the action in error messages</comment>
+  </data>
+  <data name="App_Command_New" xml:space="preserve">
+    <value>New</value>
+    <comment>Name of the action in error messages</comment>
+  </data>
+  <data name="App_Command_Open" xml:space="preserve">
+    <value>Open</value>
+    <comment>Name of the action in error messages</comment>
+  </data>
+  <data name="App_Command_Save" xml:space="preserve">
+    <value>Save</value>
+    <comment>Name of the action in error messages</comment>
+  </data>
+  <data name="App_Command_SaveAs" xml:space="preserve">
+    <value>Save as</value>
+    <comment>Name of the action in error messages</comment>
+  </data>
+  <data name="App_Demo_Description" xml:space="preserve">
+    <value>Shipping label (demo)</value>
+  </data>
+  <data name="App_Demo_Heading" xml:space="preserve">
+    <value>Shipping label</value>
+  </data>
+  <data name="App_Demo_PromptCode" xml:space="preserve">
+    <value>Item number</value>
+  </data>
+  <data name="App_Demo_Serial" xml:space="preserve">
+    <value>Serial number</value>
+  </data>
+  <data name="App_Dialog_FolderTitle" xml:space="preserve">
+    <value>Choose default folder</value>
+  </data>
+  <data name="App_Dialog_No" xml:space="preserve">
+    <value>No</value>
+  </data>
+  <data name="App_Dialog_OpenTitle" xml:space="preserve">
+    <value>Open label</value>
+  </data>
+  <data name="App_Dialog_SaveTitle" xml:space="preserve">
+    <value>Save label</value>
+  </data>
+  <data name="App_Dialog_Yes" xml:space="preserve">
+    <value>Yes</value>
+  </data>
+  <data name="App_Document_DialogFailed" xml:space="preserve">
+    <value>The file dialog could not be opened: {0}</value>
+  </data>
+  <data name="App_Document_DialogUnavailable" xml:space="preserve">
+    <value>No file dialog is available.</value>
+  </data>
+  <data name="App_Document_NoLocalPath" xml:space="preserve">
+    <value>The chosen location is not a local file.</value>
+  </data>
+  <data name="App_Document_RecentMissing" xml:space="preserve">
+    <value>“{0}” no longer exists and was removed from the list.</value>
+  </data>
+  <data name="App_Document_Saved" xml:space="preserve">
+    <value>Saved: {0}</value>
+  </data>
+  <data name="App_Document_Untitled" xml:space="preserve">
+    <value>Untitled</value>
+  </data>
+  <data name="App_FileType_Label" xml:space="preserve">
+    <value>Plakette label</value>
+  </data>
+  <data name="App_Main_CloseNotice" xml:space="preserve">
+    <value>Close message</value>
+  </data>
+  <data name="App_Main_DemoName" xml:space="preserve">
+    <value>Plakette · Demo</value>
+  </data>
+  <data name="App_Main_StatusTip" xml:space="preserve">
+    <value>Active printer – click to manage printers</value>
+  </data>
+  <data name="App_Main_Tagline" xml:space="preserve">
+    <value>Design and print labels</value>
+  </data>
+  <data name="App_Main_WindowTitle" xml:space="preserve">
+    <value>Plakette – {0}{1}</value>
+    <comment>{0} = file name, {1} = "*" when there are unsaved changes</comment>
+  </data>
+  <data name="App_Main_WindowTitleDemo" xml:space="preserve">
+    <value>Plakette – Demo – {0}{1}</value>
+    <comment>{0} = file name, {1} = "*" when there are unsaved changes</comment>
+  </data>
+  <data name="App_Nav_Designer" xml:space="preserve">
+    <value>Designer</value>
+  </data>
+  <data name="App_Nav_Info" xml:space="preserve">
+    <value>About</value>
+  </data>
+  <data name="App_Nav_Print" xml:space="preserve">
+    <value>Print</value>
+  </data>
+  <data name="App_Nav_Printers" xml:space="preserve">
+    <value>Printers</value>
+  </data>
+  <data name="App_Nav_Settings" xml:space="preserve">
+    <value>Settings</value>
+  </data>
+  <data name="App_Nav_Start" xml:space="preserve">
+    <value>Start</value>
+  </data>
+  <data name="App_NoDisplay_HintSession" xml:space="preserve">
+    <value>Start Plakette in a graphical session.</value>
+  </data>
+  <data name="App_NoDisplay_HintWayland" xml:space="preserve">
+    <value>Under Wayland the window needs XWayland – turn it on in the desktop session (sway: “xwayland enable”).</value>
+  </data>
+  <data name="App_NoDisplay_Message" xml:space="preserve">
+    <value>Plakette cannot open a window: no X server ({0}). {1} The command line also works without a window: plakette --help</value>
+  </data>
+  <data name="App_NoDisplay_NotSet" xml:space="preserve">
+    <value>DISPLAY is not set</value>
+  </data>
+  <data name="App_NoDisplay_Unreachable" xml:space="preserve">
+    <value>DISPLAY={0} cannot be reached</value>
+  </data>
+  <data name="App_Notices_Missing" xml:space="preserve">
+    <value>The license texts are missing from this build of Plakette.</value>
+  </data>
+  <data name="App_Notices_OpenFailed" xml:space="preserve">
+    <value>The license texts could not be opened: {0}</value>
+  </data>
+  <data name="App_Page_DesignerSubtitle" xml:space="preserve">
+    <value>Arrange text, barcodes, lines and images on the label</value>
+  </data>
+  <data name="App_Page_InfoSubtitle" xml:space="preserve">
+    <value>Version, licence and publisher</value>
+  </data>
+  <data name="App_Page_PrintSubtitle" xml:space="preserve">
+    <value>Print the label on a label printer (ZPL and other printer languages, raster) or save it as ZPL or PDF</value>
+  </data>
+  <data name="App_Page_PrintersSubtitle" xml:space="preserve">
+    <value>System queues, network printers and files as targets</value>
+  </data>
+  <data name="App_Page_SettingsSubtitle" xml:space="preserve">
+    <value>Language, units, grid and files – changes apply immediately</value>
+  </data>
+  <data name="App_Page_StartSubtitle" xml:space="preserve">
+    <value>Create a new label or open an existing one</value>
+  </data>
+  <data name="App_Platform_ThisSystem" xml:space="preserve">
+    <value>this system</value>
+  </data>
+  <data name="App_Platform_WindowsWithoutSupport" xml:space="preserve">
+    <value>Windows (build without Windows support)</value>
+  </data>
+  <data name="App_Screenshots_Failed" xml:space="preserve">
+    <value>Screenshots failed: {0}</value>
+  </data>
+  <data name="App_Screenshots_Start" xml:space="preserve">
+    <value>Plakette {0} – screenshots to {1}</value>
+  </data>
+  <data name="App_Screenshots_Written" xml:space="preserve">
+    <value>{0} images written.</value>
+  </data>
+  <data name="App_Screenshots_WrongSize" xml:space="preserve">
+    <value>The window is {0:0}×{1:0} instead of {2:0}×{3:0} points – the images would be distorted.</value>
+  </data>
+  <data name="App_Shell_BrowserFailed" xml:space="preserve">
+    <value>The browser could not be opened: {0}</value>
+  </data>
+  <data name="App_Shell_FolderFailed" xml:space="preserve">
+    <value>The folder could not be opened: {0}</value>
+  </data>
+  <data name="App_Shell_OnlyHttpLinks" xml:space="preserve">
+    <value>Only http and https links are opened.</value>
+  </data>
+  <data name="App_State_SettingsSaveFailed" xml:space="preserve">
+    <value>The settings could not be saved: {0}</value>
+  </data>
+  <data name="App_State_SettingsUnreadable" xml:space="preserve">
+    <value>The settings could not be read ({0}). Default values apply; nothing is saved in this session.</value>
+  </data>
+  <data name="App_Toggle_Off" xml:space="preserve">
+    <value>Off</value>
+  </data>
+  <data name="App_Toggle_On" xml:space="preserve">
+    <value>On</value>
+  </data>
+  <data name="App_Ui_Failure" xml:space="preserve">
+    <value>{0}: {1}</value>
+    <comment>{0} = what failed, {1} = reason</comment>
+  </data>
+  <data name="App_UnexpectedError" xml:space="preserve">
+    <value>Unexpected error: {0}</value>
+  </data>
+  <data name="App_Unit_Inch" xml:space="preserve">
+    <value>in</value>
+    <comment>Unit symbol after a number</comment>
+  </data>
+  <data name="App_Unit_Inches" xml:space="preserve">
+    <value>Inches</value>
+  </data>
+  <data name="App_Unit_Millimeter" xml:space="preserve">
+    <value>Millimetres</value>
+  </data>
+  <data name="App_Unit_Mm" xml:space="preserve">
+    <value>mm</value>
+    <comment>Unit symbol after a number</comment>
+  </data>
+  <data name="App_Unsaved_Cancel" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="App_Unsaved_Discard" xml:space="preserve">
+    <value>Don’t save</value>
+  </data>
+  <data name="App_Unsaved_Save" xml:space="preserve">
+    <value>Save</value>
+  </data>
+  <data name="App_Unsaved_Text" xml:space="preserve">
+    <value>Save the changes to “{0}”?</value>
+  </data>
+  <data name="App_Unsaved_Title" xml:space="preserve">
+    <value>Unsaved changes</value>
+  </data>
+  <data name="Core_File_AccessDenied" xml:space="preserve">
+    <value>Access denied – no permission, file is read-only or open in another program</value>
+  </data>
+  <data name="Core_File_DiskFull" xml:space="preserve">
+    <value>No space left on the drive</value>
+  </data>
+  <data name="Core_File_DriveNotFound" xml:space="preserve">
+    <value>Drive not found</value>
+  </data>
+  <data name="Core_File_DriveNotReady" xml:space="preserve">
+    <value>The drive is not ready (e.g. USB stick unplugged)</value>
+  </data>
+  <data name="Core_File_FolderNotFound" xml:space="preserve">
+    <value>Folder not found</value>
+  </data>
+  <data name="Core_File_InvalidName" xml:space="preserve">
+    <value>Invalid file or folder name</value>
+  </data>
+  <data name="Core_File_InvalidPath" xml:space="preserve">
+    <value>Invalid path</value>
+  </data>
+  <data name="Core_File_NetworkPathUnreachable" xml:space="preserve">
+    <value>Network path not reachable</value>
+  </data>
+  <data name="Core_File_NoFolder" xml:space="preserve">
+    <value>“{0}” has no folder.</value>
+  </data>
+  <data name="Core_File_NotFound" xml:space="preserve">
+    <value>File not found</value>
+  </data>
+  <data name="Core_File_OpenElsewhere" xml:space="preserve">
+    <value>The file is open in another program</value>
+  </data>
+  <data name="Core_File_PathTooLong" xml:space="preserve">
+    <value>Path too long</value>
+  </data>
+  <data name="Core_File_TooLarge" xml:space="preserve">
+    <value>The file is unusually large ({0} MB).</value>
+  </data>
+  <data name="Core_File_Truncated" xml:space="preserve">
+    <value>The file got shorter while being read – another program is probably writing to it</value>
+  </data>
+  <data name="Core_File_WriteProtected" xml:space="preserve">
+    <value>The drive is write-protected</value>
+  </data>
+  <data name="Core_Format_Empty" xml:space="preserve">
+    <value>The file is empty.</value>
+  </data>
+  <data name="Core_Format_InvalidContent" xml:space="preserve">
+    <value>The content is not a Plakette label ({0}).</value>
+    <comment>{0} = Core_Format_DetailAt or Core_Format_DetailStructure</comment>
+  </data>
+  <data name="Core_Format_InvalidJson" xml:space="preserve">
+    <value>The content is not valid JSON (line {0}).</value>
+  </data>
+  <data name="Core_Format_LoadFailed" xml:space="preserve">
+    <value>“{0}” could not be opened: {1}</value>
+    <comment>{0} = file name, {1} = reason</comment>
+  </data>
+  <data name="Core_Format_SaveFailed" xml:space="preserve">
+    <value>“{0}” could not be saved: {1}</value>
+    <comment>{0} = file name, {1} = reason</comment>
+  </data>
+  <data name="Core_Format_TooNew" xml:space="preserve">
+    <value>The label was created with a newer version of Plakette (format version {0}; this version reads up to format version {1}). Please update Plakette.</value>
+  </data>
+  <data name="Core_Platform_UnknownSystem" xml:space="preserve">
+    <value>unknown system</value>
+  </data>
+  <data name="Core_Settings_BackupBeforeSave" xml:space="preserve">
+    <value>{0} Before the next save, it will be backed up unchanged next to it as “{1}.defekt-…”.</value>
+  </data>
+  <data name="Core_Settings_BackupCreated" xml:space="preserve">
+    <value>The old, damaged settings file was backed up as “{0}”.</value>
+  </data>
+  <data name="Core_Settings_BackupFailed" xml:space="preserve">
+    <value>The damaged settings file could not be backed up ({0}). To make sure nothing is lost, it was not overwritten – the change applies until Plakette is closed.</value>
+  </data>
+  <data name="Core_Settings_Broken" xml:space="preserve">
+    <value>The settings file “{0}” is damaged and was not loaded. Default values apply; the file will only be replaced the next time settings are saved.</value>
+  </data>
+  <data name="Core_Settings_BrokenAtLine" xml:space="preserve">
+    <value>The settings file “{0}” is damaged (error in line {1}) and was not loaded. Default values apply; the file will only be replaced the next time settings are saved.</value>
+  </data>
+  <data name="Core_Settings_DefaultUsedFor" xml:space="preserve">
+    <value>Default value used for: {0}.</value>
+  </data>
+  <data name="Core_Settings_EntriesRemovedFrom" xml:space="preserve">
+    <value>Unusable entries removed from: {0}.</value>
+  </data>
+  <data name="Core_Settings_Field_DefaultPrinterId" xml:space="preserve">
+    <value>Default printer</value>
+  </data>
+  <data name="Core_Settings_Field_GridMm" xml:space="preserve">
+    <value>Grid size</value>
+  </data>
+  <data name="Core_Settings_Field_Language" xml:space="preserve">
+    <value>Language</value>
+  </data>
+  <data name="Core_Settings_Field_LastFolder" xml:space="preserve">
+    <value>Default folder</value>
+  </data>
+  <data name="Core_Settings_Field_OpenLastOnStart" xml:space="preserve">
+    <value>Open last label on start</value>
+  </data>
+  <data name="Core_Settings_Field_Printers" xml:space="preserve">
+    <value>Printers</value>
+  </data>
+  <data name="Core_Settings_Field_RecentFiles" xml:space="preserve">
+    <value>Recent files</value>
+  </data>
+  <data name="Core_Settings_Field_ShowGrid" xml:space="preserve">
+    <value>Show grid</value>
+  </data>
+  <data name="Core_Settings_Field_SnapToGrid" xml:space="preserve">
+    <value>Snap to grid</value>
+  </data>
+  <data name="Core_Settings_Field_Unit" xml:space="preserve">
+    <value>Unit of measurement</value>
+  </data>
+  <data name="Core_Settings_MessageAndNote" xml:space="preserve">
+    <value>{0} {1}</value>
+  </data>
+  <data name="Core_Settings_NoFreeFileName" xml:space="preserve">
+    <value>no free file name</value>
+  </data>
+  <data name="Core_Settings_ReadError" xml:space="preserve">
+    <value>The settings in “{0}” could not be read ({1}). Default values apply.</value>
+  </data>
+  <data name="Core_Settings_ReadableAgain" xml:space="preserve">
+    <value>The settings file is readable again – its settings now apply.</value>
+  </data>
+  <data name="Core_Settings_ReadableAgainMerged" xml:space="preserve">
+    <value>The settings file is readable again: your changes have been merged with the saved settings.</value>
+  </data>
+  <data name="Core_Settings_SaveError" xml:space="preserve">
+    <value>The settings could not be saved to “{0}” ({1}).</value>
+  </data>
+  <data name="Core_Settings_SaveFailedUntilExit" xml:space="preserve">
+    <value>{0} The change applies until Plakette is closed.</value>
+  </data>
+  <data name="Core_Settings_SaveWhenReadable" xml:space="preserve">
+    <value>{0} Nothing will be saved until the file is readable again – it will not be overwritten with default values.</value>
+  </data>
+  <data name="Core_Settings_SomeInvalid" xml:space="preserve">
+    <value>Some settings in “{0}” were invalid.</value>
+  </data>
+  <data name="Core_Settings_StillUnreadable" xml:space="preserve">
+    <value>The settings file “{0}” is still not readable – the change applies until Plakette is closed and will be saved as soon as the file is readable again. This way nothing is overwritten with default values.</value>
+  </data>
+  <data name="Core_Settings_StillUnreadableReason" xml:space="preserve">
+    <value>The settings file “{0}” is still not readable – the change applies until Plakette is closed and will be saved as soon as the file is readable again. This way nothing is overwritten with default values. ({1})</value>
+  </data>
+  <data name="Core_Template_EmptyName" xml:space="preserve">
+    <value>Empty placeholder at position {0}.</value>
+  </data>
+  <data name="Core_Template_InvalidName" xml:space="preserve">
+    <value>“{0}” at position {1} is not a valid variable name.</value>
+  </data>
+  <data name="Core_Template_StrayClose" xml:space="preserve">
+    <value>Closing brace at position {0} without an opening one (for a brace as text, write two).</value>
+  </data>
+  <data name="Core_Template_Unclosed" xml:space="preserve">
+    <value>The brace at position {0} is not closed.</value>
+  </data>
+  <data name="Core_Template_UnknownName" xml:space="preserve">
+    <value>Unknown variable “{0}”.</value>
+  </data>
+  <data name="Language_MachineTranslated" xml:space="preserve">
+    <value>{0} (machine translation)</value>
+  </data>
+  <data name="Language_System" xml:space="preserve">
+    <value>System language</value>
+  </data>
+  <data name="Data_Variable_NameEmpty" xml:space="preserve">
+    <value>A variable has no name.</value>
+  </data>
+  <data name="Data_Variable_NameInvalid" xml:space="preserve">
+    <value>“{0}” is not a valid variable name: it starts with a letter or an underscore, followed by letters, digits or underscores, at most {1} characters.</value>
+  </data>
+  <data name="Data_Variable_NameDuplicate" xml:space="preserve">
+    <value>The variable name “{0}” is used more than once (upper and lower case are not distinguished).</value>
+  </data>
+  <data name="Data_Prompt_Required" xml:space="preserve">
+    <value>“{0}” requires an input.</value>
+  </data>
+  <data name="Data_Prompt_TooLong" xml:space="preserve">
+    <value>The input for “{0}” has {1} characters; at most {2} are allowed.</value>
+  </data>
+  <data name="Data_Prompt_DigitsOnly" xml:space="preserve">
+    <value>The input for “{0}” may only contain the digits 0–9.</value>
+  </data>
+  <data name="Data_Prompt_AlphanumericOnly" xml:space="preserve">
+    <value>The input for “{0}” may only contain letters and the digits 0–9.</value>
+  </data>
+  <data name="Data_Prompt_MaxLengthInvalid" xml:space="preserve">
+    <value>“{0}”: the maximum length must be between 1 and {1}.</value>
+  </data>
+  <data name="Data_Counter_StepZero" xml:space="preserve">
+    <value>Counter “{0}”: the step must not be 0.</value>
+  </data>
+  <data name="Data_Counter_RepeatInvalid" xml:space="preserve">
+    <value>Counter “{0}”: each value must apply to at least 1 label.</value>
+  </data>
+  <data name="Data_Counter_DigitsInvalid" xml:space="preserve">
+    <value>Counter “{0}”: the number of digits must be between 0 and {1}.</value>
+  </data>
+  <data name="Data_Counter_Overflow" xml:space="preserve">
+    <value>Counter “{0}” leaves the range of numbers at label {1}.</value>
+  </data>
+  <data name="Data_Date_OffsetInvalid" xml:space="preserve">
+    <value>Date “{0}”: the shift must be between −{1} and {1} days.</value>
+  </data>
+  <data name="Data_Date_FormatInvalid" xml:space="preserve">
+    <value>Date “{0}”: the format “{1}” is not valid.</value>
+  </data>
+  <data name="Data_Date_OutOfRange" xml:space="preserve">
+    <value>Date “{0}”: the shifted date lies outside the supported range of dates.</value>
+  </data>
+  <data name="Data_Item_ContentError" xml:space="preserve">
+    <value>Object “{0}”: {1}</value>
+  </data>
+  <data name="Core_Format_DetailAt" xml:space="preserve">
+    <value>unexpected value at {0}</value>
+    <comment>{0} = JSON path, e.g. $.items[0].widthMm</comment>
+  </data>
+  <data name="Core_Format_DetailStructure" xml:space="preserve">
+    <value>unexpected structure</value>
+  </data>
+  <data name="Data_SourceNotYetSupported" xml:space="preserve">
+    <value>The data source “{0}” ({1}) is not evaluated in this version yet.</value>
+  </data>
+  <data name="Data_PropertyNotYetSupported" xml:space="preserve">
+    <value>Variable “{0}”: the property “{1}” is not evaluated in this version yet.</value>
+  </data>
+  <data name="Data_Kind_Global" xml:space="preserve">
+    <value>global variable</value>
+  </data>
+  <data name="Data_Kind_Function" xml:space="preserve">
+    <value>function</value>
+  </data>
+  <data name="Data_Kind_DatabaseField" xml:space="preserve">
+    <value>database field</value>
+  </data>
+  <data name="Data_Condition_FormulaNotYetSupported" xml:space="preserve">
+    <value>Conditions with a formula are not evaluated in this version yet.</value>
+  </data>
+  <data name="Data_Condition_OperatorUnknown" xml:space="preserve">
+    <value>The comparison of the condition is unknown.</value>
+  </data>
+  <data name="Core_Module_LoadFailed" xml:space="preserve">
+    <value>The module “{0}” could not be loaded ({1}).</value>
+  </data>
+  <data name="Core_Module_NoEntryPoint" xml:space="preserve">
+    <value>“{0}” does not contain a Plakette module.</value>
+  </data>
+  <data name="Core_Module_RegisterFailed" xml:space="preserve">
+    <value>The module “{0}” could not be started ({1}).</value>
+  </data>
+  <data name="Core_Import_NoImporter" xml:space="preserve">
+    <value>No installed module can read “{0}”.</value>
+  </data>
+  <data name="Core_Import_TooLarge" xml:space="preserve">
+    <value>“{0}” is larger than {1} MiB and is not read.</value>
+  </data>
+  <data name="Core_Import_Failed" xml:space="preserve">
+    <value>“{0}” could not be imported: {1}</value>
+  </data>
+  <data name="Core_Import_TargetExists" xml:space="preserve">
+    <value>“{0}” already exists and was not overwritten.</value>
+  </data>
+  <data name="Core_Import_Outcome_Taken" xml:space="preserve">
+    <value>Taken over</value>
+  </data>
+  <data name="Core_Import_Outcome_Approximated" xml:space="preserve">
+    <value>Approximated</value>
+  </data>
+  <data name="Core_Import_Outcome_Missing" xml:space="preserve">
+    <value>Not taken over</value>
+  </data>
+  <data name="Core_Import_Entry" xml:space="preserve">
+    <value>{0}: {1}</value>
+  </data>
+  <data name="Core_Import_EntryAt" xml:space="preserve">
+    <value>{0} – {1}: {2}</value>
+  </data>
+  <data name="Core_Validate_ReferenceUnknown" xml:space="preserve">
+    <value>“{0}” refers to “{1}”, which does not exist.</value>
+  </data>
+  <data name="Core_Validate_PageDuplicate" xml:space="preserve">
+    <value>The page “{0}” has the same role and side as another page.</value>
+  </data>
+  <data name="Core_Validate_NameDuplicate" xml:space="preserve">
+    <value>The name “{0}” is used more than once (variables, functions and databases share their names).</value>
+  </data>
+  <data name="Core_Validate_Required" xml:space="preserve">
+    <value>“{0}”: “{1}” is missing.</value>
+  </data>
+  <data name="Core_Validate_Cycle" xml:space="preserve">
+    <value>“{0}” depends on itself in a loop ({1}).</value>
+  </data>
+  <data name="Core_Validate_DivideByZero" xml:space="preserve">
+    <value>Function “{0}”: division by 0.</value>
+  </data>
+  <data name="Core_Validate_Secret" xml:space="preserve">
+    <value>Database “{0}”: the parameter “{1}” looks like a secret; passwords do not belong in the file.</value>
+  </data>
+  <data name="Core_Validate_Reconnect" xml:space="preserve">
+    <value>The database “{0}” must be connected again.</value>
+  </data>
+  <data name="Core_Validate_AssetMismatch" xml:space="preserve">
+    <value>The identifier of the embedded file “{0}” does not match its data.</value>
+  </data>
+  <data name="Core_Validate_NoStyle" xml:space="preserve">
+    <value>“{0}”: outline and fill are both “none”, so the object is invisible.</value>
+  </data>
+  <data name="Core_Validate_ItemNameDuplicate" xml:space="preserve">
+    <value>Several objects are named “{0}”; commands that find an object by its name take the first one.</value>
+  </data>
+  <data name="Core_Path_Device" xml:space="preserve">
+    <value>“{0}” is a device, not a file; Plakette does not read it.</value>
+    <comment>{0} = path</comment>
+  </data>
+  <data name="Core_Path_RemoteBlocked" xml:space="preserve">
+    <value>The file is on another computer ({0}). Plakette only opens it after you confirm it (accessing it can send your Windows sign-in to that computer).</value>
+    <comment>{0} = computer, e.g. \server</comment>
+  </data>
+  <data name="Core_Path_RemoteDenied" xml:space="preserve">
+    <value>The file is on another computer ({0}); the setting “files.remote” does not allow this.</value>
+    <comment>{0} = computer</comment>
+  </data>
+  <data name="Core_Path_RemoteNotInPreview" xml:space="preserve">
+    <value>File on another computer ({0}): not opened for thumbnails.</value>
+    <comment>{0} = computer</comment>
+  </data>
+  <data name="App_RemoteFiles_Title" xml:space="preserve">
+    <value>Files on other computers</value>
+  </data>
+  <data name="App_RemoteFiles_Text" xml:space="preserve">
+    <value>This file refers to files on other computers:
+{0}
+
+Opening them can send your Windows sign-in to these computers. Only allow this if you trust the file and these computers.
+
+Open files from these computers in this session?</value>
+    <comment>{0} = list of computers, one per line</comment>
+  </data>
+  <data name="Core_Import_ModuleMissing" xml:space="preserve">
+    <value>“{0}” cannot be opened yet: {1}</value>
+  </data>
+  <data name="Core_Import_NotRecognized" xml:space="preserve">
+    <value>“{0}” has a known file extension, but {1} does not recognize its content as a label of this format.</value>
+  </data>
+  <data name="Core_Import_NotRecognizedAny" xml:space="preserve">
+    <value>“{0}” has a known file extension, but none of these imports recognizes its content as a label: {1}.</value>
+  </data>
+  <data name="App_FileType_ModuleMissing" xml:space="preserve">
+    <value>Templates of other label programs ({0}) – import module needed</value>
+  </data>
+  <data name="Core_Import_ModuleHint" xml:space="preserve">
+    <value>{0} files are templates of another label program and need the optional import module for them. It is not part of the standard package – ICT Baden GmbH provides it (ict-baden.de); copy the module file (Plakette.Import.*.dll) into the program folder and start Plakette again.</value>
+  </data>
+  <data name="App_Command_More" xml:space="preserve">
+    <value>More commands</value>
+  </data>
+</root>

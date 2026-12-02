@@ -1,0 +1,34 @@
+^XA
+^CI28
+^PW800
+^LL400
+^LH0,0
+^MNY
+^PON
+^FO40,40
+^A0N,32,32
+^FH\
+^FDPlakette 0^FS
+^FO200,40
+^A0R,32,32
+^FH\
+^FDPlakette 1^FS
+^FO360,40
+^A0I,32,32
+^FH\
+^FDPlakette 2^FS
+^FO520,40
+^A0B,32,32
+^FH\
+^FDPlakette 3^FS
+^FO40,240
+^A0N,40,64
+^FH\
+^FDBreit^FS
+^FO400,240
+^FR
+^A0N,32,32
+^FH\
+^FDInvertiert^FS
+^PQ1,0,1,Y
+^XZ

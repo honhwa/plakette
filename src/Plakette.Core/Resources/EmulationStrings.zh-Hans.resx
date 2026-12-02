@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <!-- Chinesisch, vereinfacht (zh-Hans): maschinell vorübersetzt (Claude, 2026-11-30), Fachbegriffe nach docs/glossary.csv.
+       NOCH NICHT GEGENGELESEN – vor dem ersten öffentlichen Release liest ein Muttersprachler jede Zeile gegen.
+       Schlüssel und Platzhalter wie in der englischen Datei; LocalizationTests prüft beides. -->
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Emulation_Profile_CabZpl" xml:space="preserve">
+    <value>cab – ZPL 仿真</value>
+  </data>
+  <data name="Emulation_Profile_HoneywellZsim" xml:space="preserve">
+    <value>Honeywell – ZSim（ZPL 仿真）</value>
+  </data>
+  <data name="Emulation_Profile_HoneywellDsim" xml:space="preserve">
+    <value>Honeywell – DSim（DPL 仿真）</value>
+  </data>
+  <data name="Emulation_Profile_BrotherTdZpl" xml:space="preserve">
+    <value>Brother TD/RJ – ZPL 仿真</value>
+  </data>
+  <data name="Emulation_Profile_BixolonBplz" xml:space="preserve">
+    <value>Bixolon – BPL-Z（ZPL 仿真）</value>
+  </data>
+  <data name="Emulation_Profile_GodexGzpl" xml:space="preserve">
+    <value>Godex – GZPL（ZPL 仿真）</value>
+  </data>
+  <data name="Emulation_Profile_CitizenZpl" xml:space="preserve">
+    <value>Citizen – ZPL II 仿真</value>
+  </data>
+  <data name="Emulation_Profile_ToshibaBa400Zpl" xml:space="preserve">
+    <value>Toshiba BA400 – ZPL 仿真</value>
+  </data>
+  <data name="Emulation_Profile_SatoSzpl" xml:space="preserve">
+    <value>SATO – SZPL（ZPL 仿真）</value>
+  </data>
+  <data name="Emulation_Profile_PrintronixZgl" xml:space="preserve">
+    <value>Printronix – ZGL（ZPL 仿真）</value>
+  </data>
+  <data name="Emulation_Hint_CabZpl" xml:space="preserve">
+    <value>cab 打印机自固件 5.35 起的 ZPL 仿真，仅适用于 X4 代（SQUIX、MACH 4S、EOS2、EOS5、HERMES Q、PX Q、AXON、XC Q、XD Q）。请在打印机上将接口的解释器设为 ZPL。没有对应功能的命令会被静默忽略。较旧的 cab 打印机（X2、X3、Ax）使用 cab JScript。</value>
+  </data>
+  <data name="Emulation_Hint_HoneywellZsim" xml:space="preserve">
+    <value>Honeywell 打印机的 ZPL 仿真（ZSim）：请将打印机的命令语言设为 ZSim。没有对应功能的命令可能会被静默忽略。</value>
+  </data>
+  <data name="Emulation_Hint_HoneywellDsim" xml:space="preserve">
+    <value>Honeywell 打印机的 DPL 仿真（DSim）：请将打印机的命令语言设为 DSim。没有对应功能的命令可能会被静默忽略。</value>
+  </data>
+  <data name="Emulation_Hint_BrotherTdZpl" xml:space="preserve">
+    <value>Brother TD-2、TD-4 和 RJ 打印机的 ZPL II 仿真：请将打印机设为 P-touch Template 模式。打印速度、批次结束时的暂停和操作、切刀命令 ^XB、打印机时钟偏移、Plessey 条码以及 PLANET 条码不会被处理；QR 码使用固定掩码。</value>
+  </data>
+  <data name="Emulation_Hint_BixolonBplz" xml:space="preserve">
+    <value>Bixolon 打印机的 ZPL 仿真（BPL-Z）：请将打印机语言设为 BPL-Z。</value>
+  </data>
+  <data name="Emulation_Hint_GodexGzpl" xml:space="preserve">
+    <value>Godex 打印机的 ZPL 仿真（GZPL）：打印机会自动识别语言；否则请将其设为 GZPL。</value>
+  </data>
+  <data name="Emulation_Hint_CitizenZpl" xml:space="preserve">
+    <value>Citizen 打印机的 ZPL II 仿真：打印机会在其仿真之间自动切换（Cross-Emulation）；也可以在打印机上固定设置 Zebra 仿真。</value>
+  </data>
+  <data name="Emulation_Hint_ToshibaBa400Zpl" xml:space="preserve">
+    <value>Toshiba BA400 系列的 ZPL 仿真：请在打印机上将语言设为 ZPL II；仿真范围取决于型号和固件。</value>
+  </data>
+  <data name="Emulation_Hint_SatoSzpl" xml:space="preserve">
+    <value>SATO 打印机（如 CL4NX Plus 和 CL6NX Plus）的 ZPL 仿真（SZPL）：请将仿真设为 SZPL 或自动识别。</value>
+  </data>
+  <data name="Emulation_Hint_PrintronixZgl" xml:space="preserve">
+    <value>Printronix 打印机的 ZPL 仿真（ZGL）：请将打印机语言设为 ZGL。</value>
+  </data>
+  <data name="Emulation_Hint_Limited" xml:space="preserve">
+    <value>使用此配置文件时，Plakette 以未压缩方式发送图形，且不查询打印机状态。Plakette 假定此系列没有 RFID 和打印机计数器：此类命令按标签中的定义照常发送，并逐条以警告形式报告。由于没有完整的公开命令列表，原生条码和其他命令未经检查。</value>
+  </data>
+  <data name="Emulation_Hint_Uncompressed" xml:space="preserve">
+    <value>Plakette 以未压缩方式发送图形，并根据制造商公开的命令列表检查每个作业。</value>
+  </data>
+  <data name="Emulation_Warning_Compression" xml:space="preserve">
+    <value>此打印机不接受压缩图形；图形将以未压缩方式发送，而不是“{0}”。</value>
+  </data>
+  <data name="Emulation_Warning_CommandItem" xml:space="preserve">
+    <value>此打印机不处理对象“{1}”的命令“{0}”。</value>
+  </data>
+  <data name="Emulation_Warning_CommandSetting" xml:space="preserve">
+    <value>此打印机不处理用于“{1}”的命令“{0}”。</value>
+  </data>
+  <data name="Emulation_Warning_CommandJob" xml:space="preserve">
+    <value>此打印机不处理命令“{0}”。</value>
+  </data>
+  <data name="Emulation_Warning_RestrictionItem" xml:space="preserve">
+    <value>对象“{0}”（{1}）：{2}</value>
+  </data>
+  <data name="Emulation_Warning_RestrictionSetting" xml:space="preserve">
+    <value>“{0}”（{1}）：{2}</value>
+  </data>
+  <data name="Emulation_Warning_RestrictionJob" xml:space="preserve">
+    <value>{0}：{1}</value>
+  </data>
+  <data name="Emulation_Restriction_QrMask" xml:space="preserve">
+    <value>打印机对 QR 码使用固定掩码且不支持混合模式；打印出的码可能与预览不同。</value>
+  </data>
+  <data name="Emulation_Restriction_UpcGuardBars" xml:space="preserve">
+    <value>没有人眼可读文字时，打印机打印 UPC-A 可能不带加长的保护条。</value>
+  </data>
+  <data name="Emulation_Restriction_VerticalText" xml:space="preserve">
+    <value>不支持字段块中的竖排文字。</value>
+  </data>
+  <data name="Emulation_Restriction_CompressedBinary" xml:space="preserve">
+    <value>不支持压缩的二进制图形数据。</value>
+  </data>
+  <data name="Emulation_Restriction_Pause" xml:space="preserve">
+    <value>打印机在达到设定的标签数量后不会暂停。</value>
+  </data>
+  <data name="Emulation_Restriction_Postal" xml:space="preserve">
+    <value>打印机忽略邮政条码的模块宽度、比例和高度，且不打印人眼可读文字。</value>
+  </data>
+  <data name="Emulation_Restriction_Planet" xml:space="preserve">
+    <value>打印机只打印 POSTNET；不支持此类邮政条码。</value>
+  </data>
+  <data name="Emulation_Restriction_PostalBrother" xml:space="preserve">
+    <value>打印机只打印 POSTNET 和 Intelligent Mail；不支持此类邮政条码。</value>
+  </data>
+  <data name="Emulation_Restriction_ClockWeek" xml:space="preserve">
+    <value>不支持打印机时钟的日历周。</value>
+  </data>
+  <data name="Emulation_Restriction_FieldTypeset" xml:space="preserve">
+    <value>打印机忽略 Field Typeset 的位置，并将字段放在前一个字段之后。</value>
+  </data>
+  <data name="Emulation_Restriction_CharacterSetReplacements" xml:space="preserve">
+    <value>打印机忽略字符集之后的字符替换。</value>
+  </data>
+  <data name="Emulation_Restriction_PrintMode" xml:space="preserve">
+    <value>打印机使用“{1}”代替打印模式“{0}”。</value>
+  </data>
+  <data name="Emulation_Restriction_RfidBlockLock" xml:space="preserve">
+    <value>不支持锁定 RFID 标签用户存储器中的单个块。</value>
+  </data>
+  <data name="Emulation_Restriction_RfidTagType" xml:space="preserve">
+    <value>仅支持 EPC Class 1 Gen 2 类型的 RFID 标签。</value>
+  </data>
+</root>

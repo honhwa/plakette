@@ -1,0 +1,566 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Object_RichText_Overflow" xml:space="preserve">
+    <value>Der Text passt nicht in den Rahmen.</value>
+  </data>
+  <data name="Object_ArcText_TooSmall" xml:space="preserve">
+    <value>Der Bogen ist kleiner als die Schrift.</value>
+  </data>
+  <data name="Object_Polygon_TooFewPoints" xml:space="preserve">
+    <value>Das Polygon braucht mindestens {0} Punkte.</value>
+  </data>
+  <data name="Object_Symbol_Unknown" xml:space="preserve">
+    <value>Die Bibliothek „{1}“ hat kein Symbol „{0}“.</value>
+  </data>
+  <data name="Object_Table_Empty" xml:space="preserve">
+    <value>Die Tabelle braucht mindestens eine Spalte und eine Zeile.</value>
+  </data>
+  <data name="Object_Table_TooManyCells" xml:space="preserve">
+    <value>Zeile {0} hat mehr Zellen, als die Tabelle freie Spalten hat.</value>
+  </data>
+  <data name="Object_Tag_NotYetPrinted" xml:space="preserve">
+    <value>Die Objektart „{0}“ wird in dieser Version noch nicht gedruckt.</value>
+  </data>
+  <data name="Object_Shape_NoStyle" xml:space="preserve">
+    <value>Umriss und Füllung sind beide „keine“ – das Objekt wäre unsichtbar.</value>
+  </data>
+  <data name="Object_Insert_RichTextClipboard" xml:space="preserve">
+    <value>Formatierter Text aus der Zwischenablage</value>
+  </data>
+  <data name="Object_SymbolLibrary_ghs" xml:space="preserve">
+    <value>GHS-Gefahrenpiktogramme</value>
+  </data>
+  <data name="Object_SymbolLibrary_arrows" xml:space="preserve">
+    <value>Pfeile</value>
+  </data>
+  <data name="Object_SymbolLibrary_recycling" xml:space="preserve">
+    <value>Recycling</value>
+  </data>
+  <data name="Object_SymbolLibrary_packaging" xml:space="preserve">
+    <value>Verpackung (Handhabung)</value>
+  </data>
+  <data name="Object_Symbol_ghs01" xml:space="preserve">
+    <value>GHS01 Explodierende Bombe</value>
+  </data>
+  <data name="Object_Symbol_ghs02" xml:space="preserve">
+    <value>GHS02 Flamme</value>
+  </data>
+  <data name="Object_Symbol_ghs03" xml:space="preserve">
+    <value>GHS03 Flamme über einem Kreis</value>
+  </data>
+  <data name="Object_Symbol_ghs04" xml:space="preserve">
+    <value>GHS04 Gasflasche</value>
+  </data>
+  <data name="Object_Symbol_ghs05" xml:space="preserve">
+    <value>GHS05 Ätzwirkung</value>
+  </data>
+  <data name="Object_Symbol_ghs06" xml:space="preserve">
+    <value>GHS06 Totenkopf mit gekreuzten Knochen</value>
+  </data>
+  <data name="Object_Symbol_ghs07" xml:space="preserve">
+    <value>GHS07 Ausrufezeichen</value>
+  </data>
+  <data name="Object_Symbol_ghs08" xml:space="preserve">
+    <value>GHS08 Gesundheitsgefahr</value>
+  </data>
+  <data name="Object_Symbol_ghs09" xml:space="preserve">
+    <value>GHS09 Umwelt</value>
+  </data>
+  <data name="Object_Symbol_arrow_up" xml:space="preserve">
+    <value>Pfeil nach oben</value>
+  </data>
+  <data name="Object_Symbol_arrow_right" xml:space="preserve">
+    <value>Pfeil nach rechts</value>
+  </data>
+  <data name="Object_Symbol_arrow_down" xml:space="preserve">
+    <value>Pfeil nach unten</value>
+  </data>
+  <data name="Object_Symbol_arrow_left" xml:space="preserve">
+    <value>Pfeil nach links</value>
+  </data>
+  <data name="Object_Symbol_arrow_up_down" xml:space="preserve">
+    <value>Pfeil nach oben und unten</value>
+  </data>
+  <data name="Object_Symbol_arrow_left_right" xml:space="preserve">
+    <value>Pfeil nach links und rechts</value>
+  </data>
+  <data name="Object_Symbol_recycling" xml:space="preserve">
+    <value>Recycling-Kreislauf</value>
+  </data>
+  <data name="Object_Symbol_fragile" xml:space="preserve">
+    <value>Zerbrechlich</value>
+  </data>
+  <data name="Object_Symbol_this_way_up" xml:space="preserve">
+    <value>Oben</value>
+  </data>
+  <data name="Object_Symbol_keep_dry" xml:space="preserve">
+    <value>Vor Nässe schützen</value>
+  </data>
+  <data name="Object_Insert_Arrow" xml:space="preserve">
+    <value>Pfeil</value>
+  </data>
+  <data name="Object_Insert_Symbol" xml:space="preserve">
+    <value>Symbol</value>
+  </data>
+  <data name="Object_Insert_TracingImage" xml:space="preserve">
+    <value>Vorlagenbild …</value>
+  </data>
+  <data name="Object_LineStyle_None" xml:space="preserve">
+    <value>Keiner</value>
+  </data>
+  <data name="Object_LineStyle_Solid" xml:space="preserve">
+    <value>Durchgezogen</value>
+  </data>
+  <data name="Object_LineStyle_Dashed" xml:space="preserve">
+    <value>Gestrichelt</value>
+  </data>
+  <data name="Object_LineStyle_Dotted" xml:space="preserve">
+    <value>Gepunktet</value>
+  </data>
+  <data name="Object_LineStyle_DashDot" xml:space="preserve">
+    <value>Strich-Punkt</value>
+  </data>
+  <data name="Object_LineStyle_DashDotDot" xml:space="preserve">
+    <value>Strich-Punkt-Punkt</value>
+  </data>
+  <data name="Object_LineStyle_Erase" xml:space="preserve">
+    <value>Löschen (weiß)</value>
+  </data>
+  <data name="Object_FillStyle_None" xml:space="preserve">
+    <value>Keine</value>
+  </data>
+  <data name="Object_FillStyle_Solid" xml:space="preserve">
+    <value>Voll</value>
+  </data>
+  <data name="Object_FillStyle_Erase" xml:space="preserve">
+    <value>Löschen (weiß deckend)</value>
+  </data>
+  <data name="Object_FillStyle_Gray25" xml:space="preserve">
+    <value>Grau 25 %</value>
+  </data>
+  <data name="Object_FillStyle_Gray50" xml:space="preserve">
+    <value>Grau 50 %</value>
+  </data>
+  <data name="Object_FillStyle_Gray75" xml:space="preserve">
+    <value>Grau 75 %</value>
+  </data>
+  <data name="Object_FillStyle_HatchRightDiagonal" xml:space="preserve">
+    <value>Schraffur rechts diagonal</value>
+  </data>
+  <data name="Object_FillStyle_HatchLeftDiagonal" xml:space="preserve">
+    <value>Schraffur links diagonal</value>
+  </data>
+  <data name="Object_FillStyle_HatchVertical" xml:space="preserve">
+    <value>Schraffur senkrecht</value>
+  </data>
+  <data name="Object_FillStyle_HatchHorizontal" xml:space="preserve">
+    <value>Schraffur waagerecht</value>
+  </data>
+  <data name="Object_FillStyle_HatchCross" xml:space="preserve">
+    <value>Schraffur Kreuz</value>
+  </data>
+  <data name="Object_FillStyle_HatchDiagonalCross" xml:space="preserve">
+    <value>Schraffur Kreuz diagonal</value>
+  </data>
+  <data name="Object_Arrow_None" xml:space="preserve">
+    <value>Keine</value>
+  </data>
+  <data name="Object_Arrow_Filled" xml:space="preserve">
+    <value>Gefüllt</value>
+  </data>
+  <data name="Object_Arrow_Open" xml:space="preserve">
+    <value>Offen</value>
+  </data>
+  <data name="Object_AutoFit_None" xml:space="preserve">
+    <value>Keine</value>
+  </data>
+  <data name="Object_AutoFit_FontSize" xml:space="preserve">
+    <value>Schriftgröße anpassen</value>
+  </data>
+  <data name="Object_AutoFit_FontScale" xml:space="preserve">
+    <value>Schriftbreite anpassen</value>
+  </data>
+  <data name="Object_AutoFit_Height" xml:space="preserve">
+    <value>Höhe an Inhalt anpassen</value>
+  </data>
+  <data name="Object_Contour_Rectangular" xml:space="preserve">
+    <value>Gerade</value>
+  </data>
+  <data name="Object_Contour_TopBevel" xml:space="preserve">
+    <value>Oben abgeschrägt</value>
+  </data>
+  <data name="Object_Contour_BottomBevel" xml:space="preserve">
+    <value>Unten abgeschrägt</value>
+  </data>
+  <data name="Object_Contour_MiddleCut" xml:space="preserve">
+    <value>In der Mitte ausgespart</value>
+  </data>
+  <data name="Object_Contour_TopCut" xml:space="preserve">
+    <value>Oben ausgespart</value>
+  </data>
+  <data name="Object_Contour_BottomCut" xml:space="preserve">
+    <value>Unten ausgespart</value>
+  </data>
+  <data name="Object_Cell_Empty" xml:space="preserve">
+    <value>Leer</value>
+  </data>
+  <data name="Object_Props_Stroke" xml:space="preserve">
+    <value>Strich</value>
+  </data>
+  <data name="Object_Props_Style" xml:space="preserve">
+    <value>Umriss und Füllung</value>
+  </data>
+  <data name="Object_Props_OutlineStyle" xml:space="preserve">
+    <value>Umrissstil</value>
+  </data>
+  <data name="Object_Props_OutlineColor" xml:space="preserve">
+    <value>Umrissfarbe</value>
+  </data>
+  <data name="Object_Props_FillStyle" xml:space="preserve">
+    <value>Füllstil</value>
+  </data>
+  <data name="Object_Props_FillColor" xml:space="preserve">
+    <value>Füllfarbe</value>
+  </data>
+  <data name="Object_Props_LineStyle" xml:space="preserve">
+    <value>Linienstil</value>
+  </data>
+  <data name="Object_Props_LineColor" xml:space="preserve">
+    <value>Farbe</value>
+  </data>
+  <data name="Object_Props_TextColor" xml:space="preserve">
+    <value>Textfarbe</value>
+  </data>
+  <data name="Object_Props_ColorDefault" xml:space="preserve">
+    <value>Schwarz</value>
+  </data>
+  <data name="Object_Props_ColorInvalid" xml:space="preserve">
+    <value>Farbe als #RRGGBB eingeben (z. B. #000000) oder das Feld leer lassen.</value>
+  </data>
+  <data name="Object_Props_ColorHint" xml:space="preserve">
+    <value>Der Drucker druckt schwarz-weiß: dunkle Farben drucken schwarz, helle weiß.</value>
+  </data>
+  <data name="Object_Props_Angle" xml:space="preserve">
+    <value>Winkel</value>
+  </data>
+  <data name="Object_Props_DegreeUnit" xml:space="preserve">
+    <value>°</value>
+  </data>
+  <data name="Object_Props_StartX" xml:space="preserve">
+    <value>Anfang X</value>
+  </data>
+  <data name="Object_Props_StartY" xml:space="preserve">
+    <value>Anfang Y</value>
+  </data>
+  <data name="Object_Props_EndX" xml:space="preserve">
+    <value>Ende X</value>
+  </data>
+  <data name="Object_Props_EndY" xml:space="preserve">
+    <value>Ende Y</value>
+  </data>
+  <data name="Object_Props_LineHint" xml:space="preserve">
+    <value>Endpunkte oder den runden Anfasser auf der Fläche ziehen; mit Umschalt in Schritten von 15°. Linien ab 30° Neigung druckt der Drucker selbst als Schräge (^GD).</value>
+  </data>
+  <data name="Object_Props_CornerRadius" xml:space="preserve">
+    <value>Eckenradius</value>
+  </data>
+  <data name="Object_Props_CornerRadiusHint" xml:space="preserve">
+    <value>Der Drucker rundet in Stufen von 1/8 der halben kürzeren Seite.</value>
+  </data>
+  <data name="Object_Props_InverseHint" xml:space="preserve">
+    <value>Kehrt Schwarz und Weiß von allem darunter um (Drucker ^FR). Überlappende Invertierungsflächen heben sich auf.</value>
+  </data>
+  <data name="Object_Props_Closed" xml:space="preserve">
+    <value>Geschlossen (füllbar)</value>
+  </data>
+  <data name="Object_Props_Points" xml:space="preserve">
+    <value>Punkte</value>
+  </data>
+  <data name="Object_Props_PointsHint" xml:space="preserve">
+    <value>Ein Punkt je Zeile als „x; y“ in {0}, gemessen von der oberen linken Ecke des Objekts.</value>
+  </data>
+  <data name="Object_Props_PointsInvalid" xml:space="preserve">
+    <value>Mindestens zwei Punkte als „x; y“ eingeben (einer je Zeile, nicht negativ).</value>
+  </data>
+  <data name="Object_Props_Arrow" xml:space="preserve">
+    <value>Pfeilspitzen</value>
+  </data>
+  <data name="Object_Props_ArrowStart" xml:space="preserve">
+    <value>Am Anfang</value>
+  </data>
+  <data name="Object_Props_ArrowEnd" xml:space="preserve">
+    <value>Am Ende</value>
+  </data>
+  <data name="Object_Props_ArrowSize" xml:space="preserve">
+    <value>Länge der Spitze</value>
+  </data>
+  <data name="Object_Props_Frame" xml:space="preserve">
+    <value>Rahmen</value>
+  </data>
+  <data name="Object_Props_TextFit" xml:space="preserve">
+    <value>Textanpassung</value>
+  </data>
+  <data name="Object_Props_AutoFit" xml:space="preserve">
+    <value>Automatisch anpassen</value>
+  </data>
+  <data name="Object_Props_MinFont" xml:space="preserve">
+    <value>Kleinste Schrift</value>
+  </data>
+  <data name="Object_Props_MaxFont" xml:space="preserve">
+    <value>Größte Schrift</value>
+  </data>
+  <data name="Object_Props_MaxFontDefault" xml:space="preserve">
+    <value>Schrifthöhe</value>
+  </data>
+  <data name="Object_Props_MinScale" xml:space="preserve">
+    <value>Kleinste Breite</value>
+  </data>
+  <data name="Object_Props_MaxScale" xml:space="preserve">
+    <value>Größte Breite</value>
+  </data>
+  <data name="Object_Props_SizeGroup" xml:space="preserve">
+    <value>Größengruppe</value>
+  </data>
+  <data name="Object_Props_SizeGroupNone" xml:space="preserve">
+    <value>Keine</value>
+  </data>
+  <data name="Object_Props_SizeGroupHint" xml:space="preserve">
+    <value>Alle Textfelder mit demselben Gruppennamen bekommen dieselbe (kleinste) Größe.</value>
+  </data>
+  <data name="Object_Props_IgnoreOverflow" xml:space="preserve">
+    <value>Überschüssigen Text ignorieren (abschneiden statt Fehler)</value>
+  </data>
+  <data name="Object_Props_Boundaries" xml:space="preserve">
+    <value>Begrenzungen</value>
+  </data>
+  <data name="Object_Props_ContourLeft" xml:space="preserve">
+    <value>Linke Begrenzung</value>
+  </data>
+  <data name="Object_Props_ContourRight" xml:space="preserve">
+    <value>Rechte Begrenzung</value>
+  </data>
+  <data name="Object_Props_ContourWidth" xml:space="preserve">
+    <value>Aussparung breit</value>
+  </data>
+  <data name="Object_Props_ContourHeight" xml:space="preserve">
+    <value>Aussparung hoch</value>
+  </data>
+  <data name="Object_Props_BoundariesHint" xml:space="preserve">
+    <value>Der Text bricht an den Begrenzungen um. Mit Begrenzungen druckt das Textfeld als Grafik.</value>
+  </data>
+  <data name="Object_Props_EditRichText" xml:space="preserve">
+    <value>Bearbeiten …</value>
+  </data>
+  <data name="Object_Props_PasteRtf" xml:space="preserve">
+    <value>RTF einfügen</value>
+  </data>
+  <data name="Object_Props_RichSummary" xml:space="preserve">
+    <value>{0} Absatz/Absätze: {1}</value>
+  </data>
+  <data name="Object_Props_Arc" xml:space="preserve">
+    <value>Bogen</value>
+  </data>
+  <data name="Object_Props_StartAngle" xml:space="preserve">
+    <value>Startwinkel</value>
+  </data>
+  <data name="Object_Props_CharacterAngle" xml:space="preserve">
+    <value>Zeichenwinkel</value>
+  </data>
+  <data name="Object_Props_CharacterSpacing" xml:space="preserve">
+    <value>Zeichenabstand</value>
+  </data>
+  <data name="Object_Props_Clockwise" xml:space="preserve">
+    <value>Im Uhrzeigersinn (Text oben auf dem Bogen)</value>
+  </data>
+  <data name="Object_Props_ArcHint" xml:space="preserve">
+    <value>0° liegt oben. Die Ausrichtung setzt Anfang, Mitte oder Ende des Texts an den Startwinkel. Druck als Grafik.</value>
+  </data>
+  <data name="Object_Props_SymbolLibrary" xml:space="preserve">
+    <value>Bibliothek</value>
+  </data>
+  <data name="Object_Props_Symbol" xml:space="preserve">
+    <value>Symbol</value>
+  </data>
+  <data name="Object_Props_SymbolHint" xml:space="preserve">
+    <value>Für Plakette gezeichnete Vektorsymbole; GHS-Piktogramme mit schwarzem Rahmen, weil der Drucker einfarbig druckt. Druck als Grafik.</value>
+  </data>
+  <data name="Object_Props_Columns" xml:space="preserve">
+    <value>Spalten</value>
+  </data>
+  <data name="Object_Props_Rows" xml:space="preserve">
+    <value>Zeilen</value>
+  </data>
+  <data name="Object_Props_ColumnWidths" xml:space="preserve">
+    <value>Spaltenbreiten</value>
+  </data>
+  <data name="Object_Props_RowHeights" xml:space="preserve">
+    <value>Zeilenhöhen</value>
+  </data>
+  <data name="Object_Props_SizesHint" xml:space="preserve">
+    <value>Getrennt durch „;“ in {0}.</value>
+  </data>
+  <data name="Object_Props_SizesInvalid" xml:space="preserve">
+    <value>Je Spalte bzw. Zeile ein Maß eingeben, getrennt durch „;“.</value>
+  </data>
+  <data name="Object_Props_Borders" xml:space="preserve">
+    <value>Linien</value>
+  </data>
+  <data name="Object_Props_InnerBorders" xml:space="preserve">
+    <value>Linien zwischen den Zellen</value>
+  </data>
+  <data name="Object_Props_CellPadding" xml:space="preserve">
+    <value>Innenabstand</value>
+  </data>
+  <data name="Object_Props_Cell" xml:space="preserve">
+    <value>Zelle</value>
+  </data>
+  <data name="Object_Props_CellRow" xml:space="preserve">
+    <value>Zeile</value>
+  </data>
+  <data name="Object_Props_CellColumn" xml:space="preserve">
+    <value>Spalte</value>
+  </data>
+  <data name="Object_Props_CellContent" xml:space="preserve">
+    <value>Inhalt</value>
+  </data>
+  <data name="Object_Props_ColumnSpan" xml:space="preserve">
+    <value>Über Spalten</value>
+  </data>
+  <data name="Object_Props_RowSpan" xml:space="preserve">
+    <value>Über Zeilen</value>
+  </data>
+  <data name="Object_Props_CellCovered" xml:space="preserve">
+    <value>Hier beginnt keine Zelle (leerer Platz oder Teil einer verbundenen Zelle).</value>
+  </data>
+  <data name="Object_Props_CellHint" xml:space="preserve">
+    <value>Text und Barcodes in Zellen drucken nativ wie andere Objekte; ihre Lage gilt relativ zur Zelle innerhalb des Innenabstands.</value>
+  </data>
+  <data name="Object_Props_Opacity" xml:space="preserve">
+    <value>Deckkraft</value>
+  </data>
+  <data name="Object_Props_TracingHint" xml:space="preserve">
+    <value>Ein Scan des alten Etiketts zum Nachzeichnen. Er wird halbtransparent gezeigt und nie gedruckt oder exportiert.</value>
+  </data>
+  <data name="Object_Props_RfidWrite" xml:space="preserve">
+    <value>Auf den Tag schreiben</value>
+  </data>
+  <data name="Object_Props_TagType" xml:space="preserve">
+    <value>Tag-Typ</value>
+  </data>
+  <data name="Object_Props_PrinterSetting" xml:space="preserve">
+    <value>Druckereinstellung</value>
+  </data>
+  <data name="Object_Props_RfidBank" xml:space="preserve">
+    <value>Speicherbank</value>
+  </data>
+  <data name="Object_Props_RfidData" xml:space="preserve">
+    <value>Daten</value>
+  </data>
+  <data name="Object_Props_TagHint" xml:space="preserve">
+    <value>Der Tag ist auf dem Etikett unsichtbar. Felder: {0}. Plakette schreibt RFID-Tags beim Druck in dieser Version noch nicht.</value>
+  </data>
+  <data name="Object_Props_NfcData" xml:space="preserve">
+    <value>NDEF-Daten (Hex)</value>
+  </data>
+  <data name="Object_Props_NfcLock" xml:space="preserve">
+    <value>Tag nach dem Schreiben dauerhaft sperren</value>
+  </data>
+  <data name="Object_Props_NfcHint" xml:space="preserve">
+    <value>Der Tag ist auf dem Etikett unsichtbar. Plakette schreibt NFC-Tags beim Druck in dieser Version noch nicht.</value>
+  </data>
+  <data name="Object_Editor_Title" xml:space="preserve">
+    <value>Formatierten Text bearbeiten</value>
+  </data>
+  <data name="Object_Editor_Bold" xml:space="preserve">
+    <value>Fett</value>
+  </data>
+  <data name="Object_Editor_BoldShort" xml:space="preserve">
+    <value>F</value>
+  </data>
+  <data name="Object_Editor_Italic" xml:space="preserve">
+    <value>Kursiv</value>
+  </data>
+  <data name="Object_Editor_ItalicShort" xml:space="preserve">
+    <value>K</value>
+  </data>
+  <data name="Object_Editor_Underline" xml:space="preserve">
+    <value>Unterstrichen</value>
+  </data>
+  <data name="Object_Editor_UnderlineShort" xml:space="preserve">
+    <value>U</value>
+  </data>
+  <data name="Object_Editor_Strikeout" xml:space="preserve">
+    <value>Durchgestrichen</value>
+  </data>
+  <data name="Object_Editor_StrikeoutShort" xml:space="preserve">
+    <value>D</value>
+  </data>
+  <data name="Object_Editor_Font" xml:space="preserve">
+    <value>Schrift</value>
+  </data>
+  <data name="Object_Editor_Size" xml:space="preserve">
+    <value>Schriftgröße in Punkt</value>
+  </data>
+  <data name="Object_Editor_SizeUnit" xml:space="preserve">
+    <value>Größe (pt)</value>
+  </data>
+  <data name="Object_Editor_Color" xml:space="preserve">
+    <value>Farbe</value>
+  </data>
+  <data name="Object_Editor_Alignment" xml:space="preserve">
+    <value>Ausrichtung</value>
+  </data>
+  <data name="Object_Editor_LineSpacing" xml:space="preserve">
+    <value>Zusätzlicher Zeilenabstand in mm</value>
+  </data>
+  <data name="Object_Editor_LineSpacingUnit" xml:space="preserve">
+    <value>Zeilenabstand (mm)</value>
+  </data>
+  <data name="Object_Editor_PasteRtf" xml:space="preserve">
+    <value>RTF einfügen</value>
+  </data>
+  <data name="Object_Editor_Find" xml:space="preserve">
+    <value>Suchen</value>
+  </data>
+  <data name="Object_Editor_Replace" xml:space="preserve">
+    <value>Ersetzen durch</value>
+  </data>
+  <data name="Object_Editor_MatchCase" xml:space="preserve">
+    <value>Groß-/Kleinschreibung</value>
+  </data>
+  <data name="Object_Editor_FindNext" xml:space="preserve">
+    <value>Weitersuchen</value>
+  </data>
+  <data name="Object_Editor_ReplaceOne" xml:space="preserve">
+    <value>Ersetzen</value>
+  </data>
+  <data name="Object_Editor_ReplaceAll" xml:space="preserve">
+    <value>Alle ersetzen</value>
+  </data>
+  <data name="Object_Editor_NotFound" xml:space="preserve">
+    <value>Nicht gefunden.</value>
+  </data>
+  <data name="Object_Editor_Replaced" xml:space="preserve">
+    <value>Ersetzt: {0}</value>
+  </data>
+  <data name="Object_Editor_NoRtf" xml:space="preserve">
+    <value>Die Zwischenablage enthält keinen Text.</value>
+  </data>
+  <data name="Object_Editor_Text" xml:space="preserve">
+    <value>Text</value>
+  </data>
+  <data name="Object_Editor_Preview" xml:space="preserve">
+    <value>Vorschau (wie gedruckt)</value>
+  </data>
+  <data name="Object_Editor_Apply" xml:space="preserve">
+    <value>Übernehmen</value>
+  </data>
+  <data name="Object_Editor_Cancel" xml:space="preserve">
+    <value>Abbrechen</value>
+  </data>
+</root>

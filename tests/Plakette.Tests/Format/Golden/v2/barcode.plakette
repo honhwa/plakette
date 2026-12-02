@@ -1,0 +1,36 @@
+{
+  "formatVersion": 2,
+  "labels": [
+    {
+      "pages": [
+        {
+          "items": [
+            {
+              "type": "barcode",
+              "id": "00000010",
+              "x": 3,
+              "y": 3,
+              "angle": 180,
+              "symbology": "gs1_128",
+              "content": "(01)04012345678901(10)A1",
+              "moduleWidthDots": 3,
+              "heightMm": 12,
+              "ratio": 2.5,
+              "humanReadable": "above",
+              "qrErrorCorrection": "q"
+            },
+            {
+              "type": "barcode",
+              "id": "00000011",
+              "x": 50,
+              "y": 3,
+              "symbology": "qrCode",
+              "content": "https://example.org",
+              "qrErrorCorrection": "h"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

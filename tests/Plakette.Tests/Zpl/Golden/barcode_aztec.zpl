@@ -1,0 +1,14 @@
+^XA
+^CI28
+^PW800
+^LL400
+^LH0,0
+^MNY
+^PON
+^FO40,40
+^BY2,2.5,38
+^BON,2,N,102,N
+^FH\
+^FDPlakette Aztec^FS
+^PQ1,0,1,Y
+^XZ

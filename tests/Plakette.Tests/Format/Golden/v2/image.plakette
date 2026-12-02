@@ -1,0 +1,29 @@
+{
+  "formatVersion": 2,
+  "labels": [
+    {
+      "pages": [
+        {
+          "items": [
+            {
+              "type": "image",
+              "id": "00000030",
+              "x": 9,
+              "y": 10,
+              "imageBase64": "iVBORw0KGgo=",
+              "widthMm": 20,
+              "heightMm": 15,
+              "ditherMode": "threshold",
+              "threshold": 90
+            },
+            {
+              "type": "image",
+              "id": "00000031",
+              "imageBase64": "iVBORw0KGgo="
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

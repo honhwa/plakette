@@ -1,0 +1,434 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <!-- Chinesisch, vereinfacht (zh-Hans): maschinell vorübersetzt (Claude, 2026-12-01), Fachbegriffe nach docs/glossary.csv.
+       NOCH NICHT GEGENGELESEN – vor dem ersten öffentlichen Release liest ein Muttersprachler jede Zeile gegen.
+       Schlüssel und Platzhalter wie in der englischen Datei; LocalizationTests prüft beides. -->
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="PrinterUx_Manufacturer_Any" xml:space="preserve">
+    <value>所有制造商（驱动程序）</value>
+  </data>
+  <data name="PrinterUx_Resolutions" xml:space="preserve">
+    <value>{0} dpi</value>
+  </data>
+  <data name="PrinterUx_Type_Industrial" xml:space="preserve">
+    <value>工业标签打印机</value>
+  </data>
+  <data name="PrinterUx_Type_Desktop" xml:space="preserve">
+    <value>桌面标签打印机</value>
+  </data>
+  <data name="PrinterUx_Type_LabelRoll" xml:space="preserve">
+    <value>标签卷打印机</value>
+  </data>
+  <data name="PrinterUx_Type_TapeLabeler" xml:space="preserve">
+    <value>标签带打印机</value>
+  </data>
+  <data name="PrinterUx_Type_Mobile" xml:space="preserve">
+    <value>移动和小票打印机</value>
+  </data>
+  <data name="PrinterUx_Type_Office" xml:space="preserve">
+    <value>办公和系统打印机</value>
+  </data>
+  <data name="PrinterUx_TypeSummary_Industrial" xml:space="preserve">
+    <value>大卷、高产量、热转印 – 适用于仓库、发货和生产。</value>
+  </data>
+  <data name="PrinterUx_TypeSummary_Desktop" xml:space="preserve">
+    <value>放在工位上的紧凑型打印机，适用于约 4 英寸以内的标签。</value>
+  </data>
+  <data name="PrinterUx_TypeSummary_LabelRoll" xml:space="preserve">
+    <value>Brother DK 卷的连续标签带和模切标签 – 地址、文件夹、货架。</value>
+  </data>
+  <data name="PrinterUx_TypeSummary_TapeLabeler" xml:space="preserve">
+    <value>6 至 24 毫米覆膜 TZe 标签带 – 电缆、网络端口、货架、铭牌。</value>
+  </data>
+  <data name="PrinterUx_TypeSummary_Mobile" xml:space="preserve">
+    <value>随身携带的小型电池打印机，用于标签和小票。</value>
+  </data>
+  <data name="PrinterUx_TypeSummary_Office" xml:space="preserve">
+    <value>通过驱动程序使用激光和喷墨打印机 – A4 或 Letter 标签纸。</value>
+  </data>
+  <data name="PrinterUx_Media_LinerLabels" xml:space="preserve">
+    <value>底纸上的标签</value>
+  </data>
+  <data name="PrinterUx_Media_RollMedia" xml:space="preserve">
+    <value>连续卷和模切标签</value>
+  </data>
+  <data name="PrinterUx_Media_LaminatedTape" xml:space="preserve">
+    <value>覆膜标签带 (TZe)</value>
+  </data>
+  <data name="PrinterUx_Media_Paper" xml:space="preserve">
+    <value>标签纸和普通纸</value>
+  </data>
+  <data name="PrinterUx_Connection_SystemQueue" xml:space="preserve">
+    <value>USB/系统队列</value>
+  </data>
+  <data name="PrinterUx_Connection_Network" xml:space="preserve">
+    <value>网络</value>
+  </data>
+  <data name="PrinterUx_Connection_File" xml:space="preserve">
+    <value>文件</value>
+  </data>
+  <data name="PrinterUx_Connection_Serial" xml:space="preserve">
+    <value>串口</value>
+  </data>
+  <data name="PrinterUx_TapeColor_White" xml:space="preserve">
+    <value>白色</value>
+  </data>
+  <data name="PrinterUx_TapeColor_Yellow" xml:space="preserve">
+    <value>黄色</value>
+  </data>
+  <data name="PrinterUx_TapeColor_Red" xml:space="preserve">
+    <value>红色</value>
+  </data>
+  <data name="PrinterUx_TapeColor_Blue" xml:space="preserve">
+    <value>蓝色</value>
+  </data>
+  <data name="PrinterUx_TapeColor_Green" xml:space="preserve">
+    <value>绿色</value>
+  </data>
+  <data name="PrinterUx_TapeColor_Clear" xml:space="preserve">
+    <value>透明</value>
+  </data>
+  <data name="PrinterUx_Name_zpl" xml:space="preserve">
+    <value>Zebra ZPL</value>
+  </data>
+  <data name="PrinterUx_Name_cab" xml:space="preserve">
+    <value>cab</value>
+  </data>
+  <data name="PrinterUx_Name_honeywell" xml:space="preserve">
+    <value>Honeywell / Datamax</value>
+  </data>
+  <data name="PrinterUx_Name_sato" xml:space="preserve">
+    <value>SATO</value>
+  </data>
+  <data name="PrinterUx_Name_toshiba" xml:space="preserve">
+    <value>Toshiba BA400</value>
+  </data>
+  <data name="PrinterUx_Name_printronix" xml:space="preserve">
+    <value>Printronix T4000</value>
+  </data>
+  <data name="PrinterUx_Name_epl" xml:space="preserve">
+    <value>Zebra EPL2</value>
+  </data>
+  <data name="PrinterUx_Name_tspl" xml:space="preserve">
+    <value>TSC TSPL</value>
+  </data>
+  <data name="PrinterUx_Name_brothertd" xml:space="preserve">
+    <value>Brother TD/RJ</value>
+  </data>
+  <data name="PrinterUx_Name_bixolon" xml:space="preserve">
+    <value>Bixolon</value>
+  </data>
+  <data name="PrinterUx_Name_godex" xml:space="preserve">
+    <value>Godex</value>
+  </data>
+  <data name="PrinterUx_Name_citizen" xml:space="preserve">
+    <value>Citizen</value>
+  </data>
+  <data name="PrinterUx_Name_brotherql" xml:space="preserve">
+    <value>Brother QL</value>
+  </data>
+  <data name="PrinterUx_Name_brotherpt" xml:space="preserve">
+    <value>Brother P-touch</value>
+  </data>
+  <data name="PrinterUx_Name_mobile" xml:space="preserve">
+    <value>移动 ZPL/CPCL</value>
+  </data>
+  <data name="PrinterUx_Name_office" xml:space="preserve">
+    <value>办公打印机</value>
+  </data>
+  <data name="PrinterUx_Summary_zpl" xml:space="preserve">
+    <value>ZPL 标签打印机，Plakette 的原生语言：打印机字体、条形码、RFID、状态查询，最宽 8 英寸。</value>
+  </data>
+  <data name="PrinterUx_Summary_cab" xml:space="preserve">
+    <value>SQUIX、MACH 4S、EOS 等，使用 cab JScript 或其 ZPL 仿真。</value>
+  </data>
+  <data name="PrinterUx_Summary_honeywell" xml:space="preserve">
+    <value>Datamax 和 Honeywell 打印机，使用 DPL 或 DSim、ZSim 仿真。</value>
+  </data>
+  <data name="PrinterUx_Summary_sato" xml:space="preserve">
+    <value>SATO 打印机，使用 SBPL 或 SZPL 仿真。</value>
+  </data>
+  <data name="PrinterUx_Summary_toshiba" xml:space="preserve">
+    <value>Toshiba BA400 系列，使用其 ZPL 仿真。</value>
+  </data>
+  <data name="PrinterUx_Summary_printronix" xml:space="preserve">
+    <value>Printronix T4000，使用 ZGL 仿真。</value>
+  </data>
+  <data name="PrinterUx_Summary_epl" xml:space="preserve">
+    <value>使用 EPL2 的较旧 Zebra 桌面打印机。</value>
+  </data>
+  <data name="PrinterUx_Summary_tspl" xml:space="preserve">
+    <value>使用 TSPL/TSPL2 的 TSC 桌面和工业打印机。</value>
+  </data>
+  <data name="PrinterUx_Summary_brothertd" xml:space="preserve">
+    <value>Brother TD-2、TD-4 和 RJ，在 P-touch Template 模式下使用 ZPL 仿真。</value>
+  </data>
+  <data name="PrinterUx_Summary_bixolon" xml:space="preserve">
+    <value>Bixolon 桌面打印机，使用 BPL-Z 仿真。</value>
+  </data>
+  <data name="PrinterUx_Summary_godex" xml:space="preserve">
+    <value>Godex 桌面打印机，使用 GZPL 仿真。</value>
+  </data>
+  <data name="PrinterUx_Summary_citizen" xml:space="preserve">
+    <value>Citizen 桌面打印机，使用其 ZPL 仿真。</value>
+  </data>
+  <data name="PrinterUx_Summary_brotherql" xml:space="preserve">
+    <value>QL-800、QL-810W 和 QL-820NWB：12–62 毫米连续标签带和模切标签，300 dpi。</value>
+  </data>
+  <data name="PrinterUx_Summary_brotherpt" xml:space="preserve">
+    <value>PT-P710BT：6、9、12、18 和 24 毫米覆膜 TZe 标签带，长度任意，180 dpi。</value>
+  </data>
+  <data name="PrinterUx_Summary_mobile" xml:space="preserve">
+    <value>最宽 4 英寸的移动 ZPL 和 CPCL 打印机，用于标签和小票。</value>
+  </data>
+  <data name="PrinterUx_Summary_office" xml:space="preserve">
+    <value>任何带系统驱动程序的打印机：Plakette 将标签作为图像（光栅）打印，也可打印在 A4 和 Letter 纸上。</value>
+  </data>
+  <data name="PrinterUx_Setup_zpl" xml:space="preserve">
+    <value>USB：安装制造商驱动程序或“Generic / Text Only”，然后选择其队列。网络：输入 IP 地址，端口 9100。Plakette 直接发送 ZPL – 无需特殊驱动程序设置。</value>
+  </data>
+  <data name="PrinterUx_Setup_cab" xml:space="preserve">
+    <value>网络（端口 9100）或 cab 驱动程序的队列。在打印机卡片上选择语言 cab JScript 以及与您打印宽度对应的系列；如需 ZPL 仿真，先在打印机上将接口切换为 ZPL。</value>
+  </data>
+  <data name="PrinterUx_Setup_honeywell" xml:space="preserve">
+    <value>网络（端口 9100）或使用原始数据驱动程序的队列。选择 DPL，或选择 ZSim 系列并将打印机设为 ZSim。</value>
+  </data>
+  <data name="PrinterUx_Setup_sato" xml:space="preserve">
+    <value>网络（端口 9100）或使用原始数据驱动程序的队列。选择 SBPL；如果打印机使用其 ZPL 仿真，则选择 SZPL 系列。</value>
+  </data>
+  <data name="PrinterUx_Setup_toshiba" xml:space="preserve">
+    <value>将打印机设为其 ZPL 仿真，然后通过网络（端口 9100）或使用原始数据驱动程序的队列连接。</value>
+  </data>
+  <data name="PrinterUx_Setup_printronix" xml:space="preserve">
+    <value>将打印机设为 ZGL，然后通过网络（端口 9100）或使用原始数据驱动程序的队列连接。</value>
+  </data>
+  <data name="PrinterUx_Setup_epl" xml:space="preserve">
+    <value>使用制造商驱动程序或原始数据驱动程序的 USB 队列，或网络端口 9100；然后在打印机卡片上选择语言 EPL2。</value>
+  </data>
+  <data name="PrinterUx_Setup_tspl" xml:space="preserve">
+    <value>使用 TSC 驱动程序的 USB 队列（Plakette 会根据名称建议 TSPL）或网络端口 9100。</value>
+  </data>
+  <data name="PrinterUx_Setup_brothertd" xml:space="preserve">
+    <value>将打印机切换到带 ZPL II 仿真的 P-touch Template 模式，然后通过 USB 队列或网络（端口 9100）连接。</value>
+  </data>
+  <data name="PrinterUx_Setup_bixolon" xml:space="preserve">
+    <value>将打印机设为 BPL-Z，然后通过 USB 队列或网络（端口 9100）连接。</value>
+  </data>
+  <data name="PrinterUx_Setup_godex" xml:space="preserve">
+    <value>让打印机自动切换或设为 GZPL，然后通过 USB 队列或网络（端口 9100）连接。</value>
+  </data>
+  <data name="PrinterUx_Setup_citizen" xml:space="preserve">
+    <value>将打印机仿真设为 ZPL，然后通过 USB 队列或网络（端口 9100）连接。</value>
+  </data>
+  <data name="PrinterUx_Setup_brotherql" xml:space="preserve">
+    <value>USB：安装 Brother 驱动程序，然后选择其队列 – 驱动程序名称包含“Brother QL”时会获得语言 Brother QL 光栅。QL-810W/820NWB 也可通过网络连接，端口 9100。</value>
+  </data>
+  <data name="PrinterUx_Setup_brotherpt" xml:space="preserve">
+    <value>USB：安装 Brother 驱动程序，然后选择队列“Brother PT-P710BT” – Plakette 会识别它并设置语言和配置文件。请装入您设计所用的标签带。</value>
+  </data>
+  <data name="PrinterUx_Setup_mobile" xml:space="preserve">
+    <value>通过蓝牙或 USB 作为系统队列或串口，或通过 Wi-Fi 端口 9100 连接。在打印机卡片上选择 CPCL 或 ZPL。</value>
+  </data>
+  <data name="PrinterUx_Setup_office" xml:space="preserve">
+    <value>选择打印机的系统队列。Plakette 通过其驱动程序以图像方式打印，因此任何打印机都可使用 – 如需标签纸，请在标签设置中选择纸张。</value>
+  </data>
+  <data name="PrinterUx_Start_Text" xml:space="preserve">
+    <value>用于哪台打印机？选择您的打印机或其类型 – Plakette 会提供合适的格式并设置打印机语言。</value>
+  </data>
+  <data name="PrinterUx_Start_FormatText" xml:space="preserve">
+    <value>选择适合此打印机的格式，或输入自定义尺寸。</value>
+  </data>
+  <data name="PrinterUx_Start_Skip" xml:space="preserve">
+    <value>跳过</value>
+  </data>
+  <data name="PrinterUx_Start_SkipTip" xml:space="preserve">
+    <value>像以前一样直接按宽度、高度和分辨率创建</value>
+  </data>
+  <data name="PrinterUx_Start_ChoosePrinter" xml:space="preserve">
+    <value>选择打印机</value>
+  </data>
+  <data name="PrinterUx_Start_MyPrinters" xml:space="preserve">
+    <value>我的打印机</value>
+  </data>
+  <data name="PrinterUx_Start_AllTypes" xml:space="preserve">
+    <value>所有打印机类型</value>
+  </data>
+  <data name="PrinterUx_Start_Unknown" xml:space="preserve">
+    <value>不确定</value>
+  </data>
+  <data name="PrinterUx_Start_UnknownText" xml:space="preserve">
+    <value>通用标签 – 自行选择尺寸，稍后再选打印机。</value>
+  </data>
+  <data name="PrinterUx_Start_Back" xml:space="preserve">
+    <value>其他打印机</value>
+  </data>
+  <data name="PrinterUx_Start_FamilyChoice" xml:space="preserve">
+    <value>制造商和语言</value>
+  </data>
+  <data name="PrinterUx_Start_Tapes" xml:space="preserve">
+    <value>标签带宽度</value>
+  </data>
+  <data name="PrinterUx_Start_Continuous" xml:space="preserve">
+    <value>连续标签带</value>
+  </data>
+  <data name="PrinterUx_Start_DieCut" xml:space="preserve">
+    <value>模切标签</value>
+  </data>
+  <data name="PrinterUx_Start_Formats" xml:space="preserve">
+    <value>标签目录中的匹配格式</value>
+  </data>
+  <data name="PrinterUx_Start_Sheets" xml:space="preserve">
+    <value>标签纸</value>
+  </data>
+  <data name="PrinterUx_Start_More" xml:space="preserve">
+    <value>目录中的更多格式</value>
+  </data>
+  <data name="PrinterUx_Start_MoreCount" xml:space="preserve">
+    <value>目录中的更多格式（{0}）</value>
+  </data>
+  <data name="PrinterUx_Start_Length" xml:space="preserve">
+    <value>长度</value>
+  </data>
+  <data name="PrinterUx_Start_FixedDpi" xml:space="preserve">
+    <value>始终以 {0} dpi 打印</value>
+  </data>
+  <data name="PrinterUx_Start_Summary" xml:space="preserve">
+    <value>新标签 {0} × {1} 毫米 · {2} · {3}</value>
+  </data>
+  <data name="PrinterUx_Start_PrinterTip" xml:space="preserve">
+    <value>为“{0}”新建标签</value>
+  </data>
+  <data name="PrinterUx_Format_Continuous" xml:space="preserve">
+    <value>{0}，连续</value>
+  </data>
+  <data name="PrinterUx_Format_BlackMark" xml:space="preserve">
+    <value>{0}，黑标</value>
+  </data>
+  <data name="PrinterUx_Chip_Unknown" xml:space="preserve">
+    <value>打印机语言未知</value>
+  </data>
+  <data name="PrinterUx_Chip_Tip" xml:space="preserve">
+    <value>单击以更改标签带、介质或长度，或打开标签设置。</value>
+  </data>
+  <data name="PrinterUx_Chip_Size" xml:space="preserve">
+    <value>{0} × {1} 毫米</value>
+  </data>
+  <data name="PrinterUx_Chip_Mm" xml:space="preserve">
+    <value>{0} 毫米</value>
+  </data>
+  <data name="PrinterUx_Chip_Length" xml:space="preserve">
+    <value>长 {0} 毫米</value>
+  </data>
+  <data name="PrinterUx_Chip_NoTape" xml:space="preserve">
+    <value>没有匹配的标签带</value>
+  </data>
+  <data name="PrinterUx_Chip_NoMedium" xml:space="preserve">
+    <value>没有匹配的介质</value>
+  </data>
+  <data name="PrinterUx_Chip_TapeColor" xml:space="preserve">
+    <value>标签带颜色（仅显示）</value>
+  </data>
+  <data name="PrinterUx_Chip_TapeColorNote" xml:space="preserve">
+    <value>在装入的标签带上以黑色打印。</value>
+  </data>
+  <data name="PrinterUx_Chip_Properties" xml:space="preserve">
+    <value>打印机和标签设置 …</value>
+  </data>
+  <data name="PrinterUx_Chip_HistoryMedium" xml:space="preserve">
+    <value>介质：{0}</value>
+  </data>
+  <data name="PrinterUx_Chip_HistoryLength" xml:space="preserve">
+    <value>更改长度</value>
+  </data>
+  <data name="PrinterUx_Add_Intro" xml:space="preserve">
+    <value>哪种打印机？Plakette 会显示如何连接以及需要什么。</value>
+  </data>
+  <data name="PrinterUx_Add_HowTo" xml:space="preserve">
+    <value>如何连接</value>
+  </data>
+  <data name="PrinterUx_Add_Connections" xml:space="preserve">
+    <value>连接方式：{0}</value>
+  </data>
+  <data name="PrinterUx_Add_NetworkPreset" xml:space="preserve">
+    <value>现在添加的网络打印机将获得语言 {0} 和系列“{1}”。</value>
+  </data>
+  <data name="PrinterUx_Add_GoSystem" xml:space="preserve">
+    <value>选择系统队列</value>
+  </data>
+  <data name="PrinterUx_Add_GoNetwork" xml:space="preserve">
+    <value>输入网络地址</value>
+  </data>
+  <data name="PrinterUx_Add_GoFile" xml:space="preserve">
+    <value>打印到文件</value>
+  </data>
+  <data name="PrinterUx_Added_Recognized" xml:space="preserve">
+    <value>已识别 {0} – 已设置语言 {1} 和系列“{2}”。</value>
+  </data>
+  <data name="PrinterUx_Added_Guided" xml:space="preserve">
+    <value>已将“{0}”设置为 {1} – 已设置语言 {2} 和系列“{3}”。</value>
+  </data>
+  <data name="PrinterUx_Added_Default" xml:space="preserve">
+    <value>已添加“{0}” – 未识别出特定打印机，已设置语言 {1}。可在卡片上更改语言和系列。</value>
+  </data>
+  <data name="PrinterUx_Added_File" xml:space="preserve">
+    <value>已添加“{0}” – Plakette 会向文件写入 {1}（根据扩展名）。</value>
+  </data>
+  <data name="PrinterUx_Added_Close" xml:space="preserve">
+    <value>隐藏提示</value>
+  </data>
+  <data name="PrinterUx_Overview_Title" xml:space="preserve">
+    <value>支持的打印机</value>
+  </data>
+  <data name="PrinterUx_Overview_Open" xml:space="preserve">
+    <value>所有支持的打印机 …</value>
+  </data>
+  <data name="PrinterUx_Overview_Intro" xml:space="preserve">
+    <value>Plakette 无需特殊驱动程序即可使用打印机自身的语言打印 – 其他任何打印机则通过系统驱动程序打印。没有徽标，没有制造商软件：一切均依据公开文档。</value>
+  </data>
+  <data name="PrinterUx_Overview_ByType" xml:space="preserve">
+    <value>按打印机类型</value>
+  </data>
+  <data name="PrinterUx_Overview_ByMaker" xml:space="preserve">
+    <value>按制造商</value>
+  </data>
+  <data name="PrinterUx_Overview_Language" xml:space="preserve">
+    <value>语言</value>
+  </data>
+  <data name="PrinterUx_Overview_Media" xml:space="preserve">
+    <value>介质</value>
+  </data>
+  <data name="PrinterUx_Overview_Connection" xml:space="preserve">
+    <value>连接</value>
+  </data>
+  <data name="PrinterUx_Overview_Docs" xml:space="preserve">
+    <value>文档：支持的打印机</value>
+  </data>
+  <data name="PrinterUx_Overview_DocsShort" xml:space="preserve">
+    <value>文档</value>
+  </data>
+  <data name="PrinterUx_Overview_DocsFor" xml:space="preserve">
+    <value>{0} 的文档</value>
+  </data>
+  <data name="PrinterUx_Overview_Close" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="PrinterUx_Demo_PtouchName" xml:space="preserve">
+    <value>服务台的 P-touch</value>
+  </data>
+  <data name="PrinterUx_Demo_QlName" xml:space="preserve">
+    <value>办公室 Brother QL</value>
+  </data>
+  <data name="PrinterUx_Demo_TapeText" xml:space="preserve">
+    <value>配线架 A · 端口 12</value>
+  </data>
+  <data name="PrinterUx_Demo_RollTitle" xml:space="preserve">
+    <value>2.14 室</value>
+  </data>
+  <data name="PrinterUx_Demo_RollText" xml:space="preserve">
+    <value>网络机柜</value>
+  </data>
+</root>

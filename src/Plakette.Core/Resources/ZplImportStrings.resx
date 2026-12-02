@@ -1,0 +1,397 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="ZplImport_DisplayName" xml:space="preserve">
+    <value>ZPL file</value>
+  </data>
+  <data name="ZplImport_Error_NoLabel" xml:space="preserve">
+    <value>“{0}” contains no ZPL label (^XA … ^XZ).</value>
+  </data>
+  <data name="ZplImport_Error_Dpi" xml:space="preserve">
+    <value>The resolution “{0}” is not supported (203, 300 or 600 dpi).</value>
+  </data>
+  <data name="ZplImport_Error_Label" xml:space="preserve">
+    <value>Label {0} does not exist; the file contains {1} labels.</value>
+  </data>
+  <data name="ZplImport_LabelName" xml:space="preserve">
+    <value>Label {0}</value>
+  </data>
+  <data name="ZplImport_LabelRecallName" xml:space="preserve">
+    <value>{0} ({1})</value>
+  </data>
+  <data name="ZplImport_Location" xml:space="preserve">
+    <value>line {0}, {1}</value>
+  </data>
+  <data name="ZplImport_LocationLabel" xml:space="preserve">
+    <value>label {0}, line {1}</value>
+  </data>
+  <data name="ZplImport_LocationLabelCommand" xml:space="preserve">
+    <value>label {0}, line {1}, {2}</value>
+  </data>
+  <data name="ZplImport_Report_label" xml:space="preserve">
+    <value>Label “{0}” with {1} objects</value>
+  </data>
+  <data name="ZplImport_Report_storedFormat" xml:space="preserve">
+    <value>Stored format {0} with {1} field numbers taken as a label; Plakette sends it in full when printing</value>
+  </data>
+  <data name="ZplImport_Report_recall" xml:space="preserve">
+    <value>Recall of format {0}: label with the objects of the format and the recalled values</value>
+  </data>
+  <data name="ZplImport_Report_recall_formatMissing" xml:space="preserve">
+    <value>Format {0} is not in the file; only the fields of the recall were taken</value>
+  </data>
+  <data name="ZplImport_Report_recall_second" xml:space="preserve">
+    <value>Second recall ({0}) in the same format not taken</value>
+  </data>
+  <data name="ZplImport_Report_recall_field" xml:space="preserve">
+    <value>The value for field number {0} has no field in the format</value>
+  </data>
+  <data name="ZplImport_Report_settingsBlock" xml:space="preserve">
+    <value>Format without fields: the settings {0} apply to the following labels</value>
+  </data>
+  <data name="ZplImport_Report_setup" xml:space="preserve">
+    <value>Label settings {0}</value>
+  </data>
+  <data name="ZplImport_Report_setup_dpi" xml:space="preserve">
+    <value>The file does not state its resolution: {0} dpi assumed (can be chosen when importing)</value>
+  </data>
+  <data name="ZplImport_Report_setup_size" xml:space="preserve">
+    <value>No ^PW/^LL: label size estimated from the content ({0} × {1} mm)</value>
+  </data>
+  <data name="ZplImport_Report_setup_clamped" xml:space="preserve">
+    <value>{0}: value {1} limited to {2}</value>
+  </data>
+  <data name="ZplImport_Report_setup_media" xml:space="preserve">
+    <value>Media type {0} approximated</value>
+  </data>
+  <data name="ZplImport_Report_setup_printMode" xml:space="preserve">
+    <value>Print mode {0} is not known to Plakette</value>
+  </data>
+  <data name="ZplImport_Report_setup_mirror" xml:space="preserve">
+    <value>^PM (mirror the whole label) is not supported</value>
+  </data>
+  <data name="ZplImport_Report_setup_relativeDarkness" xml:space="preserve">
+    <value>^MD (darkness relative to the printer, {0}) added to ~SD where present</value>
+  </data>
+  <data name="ZplImport_Report_setup_units" xml:space="preserve">
+    <value>^MU conversion from {0} to {1} dpi applied to the coordinates</value>
+  </data>
+  <data name="ZplImport_Report_encoding" xml:space="preserve">
+    <value>Character set ^CI{0} approximated</value>
+  </data>
+  <data name="ZplImport_Report_quantity" xml:space="preserve">
+    <value>Print quantity {0} is chosen when printing</value>
+  </data>
+  <data name="ZplImport_Report_comment" xml:space="preserve">
+    <value>Comments (^FX) taken into the label comments</value>
+  </data>
+  <data name="ZplImport_Report_format_unterminated" xml:space="preserve">
+    <value>Format without ^XZ ended at the next ^XA or at the end of the file</value>
+  </data>
+  <data name="ZplImport_Report_outsideFormat" xml:space="preserve">
+    <value>{0} outside ^XA … ^XZ (the printer ignores it)</value>
+  </data>
+  <data name="ZplImport_Report_printer" xml:space="preserve">
+    <value>{0} changes the printer and is never taken (security)</value>
+  </data>
+  <data name="ZplImport_Report_action" xml:space="preserve">
+    <value>{0} triggers an action on the printer and is not taken</value>
+  </data>
+  <data name="ZplImport_Report_unknown" xml:space="preserve">
+    <value>Unknown command {0}</value>
+  </data>
+  <data name="ZplImport_Report_stray" xml:space="preserve">
+    <value>{0} characters outside commands ignored</value>
+  </data>
+  <data name="ZplImport_Report_report_truncated" xml:space="preserve">
+    <value>{0} further report entries omitted</value>
+  </data>
+  <data name="ZplImport_Report_limit_labels" xml:space="preserve">
+    <value>More than {0} labels: the rest is not taken</value>
+  </data>
+  <data name="ZplImport_Report_limit_items" xml:space="preserve">
+    <value>More than {0} objects: the rest is not taken</value>
+  </data>
+  <data name="ZplImport_Report_limit_graphics" xml:space="preserve">
+    <value>More than {0} stored graphics: the rest is not taken</value>
+  </data>
+  <data name="ZplImport_Report_field_truncated" xml:space="preserve">
+    <value>Field data longer than {0} characters cut off</value>
+  </data>
+  <data name="ZplImport_Report_variable" xml:space="preserve">
+    <value>Field number {0} as variable {1}</value>
+  </data>
+  <data name="ZplImport_Report_serial" xml:space="preserve">
+    <value>Serialization as counter {0}</value>
+  </data>
+  <data name="ZplImport_Report_serial_mask" xml:space="preserve">
+    <value>Serialization mask {0} not taken; the text stays fixed</value>
+  </data>
+  <data name="ZplImport_Report_clock" xml:space="preserve">
+    <value>Real-time clock (^FC) not taken; the text stays as written</value>
+  </data>
+  <data name="ZplImport_Report_text" xml:space="preserve">
+    <value>Text “{0}”</value>
+  </data>
+  <data name="ZplImport_Report_text_font" xml:space="preserve">
+    <value>Printer font {0} replaced by font 0</value>
+  </data>
+  <data name="ZplImport_Report_text_loadedFont" xml:space="preserve">
+    <value>Font {0} is a file in the printer; the preview needs it loaded in Plakette</value>
+  </data>
+  <data name="ZplImport_Report_text_typeset" xml:space="preserve">
+    <value>^FT (baseline) converted to the top left corner</value>
+  </data>
+  <data name="ZplImport_Report_text_lines" xml:space="preserve">
+    <value>^FB with more than {0} lines limited</value>
+  </data>
+  <data name="ZplImport_Report_text_indent" xml:space="preserve">
+    <value>Hanging indent {0} of ^FB not taken</value>
+  </data>
+  <data name="ZplImport_Report_text_reverse" xml:space="preserve">
+    <value>^FPR (reverse) approximated as right to left</value>
+  </data>
+  <data name="ZplImport_Report_text_fontSize" xml:space="preserve">
+    <value>Font size {0} dots limited to {1} mm</value>
+  </data>
+  <data name="ZplImport_Report_font_alias" xml:space="preserve">
+    <value>Font letter {0} refers to {1}</value>
+  </data>
+  <data name="ZplImport_Report_font_download" xml:space="preserve">
+    <value>Font {0} from the file is not taken; texts refer to its name</value>
+  </data>
+  <data name="ZplImport_Report_barcode" xml:space="preserve">
+    <value>Barcode {0}</value>
+  </data>
+  <data name="ZplImport_Report_barcode_unsupported" xml:space="preserve">
+    <value>Barcode command {0} has no counterpart in Plakette</value>
+  </data>
+  <data name="ZplImport_Report_barcode_approximated" xml:space="preserve">
+    <value>{0}: {1} approximated</value>
+  </data>
+  <data name="ZplImport_Report_barcode_addOn" xml:space="preserve">
+    <value>Add-on code joined: {0}</value>
+  </data>
+  <data name="ZplImport_Report_barcode_addOnAlone" xml:space="preserve">
+    <value>{0} without an EAN/UPC barcode before it</value>
+  </data>
+  <data name="ZplImport_Report_barcode_typeset" xml:space="preserve">
+    <value>^FT of a rotated barcode approximated</value>
+  </data>
+  <data name="ZplImport_Report_barcode_content" xml:space="preserve">
+    <value>The content of the {0} barcode cannot be encoded; check it in the designer</value>
+  </data>
+  <data name="ZplImport_Report_barcode_humanReadable" xml:space="preserve">
+    <value>Interpretation line of the {0} barcode recognized from separate text fields</value>
+  </data>
+  <data name="ZplImport_Report_barcode_notShown" xml:space="preserve">
+    <value>The {0} barcode is taken but not yet shown by this version (error at the object)</value>
+  </data>
+  <data name="ZplImport_Report_line" xml:space="preserve">
+    <value>Line</value>
+  </data>
+  <data name="ZplImport_Report_box" xml:space="preserve">
+    <value>Rectangle</value>
+  </data>
+  <data name="ZplImport_Report_circle" xml:space="preserve">
+    <value>Circle</value>
+  </data>
+  <data name="ZplImport_Report_ellipse" xml:space="preserve">
+    <value>Ellipse</value>
+  </data>
+  <data name="ZplImport_Report_diagonal" xml:space="preserve">
+    <value>Diagonal line</value>
+  </data>
+  <data name="ZplImport_Report_diagonal_approximated" xml:space="preserve">
+    <value>Diagonal line approximated</value>
+  </data>
+  <data name="ZplImport_Report_symbol" xml:space="preserve">
+    <value>Graphic symbol as text “{0}”</value>
+  </data>
+  <data name="ZplImport_Report_symbol_unsupported" xml:space="preserve">
+    <value>Graphic symbol {0} is not available</value>
+  </data>
+  <data name="ZplImport_Report_graphic" xml:space="preserve">
+    <value>Graphic {0} × {1} dots as image</value>
+  </data>
+  <data name="ZplImport_Report_graphic_stored" xml:space="preserve">
+    <value>Stored graphic {0} as image</value>
+  </data>
+  <data name="ZplImport_Report_graphic_download" xml:space="preserve">
+    <value>Graphic {0} ({1} × {2} dots) read</value>
+  </data>
+  <data name="ZplImport_Report_graphic_missing" xml:space="preserve">
+    <value>Stored graphic {0} is not in the file</value>
+  </data>
+  <data name="ZplImport_Report_graphic_tooLarge" xml:space="preserve">
+    <value>Graphic {0} × {1} dots is too large (at most {2} × {3}) and was rejected</value>
+  </data>
+  <data name="ZplImport_Report_graphic_invalid" xml:space="preserve">
+    <value>The graphic data of {0} are invalid</value>
+  </data>
+  <data name="ZplImport_Report_graphic_format" xml:space="preserve">
+    <value>Graphic format {0} cannot be read</value>
+  </data>
+  <data name="ZplImport_Report_graphic_budget" xml:space="preserve">
+    <value>Graphics of more than {0} MiB in total are rejected</value>
+  </data>
+  <data name="ZplImport_Report_graphic_png" xml:space="preserve">
+    <value>PNG {0} × {1} converted to black and white</value>
+  </data>
+  <data name="ZplImport_Report_rfid" xml:space="preserve">
+    <value>RFID data ({0} memory)</value>
+  </data>
+  <data name="ZplImport_Report_rfid_read" xml:space="preserve">
+    <value>{0}: reading from the tag at the printer is not taken</value>
+  </data>
+  <data name="ZplImport_Report_rfid_lock" xml:space="preserve">
+    <value>Lock of the RFID memory approximated</value>
+  </data>
+  <data name="ZplImport_Report_rfid_epc" xml:space="preserve">
+    <value>EPC data structure (^RB) approximated</value>
+  </data>
+  <data name="ZplImport_Report_rfid_setup" xml:space="preserve">
+    <value>RFID setting {0}</value>
+  </data>
+  <data name="ZplImport_Report_rfid_unsupported" xml:space="preserve">
+    <value>{0} has no field in the model and is approximated</value>
+  </data>
+  <data name="ZplImport_Start_Title" xml:space="preserve">
+    <value>Import printer data</value>
+  </data>
+  <data name="ZplImport_Start_Text" xml:space="preserve">
+    <value>Opens ZPL and printer data of other printer languages (.zpl, .prn, .txt, print to file, stored formats) as a new label and shows what was taken, approximated or left out.</value>
+  </data>
+  <data name="ZplImport_Start_Choose" xml:space="preserve">
+    <value>Choose file …</value>
+  </data>
+  <data name="ZplImport_Start_Capture" xml:space="preserve">
+    <value>Capture …</value>
+  </data>
+  <data name="ZplImport_Start_Dpi" xml:space="preserve">
+    <value>Resolution of the file</value>
+  </data>
+  <data name="ZplImport_Start_DpiValue" xml:space="preserve">
+    <value>{0} dpi</value>
+  </data>
+  <data name="ZplImport_FileType" xml:space="preserve">
+    <value>ZPL files</value>
+  </data>
+  <data name="ZplImport_ReportWindow_Title" xml:space="preserve">
+    <value>Import report – {0}</value>
+  </data>
+  <data name="ZplImport_ReportWindow_Summary" xml:space="preserve">
+    <value>{0} taken, {1} approximated, {2} not taken</value>
+  </data>
+  <data name="ZplImport_ReportWindow_OnlyProblems" xml:space="preserve">
+    <value>Only approximated and not taken</value>
+  </data>
+  <data name="ZplImport_ReportWindow_Close" xml:space="preserve">
+    <value>Close</value>
+  </data>
+  <data name="ZplImport_Capture_Title" xml:space="preserve">
+    <value>Capture print data</value>
+  </data>
+  <data name="ZplImport_Capture_Intro" xml:space="preserve">
+    <value>Plakette poses as a network printer (RAW) and receives the print data of another program. In that program, set up a network printer with the address of this computer and the port below, then print the label. Plakette neither prints the data nor answers the program.</value>
+  </data>
+  <data name="ZplImport_Capture_Port" xml:space="preserve">
+    <value>Port</value>
+  </data>
+  <data name="ZplImport_Capture_Network" xml:space="preserve">
+    <value>Reachable from the network (otherwise only from this computer)</value>
+  </data>
+  <data name="ZplImport_Capture_Forward" xml:space="preserve">
+    <value>Forward to the printer (host:port, optional)</value>
+  </data>
+  <data name="ZplImport_Capture_Start" xml:space="preserve">
+    <value>Start</value>
+  </data>
+  <data name="ZplImport_Capture_Stop" xml:space="preserve">
+    <value>Stop</value>
+  </data>
+  <data name="ZplImport_Capture_Take" xml:space="preserve">
+    <value>Take over</value>
+  </data>
+  <data name="ZplImport_Capture_Waiting" xml:space="preserve">
+    <value>Waiting for print data on {0}:{1} …</value>
+  </data>
+  <data name="ZplImport_Capture_Received" xml:space="preserve">
+    <value>{0} bytes received from {1}.</value>
+  </data>
+  <data name="ZplImport_Capture_Forwarded" xml:space="preserve">
+    <value>{0} bytes received from {1} and forwarded to {2}.</value>
+  </data>
+  <data name="ZplImport_Capture_Truncated" xml:space="preserve">
+    <value>More than {0} MiB received; the job was discarded.</value>
+  </data>
+  <data name="ZplImport_Capture_Failed" xml:space="preserve">
+    <value>Capture failed: {0}</value>
+  </data>
+  <data name="ZplImport_Capture_ForwardInvalid" xml:space="preserve">
+    <value>“{0}” is not a printer address (host:port).</value>
+  </data>
+  <data name="ZplImport_Capture_Empty" xml:space="preserve">
+    <value>No print data was received.</value>
+  </data>
+  <data name="ZplImport_Cli_Help" xml:space="preserve">
+    <value>Import and capture:
+  {0} import &lt;file&gt; [--output TARGET.plakette] [--dpi 203|300|600] [--label N] [--report] [--overwrite] [--password-file FILE]
+      Converts a file of another format (built in: ZPL .zpl/.prn/.txt, EPL2 .epl, CPCL .cpcl, TSPL .tspl, DPL .dpl, SBPL .sbpl, cab JScript .jscript, Brother QL/P-touch .bin, images .png/.jpg/.bmp/.gif/.tif/.webp/.pdf; ZebraDesigner 3/NiceLabel .nlbl/.nsln/.slnz/.slnx/.lbl/.xff) into a label and lists what was approximated or not taken
+      (--report: every entry). Without --output the label is written next to the file.
+      Password of ZebraDesigner 3/NiceLabel files, the first one given: --password-file FILE, PLAKETTE_NLBL_PASSWORD_FILE,
+      PLAKETTE_NLBL_PASSWORD, the remembered one; no option takes the password in plain text.
+  {0} capture [--port {1}] [--network] [--output FILE.zpl] [--forward HOST:PORT [--senders IP,…]] [--count N] [--import] [--dpi 203|300|600]
+      Receives print data like a network printer (only from this computer unless --network), writes them to a file and, with
+      --forward, passes them on unchanged to the printer. --import converts the capture into a label.
+  German: importieren … (--ausgabe, --etikett, --bericht, --ueberschreiben, --passwort-datei), mitschneiden … (--netz, --weiterleiten, --anzahl, --importieren).</value>
+  </data>
+  <data name="ZplImport_Cli_Imported" xml:space="preserve">
+    <value>{0} → {1}: {2} label(s), {3} taken, {4} approximated, {5} not taken</value>
+  </data>
+  <data name="ZplImport_Cli_ValueMissing" xml:space="preserve">
+    <value>Option {0} needs a value.</value>
+  </data>
+  <data name="ZplImport_Cli_PortInvalid" xml:space="preserve">
+    <value>“{0}” is not a port (0 … 65535).</value>
+  </data>
+  <data name="ZplImport_Cli_CountInvalid" xml:space="preserve">
+    <value>“{0}” is not a number of jobs (1 … 1000).</value>
+  </data>
+  <data name="ZplImport_Cli_Listening" xml:space="preserve">
+    <value>Waiting for print data on {0}:{1} (Ctrl+C ends) …</value>
+  </data>
+  <data name="ZplImport_Cli_Captured" xml:space="preserve">
+    <value>{0} bytes from {1} → {2}</value>
+  </data>
+  <data name="ZplImport_Cli_CapturedForwarded" xml:space="preserve">
+    <value>{0} bytes from {1} → {2}, forwarded to {3}</value>
+  </data>
+  <data name="ZplImport_Cli_CaptureTruncated" xml:space="preserve">
+    <value>More than {0} MiB from {1}: discarded</value>
+  </data>
+  <data name="ZplImport_Report_text_hexBlock" xml:space="preserve">
+    <value>Field block under ^FH\ with \&amp; or \\: the reference does not say whether the printer keeps the backslash for ^FB; taken as a line break</value>
+  </data>
+  <data name="ZplImport_Capture_Senders" xml:space="preserve">
+    <value>Allowed senders (IP addresses, comma-separated; needed for forwarding from the network)</value>
+  </data>
+  <data name="ZplImport_Capture_SendersInvalid" xml:space="preserve">
+    <value>“{0}” is not a list of IP addresses.</value>
+    <comment>{0} = entered text</comment>
+  </data>
+  <data name="ZplImport_Capture_BridgeNeedsSenders" xml:space="preserve">
+    <value>Reachable from the network, the bridge would forward the jobs of any sender to the printer. Enter the allowed senders.</value>
+  </data>
+  <data name="ZplImport_Cli_HelpSenders" xml:space="preserve">
+    <value>  --senders IP,…: only these senders (besides this computer) may send; required for --network together with --forward.</value>
+  </data>
+  <data name="ZplImport_Error_Resources" xml:space="preserve">
+    <value>“{0}” needs more memory than an import may use (graphics too large); nothing was imported.</value>
+    <comment>{0} = file name</comment>
+  </data>
+</root>

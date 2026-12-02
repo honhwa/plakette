@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <!-- Spanisch (es): maschinell vorübersetzt (Claude, 2026-11-27), Fachbegriffe nach docs/glossary.csv.
+       NOCH NICHT GEGENGELESEN – vor dem ersten öffentlichen Release liest ein Muttersprachler jede Zeile gegen.
+       Schlüssel und Platzhalter wie in der englischen Datei; LocalizationTests prüft beides. -->
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Cli_Cancelled" xml:space="preserve">
+    <value>Cancelado.</value>
+  </data>
+  <data name="Cli_Error" xml:space="preserve">
+    <value>Error: {0}</value>
+  </data>
+  <data name="Cli_Help" xml:space="preserve">
+    <value>Plakette {0} – diseñe etiquetas e imprímalas en impresoras de etiquetas
+
+Uso:
+  {1}
+      iniciar la interfaz
+  {1} &lt;archivo.plakette&gt;
+      abrir una etiqueta
+  {1} --demo
+      con una etiqueta y una impresora (archivo) de demostración
+  {1} --screenshots &lt;carpeta&gt; [--theme light|dark|both]
+      imágenes de todas las páginas, sin pantalla
+  {1} --print-station [archivo.plakette]
+      estación de impresión: elegir plantilla, escanear, imprimir (F9) y reimprimir (F10)
+  {1} --read-only …
+      modo de solo lectura para esta ejecución: imprimir y vista previa, sin guardar nada
+  {1} print &lt;archivo.plakette&gt; [destino] [opciones]
+      imprimir una etiqueta; destino (como máximo uno; si no, la impresora predeterminada de la configuración):
+        --printer &lt;nombre&gt;        una impresora configurada en Plakette (nombre o ID)
+        --network &lt;host[:port]&gt;   impresora de red (puerto 9100 si no se indica ninguno)
+        --file &lt;destino.zpl&gt;      escribir el ZPL en un archivo
+  {1} convert &lt;archivo.plakette&gt; &lt;salida.zpl&gt; [opciones]
+      convertir una etiqueta a ZPL; «-» como salida escribe el ZPL en stdout (sin mensaje de éxito)
+      con caracteres no ASCII en el ZPL, mejor un archivo de salida en PowerShell: PowerShell puede recodificar los bytes de «-»
+  {1} --version
+      versión
+  {1} --help
+      esta ayuda
+
+Opciones para print y convert:
+  --quantity &lt;n&gt;            número de etiquetas distintas (1–{2}, predeterminado 1); los contadores avanzan con ellas
+  --copies &lt;n&gt;              copias de cada etiqueta (1–{3}, predeterminado 1)
+  --var &lt;nombre&gt;=&lt;valor&gt;    valor de una solicitud de entrada (repetible); sin él se usa su valor predeterminado
+  --start &lt;contador&gt;=&lt;n&gt;    valor inicial de un contador que lo pide al imprimir (repetible)
+  --no-status-check         no consultar el estado de una impresora de red antes de enviar
+
+Ejemplo:
+  {1} print envio.plakette --printer Almacen --quantity 10 --var Cliente="Ejemplo S.A."
+
+Funcionan las palabras clave en alemán y en inglés: drucken/print, umwandeln/convert, --drucker/--printer, --netzwerk/--network, --datei/--file, --menge/--quantity, --kopien/--copies, --hilfe/--help, hell|dunkel|beide/light|dark|both. «--quantity=10» funciona igual que «--quantity 10».
+Códigos de salida: 0 = hecho, 1 = parcialmente (p. ej. enviado, pero la impresora informa de un error), 2 = encontrado (comprobar, comparar), 3 = error o cancelado (Ctrl+C; un segundo Ctrl+C sale de inmediato), 4 = rechazado (modo de operador, directiva, bloqueo de aprobación).</value>
+  </data>
+  <data name="Cli_HelpHint" xml:space="preserve">
+    <value>Ayuda: {0} --help</value>
+  </data>
+  <data name="Cli_StandsAlone" xml:space="preserve">
+    <value>“{0}” no admite más argumentos: {1} {0}</value>
+  </data>
+  <data name="Cli_UnknownCommand" xml:space="preserve">
+    <value>Comando desconocido “{0}”.</value>
+  </data>
+  <data name="Cli_UsageScreenshots" xml:space="preserve">
+    <value>Uso: {0} --screenshots &lt;carpeta&gt; [--theme light|dark|both]</value>
+  </data>
+  <data name="Cli_VersionLine" xml:space="preserve">
+    <value>Plakette {0} · .NET {1}</value>
+  </data>
+  <data name="Cli_VersionLineBuild" xml:space="preserve">
+    <value>Plakette {0} · compilación {1} · .NET {2}</value>
+  </data>
+  <data name="Cli_UsagePrint" xml:space="preserve">
+    <value>Uso: {0} print &lt;archivo.plakette&gt; [--printer &lt;nombre&gt; | --network &lt;host[:port]&gt; | --file &lt;destino.zpl&gt;] [--quantity &lt;n&gt;] [--copies &lt;n&gt;] [--var &lt;nombre&gt;=&lt;valor&gt;]… [--start &lt;contador&gt;=&lt;n&gt;]…</value>
+  </data>
+  <data name="Cli_UsageConvert" xml:space="preserve">
+    <value>Uso: {0} convert &lt;archivo.plakette&gt; &lt;salida.zpl|-&gt; [--quantity &lt;n&gt;] [--copies &lt;n&gt;] [--var &lt;nombre&gt;=&lt;valor&gt;]… [--start &lt;contador&gt;=&lt;n&gt;]…</value>
+  </data>
+  <data name="Cli_UnknownOption" xml:space="preserve">
+    <value>Opción desconocida «{0}» para «{1}».</value>
+  </data>
+  <data name="Cli_MissingValue" xml:space="preserve">
+    <value>Falta el valor de «{0}».</value>
+  </data>
+  <data name="Cli_DuplicateOption" xml:space="preserve">
+    <value>«{0}» se indica más de una vez.</value>
+  </data>
+  <data name="Cli_OneTarget" xml:space="preserve">
+    <value>Indique un solo destino: --printer, --network o --file.</value>
+  </data>
+  <data name="Cli_NoLabelFile" xml:space="preserve">
+    <value>Falta el archivo de etiqueta (.plakette).</value>
+  </data>
+  <data name="Cli_NoOutputFile" xml:space="preserve">
+    <value>Falta el archivo de salida (.zpl, o «-» para stdout).</value>
+  </data>
+  <data name="Cli_UnexpectedArgument" xml:space="preserve">
+    <value>Argumento inesperado «{0}».</value>
+  </data>
+  <data name="Cli_InvalidPath" xml:space="preserve">
+    <value>«{0}» no es una ruta válida.</value>
+  </data>
+  <data name="Cli_NumberOutOfRange" xml:space="preserve">
+    <value>{0} debe ser un número entero de {2} a {3}, no «{1}».</value>
+  </data>
+  <data name="Cli_AssignmentNeedsEquals" xml:space="preserve">
+    <value>«{1}» tras {0} no tiene «=»: se espera nombre=valor.</value>
+  </data>
+  <data name="Cli_AssignmentNeedsName" xml:space="preserve">
+    <value>«{1}» tras {0}: falta el nombre antes de «=».</value>
+  </data>
+  <data name="Cli_AssignmentDuplicate" xml:space="preserve">
+    <value>{0} indica más de un valor para «{1}».</value>
+  </data>
+  <data name="Cli_StartNotNumber" xml:space="preserve">
+    <value>El valor inicial «{1}» del contador «{0}» no es un número entero.</value>
+  </data>
+  <data name="Cli_InvalidNetworkAddress" xml:space="preserve">
+    <value>«{0}» no es una dirección de red válida (host o host:puerto, puerto 1–65535).</value>
+  </data>
+  <data name="Cli_OutputIsLabel" xml:space="preserve">
+    <value>El ZPL no puede escribirse en el propio archivo de etiqueta («{0}»).</value>
+  </data>
+  <data name="Cli_VarUnknown" xml:space="preserve">
+    <value>La etiqueta no tiene ninguna solicitud de entrada «{0}». Solicitudes: {1}.</value>
+  </data>
+  <data name="Cli_VarUnknownNoPrompts" xml:space="preserve">
+    <value>La etiqueta no tiene ninguna solicitud de entrada «{0}»: no pide ningún dato.</value>
+  </data>
+  <data name="Cli_VarIsCounter" xml:space="preserve">
+    <value>«{0}» es un contador, no una solicitud de entrada: su valor inicial se fija con --start {0}=&lt;n&gt;.</value>
+  </data>
+  <data name="Cli_VarIsDateTime" xml:space="preserve">
+    <value>«{0}» es una fecha/hora, no una solicitud de entrada: su valor se fija al imprimir.</value>
+  </data>
+  <data name="Cli_StartUnknown" xml:space="preserve">
+    <value>La etiqueta no tiene ningún contador «{0}». Contadores: {1}.</value>
+  </data>
+  <data name="Cli_StartUnknownNoCounters" xml:space="preserve">
+    <value>La etiqueta no tiene ningún contador «{0}»: no tiene contadores.</value>
+  </data>
+  <data name="Cli_StartNotCounter" xml:space="preserve">
+    <value>«{0}» no es un contador: solo los contadores tienen valor inicial.</value>
+  </data>
+  <data name="Cli_StartFixed" xml:space="preserve">
+    <value>El contador «{0}» tiene un valor inicial fijo ({1}); --start solo se aplica a contadores con «pedir valor inicial al imprimir».</value>
+  </data>
+  <data name="Cli_NoPrinter" xml:space="preserve">
+    <value>No hay ninguna impresora configurada: configure una en la página Impresoras o indique --printer, --network o --file.</value>
+  </data>
+  <data name="Cli_PrinterUnknown" xml:space="preserve">
+    <value>En Plakette no hay ninguna impresora «{0}» configurada. Configuradas: {1}.</value>
+  </data>
+  <data name="Cli_PrinterUnknownNoPrinters" xml:space="preserve">
+    <value>En Plakette no hay ninguna impresora «{0}» configurada: la página Impresoras no tiene ninguna.</value>
+  </data>
+  <data name="Cli_PrinterAmbiguous" xml:space="preserve">
+    <value>«{0}» coincide con varias impresoras ({1}): indique el ID.</value>
+  </data>
+  <data name="Cli_PrinterEntry" xml:space="preserve">
+    <value>«{0}» (ID {1})</value>
+  </data>
+  <data name="Cli_ListSeparator" xml:space="preserve">
+    <value>, </value>
+  </data>
+  <data name="Cli_Note" xml:space="preserve">
+    <value>Aviso: {0}</value>
+  </data>
+  <data name="Cli_DpiMismatch" xml:space="preserve">
+    <value>La etiqueta está creada para {0} ppp y la impresora «{1}» tiene {2} ppp: se imprime con {0} ppp.</value>
+  </data>
+  <data name="Cli_NotPrinted" xml:space="preserve">
+    <value>No se imprimió nada:</value>
+  </data>
+  <data name="Cli_NotConverted" xml:space="preserve">
+    <value>No se escribió ningún ZPL:</value>
+  </data>
+  <data name="Cli_VarHint" xml:space="preserve">
+    <value>Valores de las solicitudes de entrada: --var &lt;nombre&gt;=&lt;valor&gt;</value>
+  </data>
+  <data name="Cli_Converted" xml:space="preserve">
+    <value>{0} etiqueta(s) guardada(s) como ZPL en «{1}».</value>
+  </data>
+  <data name="Cli_AtLabel" xml:space="preserve">
+    <value>En la etiqueta {0}: {1}</value>
+  </data>
+  <data name="Cli_PrinterFileIsLabel" xml:space="preserve">
+    <value>La impresora «{0}» escribe en el propio archivo de etiqueta («{1}»): elija otro archivo para ella en la página Impresoras o indique un destino con --file.</value>
+  </data>
+  <data name="Cli_FileDashNotStdout" xml:space="preserve">
+    <value>--file no admite «-»: para escribir el ZPL en stdout, use «{0} convert &lt;archivo.plakette&gt; -».</value>
+  </data>
+  <data name="Cli_OutputIsLabelFile" xml:space="preserve">
+    <value>El ZPL nunca se escribe en un archivo de etiqueta .plakette («{0}»): elija un archivo con la extensión .zpl.</value>
+  </data>
+  <data name="Cli_PrinterFileIsLabelFile" xml:space="preserve">
+    <value>La impresora «{0}» escribe en un archivo de etiqueta .plakette («{1}»): elija para ella un archivo .zpl en la página Impresoras o indique un destino con --file.</value>
+  </data>
+  <data name="Cli_CustomZplNeedsOption" xml:space="preserve">
+    <value>{0}
+Los comandos de impresora propios del archivo solo se envían con --allow-custom-zpl (--eigene-zpl-erlauben).</value>
+  </data>
+  <data name="Cli_PermanentNeedsOption" xml:space="preserve">
+    <value>{0}: solo con --allow-permanent (--dauerhaft-erlauben).</value>
+  </data>
+  <data name="Cli_Warning" xml:space="preserve">
+    <value>Advertencia: {0}</value>
+  </data>
+</root>

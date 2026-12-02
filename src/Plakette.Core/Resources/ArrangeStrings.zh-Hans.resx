@@ -1,0 +1,371 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <!-- Chinesisch, vereinfacht (zh-Hans): maschinell vorübersetzt (Claude, 2026-11-28), Fachbegriffe nach docs/glossary.csv.
+       NOCH NICHT GEGENGELESEN – vor dem ersten öffentlichen Release liest ein Muttersprachler jede Zeile gegen.
+       Schlüssel und Platzhalter wie in der englischen Datei; LocalizationTests prüft beides. -->
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Arrange_Layer_DefaultName" xml:space="preserve">
+    <value>图层 {0}</value>
+  </data>
+  <data name="Arrange_Layer_CopyName" xml:space="preserve">
+    <value>{0}（副本）</value>
+  </data>
+  <data name="Arrange_History_AddLayer" xml:space="preserve">
+    <value>添加图层 {0}</value>
+  </data>
+  <data name="Arrange_History_DeleteLayer" xml:space="preserve">
+    <value>删除图层 {0}</value>
+  </data>
+  <data name="Arrange_History_RenameLayer" xml:space="preserve">
+    <value>重命名图层 {0}</value>
+  </data>
+  <data name="Arrange_History_LayerProperty" xml:space="preserve">
+    <value>更改图层 {0}</value>
+  </data>
+  <data name="Arrange_History_DuplicateLayer" xml:space="preserve">
+    <value>复制图层 {0}</value>
+  </data>
+  <data name="Arrange_History_HideOthers" xml:space="preserve">
+    <value>隐藏其他图层</value>
+  </data>
+  <data name="Arrange_History_ShowAll" xml:space="preserve">
+    <value>显示所有图层</value>
+  </data>
+  <data name="Arrange_History_LockOthers" xml:space="preserve">
+    <value>锁定其他图层</value>
+  </data>
+  <data name="Arrange_History_UnlockAll" xml:space="preserve">
+    <value>解锁所有图层</value>
+  </data>
+  <data name="Arrange_History_MoveLayer" xml:space="preserve">
+    <value>移动图层 {0}</value>
+  </data>
+  <data name="Arrange_History_MergeDown" xml:space="preserve">
+    <value>向下合并图层 {0}</value>
+  </data>
+  <data name="Arrange_History_MergeVisible" xml:space="preserve">
+    <value>合并可见且未锁定的图层</value>
+  </data>
+  <data name="Arrange_History_MoveToLayer" xml:space="preserve">
+    <value>移动到图层 {0}</value>
+  </data>
+  <data name="Arrange_History_Lock" xml:space="preserve">
+    <value>锁定 {0}</value>
+  </data>
+  <data name="Arrange_History_Unlock" xml:space="preserve">
+    <value>解锁 {0}</value>
+  </data>
+  <data name="Arrange_History_LockMany" xml:space="preserve">
+    <value>锁定 {0} 个元素</value>
+  </data>
+  <data name="Arrange_History_UnlockMany" xml:space="preserve">
+    <value>解锁 {0} 个元素</value>
+  </data>
+  <data name="Arrange_History_Show" xml:space="preserve">
+    <value>显示 {0}</value>
+  </data>
+  <data name="Arrange_History_Hide" xml:space="preserve">
+    <value>隐藏 {0}</value>
+  </data>
+  <data name="Arrange_History_Print" xml:space="preserve">
+    <value>打印 {0}</value>
+  </data>
+  <data name="Arrange_History_NoPrint" xml:space="preserve">
+    <value>不打印 {0}</value>
+  </data>
+  <data name="Arrange_History_Order" xml:space="preserve">
+    <value>更改 {0} 的顺序</value>
+  </data>
+  <data name="Arrange_History_OrderMany" xml:space="preserve">
+    <value>更改 {0} 个元素的顺序</value>
+  </data>
+  <data name="Arrange_History_Group" xml:space="preserve">
+    <value>组合 {0} 个元素</value>
+  </data>
+  <data name="Arrange_History_Ungroup" xml:space="preserve">
+    <value>取消组合 {0}</value>
+  </data>
+  <data name="Arrange_History_UngroupMany" xml:space="preserve">
+    <value>取消组合 {0} 个组</value>
+  </data>
+  <data name="Arrange_History_AlignLeft" xml:space="preserve">
+    <value>左对齐元素</value>
+  </data>
+  <data name="Arrange_History_AlignCenterH" xml:space="preserve">
+    <value>水平居中对齐元素</value>
+  </data>
+  <data name="Arrange_History_AlignRight" xml:space="preserve">
+    <value>右对齐元素</value>
+  </data>
+  <data name="Arrange_History_AlignTop" xml:space="preserve">
+    <value>顶端对齐元素</value>
+  </data>
+  <data name="Arrange_History_AlignCenterV" xml:space="preserve">
+    <value>垂直居中对齐元素</value>
+  </data>
+  <data name="Arrange_History_AlignBottom" xml:space="preserve">
+    <value>底端对齐元素</value>
+  </data>
+  <data name="Arrange_History_DistributeH" xml:space="preserve">
+    <value>水平分布</value>
+  </data>
+  <data name="Arrange_History_DistributeV" xml:space="preserve">
+    <value>垂直分布</value>
+  </data>
+  <data name="Arrange_History_Relative" xml:space="preserve">
+    <value>设置 {0} 的相对位置</value>
+  </data>
+  <data name="Arrange_Align_Tip" xml:space="preserve">
+    <value>对齐和分布（Ctrl+单击：相对于标签）</value>
+  </data>
+  <data name="Arrange_Command_Arrange" xml:space="preserve">
+    <value>排列</value>
+  </data>
+  <data name="Arrange_Command_Front" xml:space="preserve">
+    <value>置于顶层</value>
+  </data>
+  <data name="Arrange_Command_Back" xml:space="preserve">
+    <value>置于底层</value>
+  </data>
+  <data name="Arrange_Command_ForwardTip" xml:space="preserve">
+    <value>上移一层（PageUp；Ctrl+PageUp：置于顶层）</value>
+  </data>
+  <data name="Arrange_Command_BackwardTip" xml:space="preserve">
+    <value>下移一层（PageDown；Ctrl+PageDown：置于底层）</value>
+  </data>
+  <data name="Arrange_Command_Group" xml:space="preserve">
+    <value>组合</value>
+  </data>
+  <data name="Arrange_Command_GroupTip" xml:space="preserve">
+    <value>组合对象（Ctrl+G）</value>
+  </data>
+  <data name="Arrange_Command_Ungroup" xml:space="preserve">
+    <value>取消组合</value>
+  </data>
+  <data name="Arrange_Command_UngroupTip" xml:space="preserve">
+    <value>取消组合（Ctrl+Shift+G）</value>
+  </data>
+  <data name="Arrange_Command_Lock" xml:space="preserve">
+    <value>锁定</value>
+  </data>
+  <data name="Arrange_Command_Unlock" xml:space="preserve">
+    <value>解锁</value>
+  </data>
+  <data name="Arrange_Command_MoveToLayer" xml:space="preserve">
+    <value>移动到图层</value>
+  </data>
+  <data name="Arrange_Command_DistributeH" xml:space="preserve">
+    <value>水平分布</value>
+  </data>
+  <data name="Arrange_Command_DistributeV" xml:space="preserve">
+    <value>垂直分布</value>
+  </data>
+  <data name="Arrange_Command_ToLabel" xml:space="preserve">
+    <value>相对于标签</value>
+  </data>
+  <data name="Arrange_Command_NewLayer" xml:space="preserve">
+    <value>新建图层</value>
+  </data>
+  <data name="Arrange_Command_DeleteLayer" xml:space="preserve">
+    <value>删除图层</value>
+  </data>
+  <data name="Arrange_Command_DuplicateLayer" xml:space="preserve">
+    <value>复制</value>
+  </data>
+  <data name="Arrange_Command_HideOthers" xml:space="preserve">
+    <value>隐藏其他图层</value>
+  </data>
+  <data name="Arrange_Command_ShowAll" xml:space="preserve">
+    <value>显示所有图层</value>
+  </data>
+  <data name="Arrange_Command_LockOthers" xml:space="preserve">
+    <value>锁定其他图层</value>
+  </data>
+  <data name="Arrange_Command_UnlockAll" xml:space="preserve">
+    <value>解锁所有图层</value>
+  </data>
+  <data name="Arrange_Command_LayerUp" xml:space="preserve">
+    <value>上移</value>
+  </data>
+  <data name="Arrange_Command_LayerDown" xml:space="preserve">
+    <value>下移</value>
+  </data>
+  <data name="Arrange_Command_MergeDown" xml:space="preserve">
+    <value>向下合并</value>
+  </data>
+  <data name="Arrange_Command_MergeVisible" xml:space="preserve">
+    <value>合并可见且未锁定的图层</value>
+  </data>
+  <data name="Arrange_Tree_Visible" xml:space="preserve">
+    <value>可见（隐藏的对象既不显示也不打印）</value>
+  </data>
+  <data name="Arrange_Tree_Printable" xml:space="preserve">
+    <value>可打印</value>
+  </data>
+  <data name="Arrange_Tree_Locked" xml:space="preserve">
+    <value>已锁定</value>
+  </data>
+  <data name="Arrange_Tree_Layer" xml:space="preserve">
+    <value>图层</value>
+  </data>
+  <data name="Arrange_Tree_LayerVisible" xml:space="preserve">
+    <value>在设计器中可见</value>
+  </data>
+  <data name="Arrange_Tree_LayerPrinted" xml:space="preserve">
+    <value>打印（关闭：仅设计）</value>
+  </data>
+  <data name="Arrange_Tree_LayerLocked" xml:space="preserve">
+    <value>已锁定（对象不可选择）</value>
+  </data>
+  <data name="Arrange_Tree_Expand" xml:space="preserve">
+    <value>展开</value>
+  </data>
+  <data name="Arrange_Tree_Collapse" xml:space="preserve">
+    <value>折叠</value>
+  </data>
+  <data name="Arrange_Layer_DesignOnly" xml:space="preserve">
+    <value>仅设计</value>
+  </data>
+  <data name="Arrange_Layer_Conditional" xml:space="preserve">
+    <value>带打印条件</value>
+  </data>
+  <data name="Arrange_Layer_Count" xml:space="preserve">
+    <value>此图层上的对象：{0}</value>
+  </data>
+  <data name="Arrange_Props_Layer" xml:space="preserve">
+    <value>图层</value>
+  </data>
+  <data name="Arrange_Props_Color" xml:space="preserve">
+    <value>颜色</value>
+  </data>
+  <data name="Arrange_Props_VisibleInDesigner" xml:space="preserve">
+    <value>在设计器中可见</value>
+  </data>
+  <data name="Arrange_Props_LayerLocked" xml:space="preserve">
+    <value>已锁定（对象不可选择）</value>
+  </data>
+  <data name="Arrange_Props_DesignOnly" xml:space="preserve">
+    <value>仅设计（从不打印或导出）</value>
+  </data>
+  <data name="Arrange_Props_Condition" xml:space="preserve">
+    <value>仅在以下情况下打印……</value>
+  </data>
+  <data name="Arrange_Props_ConditionCard" xml:space="preserve">
+    <value>打印条件</value>
+  </data>
+  <data name="Arrange_Props_ConditionHint" xml:space="preserve">
+    <value>仅当比较成立时，才在标签上打印该图层；两侧都可以包含 {{Name}} 之类的占位符。</value>
+  </data>
+  <data name="Arrange_Condition_Left" xml:space="preserve">
+    <value>值</value>
+  </data>
+  <data name="Arrange_Condition_Operator" xml:space="preserve">
+    <value>比较</value>
+  </data>
+  <data name="Arrange_Condition_Right" xml:space="preserve">
+    <value>比较对象</value>
+  </data>
+  <data name="Arrange_Condition_IgnoreCase" xml:space="preserve">
+    <value>忽略大小写</value>
+  </data>
+  <data name="Arrange_Op_Equal" xml:space="preserve">
+    <value>等于</value>
+  </data>
+  <data name="Arrange_Op_NotEqual" xml:space="preserve">
+    <value>不等于</value>
+  </data>
+  <data name="Arrange_Op_Empty" xml:space="preserve">
+    <value>为空</value>
+  </data>
+  <data name="Arrange_Op_NotEmpty" xml:space="preserve">
+    <value>不为空</value>
+  </data>
+  <data name="Arrange_Op_Contains" xml:space="preserve">
+    <value>包含</value>
+  </data>
+  <data name="Arrange_Op_NotContains" xml:space="preserve">
+    <value>不包含</value>
+  </data>
+  <data name="Arrange_Color_None" xml:space="preserve">
+    <value>无</value>
+  </data>
+  <data name="Arrange_Color_Red" xml:space="preserve">
+    <value>红色</value>
+  </data>
+  <data name="Arrange_Color_Orange" xml:space="preserve">
+    <value>橙色</value>
+  </data>
+  <data name="Arrange_Color_Yellow" xml:space="preserve">
+    <value>黄色</value>
+  </data>
+  <data name="Arrange_Color_Green" xml:space="preserve">
+    <value>绿色</value>
+  </data>
+  <data name="Arrange_Color_Blue" xml:space="preserve">
+    <value>蓝色</value>
+  </data>
+  <data name="Arrange_Color_Purple" xml:space="preserve">
+    <value>紫色</value>
+  </data>
+  <data name="Arrange_Color_Gray" xml:space="preserve">
+    <value>灰色</value>
+  </data>
+  <data name="Arrange_Relative_Card" xml:space="preserve">
+    <value>相对位置</value>
+  </data>
+  <data name="Arrange_Relative_Horizontal" xml:space="preserve">
+    <value>水平</value>
+  </data>
+  <data name="Arrange_Relative_Vertical" xml:space="preserve">
+    <value>垂直</value>
+  </data>
+  <data name="Arrange_Relative_Absolute" xml:space="preserve">
+    <value>绝对（X/Y）</value>
+  </data>
+  <data name="Arrange_Relative_Label" xml:space="preserve">
+    <value>标签边缘</value>
+  </data>
+  <data name="Arrange_Relative_Group" xml:space="preserve">
+    <value>组的框</value>
+  </data>
+  <data name="Arrange_Relative_Object" xml:space="preserve">
+    <value>其他对象</value>
+  </data>
+  <data name="Arrange_Relative_Target" xml:space="preserve">
+    <value>对象</value>
+  </data>
+  <data name="Arrange_Relative_Edge" xml:space="preserve">
+    <value>边缘</value>
+  </data>
+  <data name="Arrange_Relative_Offset" xml:space="preserve">
+    <value>距离</value>
+  </data>
+  <data name="Arrange_Relative_Hint" xml:space="preserve">
+    <value>锚点与边缘保持此距离，即使参照对象变大或被隐藏也是如此。</value>
+  </data>
+  <data name="Arrange_Edge_Left" xml:space="preserve">
+    <value>左</value>
+  </data>
+  <data name="Arrange_Edge_Right" xml:space="preserve">
+    <value>右</value>
+  </data>
+  <data name="Arrange_Edge_Top" xml:space="preserve">
+    <value>上</value>
+  </data>
+  <data name="Arrange_Edge_Bottom" xml:space="preserve">
+    <value>下</value>
+  </data>
+  <data name="Arrange_Group_Count" xml:space="preserve">
+    <value>组中的对象：{0}</value>
+  </data>
+  <data name="Arrange_Group_Enter" xml:space="preserve">
+    <value>编辑成员</value>
+  </data>
+  <data name="Arrange_Group_ScaleHint" xml:space="preserve">
+    <value>更改大小会缩放组中的所有对象。</value>
+  </data>
+</root>

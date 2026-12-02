@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<!-- Maschinell vorübersetzt (Claude, 2026-11-28), noch nicht gegengelesen. -->
+<policyDefinitionResources xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" revision="1.0" schemaVersion="1.0" xmlns="http://schemas.microsoft.com/GroupPolicy/2006/07/PolicyDefinitions">
+  <displayName>Plakette</displayName>
+  <description>Stratégies pour Plakette (ICT Baden GmbH).</description>
+  <resources>
+    <stringTable>
+      <string id="Cat_ICTBaden">ICT Baden</string>
+      <string id="Cat_Plakette">Plakette</string>
+      <string id="Cat_General">Général</string>
+      <string id="Cat_Folders">Dossiers</string>
+      <string id="Cat_Printing">Impression</string>
+      <string id="Cat_Functions">Fonctions</string>
+      <string id="Cat_Privacy">Confidentialité et mises à jour</string>
+      <string id="Cat_Links">Liens d’aide</string>
+      <string id="Supported">Plakette 1.0 ou ultérieur</string>
+      <string id="CheckForUpdates">Vérification de version</string>
+      <string id="CheckForUpdates_Help">Activée : au démarrage, Plakette demande le numéro de version le plus récent. Désactivée : la vérification est désactivée et son interrupteur masqué. Non configurée : les utilisateurs décident (désactivée par défaut). Plakette n’envoie jamais de données sur l’utilisateur ou l’ordinateur et ne télécharge jamais rien.</string>
+      <string id="UpdateFeedUrl">Adresse de la vérification de version</string>
+      <string id="UpdateFeedUrl_Help">Une adresse https d’un flux propre : JSON avec "version" et "url" (ou le format des versions GitHub). Vide : les versions du dépôt Plakette.</string>
+      <string id="AllowUnprotectedSecrets">Valeurs secrètes sans trousseau</string>
+      <string id="AllowUnprotectedSecrets_Help">Désactivée : sans trousseau système (Linux), les valeurs secrètes ne sont conservées que jusqu’à la fermeture au lieu d’un fichier lisible par le seul utilisateur. Windows utilise toujours DPAPI.</string>
+      <string id="Language">Langue</string>
+      <string id="Language_Help">Fixe la langue de Plakette pour tous les utilisateurs.</string>
+      <string id="Language_en">Anglais</string>
+      <string id="Language_de">Allemand</string>
+      <string id="Language_es">Espagnol</string>
+      <string id="Language_fr">Français</string>
+      <string id="Language_zh">Chinois (simplifié)</string>
+      <string id="Unit">Unité de mesure</string>
+      <string id="Unit_Help">Millimètres ou pouces dans les règles et propriétés ; les étiquettes sont toujours enregistrées en millimètres.</string>
+      <string id="Unit_mm">Millimètres</string>
+      <string id="Unit_inch">Pouces</string>
+      <string id="Theme">Thème</string>
+      <string id="Theme_Help">Clair, sombre ou selon le système.</string>
+      <string id="Theme_system">Comme le système</string>
+      <string id="Theme_light">Clair</string>
+      <string id="Theme_dark">Sombre</string>
+      <string id="ShowStartPage">Commencer par la page Accueil</string>
+      <string id="ShowStartPage_Help">Désactivée : sans fichier, Plakette commence directement par une nouvelle étiquette dans le Concepteur.</string>
+      <string id="SingleInstance">Un seul Plakette à la fois</string>
+      <string id="SingleInstance_Help">Activée : un fichier ouvert pendant que Plakette tourne va au Plakette ouvert du même utilisateur.</string>
+      <string id="OpenInNewWindow">Chaque étiquette dans sa propre fenêtre</string>
+      <string id="OpenInNewWindow_Help">Activée : Nouveau et Ouvrir lancent une fenêtre Plakette distincte si une étiquette est déjà ouverte.</string>
+      <string id="LabelsFolder">Dossier des étiquettes</string>
+      <string id="Folder_Help">Où s’ouvrent les boîtes de dialogue et où chercher les fichiers liés manquants. Les variables d’environnement comme %USERPROFILE% sont développées.</string>
+      <string id="PicturesFolder">Dossier des images</string>
+      <string id="DatabaseFolder">Dossier des bases de données</string>
+      <string id="FormsFolder">Dossier des formulaires</string>
+      <string id="AllowStoreInPrinter">Stockage dans l’imprimante</string>
+      <string id="AllowStoreInPrinter_Help">Désactivée : étiquettes, graphiques et polices ne sont jamais stockés dans l’imprimante (devices.allowStore).</string>
+      <string id="ConfirmPrintAbove">Confirmer les gros travaux</string>
+      <string id="ConfirmPrintAbove_Help">Plakette demande avant d’imprimer plus d’étiquettes que cela (0 = jamais).</string>
+      <string id="Printers">Imprimantes</string>
+      <string id="Printers_Help">Les imprimantes configurées sous forme de liste JSON comme dans einstellungen.json, p. ex. [{"Id":"p1","Name":"Entrepôt","Kind":"Network","Address":"192.168.1.50","Dpi":203}].</string>
+      <string id="DefaultPrinterId">Imprimante par défaut</string>
+      <string id="DefaultPrinterId_Help">L’Id de l’une des imprimantes.</string>
+      <string id="DisabledFeatures">Fonctions désactivées</string>
+      <string id="DisabledFeatures_Help">ID séparés par des virgules, p. ex. object.rfid, database.odbc, function.formula, print.store, print.file, print.network. Les étiquettes qui les utilisent ne peuvent être ni créées ni ouvertes.</string>
+      <string id="Links_UserGuide">Lien : guide de l’utilisateur</string>
+      <string id="Link_Help">Une adresse https propre pour ce lien dans l’aide et sur la page Accueil (p. ex. l’intranet).</string>
+      <string id="Links_Training">Lien : formation</string>
+      <string id="Links_KnowledgeBase">Lien : base de connaissances</string>
+      <string id="Links_Support">Lien : assistance technique</string>
+      <string id="Links_HomePage">Lien : page d’accueil</string>
+      <string id="CompanyStockCatalog">Catalogue d’étiquettes de l’entreprise</string>
+      <string id="CompanyStockCatalog_Help">Chemin d’un fichier de catalogue (JSON, format plakette-label-catalog), généralement sur un partage. Ses entrées apparaissent comme catalogue de l’entreprise dans l’assistant de nouvelle étiquette et dans les propriétés de l’étiquette ; les utilisateurs ne peuvent pas les modifier.</string>
+      <string id="Cat_Library">Bibliothèque et exploitation</string>
+      <string id="OperatorMode">Mode opérateur</string>
+      <string id="OperatorMode_Help">Impose le mode opérateur : tout autorisé, modifier et imprimer sans enregistrer, lecture seule (afficher et imprimer) ou impression seule (sans concepteur) pour les postes d’impression (operator.mode).</string>
+      <string id="OperatorMode_Full">Tout autorisé</string>
+      <string id="OperatorMode_NoSave">Modifier et imprimer, sans enregistrer</string>
+      <string id="OperatorMode_ReadOnly">Lecture seule</string>
+      <string id="OperatorMode_PrintOnly">Impression seule</string>
+      <string id="LibraryFolders">Bibliothèques de modèles</string>
+      <string id="LibraryFolders_Help">Dossiers des bibliothèques de modèles (locaux ou UNC), séparés par des virgules ; le premier est la bibliothèque par défaut (library.folders).</string>
+      <string id="LibraryRequireCheckOut">Modifier les modèles uniquement après extraction</string>
+      <string id="LibraryRequireCheckOut_Help">Activé : les modèles d’une bibliothèque s’ouvrent en lecture seule jusqu’à leur extraction (library.requireCheckOut).</string>
+      <string id="FormActionsStartPrograms">Formulaires : lancer des programmes</string>
+      <string id="FormActionsStartPrograms_Help">Actions de formulaire qui lancent des programmes ou ouvrent des documents : demander, autoriser ou jamais.</string>
+      <string id="FormActionsWriteFiles">Formulaires : écrire des fichiers</string>
+      <string id="FormActionsWriteFiles_Help">Actions de formulaire qui écrivent ou suppriment des fichiers : demander, autoriser ou jamais.</string>
+      <string id="FormActionsNetwork">Formulaires : accès au réseau</string>
+      <string id="FormActionsNetwork_Help">Actions de formulaire avec accès au réseau (TCP/IP, HTTP, services web, état de l'imprimante) : demander, autoriser ou jamais.</string>
+      <string id="FormActionsPrinter">Formulaires : modifier les imprimantes</string>
+      <string id="FormActionsPrinter_Help">Actions de formulaire qui modifient les imprimantes, envoient des commandes ou enregistrent dans l'imprimante : demander, autoriser ou jamais.</string>
+      <string id="FormActionsDevices">Formulaires : appareils</string>
+      <string id="FormActionsDevices_Help">Actions de formulaire avec ports série : demander, autoriser ou jamais.</string>
+      <string id="FormActionsDatabases">Formulaires : modifier des bases de données</string>
+      <string id="FormActionsDatabases_Help">Actions de formulaire qui modifient des bases de données (SQL) : demander, autoriser ou jamais.</string>
+      <string id="PrintStationFolder">Poste d'impression : modèles validés</string>
+      <string id="PrintStationFolder_Help">Le poste d'impression ne propose que les étiquettes de ce dossier.</string>
+      <string id="FormActions_confirm">Demander à l'opérateur</string>
+      <string id="FormActions_allow">Autoriser</string>
+      <string id="FormActions_deny">Jamais</string>
+      <string id="Cat_Security">Sécurité</string>
+      <string id="RemoteFiles">Fichiers sur d’autres ordinateurs</string>
+      <string id="RemoteFiles_Help">Fichiers sur d’autres ordinateurs cités par un document (chemins UNC, lecteurs réseau connectés, liens vers eux) – images, fichiers liés, sources de données, actions de formulaires : demander une fois par ordinateur et par session, toujours ouvrir ou jamais (files.remote). Les miniatures ne les ouvrent jamais. Ouvrir un tel fichier peut envoyer l’identification Windows à cet ordinateur.</string>
+      <string id="RemoteFiles_Ask">Demander</string>
+      <string id="RemoteFiles_Allow">Toujours ouvrir</string>
+      <string id="RemoteFiles_Deny">Jamais</string>
+      <string id="TrustedFileHosts">Ordinateurs de confiance pour les fichiers</string>
+      <string id="TrustedFileHosts_Help">Noms d’ordinateurs séparés par des virgules (p. ex. fileserver, fileserver.example.local) dont les fichiers s’ouvrent sans demander (files.trustedHosts).</string>
+      <string id="AllowUnencryptedDatabases">Serveurs de bases de données sans TLS vérifié</string>
+      <string id="AllowUnencryptedDatabases_Help">Activé : les connexions aux serveurs de bases de données sur d’autres ordinateurs peuvent aussi fonctionner sans TLS avec vérification du certificat et du nom (database.allowUnencrypted). Désactivé ou non configuré : TLS avec vérification. Un fichier d’étiquette ne peut jamais le modifier.</string>
+      <string id="ApproverKeys">Clés de validation (ancres de confiance)</string>
+      <string id="ApproverKeys_Help">Clés publiques des valideurs séparées par des virgules (Base64, ECDSA P-256), créées avec « approval-key create ». Avec des clés, seules les validations signées avec l’une d’elles comptent pour le verrou de validation (production.approverKeys). Uniquement en stratégie ordinateur ; une valeur dans les paramètres de l’utilisateur n’est jamais utilisée.</string>
+      <string id="Supported03">Plakette 1.0 ou ultérieur</string>
+      <string id="Cat_Ai">Assistants IA</string>
+      <string id="AiEnabled">Assistants IA (MCP)</string>
+      <string id="AiEnabled_Help">Activée ou non configurée : les assistants IA comme Claude Code peuvent piloter Plakette par son serveur MCP (Plakette.exe mcp), dans le cadre des autres stratégies IA (ai.enabled, activée par défaut). Désactivée : chaque outil IA répond « désactivé par l’organisation » et l’application n’accepte aucune connexion en direct. Ces commutateurs sont des garde-fous, pas une frontière de sécurité : un assistant qui peut lancer des programmes peut aussi appeler la ligne de commande.</string>
+      <string id="AiAllowWrite">Assistants IA : enregistrer et exporter</string>
+      <string id="AiAllowWrite_Help">Activée ou non configurée : les assistants IA peuvent enregistrer des étiquettes et les exporter dans des fichiers, uniquement dans les dossiers autorisés (ai.allowWrite, activée par défaut). Désactivée : ils ne modifient qu’en mémoire.</string>
+      <string id="AiFolders">Assistants IA : dossiers d’écriture</string>
+      <string id="AiFolders_Help">Dossiers absolus séparés par des virgules dans lesquels les assistants IA peuvent écrire (ai.folders). Non configurée ou vide : le dossier des étiquettes des paramètres (s’il est défini), un dossier plakette-ki de l’utilisateur et le dossier de projet de Claude Code. Les dossiers sur d’autres ordinateurs nécessitent aussi « Ordinateurs de confiance pour les fichiers ».</string>
+      <string id="AiReadData">Assistants IA : lire le contenu des bases de données</string>
+      <string id="AiReadData_Help">Activée : les assistants IA peuvent lire les enregistrements des bases de données et le texte des fichiers liés (« Lier à un fichier » avec contenu texte) pour les aperçus, les valeurs résolues et l’impression (ai.readData). Même dans ce cas, un fichier texte lié n’est lu qu’avec un nom fixe (sans espaces réservés), une extension de texte (.txt, .csv, .tsv, .prn, .zpl) et hors des dossiers cachés ; les fichiers de base de données nécessitent l’extension de leur type. Désactivée ou non configurée : ils ne voient que la structure et les espaces réservés.</string>
+      <string id="AiAllowPrint">Assistants IA : imprimer</string>
+      <string id="AiAllowPrint_Help">Activée : les assistants IA peuvent imprimer et demander leur état aux imprimantes, au maximum le nombre d’étiquettes ci-dessous par impression et avec une confirmation de l’utilisateur dans Claude Code (ai.allowPrint). Désactivée ou non configurée : pas d’impression par les assistants IA.</string>
+      <string id="AiMaxQuantity">Assistants IA : nombre maximal d’étiquettes par impression</string>
+      <string id="AiMaxQuantity_Help">Nombre maximal d’étiquettes (quantité × copies ; pour une étiquette avec enregistrement, les étiquettes de cet enregistrement × copies) qu’une impression par un assistant IA peut produire, de 1 à 1 000 000 (ai.maxQuantity, 10 par défaut). Les travaux plus grands sont refusés ; imprimer davantage n’est possible que dans l’application.</string>
+      <string id="AiLive">Assistants IA : connexion en direct à l’application</string>
+      <string id="AiLive_Help">Activée : l’application en cours accepte les connexions des assistants IA du même utilisateur après un consentement par session (ai.live). Désactivée ou non configurée : pas de connexion en direct.</string>
+    </stringTable>
+    <presentationTable>
+      <presentation id="UpdateFeedUrl"><textBox refId="UpdateFeedUrl"><label>Valeur</label></textBox></presentation>
+      <presentation id="Language"><dropdownList refId="Language" defaultItem="0">Langue</dropdownList></presentation>
+      <presentation id="Unit"><dropdownList refId="Unit" defaultItem="0">Unité de mesure</dropdownList></presentation>
+      <presentation id="Theme"><dropdownList refId="Theme" defaultItem="0">Thème</dropdownList></presentation>
+      <presentation id="LabelsFolder"><textBox refId="LabelsFolder"><label>Valeur</label></textBox></presentation>
+      <presentation id="PicturesFolder"><textBox refId="PicturesFolder"><label>Valeur</label></textBox></presentation>
+      <presentation id="DatabaseFolder"><textBox refId="DatabaseFolder"><label>Valeur</label></textBox></presentation>
+      <presentation id="FormsFolder"><textBox refId="FormsFolder"><label>Valeur</label></textBox></presentation>
+      <presentation id="ConfirmPrintAbove"><decimalTextBox refId="ConfirmPrintAbove" defaultValue="1000">Étiquettes</decimalTextBox></presentation>
+      <presentation id="Printers"><textBox refId="Printers"><label>Valeur</label></textBox></presentation>
+      <presentation id="DefaultPrinterId"><textBox refId="DefaultPrinterId"><label>Valeur</label></textBox></presentation>
+      <presentation id="DisabledFeatures"><textBox refId="DisabledFeatures"><label>Valeur</label></textBox></presentation>
+      <presentation id="Links_UserGuide"><textBox refId="Links_UserGuide"><label>Valeur</label></textBox></presentation>
+      <presentation id="Links_Training"><textBox refId="Links_Training"><label>Valeur</label></textBox></presentation>
+      <presentation id="Links_KnowledgeBase"><textBox refId="Links_KnowledgeBase"><label>Valeur</label></textBox></presentation>
+      <presentation id="Links_Support"><textBox refId="Links_Support"><label>Valeur</label></textBox></presentation>
+      <presentation id="Links_HomePage"><textBox refId="Links_HomePage"><label>Valeur</label></textBox></presentation>
+      <presentation id="CompanyStockCatalog"><textBox refId="CompanyStockCatalog"><label>Chemin</label></textBox></presentation>
+      <presentation id="OperatorMode"><dropdownList refId="OperatorMode" defaultItem="0">Mode opérateur</dropdownList></presentation>
+      <presentation id="LibraryFolders"><textBox refId="LibraryFolders"><label>Valeur</label></textBox></presentation>
+      <presentation id="FormActionsStartPrograms"><dropdownList refId="FormActionsStartPrograms" defaultItem="0">Formulaires : lancer des programmes</dropdownList></presentation>
+      <presentation id="FormActionsWriteFiles"><dropdownList refId="FormActionsWriteFiles" defaultItem="0">Formulaires : écrire des fichiers</dropdownList></presentation>
+      <presentation id="FormActionsNetwork"><dropdownList refId="FormActionsNetwork" defaultItem="0">Formulaires : accès au réseau</dropdownList></presentation>
+      <presentation id="FormActionsPrinter"><dropdownList refId="FormActionsPrinter" defaultItem="0">Formulaires : modifier les imprimantes</dropdownList></presentation>
+      <presentation id="FormActionsDevices"><dropdownList refId="FormActionsDevices" defaultItem="0">Formulaires : appareils</dropdownList></presentation>
+      <presentation id="FormActionsDatabases"><dropdownList refId="FormActionsDatabases" defaultItem="0">Formulaires : modifier des bases de données</dropdownList></presentation>
+      <presentation id="PrintStationFolder"><textBox refId="PrintStationFolder"><label>Valeur</label></textBox></presentation>
+      <presentation id="RemoteFiles"><dropdownList refId="RemoteFiles" defaultItem="0">Fichiers sur d’autres ordinateurs</dropdownList></presentation>
+      <presentation id="TrustedFileHosts"><textBox refId="TrustedFileHosts"><label>Valeur</label></textBox></presentation>
+      <presentation id="ApproverKeys"><textBox refId="ApproverKeys"><label>Valeur</label></textBox></presentation>
+      <presentation id="AiFolders"><textBox refId="AiFolders"><label>Dossiers</label></textBox></presentation>
+      <presentation id="AiMaxQuantity"><decimalTextBox refId="AiMaxQuantity" defaultValue="10">Étiquettes</decimalTextBox></presentation>
+    </presentationTable>
+  </resources>
+</policyDefinitionResources>

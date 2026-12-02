@@ -1,0 +1,1258 @@
+{
+  "formatVersion": 2,
+  "labels": [
+    {
+      "id": "etikett",
+      "name": "Versand",
+      "description": "Versandetikett",
+      "author": "ICT",
+      "comments": "Test",
+      "revision": 3,
+      "originalFileName": "alt.lbl",
+      "originalTimestamp": "2026-11-28T10:00:00Z",
+      "stockId": "100x50",
+      "printFormId": "start",
+      "storeFormId": "start",
+      "setup": {
+        "widthMm": 101.6,
+        "heightMm": 152.4,
+        "dpi": 300,
+        "media": "blackMark",
+        "darkness": 25,
+        "speedIps": 4,
+        "rotate180": true,
+        "offsetXMm": 1.5,
+        "offsetYMm": 2,
+        "topShiftMm": -1,
+        "leftShiftMm": 0.5,
+        "displayUnit": "inch",
+        "printMode": "cutter",
+        "layout": {
+          "columns": 2,
+          "rows": 3,
+          "horizontalGapMm": 2,
+          "verticalGapMm": 3,
+          "marginLeftMm": 1,
+          "marginTopMm": 1,
+          "marginRightMm": 1,
+          "marginBottomMm": 1,
+          "order": "vertical",
+          "startCorner": "bottomRight",
+          "cornerRadiusXMm": 2,
+          "cornerRadiusYMm": 2
+        },
+        "paper": {
+          "kind": "sheet",
+          "formatName": "A4",
+          "widthMm": 210,
+          "heightMm": 297,
+          "orientation": "landscape",
+          "epsonMediaType": "matt",
+          "borderless": true
+        },
+        "variableLength": {
+          "bottomGapMm": 3,
+          "headOffsetMm": 1,
+          "tailOffsetMm": 2,
+          "minHeightMm": 20,
+          "maxHeightMm": 300
+        },
+        "cutter": {
+          "mode": "onVariableChange",
+          "count": 5,
+          "variableName": "Artikel",
+          "condition": {
+            "left": "{Artikel}",
+            "operator": "notEmpty"
+          },
+          "cutAfterLast": false
+        },
+        "background": {
+          "color": "#FFEEEEEE",
+          "imageBase64": "iVBORw0KGgo=",
+          "imagePath": "bg.png",
+          "assetId": "0123abcd",
+          "print": true,
+          "fit": "center",
+          "rotation": 90,
+          "ditherMode": "ordered",
+          "threshold": 100,
+          "mirrorHorizontal": true,
+          "mirrorVertical": true,
+          "page": 3,
+          "colorize": true,
+          "imageColor": "#FF112233"
+        },
+        "printer": {
+          "printerId": "p1",
+          "printerName": "Zebra ZT411",
+          "driverName": "ZDesigner",
+          "useDefaultPrinter": true,
+          "ignoreStoredSettings": true,
+          "language": "epl2",
+          "driverData": "AAEC",
+          "driverDataFormat": "import",
+          "wholeLabelAsGraphic": true,
+          "options": {
+            "advancedInterface": "true"
+          }
+        },
+        "zplBefore": {
+          "code": "^MD10"
+        },
+        "zplAfter": {
+          "enabled": false,
+          "code": "^XB"
+        },
+        "print": {
+          "sendIdenticalAsCopies": false,
+          "mergeGraphics": "allExceptCounters",
+          "recall": {
+            "storage": "flash",
+            "name": "VERSAND",
+            "internalElementsOnly": false,
+            "storeGraphics": true,
+            "storeFonts": true,
+            "comments": true,
+            "recallStorage": "ram"
+          },
+          "jobName": "Versand",
+          "outputFile": "out.zpl",
+          "appendToFile": true,
+          "synchronous": true,
+          "abortOnFontSubstitution": true,
+          "duplex": "duplex",
+          "rotateBack": true,
+          "batch": {
+            "mode": "fixedCount",
+            "count": 10,
+            "variableName": "Artikel",
+            "action": "pause"
+          },
+          "graphicCompression": "z64",
+          "variablesRequireElements": true,
+          "reverseOrder": true,
+          "pauseEvery": 50
+        },
+        "alternativePrinters": [
+          {
+            "printerName": "Ersatz"
+          }
+        ]
+      },
+      "variables": [
+        {
+          "type": "prompt",
+          "name": "Artikel",
+          "description": "Nummer",
+          "sampleValue": "4711",
+          "allowed": "custom",
+          "customCharacters": "0123456789X",
+          "maxLength": 13,
+          "minLength": 2,
+          "fixedLength": true,
+          "minimum": "1",
+          "maximum": "9999999999999",
+          "prefix": "A-",
+          "suffix": "-Z",
+          "padding": "left",
+          "padCharacter": "0",
+          "multiline": {
+            "lines": 2,
+            "lineLength": 20,
+            "wordWrap": false
+          },
+          "culture": "de-DE",
+          "rememberLastValue": true,
+          "mask": "**-**",
+          "maskCharacter": "#",
+          "enabled": false,
+          "valueFrom": "Firma",
+          "zplBefore": {
+            "code": "^FX vor"
+          },
+          "zplAfter": {
+            "code": "^FX nach"
+          },
+          "onChange": [
+            {
+              "type": "setVariable",
+              "id": "c1"
+            }
+          ],
+          "prompt": "Artikelnummer?",
+          "defaultValue": "4711",
+          "required": true,
+          "askAtPrint": false,
+          "promptOrder": 2,
+          "dataType": "currency",
+          "inputFormat": "dd.MM.yyyy",
+          "outputFormat": "yyyy-MM-dd",
+          "inputNumberFormat": {
+            "decimalSeparator": ",",
+            "decimals": 2,
+            "useThousandsSeparator": true,
+            "thousandsSeparator": ".",
+            "currencySymbol": "€",
+            "positivePattern": "n $",
+            "negativePattern": "-n $"
+          },
+          "outputNumberFormat": {
+            "decimals": 0
+          },
+          "choices": [
+            "4711",
+            "0815"
+          ],
+          "choicesOnly": true,
+          "serialInput": {
+            "port": {
+              "portName": "COM3",
+              "baudRate": 4800,
+              "dataBits": 7,
+              "stopBits": "two",
+              "parity": "even",
+              "handshake": "xOnXOff",
+              "ignorePortSettings": true
+            },
+            "readAtPrint": false,
+            "initData": "<ESC>@",
+            "pollData": "W<CR>",
+            "pollIntervalMs": 500,
+            "startText": "ST,",
+            "stopText": "kg",
+            "endText": "<CR><LF>",
+            "includeEndText": true,
+            "characterCount": 12,
+            "idleMs": 200,
+            "timeoutMs": 3000,
+            "filterStart": 2,
+            "filterEnd": 9,
+            "trim": false
+          }
+        },
+        {
+          "type": "counter",
+          "name": "Zähler",
+          "start": -5,
+          "startText": "A00",
+          "step": -2,
+          "repeatEach": 3,
+          "digits": 6,
+          "promptForStart": true,
+          "mode": "smart",
+          "rolloverAtLimits": true,
+          "resetOnChangeOf": "Artikel",
+          "dateReset": {
+            "kind": "weekday",
+            "day": 1,
+            "time": "06:00:00"
+          },
+          "printerCounter": "ifSupported"
+        },
+        {
+          "type": "datetime",
+          "name": "MHD",
+          "format": "yyyy-MM-dd",
+          "kind": "date",
+          "offsetDays": 30,
+          "offsetMonths": 1,
+          "offsetYears": 1,
+          "offsetHours": 2,
+          "offsetMinutes": 3,
+          "offsetSeconds": 4,
+          "printerClock": "always",
+          "timeZone": "Europe/Berlin"
+        },
+        {
+          "type": "constant",
+          "name": "Firma",
+          "value": "ICT Baden"
+        },
+        {
+          "type": "special",
+          "name": "Nummer",
+          "value": "quantity"
+        },
+        {
+          "type": "global",
+          "name": "Global",
+          "globalName": "Seriennummer"
+        }
+      ],
+      "functions": [
+        {
+          "type": "concatenate",
+          "name": "Kette",
+          "description": "Teile",
+          "isPrivate": true,
+          "parts": [
+            "{Artikel}",
+            "-",
+            "{Firma}"
+          ],
+          "separator": "<CR><LF>",
+          "ignoreEmpty": true
+        },
+        {
+          "type": "substring",
+          "name": "Teil",
+          "input": "{Artikel}",
+          "mode": "delimited",
+          "offset": 1,
+          "length": 3,
+          "delimiter": ";",
+          "qualifier": "'",
+          "fieldNumber": 2
+        },
+        {
+          "type": "linear",
+          "name": "Preis",
+          "input": "{Artikel}",
+          "operation": "divideSubtract",
+          "factor": 1.19,
+          "addend": 0.5,
+          "outputFormat": {
+            "decimals": 2
+          }
+        },
+        {
+          "type": "dateOffset",
+          "name": "Verfall",
+          "input": "{MHD}",
+          "inputFormat": "yyyy-MM-dd",
+          "days": "{Artikel}",
+          "months": "1",
+          "years": "2",
+          "outputFormat": "dd.MM.yy"
+        },
+        {
+          "type": "gs1",
+          "name": "Gs1",
+          "elements": [
+            {
+              "ai": "01",
+              "value": "0401234567890",
+              "autoCheckDigit": true
+            },
+            {
+              "ai": "3103",
+              "value": "{Artikel}",
+              "multiplier": 1000
+            }
+          ],
+          "leftBracket": "[",
+          "rightBracket": "]",
+          "output": "digitalLink",
+          "digitalLinkBase": "https://example.org"
+        },
+        {
+          "type": "hibc",
+          "name": "Hibc",
+          "version": "v26",
+          "mode": "secondary",
+          "secondaryFormat": "plusDollarPlus",
+          "dateFormat": "yyyymmdd",
+          "labelerId": "A123",
+          "product": "P1",
+          "unitOfMeasure": "0",
+          "quantity": "5",
+          "date": "{MHD}",
+          "lot": "L1",
+          "serial": "S1",
+          "productionDate": "{MHD}",
+          "primaryFunction": "Gs1"
+        },
+        {
+          "type": "mh10",
+          "name": "Mh10",
+          "elements": [
+            {
+              "identifier": "1P",
+              "value": "{Artikel}"
+            }
+          ],
+          "useShortTitles": true
+        },
+        {
+          "type": "transferSyntax",
+          "name": "Transfer",
+          "blocks": [
+            {
+              "format": "x12",
+              "version": "004010",
+              "release": "1",
+              "edition": "2",
+              "bytes": "10",
+              "dataType": "b",
+              "compression": "z",
+              "elements": [
+                "{Mh10}"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "nfc",
+          "name": "Ndef",
+          "records": [
+            {
+              "kind": "smartPoster",
+              "uri": "https://example.org",
+              "text": "x",
+              "language": "de",
+              "utf16": true,
+              "titles": [
+                {
+                  "language": "de",
+                  "text": "Titel"
+                }
+              ],
+              "action": "open",
+              "typeName": "text/html",
+              "size": 10,
+              "typeNameFormat": "mime",
+              "payload": "00",
+              "payloadIsHex": true,
+              "deviceAddress": "00:11:22:33:44:55",
+              "localName": "Drucker",
+              "deviceClass": "000000",
+              "serviceClasses": "0011",
+              "majorVersion": 2,
+              "minorVersion": 0,
+              "securePairing": true
+            }
+          ],
+          "includeCapabilityContainer": true
+        },
+        {
+          "type": "formula",
+          "name": "Formel",
+          "expression": "[Artikel] & \"-\""
+        },
+        {
+          "type": "fileLink",
+          "name": "Datei",
+          "fileName": "{Artikel}.txt",
+          "encoding": "utf16BigEndian",
+          "content": "graphic"
+        },
+        {
+          "type": "objectLink",
+          "name": "Kopie",
+          "objectId": "0000000a"
+        },
+        {
+          "type": "maxiCode",
+          "name": "Maxi",
+          "mode": 3,
+          "structured": false,
+          "postalCodeType": "sixAlphanumeric",
+          "postalCode": "76131",
+          "postalCodeExtension": "1",
+          "countryCode": "276",
+          "serviceClass": "001",
+          "transportHeader": "01",
+          "trackingNumber": "1Z",
+          "scac": "UPSN",
+          "accountNumber": "1",
+          "pickupDay": "1",
+          "shipmentId": "1",
+          "packageOf": "1/1",
+          "weight": "1",
+          "addressValidation": "Y",
+          "address": "Weg 1",
+          "city": "Karlsruhe",
+          "state": "BW",
+          "unstructuredData": "x"
+        },
+        {
+          "type": "intelligentMail",
+          "name": "Imb",
+          "structured": false,
+          "barcodeId": "00",
+          "serviceType": "700",
+          "mailerId": "123456",
+          "serialNumber": "12345",
+          "routingCode": "12345",
+          "unstructuredData": "x"
+        },
+        {
+          "type": "epc",
+          "name": "Epc",
+          "scheme": "sscc96",
+          "filter": 2,
+          "fields": {
+            "companyPrefix": "4012345",
+            "serial": "{Zähler}"
+          }
+        }
+      ],
+      "databases": [
+        {
+          "name": "Artikel_DB",
+          "description": "Stammdaten",
+          "kind": "sqlServer",
+          "connection": {
+            "filePath": "daten.csv",
+            "dsn": "dsn",
+            "server": "sql01",
+            "port": 1433,
+            "database": "erp",
+            "userName": "label",
+            "authentication": "credentialStore",
+            "credentialKey": "plakette/erp",
+            "parameters": {
+              "Encrypt": "true"
+            },
+            "timeoutSeconds": 20
+          },
+          "textFile": {
+            "encoding": "windows1252",
+            "structure": "fixedWidth",
+            "delimiter": ";",
+            "qualifier": "",
+            "headerRow": false,
+            "startRow": 2,
+            "codePage": 850
+          },
+          "tables": [
+            {
+              "name": "dbo.Artikel",
+              "fields": [
+                {
+                  "name": "Nummer",
+                  "column": "dbo.Artikel.Nr",
+                  "type": "number",
+                  "length": 10,
+                  "offset": 0,
+                  "width": 10,
+                  "include": false,
+                  "dateFormat": "yyyy",
+                  "nativeType": "int"
+                }
+              ]
+            }
+          ],
+          "query": "SELECT * FROM dbo.Artikel WHERE Nr = @nr",
+          "queryParameters": [
+            {
+              "name": "nr",
+              "value": "{Artikel}"
+            }
+          ],
+          "filter": {
+            "logic": "or",
+            "negate": true,
+            "conditions": [
+              {
+                "field": "Nummer",
+                "operator": "greaterOrEqual",
+                "value": "{Artikel}"
+              }
+            ],
+            "groups": [
+              {
+                "logic": "xor",
+                "conditions": [
+                  {
+                    "field": "Nummer",
+                    "operator": "isEmpty"
+                  }
+                ]
+              }
+            ]
+          },
+          "sort": [
+            {
+              "field": "Nummer",
+              "descending": true
+            }
+          ],
+          "records": {
+            "mode": "selected",
+            "showAtPrint": true,
+            "skip": 1,
+            "copiesPerRecord": "{Artikel_DB.Nummer}",
+            "copiesChangeableAtPrint": true,
+            "sameRecordForJob": true,
+            "collect": {
+              "spanLabels": true,
+              "limit": 5,
+              "delimiter": "; "
+            }
+          },
+          "searchField": "Nummer",
+          "previewLimit": 50,
+          "needsReconnect": true,
+          "reconnectHint": "Zugang neu eingeben"
+        },
+        {
+          "name": "Lager",
+          "tables": [
+            {
+              "fields": [
+                {
+                  "name": "Nummer"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "databaseLinks": [
+        {
+          "master": "Artikel_DB",
+          "masterField": "Nummer",
+          "detail": "Lager",
+          "detailField": "Nummer"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Vorderseite",
+          "layers": [
+            {
+              "id": "grund",
+              "name": "Grund",
+              "color": "#FF0000",
+              "locked": true
+            },
+            {
+              "id": "entwurf",
+              "name": "Entwurf",
+              "visibleInDesigner": false,
+              "designOnly": true,
+              "printCondition": {
+                "left": "{Artikel}",
+                "right": "4711",
+                "ignoreCase": true,
+                "formula": "[Artikel] = \"4711\""
+              }
+            }
+          ],
+          "items": [
+            {
+              "type": "text",
+              "id": "0000000a",
+              "name": "Titel",
+              "description": "Kopfzeile",
+              "x": 5,
+              "y": 6.25,
+              "angle": 90,
+              "anchor": "center",
+              "relativeX": {
+                "reference": "object",
+                "objectId": "0000000b",
+                "edge": "right",
+                "offsetMm": 2
+              },
+              "relativeY": {
+                "edge": "bottom",
+                "offsetMm": -3
+              },
+              "layerId": "grund",
+              "visible": false,
+              "printable": false,
+              "locked": true,
+              "condition": {
+                "left": "{Artikel}",
+                "operator": "contains",
+                "right": "47"
+              },
+              "keepAspectRatio": true,
+              "printMode": "alwaysGraphic",
+              "inverted": true,
+              "color": "#FF123456",
+              "sampleValue": "Probe",
+              "rules": {
+                "allowed": "hexadecimal",
+                "customCharacters": "AB",
+                "maxLength": 10,
+                "minLength": 1,
+                "fixedLength": true,
+                "mask": "**-**",
+                "maskCharacter": "#"
+              },
+              "clip": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 1,
+                  "y": 2
+                }
+              ],
+              "fieldZpl": {
+                "code": "^FPH"
+              },
+              "content": "Art. {Artikel}\nZeile 2 {{x}}",
+              "font": "graphic",
+              "printerFont": "D",
+              "fontHeightMm": 7.5,
+              "fontWidthMm": 6,
+              "fontFamily": "DejaVu Sans",
+              "bold": true,
+              "italic": true,
+              "underline": true,
+              "strikeout": true,
+              "characterSpacingMm": 0.2,
+              "lineSpacingMm": 0.5,
+              "alignment": "center",
+              "mirror": true,
+              "rightToLeft": true,
+              "stacked": true,
+              "readFromTag": {
+                "source": "tagId",
+                "format": "ascii",
+                "start": 2,
+                "length": 4,
+                "unit": "blocks",
+                "preview": "????"
+              },
+              "fontScalePercent": 150,
+              "boxWidthMm": 80,
+              "maxLines": 3,
+              "autoFit": "fontSize",
+              "autoFitMinFontMm": 2,
+              "autoFitMinScalePercent": 50
+            },
+            {
+              "type": "barcode",
+              "id": "0000000b",
+              "x": 10,
+              "y": 20,
+              "angle": 180,
+              "symbology": "gs1DataBar",
+              "content": "{Gs1}",
+              "moduleWidthDots": 3,
+              "heightMm": 20,
+              "ratio": 2.5,
+              "spaceCorrectionDots": 1,
+              "quietZones": true,
+              "descenderBars": false,
+              "humanReadable": "floatingBelow",
+              "humanReadableAlignment": "right",
+              "humanReadableFont": {
+                "family": "Arial",
+                "heightMm": 3,
+                "bold": true,
+                "italic": true
+              },
+              "humanReadableAutoScale": false,
+              "checkDigit": true,
+              "checkDigitProvided": true,
+              "checkDigitInText": false,
+              "checkDigitAlgorithm": "mod11",
+              "mirrorHorizontal": true,
+              "mirrorVertical": true,
+              "codePage": 932,
+              "bearerBar": "frame",
+              "bearerBarThickness": 3,
+              "interCharacterGap": 2,
+              "showStartStop": false,
+              "quietZoneMarkers": true,
+              "upcENumberSystem": 1,
+              "code128Mode": "c",
+              "addOn": "five",
+              "qrErrorCorrection": "h",
+              "qrVersion": 5,
+              "qrEncoding": "kanji",
+              "dataMatrixEncoding": "c40",
+              "dataMatrixShape": "dmre",
+              "dataMatrixRows": 8,
+              "dataMatrixColumns": 48,
+              "pdf417Security": 4,
+              "pdf417Columns": 5,
+              "pdf417Rows": 10,
+              "pdf417Truncated": true,
+              "pdf417RowHeightFactor": 2,
+              "pdfCompaction": "numeric",
+              "microPdfVersion": "2x11",
+              "microPdfEmulation": true,
+              "microPdfMacroCharacters": true,
+              "microPdfReaderInit": true,
+              "aztecErrorCorrectionPercent": 30,
+              "aztecFormat": "compact",
+              "aztecLayers": 3,
+              "aztecMenu": true,
+              "aztecStructuredAppendCount": 2,
+              "aztecStructuredAppendId": "ID",
+              "maxiCodeMode": 2,
+              "dataBarType": "expandedStacked",
+              "composite": "ccB",
+              "compositeContent": "(10)A1",
+              "dataBarSegmentsPerRow": 4,
+              "readFromTag": {},
+              "tildeEscapes": true
+            },
+            {
+              "type": "line",
+              "id": "0000000c",
+              "x": 1,
+              "y": 2,
+              "angle": 30,
+              "lengthMm": 50,
+              "thicknessMm": 1,
+              "style": "dashDot"
+            },
+            {
+              "type": "rectangle",
+              "id": "0000000d",
+              "x": 3,
+              "y": 4,
+              "widthMm": 40,
+              "heightMm": 10,
+              "thicknessMm": 2,
+              "outlineStyle": "erase",
+              "fillStyle": "hatchCross",
+              "fillColor": "#00FF00",
+              "rounding": 4
+            },
+            {
+              "type": "ellipse",
+              "id": "0000000e",
+              "x": 7,
+              "y": 8,
+              "widthMm": 12,
+              "heightMm": 9,
+              "thicknessMm": 0.8,
+              "outlineStyle": "dotted",
+              "fillStyle": "gray50",
+              "fillColor": "#0000FF"
+            },
+            {
+              "type": "image",
+              "id": "0000000f",
+              "x": 9,
+              "y": 10,
+              "imageBase64": "iVBORw0KGgo=",
+              "path": "{Bild}",
+              "assetId": "0123abcd",
+              "originalFileName": "logo.png",
+              "widthMm": 20,
+              "heightMm": 15,
+              "fit": "tile",
+              "ditherMode": "ordered",
+              "threshold": 90,
+              "mirrorHorizontal": true,
+              "mirrorVertical": true,
+              "colorize": true,
+              "clipToFrame": false,
+              "originalWidthMm": 25,
+              "originalHeightMm": 20,
+              "page": 2,
+              "storeInPrinter": "flash",
+              "clipContours": [
+                [
+                  {
+                    "x": 0,
+                    "y": 0
+                  },
+                  {
+                    "x": 10,
+                    "y": 0
+                  },
+                  {
+                    "x": 5,
+                    "y": 8
+                  }
+                ],
+                [
+                  {
+                    "x": 10,
+                    "y": 7
+                  },
+                  {
+                    "x": 20,
+                    "y": 7
+                  },
+                  {
+                    "x": 20,
+                    "y": 15
+                  },
+                  {
+                    "x": 10,
+                    "y": 15
+                  }
+                ]
+              ]
+            },
+            {
+              "type": "textBox",
+              "id": "00000010",
+              "content": "Absatz",
+              "widthMm": 30,
+              "heightMm": 10,
+              "autoFit": "fontScale",
+              "autoFitMinFontMm": 2,
+              "autoFitMaxFontMm": 8,
+              "autoFitMinScalePercent": 50,
+              "autoFitMaxScalePercent": 200,
+              "ignoreOverflow": true,
+              "sizeGroup": "Gruppe",
+              "contourLeft": "topBevel",
+              "contourRight": "middleCut",
+              "contourLeftWidthMm": 1,
+              "contourLeftHeightMm": 2,
+              "contourRightWidthMm": 3,
+              "contourRightHeightMm": 4
+            },
+            {
+              "type": "richText",
+              "id": "00000011",
+              "widthMm": 50,
+              "heightMm": 20,
+              "paragraphs": [
+                {
+                  "alignment": "right",
+                  "lineSpacingMm": 1,
+                  "runs": [
+                    {
+                      "text": "fett {Artikel}",
+                      "fontFamily": "Arial",
+                      "fontHeightMm": 5,
+                      "bold": true,
+                      "italic": true,
+                      "underline": true,
+                      "strikeout": true,
+                      "color": "#FF0000"
+                    }
+                  ]
+                }
+              ],
+              "autoFit": "fontSize",
+              "autoFitMinFontMm": 2,
+              "ignoreOverflow": true,
+              "rightToLeft": true
+            },
+            {
+              "type": "arcText",
+              "id": "00000012",
+              "content": "Rund",
+              "widthMm": 30,
+              "heightMm": 30,
+              "startAngle": 45,
+              "characterAngle": 5,
+              "clockwise": false
+            },
+            {
+              "type": "inverse",
+              "id": "00000013",
+              "widthMm": 10,
+              "heightMm": 5
+            },
+            {
+              "type": "polygon",
+              "id": "00000014",
+              "points": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 10,
+                  "y": 0
+                },
+                {
+                  "x": 5,
+                  "y": 8
+                }
+              ],
+              "closed": false,
+              "thicknessMm": 0.3,
+              "outlineStyle": "dashed",
+              "fillStyle": "solid",
+              "fillColor": "#111111",
+              "arrowStart": "open",
+              "arrowEnd": "filled",
+              "arrowSizeMm": 2
+            },
+            {
+              "type": "symbol",
+              "id": "00000015",
+              "library": "ghs",
+              "symbolId": "ghs02",
+              "widthMm": 12,
+              "heightMm": 12
+            },
+            {
+              "type": "tracingImage",
+              "id": "00000016",
+              "imageBase64": "iVBORw0KGgo=",
+              "path": "scan.png",
+              "assetId": "0123abcd",
+              "widthMm": 100,
+              "heightMm": 150,
+              "opacityPercent": 30
+            },
+            {
+              "type": "group",
+              "id": "00000017",
+              "x": 50,
+              "y": 60,
+              "widthMm": 30,
+              "heightMm": 20,
+              "items": [
+                {
+                  "type": "line",
+                  "id": "00000018",
+                  "lengthMm": 10
+                },
+                {
+                  "type": "group",
+                  "id": "00000019",
+                  "items": [
+                    {
+                      "type": "ellipse",
+                      "id": "0000001a"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "table",
+              "id": "0000001b",
+              "columns": [
+                {
+                  "widthMm": 30
+                },
+                {
+                  "widthMm": 40
+                }
+              ],
+              "rows": [
+                {
+                  "heightMm": 6,
+                  "cells": [
+                    {
+                      "columnSpan": 2,
+                      "item": {
+                        "type": "text",
+                        "id": "0000001c",
+                        "content": "Kopf"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "borderThicknessMm": 0.5,
+              "borderStyle": "dotted",
+              "innerBorders": false,
+              "cellPaddingMm": 1
+            },
+            {
+              "type": "rfid",
+              "id": "0000001d",
+              "writeEnabled": false,
+              "tagType": "Gen2",
+              "fields": [
+                {
+                  "bank": "user",
+                  "dataType": "ascii",
+                  "startBlock": 2,
+                  "data": "{Epc}",
+                  "lock": "permanentLock",
+                  "lockBlocks": "1,3,5-7",
+                  "epcHeader": "30",
+                  "encodingId": "sgtin96"
+                }
+              ],
+              "accessPassword": "{Pin}",
+              "killPassword": "00000000",
+              "readPower": 20,
+              "writePower": 25,
+              "antenna": "A4",
+              "programPositionMm": 12,
+              "retries": 3,
+              "maxBadTags": 2,
+              "verifyWrite": true,
+              "checkValidEpc": true,
+              "eas": true,
+              "feedWithoutPrint": true,
+              "powerLevel": "half",
+              "marginRead": true,
+              "voidLengthMm": 10,
+              "errorHandling": "pause",
+              "printerSettings": {
+                "tagId": "7"
+              }
+            },
+            {
+              "type": "nfc",
+              "id": "0000001e",
+              "data": "{Ndef}",
+              "tagType": "NTAG213",
+              "lock": true
+            }
+          ]
+        },
+        {
+          "id": "rueck",
+          "name": "Rückseite",
+          "side": "back",
+          "heightMm": 40,
+          "verticalAlignment": "bottom",
+          "items": [
+            {
+              "type": "text",
+              "id": "0000001f",
+              "content": "Rückseite"
+            }
+          ]
+        },
+        {
+          "id": "kopf",
+          "role": "header"
+        }
+      ],
+      "stockName": "100 × 50 mm",
+      "useStoreForm": true,
+      "scriptLanguage": "vbscript"
+    },
+    {
+      "id": "zweites",
+      "name": "Zweites Etikett",
+      "pages": [
+        {}
+      ]
+    }
+  ],
+  "forms": [
+    {
+      "id": "start",
+      "name": "Druckstation",
+      "description": "Bediener",
+      "objects": [
+        {
+          "type": "button",
+          "id": "b1",
+          "name": "Drucken",
+          "events": [
+            {
+              "event": "click",
+              "actions": [
+                {
+                  "type": "openLabel",
+                  "id": "a1",
+                  "name": "Drucken",
+                  "enabled": false,
+                  "condition": "[Menge] > 0",
+                  "ignoreErrors": true,
+                  "errorVariable": "Fehler",
+                  "actions": [
+                    {
+                      "type": "printLabel",
+                      "id": "a2",
+                      "parameters": {
+                        "copies": "2"
+                      }
+                    }
+                  ],
+                  "parameters": {
+                    "label": "etikett"
+                  },
+                  "background": true,
+                  "collapsed": true,
+                  "editorHeight": 120
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "caption": "Drucken",
+            "isDefault": "true",
+            "left": "10"
+          }
+        },
+        {
+          "type": "group",
+          "id": "g1",
+          "items": [
+            {
+              "type": "text",
+              "id": "t1",
+              "properties": {
+                "caption": "Hallo"
+              }
+            }
+          ]
+        },
+        {
+          "type": "databaseTable",
+          "id": "tab",
+          "properties": {
+            "database": "Kunden"
+          },
+          "columns": [
+            {
+              "field": "Name",
+              "title": "Kunde",
+              "width": 120,
+              "alias": "N",
+              "visible": false,
+              "variable": "Menge",
+              "style": "right"
+            }
+          ]
+        }
+      ],
+      "events": [
+        {
+          "event": "loaded"
+        }
+      ],
+      "properties": {
+        "title": "Station",
+        "width": "640"
+      },
+      "scriptLanguage": "python",
+      "databases": [
+        {
+          "name": "Kunden",
+          "connection": {
+            "filePath": "kunden.csv"
+          }
+        }
+      ],
+      "serialPorts": [
+        {
+          "port": "COM3",
+          "baudRate": 19200,
+          "dataBits": 7,
+          "parity": "even",
+          "stopBits": "two",
+          "handshake": "xOnXOff",
+          "variable": "Menge",
+          "initData": "<CR>",
+          "filterStart": "S",
+          "filterEnd": "<CR>"
+        }
+      ]
+    }
+  ],
+  "startFormId": "start",
+  "solutionVariables": [
+    {
+      "type": "prompt",
+      "name": "Menge",
+      "defaultValue": "1"
+    }
+  ],
+  "assets": [
+    {
+      "id": "0123abcd",
+      "mediaType": "image/png",
+      "fileName": "logo.png",
+      "data": "iVBORw0KGgo="
+    }
+  ],
+  "protection": {
+    "method": "pbkdf2-sha256-test",
+    "iterations": 120000,
+    "salt": "c2FsdHNhbHRzYWx0c2FsdA==",
+    "hash": "AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8="
+  }
+}

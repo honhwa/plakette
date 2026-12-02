@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <!-- Französisch (fr): maschinell vorübersetzt (Claude, 2026-12-01), Fachbegriffe nach docs/glossary.csv.
+       NOCH NICHT GEGENGELESEN – vor dem ersten öffentlichen Release liest ein Muttersprachler jede Zeile gegen.
+       Schlüssel und Platzhalter wie in der englischen Datei; LocalizationTests prüft beides. -->
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Jscript_DarknessNeedsSpeed" xml:space="preserve">
+    <value>Sur les imprimantes cab, la noirceur n’est envoyée qu’avec une vitesse d’impression : réglez aussi la vitesse d’impression ou laissez la noirceur à l’imprimante.</value>
+  </data>
+  <data name="Jscript_CutCountOneBlock" xml:space="preserve">
+    <value>Sur les imprimantes cab, « couper toutes les N étiquettes » ne compte qu’à l’intérieur d’une commande d’impression, et ce travail en nécessite plusieurs (compteur ou plus de {0} étiquettes). Coupez plutôt à la fin du travail, ou imprimez les étiquettes sans compteur dans un travail d’au plus {0}.</value>
+  </data>
+  <data name="Jscript_Profile_Hint" xml:space="preserve">
+    <value>Imprime en cab JScript : l’étiquette entière est envoyée comme une seule image. L’interface de l’imprimante ne doit pas être en émulation ZPL ; le mode d’impression (transfert thermique ou thermique direct) vient du menu de l’imprimante.</value>
+  </data>
+  <data name="Jscript_Profile_BlockSize" xml:space="preserve">
+    <value>Plakette envoie au plus {0} étiquettes par commande d’impression (choix propre ; le manuel n’indique pas de maximum).</value>
+  </data>
+  <data name="Jscript_Profile_4in" xml:space="preserve">
+    <value>cab JScript, 4 pouces (104 mm)</value>
+  </data>
+  <data name="Jscript_Profile_2in" xml:space="preserve">
+    <value>cab JScript, 2 pouces (54,1 mm)</value>
+  </data>
+  <data name="Jscript_Profile_6in" xml:space="preserve">
+    <value>cab JScript, 6 pouces (162,6 mm)</value>
+  </data>
+  <data name="Jscript_Profile_8in" xml:space="preserve">
+    <value>cab JScript, 8 pouces (216 mm)</value>
+  </data>
+  <data name="Jscript_Status_Offline" xml:space="preserve">
+    <value>L’imprimante est hors ligne</value>
+  </data>
+  <data name="Jscript_Status_Error" xml:space="preserve">
+    <value>Erreur d’imprimante {0} : {1}</value>
+  </data>
+  <data name="Jscript_Status_ApplicatorTop" xml:space="preserve">
+    <value>l’applicateur n’a pas atteint sa position haute</value>
+  </data>
+  <data name="Jscript_Status_ApplicatorBottom" xml:space="preserve">
+    <value>l’applicateur n’a pas atteint sa position basse</value>
+  </data>
+  <data name="Jscript_Status_VacuumEmpty" xml:space="preserve">
+    <value>aucune étiquette sur la plaque à vide</value>
+  </data>
+  <data name="Jscript_Status_LabelNotPlaced" xml:space="preserve">
+    <value>l’étiquette n’a pas été posée</value>
+  </data>
+  <data name="Jscript_Status_HostStop" xml:space="preserve">
+    <value>arrêt ou erreur signalé par l’hôte</value>
+  </data>
+  <data name="Jscript_Status_ReflectiveSensor" xml:space="preserve">
+    <value>le capteur réflexe est masqué</value>
+  </data>
+  <data name="Jscript_Status_TampPad90" xml:space="preserve">
+    <value>tampon : défaut en position 90°</value>
+  </data>
+  <data name="Jscript_Status_TampPad0" xml:space="preserve">
+    <value>tampon : défaut en position 0°</value>
+  </data>
+  <data name="Jscript_Status_TableFront" xml:space="preserve">
+    <value>la table n’est pas en position avant</value>
+  </data>
+  <data name="Jscript_Status_TableRear" xml:space="preserve">
+    <value>la table n’est pas en position arrière</value>
+  </data>
+  <data name="Jscript_Status_HeadLifted" xml:space="preserve">
+    <value>la tête d’impression est relevée</value>
+  </data>
+  <data name="Jscript_Status_HeadLowered" xml:space="preserve">
+    <value>la tête d’impression est abaissée</value>
+  </data>
+  <data name="Jscript_Status_ScanNegative" xml:space="preserve">
+    <value>le contrôle du code-barres par le scanner a échoué</value>
+  </data>
+  <data name="Jscript_Status_Network" xml:space="preserve">
+    <value>défaut de la connexion réseau</value>
+  </data>
+  <data name="Jscript_Status_CompressedAir" xml:space="preserve">
+    <value>défaut d’air comprimé</value>
+  </data>
+  <data name="Jscript_Status_Rfid" xml:space="preserve">
+    <value>défaut RFID</value>
+  </data>
+  <data name="Jscript_Status_System" xml:space="preserve">
+    <value>défaut interne du système</value>
+  </data>
+  <data name="Jscript_Status_Usb" xml:space="preserve">
+    <value>défaut de la connexion USB</value>
+  </data>
+  <data name="Jscript_Status_StackerFull" xml:space="preserve">
+    <value>l’empileur est plein, l’imprimante est en pause</value>
+  </data>
+  <data name="Jscript_Status_Applicator" xml:space="preserve">
+    <value>défaut de l’applicateur</value>
+  </data>
+  <data name="Jscript_Status_InvalidData" xml:space="preserve">
+    <value>les données d’impression sont inutilisables (défaut de protocole ou contenu de code-barres invalide)</value>
+  </data>
+  <data name="Jscript_Status_MemoryCard" xml:space="preserve">
+    <value>défaut de la carte mémoire</value>
+  </data>
+  <data name="Jscript_Status_HeadOpen" xml:space="preserve">
+    <value>la tête d’impression ou le rouleau presseur est ouvert</value>
+  </data>
+  <data name="Jscript_Status_NoLabelFound" xml:space="preserve">
+    <value>aucune étiquette détectée (synchronisation)</value>
+  </data>
+  <data name="Jscript_Status_RibbonOut" xml:space="preserve">
+    <value>le ruban est épuisé</value>
+  </data>
+  <data name="Jscript_Status_PppReload" xml:space="preserve">
+    <value>PPP doit être rechargé</value>
+  </data>
+  <data name="Jscript_Status_HeatingVoltage" xml:space="preserve">
+    <value>défaut de la tension de chauffe</value>
+  </data>
+  <data name="Jscript_Status_CutterJammed" xml:space="preserve">
+    <value>le massicot est bloqué</value>
+  </data>
+  <data name="Jscript_Status_MaterialTooThick" xml:space="preserve">
+    <value>le support est trop épais pour le massicot</value>
+  </data>
+  <data name="Jscript_Status_OutOfMemory" xml:space="preserve">
+    <value>la mémoire de l’imprimante est pleine</value>
+  </data>
+  <data name="Jscript_Status_PaperOut" xml:space="preserve">
+    <value>le support est épuisé</value>
+  </data>
+  <data name="Jscript_Status_RibbonInDirect" xml:space="preserve">
+    <value>un ruban est en place alors que le thermique direct est réglé</value>
+  </data>
+  <data name="Jscript_Status_RibbonSaver" xml:space="preserve">
+    <value>défaut de l’économiseur de ruban</value>
+  </data>
+  <data name="Jscript_Status_UserError" xml:space="preserve">
+    <value>erreur utilisateur définie par un programme abc</value>
+  </data>
+  <data name="Jscript_Status_BufferOverflow" xml:space="preserve">
+    <value>le tampon de réception a débordé</value>
+  </data>
+  <data name="Jscript_Status_HeadOverheated" xml:space="preserve">
+    <value>tête d’impression trop chaude</value>
+  </data>
+  <data name="Jscript_Status_ExternalIo" xml:space="preserve">
+    <value>défaut de l’interface E/S externe</value>
+  </data>
+  <data name="Jscript_Status_HeadError" xml:space="preserve">
+    <value>défaut de la tête d’impression</value>
+  </data>
+  <data name="Jscript_Status_HeadDamaged" xml:space="preserve">
+    <value>la tête d’impression est défectueuse</value>
+  </data>
+  <data name="Jscript_Detail_Paused" xml:space="preserve">
+    <value>L’imprimante est en pause</value>
+  </data>
+  <data name="Jscript_Detail_HasJob" xml:space="preserve">
+    <value>Un travail est dans l’imprimante</value>
+  </data>
+  <data name="Jscript_Detail_NotReadyForData" xml:space="preserve">
+    <value>L’imprimante n’accepte pas de données d’impression pour l’instant</value>
+  </data>
+  <data name="Jscript_Detail_PaperMoving" xml:space="preserve">
+    <value>Le support est en mouvement</value>
+  </data>
+  <data name="Jscript_Detail_RibbonWarning" xml:space="preserve">
+    <value>Le ruban sera bientôt épuisé</value>
+  </data>
+  <data name="Jscript_Detail_PaperEndWarning" xml:space="preserve">
+    <value>Le support sera bientôt épuisé</value>
+  </data>
+  <data name="Jscript_Detail_LabelAtPeelPosition" xml:space="preserve">
+    <value>Une étiquette attend d’être prise</value>
+  </data>
+  <data name="Jscript_Detail_LabelOnVacuumPlate" xml:space="preserve">
+    <value>Une étiquette est sur la plaque à vide</value>
+  </data>
+  <data name="Jscript_Detail_ApplicatorReady" xml:space="preserve">
+    <value>L’applicateur est prêt</value>
+  </data>
+  <data name="Jscript_Detail_ExternalPause" xml:space="preserve">
+    <value>Le signal externe de pause est actif</value>
+  </data>
+  <data name="Jscript_Detail_ExternalPrint" xml:space="preserve">
+    <value>Le signal externe d’impression est actif</value>
+  </data>
+  <data name="Jscript_Detail_CleanHead" xml:space="preserve">
+    <value>La tête d’impression doit être nettoyée</value>
+  </data>
+  <data name="Jscript_Detail_CoverOpen" xml:space="preserve">
+    <value>Le capot de l’imprimante est ouvert</value>
+  </data>
+  <data name="Jscript_Detail_Summary" xml:space="preserve">
+    <value>Détails : {0}</value>
+  </data>
+</root>

@@ -1,0 +1,8665 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/ict-baden/plakette/raw/main/docs/schema/plakette-2.schema.json",
+  "title": "Plakette label file (.plakette), format version 2",
+  "type": "object",
+  "properties": {
+    "formatVersion": {
+      "type": "integer",
+      "const": 2,
+      "default": 2
+    },
+    "labels": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/LabelDefinition"
+      }
+    },
+    "forms": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/FormDefinition"
+      }
+    },
+    "startFormId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "solutionVariables": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/Variable"
+      }
+    },
+    "assets": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/LabelAsset"
+      }
+    },
+    "protection": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/DocumentProtection"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "$defs": {
+    "ArcTextItem": {
+      "properties": {
+        "type": {
+          "const": "arcText"
+        },
+        "id": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string",
+          "default": ""
+        },
+        "description": {
+          "type": "string",
+          "default": ""
+        },
+        "x": {
+          "type": "number",
+          "default": 0
+        },
+        "y": {
+          "type": "number",
+          "default": 0
+        },
+        "angle": {
+          "type": "number",
+          "default": 0
+        },
+        "anchor": {
+          "type": "string",
+          "enum": [
+            "topLeft",
+            "topCenter",
+            "topRight",
+            "middleLeft",
+            "center",
+            "middleRight",
+            "bottomLeft",
+            "bottomCenter",
+            "bottomRight"
+          ],
+          "default": "topLeft"
+        },
+        "relativeX": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/HorizontalPlacement"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "relativeY": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/VerticalPlacement"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "layerId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        },
+        "printable": {
+          "type": "boolean",
+          "default": true
+        },
+        "locked": {
+          "type": "boolean",
+          "default": false
+        },
+        "condition": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/LabelCondition"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "keepAspectRatio": {
+          "type": "boolean",
+          "default": false
+        },
+        "printMode": {
+          "type": "string",
+          "enum": [
+            "auto",
+            "alwaysElement",
+            "alwaysGraphic"
+          ],
+          "default": "auto"
+        },
+        "inverted": {
+          "type": "boolean",
+          "default": false
+        },
+        "color": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "sampleValue": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "rules": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ContentRules"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "clip": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "$ref": "#/$defs/PointMm"
+          }
+        },
+        "fieldZpl": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/CustomCode"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "content": {
+          "type": "string",
+          "default": "Text"
+        },
+        "font": {
+          "type": "string",
+          "enum": [
+            "printer",
+            "graphic"
+          ],
+          "default": "printer"
+        },
+        "printerFont": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "fontHeightMm": {
+          "type": "number",
+          "default": 4
+        },
+        "fontWidthMm": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "fontFamily": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "bold": {
+          "type": "boolean",
+          "default": false
+        },
+        "italic": {
+          "type": "boolean",
+          "default": false
+        },
+        "underline": {
+          "type": "boolean",
+          "default": false
+        },
+        "strikeout": {
+          "type": "boolean",
+          "default": false
+        },
+        "characterSpacingMm": {
+          "type": "number",
+          "default": 0
+        },
+        "lineSpacingMm": {
+          "type": "number",
+          "default": 0
+        },
+        "alignment": {
+          "type": "string",
+          "enum": [
+            "left",
+            "center",
+            "right",
+            "justify"
+          ],
+          "default": "left"
+        },
+        "mirror": {
+          "type": "boolean",
+          "default": false
+        },
+        "rightToLeft": {
+          "type": "boolean",
+          "default": false
+        },
+        "stacked": {
+          "type": "boolean",
+          "default": false
+        },
+        "readFromTag": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/RfidReadSource"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "fontScalePercent": {
+          "type": "number",
+          "default": 100
+        },
+        "widthMm": {
+          "type": "number",
+          "default": 40
+        },
+        "heightMm": {
+          "type": "number",
+          "default": 40
+        },
+        "startAngle": {
+          "type": "number",
+          "default": 0
+        },
+        "characterAngle": {
+          "type": "number",
+          "default": 0
+        },
+        "clockwise": {
+          "type": "boolean",
+          "default": true
+        }
+      }
+    },
+    "BarcodeFont": {
+      "type": "object",
+      "properties": {
+        "family": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "heightMm": {
+          "type": "number",
+          "default": 2.5
+        },
+        "bold": {
+          "type": "boolean",
+          "default": false
+        },
+        "italic": {
+          "type": "boolean",
+          "default": false
+        }
+      }
+    },
+    "BarcodeItem": {
+      "properties": {
+        "type": {
+          "const": "barcode"
+        },
+        "id": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string",
+          "default": ""
+        },
+        "description": {
+          "type": "string",
+          "default": ""
+        },
+        "x": {
+          "type": "number",
+          "default": 0
+        },
+        "y": {
+          "type": "number",
+          "default": 0
+        },
+        "angle": {
+          "type": "number",
+          "default": 0
+        },
+        "anchor": {
+          "type": "string",
+          "enum": [
+            "topLeft",
+            "topCenter",
+            "topRight",
+            "middleLeft",
+            "center",
+            "middleRight",
+            "bottomLeft",
+            "bottomCenter",
+            "bottomRight"
+          ],
+          "default": "topLeft"
+        },
+        "relativeX": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/HorizontalPlacement"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "relativeY": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/VerticalPlacement"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "layerId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        },
+        "printable": {
+          "type": "boolean",
+          "default": true
+        },
+        "locked": {
+          "type": "boolean",
+          "default": false
+        },
+        "condition": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/LabelCondition"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "keepAspectRatio": {
+          "type": "boolean",
+          "default": false
+        },
+        "printMode": {
+          "type": "string",
+          "enum": [
+            "auto",
+            "alwaysElement",
+            "alwaysGraphic"
+          ],
+          "default": "auto"
+        },
+        "inverted": {
+          "type": "boolean",
+          "default": false
+        },
+        "color": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "sampleValue": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "rules": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ContentRules"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "clip": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "$ref": "#/$defs/PointMm"
+          }
+        },
+        "fieldZpl": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/CustomCode"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "symbology": {
+          "type": "string",
+          "enum": [
+            "code128",
+            "gs1_128",
+            "code39",
+            "code93",
+            "ean13",
+            "ean8",
+            "upcA",
+            "upcE",
+            "interleaved2of5",
+            "codabar",
+            "qrCode",
+            "dataMatrix",
+            "gs1DataMatrix",
+            "pdf417",
+            "aztec",
+            "code128A",
+            "code128B",
+            "code128C",
+            "code32",
+            "code39FullAscii",
+            "code39TriOptic",
+            "dun14",
+            "ean14",
+            "itf14",
+            "itf16",
+            "sscc",
+            "sscc18",
+            "upcCaseCode",
+            "bookland",
+            "ean13Plus2",
+            "ean13Plus5",
+            "ean8Plus2",
+            "ean8Plus5",
+            "upcAPlus2",
+            "upcAPlus5",
+            "upcEPlus2",
+            "upcEPlus5",
+            "msi",
+            "plessey",
+            "anker",
+            "intelligentMail",
+            "gs1DataBar",
+            "gs1DataBarExpandedStacked",
+            "gs1QrCode",
+            "microQrCode",
+            "microPdf417",
+            "maxiCode",
+            "gs1DigitalLinkQr",
+            "gs1DigitalLinkDataMatrix",
+            "postnet",
+            "planet",
+            "royalMail4State",
+            "kix",
+            "pharmacode",
+            "bc412",
+            "codablockF",
+            "gridMatrix",
+            "upcE1"
+          ],
+          "default": "code128"
+        },
+        "content": {
+          "type": "string",
+          "default": "12345678"
+        },
+        "moduleWidthDots": {
+          "type": "integer",
+          "default": 2
+        },
+        "heightMm": {
+          "type": "number",
+          "default": 15
+        },
+        "ratio": {
+          "type": "number",
+          "default": 3
+        },
+        "spaceCorrectionDots": {
+          "type": "integer",
+          "default": 0
+        },
+        "quietZones": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "descenderBars": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "humanReadable": {
+          "type": "string",
+          "enum": [
+            "below",
+            "above",
+            "none",
+            "floatingAbove",
+            "floatingBelow"
+          ],
+          "default": "below"
+        },
+        "humanReadableAlignment": {
+          "type": "string",
+          "enum": [
+            "center",
+            "left",
+            "right"
+          ],
+          "default": "center"
+        },
+        "humanReadableFont": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/BarcodeFont"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "humanReadableAutoScale": {
+          "type": "boolean",
+          "default": true
+        },
+        "checkDigit": {
+          "type": "boolean",
+          "default": false
+        },
+        "checkDigitProvided": {
+          "type": "boolean",
+          "default": false
+        },
+        "checkDigitInText": {
+          "type": "boolean",
+          "default": true
+        },
+        "checkDigitAlgorithm": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "mirrorHorizontal": {
+          "type": "boolean",
+          "default": false
+        },
+        "mirrorVertical": {
+          "type": "boolean",
+          "default": false
+        },
+        "codePage": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "bearerBar": {
+          "type": "string",
+          "enum": [
+            "none",
+            "horizontal",
+            "frame"
+          ],
+          "default": "none"
+        },
+        "bearerBarThickness": {
+          "type": "integer",
+          "default": 2
+        },
+        "interCharacterGap": {
+          "type": "integer",
+          "default": 1
+        },
+        "showStartStop": {
+          "type": "boolean",
+          "default": true
+        },
+        "quietZoneMarkers": {
+          "type": "boolean",
+          "default": false
+        },
+        "upcENumberSystem": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "code128Mode": {
+          "type": "string",
+          "enum": [
+            "auto",
+            "a",
+            "b",
+            "c",
+            "manual"
+          ],
+          "default": "auto"
+        },
+        "addOn": {
+          "type": "string",
+          "enum": [
+            "auto",
+            "two",
+            "five"
+          ],
+          "default": "auto"
+        },
+        "qrErrorCorrection": {
+          "type": "string",
+          "enum": [
+            "l",
+            "m",
+            "q",
+            "h"
+          ],
+          "default": "m"
+        },
+        "qrVersion": {
+          "type": "integer",
+          "default": 0
+        },
+        "qrEncoding": {
+          "type": "string",
+          "enum": [
+            "auto",
+            "numeric",
+            "alphanumeric",
+            "kanji",
+            "byte"
+          ],
+          "default": "auto"
+        },
+        "dataMatrixEncoding": {
+          "type": "string",
+          "enum": [
+            "auto",
+            "ascii",
+            "c40",
+            "text",
+            "base256"
+          ],
+          "default": "auto"
+        },
+        "dataMatrixShape": {
+          "type": "string",
+          "enum": [
+            "square",
+            "rectangle",
+            "dmre"
+          ],
+          "default": "square"
+        },
+        "dataMatrixRows": {
+          "type": "integer",
+          "default": 0
+        },
+        "dataMatrixColumns": {
+          "type": "integer",
+          "default": 0
+        },
+        "pdf417Security": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "pdf417Columns": {
+          "type": "integer",
+          "default": 0
+        },
+        "pdf417Rows": {
+          "type": "integer",
+          "default": 0
+        },
+        "pdf417Truncated": {
+          "type": "boolean",
+          "default": false
+        },
+        "pdf417RowHeightFactor": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "pdfCompaction": {
+          "type": "string",
+          "enum": [
+            "auto",
+            "binary",
+            "text",
+            "numeric"
+          ],
+          "default": "auto"
+        },
+        "microPdfVersion": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "microPdfEmulation": {
+          "type": "boolean",
+          "default": false
+        },
+        "microPdfMacroCharacters": {
+          "type": "boolean",
+          "default": false
+        },
+        "microPdfReaderInit": {
+          "type": "boolean",
+          "default": false
+        },
+        "aztecErrorCorrectionPercent": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "aztecFormat": {
+          "type": "string",
+          "enum": [
+            "auto",
+            "compact",
+            "full",
+            "rune"
+          ],
+          "default": "auto"
+        },
+        "aztecLayers": {
+          "type": "integer",
+          "default": 0
+        },
+        "aztecMenu": {
+          "type": "boolean",
+          "default": false
+        },
+        "aztecStructuredAppendCount": {
+          "type": "integer",
+          "default": 0
+        },
+        "aztecStructuredAppendId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "maxiCodeMode": {
+          "type": "integer",
+          "default": 4
+        },
+        "dataBarType": {
+          "type": "string",
+          "enum": [
+            "omnidirectional",
+            "truncated",
+            "stacked",
+            "stackedOmnidirectional",
+            "limited",
+            "expanded",
+            "expandedStacked",
+            "upcAComposite",
+            "upcEComposite",
+            "ean13Composite",
+            "ean8Composite",
+            "gs1_128CompositeA",
+            "gs1_128CompositeC"
+          ],
+          "default": "omnidirectional"
+        },
+        "composite": {
+          "type": "string",
+          "enum": [
+            "none",
+            "ccA",
+            "ccB",
+            "ccC"
+          ],
+          "default": "none"
+        },
+        "compositeContent": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "dataBarSegmentsPerRow": {
+          "type": "integer",
+          "default": 22
+        },
+        "readFromTag": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/RfidReadSource"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "tildeEscapes": {
+          "type": "boolean",
+          "default": false
+        }
+      }
+    },
+    "BatchSettings": {
+      "type": "object",
+      "properties": {
+        "mode": {
+          "type": "string",
+          "enum": [
+            "wholeJob",
+            "fixedCount",
+            "variableQuantity",
+            "onVariableChange"
+          ],
+          "default": "wholeJob"
+        },
+        "count": {
+          "type": "integer",
+          "default": 1
+        },
+        "variableName": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "condition": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/LabelCondition"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "action": {
+          "type": "string",
+          "enum": [
+            "none",
+            "pause",
+            "feedBlank"
+          ],
+          "default": "none"
+        }
+      }
+    },
+    "CollectRecords": {
+      "type": "object",
+      "properties": {
+        "spanLabels": {
+          "type": "boolean",
+          "default": false
+        },
+        "limit": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "delimiter": {
+          "type": "string",
+          "default": ", "
+        }
+      }
+    },
+    "ConcatenateFunction": {
+      "properties": {
+        "type": {
+          "const": "concatenate"
+        },
+        "name": {
+          "type": "string",
+          "default": ""
+        },
+        "description": {
+          "type": "string",
+          "default": ""
+        },
+        "isPrivate": {
+          "type": "boolean",
+          "default": false
+        },
+        "parts": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "separator": {
+          "type": "string",
+          "default": ""
+        },
+        "ignoreEmpty": {
+          "type": "boolean",
+          "default": false
+        }
+      }
+    },
+    "ConstantVariable": {
+      "properties": {
+        "type": {
+          "const": "constant"
+        },
+        "name": {
+          "type": "string",
+          "default": ""
+        },
+        "description": {
+          "type": "string",
+          "default": ""
+        },
+        "sampleValue": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "allowed": {
+          "type": "string",
+          "enum": [
+            "any",
+            "digits",
+            "alphanumeric",
+            "letters",
+            "ascii7",
+            "hexadecimal",
+            "digitsAndUppercase",
+            "custom",
+            "code39",
+            "code128A",
+            "code128B",
+            "code128C",
+            "code128",
+            "codabar",
+            "interleaved2of5",
+            "numericField",
+            "smart"
+          ],
+          "default": "any"
+        },
+        "customCharacters": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "maxLength": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "minLength": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "fixedLength": {
+          "type": "boolean",
+          "default": false
+        },
+        "minimum": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "maximum": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "prefix": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "suffix": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "padding": {
+          "type": "string",
+          "enum": [
+            "none",
+            "left",
+            "right",
+            "both"
+          ],
+          "default": "none"
+        },
+        "padCharacter": {
+          "type": "string",
+          "default": " "
+        },
+        "multiline": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/MultilineSettings"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "culture": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "rememberLastValue": {
+          "type": "boolean",
+          "default": false
+        },
+        "mask": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "maskCharacter": {
+          "type": "string",
+          "default": "*"
+        },
+        "enabled": {
+          "type": "boolean",
+          "default": true
+        },
+        "valueFrom": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "zplBefore": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/CustomCode"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "zplAfter": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/CustomCode"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "onChange": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/FormAction"
+          }
+        },
+        "value": {
+          "type": "string",
+          "default": ""
+        }
+      }
+    },
+    "ContentRules": {
+      "type": "object",
+      "properties": {
+        "allowed": {
+          "type": "string",
+          "enum": [
+            "any",
+            "digits",
+            "alphanumeric",
+            "letters",
+            "ascii7",
+            "hexadecimal",
+            "digitsAndUppercase",
+            "custom",
+            "code39",
+            "code128A",
+            "code128B",
+            "code128C",
+            "code128",
+            "codabar",
+            "interleaved2of5",
+            "numericField",
+            "smart"
+          ],
+          "default": "any"
+        },
+        "customCharacters": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "maxLength": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "minLength": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "fixedLength": {
+          "type": "boolean",
+          "default": false
+        },
+        "mask": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "maskCharacter": {
+          "type": "string",
+          "default": "*"
+        }
+      }
+    },
+    "CounterDateReset": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "second",
+            "minute",
+            "hour",
+            "date",
+            "dayOfMonth",
+            "month",
+            "year",
+            "weekday",
+            "timeOfDay"
+          ],
+          "default": "date"
+        },
+        "day": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "time": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "CounterVariable": {
+      "properties": {
+        "type": {
+          "const": "counter"
+        },
+        "name": {
+          "type": "string",
+          "default": ""
+        },
+        "description": {
+          "type": "string",
+          "default": ""
+        },
+        "sampleValue": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "allowed": {
+          "type": "string",
+          "enum": [
+            "any",
+            "digits",
+            "alphanumeric",
+            "letters",
+            "ascii7",
+            "hexadecimal",
+            "digitsAndUppercase",
+            "custom",
+            "code39",
+            "code128A",
+            "code128B",
+            "code128C",
+            "code128",
+            "codabar",
+            "interleaved2of5",
+            "numericField",
+            "smart"
+          ],
+          "default": "any"
+        },
+        "customCharacters": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "maxLength": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "minLength": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "fixedLength": {
+          "type": "boolean",
+          "default": false
+        },
+        "minimum": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "maximum": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "prefix": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "suffix": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "padding": {
+          "type": "string",
+          "enum": [
+            "none",
+            "left",
+            "right",
+            "both"
+          ],
+          "default": "none"
+        },
+        "padCharacter": {
+          "type": "string",
+          "default": " "
+        },
+        "multiline": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/MultilineSettings"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "culture": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "rememberLastValue": {
+          "type": "boolean",
+          "default": false
+        },
+        "mask": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "maskCharacter": {
+          "type": "string",
+          "default": "*"
+        },
+        "enabled": {
+          "type": "boolean",
+          "default": true
+        },
+        "valueFrom": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "zplBefore": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/CustomCode"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "zplAfter": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/CustomCode"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "onChange": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/FormAction"
+          }
+        },
+        "start": {
+          "type": "integer",
+          "default": 1
+        },
+        "startText": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "step": {
+          "type": "integer",
+          "default": 1
+        },
+        "repeatEach": {
+          "type": "integer",
+          "default": 1
+        },
+        "digits": {
+          "type": "integer",
+          "default": 0
+        },
+        "promptForStart": {
+          "type": "boolean",
+          "default": false
+        },
+        "mode": {
+          "type": "string",
+          "enum": [
+            "numeric",
+            "smart",
+            "characterSet"
+          ],
+          "default": "numeric"
+        },
+        "rolloverAtLimits": {
+          "type": "boolean",
+          "default": false
+        },
+        "resetOnChangeOf": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "dateReset": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/CounterDateReset"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "printerCounter": {
+          "type": "string",
+          "enum": [
+            "never",
+            "always",
+            "ifSupported"
+          ],
+          "default": "never"
+        }
+      }
+    },
+    "CustomCode": {
+      "type": "object",
+      "properties": {
+        "enabled": {
+          "type": "boolean",
+          "default": true
+        },
+        "code": {
+          "type": "string",
+          "default": ""
+        }
+      }
+    },
+    "CutterSettings": {
+      "type": "object",
+      "properties": {
+        "mode": {
+          "type": "string",
+          "enum": [
+            "endOfJob",
+            "everyN",
+            "onVariableChange",
+            "variableQuantity"
+          ],
+          "default": "endOfJob"
+        },
+        "count": {
+          "type": "integer",
+          "default": 1
+        },
+        "variableName": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "condition": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/LabelCondition"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "cutAfterLast": {
+          "type": "boolean",
+          "default": true
+        }
+      }
+    },
+    "DataFunction": {
+      "type": "object",
+      "required": [
+        "type"
+      ],
+      "anyOf": [
+        {
+          "$ref": "#/$defs/ConcatenateFunction"
+        },
+        {
+          "$ref": "#/$defs/SubstringFunction"
+        },
+        {
+          "$ref": "#/$defs/LinearFunction"
+        },
+        {
+          "$ref": "#/$defs/DateOffsetFunction"
+        },
+        {
+          "$ref": "#/$defs/Gs1Function"
+        },
+        {
+          "$ref": "#/$defs/HibcFunction"
+        },
+        {
+          "$ref": "#/$defs/Mh10Function"
+        },
+        {
+          "$ref": "#/$defs/TransferSyntaxFunction"
+        },
+        {
+          "$ref": "#/$defs/NfcFunction"
+        },
+        {
+          "$ref": "#/$defs/FormulaFunction"
+        },
+        {
+          "$ref": "#/$defs/FileLinkFunction"
+        },
+        {
+          "$ref": "#/$defs/ObjectLinkFunction"
+        },
+        {
+          "$ref": "#/$defs/MaxiCodeFunction"
+        },
+        {
+          "$ref": "#/$defs/IntelligentMailFunction"
+        },
+        {
+          "$ref": "#/$defs/EpcFunction"
+        }
+      ]
+    },
+    "DatabaseConnection": {
+      "type": "object",
+      "properties": {
+        "filePath": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "dsn": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "server": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "port": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "database": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "userName": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "authentication": {
+          "type": "string",
+          "enum": [
+            "none",
+            "integrated",
+            "prompt",
+            "credentialStore"
+          ],
+          "default": "none"
+        },
+        "credentialKey": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "parameters": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "timeoutSeconds": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        }
+      }
+    },
+    "DatabaseField": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "default": ""
+        },
+        "column": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "type": {
+          "type": "string",
+          "enum": [
+            "text",
+            "number",
+            "date",
+            "boolean",
+            "binary"
+          ],
+          "default": "text"
+        },
+        "length": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "offset": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "width": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "include": {
+          "type": "boolean",
+          "default": true
+        },
+        "dateFormat": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "nativeType": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "DatabaseLink": {
+      "type": "object",
+      "properties": {
+        "master": {
+          "type": "string",
+          "default": ""
+        },
+        "masterField": {
+          "type": "string",
+          "default": ""
+        },
+        "detail": {
+          "type": "string",
+          "default": ""
+        },
+        "detailField": {
+          "type": "string",
+          "default": ""
+        }
+      }
+    },
+    "DatabaseSource": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "default": ""
+        },
+        "description": {
+          "type": "string",
+          "default": ""
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "csv",
+            "excel",
+            "access",
+            "odbc",
+            "sqlServer",
+            "sqlite",
+            "postgreSql",
+            "mySql",
+            "oracle",
+            "dbase"
+          ],
+          "default": "csv"
+        },
+        "connection": {
+          "$ref": "#/$defs/DatabaseConnection"
+        },
+        "textFile": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/TextFileSettings"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "tables": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/DatabaseTable"
+          }
+        },
+        "query": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "queryParameters": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/QueryParameter"
+          }
+        },
+        "filter": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/FilterGroup"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "sort": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/SortField"
+          }
+        },
+        "records": {
+          "$ref": "#/$defs/RecordSelection"
+        },
+        "searchField": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "previewLimit": {
+          "type": "integer",
+          "default": 1000
+        },
+        "needsReconnect": {
+          "type": "boolean",
+          "default": false
+        },
+        "reconnectHint": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "DatabaseTable": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "default": ""
+        },
+        "fields": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/DatabaseField"
+          }
+        }
+      }
+    },
+    "DateOffsetFunction": {
+      "properties": {
+        "type": {
+          "const": "dateOffset"
+        },
+        "name": {
+          "type": "string",
+          "default": ""
+        },
+        "description": {
+          "type": "string",
+          "default": ""
+        },
+        "isPrivate": {
+          "type": "boolean",
+          "default": false
+        },
+        "input": {
+          "type": "string",
+          "default": ""
+        },
+        "inputFormat": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "days": {
+          "type": "string",
+          "default": "0"
+        },
+        "months": {
+          "type": "string",
+          "default": "0"
+        },
+        "years": {
+          "type": "string",
+          "default": "0"
+        },
+        "outputFormat": {
+          "type": "string",
+          "default": "dd.MM.yyyy"
+        }
+      }
+    },
+    "DateTimeVariable": {
+      "properties": {
+        "type": {
+          "const": "datetime"
+        },
+        "name": {
+          "type": "string",
+          "default": ""
+        },
+        "description": {
+          "type": "string",
+          "default": ""
+        },
+        "sampleValue": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "allowed": {
+          "type": "string",
+          "enum": [
+            "any",
+            "digits",
+            "alphanumeric",
+            "letters",
+            "ascii7",
+            "hexadecimal",
+            "digitsAndUppercase",
+            "custom",
+            "code39",
+            "code128A",
+            "code128B",
+            "code128C",
+            "code128",
+            "codabar",
+            "interleaved2of5",
+            "numericField",
+            "smart"
+          ],
+          "default": "any"
+        },
+        "customCharacters": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "maxLength": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "minLength": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "fixedLength": {
+          "type": "boolean",
+          "default": false
+        },
+        "minimum": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "maximum": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "prefix": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "suffix": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "padding": {
+          "type": "string",
+          "enum": [
+            "none",
+            "left",
+            "right",
+            "both"
+          ],
+          "default": "none"
+        },
+        "padCharacter": {
+          "type": "string",
+          "default": " "
+        },
+        "multiline": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/MultilineSettings"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "culture": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "rememberLastValue": {
+          "type": "boolean",
+          "default": false
+        },
+        "mask": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "maskCharacter": {
+          "type": "string",
+          "default": "*"
+        },
+        "enabled": {
+          "type": "boolean",
+          "default": true
+        },
+        "valueFrom": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "zplBefore": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/CustomCode"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "zplAfter": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/CustomCode"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "onChange": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/FormAction"
+          }
+        },
+        "format": {
+          "type": "string",
+          "default": "dd.MM.yyyy"
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "dateTime",
+            "date",
+            "time"
+          ],
+          "default": "dateTime"
+        },
+        "offsetDays": {
+          "type": "integer",
+          "default": 0
+        },
+        "offsetMonths": {
+          "type": "integer",
+          "default": 0
+        },
+        "offsetYears": {
+          "type": "integer",
+          "default": 0
+        },
+        "offsetHours": {
+          "type": "integer",
+          "default": 0
+        },
+        "offsetMinutes": {
+          "type": "integer",
+          "default": 0
+        },
+        "offsetSeconds": {
+          "type": "integer",
+          "default": 0
+        },
+        "printerClock": {
+          "type": "string",
+          "enum": [
+            "never",
+            "always",
+            "ifSupported"
+          ],
+          "default": "never"
+        },
+        "timeZone": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "DocumentProtection": {
+      "type": "object",
+      "properties": {
+        "method": {
+          "type": "string",
+          "default": "pbkdf2-sha256"
+        },
+        "iterations": {
+          "type": "integer",
+          "default": 100000
+        },
+        "salt": {
+          "type": "string",
+          "default": ""
+        },
+        "hash": {
+          "type": "string",
+          "default": ""
+        }
+      }
+    },
+    "EllipseItem": {
+      "properties": {
+        "type": {
+          "const": "ellipse"
+        },
+        "id": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string",
+          "default": ""
+        },
+        "description": {
+          "type": "string",
+          "default": ""
+        },
+        "x": {
+          "type": "number",
+          "default": 0
+        },
+        "y": {
+          "type": "number",
+          "default": 0
+        },
+        "angle": {
+          "type": "number",
+          "default": 0
+        },
+        "anchor": {
+          "type": "string",
+          "enum": [
+            "topLeft",
+            "topCenter",
+            "topRight",
+            "middleLeft",
+            "center",
+            "middleRight",
+            "bottomLeft",
+            "bottomCenter",
+            "bottomRight"
+          ],
+          "default": "topLeft"
+        },
+        "relativeX": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/HorizontalPlacement"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "relativeY": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/VerticalPlacement"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "layerId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        },
+        "printable": {
+          "type": "boolean",
+          "default": true
+        },
+        "locked": {
+          "type": "boolean",
+          "default": false
+        },
+        "condition": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/LabelCondition"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "keepAspectRatio": {
+          "type": "boolean",
+          "default": false
+        },
+        "printMode": {
+          "type": "string",
+          "enum": [
+            "auto",
+            "alwaysElement",
+            "alwaysGraphic"
+          ],
+          "default": "auto"
+        },
+        "inverted": {
+          "type": "boolean",
+          "default": false
+        },
+        "color": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "sampleValue": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "rules": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ContentRules"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "clip": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "$ref": "#/$defs/PointMm"
+          }
+        },
+        "fieldZpl": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/CustomCode"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "widthMm": {
+          "type": "number",
+          "default": 20
+        },
+        "heightMm": {
+          "type": "number",
+          "default": 20
+        },
+        "thicknessMm": {
+          "type": "number",
+          "default": 0.5
+        },
+        "outlineStyle": {
+          "type": "string",
+          "enum": [
+            "solid",
+            "none",
+            "dotted",
+            "dashed",
+            "dashDot",
+            "dashDotDot",
+            "erase"
+          ],
+          "default": "solid"
+        },
+        "fillStyle": {
+          "type": "string",
+          "enum": [
+            "none",
+            "solid",
+            "erase",
+            "hatchRightDiagonal",
+            "hatchLeftDiagonal",
+            "hatchVertical",
+            "hatchHorizontal",
+            "hatchCross",
+            "hatchDiagonalCross",
+            "gray25",
+            "gray50",
+            "gray75"
+          ],
+          "default": "none"
+        },
+        "fillColor": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "EpcFunction": {
+      "properties": {
+        "type": {
+          "const": "epc"
+        },
+        "name": {
+          "type": "string",
+          "default": ""
+        },
+        "description": {
+          "type": "string",
+          "default": ""
+        },
+        "isPrivate": {
+          "type": "boolean",
+          "default": false
+        },
+        "scheme": {
+          "type": "string",
+          "enum": [
+            "sgtin64",
+            "sgtin96",
+            "sgtin96Ean13",
+            "sgtin96Mcs",
+            "sgtin198",
+            "sscc64",
+            "sscc96",
+            "sscc96Ean128",
+            "sgln64",
+            "sgln96",
+            "sgln195",
+            "grai64",
+            "grai96",
+            "grai170",
+            "giai64",
+            "giai96",
+            "giai202",
+            "gsrn96",
+            "gdti96",
+            "gdti113",
+            "gid96",
+            "adiVar",
+            "dod64",
+            "dod96"
+          ],
+          "default": "sgtin96"
+        },
+        "filter": {
+          "type": "integer",
+          "default": 0
+        },
+        "fields": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "FileLinkFunction": {
+      "properties": {
+        "type": {
+          "const": "fileLink"
+        },
+        "name": {
+          "type": "string",
+          "default": ""
+        },
+        "description": {
+          "type": "string",
+          "default": ""
+        },
+        "isPrivate": {
+          "type": "boolean",
+          "default": false
+        },
+        "fileName": {
+          "type": "string",
+          "default": ""
+        },
+        "encoding": {
+          "type": "string",
+          "enum": [
+            "auto",
+            "ascii",
+            "utf8",
+            "utf16",
+            "utf16BigEndian",
+            "windows1252"
+          ],
+          "default": "auto"
+        },
+        "content": {
+          "type": "string",
+          "enum": [
+            "text",
+            "graphic"
+          ],
+          "default": "text"
+        }
+      }
+    },
+    "FilterCondition": {
+      "type": "object",
+      "properties": {
+        "field": {
+          "type": "string",
+          "default": ""
+        },
+        "operator": {
+          "type": "string",
+          "enum": [
+            "equal",
+            "notEqual",
+            "greater",
+            "greaterOrEqual",
+            "less",
+            "lessOrEqual",
+            "like",
+            "isEmpty",
+            "isNotEmpty"
+          ],
+          "default": "equal"
+        },
+        "value": {
+          "type": "string",
+          "default": ""
+        }
+      }
+    },
+    "FilterGroup": {
+      "type": "object",
+      "properties": {
+        "logic": {
+          "type": "string",
+          "enum": [
+            "and",
+            "or",
+            "xor"
+          ],
+          "default": "and"
+        },
+        "negate": {
+          "type": "boolean",
+          "default": false
+        },
+        "conditions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/FilterCondition"
+          }
+        },
+        "groups": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/FilterGroup"
+          }
+        }
+      }
+    },
+    "FormAction": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "string",
+          "default": ""
+        },
+        "id": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string",
+          "default": ""
+        },
+        "description": {
+          "type": "string",
+          "default": ""
+        },
+        "enabled": {
+          "type": "boolean",
+          "default": true
+        },
+        "condition": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "ignoreErrors": {
+          "type": "boolean",
+          "default": false
+        },
+        "errorVariable": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "actions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/FormAction"
+          }
+        },
+        "parameters": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "background": {
+          "type": "boolean",
+          "default": false
+        },
+        "collapsed": {
+          "type": "boolean",
+          "default": false
+        },
+        "editorHeight": {
+          "type": [
+            "number",
+            "null"
+          ]
+        }
+      }
+    },
+    "FormDefinition": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string",
+          "default": ""
+        },
+        "description": {
+          "type": "string",
+          "default": ""
+        },
+        "objects": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/FormObject"
+          }
+        },
+        "events": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/FormEventBinding"
+          }
+        },
+        "properties": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "scriptLanguage": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "databases": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/DatabaseSource"
+          }
+        },
+        "serialPorts": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/FormSerialPort"
+          }
+        }
+      }
+    },
+    "FormEventBinding": {
+      "type": "object",
+      "properties": {
+        "event": {
+          "type": "string",
+          "default": ""
+        },
+        "actions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/FormAction"
+          }
+        }
+      }
+    },
+    "FormObject": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "string",
+          "default": ""
+        },
+        "id": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string",
+          "default": ""
+        },
+        "events": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/FormEventBinding"
+          }
+        },
+        "properties": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/FormObject"
+          }
+        },
+        "columns": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/FormTableColumn"
+          }
+        }
+      }
+    },
+    "FormSerialPort": {
+      "type": "object",
+      "properties": {
+        "port": {
+          "type": "string",
+          "default": ""
+        },
+        "baudRate": {
+          "type": "integer",
+          "default": 9600
+        },
+        "dataBits": {
+          "type": "integer",
+          "default": 8
+        },
+        "parity": {
+          "type": "string",
+          "default": "none"
+        },
+        "stopBits": {
+          "type": "string",
+          "default": "one"
+        },
+        "handshake": {
+          "type": "string",
+          "default": "none"
+        },
+        "variable": {
+          "type": "string",
+          "default": ""
+        },
+        "initData": {
+          "type": "string",
+          "default": ""
+        },
+        "filterStart": {
+          "type": "string",
+          "default": ""
+        },
+        "filterEnd": {
+          "type": "string",
+          "default": ""
+        }
+      }
+    },
+    "FormTableColumn": {
+      "type": "object",
+      "properties": {
+        "field": {
+          "type": "string",
+          "default": ""
+        },
+        "title": {
+          "type": "string",
+          "default": ""
+        },
+        "width": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "alias": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        },
+        "variable": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "style": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "FormulaFunction": {
+      "properties": {
+        "type": {
+          "const": "formula"
+        },
+        "name": {
+          "type": "string",
+          "default": ""
+        },
+        "description": {
+          "type": "string",
+          "default": ""
+        },
+        "isPrivate": {
+          "type": "boolean",
+          "default": false
+        },
+        "expression": {
+          "type": "string",
+          "default": ""
+        }
+      }
+    },
+    "GlobalVariableReference": {
+      "properties": {
+        "type": {
+          "const": "global"
+        },
+        "name": {
+          "type": "string",
+          "default": ""
+        },
+        "description": {
+          "type": "string",
+          "default": ""
+        },
+        "sampleValue": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "allowed": {
+          "type": "string",
+          "enum": [
+            "any",
+            "digits",
+            "alphanumeric",
+            "letters",
+            "ascii7",
+            "hexadecimal",
+            "digitsAndUppercase",
+            "custom",
+            "code39",
+            "code128A",
+            "code128B",
+            "code128C",
+            "code128",
+            "codabar",
+            "interleaved2of5",
+            "numericField",
+            "smart"
+          ],
+          "default": "any"
+        },
+        "customCharacters": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "maxLength": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "minLength": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "fixedLength": {
+          "type": "boolean",
+          "default": false
+        },
+        "minimum": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "maximum": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "prefix": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "suffix": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "padding": {
+          "type": "string",
+          "enum": [
+            "none",
+            "left",
+            "right",
+            "both"
+          ],
+          "default": "none"
+        },
+        "padCharacter": {
+          "type": "string",
+          "default": " "
+        },
+        "multiline": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/MultilineSettings"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "culture": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "rememberLastValue": {
+          "type": "boolean",
+          "default": false
+        },
+        "mask": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "maskCharacter": {
+          "type": "string",
+          "default": "*"
+        },
+        "enabled": {
+          "type": "boolean",
+          "default": true
+        },
+        "valueFrom": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "zplBefore": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/CustomCode"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "zplAfter": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/CustomCode"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "onChange": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/FormAction"
+          }
+        },
+        "globalName": {
+          "type": "string",
+          "default": ""
+        }
+      }
+    },
+    "GroupItem": {
+      "properties": {
+        "type": {
+          "const": "group"
+        },
+        "id": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string",
+          "default": ""
+        },
+        "description": {
+          "type": "string",
+          "default": ""
+        },
+        "x": {
+          "type": "number",
+          "default": 0
+        },
+        "y": {
+          "type": "number",
+          "default": 0
+        },
+        "angle": {
+          "type": "number",
+          "default": 0
+        },
+        "anchor": {
+          "type": "string",
+          "enum": [
+            "topLeft",
+            "topCenter",
+            "topRight",
+            "middleLeft",
+            "center",
+            "middleRight",
+            "bottomLeft",
+            "bottomCenter",
+            "bottomRight"
+          ],
+          "default": "topLeft"
+        },
+        "relativeX": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/HorizontalPlacement"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "relativeY": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/VerticalPlacement"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "layerId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        },
+        "printable": {
+          "type": "boolean",
+          "default": true
+        },
+        "locked": {
+          "type": "boolean",
+          "default": false
+        },
+        "condition": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/LabelCondition"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "keepAspectRatio": {
+          "type": "boolean",
+          "default": false
+        },
+        "printMode": {
+          "type": "string",
+          "enum": [
+            "auto",
+            "alwaysElement",
+            "alwaysGraphic"
+          ],
+          "default": "auto"
+        },
+        "inverted": {
+          "type": "boolean",
+          "default": false
+        },
+        "color": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "sampleValue": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "rules": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ContentRules"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "clip": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "$ref": "#/$defs/PointMm"
+          }
+        },
+        "fieldZpl": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/CustomCode"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "widthMm": {
+          "type": "number",
+          "default": 0
+        },
+        "heightMm": {
+          "type": "number",
+          "default": 0
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/LabelItem"
+          }
+        }
+      }
+    },
+    "Gs1Element": {
+      "type": "object",
+      "properties": {
+        "ai": {
+          "type": "string",
+          "default": ""
+        },
+        "value": {
+          "type": "string",
+          "default": ""
+        },
+        "autoCheckDigit": {
+          "type": "boolean",
+          "default": false
+        },
+        "multiplier": {
+          "type": [
+            "number",
+            "null"
+          ]
+        }
+      }
+    },
+    "Gs1Function": {
+      "properties": {
+        "type": {
+          "const": "gs1"
+        },
+        "name": {
+          "type": "string",
+          "default": ""
+        },
+        "description": {
+          "type": "string",
+          "default": ""
+        },
+        "isPrivate": {
+          "type": "boolean",
+          "default": false
+        },
+        "elements": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Gs1Element"
+          }
+        },
+        "leftBracket": {
+          "type": "string",
+          "default": "("
+        },
+        "rightBracket": {
+          "type": "string",
+          "default": ")"
+        },
+        "output": {
+          "type": "string",
+          "enum": [
+            "bracketed",
+            "raw",
+            "digitalLink"
+          ],
+          "default": "bracketed"
+        },
+        "digitalLinkBase": {
+          "type": "string",
+          "default": "https://id.gs1.org"
+        }
+      }
+    },
+    "HibcFunction": {
+      "properties": {
+        "type": {
+          "const": "hibc"
+        },
+        "name": {
+          "type": "string",
+          "default": ""
+        },
+        "description": {
+          "type": "string",
+          "default": ""
+        },
+        "isPrivate": {
+          "type": "boolean",
+          "default": false
+        },
+        "version": {
+          "type": "string",
+          "enum": [
+            "none",
+            "v25",
+            "v26"
+          ],
+          "default": "v25"
+        },
+        "mode": {
+          "type": "string",
+          "enum": [
+            "primary",
+            "secondary",
+            "concatenated"
+          ],
+          "default": "concatenated"
+        },
+        "secondaryFormat": {
+          "type": "string",
+          "enum": [
+            "plus",
+            "plusDollar",
+            "plusDollarDollar",
+            "plusDollarPlus",
+            "plusDollarDollarPlus"
+          ],
+          "default": "plusDollarDollar"
+        },
+        "dateFormat": {
+          "type": "string",
+          "enum": [
+            "mmyy",
+            "mmddyy",
+            "yymmdd",
+            "yymmddhh",
+            "yyjjj",
+            "yyjjjhh",
+            "yyyymmdd"
+          ],
+          "default": "yyjjj"
+        },
+        "labelerId": {
+          "type": "string",
+          "default": ""
+        },
+        "product": {
+          "type": "string",
+          "default": ""
+        },
+        "unitOfMeasure": {
+          "type": "string",
+          "default": ""
+        },
+        "quantity": {
+          "type": "string",
+          "default": ""
+        },
+        "date": {
+          "type": "string",
+          "default": ""
+        },
+        "lot": {
+          "type": "string",
+          "default": ""
+        },
+        "serial": {
+          "type": "string",
+          "default": ""
+        },
+        "productionDate": {
+          "type": "string",
+          "default": ""
+        },
+        "primaryFunction": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "HorizontalPlacement": {
+      "type": "object",
+      "properties": {
+        "reference": {
+          "type": "string",
+          "enum": [
+            "label",
+            "object"
+          ],
+          "default": "label"
+        },
+        "objectId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "edge": {
+          "type": "string",
+          "enum": [
+            "left",
+            "right"
+          ],
+          "default": "left"
+        },
+        "offsetMm": {
+          "type": "number",
+          "default": 0
+        }
+      }
+    },
+    "ImageItem": {
+      "properties": {
+        "type": {
+          "const": "image"
+        },
+        "id": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string",
+          "default": ""
+        },
+        "description": {
+          "type": "string",
+          "default": ""
+        },
+        "x": {
+          "type": "number",
+          "default": 0
+        },
+        "y": {
+          "type": "number",
+          "default": 0
+        },
+        "angle": {
+          "type": "number",
+          "default": 0
+        },
+        "anchor": {
+          "type": "string",
+          "enum": [
+            "topLeft",
+            "topCenter",
+            "topRight",
+            "middleLeft",
+            "center",
+            "middleRight",
+            "bottomLeft",
+            "bottomCenter",
+            "bottomRight"
+          ],
+          "default": "topLeft"
+        },
+        "relativeX": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/HorizontalPlacement"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "relativeY": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/VerticalPlacement"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "layerId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        },
+        "printable": {
+          "type": "boolean",
+          "default": true
+        },
+        "locked": {
+          "type": "boolean",
+          "default": false
+        },
+        "condition": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/LabelCondition"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "keepAspectRatio": {
+          "type": "boolean",
+          "default": false
+        },
+        "printMode": {
+          "type": "string",
+          "enum": [
+            "auto",
+            "alwaysElement",
+            "alwaysGraphic"
+          ],
+          "default": "auto"
+        },
+        "inverted": {
+          "type": "boolean",
+          "default": false
+        },
+        "color": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "sampleValue": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "rules": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ContentRules"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "clip": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "$ref": "#/$defs/PointMm"
+          }
+        },
+        "fieldZpl": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/CustomCode"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "imageBase64": {
+          "type": "string",
+          "default": ""
+        },
+        "path": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "assetId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "originalFileName": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "widthMm": {
+          "type": "number",
+          "default": 30
+        },
+        "heightMm": {
+          "type": "number",
+          "default": 30
+        },
+        "fit": {
+          "type": "string",
+          "enum": [
+            "stretch",
+            "keepOriginal",
+            "proportional",
+            "proportionalFill",
+            "tile"
+          ],
+          "default": "stretch"
+        },
+        "ditherMode": {
+          "type": "string",
+          "enum": [
+            "floydSteinberg",
+            "threshold",
+            "ordered",
+            "auto"
+          ],
+          "default": "floydSteinberg"
+        },
+        "threshold": {
+          "type": "integer",
+          "default": 128
+        },
+        "mirrorHorizontal": {
+          "type": "boolean",
+          "default": false
+        },
+        "mirrorVertical": {
+          "type": "boolean",
+          "default": false
+        },
+        "colorize": {
+          "type": "boolean",
+          "default": false
+        },
+        "clipToFrame": {
+          "type": "boolean",
+          "default": true
+        },
+        "originalWidthMm": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "originalHeightMm": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "page": {
+          "type": "integer",
+          "default": 1
+        },
+        "storeInPrinter": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "ram",
+            "flash",
+            "card"
+          ]
+        },
+        "clipContours": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/PointMm"
+            }
+          }
+        }
+      }
+    },
+    "IntelligentMailFunction": {
+      "properties": {
+        "type": {
+          "const": "intelligentMail"
+        },
+        "name": {
+          "type": "string",
+          "default": ""
+        },
+        "description": {
+          "type": "string",
+          "default": ""
+        },
+        "isPrivate": {
+          "type": "boolean",
+          "default": false
+        },
+        "structured": {
+          "type": "boolean",
+          "default": true
+        },
+        "barcodeId": {
+          "type": "string",
+          "default": ""
+        },
+        "serviceType": {
+          "type": "string",
+          "default": ""
+        },
+        "mailerId": {
+          "type": "string",
+          "default": ""
+        },
+        "serialNumber": {
+          "type": "string",
+          "default": ""
+        },
+        "routingCode": {
+          "type": "string",
+          "default": ""
+        },
+        "unstructuredData": {
+          "type": "string",
+          "default": ""
+        }
+      }
+    },
+    "InverseItem": {
+      "properties": {
+        "type": {
+          "const": "inverse"
+        },
+        "id": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string",
+          "default": ""
+        },
+        "description": {
+          "type": "string",
+          "default": ""
+        },
+        "x": {
+          "type": "number",
+          "default": 0
+        },
+        "y": {
+          "type": "number",
+          "default": 0
+        },
+        "angle": {
+          "type": "number",
+          "default": 0
+        },
+        "anchor": {
+          "type": "string",
+          "enum": [
+            "topLeft",
+            "topCenter",
+            "topRight",
+            "middleLeft",
+            "center",
+            "middleRight",
+            "bottomLeft",
+            "bottomCenter",
+            "bottomRight"
+          ],
+          "default": "topLeft"
+        },
+        "relativeX": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/HorizontalPlacement"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "relativeY": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/VerticalPlacement"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "layerId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        },
+        "printable": {
+          "type": "boolean",
+          "default": true
+        },
+        "locked": {
+          "type": "boolean",
+          "default": false
+        },
+        "condition": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/LabelCondition"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "keepAspectRatio": {
+          "type": "boolean",
+          "default": false
+        },
+        "printMode": {
+          "type": "string",
+          "enum": [
+            "auto",
+            "alwaysElement",
+            "alwaysGraphic"
+          ],
+          "default": "auto"
+        },
+        "inverted": {
+          "type": "boolean",
+          "default": false
+        },
+        "color": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "sampleValue": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "rules": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ContentRules"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "clip": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "$ref": "#/$defs/PointMm"
+          }
+        },
+        "fieldZpl": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/CustomCode"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "widthMm": {
+          "type": "number",
+          "default": 30
+        },
+        "heightMm": {
+          "type": "number",
+          "default": 10
+        }
+      }
+    },
+    "LabelAsset": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "mediaType": {
+          "type": "string",
+          "default": ""
+        },
+        "fileName": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "data": {
+          "type": "string",
+          "default": ""
+        }
+      }
+    },
+    "LabelBackground": {
+      "type": "object",
+      "properties": {
+        "color": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "imageBase64": {
+          "type": "string",
+          "default": ""
+        },
+        "imagePath": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "assetId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "print": {
+          "type": "boolean",
+          "default": false
+        },
+        "fit": {
+          "type": "string",
+          "enum": [
+            "center",
+            "fit",
+            "stretch",
+            "tile"
+          ],
+          "default": "stretch"
+        },
+        "rotation": {
+          "type": "integer",
+          "default": 0
+        },
+        "ditherMode": {
+          "type": "string",
+          "enum": [
+            "floydSteinberg",
+            "threshold",
+            "ordered",
+            "auto"
+          ],
+          "default": "floydSteinberg"
+        },
+        "threshold": {
+          "type": "integer",
+          "default": 128
+        },
+        "mirrorHorizontal": {
+          "type": "boolean",
+          "default": false
+        },
+        "mirrorVertical": {
+          "type": "boolean",
+          "default": false
+        },
+        "page": {
+          "type": "integer",
+          "default": 1
+        },
+        "colorize": {
+          "type": "boolean",
+          "default": false
+        },
+        "imageColor": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "LabelCondition": {
+      "type": "object",
+      "properties": {
+        "left": {
+          "type": "string",
+          "default": ""
+        },
+        "operator": {
+          "type": "string",
+          "enum": [
+            "equal",
+            "notEqual",
+            "empty",
+            "notEmpty",
+            "contains",
+            "notContains"
+          ],
+          "default": "equal"
+        },
+        "right": {
+          "type": "string",
+          "default": ""
+        },
+        "ignoreCase": {
+          "type": "boolean",
+          "default": false
+        },
+        "formula": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "LabelDefinition": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string",
+          "default": ""
+        },
+        "description": {
+          "type": "string",
+          "default": ""
+        },
+        "author": {
+          "type": "string",
+          "default": ""
+        },
+        "comments": {
+          "type": "string",
+          "default": ""
+        },
+        "revision": {
+          "type": "integer",
+          "default": 0
+        },
+        "originalFileName": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "originalTimestamp": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "stockId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "printFormId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "storeFormId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "setup": {
+          "$ref": "#/$defs/LabelSetup"
+        },
+        "variables": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Variable"
+          }
+        },
+        "functions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/DataFunction"
+          }
+        },
+        "databases": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/DatabaseSource"
+          }
+        },
+        "databaseLinks": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/DatabaseLink"
+          }
+        },
+        "pages": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/LabelPage"
+          }
+        },
+        "stockName": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "useStoreForm": {
+          "type": "boolean",
+          "default": false
+        },
+        "scriptLanguage": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "LabelItem": {
+      "type": "object",
+      "required": [
+        "type"
+      ],
+      "anyOf": [
+        {
+          "$ref": "#/$defs/TextItem"
+        },
+        {
+          "$ref": "#/$defs/BarcodeItem"
+        },
+        {
+          "$ref": "#/$defs/LineItem"
+        },
+        {
+          "$ref": "#/$defs/RectangleItem"
+        },
+        {
+          "$ref": "#/$defs/EllipseItem"
+        },
+        {
+          "$ref": "#/$defs/ImageItem"
+        },
+        {
+          "$ref": "#/$defs/TextBoxItem"
+        },
+        {
+          "$ref": "#/$defs/RichTextItem"
+        },
+        {
+          "$ref": "#/$defs/ArcTextItem"
+        },
+        {
+          "$ref": "#/$defs/InverseItem"
+        },
+        {
+          "$ref": "#/$defs/PolygonItem"
+        },
+        {
+          "$ref": "#/$defs/SymbolItem"
+        },
+        {
+          "$ref": "#/$defs/TracingImageItem"
+        },
+        {
+          "$ref": "#/$defs/GroupItem"
+        },
+        {
+          "$ref": "#/$defs/TableItem"
+        },
+        {
+          "$ref": "#/$defs/RfidTagItem"
+        },
+        {
+          "$ref": "#/$defs/NfcTagItem"
+        }
+      ]
+    },
+    "LabelPage": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string",
+          "default": ""
+        },
+        "role": {
+          "type": "string",
+          "enum": [
+            "body",
+            "header",
+            "footer"
+          ],
+          "default": "body"
+        },
+        "side": {
+          "type": "string",
+          "enum": [
+            "front",
+            "back"
+          ],
+          "default": "front"
+        },
+        "heightMm": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "verticalAlignment": {
+          "type": "string",
+          "enum": [
+            "none",
+            "top",
+            "center",
+            "bottom"
+          ],
+          "default": "none"
+        },
+        "layers": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Layer"
+          }
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/LabelItem"
+          }
+        }
+      }
+    },
+    "LabelSetup": {
+      "type": "object",
+      "properties": {
+        "widthMm": {
+          "type": "number",
+          "default": 100
+        },
+        "heightMm": {
+          "type": "number",
+          "default": 50
+        },
+        "dpi": {
+          "type": "integer",
+          "default": 203
+        },
+        "media": {
+          "type": "string",
+          "enum": [
+            "gap",
+            "continuous",
+            "blackMark"
+          ],
+          "default": "gap"
+        },
+        "darkness": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "speedIps": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "rotate180": {
+          "type": "boolean",
+          "default": false
+        },
+        "offsetXMm": {
+          "type": "number",
+          "default": 0
+        },
+        "offsetYMm": {
+          "type": "number",
+          "default": 0
+        },
+        "topShiftMm": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "leftShiftMm": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "displayUnit": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "millimeter",
+            "centimeter",
+            "inch",
+            "dots",
+            "pixel",
+            "point",
+            "mil"
+          ]
+        },
+        "printMode": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "tearOff",
+            "peelOff",
+            "cutter",
+            "delayedCut",
+            "rewind",
+            "applicator",
+            "kiosk"
+          ]
+        },
+        "layout": {
+          "$ref": "#/$defs/PageLayoutSettings"
+        },
+        "paper": {
+          "$ref": "#/$defs/PaperSettings"
+        },
+        "variableLength": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/VariableLengthSettings"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "cutter": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/CutterSettings"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "background": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/LabelBackground"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "printer": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/PrinterBinding"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "zplBefore": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/CustomCode"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "zplAfter": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/CustomCode"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "print": {
+          "$ref": "#/$defs/PrintOptions"
+        },
+        "alternativePrinters": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/PrinterBinding"
+          }
+        }
+      }
+    },
+    "Layer": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string",
+          "default": ""
+        },
+        "color": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "visibleInDesigner": {
+          "type": "boolean",
+          "default": true
+        },
+        "locked": {
+          "type": "boolean",
+          "default": false
+        },
+        "designOnly": {
+          "type": "boolean",
+          "default": false
+        },
+        "printCondition": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/LabelCondition"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "LineItem": {
+      "properties": {
+        "type": {
+          "const": "line"
+        },
+        "id": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string",
+          "default": ""
+        },
+        "description": {
+          "type": "string",
+          "default": ""
+        },
+        "x": {
+          "type": "number",
+          "default": 0
+        },
+        "y": {
+          "type": "number",
+          "default": 0
+        },
+        "angle": {
+          "type": "number",
+          "default": 0
+        },
+        "anchor": {
+          "type": "string",
+          "enum": [
+            "topLeft",
+            "topCenter",
+            "topRight",
+            "middleLeft",
+            "center",
+            "middleRight",
+            "bottomLeft",
+            "bottomCenter",
+            "bottomRight"
+          ],
+          "default": "topLeft"
+        },
+        "relativeX": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/HorizontalPlacement"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "relativeY": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/VerticalPlacement"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "layerId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        },
+        "printable": {
+          "type": "boolean",
+          "default": true
+        },
+        "locked": {
+          "type": "boolean",
+          "default": false
+        },
+        "condition": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/LabelCondition"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "keepAspectRatio": {
+          "type": "boolean",
+          "default": false
+        },
+        "printMode": {
+          "type": "string",
+          "enum": [
+            "auto",
+            "alwaysElement",
+            "alwaysGraphic"
+          ],
+          "default": "auto"
+        },
+        "inverted": {
+          "type": "boolean",
+          "default": false
+        },
+        "color": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "sampleValue": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "rules": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ContentRules"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "clip": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "$ref": "#/$defs/PointMm"
+          }
+        },
+        "fieldZpl": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/CustomCode"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "lengthMm": {
+          "type": "number",
+          "default": 30
+        },
+        "thicknessMm": {
+          "type": "number",
+          "default": 0.5
+        },
+        "style": {
+          "type": "string",
+          "enum": [
+            "solid",
+            "none",
+            "dotted",
+            "dashed",
+            "dashDot",
+            "dashDotDot",
+            "erase"
+          ],
+          "default": "solid"
+        }
+      }
+    },
+    "LinearFunction": {
+      "properties": {
+        "type": {
+          "const": "linear"
+        },
+        "name": {
+          "type": "string",
+          "default": ""
+        },
+        "description": {
+          "type": "string",
+          "default": ""
+        },
+        "isPrivate": {
+          "type": "boolean",
+          "default": false
+        },
+        "input": {
+          "type": "string",
+          "default": ""
+        },
+        "operation": {
+          "type": "string",
+          "enum": [
+            "multiplyAdd",
+            "divideAdd",
+            "multiplySubtract",
+            "divideSubtract"
+          ],
+          "default": "multiplyAdd"
+        },
+        "factor": {
+          "type": "number",
+          "default": 1
+        },
+        "addend": {
+          "type": "number",
+          "default": 0
+        },
+        "outputFormat": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/NumberFormatSettings"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "MaxiCodeFunction": {
+      "properties": {
+        "type": {
+          "const": "maxiCode"
+        },
+        "name": {
+          "type": "string",
+          "default": ""
+        },
+        "description": {
+          "type": "string",
+          "default": ""
+        },
+        "isPrivate": {
+          "type": "boolean",
+          "default": false
+        },
+        "mode": {
+          "type": "integer",
+          "default": 2
+        },
+        "structured": {
+          "type": "boolean",
+          "default": true
+        },
+        "postalCodeType": {
+          "type": "string",
+          "enum": [
+            "five",
+            "nine",
+            "fiveOrNine",
+            "fivePlusFour",
+            "sixAlphanumeric"
+          ],
+          "default": "fiveOrNine"
+        },
+        "postalCode": {
+          "type": "string",
+          "default": ""
+        },
+        "postalCodeExtension": {
+          "type": "string",
+          "default": ""
+        },
+        "countryCode": {
+          "type": "string",
+          "default": ""
+        },
+        "serviceClass": {
+          "type": "string",
+          "default": ""
+        },
+        "transportHeader": {
+          "type": "string",
+          "default": ""
+        },
+        "trackingNumber": {
+          "type": "string",
+          "default": ""
+        },
+        "scac": {
+          "type": "string",
+          "default": ""
+        },
+        "accountNumber": {
+          "type": "string",
+          "default": ""
+        },
+        "pickupDay": {
+          "type": "string",
+          "default": ""
+        },
+        "shipmentId": {
+          "type": "string",
+          "default": ""
+        },
+        "packageOf": {
+          "type": "string",
+          "default": ""
+        },
+        "weight": {
+          "type": "string",
+          "default": ""
+        },
+        "addressValidation": {
+          "type": "string",
+          "default": ""
+        },
+        "address": {
+          "type": "string",
+          "default": ""
+        },
+        "city": {
+          "type": "string",
+          "default": ""
+        },
+        "state": {
+          "type": "string",
+          "default": ""
+        },
+        "unstructuredData": {
+          "type": "string",
+          "default": ""
+        }
+      }
+    },
+    "Mh10Element": {
+      "type": "object",
+      "properties": {
+        "identifier": {
+          "type": "string",
+          "default": ""
+        },
+        "value": {
+          "type": "string",
+          "default": ""
+        }
+      }
+    },
+    "Mh10Function": {
+      "properties": {
+        "type": {
+          "const": "mh10"
+        },
+        "name": {
+          "type": "string",
+          "default": ""
+        },
+        "description": {
+          "type": "string",
+          "default": ""
+        },
+        "isPrivate": {
+          "type": "boolean",
+          "default": false
+        },
+        "elements": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Mh10Element"
+          }
+        },
+        "useShortTitles": {
+          "type": "boolean",
+          "default": false
+        }
+      }
+    },
+    "MultilineSettings": {
+      "type": "object",
+      "properties": {
+        "lines": {
+          "type": "integer",
+          "default": 1
+        },
+        "lineLength": {
+          "type": "integer",
+          "default": 10
+        },
+        "wordWrap": {
+          "type": "boolean",
+          "default": true
+        }
+      }
+    },
+    "NdefRecord": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "uri",
+            "text",
+            "smartPoster",
+            "custom",
+            "bluetoothHandover",
+            "empty"
+          ],
+          "default": "uri"
+        },
+        "uri": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "language": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "utf16": {
+          "type": "boolean",
+          "default": false
+        },
+        "titles": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/NdefTitle"
+          }
+        },
+        "action": {
+          "type": "string",
+          "enum": [
+            "none",
+            "execute",
+            "save",
+            "open"
+          ],
+          "default": "none"
+        },
+        "typeName": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "size": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "typeNameFormat": {
+          "type": "string",
+          "enum": [
+            "empty",
+            "wellKnown",
+            "mime",
+            "absoluteUri",
+            "external",
+            "unknown",
+            "unchanged"
+          ],
+          "default": "external"
+        },
+        "payload": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "payloadIsHex": {
+          "type": "boolean",
+          "default": false
+        },
+        "deviceAddress": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "localName": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "deviceClass": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "serviceClasses": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "majorVersion": {
+          "type": "integer",
+          "default": 1
+        },
+        "minorVersion": {
+          "type": "integer",
+          "default": 2
+        },
+        "securePairing": {
+          "type": "boolean",
+          "default": false
+        }
+      }
+    },
+    "NdefTitle": {
+      "type": "object",
+      "properties": {
+        "language": {
+          "type": "string",
+          "default": ""
+        },
+        "text": {
+          "type": "string",
+          "default": ""
+        }
+      }
+    },
+    "NfcFunction": {
+      "properties": {
+        "type": {
+          "const": "nfc"
+        },
+        "name": {
+          "type": "string",
+          "default": ""
+        },
+        "description": {
+          "type": "string",
+          "default": ""
+        },
+        "isPrivate": {
+          "type": "boolean",
+          "default": false
+        },
+        "records": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/NdefRecord"
+          }
+        },
+        "includeCapabilityContainer": {
+          "type": "boolean",
+          "default": false
+        }
+      }
+    },
+    "NfcTagItem": {
+      "properties": {
+        "type": {
+          "const": "nfc"
+        },
+        "id": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string",
+          "default": ""
+        },
+        "description": {
+          "type": "string",
+          "default": ""
+        },
+        "x": {
+          "type": "number",
+          "default": 0
+        },
+        "y": {
+          "type": "number",
+          "default": 0
+        },
+        "angle": {
+          "type": "number",
+          "default": 0
+        },
+        "anchor": {
+          "type": "string",
+          "enum": [
+            "topLeft",
+            "topCenter",
+            "topRight",
+            "middleLeft",
+            "center",
+            "middleRight",
+            "bottomLeft",
+            "bottomCenter",
+            "bottomRight"
+          ],
+          "default": "topLeft"
+        },
+        "relativeX": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/HorizontalPlacement"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "relativeY": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/VerticalPlacement"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "layerId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        },
+        "printable": {
+          "type": "boolean",
+          "default": true
+        },
+        "locked": {
+          "type": "boolean",
+          "default": false
+        },
+        "condition": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/LabelCondition"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "keepAspectRatio": {
+          "type": "boolean",
+          "default": false
+        },
+        "printMode": {
+          "type": "string",
+          "enum": [
+            "auto",
+            "alwaysElement",
+            "alwaysGraphic"
+          ],
+          "default": "auto"
+        },
+        "inverted": {
+          "type": "boolean",
+          "default": false
+        },
+        "color": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "sampleValue": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "rules": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ContentRules"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "clip": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "$ref": "#/$defs/PointMm"
+          }
+        },
+        "fieldZpl": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/CustomCode"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "data": {
+          "type": "string",
+          "default": ""
+        },
+        "tagType": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "lock": {
+          "type": "boolean",
+          "default": false
+        }
+      }
+    },
+    "NumberFormatSettings": {
+      "type": "object",
+      "properties": {
+        "decimalSeparator": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "decimals": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "useThousandsSeparator": {
+          "type": "boolean",
+          "default": false
+        },
+        "thousandsSeparator": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "currencySymbol": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "positivePattern": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "negativePattern": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "ObjectLinkFunction": {
+      "properties": {
+        "type": {
+          "const": "objectLink"
+        },
+        "name": {
+          "type": "string",
+          "default": ""
+        },
+        "description": {
+          "type": "string",
+          "default": ""
+        },
+        "isPrivate": {
+          "type": "boolean",
+          "default": false
+        },
+        "objectId": {
+          "type": "string",
+          "default": ""
+        }
+      }
+    },
+    "PageLayoutSettings": {
+      "type": "object",
+      "properties": {
+        "columns": {
+          "type": "integer",
+          "default": 1
+        },
+        "rows": {
+          "type": "integer",
+          "default": 1
+        },
+        "horizontalGapMm": {
+          "type": "number",
+          "default": 0
+        },
+        "verticalGapMm": {
+          "type": "number",
+          "default": 0
+        },
+        "marginLeftMm": {
+          "type": "number",
+          "default": 0
+        },
+        "marginTopMm": {
+          "type": "number",
+          "default": 0
+        },
+        "marginRightMm": {
+          "type": "number",
+          "default": 0
+        },
+        "marginBottomMm": {
+          "type": "number",
+          "default": 0
+        },
+        "order": {
+          "type": "string",
+          "enum": [
+            "horizontal",
+            "vertical"
+          ],
+          "default": "horizontal"
+        },
+        "startCorner": {
+          "type": "string",
+          "enum": [
+            "topLeft",
+            "topRight",
+            "bottomLeft",
+            "bottomRight"
+          ],
+          "default": "topLeft"
+        },
+        "cornerRadiusXMm": {
+          "type": "number",
+          "default": 0
+        },
+        "cornerRadiusYMm": {
+          "type": "number",
+          "default": 0
+        }
+      }
+    },
+    "PaperSettings": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "roll",
+            "sheet"
+          ],
+          "default": "roll"
+        },
+        "formatName": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "widthMm": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "heightMm": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "orientation": {
+          "type": "string",
+          "enum": [
+            "portrait",
+            "landscape"
+          ],
+          "default": "portrait"
+        },
+        "epsonMediaType": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "borderless": {
+          "type": "boolean",
+          "default": false
+        }
+      }
+    },
+    "PointMm": {
+      "type": "object",
+      "properties": {
+        "x": {
+          "type": "number",
+          "default": 0
+        },
+        "y": {
+          "type": "number",
+          "default": 0
+        }
+      }
+    },
+    "PolygonItem": {
+      "properties": {
+        "type": {
+          "const": "polygon"
+        },
+        "id": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string",
+          "default": ""
+        },
+        "description": {
+          "type": "string",
+          "default": ""
+        },
+        "x": {
+          "type": "number",
+          "default": 0
+        },
+        "y": {
+          "type": "number",
+          "default": 0
+        },
+        "angle": {
+          "type": "number",
+          "default": 0
+        },
+        "anchor": {
+          "type": "string",
+          "enum": [
+            "topLeft",
+            "topCenter",
+            "topRight",
+            "middleLeft",
+            "center",
+            "middleRight",
+            "bottomLeft",
+            "bottomCenter",
+            "bottomRight"
+          ],
+          "default": "topLeft"
+        },
+        "relativeX": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/HorizontalPlacement"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "relativeY": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/VerticalPlacement"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "layerId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        },
+        "printable": {
+          "type": "boolean",
+          "default": true
+        },
+        "locked": {
+          "type": "boolean",
+          "default": false
+        },
+        "condition": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/LabelCondition"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "keepAspectRatio": {
+          "type": "boolean",
+          "default": false
+        },
+        "printMode": {
+          "type": "string",
+          "enum": [
+            "auto",
+            "alwaysElement",
+            "alwaysGraphic"
+          ],
+          "default": "auto"
+        },
+        "inverted": {
+          "type": "boolean",
+          "default": false
+        },
+        "color": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "sampleValue": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "rules": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ContentRules"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "clip": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "$ref": "#/$defs/PointMm"
+          }
+        },
+        "fieldZpl": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/CustomCode"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "points": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/PointMm"
+          }
+        },
+        "closed": {
+          "type": "boolean",
+          "default": true
+        },
+        "thicknessMm": {
+          "type": "number",
+          "default": 0.5
+        },
+        "outlineStyle": {
+          "type": "string",
+          "enum": [
+            "solid",
+            "none",
+            "dotted",
+            "dashed",
+            "dashDot",
+            "dashDotDot",
+            "erase"
+          ],
+          "default": "solid"
+        },
+        "fillStyle": {
+          "type": "string",
+          "enum": [
+            "none",
+            "solid",
+            "erase",
+            "hatchRightDiagonal",
+            "hatchLeftDiagonal",
+            "hatchVertical",
+            "hatchHorizontal",
+            "hatchCross",
+            "hatchDiagonalCross",
+            "gray25",
+            "gray50",
+            "gray75"
+          ],
+          "default": "none"
+        },
+        "fillColor": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "arrowStart": {
+          "type": "string",
+          "enum": [
+            "none",
+            "filled",
+            "open"
+          ],
+          "default": "none"
+        },
+        "arrowEnd": {
+          "type": "string",
+          "enum": [
+            "none",
+            "filled",
+            "open"
+          ],
+          "default": "none"
+        },
+        "arrowSizeMm": {
+          "type": "number",
+          "default": 3
+        }
+      }
+    },
+    "PrintOptions": {
+      "type": "object",
+      "properties": {
+        "sendIdenticalAsCopies": {
+          "type": "boolean",
+          "default": true
+        },
+        "mergeGraphics": {
+          "type": "string",
+          "enum": [
+            "none",
+            "all",
+            "allExceptCounters",
+            "fixedOnly"
+          ],
+          "default": "none"
+        },
+        "recall": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/RecallSettings"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "jobName": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "outputFile": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "appendToFile": {
+          "type": "boolean",
+          "default": false
+        },
+        "synchronous": {
+          "type": "boolean",
+          "default": false
+        },
+        "abortOnFontSubstitution": {
+          "type": "boolean",
+          "default": false
+        },
+        "duplex": {
+          "type": "string",
+          "enum": [
+            "none",
+            "duplex",
+            "backOnly"
+          ],
+          "default": "none"
+        },
+        "rotateBack": {
+          "type": "boolean",
+          "default": false
+        },
+        "batch": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/BatchSettings"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "graphicCompression": {
+          "type": "string",
+          "enum": [
+            "none",
+            "acs",
+            "z64"
+          ],
+          "default": "none"
+        },
+        "variablesRequireElements": {
+          "type": "boolean",
+          "default": false
+        },
+        "reverseOrder": {
+          "type": "boolean",
+          "default": false
+        },
+        "pauseEvery": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        }
+      }
+    },
+    "PrinterBinding": {
+      "type": "object",
+      "properties": {
+        "printerId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "printerName": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "driverName": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "useDefaultPrinter": {
+          "type": "boolean",
+          "default": false
+        },
+        "ignoreStoredSettings": {
+          "type": "boolean",
+          "default": false
+        },
+        "language": {
+          "type": "string",
+          "enum": [
+            "zpl",
+            "epl2",
+            "cpcl",
+            "tspl",
+            "dpl",
+            "sbpl",
+            "raster"
+          ],
+          "default": "zpl"
+        },
+        "driverData": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "driverDataFormat": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "wholeLabelAsGraphic": {
+          "type": "boolean",
+          "default": false
+        },
+        "options": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "PromptVariable": {
+      "properties": {
+        "type": {
+          "const": "prompt"
+        },
+        "name": {
+          "type": "string",
+          "default": ""
+        },
+        "description": {
+          "type": "string",
+          "default": ""
+        },
+        "sampleValue": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "allowed": {
+          "type": "string",
+          "enum": [
+            "any",
+            "digits",
+            "alphanumeric",
+            "letters",
+            "ascii7",
+            "hexadecimal",
+            "digitsAndUppercase",
+            "custom",
+            "code39",
+            "code128A",
+            "code128B",
+            "code128C",
+            "code128",
+            "codabar",
+            "interleaved2of5",
+            "numericField",
+            "smart"
+          ],
+          "default": "any"
+        },
+        "customCharacters": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "maxLength": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "minLength": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "fixedLength": {
+          "type": "boolean",
+          "default": false
+        },
+        "minimum": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "maximum": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "prefix": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "suffix": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "padding": {
+          "type": "string",
+          "enum": [
+            "none",
+            "left",
+            "right",
+            "both"
+          ],
+          "default": "none"
+        },
+        "padCharacter": {
+          "type": "string",
+          "default": " "
+        },
+        "multiline": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/MultilineSettings"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "culture": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "rememberLastValue": {
+          "type": "boolean",
+          "default": false
+        },
+        "mask": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "maskCharacter": {
+          "type": "string",
+          "default": "*"
+        },
+        "enabled": {
+          "type": "boolean",
+          "default": true
+        },
+        "valueFrom": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "zplBefore": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/CustomCode"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "zplAfter": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/CustomCode"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "onChange": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/FormAction"
+          }
+        },
+        "prompt": {
+          "type": "string",
+          "default": ""
+        },
+        "defaultValue": {
+          "type": "string",
+          "default": ""
+        },
+        "required": {
+          "type": "boolean",
+          "default": false
+        },
+        "askAtPrint": {
+          "type": "boolean",
+          "default": true
+        },
+        "promptOrder": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "dataType": {
+          "type": "string",
+          "enum": [
+            "text",
+            "date",
+            "time",
+            "number",
+            "currency",
+            "integer"
+          ],
+          "default": "text"
+        },
+        "inputFormat": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "outputFormat": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "inputNumberFormat": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/NumberFormatSettings"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "outputNumberFormat": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/NumberFormatSettings"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "choices": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "choicesOnly": {
+          "type": "boolean",
+          "default": false
+        },
+        "serialInput": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/SerialInputSettings"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "QueryParameter": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "default": ""
+        },
+        "value": {
+          "type": "string",
+          "default": ""
+        }
+      }
+    },
+    "RecallSettings": {
+      "type": "object",
+      "properties": {
+        "storage": {
+          "type": "string",
+          "enum": [
+            "ram",
+            "flash",
+            "card"
+          ],
+          "default": "ram"
+        },
+        "name": {
+          "type": "string",
+          "default": ""
+        },
+        "internalElementsOnly": {
+          "type": "boolean",
+          "default": true
+        },
+        "storeGraphics": {
+          "type": "boolean",
+          "default": false
+        },
+        "storeFonts": {
+          "type": "boolean",
+          "default": false
+        },
+        "comments": {
+          "type": "boolean",
+          "default": false
+        },
+        "recallStorage": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "ram",
+            "flash",
+            "card"
+          ]
+        }
+      }
+    },
+    "RecordSelection": {
+      "type": "object",
+      "properties": {
+        "mode": {
+          "type": "string",
+          "enum": [
+            "all",
+            "first",
+            "last",
+            "selected",
+            "singleSelected"
+          ],
+          "default": "all"
+        },
+        "showAtPrint": {
+          "type": "boolean",
+          "default": false
+        },
+        "skip": {
+          "type": "integer",
+          "default": 0
+        },
+        "copiesPerRecord": {
+          "type": "string",
+          "default": "1"
+        },
+        "copiesChangeableAtPrint": {
+          "type": "boolean",
+          "default": false
+        },
+        "sameRecordForJob": {
+          "type": "boolean",
+          "default": false
+        },
+        "collect": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/CollectRecords"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "RectangleItem": {
+      "properties": {
+        "type": {
+          "const": "rectangle"
+        },
+        "id": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string",
+          "default": ""
+        },
+        "description": {
+          "type": "string",
+          "default": ""
+        },
+        "x": {
+          "type": "number",
+          "default": 0
+        },
+        "y": {
+          "type": "number",
+          "default": 0
+        },
+        "angle": {
+          "type": "number",
+          "default": 0
+        },
+        "anchor": {
+          "type": "string",
+          "enum": [
+            "topLeft",
+            "topCenter",
+            "topRight",
+            "middleLeft",
+            "center",
+            "middleRight",
+            "bottomLeft",
+            "bottomCenter",
+            "bottomRight"
+          ],
+          "default": "topLeft"
+        },
+        "relativeX": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/HorizontalPlacement"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "relativeY": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/VerticalPlacement"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "layerId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        },
+        "printable": {
+          "type": "boolean",
+          "default": true
+        },
+        "locked": {
+          "type": "boolean",
+          "default": false
+        },
+        "condition": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/LabelCondition"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "keepAspectRatio": {
+          "type": "boolean",
+          "default": false
+        },
+        "printMode": {
+          "type": "string",
+          "enum": [
+            "auto",
+            "alwaysElement",
+            "alwaysGraphic"
+          ],
+          "default": "auto"
+        },
+        "inverted": {
+          "type": "boolean",
+          "default": false
+        },
+        "color": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "sampleValue": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "rules": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ContentRules"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "clip": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "$ref": "#/$defs/PointMm"
+          }
+        },
+        "fieldZpl": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/CustomCode"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "widthMm": {
+          "type": "number",
+          "default": 30
+        },
+        "heightMm": {
+          "type": "number",
+          "default": 20
+        },
+        "thicknessMm": {
+          "type": "number",
+          "default": 0.5
+        },
+        "outlineStyle": {
+          "type": "string",
+          "enum": [
+            "solid",
+            "none",
+            "dotted",
+            "dashed",
+            "dashDot",
+            "dashDotDot",
+            "erase"
+          ],
+          "default": "solid"
+        },
+        "fillStyle": {
+          "type": "string",
+          "enum": [
+            "none",
+            "solid",
+            "erase",
+            "hatchRightDiagonal",
+            "hatchLeftDiagonal",
+            "hatchVertical",
+            "hatchHorizontal",
+            "hatchCross",
+            "hatchDiagonalCross",
+            "gray25",
+            "gray50",
+            "gray75"
+          ],
+          "default": "none"
+        },
+        "fillColor": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "rounding": {
+          "type": "integer",
+          "default": 0
+        }
+      }
+    },
+    "RfidDataField": {
+      "type": "object",
+      "properties": {
+        "bank": {
+          "type": "string",
+          "enum": [
+            "epc",
+            "user",
+            "tid",
+            "reserved",
+            "gid",
+            "cid"
+          ],
+          "default": "epc"
+        },
+        "dataType": {
+          "type": "string",
+          "enum": [
+            "hex",
+            "ascii",
+            "numeric",
+            "epc",
+            "block",
+            "binaryLittleEndian",
+            "binaryBigEndian",
+            "stringLeft",
+            "stringRight",
+            "wideStringLeft",
+            "wideStringRight"
+          ],
+          "default": "hex"
+        },
+        "startBlock": {
+          "type": "integer",
+          "default": 0
+        },
+        "data": {
+          "type": "string",
+          "default": ""
+        },
+        "lock": {
+          "type": "string",
+          "enum": [
+            "preserve",
+            "lock",
+            "unlock",
+            "relock",
+            "permanentLock",
+            "permanentUnlock",
+            "permanentRelock"
+          ],
+          "default": "preserve"
+        },
+        "lockBlocks": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "epcHeader": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "encodingId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "RfidReadSource": {
+      "type": "object",
+      "properties": {
+        "source": {
+          "type": "string",
+          "enum": [
+            "tagId",
+            "epc",
+            "user"
+          ],
+          "default": "epc"
+        },
+        "format": {
+          "type": "string",
+          "enum": [
+            "hex",
+            "ascii",
+            "numeric"
+          ],
+          "default": "hex"
+        },
+        "start": {
+          "type": "integer",
+          "default": 0
+        },
+        "length": {
+          "type": "integer",
+          "default": 0
+        },
+        "unit": {
+          "type": "string",
+          "enum": [
+            "bytes",
+            "blocks"
+          ],
+          "default": "bytes"
+        },
+        "preview": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "RfidTagItem": {
+      "properties": {
+        "type": {
+          "const": "rfid"
+        },
+        "id": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string",
+          "default": ""
+        },
+        "description": {
+          "type": "string",
+          "default": ""
+        },
+        "x": {
+          "type": "number",
+          "default": 0
+        },
+        "y": {
+          "type": "number",
+          "default": 0
+        },
+        "angle": {
+          "type": "number",
+          "default": 0
+        },
+        "anchor": {
+          "type": "string",
+          "enum": [
+            "topLeft",
+            "topCenter",
+            "topRight",
+            "middleLeft",
+            "center",
+            "middleRight",
+            "bottomLeft",
+            "bottomCenter",
+            "bottomRight"
+          ],
+          "default": "topLeft"
+        },
+        "relativeX": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/HorizontalPlacement"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "relativeY": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/VerticalPlacement"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "layerId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        },
+        "printable": {
+          "type": "boolean",
+          "default": true
+        },
+        "locked": {
+          "type": "boolean",
+          "default": false
+        },
+        "condition": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/LabelCondition"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "keepAspectRatio": {
+          "type": "boolean",
+          "default": false
+        },
+        "printMode": {
+          "type": "string",
+          "enum": [
+            "auto",
+            "alwaysElement",
+            "alwaysGraphic"
+          ],
+          "default": "auto"
+        },
+        "inverted": {
+          "type": "boolean",
+          "default": false
+        },
+        "color": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "sampleValue": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "rules": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ContentRules"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "clip": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "$ref": "#/$defs/PointMm"
+          }
+        },
+        "fieldZpl": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/CustomCode"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "writeEnabled": {
+          "type": "boolean",
+          "default": true
+        },
+        "tagType": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "fields": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/RfidDataField"
+          }
+        },
+        "accessPassword": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "killPassword": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "readPower": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "writePower": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "antenna": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "programPositionMm": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "retries": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "maxBadTags": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "verifyWrite": {
+          "type": "boolean",
+          "default": false
+        },
+        "checkValidEpc": {
+          "type": "boolean",
+          "default": false
+        },
+        "eas": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "feedWithoutPrint": {
+          "type": "boolean",
+          "default": false
+        },
+        "powerLevel": {
+          "type": "string",
+          "enum": [
+            "normal",
+            "half",
+            "quarter",
+            "eighth"
+          ],
+          "default": "normal"
+        },
+        "marginRead": {
+          "type": "boolean",
+          "default": false
+        },
+        "voidLengthMm": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "errorHandling": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "none",
+            "pause",
+            "error"
+          ]
+        },
+        "printerSettings": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "RichTextItem": {
+      "properties": {
+        "type": {
+          "const": "richText"
+        },
+        "id": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string",
+          "default": ""
+        },
+        "description": {
+          "type": "string",
+          "default": ""
+        },
+        "x": {
+          "type": "number",
+          "default": 0
+        },
+        "y": {
+          "type": "number",
+          "default": 0
+        },
+        "angle": {
+          "type": "number",
+          "default": 0
+        },
+        "anchor": {
+          "type": "string",
+          "enum": [
+            "topLeft",
+            "topCenter",
+            "topRight",
+            "middleLeft",
+            "center",
+            "middleRight",
+            "bottomLeft",
+            "bottomCenter",
+            "bottomRight"
+          ],
+          "default": "topLeft"
+        },
+        "relativeX": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/HorizontalPlacement"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "relativeY": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/VerticalPlacement"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "layerId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        },
+        "printable": {
+          "type": "boolean",
+          "default": true
+        },
+        "locked": {
+          "type": "boolean",
+          "default": false
+        },
+        "condition": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/LabelCondition"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "keepAspectRatio": {
+          "type": "boolean",
+          "default": false
+        },
+        "printMode": {
+          "type": "string",
+          "enum": [
+            "auto",
+            "alwaysElement",
+            "alwaysGraphic"
+          ],
+          "default": "auto"
+        },
+        "inverted": {
+          "type": "boolean",
+          "default": false
+        },
+        "color": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "sampleValue": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "rules": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ContentRules"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "clip": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "$ref": "#/$defs/PointMm"
+          }
+        },
+        "fieldZpl": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/CustomCode"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "widthMm": {
+          "type": "number",
+          "default": 60
+        },
+        "heightMm": {
+          "type": "number",
+          "default": 30
+        },
+        "paragraphs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/RichTextParagraph"
+          }
+        },
+        "autoFit": {
+          "type": "string",
+          "enum": [
+            "none",
+            "fontSize",
+            "fontScale",
+            "height"
+          ],
+          "default": "none"
+        },
+        "autoFitMinFontMm": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "ignoreOverflow": {
+          "type": "boolean",
+          "default": false
+        },
+        "rightToLeft": {
+          "type": "boolean",
+          "default": false
+        }
+      }
+    },
+    "RichTextParagraph": {
+      "type": "object",
+      "properties": {
+        "alignment": {
+          "type": "string",
+          "enum": [
+            "left",
+            "center",
+            "right",
+            "justify"
+          ],
+          "default": "left"
+        },
+        "lineSpacingMm": {
+          "type": "number",
+          "default": 0
+        },
+        "runs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/RichTextRun"
+          }
+        }
+      }
+    },
+    "RichTextRun": {
+      "type": "object",
+      "properties": {
+        "text": {
+          "type": "string",
+          "default": ""
+        },
+        "fontFamily": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "fontHeightMm": {
+          "type": "number",
+          "default": 4
+        },
+        "bold": {
+          "type": "boolean",
+          "default": false
+        },
+        "italic": {
+          "type": "boolean",
+          "default": false
+        },
+        "underline": {
+          "type": "boolean",
+          "default": false
+        },
+        "strikeout": {
+          "type": "boolean",
+          "default": false
+        },
+        "color": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "SerialInputSettings": {
+      "type": "object",
+      "properties": {
+        "port": {
+          "$ref": "#/$defs/SerialPortSettings"
+        },
+        "readAtPrint": {
+          "type": "boolean",
+          "default": true
+        },
+        "initData": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "pollData": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "pollIntervalMs": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "startText": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "stopText": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "endText": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "includeEndText": {
+          "type": "boolean",
+          "default": false
+        },
+        "characterCount": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "idleMs": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "default": 5000
+        },
+        "filterStart": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "filterEnd": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "trim": {
+          "type": "boolean",
+          "default": true
+        }
+      }
+    },
+    "SerialPortSettings": {
+      "type": "object",
+      "properties": {
+        "portName": {
+          "type": "string",
+          "default": ""
+        },
+        "baudRate": {
+          "type": "integer",
+          "default": 9600
+        },
+        "dataBits": {
+          "type": "integer",
+          "default": 8
+        },
+        "stopBits": {
+          "type": "string",
+          "enum": [
+            "one",
+            "onePointFive",
+            "two"
+          ],
+          "default": "one"
+        },
+        "parity": {
+          "type": "string",
+          "enum": [
+            "none",
+            "odd",
+            "even",
+            "mark",
+            "space"
+          ],
+          "default": "none"
+        },
+        "handshake": {
+          "type": "string",
+          "enum": [
+            "none",
+            "xOnXOff",
+            "requestToSend",
+            "requestToSendXOnXOff"
+          ],
+          "default": "none"
+        },
+        "ignorePortSettings": {
+          "type": "boolean",
+          "default": false
+        }
+      }
+    },
+    "SortField": {
+      "type": "object",
+      "properties": {
+        "field": {
+          "type": "string",
+          "default": ""
+        },
+        "descending": {
+          "type": "boolean",
+          "default": false
+        }
+      }
+    },
+    "SpecialVariable": {
+      "properties": {
+        "type": {
+          "const": "special"
+        },
+        "name": {
+          "type": "string",
+          "default": ""
+        },
+        "description": {
+          "type": "string",
+          "default": ""
+        },
+        "sampleValue": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "allowed": {
+          "type": "string",
+          "enum": [
+            "any",
+            "digits",
+            "alphanumeric",
+            "letters",
+            "ascii7",
+            "hexadecimal",
+            "digitsAndUppercase",
+            "custom",
+            "code39",
+            "code128A",
+            "code128B",
+            "code128C",
+            "code128",
+            "codabar",
+            "interleaved2of5",
+            "numericField",
+            "smart"
+          ],
+          "default": "any"
+        },
+        "customCharacters": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "maxLength": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "minLength": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "fixedLength": {
+          "type": "boolean",
+          "default": false
+        },
+        "minimum": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "maximum": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "prefix": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "suffix": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "padding": {
+          "type": "string",
+          "enum": [
+            "none",
+            "left",
+            "right",
+            "both"
+          ],
+          "default": "none"
+        },
+        "padCharacter": {
+          "type": "string",
+          "default": " "
+        },
+        "multiline": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/MultilineSettings"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "culture": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "rememberLastValue": {
+          "type": "boolean",
+          "default": false
+        },
+        "mask": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "maskCharacter": {
+          "type": "string",
+          "default": "*"
+        },
+        "enabled": {
+          "type": "boolean",
+          "default": true
+        },
+        "valueFrom": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "zplBefore": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/CustomCode"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "zplAfter": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/CustomCode"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "onChange": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/FormAction"
+          }
+        },
+        "value": {
+          "type": "string",
+          "enum": [
+            "quantity",
+            "copies",
+            "cutQuantity",
+            "labelNumber",
+            "totalPrinted",
+            "batchQuantity",
+            "printerName",
+            "defaultPrinterName",
+            "userName",
+            "systemUserName",
+            "computerName",
+            "labelFileName",
+            "shortLabelName",
+            "labelRevision",
+            "solutionFileName",
+            "shortSolutionFileName",
+            "solutionFilePath",
+            "formName",
+            "date",
+            "dateDay",
+            "dateMonth",
+            "dateYear",
+            "time",
+            "timeHour",
+            "timeMinute",
+            "timeSecond",
+            "dataFileName",
+            "triggerName",
+            "hostName",
+            "remoteIp",
+            "port",
+            "httpQuery",
+            "tableName",
+            "rowsReturned",
+            "lastActionError"
+          ],
+          "default": "labelNumber"
+        }
+      }
+    },
+    "SubstringFunction": {
+      "properties": {
+        "type": {
+          "const": "substring"
+        },
+        "name": {
+          "type": "string",
+          "default": ""
+        },
+        "description": {
+          "type": "string",
+          "default": ""
+        },
+        "isPrivate": {
+          "type": "boolean",
+          "default": false
+        },
+        "input": {
+          "type": "string",
+          "default": ""
+        },
+        "mode": {
+          "type": "string",
+          "enum": [
+            "fixedPosition",
+            "delimited"
+          ],
+          "default": "fixedPosition"
+        },
+        "offset": {
+          "type": "integer",
+          "default": 0
+        },
+        "length": {
+          "type": "integer",
+          "default": 0
+        },
+        "delimiter": {
+          "type": "string",
+          "default": ","
+        },
+        "qualifier": {
+          "type": "string",
+          "default": "\""
+        },
+        "fieldNumber": {
+          "type": "integer",
+          "default": 1
+        }
+      }
+    },
+    "SymbolItem": {
+      "properties": {
+        "type": {
+          "const": "symbol"
+        },
+        "id": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string",
+          "default": ""
+        },
+        "description": {
+          "type": "string",
+          "default": ""
+        },
+        "x": {
+          "type": "number",
+          "default": 0
+        },
+        "y": {
+          "type": "number",
+          "default": 0
+        },
+        "angle": {
+          "type": "number",
+          "default": 0
+        },
+        "anchor": {
+          "type": "string",
+          "enum": [
+            "topLeft",
+            "topCenter",
+            "topRight",
+            "middleLeft",
+            "center",
+            "middleRight",
+            "bottomLeft",
+            "bottomCenter",
+            "bottomRight"
+          ],
+          "default": "topLeft"
+        },
+        "relativeX": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/HorizontalPlacement"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "relativeY": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/VerticalPlacement"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "layerId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        },
+        "printable": {
+          "type": "boolean",
+          "default": true
+        },
+        "locked": {
+          "type": "boolean",
+          "default": false
+        },
+        "condition": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/LabelCondition"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "keepAspectRatio": {
+          "type": "boolean",
+          "default": false
+        },
+        "printMode": {
+          "type": "string",
+          "enum": [
+            "auto",
+            "alwaysElement",
+            "alwaysGraphic"
+          ],
+          "default": "auto"
+        },
+        "inverted": {
+          "type": "boolean",
+          "default": false
+        },
+        "color": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "sampleValue": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "rules": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ContentRules"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "clip": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "$ref": "#/$defs/PointMm"
+          }
+        },
+        "fieldZpl": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/CustomCode"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "library": {
+          "type": "string",
+          "default": ""
+        },
+        "symbolId": {
+          "type": "string",
+          "default": ""
+        },
+        "widthMm": {
+          "type": "number",
+          "default": 15
+        },
+        "heightMm": {
+          "type": "number",
+          "default": 15
+        }
+      }
+    },
+    "TableCell": {
+      "type": "object",
+      "properties": {
+        "columnSpan": {
+          "type": "integer",
+          "default": 1
+        },
+        "rowSpan": {
+          "type": "integer",
+          "default": 1
+        },
+        "item": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/LabelItem"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "TableColumn": {
+      "type": "object",
+      "properties": {
+        "widthMm": {
+          "type": "number",
+          "default": 20
+        }
+      }
+    },
+    "TableItem": {
+      "properties": {
+        "type": {
+          "const": "table"
+        },
+        "id": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string",
+          "default": ""
+        },
+        "description": {
+          "type": "string",
+          "default": ""
+        },
+        "x": {
+          "type": "number",
+          "default": 0
+        },
+        "y": {
+          "type": "number",
+          "default": 0
+        },
+        "angle": {
+          "type": "number",
+          "default": 0
+        },
+        "anchor": {
+          "type": "string",
+          "enum": [
+            "topLeft",
+            "topCenter",
+            "topRight",
+            "middleLeft",
+            "center",
+            "middleRight",
+            "bottomLeft",
+            "bottomCenter",
+            "bottomRight"
+          ],
+          "default": "topLeft"
+        },
+        "relativeX": {
+          "$ref": "#/$defs/HorizontalPlacement"
+        },
+        "relativeY": {
+          "$ref": "#/$defs/VerticalPlacement"
+        },
+        "layerId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        },
+        "printable": {
+          "type": "boolean",
+          "default": true
+        },
+        "locked": {
+          "type": "boolean",
+          "default": false
+        },
+        "condition": {
+          "$ref": "#/$defs/LabelCondition"
+        },
+        "keepAspectRatio": {
+          "type": "boolean",
+          "default": false
+        },
+        "printMode": {
+          "type": "string",
+          "enum": [
+            "auto",
+            "alwaysElement",
+            "alwaysGraphic"
+          ],
+          "default": "auto"
+        },
+        "inverted": {
+          "type": "boolean",
+          "default": false
+        },
+        "color": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "sampleValue": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "rules": {
+          "$ref": "#/$defs/ContentRules"
+        },
+        "clip": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/PointMm"
+          }
+        },
+        "fieldZpl": {
+          "$ref": "#/$defs/CustomCode"
+        },
+        "columns": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/TableColumn"
+          }
+        },
+        "rows": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/TableRow"
+          }
+        },
+        "borderThicknessMm": {
+          "type": "number",
+          "default": 0.3
+        },
+        "borderStyle": {
+          "type": "string",
+          "enum": [
+            "solid",
+            "none",
+            "dotted",
+            "dashed",
+            "dashDot",
+            "dashDotDot",
+            "erase"
+          ],
+          "default": "solid"
+        },
+        "innerBorders": {
+          "type": "boolean",
+          "default": true
+        },
+        "cellPaddingMm": {
+          "type": "number",
+          "default": 0.5
+        }
+      }
+    },
+    "TableRow": {
+      "type": "object",
+      "properties": {
+        "heightMm": {
+          "type": "number",
+          "default": 8
+        },
+        "cells": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/TableCell"
+          }
+        }
+      }
+    },
+    "TextBoxItem": {
+      "properties": {
+        "type": {
+          "const": "textBox"
+        },
+        "id": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string",
+          "default": ""
+        },
+        "description": {
+          "type": "string",
+          "default": ""
+        },
+        "x": {
+          "type": "number",
+          "default": 0
+        },
+        "y": {
+          "type": "number",
+          "default": 0
+        },
+        "angle": {
+          "type": "number",
+          "default": 0
+        },
+        "anchor": {
+          "type": "string",
+          "enum": [
+            "topLeft",
+            "topCenter",
+            "topRight",
+            "middleLeft",
+            "center",
+            "middleRight",
+            "bottomLeft",
+            "bottomCenter",
+            "bottomRight"
+          ],
+          "default": "topLeft"
+        },
+        "relativeX": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/HorizontalPlacement"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "relativeY": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/VerticalPlacement"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "layerId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        },
+        "printable": {
+          "type": "boolean",
+          "default": true
+        },
+        "locked": {
+          "type": "boolean",
+          "default": false
+        },
+        "condition": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/LabelCondition"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "keepAspectRatio": {
+          "type": "boolean",
+          "default": false
+        },
+        "printMode": {
+          "type": "string",
+          "enum": [
+            "auto",
+            "alwaysElement",
+            "alwaysGraphic"
+          ],
+          "default": "auto"
+        },
+        "inverted": {
+          "type": "boolean",
+          "default": false
+        },
+        "color": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "sampleValue": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "rules": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ContentRules"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "clip": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "$ref": "#/$defs/PointMm"
+          }
+        },
+        "fieldZpl": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/CustomCode"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "content": {
+          "type": "string",
+          "default": "Text"
+        },
+        "font": {
+          "type": "string",
+          "enum": [
+            "printer",
+            "graphic"
+          ],
+          "default": "printer"
+        },
+        "printerFont": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "fontHeightMm": {
+          "type": "number",
+          "default": 4
+        },
+        "fontWidthMm": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "fontFamily": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "bold": {
+          "type": "boolean",
+          "default": false
+        },
+        "italic": {
+          "type": "boolean",
+          "default": false
+        },
+        "underline": {
+          "type": "boolean",
+          "default": false
+        },
+        "strikeout": {
+          "type": "boolean",
+          "default": false
+        },
+        "characterSpacingMm": {
+          "type": "number",
+          "default": 0
+        },
+        "lineSpacingMm": {
+          "type": "number",
+          "default": 0
+        },
+        "alignment": {
+          "type": "string",
+          "enum": [
+            "left",
+            "center",
+            "right",
+            "justify"
+          ],
+          "default": "left"
+        },
+        "mirror": {
+          "type": "boolean",
+          "default": false
+        },
+        "rightToLeft": {
+          "type": "boolean",
+          "default": false
+        },
+        "stacked": {
+          "type": "boolean",
+          "default": false
+        },
+        "readFromTag": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/RfidReadSource"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "fontScalePercent": {
+          "type": "number",
+          "default": 100
+        },
+        "widthMm": {
+          "type": "number",
+          "default": 40
+        },
+        "heightMm": {
+          "type": "number",
+          "default": 20
+        },
+        "autoFit": {
+          "type": "string",
+          "enum": [
+            "none",
+            "fontSize",
+            "fontScale",
+            "height"
+          ],
+          "default": "none"
+        },
+        "autoFitMinFontMm": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "autoFitMaxFontMm": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "autoFitMinScalePercent": {
+          "type": "number",
+          "default": 10
+        },
+        "autoFitMaxScalePercent": {
+          "type": "number",
+          "default": 100
+        },
+        "ignoreOverflow": {
+          "type": "boolean",
+          "default": false
+        },
+        "sizeGroup": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "contourLeft": {
+          "type": "string",
+          "enum": [
+            "rectangular",
+            "topBevel",
+            "bottomBevel",
+            "middleCut",
+            "topCut",
+            "bottomCut"
+          ],
+          "default": "rectangular"
+        },
+        "contourRight": {
+          "type": "string",
+          "enum": [
+            "rectangular",
+            "topBevel",
+            "bottomBevel",
+            "middleCut",
+            "topCut",
+            "bottomCut"
+          ],
+          "default": "rectangular"
+        },
+        "contourLeftWidthMm": {
+          "type": "number",
+          "default": 5
+        },
+        "contourLeftHeightMm": {
+          "type": "number",
+          "default": 5
+        },
+        "contourRightWidthMm": {
+          "type": "number",
+          "default": 5
+        },
+        "contourRightHeightMm": {
+          "type": "number",
+          "default": 5
+        }
+      }
+    },
+    "TextFileSettings": {
+      "type": "object",
+      "properties": {
+        "encoding": {
+          "type": "string",
+          "enum": [
+            "auto",
+            "ascii",
+            "utf8",
+            "utf16",
+            "utf16BigEndian",
+            "windows1252"
+          ],
+          "default": "auto"
+        },
+        "structure": {
+          "type": "string",
+          "enum": [
+            "delimited",
+            "fixedWidth"
+          ],
+          "default": "delimited"
+        },
+        "delimiter": {
+          "type": "string",
+          "default": ","
+        },
+        "qualifier": {
+          "type": "string",
+          "default": "\""
+        },
+        "headerRow": {
+          "type": "boolean",
+          "default": true
+        },
+        "startRow": {
+          "type": "integer",
+          "default": 1
+        },
+        "codePage": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        }
+      }
+    },
+    "TextItem": {
+      "properties": {
+        "type": {
+          "const": "text"
+        },
+        "id": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string",
+          "default": ""
+        },
+        "description": {
+          "type": "string",
+          "default": ""
+        },
+        "x": {
+          "type": "number",
+          "default": 0
+        },
+        "y": {
+          "type": "number",
+          "default": 0
+        },
+        "angle": {
+          "type": "number",
+          "default": 0
+        },
+        "anchor": {
+          "type": "string",
+          "enum": [
+            "topLeft",
+            "topCenter",
+            "topRight",
+            "middleLeft",
+            "center",
+            "middleRight",
+            "bottomLeft",
+            "bottomCenter",
+            "bottomRight"
+          ],
+          "default": "topLeft"
+        },
+        "relativeX": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/HorizontalPlacement"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "relativeY": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/VerticalPlacement"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "layerId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        },
+        "printable": {
+          "type": "boolean",
+          "default": true
+        },
+        "locked": {
+          "type": "boolean",
+          "default": false
+        },
+        "condition": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/LabelCondition"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "keepAspectRatio": {
+          "type": "boolean",
+          "default": false
+        },
+        "printMode": {
+          "type": "string",
+          "enum": [
+            "auto",
+            "alwaysElement",
+            "alwaysGraphic"
+          ],
+          "default": "auto"
+        },
+        "inverted": {
+          "type": "boolean",
+          "default": false
+        },
+        "color": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "sampleValue": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "rules": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ContentRules"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "clip": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "$ref": "#/$defs/PointMm"
+          }
+        },
+        "fieldZpl": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/CustomCode"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "content": {
+          "type": "string",
+          "default": "Text"
+        },
+        "font": {
+          "type": "string",
+          "enum": [
+            "printer",
+            "graphic"
+          ],
+          "default": "printer"
+        },
+        "printerFont": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "fontHeightMm": {
+          "type": "number",
+          "default": 4
+        },
+        "fontWidthMm": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "fontFamily": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "bold": {
+          "type": "boolean",
+          "default": false
+        },
+        "italic": {
+          "type": "boolean",
+          "default": false
+        },
+        "underline": {
+          "type": "boolean",
+          "default": false
+        },
+        "strikeout": {
+          "type": "boolean",
+          "default": false
+        },
+        "characterSpacingMm": {
+          "type": "number",
+          "default": 0
+        },
+        "lineSpacingMm": {
+          "type": "number",
+          "default": 0
+        },
+        "alignment": {
+          "type": "string",
+          "enum": [
+            "left",
+            "center",
+            "right",
+            "justify"
+          ],
+          "default": "left"
+        },
+        "mirror": {
+          "type": "boolean",
+          "default": false
+        },
+        "rightToLeft": {
+          "type": "boolean",
+          "default": false
+        },
+        "stacked": {
+          "type": "boolean",
+          "default": false
+        },
+        "readFromTag": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/RfidReadSource"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "fontScalePercent": {
+          "type": "number",
+          "default": 100
+        },
+        "boxWidthMm": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "maxLines": {
+          "type": "integer",
+          "default": 1
+        },
+        "autoFit": {
+          "type": "string",
+          "enum": [
+            "none",
+            "fontSize",
+            "fontScale",
+            "height"
+          ],
+          "default": "none"
+        },
+        "autoFitMinFontMm": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "autoFitMinScalePercent": {
+          "type": "number",
+          "default": 10
+        }
+      }
+    },
+    "TracingImageItem": {
+      "properties": {
+        "type": {
+          "const": "tracingImage"
+        },
+        "id": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string",
+          "default": ""
+        },
+        "description": {
+          "type": "string",
+          "default": ""
+        },
+        "x": {
+          "type": "number",
+          "default": 0
+        },
+        "y": {
+          "type": "number",
+          "default": 0
+        },
+        "angle": {
+          "type": "number",
+          "default": 0
+        },
+        "anchor": {
+          "type": "string",
+          "enum": [
+            "topLeft",
+            "topCenter",
+            "topRight",
+            "middleLeft",
+            "center",
+            "middleRight",
+            "bottomLeft",
+            "bottomCenter",
+            "bottomRight"
+          ],
+          "default": "topLeft"
+        },
+        "relativeX": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/HorizontalPlacement"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "relativeY": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/VerticalPlacement"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "layerId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        },
+        "printable": {
+          "type": "boolean",
+          "default": true
+        },
+        "locked": {
+          "type": "boolean",
+          "default": false
+        },
+        "condition": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/LabelCondition"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "keepAspectRatio": {
+          "type": "boolean",
+          "default": false
+        },
+        "printMode": {
+          "type": "string",
+          "enum": [
+            "auto",
+            "alwaysElement",
+            "alwaysGraphic"
+          ],
+          "default": "auto"
+        },
+        "inverted": {
+          "type": "boolean",
+          "default": false
+        },
+        "color": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "sampleValue": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "rules": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ContentRules"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "clip": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "$ref": "#/$defs/PointMm"
+          }
+        },
+        "fieldZpl": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/CustomCode"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "imageBase64": {
+          "type": "string",
+          "default": ""
+        },
+        "path": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "assetId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "widthMm": {
+          "type": "number",
+          "default": 50
+        },
+        "heightMm": {
+          "type": "number",
+          "default": 30
+        },
+        "opacityPercent": {
+          "type": "integer",
+          "default": 40
+        }
+      }
+    },
+    "TransferSyntaxBlock": {
+      "type": "object",
+      "properties": {
+        "format": {
+          "type": "string",
+          "enum": [
+            "transportation",
+            "completeEdi",
+            "x12",
+            "edifact",
+            "gs1",
+            "mh10",
+            "freeText",
+            "cii",
+            "binary",
+            "reserved",
+            "asn",
+            "textElementIdentifiers"
+          ],
+          "default": "mh10"
+        },
+        "version": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "release": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "edition": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "bytes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "dataType": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "compression": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "elements": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "TransferSyntaxFunction": {
+      "properties": {
+        "type": {
+          "const": "transferSyntax"
+        },
+        "name": {
+          "type": "string",
+          "default": ""
+        },
+        "description": {
+          "type": "string",
+          "default": ""
+        },
+        "isPrivate": {
+          "type": "boolean",
+          "default": false
+        },
+        "blocks": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/TransferSyntaxBlock"
+          }
+        }
+      }
+    },
+    "Variable": {
+      "type": "object",
+      "required": [
+        "type"
+      ],
+      "anyOf": [
+        {
+          "$ref": "#/$defs/PromptVariable"
+        },
+        {
+          "$ref": "#/$defs/CounterVariable"
+        },
+        {
+          "$ref": "#/$defs/DateTimeVariable"
+        },
+        {
+          "$ref": "#/$defs/ConstantVariable"
+        },
+        {
+          "$ref": "#/$defs/SpecialVariable"
+        },
+        {
+          "$ref": "#/$defs/GlobalVariableReference"
+        }
+      ]
+    },
+    "VariableLengthSettings": {
+      "type": "object",
+      "properties": {
+        "bottomGapMm": {
+          "type": "number",
+          "default": 2
+        },
+        "headOffsetMm": {
+          "type": "number",
+          "default": 0
+        },
+        "tailOffsetMm": {
+          "type": "number",
+          "default": 0
+        },
+        "minHeightMm": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "maxHeightMm": {
+          "type": [
+            "number",
+            "null"
+          ]
+        }
+      }
+    },
+    "VerticalPlacement": {
+      "type": "object",
+      "properties": {
+        "reference": {
+          "type": "string",
+          "enum": [
+            "label",
+            "object"
+          ],
+          "default": "label"
+        },
+        "objectId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "edge": {
+          "type": "string",
+          "enum": [
+            "top",
+            "bottom"
+          ],
+          "default": "top"
+        },
+        "offsetMm": {
+          "type": "number",
+          "default": 0
+        }
+      }
+    }
+  }
+}

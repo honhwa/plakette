@@ -1,0 +1,274 @@
+en,de,es,fr,zh-Hans,hinweis
+printer,Drucker,impresora,imprimante,打印机,
+label,Etikett,etiqueta,étiquette,标签,
+barcode,Barcode,código de barras,code-barres,条码,
+settings,Einstellungen,configuración,paramètres,设置,
+read-only,schreibgeschützt,solo lectura,lecture seule,只读,
+variable,Variable,variable,variable,变量,
+counter,Zähler,contador,compteur,计数器,
+prompt,Eingabeaufforderung,solicitud de entrada,invite de saisie,输入提示,Abfrage beim Druck; in der Oberfläche kurz „Eingabe“
+data source,Datenquelle,origen de datos,source de données,数据源,
+template,Vorlage,plantilla,modèle,模板,Etikettenvorlage (Stock); fertige Etikettengrößen heißen in Plakette „gängige Größen“
+printer font,Druckerschrift,fuente de impresora,police d’imprimante,打印机字体,im Drucker eingebaute Schrift (ZPL ^A0)
+graphic font,Grafikschrift,fuente gráfica,police graphique,图形字体,Schrift als Grafik gerendert (ZPL ^GFA)
+printer element,Druckerelement,elemento de impresora,élément d’imprimante,打印机元素,im Drucker gespeichertes Element
+store,Speichern im Drucker,almacenar en la impresora,stocker dans l’imprimante,存储到打印机,Etikettenformat im Drucker ablegen (ZPL ^DF; B10; Befehl ablegen/store)
+recall,Abrufen,recuperar,rappeler,调用,im Drucker gespeichertes Format drucken (ZPL ^XF)
+inverse,invertiert,invertido,inversé,反色,Objekt invertiert drucken (ZPL ^FR)
+darkness,Schwärzung,oscuridad,noirceur,打印浓度,ZPL ~SD
+print speed,Druckgeschwindigkeit,velocidad de impresión,vitesse d’impression,打印速度,Zoll je Sekunde (ZPL ^PR)
+label roll,Etikettenrolle,rollo de etiquetas,rouleau d’étiquettes,标签卷,
+continuous media,Endlosmaterial,material continuo,support continu,连续介质,
+die-cut label,Einzeletikett,etiqueta troquelada,étiquette prédécoupée,模切标签,mit Lücke oder Schwarzmarke
+gap,Lücke,separación,espace,间隙,Abstand zwischen Einzeletiketten
+black mark,Schwarzmarke,marca negra,marque noire,黑标,
+RFID tag,RFID-Tag,etiqueta RFID,étiquette RFID,RFID 标签,
+system queue,System-Warteschlange,cola del sistema,file d’attente du système,系统队列,Windows-Spooler oder CUPS
+network printer,Netzwerkdrucker,impresora de red,imprimante réseau,网络打印机,TCP 9100
+designer,Designer,diseñador,concepteur,设计器,
+grid,Raster,cuadrícula,grille,网格,
+placeholder,Platzhalter,marcador de posición,espace réservé,占位符,{Name} im Inhalt
+print,Drucken,imprimir,imprimer,打印,Seite und Knopf „Drucken“
+preview,Vorschau,vista previa,aperçu,预览,
+quantity,Menge,cantidad,quantité,数量,Zahl verschiedener Etiketten eines Auftrags; Zähler laufen über sie
+copies per label,Kopien je Etikett,copias por etiqueta,copies par étiquette,每个标签的份数,
+input,Eingabe,entrada,saisie,输入,Wert für eine Eingabe-Variable beim Druck (Seite Drucken)
+save as ZPL,Als ZPL speichern,guardar como ZPL,enregistrer en ZPL,另存为 ZPL,
+ZPL file,ZPL-Datei,archivo ZPL,fichier ZPL,ZPL 文件,auch Druckerart „Datei“
+default printer,Standarddrucker,impresora predeterminada,imprimante par défaut,默认打印机,
+test label,Testetikett,etiqueta de prueba,étiquette de test,测试标签,festes Etikett 50 × 25 mm der Seite Drucker
+resolution,Auflösung,resolución,résolution,分辨率,dpi des Etiketts bzw. des Druckers
+host name,Host-Name,nombre de host,nom d’hôte,主机名,Netzwerkdrucker
+port,Port,puerto,port,端口,Netzwerkdrucker; Standard 9100
+work surface,Arbeitsfläche,área de trabajo,surface de travail,工作区,Designer
+object,Objekt,objeto,objet,对象,"Text, Barcode, Linie, Rechteck, Ellipse oder Bild auf dem Etikett"
+insert,Einfügen,insertar,insérer,插入,Objekt einfügen (Designer)
+align,Ausrichten,alinear,aligner,对齐,
+fit to window,Einpassen,ajustar a la ventana,ajuster à la fenêtre,适应窗口,Zoom im Designer
+rotation,Drehung,rotación,rotation,旋转,0°/90°/180°/270° im Uhrzeigersinn
+locked,gesperrt,bloqueado,verrouillé,锁定,Objekt im Designer nicht verschiebbar
+media,Material,material,support,介质,"Lücke, Endlos oder Schwarzmarke"
+human-readable line,Klarschrift,texto legible,texte lisible,人眼可读文字,Text unter oder über einem Barcode
+check digit,Prüfziffer,dígito de control,chiffre de contrôle,校验位,
+error correction,Fehlerkorrektur,corrección de errores,correction d’erreurs,纠错级别,QR-Code L/M/Q/H
+narrow bar width,Modulbreite,ancho de módulo,largeur de module,窄条宽度,1D-Barcode in Punkten (ZPL ^BY); bei 2D „Modulgröße“
+module size,Modulgröße,tamaño de módulo,taille de module,模块尺寸,2D-Barcode in Punkten
+bar height,Balkenhöhe,altura de barras,hauteur des barres,条高,
+text box,Textbox,cuadro de texto,zone de texte,文本框,ZPL ^FB
+threshold,Schwelle,umbral,seuil,阈值,1-Bit-Wandlung eines Bildes
+dither,Rastern,tramado,tramage,抖动,Floyd-Steinberg
+start value,Startwert,valor inicial,valeur de départ,起始值,Zähler
+step,Schrittweite,incremento,pas,步长,Zähler
+date/time,Datum/Uhrzeit,fecha/hora,date/heure,日期/时间,Variablentyp
+snap to grid,Am Raster ausrichten,ajustar a la cuadrícula,aimanter à la grille,对齐网格,
+unit of measurement,Maßeinheit,unidad de medida,unité de mesure,度量单位,mm oder Zoll
+default folder,Standardordner,carpeta predeterminada,dossier par défaut,默认文件夹,
+layer,Ebene,capa,calque,图层,
+group,Gruppe,grupo,groupe,组,
+anchor point,Ankerpunkt,punto de anclaje,point d’ancrage,锚点,Punkt des Objekts an X/Y; bleibt beim Wachsen stehen
+relative position,relative Position,posición relativa,position relative,相对位置,
+text field,Textfeld,campo de texto,champ de texte,文本字段,Objektart mit festem Rahmen und Auto-Fit (nicht die Textbox eines Texts)
+rich text,Formatierter Text,texto enriquecido,texte enrichi,富文本,
+text on arc,Text auf Bogen,texto en arco,texte en arc,弧形文本,
+inverse area,Invertierungsfläche,área invertida,zone inversée,反色区域,
+tracing image,Vorlagenbild,imagen de calco,image de calque,描摹底图,Scan zum Nachzeichnen; wird nie gedruckt
+design only,nur Entwurf,solo diseño,conception uniquement,仅设计,Ebene im Designer sichtbar und nie gedruckt
+print optimisation,Druckoptimierung,optimización de impresión,optimisation d’impression,打印优化,Druckerelement oder Grafik
+function,Funktion,función,fonction,函数,Datenquelle aus anderen Datenquellen berechnet
+database,Datenbank,base de datos,base de données,数据库,
+special variable,Sondervariable,variable especial,variable spéciale,特殊变量,
+global variable,globale Variable,variable global,variable globale,全局变量,
+import report,Import-Bericht,informe de importación,rapport d’importation,导入报告,übernommen / angenähert / nicht übernommen
+module,Modul,módulo,module,模块,optionale DLL im Programmordner (Plakette.Import.*.dll)
+content mask,Inhaltsmaske,máscara de contenido,masque de contenu,内容掩码,Maskenzeichen werden der Reihe nach durch Datenzeichen ersetzt
+mask character,Maskenzeichen,carácter de máscara,caractère de masque,掩码字符,Standard *
+auto-fit,Auto-Fit,ajuste automático,ajustement automatique,自动适应,Schriftgröße oder -breite passt sich dem Rahmen an
+size group,Größengruppe,grupo de tamaño,groupe de taille,大小组,Textfelder mit derselben (kleinsten) Auto-Fit-Größe
+stacked text,gestapelter Text,texto apilado,texte empilé,堆叠文本,Zeichen untereinander
+right to left,rechts nach links,de derecha a izquierda,de droite à gauche,从右到左,Absatzrichtung; Formung mit HarfBuzz
+character spacing,Zeichenabstand,espaciado entre caracteres,espacement des caractères,字符间距,
+line spacing,Zeilenabstand,interlineado,interligne,行距,
+font scaling,Schriftbreite,escala de fuente,mise à l’échelle de la police,字体缩放,Breite in % der Höhe
+bitmap font,Bitmap-Schrift,fuente de mapa de bits,police bitmap,位图字体,Druckerschriften A–H (Matrix in Punkten)
+loaded font,geladene Schrift,fuente cargada,police chargée,已加载字体,in den Drucker geladene TrueType-Schrift (E:NAME.TTF)
+font map,Schriftzuordnung,asignación de fuentes,correspondance des polices,字体映射,schriftzuordnung.json
+line style,Linienstil,estilo de línea,style de ligne,线条样式,durchgezogen gestrichelt gepunktet Strich-Punkt Löschen
+fill style,Füllstil,estilo de relleno,style de remplissage,填充样式,"keine, voll, Löschen, Grau, Schraffur"
+hatch,Schraffur,trama,hachures,斜线填充,Füllmuster aus Linien (8 × 8 Punkte)
+clear (erase),Löschen,borrar,effacer,清除,weiß über dem Darunterliegenden (ZPL Farbe W)
+boundary (text wrap contour),Begrenzung,límite,limite,边界,Umfließ-Kontur eines Textfelds
+symbol library,Symbolbibliothek,biblioteca de símbolos,bibliothèque de symboles,符号库,"GHS, Pfeile, Recycling, Verpackung"
+table,Tabelle,tabla,tableau,表格,
+cell,Zelle,celda,cellule,单元格,
+arrow head,Pfeilspitze,punta de flecha,pointe de flèche,箭头,
+polygon,Polygon,polígono,polygone,多边形,
+NFC tag,NFC-Tag,etiqueta NFC,étiquette NFC,NFC 标签,
+image,Bild,imagen,image,图像,"Bildobjekt; eingebettet, verknüpft oder aus einer Datenquelle (B7)"
+embedded picture,eingebettetes Bild,imagen incrustada,image incorporée,嵌入图片,Bilddaten in der Etikettdatei (eingebettete Datei)
+linked file,verknüpfte Datei,archivo vinculado,fichier lié,链接文件,Bild bleibt eine eigene Datei; Pfad relativ zur Etikettdatei
+variable image,variables Bild,imagen variable,image variable,可变图像,Bild aus einer Datenquelle (Pfad oder Base64)
+fit,Einpassen,ajuste,ajustement,适应方式,"Originalgröße, proportional, füllend, strecken, kacheln"
+force picture colour,Bildfarbe erzwingen,forzar el color de la imagen,forcer la couleur de l’image,强制图片颜色,jedes nicht weiße Pixel in einer Farbe
+background,Hintergrund,fondo,arrière-plan,背景,Materialfarbe und Hintergrundbild des Etiketts
+clip contour,Beschnittkontur,contorno de recorte,contour de découpe,裁剪轮廓,Polygon; nur darin ist das Bild sichtbar
+quiet zone,Ruhezone,zona en blanco,zone blanche,空白区,heller Rand vor und hinter einem Barcode
+bearer bar,Trägerbalken,barra portadora,barre de support,支撑条,Balken um ITF-14
+descender bars,verlängerte Begrenzungsstriche,barras guía prolongadas,barres de garde prolongées,加长保护条,EAN/UPC
+add-on,Zusatzcode,código adicional,code additionnel,附加码,EAN/UPC + 2/5
+application identifier,Datenbezeichner,identificador de aplicación,identifiant d’application,应用标识符,GS1 AI
+GS1 assistant,GS1-Assistent,asistente GS1,assistant GS1,GS1 助手,
+space correction,Leerraumkorrektur,corrección de espacios,correction des espaces,间隙修正,zusätzliche weiße Punkte zwischen den Strichen
+inter-character gap,Zeichenabstand,espacio entre caracteres,espace intercaractère,字符间距,Code 39
+formula,Formel,fórmula,formule,公式,Ausdruck wie in einer Tabellenkalkulation (E10), ersetzt Skripte
+fixed value,fester Wert,valor fijo,valeur fixe,固定值,Variablenart
+prompt order,Abfragereihenfolge,orden de las preguntas,ordre des questions,询问顺序,
+printer counter,Druckerzähler,contador de impresora,compteur de l’imprimante,打印机计数器,^SN/^SF
+printer clock,Druckeruhr,reloj de la impresora,horloge de l’imprimante,打印机时钟,^FC
+remember the last value,letzten Wert merken,recordar el último valor,mémoriser la dernière valeur,记住上次的值,dynamischer Wert (.dvv)
+special character,Sonderzeichen,carácter especial,caractère spécial,特殊字符,<CR> <FNC1> <#hh>
+pick list,Auswahlliste,lista de selección,liste de choix,选择列表,
+record,Datensatz,registro,enregistrement,记录,Zeile einer Datenbank (B9)
+database field,Datenbankfeld,campo de base de datos,champ de base de données,数据库字段,Datenquelle {Datenbank.Feld}
+table (database),Tabelle,tabla,table,表,bei Excel das Arbeitsblatt
+query,Abfrage,consulta,requête,查询,eigene SQL-Abfrage mit Parametern
+filter,Filter,filtro,filtre,筛选,Bedingungen für Datensätze
+sorting,Sortierung,orden,tri,排序,
+connection,Verbindung,conexión,connexion,连接,Verbindung zu einer Datenbank
+field delimiter,Feldtrenner,delimitador de campos,séparateur de champs,字段分隔符,Textdatei
+text qualifier,Textqualifizierer,calificador de texto,délimiteur de texte,文本限定符,Textdatei
+header row,Kopfzeile,fila de encabezado,ligne d’en-tête,标题行,erste Zeile mit Feldnamen
+labels per record,Etiketten je Datensatz,etiquetas por registro,étiquettes par enregistrement,每条记录的标签数,
+look up,Nachschlagen,buscar,rechercher,查找,Datensatz per Scan über das Suchfeld finden
+link,Verknüpfung,vínculo,liaison,关联,zwei Datenbanken über Schlüsselfelder
+credential store,Anmeldespeicher,almacén de credenciales,magasin d’identifiants,凭据存储,Passwörter außerhalb der Etikettdatei
+record browser,Datensatz-Browser,explorador de registros,navigateur d’enregistrements,记录浏览器,
+database wizard,Datenbank-Assistent,asistente de base de datos,assistant de base de données,数据库向导,
+snap to objects,An Objekten ausrichten,ajustar a objetos,aimanter aux objets,对齐到对象,Kanten und Mitten rasten an anderen Objekten ein (magenta Linien)
+guide,Hilfslinie,guía,repère,参考线,aus dem Lineal gezogen; nur im Designer
+handle,Anfasser,tirador,poignée,控点,8 an Ecken und Kantenmitten; Strg+Klick setzt den Ankerpunkt
+rotation handle,Dreh-Anfasser,tirador de rotación,poignée de rotation,旋转控点,dreht frei um die Mitte
+toolbox,Werkzeugkasten,herramientas,boîte à outils,工具箱,
+quick data source,Schnell-Datenquelle,origen de datos rápido,source de données rapide,快速数据源,
+format painter,Format übertragen,copiar formato,reproduire la mise en forme,格式刷,
+tab,Reiter,pestaña,onglet,标签页,eine offene Datei im Designer
+object tree,Objektbaum,árbol de objetos,arborescence des objets,对象树,Ebene › Gruppe › Objekt
+print area,Druckbereich,área de impresión,zone d’impression,打印区域,
+object marker,Objektmarker,marcador de objeto,marqueur d’objet,对象标记,
+bring to front,ganz nach vorn,traer al frente,mettre au premier plan,置于顶层,
+send to back,ganz nach hinten,enviar al fondo,mettre à l’arrière-plan,置于底层,
+distribute,verteilen,distribuir,répartir,分布,
+print condition,Druckbedingung,condición de impresión,condition d’impression,打印条件,Ebene wird nur gedruckt wenn sie erfüllt ist
+policy,Richtlinie,directiva,stratégie,策略,vom Administrator festgelegter Wert (Gruppenrichtlinie oder policies.json); in der Oberfläche gesperrt
+default (of the computer),Vorgabe,valor predeterminado,valeur par défaut,默认值,"defaults.json bzw. Registry Defaults: gilt, solange der Benutzer nichts geändert hat"
+secret value,geheimer Wert,valor secreto,valeur secrète,机密值,Passwort oder Schlüssel eines Moduls bzw. einer Datenquelle; vom System geschützt abgelegt
+sample label,Beispiel-Etikett,etiqueta de ejemplo,étiquette d’exemple,示例标签,mitgeliefert; öffnet als neues Etikett
+switched-off function,abgeschaltete Funktion,función desactivada,fonction désactivée,已关闭的功能,DisabledFeatures – Funktionsschalter statt Editionen
+cutter,Schneidwerk,cuchilla,massicot,切刀,Druckmodus Schneiden (ZPL ^MMC; B10)
+print mode,Druckmodus,modo de impresión,mode d’impression,打印模式,Abreißen; Abziehen; Schneiden; Aufwickeln … (ZPL ^MM; B10)
+label set,Etikettensatz,juego de etiquetas,jeu d’étiquettes,标签套,ganze Folge wiederholen (B10)
+skipped labels,übersprungene Etiketten,etiquetas omitidas,étiquettes sautées,跳过的标签,leere Plätze auf der ersten Seite (B10)
+labels across,Etiketten nebeneinander,etiquetas en horizontal,étiquettes en largeur,横向标签数,mehrbahnig (B10)
+test print,Testdruck,impresión de prueba,impression de test,测试打印,ein Etikett mit den Anfangswerten (B10)
+printer status,Druckerstatus,estado de la impresora,état de l’imprimante,打印机状态,ZPL ~HS/~HQES (B10)
+Read & Print,Read & Print,Read & Print,Read & Print,Read & Print,Tag lesen und drucken (ZPL ^RFR; B10)
+label catalog,Etikettenkatalog,catálogo de etiquetas,catalogue d’étiquettes,标签目录,"offene JSON-Datei mit Etikettenvorlagen (E7): eingebaut, Firmenkatalog, eigene Einträge"
+label stock,Etikettenvorlage,plantilla de etiqueta,modèle d’étiquette,标签模板,"Eintrag des Etikettenkatalogs (Maße, Layout, Material); im Code „Stock“"
+label check,Etikett-Prüfung,comprobación de etiqueta,vérification de l’étiquette,标签检查,Befunde mit „Beheben“ (E9)
+label properties,Etiketteigenschaften,propiedades de la etiqueta,propriétés de l’étiquette,标签属性,"Dialog mit Drucker, Maßen, Papier, Katalog, Stil, Info"
+sheet,Bogen,hoja,feuille,纸张,Blattpapier mit mehreren Etiketten (z. B. A4)
+printer dots,Druckerpunkte,puntos de impresora,points d’imprimante,打印机点,Anzeigeeinheit; hängt von der Auflösung ab
+capture,Mitschnitt,captura,capture,捕获,Plakette nimmt Druckdaten wie ein Netzwerkdrucker entgegen (B12)
+stored format,gespeichertes Format,formato almacenado,format enregistré,已存储格式,ZPL ^DF; Abruf mit ^XF (B12)
+take over,übernehmen,adoptar,reprendre,导入,Import: übernommen / angenähert / nicht übernommen
+export,exportieren,exportar,exporter,导出,PDF/PNG/SVG (B13)
+print raster,Druckraster,trama de impresión,trame d’impression,打印栅格,1 Bit je Druckerpunkt wie gedruckt
+proof,Proof,prueba,épreuve,校样,PDF zur Freigabe mit Proof-Zeile
+print values,Druckwerte,valores de impresión,valeurs d’impression,打印值,.values/.defaults/.plakette-values
+template library,Vorlagenbibliothek,biblioteca de plantillas,bibliothèque de modèles,模板库,Ordner (lokal oder Netzlaufwerk) mit Vorlagen und Versionen (B14)
+version,Version,versión,version,版本,eingecheckter Stand einer Vorlage
+check out,auschecken,extraer,extraire,签出,Vorlage zum Bearbeiten sperren
+check in,einchecken,registrar,archiver,签入,Stand als neue Version speichern und Sperre aufheben
+roll back,zurückrollen,revertir,restaurer,回滚,ältere Version wird neue Version
+recycle bin,Papierkorb,papelera,corbeille,回收站,gelöschte Vorlagen mit Versionen
+tag,Schlagwort,etiqueta,mot-clé,标记,Ordnungsbegriff einer Vorlage
+operator mode,Betriebsart,modo de operador,mode opérateur,操作员模式,"alles, ohne Speichern, nur lesen, nur drucken"
+password protection,Kennwortschutz,protección con contraseña,protection par mot de passe,密码保护,Schutz gegen Bearbeiten
+print log,Druckprotokoll,registro de impresión,journal d’impression,打印日志,hash-verkettet; je Druck ein Eintrag (wer, was, wann, Drucker, Ergebnis)
+reprint,Nachdruck,reimpresión,réimpression,重新打印,genau der archivierte Auftrag noch einmal; mit Begründung
+approval,Freigabe,aprobación,validation,审批,"Fassung einer Vorlage mit Name und Zeit freigegeben (E-Signatur light); Bibliothek und Produktion teilen eine Freigabe"
+approval lock,Freigabesperre,bloqueo de aprobación,verrou de validation,审批锁定,nur freigegebene Fassungen drucken (Hash-Liste)
+version (of a template),Fassung,versión,version,版本,SHA-256 der Vorlage im Dateiformat
+change log,Änderungsprotokoll,registro de cambios,journal des modifications,更改日志,Änderungen je Speichern einer Vorlage
+audit report,Prüfbericht,informe de auditoría,rapport d’audit,审核报告,Export des Druckprotokolls (HTML, CSV, JSON) mit Kettenprüfung
+read-only mode,Nur-lesen-Modus,modo de solo lectura,mode lecture seule,只读模式,es geht nichts an einen Drucker
+hotfolder,Hotfolder,carpeta activa,dossier surveillé,热文件夹,überwachter Ordner für Auftragsdateien
+job file,Auftragsdatei,archivo de trabajo,fichier de travail,作业文件,"CSV, JSON, XML oder Zeilenbefehle mit Druckaufträgen"
+print API,Druck-API,API de impresión,API d’impression,打印 API,lokale HTTP-Schnittstelle mit Token (opt-in)
+batch printing,Stapeldruck,impresión por lotes,impression par lots,批量打印,Kopf- und Fußetikett je Stapel
+header label,Kopfetikett,etiqueta de cabecera,étiquette d’en-tête,头标签,Seite „Kopf“ vor jedem Stapel
+footer label,Fußetikett,etiqueta final,étiquette de fin,尾标签,Seite „Fuß“ nach jedem Stapel
+form,Formular,formulario,formulaire,表单,Bedienermaske einer Solution (B16)
+action,Aktion,acción,action,操作,Schritt eines Ereignisses im Formular (B16)
+event,Ereignis,evento,événement,事件,löst Aktionen aus (Klick; Änderung; Zeitgeber …)
+solution,Solution,solución,solution,解决方案,eine .plakette mit mehreren Etiketten und Formularen
+start form,Startformular,formulario inicial,formulaire de démarrage,启动表单,
+print station,Druckstation,estación de impresión,poste d'impression,打印站,einfache Bedienermaske (IC-575)
+print form,Druckformular,formulario de impresión,formulaire d'impression,打印表单,eigenes Formular statt des Druckdialogs
+store form,Store-Formular,formulario de guardado,formulaire d'enregistrement,存储表单,
+released template,freigegebene Vorlage,plantilla liberada,modèle validé,已发布模板,
+revoke approval,Freigabe zurückziehen,retirar aprobación,retirer la validation,撤回审批,"ein Begriff in Bibliothek, Verlauf und Befehlszeile (Befehl revoke/zurueckziehen; widerrufen bleibt als Alias)"
+station template folder,Vorlagenordner der Station,carpeta de plantillas de la estación,dossier de modèles du poste,工作站模板文件夹,"nur ein Ordner für die Druckstation – keine Freigabe; freigegeben wird in der Bibliothek"
+sent (not confirmed),gesendet (nicht bestätigt),enviado (sin confirmar),envoyé (non confirmé),已发送（未确认）,"Eintrag im Druckprotokoll: an den Drucker gesendet, Druck vom Drucker nicht bestätigt"
+printer language catalog,Sprachkatalog,catálogo de lenguajes de impresora,catalogue des langages d’imprimante,打印机语言目录,"C1, 0.3: eine Beschreibung je Druckersprache"
+dot pitch,Punktraster,paso de punto,pas des points,点距,dpi und Punkte je mm eines Druckkopfs (0.3)
+job frame,Auftragsrahmen,marco del trabajo,cadre de la tâche,作业框架,Anfang und Ende eines Auftrags im Erzeuger (0.3)
+profile warning,Profilwarnung,advertencia del perfil,avertissement du profil,配置文件警告,"print.profileOmitted, print.profileUnchecked"
+not yet checked on real printers,nicht an echten Druckern geprüft,no comprobado en impresoras reales,non vérifié sur de vraies imprimantes,未在实际打印机上验证,nur in der Doku (limitations.md/hardware-test-plan.md/printers.md); die App zeigt es nicht (0.3)
+heat setting,Wärme (Heizstufe),ajuste de calor,réglage de chauffe,加热设置,"cab JScript H, −20 … +20, aus der Schwärzung abgeleitet"
+peel-off,Spenden,dispensado,prédécollage,剥离,"Druckmodus Abziehen/Spenden (ZPL ^MMP, cab P)"
+pressure roller,Andruckwalze,rodillo de presión,rouleau presseur,压辊,Statusmeldung cab JScript
+vacuum plate,Vakuumplatte,placa de vacío,plaque à vide,真空板,"Applikator, Statusmeldung cab JScript"
+non-printable margin,nicht druckbarer Rand,margen no imprimible,marge non imprimable,不可打印边距,Brother QL: Breiten- und Längenversatz der Medientabelle
+media table,Medientabelle,tabla de soportes,table des supports,介质表,Brother QL: Medien der Raster-Referenz
+round label,rundes Etikett,etiqueta redonda,étiquette ronde,圆形标签,Brother QL 12 und 24 mm
+emulation,Emulation,emulación,émulation,仿真,"Druckersprache eines anderen Herstellers, die ein Drucker nachbildet (z. B. ZSim, BPL-Z)"
+command list,Befehlsliste,lista de comandos,liste des commandes,命令列表,"öffentliche Liste der Befehle, die eine Emulation kennt"
+suggestion (printer language),Vorschlag,sugerencia,suggestion,建议,"Sprache und Profil, die Plakette für einen gefundenen Drucker vorschlägt"
+manufacturer,Hersteller,fabricante,fabricant,制造商,Herstellertabelle der Druckersuche
+command set,Befehlssatz,conjunto de comandos,jeu de commandes,命令集,mDNS usb_CMD/pdl
+identity (printer),Kennung,identificación,identification,标识,Antwort auf ~HI
+reference reader,Prüf-Leser,lector de referencia,lecteur de référence,参考读取器,"Testwerkzeug, das Druckerbytes nach dem Handbuch nachzeichnet"
+AI assistant,KI-Assistent,asistente de IA,assistant IA,AI 助手,z. B. Claude Code; bedient Plakette über MCP (0.3)
+folder for writing,Schreibordner,carpeta de escritura,dossier d’écriture,可写入的文件夹,"Ordner, in die KI-Assistenten schreiben dürfen (ai.folders)"
+guard rail,Leitplanke,barrera de protección,garde-fou,防护栏,"Schalter ai.*: begrenzen die KI, sind aber keine Sicherheitsgrenze"
+MCP server,MCP-Server,servidor MCP,serveur MCP,MCP 服务器,Plakette.exe mcp; Model Context Protocol über stdio (0.3)
+activity log,Aktivitätsprotokoll,registro de actividad,journal d’activité,活动日志,"ki-protokoll.jsonl: eine Zeile je Werkzeugaufruf der KI, ohne Inhalte"
+document ID,Kennung des Dokuments,ID del documento,ID du document,文档 ID,"doc_… im Arbeitsbereich des MCP-Servers, verfällt nach 2 h"
+live connection,Live-Verbindung,conexión en directo,connexion en direct,实时连接,KI-Assistent bedient die laufende App (ai.live)
+disconnect,trennen,desconectar,déconnecter,断开连接,Live-Verbindung beenden (Knopf in der Fußleiste)
+AI marker,KI-Kennzeichnung,marca de IA,marque IA,AI 标记,Feld agent im Druckprotokoll: Druck über einen KI-Assistenten
+skill,Skill,skill,skill,技能,"Anleitung für Claude Code (SKILL.md), z. B. etiketten"
+plugin (Claude Code),Plugin,complemento,plugin,插件,Ordner integrations/claude-code/plakette mit MCP-Server und Skill
+permission rule,Berechtigungsregel,regla de permisos,règle d’autorisation,权限规则,Regel in den Einstellungen von Claude Code (allow/ask/deny)
+tape,Band,cinta,ruban,标签带,"Brother P-touch: TZe-Band; Etikettenhöhe = Bandbreite, Etikettenbreite = Länge entlang des Bandes"
+tape width,Bandbreite,ancho de cinta,largeur du ruban,标签带宽度,"Brother P-touch: 6, 9, 12, 18 oder 24 mm"
+chain printing,Kettendruck,impresión en cadena,impression en chaîne,连续打印,Brother P-touch: das letzte Etikett bleibt bis zum nächsten Auftrag im Drucker (ESC i K)
+kind of printer,Druckerart,tipo de impresora,type d’imprimante,打印机类型,"Industrie, Desktop, Etikettenrolle, Band, Mobil, Büro"
+liner,Trägerband,soporte,support,底纸,Material unter den Etiketten
+tape labeller,Beschriftungsgerät (Band),rotuladora de cinta,étiqueteuse à ruban,标签带打印机,z. B. Brother P-touch
+label roll printer,Etikettenrollendrucker,impresora de rollos de etiquetas,imprimante à rouleaux d’étiquettes,标签卷打印机,z. B. Brother QL
+supported printers,unterstützte Drucker,impresoras compatibles,imprimantes prises en charge,支持的打印机,Übersicht aller Druckerfamilien
+tape colour (view),Bandfarbe (Ansicht),color de la cinta (vista),couleur du ruban (affichage),标签带颜色（显示）,nur Darstellung im Designer; gedruckt wird schwarz
+print service (Windows),Windows-Druckdienst (Druckwarteschlange),servicio de impresión de Windows (Cola de impresión),service d’impression de Windows (Spouleur d’impression),Windows 打印服务（Print Spooler）,"Dienst „Spooler“; nach einem Absturz druckt Windows offene Aufträge erneut"
+send directly over USB,direkt über USB senden,enviar directamente por USB,envoyer directement par USB,直接通过 USB 发送,"Brother P-touch an einem USB-Anschluss: am Windows-Druckdienst vorbei, mit Statusabfrage (C17)"
+shortcut (desktop),Verknüpfung,acceso directo,raccourci,快捷方式,"Desktop-Verknüpfung, die nur ein Formular startet (C19)"
+only the form,nur das Formular,solo el formulario,uniquement le formulaire,仅表单,"Start ohne Hauptfenster: --nur-formular (C19)"
+printer data import,Import von Druckdaten,importación de datos de impresora,importation de données d’imprimante,打印机数据导入,EPL2/CPCL/TSPL-Dateien als Etikett öffnen (C18a)
+label session,Etikett-Sitzung,sesión de etiqueta,session d’étiquette,标签会话,CPCL ! … bis PRINT (C18a)
+stored form,gespeichertes Formular,formulario almacenado,formulaire stocké,已存储表单,EPL2 FS … FE; Abruf mit FR und Werten nach ? (C18a)
+raster data,Rasterdaten,datos ráster,données raster,光栅数据,"Druckdaten aus Rasterzeilen, z. B. Brother QL/P-touch (.bin); Import als Bild je Seite (C18c)"
+raster line,Rasterzeile,línea ráster,ligne raster,光栅行,eine Zeile Punkte quer zur Vorschubrichtung (Brother-Raster)
+margin pins,Randnadeln,agujas del margen,aiguilles de marge,边距针,Nadeln des Druckkopfs außerhalb des Druckbereichs (Brother-Raster)
+print file,Druckdatei,archivo de impresión,fichier d’impression,打印文件,"Druckdaten in einer Datei (.prn, .dpl, .sbpl, .jscript …); Import als Etikett (C18b)"
+dot size (DPL),Punktgröße (DPL),tamaño de punto (DPL),taille de point (DPL),点大小（DPL）,DPL-Befehl D; vergrößert Schriften und Barcodes (C18b)
+base reference point,Bezugspunkt,punto de referencia base,point de référence de base,基准参考点,SBPL <R>/<N>: verschiebt den Ursprung der Felder (C18b)

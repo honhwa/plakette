@@ -1,0 +1,70 @@
+<!-- SPDX-License-Identifier: MIT -->
+<Project Sdk="WixToolset.Sdk/5.0.2">
+  <!--
+    MSI für Plakette. Erwartet die veröffentlichten Programmdateien in $(PublishDir):
+      dotnet publish src/Plakette/Plakette.csproj -c Release -r win-x64 -p:SelfContained=true -p:PublishSingleFile=true -o publish
+      dotnet build installer/Plakette.Installer.wixproj -c Release -p:ProductVersion=0.1.0.12
+    (Doppelte Bindestriche sind in XML-Kommentaren verboten, deshalb -p:SelfContained=true statt der kurzen Option.)
+    Ohne ProductVersion gilt <Version> aus src/Plakette/Plakette.csproj (eine Stelle für die Version, wie im Build der App).
+    Nicht in Plakette.sln (wie Lupe): Das MSI braucht vorher ein Publish, „dotnet build Plakette.sln“ soll ohne gehen.
+  -->
+  <PropertyGroup>
+    <OutputName>Plakette</OutputName>
+    <OutputType>Package</OutputType>
+    <InstallerPlatform>x64</InstallerPlatform>
+    <_PlaketteCsproj>$(MSBuildThisFileDirectory)..\src\Plakette\Plakette.csproj</_PlaketteCsproj>
+    <ProductVersion Condition="'$(ProductVersion)' == ''">$([System.Text.RegularExpressions.Regex]::Match($([System.IO.File]::ReadAllText('$(_PlaketteCsproj)')), '&lt;Version&gt;([0-9]+\.[0-9]+\.[0-9]+)&lt;/Version&gt;').Groups[1].Value)</ProductVersion>
+    <PublishDir Condition="'$(PublishDir)' == ''">$(MSBuildThisFileDirectory)..\publish\</PublishDir>
+    <DefineConstants>ProductVersion=$(ProductVersion);PublishDir=$(PublishDir);AssetsDir=$(MSBuildThisFileDirectory)..\src\Plakette\Assets;LicenseRtf=$(MSBuildThisFileDirectory)obj\License.rtf</DefineConstants>
+    <Cultures>en-US</Cultures>
+    <!-- ICE38/43/57 schlagen bei Startmenü-Verknüpfungen in perMachine-Paketen fälschlich an (ALLUSERS=1 → Startmenü aller Benutzer).
+         ICE61 warnt vor AllowSameVersionUpgrades, das ist hier gewollt (siehe Package.wxs).
+         ICE60 bemängelt native DLLs ohne Sprache in der Versionsinfo – für Programm-DLLs bedeutungslos.
+         ICE40 warnt vor REINSTALLMODE in der Property-Tabelle – gewollt (emus, siehe Package.wxs). -->
+    <SuppressIces>ICE38;ICE40;ICE43;ICE57;ICE60;ICE61</SuppressIces>
+    <!-- ICE-Prüfungen brauchen den Windows Installer-Dienst; auf CI-Runnern unnötig langsam/fehleranfällig -->
+    <SuppressValidation Condition="'$(CI)' == 'true'">true</SuppressValidation>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="WixToolset.Util.wixext" Version="5.0.2" />
+    <!-- Dialoge des Setups (B18: Willkommen, Lizenz, Zielordner, Bereit, Wartung) -->
+    <PackageReference Include="WixToolset.UI.wixext" Version="5.0.2" />
+  </ItemGroup>
+
+  <!-- Ohne Publish-Ordner oder Version gleich verständlich abbrechen statt mit einer Meldung von WiX. Vor PrepareForBuild,
+       nicht vor Build: BeforeTargets="Build" liefe erst nach den DependsOnTargets von Build (also nach dem WiX-Compile). -->
+  <Target Name="PlaketteVoraussetzungen" BeforeTargets="PrepareForBuild">
+    <Error Condition="'$(ProductVersion)' == ''" Text="ProductVersion fehlt und ist aus $(_PlaketteCsproj) nicht lesbar (&lt;Version&gt;x.y.z&lt;/Version&gt;)." />
+    <Error Condition="!Exists('$(PublishDir)\Plakette.exe')" Text="$(PublishDir) enthält kein Plakette.exe – zuerst dotnet publish src/Plakette/Plakette.csproj -r win-x64 … (siehe Kopf dieser Datei)." />
+  </Target>
+
+  <!-- B18: Lizenzseite des Setups aus LICENSE (eine Quelle): als einfaches RTF ins obj-Verzeichnis -->
+  <Target Name="PlaketteLizenzRtf" BeforeTargets="CoreCompile">
+    <PropertyGroup>
+      <_PlaketteLicense>$([System.IO.File]::ReadAllText('$(MSBuildThisFileDirectory)..\LICENSE'))</_PlaketteLicense>
+      <_PlaketteLicense>$(_PlaketteLicense.Replace('\','\\').Replace('{','\{').Replace('}','\}').Replace('&#13;',''))</_PlaketteLicense>
+      <_PlaketteLicense>$(_PlaketteLicense.Replace('&#10;','\par '))</_PlaketteLicense>
+    </PropertyGroup>
+    <WriteLinesToFile File="$(MSBuildThisFileDirectory)obj\License.rtf" Lines="{\rtf1\ansi\ansicpg1252\deff0{\fonttbl{\f0\fswiss Segoe UI%3B}}\f0\fs18 $(_PlaketteLicense)}"
+                      Overwrite="true" WriteOnlyWhenDifferent="true" />
+    <ItemGroup>
+      <FileWrites Include="$(MSBuildThisFileDirectory)obj\License.rtf" />
+    </ItemGroup>
+  </Target>
+
+  <!-- Version und Publish-Ordner als Eingabe des WiX-Compile: Ohne das hält ein inkrementeller Build ein MSI mit alter
+       ProductVersion für aktuell, weil sich nur eine Eigenschaft und keine Datei geändert hat. Die Datei wird nur bei
+       einem anderen Inhalt neu geschrieben, damit ein unveränderter Build inkrementell bleibt. -->
+  <Target Name="PlaketteVersionAlsEingabe" BeforeTargets="CoreCompile">
+    <WriteLinesToFile File="$(IntermediateOutputPath)Plakette.build-inputs.txt"
+                      Lines="ProductVersion=$(ProductVersion);PublishDir=$(PublishDir)"
+                      Overwrite="true" WriteOnlyWhenDifferent="true" />
+    <ItemGroup>
+      <FileWrites Include="$(IntermediateOutputPath)Plakette.build-inputs.txt" />
+    </ItemGroup>
+    <PropertyGroup>
+      <MSBuildAllProjects>$(MSBuildAllProjects);$(IntermediateOutputPath)Plakette.build-inputs.txt</MSBuildAllProjects>
+    </PropertyGroup>
+  </Target>
+</Project>

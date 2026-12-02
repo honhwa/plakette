@@ -1,0 +1,28 @@
+{
+  "formatVersion": 3,
+  "labels": [
+    {
+      "setup": {
+        "widthMm": 40,
+        "heightMm": 20,
+        "printer": {
+          "language": "jscript"
+        }
+      },
+      "pages": [
+        {
+          "items": [
+            {
+              "type": "text",
+              "id": "t1",
+              "x": 2,
+              "y": 2,
+              "content": "cab",
+              "fontHeightMm": 3
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

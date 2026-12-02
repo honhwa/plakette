@@ -1,0 +1,820 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Catalog_Unit_Cm" xml:space="preserve">
+    <value>cm</value>
+  </data>
+  <data name="Catalog_Unit_Dots" xml:space="preserve">
+    <value>Punkte</value>
+  </data>
+  <data name="Catalog_Unit_Pixel" xml:space="preserve">
+    <value>px</value>
+  </data>
+  <data name="Catalog_Unit_Point" xml:space="preserve">
+    <value>pt</value>
+  </data>
+  <data name="Catalog_Unit_Mil" xml:space="preserve">
+    <value>mil</value>
+  </data>
+  <data name="Catalog_UnitName_Millimeter" xml:space="preserve">
+    <value>Millimeter</value>
+  </data>
+  <data name="Catalog_UnitName_Centimeter" xml:space="preserve">
+    <value>Zentimeter</value>
+  </data>
+  <data name="Catalog_UnitName_Inch" xml:space="preserve">
+    <value>Zoll</value>
+  </data>
+  <data name="Catalog_UnitName_Dots" xml:space="preserve">
+    <value>Druckerpunkte</value>
+  </data>
+  <data name="Catalog_UnitName_Pixel" xml:space="preserve">
+    <value>Bildschirmpixel (100 %)</value>
+  </data>
+  <data name="Catalog_UnitName_Point" xml:space="preserve">
+    <value>Punkt (1/72 Zoll)</value>
+  </data>
+  <data name="Catalog_UnitName_Mil" xml:space="preserve">
+    <value>mil (1/1000 Zoll)</value>
+  </data>
+  <data name="Catalog_Stock_Size" xml:space="preserve">
+    <value>{0} × {1} {2}</value>
+  </data>
+  <data name="Catalog_Stock_SizeAcross" xml:space="preserve">
+    <value>{0} · {1} × {2}</value>
+  </data>
+  <data name="Catalog_Error_Unreadable" xml:space="preserve">
+    <value>Der Etikettenkatalog lässt sich nicht lesen.</value>
+  </data>
+  <data name="Catalog_Error_NotFound" xml:space="preserve">
+    <value>Die Katalogdatei „{0}“ gibt es nicht.</value>
+  </data>
+  <data name="Catalog_Error_TooLarge" xml:space="preserve">
+    <value>Die Katalogdatei „{0}“ ist größer als {1} MB.</value>
+  </data>
+  <data name="Catalog_Error_ReadFailed" xml:space="preserve">
+    <value>Die Katalogdatei „{0}“ lässt sich nicht lesen: {1}</value>
+  </data>
+  <data name="Catalog_Error_Broken" xml:space="preserve">
+    <value>Die Katalogdatei „{0}“ ist beschädigt (Zeile {1}).</value>
+  </data>
+  <data name="Catalog_Error_NotACatalog" xml:space="preserve">
+    <value>„{0}“ ist kein Etikettenkatalog von Plakette.</value>
+  </data>
+  <data name="Catalog_Error_Newer" xml:space="preserve">
+    <value>Die Katalogdatei „{0}“ stammt von einer neueren Plakette (Version {1}).</value>
+  </data>
+  <data name="Catalog_Error_TooManyEntries" xml:space="preserve">
+    <value>„{0}“ hat mehr als {1} Einträge; der Rest wurde übergangen.</value>
+  </data>
+  <data name="Catalog_Error_EntrySkipped" xml:space="preserve">
+    <value>{0}: Eintrag „{1}“ übergangen – {2}</value>
+  </data>
+  <data name="Catalog_Error_WriteFailed" xml:space="preserve">
+    <value>Die Katalogdatei „{0}“ lässt sich nicht speichern: {1}</value>
+  </data>
+  <data name="Catalog_Error_IdMissing" xml:space="preserve">
+    <value>die Kennung fehlt.</value>
+  </data>
+  <data name="Catalog_Error_Size" xml:space="preserve">
+    <value>die Etikettgröße muss {0} … {1} mm breit und {2} … {3} mm hoch sein.</value>
+  </data>
+  <data name="Catalog_Error_Across" xml:space="preserve">
+    <value>Etiketten nebeneinander und untereinander müssen 1 … {0} sein.</value>
+  </data>
+  <data name="Catalog_Error_Negative" xml:space="preserve">
+    <value>Ränder, Abstände und Radien dürfen nicht negativ sein.</value>
+  </data>
+  <data name="Catalog_Error_Offset" xml:space="preserve">
+    <value>der Druckversatz muss 0 … {0} mm sein.</value>
+  </data>
+  <data name="Catalog_Error_PaperSize" xml:space="preserve">
+    <value>ein Blatt braucht eine gültige Papierbreite und -höhe.</value>
+  </data>
+  <data name="Catalog_Error_NoUserFile" xml:space="preserve">
+    <value>Für eigene Katalogeinträge gibt es keine Datei.</value>
+  </data>
+  <data name="Catalog_Error_NameTaken" xml:space="preserve">
+    <value>Den Namen „{0}“ gibt es in dieser Familie schon (Eintrag „{1}“).</value>
+  </data>
+  <data name="Catalog_Import_Exists" xml:space="preserve">
+    <value>Den Eintrag „{0}“ gibt es schon; er bleibt unverändert.</value>
+  </data>
+  <data name="Catalog_Family_None" xml:space="preserve">
+    <value>Ohne Familie</value>
+  </data>
+  <data name="Catalog_Family_roll" xml:space="preserve">
+    <value>Thermo-Etiketten auf Rolle (mm)</value>
+  </data>
+  <data name="Catalog_Family_rollInch" xml:space="preserve">
+    <value>Thermo-Etiketten auf Rolle (Zoll)</value>
+  </data>
+  <data name="Catalog_Family_shipping" xml:space="preserve">
+    <value>Versandetiketten</value>
+  </data>
+  <data name="Catalog_Family_lab" xml:space="preserve">
+    <value>Labor (Röhrchen, Objektträger, Beutel)</value>
+  </data>
+  <data name="Catalog_Family_shelf" xml:space="preserve">
+    <value>Regal und Lager</value>
+  </data>
+  <data name="Catalog_Family_continuous" xml:space="preserve">
+    <value>Endlosmaterial</value>
+  </data>
+  <data name="Catalog_Family_receipt" xml:space="preserve">
+    <value>Belege</value>
+  </data>
+  <data name="Catalog_Family_sheetA4" xml:space="preserve">
+    <value>Bögen A4</value>
+  </data>
+  <data name="Catalog_Family_sheetLetter" xml:space="preserve">
+    <value>Bögen Letter</value>
+  </data>
+  <data name="Catalog_Flag_directThermal" xml:space="preserve">
+    <value>Thermodirekt</value>
+  </data>
+  <data name="Catalog_Flag_thermalTransfer" xml:space="preserve">
+    <value>Thermotransfer</value>
+  </data>
+  <data name="Catalog_Flag_shipping" xml:space="preserve">
+    <value>Versand</value>
+  </data>
+  <data name="Catalog_Flag_tube" xml:space="preserve">
+    <value>Röhrchen</value>
+  </data>
+  <data name="Catalog_Flag_freezer" xml:space="preserve">
+    <value>Tiefkühl</value>
+  </data>
+  <data name="Catalog_Flag_slide" xml:space="preserve">
+    <value>Objektträger</value>
+  </data>
+  <data name="Catalog_Flag_bag" xml:space="preserve">
+    <value>Beutel</value>
+  </data>
+  <data name="Catalog_Flag_shelf" xml:space="preserve">
+    <value>Regal</value>
+  </data>
+  <data name="Catalog_Flag_receipt" xml:space="preserve">
+    <value>Beleg</value>
+  </data>
+  <data name="Catalog_Flag_laser" xml:space="preserve">
+    <value>Laserdrucker</value>
+  </data>
+  <data name="Catalog_Source_BuiltIn" xml:space="preserve">
+    <value>Plakette</value>
+  </data>
+  <data name="Catalog_Source_Company" xml:space="preserve">
+    <value>Firmenkatalog</value>
+  </data>
+  <data name="Catalog_Source_User" xml:space="preserve">
+    <value>Eigene Einträge</value>
+  </data>
+  <data name="Catalog_Check_StockMismatch" xml:space="preserve">
+    <value>Die Maße des Etiketts passen nicht mehr zur Etikettenvorlage „{0}“.</value>
+  </data>
+  <data name="Catalog_Check_FixRevertStock" xml:space="preserve">
+    <value>Maße der Vorlage wiederherstellen</value>
+  </data>
+  <data name="Catalog_Check_PrinterDpi" xml:space="preserve">
+    <value>Das Etikett hat {0} dpi, der Drucker „{1}“ druckt mit {2} dpi.</value>
+  </data>
+  <data name="Catalog_Check_FixDpi" xml:space="preserve">
+    <value>Auflösung auf {0} dpi setzen</value>
+  </data>
+  <data name="Catalog_Check_OutsideAll" xml:space="preserve">
+    <value>Objekt „{0}“ liegt außerhalb des Druckbereichs und wird nicht gedruckt.</value>
+  </data>
+  <data name="Catalog_Check_OutsidePart" xml:space="preserve">
+    <value>Objekt „{0}“ ragt über den Druckbereich hinaus und wird abgeschnitten.</value>
+  </data>
+  <data name="Catalog_Check_FixMoveInside" xml:space="preserve">
+    <value>In den Druckbereich verschieben</value>
+  </data>
+  <data name="Catalog_Check_FontTooSmall" xml:space="preserve">
+    <value>Objekt „{0}“: Schrifthöhe {1} mm sind bei {3} dpi nur {2} Punkte – zu klein zum Lesen; lesbar ab {4} Punkten ({5} mm).</value>
+  </data>
+  <data name="Catalog_Check_FixFont" xml:space="preserve">
+    <value>Schrift auf {0} mm vergrößern</value>
+  </data>
+  <data name="Catalog_Check_LightColor" xml:space="preserve">
+    <value>Objekt „{0}“: Die Farbe {1} wird weiß gedruckt und bleibt auf weißem Material unsichtbar.</value>
+  </data>
+  <data name="Catalog_Check_FixBlack" xml:space="preserve">
+    <value>Schwarz drucken</value>
+  </data>
+  <data name="Catalog_Check_ModuleTooSmall" xml:space="preserve">
+    <value>Barcode „{0}“: Die Modulbreite {1} mm ({2} Punkte bei {3} dpi) liegt unter {4} mm – viele Scanner lesen das nicht.</value>
+  </data>
+  <data name="Catalog_Check_FixModule" xml:space="preserve">
+    <value>Modulbreite auf {0} Punkte ({1} mm) setzen</value>
+  </data>
+  <data name="Catalog_Check_QuietZoneEdge" xml:space="preserve">
+    <value>Barcode „{0}“: Die Ruhezone ({1} mm) reicht über den Rand des Etiketts.</value>
+  </data>
+  <data name="Catalog_Check_FixQuietZone" xml:space="preserve">
+    <value>So verschieben, dass die Ruhezone passt</value>
+  </data>
+  <data name="Catalog_Check_QuietZoneObject" xml:space="preserve">
+    <value>Barcode „{0}“: Objekt „{1}“ liegt in der Ruhezone ({2} mm).</value>
+  </data>
+  <data name="Catalog_Check_BarcodeInverted" xml:space="preserve">
+    <value>Barcode „{0}“ wird invertiert gedruckt (helle Striche auf dunkel) – viele Scanner lesen nur dunkle Striche auf hellem Grund.</value>
+  </data>
+  <data name="Catalog_Check_FixNotInverted" xml:space="preserve">
+    <value>Normal drucken</value>
+  </data>
+  <data name="Catalog_Check_InverseOver" xml:space="preserve">
+    <value>Barcode „{0}“: „{1}“ liegt darüber und invertiert ihn.</value>
+  </data>
+  <data name="Catalog_Check_DarkBackground" xml:space="preserve">
+    <value>Barcode „{0}“ liegt auf der dunklen Fläche „{1}“ – kein Kontrast.</value>
+  </data>
+  <data name="Catalog_Check_BarcodeOverlap" xml:space="preserve">
+    <value>Barcode „{0}“ überdeckt Barcode „{1}“.</value>
+  </data>
+  <data name="Catalog_Check_RecordsInvalid" xml:space="preserve">
+    <value>Objekt „{0}“: ungültig für {1} von {2} Datensätzen (zuerst Datensatz {3}: {4})</value>
+  </data>
+  <data name="Catalog_Check_RecordsLimit" xml:space="preserve">
+    <value>Nur die ersten {0} von {1} Datensätzen wurden geprüft.</value>
+  </data>
+  <data name="Catalog_Validate_CornerRadius" xml:space="preserve">
+    <value>Etikett: Der Eckenradius ({0} mm) ist größer als die halbe Breite bzw. Höhe des Etiketts.</value>
+  </data>
+  <data name="Catalog_Validate_PaperTooSmall" xml:space="preserve">
+    <value>Etikett: {0} × {1} Etiketten passen nicht auf das Blatt ({2} × {3} mm).</value>
+  </data>
+  <data name="Catalog_Card_Title" xml:space="preserve">
+    <value>Etikettenvorlage und Layout</value>
+  </data>
+  <data name="Catalog_Command_Properties" xml:space="preserve">
+    <value>Etiketteigenschaften …</value>
+  </data>
+  <data name="Catalog_Command_PropertiesMenu" xml:space="preserve">
+    <value>Etiketteigenschaften …</value>
+  </data>
+  <data name="Catalog_Command_PropertiesTip" xml:space="preserve">
+    <value>Etiketteigenschaften: Drucker, Maße, Papier, Katalog, Stil, Info (Doppelklick auf eine leere Stelle)</value>
+  </data>
+  <data name="Catalog_Command_ChooseStock" xml:space="preserve">
+    <value>Aus dem Katalog wählen …</value>
+  </data>
+  <data name="Catalog_Command_NewWizard" xml:space="preserve">
+    <value>Neues Etikett mit Assistent …</value>
+  </data>
+  <data name="Catalog_Command_NewWizardTip" xml:space="preserve">
+    <value>Neues Etikett mit Assistent: Drucker, Größe, Katalog, Layout (Strg+L)</value>
+  </data>
+  <data name="Catalog_Command_Check" xml:space="preserve">
+    <value>Prüfung</value>
+  </data>
+  <data name="Catalog_Command_CheckTip" xml:space="preserve">
+    <value>Etikett-Prüfung: zeigt, was am Drucker oder Scanner schiefgeht</value>
+  </data>
+  <data name="Catalog_Command_Zpl" xml:space="preserve">
+    <value>ZPL</value>
+  </data>
+  <data name="Catalog_Command_ZplTip" xml:space="preserve">
+    <value>Live-ZPL-Ansicht neben der Fläche</value>
+  </data>
+  <data name="Catalog_Check_Title" xml:space="preserve">
+    <value>Etikett-Prüfung</value>
+  </data>
+  <data name="Catalog_Check_Header" xml:space="preserve">
+    <value>Etikett-Prüfung: {0}</value>
+  </data>
+  <data name="Catalog_Check_None" xml:space="preserve">
+    <value>Keine Befunde</value>
+  </data>
+  <data name="Catalog_Check_Summary" xml:space="preserve">
+    <value>{0} Fehler, {1} Warnungen</value>
+  </data>
+  <data name="Catalog_Check_Fix" xml:space="preserve">
+    <value>Beheben</value>
+  </data>
+  <data name="Catalog_Check_FixAll" xml:space="preserve">
+    <value>Alle beheben</value>
+  </data>
+  <data name="Catalog_Check_Records" xml:space="preserve">
+    <value>Alle Datensätze prüfen</value>
+  </data>
+  <data name="Catalog_Check_Hide" xml:space="preserve">
+    <value>Ausblenden</value>
+  </data>
+  <data name="Catalog_Check_Loading" xml:space="preserve">
+    <value>Die Datenbanken laden noch; prüfen Sie die Datensätze gleich noch einmal.</value>
+  </data>
+  <data name="Catalog_Cli_Help" xml:space="preserve">
+    <value>Etikett-Prüfung und Etikettenkatalog:
+  {0} pruefen &lt;datei.plakette&gt; [--ohne-datensaetze]
+      Prüft das Etikett (Schrift zu klein für die Auflösung, Ruhezone, Modulbreite, Druckbereich, Kontrast, Inhalt für jeden Datensatz …).
+      Exitcode 0 = keine Fehler (Warnungen werden aufgeführt), 2 = Fehler (mit --streng auch Warnungen), 3 = Aufruf- oder Dateifehler.
+  {0} katalog liste [Suchwörter]
+  {0} katalog export &lt;datei.json&gt; [--alle]
+  {0} katalog import &lt;datei.json&gt; [--ersetzen]
+      Listet, exportiert oder importiert Einträge des Etikettenkatalogs (eigene Einträge; --alle = auch eingebaute und Firmenkatalog).
+  Englisch: check [--no-records], catalog list|export|import [--all] [--replace].</value>
+  </data>
+  <data name="Catalog_Cli_NoFile" xml:space="preserve">
+    <value>Bitte eine Datei angeben.</value>
+  </data>
+  <data name="Catalog_Cli_NoAction" xml:space="preserve">
+    <value>Bitte eine Aktion angeben: liste, export oder import.</value>
+  </data>
+  <data name="Catalog_Cli_NoFindings" xml:space="preserve">
+    <value>{0}: keine Befunde.</value>
+  </data>
+  <data name="Catalog_Cli_Error" xml:space="preserve">
+    <value>Fehler</value>
+  </data>
+  <data name="Catalog_Cli_Warning" xml:space="preserve">
+    <value>Warnung</value>
+  </data>
+  <data name="Catalog_Cli_Finding" xml:space="preserve">
+    <value>{0}: {1} [{2}]</value>
+  </data>
+  <data name="Catalog_Cli_Fix" xml:space="preserve">
+    <value>Beheben: {0}</value>
+  </data>
+  <data name="Catalog_Cli_Entry" xml:space="preserve">
+    <value>{0}	{1}	{2}	{3}</value>
+  </data>
+  <data name="Catalog_Corner_TopLeft" xml:space="preserve">
+    <value>oben links</value>
+  </data>
+  <data name="Catalog_Corner_TopRight" xml:space="preserve">
+    <value>oben rechts</value>
+  </data>
+  <data name="Catalog_Corner_BottomLeft" xml:space="preserve">
+    <value>unten links</value>
+  </data>
+  <data name="Catalog_Corner_BottomRight" xml:space="preserve">
+    <value>unten rechts</value>
+  </data>
+  <data name="Catalog_Order_Horizontal" xml:space="preserve">
+    <value>Erst waagerecht</value>
+  </data>
+  <data name="Catalog_Order_Vertical" xml:space="preserve">
+    <value>Erst senkrecht</value>
+  </data>
+  <data name="Catalog_Order_Entry" xml:space="preserve">
+    <value>{0}, Beginn {1}</value>
+  </data>
+  <data name="Catalog_Dialog_Ok" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Catalog_Dialog_Cancel" xml:space="preserve">
+    <value>Abbrechen</value>
+  </data>
+  <data name="Catalog_Dialog_Save" xml:space="preserve">
+    <value>Speichern</value>
+  </data>
+  <data name="Catalog_Dialog_Discard" xml:space="preserve">
+    <value>Nicht speichern</value>
+  </data>
+  <data name="Catalog_Field_Printer" xml:space="preserve">
+    <value>Drucker</value>
+  </data>
+  <data name="Catalog_Field_Unit" xml:space="preserve">
+    <value>Maßeinheit</value>
+  </data>
+  <data name="Catalog_Field_Width" xml:space="preserve">
+    <value>Etikettbreite</value>
+  </data>
+  <data name="Catalog_Field_Height" xml:space="preserve">
+    <value>Etiketthöhe</value>
+  </data>
+  <data name="Catalog_Field_BottomOffset" xml:space="preserve">
+    <value>Abstand unten</value>
+  </data>
+  <data name="Catalog_Field_MarginLeft" xml:space="preserve">
+    <value>Rand links</value>
+  </data>
+  <data name="Catalog_Field_MarginTop" xml:space="preserve">
+    <value>Rand oben</value>
+  </data>
+  <data name="Catalog_Field_MarginRight" xml:space="preserve">
+    <value>Rand rechts</value>
+  </data>
+  <data name="Catalog_Field_MarginBottom" xml:space="preserve">
+    <value>Rand unten</value>
+  </data>
+  <data name="Catalog_Field_RadiusX" xml:space="preserve">
+    <value>Eckenradius waagerecht</value>
+  </data>
+  <data name="Catalog_Field_RadiusY" xml:space="preserve">
+    <value>Eckenradius senkrecht</value>
+  </data>
+  <data name="Catalog_Field_Columns" xml:space="preserve">
+    <value>Etiketten nebeneinander</value>
+  </data>
+  <data name="Catalog_Field_Rows" xml:space="preserve">
+    <value>Etiketten untereinander</value>
+  </data>
+  <data name="Catalog_Field_GapX" xml:space="preserve">
+    <value>Abstand waagerecht</value>
+  </data>
+  <data name="Catalog_Field_GapY" xml:space="preserve">
+    <value>Abstand senkrecht</value>
+  </data>
+  <data name="Catalog_Field_Order" xml:space="preserve">
+    <value>Reihenfolge</value>
+  </data>
+  <data name="Catalog_Field_PaperFormat" xml:space="preserve">
+    <value>Papier</value>
+  </data>
+  <data name="Catalog_Field_PaperWidth" xml:space="preserve">
+    <value>Papierbreite</value>
+  </data>
+  <data name="Catalog_Field_PaperHeight" xml:space="preserve">
+    <value>Papierhöhe</value>
+  </data>
+  <data name="Catalog_Field_PaperKind" xml:space="preserve">
+    <value>Papierart</value>
+  </data>
+  <data name="Catalog_Field_Orientation" xml:space="preserve">
+    <value>Ausrichtung</value>
+  </data>
+  <data name="Catalog_Field_Rotated" xml:space="preserve">
+    <value>Gedreht (um 180° gedreht drucken)</value>
+  </data>
+  <data name="Catalog_Field_PrintOffsetX" xml:space="preserve">
+    <value>Druckversatz rechts</value>
+  </data>
+  <data name="Catalog_Field_PrintOffsetY" xml:space="preserve">
+    <value>Druckversatz unten</value>
+  </data>
+  <data name="Catalog_Field_Background" xml:space="preserve">
+    <value>Hintergrundfarbe</value>
+  </data>
+  <data name="Catalog_Field_Name" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <data name="Catalog_Field_Description" xml:space="preserve">
+    <value>Beschreibung</value>
+  </data>
+  <data name="Catalog_Field_Author" xml:space="preserve">
+    <value>Autor</value>
+  </data>
+  <data name="Catalog_Field_Comments" xml:space="preserve">
+    <value>Kommentare</value>
+  </data>
+  <data name="Catalog_Field_Family" xml:space="preserve">
+    <value>Materialfamilie</value>
+  </data>
+  <data name="Catalog_Field_Manufacturer" xml:space="preserve">
+    <value>Hersteller bzw. Lieferant</value>
+  </data>
+  <data name="Catalog_Field_PartNumber" xml:space="preserve">
+    <value>Artikelnummer</value>
+  </data>
+  <data name="Catalog_Field_Title" xml:space="preserve">
+    <value>Titel</value>
+  </data>
+  <data name="Catalog_Field_Flags" xml:space="preserve">
+    <value>Merkmale (durch Komma getrennt)</value>
+  </data>
+  <data name="Catalog_Field_NotANumber" xml:space="preserve">
+    <value>Bitte eine Zahl eingeben.</value>
+  </data>
+  <data name="Catalog_Field_Range" xml:space="preserve">
+    <value>Erlaubt: {0} … {1} {2}</value>
+  </data>
+  <data name="Catalog_History_Properties" xml:space="preserve">
+    <value>Etiketteigenschaften ändern</value>
+  </data>
+  <data name="Catalog_Info_Dimensions" xml:space="preserve">
+    <value>Etikettmaße: {0}</value>
+  </data>
+  <data name="Catalog_Info_Across" xml:space="preserve">
+    <value>Etiketten nebeneinander: {0} × {1}</value>
+  </data>
+  <data name="Catalog_Info_Gaps" xml:space="preserve">
+    <value>Abstände: {0} waagerecht, {1} senkrecht</value>
+  </data>
+  <data name="Catalog_Info_Media" xml:space="preserve">
+    <value>Material: {0}</value>
+  </data>
+  <data name="Catalog_Info_Sheet" xml:space="preserve">
+    <value>Bogen: {0}, {1}</value>
+  </data>
+  <data name="Catalog_Info_Roll" xml:space="preserve">
+    <value>Etiketten auf Rolle</value>
+  </data>
+  <data name="Catalog_Info_Radius" xml:space="preserve">
+    <value>Eckenradius: {0}</value>
+  </data>
+  <data name="Catalog_Info_Dpi" xml:space="preserve">
+    <value>Empfohlene Auflösung: {0} dpi</value>
+  </data>
+  <data name="Catalog_Info_Family" xml:space="preserve">
+    <value>Familie: {0}</value>
+  </data>
+  <data name="Catalog_Info_Manufacturer" xml:space="preserve">
+    <value>Hersteller: {0}</value>
+  </data>
+  <data name="Catalog_Info_PartNumber" xml:space="preserve">
+    <value>Artikelnummer: {0}</value>
+  </data>
+  <data name="Catalog_Info_Flags" xml:space="preserve">
+    <value>Merkmale: {0}</value>
+  </data>
+  <data name="Catalog_Info_Title" xml:space="preserve">
+    <value>Titel: {0}</value>
+  </data>
+  <data name="Catalog_Info_Description" xml:space="preserve">
+    <value>Beschreibung: {0}</value>
+  </data>
+  <data name="Catalog_Info_Author" xml:space="preserve">
+    <value>Autor: {0}</value>
+  </data>
+  <data name="Catalog_Layout_Horizontal" xml:space="preserve">
+    <value>Waagerecht</value>
+  </data>
+  <data name="Catalog_Layout_Vertical" xml:space="preserve">
+    <value>Senkrecht</value>
+  </data>
+  <data name="Catalog_Layout_Axis" xml:space="preserve">
+    <value>{0}: Rand {1} + {2} × {3} + {4} × Abstand {5} + Rand {6} = {7} {8}</value>
+  </data>
+  <data name="Catalog_Layout_PrinterDefines" xml:space="preserve">
+    <value>Für dieses Etikett gelten die Einstellungen des Druckers – die Drehung legt jetzt der Drucker fest.</value>
+  </data>
+  <data name="Catalog_Margins_Hint" xml:space="preserve">
+    <value>Beim Bogen ergeben sich rechter und unterer Rand aus Papiergröße minus Layout; bei der Rolle sind sie fest.</value>
+  </data>
+  <data name="Catalog_Manager_Title" xml:space="preserve">
+    <value>Etikettenkatalog</value>
+  </data>
+  <data name="Catalog_Manager_New" xml:space="preserve">
+    <value>Neu</value>
+  </data>
+  <data name="Catalog_Manager_FromLabel" xml:space="preserve">
+    <value>Aus dem Etikett</value>
+  </data>
+  <data name="Catalog_Manager_Duplicate" xml:space="preserve">
+    <value>Zu eigenen kopieren</value>
+  </data>
+  <data name="Catalog_Manager_Delete" xml:space="preserve">
+    <value>Löschen</value>
+  </data>
+  <data name="Catalog_Manager_Import" xml:space="preserve">
+    <value>Importieren …</value>
+  </data>
+  <data name="Catalog_Manager_Export" xml:space="preserve">
+    <value>Exportieren …</value>
+  </data>
+  <data name="Catalog_Manager_Save" xml:space="preserve">
+    <value>Eintrag speichern</value>
+  </data>
+  <data name="Catalog_Manager_Close" xml:space="preserve">
+    <value>Schließen</value>
+  </data>
+  <data name="Catalog_Manager_NewHint" xml:space="preserve">
+    <value>Neuer Eintrag – Felder ausfüllen und speichern.</value>
+  </data>
+  <data name="Catalog_Manager_CopyName" xml:space="preserve">
+    <value>{0} (Kopie)</value>
+  </data>
+  <data name="Catalog_Manager_Deleted" xml:space="preserve">
+    <value>„{0}“ gelöscht.</value>
+  </data>
+  <data name="Catalog_Manager_Imported" xml:space="preserve">
+    <value>Importiert: {0} neu, {1} ersetzt, {2} übergangen.</value>
+  </data>
+  <data name="Catalog_Manager_Exported" xml:space="preserve">
+    <value>{0} Einträge nach „{1}“ exportiert.</value>
+  </data>
+  <data name="Catalog_Manager_FileType" xml:space="preserve">
+    <value>Etikettenkatalog</value>
+  </data>
+  <data name="Catalog_Manager_StoredHint" xml:space="preserve">
+    <value>Dieser Eintrag enthält auch Angaben zu Drucker, Hintergrund oder Lagerbestand; sie bleiben erhalten, werden aber nicht übernommen.</value>
+  </data>
+  <data name="Catalog_Orientation_Portrait" xml:space="preserve">
+    <value>Hochformat</value>
+  </data>
+  <data name="Catalog_Orientation_Landscape" xml:space="preserve">
+    <value>Querformat</value>
+  </data>
+  <data name="Catalog_PageSize_Roll" xml:space="preserve">
+    <value>Auf einer Etikettenrolle drucken (Seitengröße folgt dem Etikett)</value>
+  </data>
+  <data name="Catalog_PageSize_Sheet" xml:space="preserve">
+    <value>Auf einem Bogen Papier drucken</value>
+  </data>
+  <data name="Catalog_PageSize_Stock" xml:space="preserve">
+    <value>Einstellungen aus dem Etikettenkatalog laden</value>
+  </data>
+  <data name="Catalog_PageSize_Receipt" xml:space="preserve">
+    <value>Beleg mit variabler Länge (Endlosmaterial)</value>
+  </data>
+  <data name="Catalog_Page_Printer" xml:space="preserve">
+    <value>Drucker</value>
+  </data>
+  <data name="Catalog_Page_PageSize" xml:space="preserve">
+    <value>Seitengröße</value>
+  </data>
+  <data name="Catalog_Page_Layout" xml:space="preserve">
+    <value>Seitenlayout</value>
+  </data>
+  <data name="Catalog_Page_Dimensions" xml:space="preserve">
+    <value>Etikettmaße</value>
+  </data>
+  <data name="Catalog_Page_Paper" xml:space="preserve">
+    <value>Papier</value>
+  </data>
+  <data name="Catalog_Page_Stock" xml:space="preserve">
+    <value>Katalog</value>
+  </data>
+  <data name="Catalog_Page_Style" xml:space="preserve">
+    <value>Stil</value>
+  </data>
+  <data name="Catalog_Page_Info" xml:space="preserve">
+    <value>Info</value>
+  </data>
+  <data name="Catalog_Page_Summary" xml:space="preserve">
+    <value>Zusammenfassung</value>
+  </data>
+  <data name="Catalog_Pages" xml:space="preserve">
+    <value>Seiten</value>
+  </data>
+  <data name="Catalog_Paper_Custom" xml:space="preserve">
+    <value>Benutzerdefiniert</value>
+  </data>
+  <data name="Catalog_Picker_All" xml:space="preserve">
+    <value>Alle</value>
+  </data>
+  <data name="Catalog_Picker_Type" xml:space="preserve">
+    <value>Art des Katalogs</value>
+  </data>
+  <data name="Catalog_Picker_Search" xml:space="preserve">
+    <value>Suchen …</value>
+  </data>
+  <data name="Catalog_Picker_SearchLabel" xml:space="preserve">
+    <value>Suchen (Name, Größe, Familie, Artikelnummer …)</value>
+  </data>
+  <data name="Catalog_Picker_Tree" xml:space="preserve">
+    <value>Einträge des Katalogs</value>
+  </data>
+  <data name="Catalog_Picker_Info" xml:space="preserve">
+    <value>Angaben</value>
+  </data>
+  <data name="Catalog_Picker_NoSelection" xml:space="preserve">
+    <value>Wählen Sie einen Eintrag, um seine Angaben zu sehen.</value>
+  </data>
+  <data name="Catalog_Preview_Screen" xml:space="preserve">
+    <value>Bildschirmlayout</value>
+  </data>
+  <data name="Catalog_Preview_Printer" xml:space="preserve">
+    <value>Druckerlayout (wie aus dem Drucker)</value>
+  </data>
+  <data name="Catalog_PrintCheck_Title" xml:space="preserve">
+    <value>Prüfung vor dem Druck</value>
+  </data>
+  <data name="Catalog_PrintCheck_Text" xml:space="preserve">
+    <value>Die Etikett-Prüfung hat Folgendes gefunden. Beheben Sie, was geht, oder drucken Sie trotzdem.</value>
+  </data>
+  <data name="Catalog_PrintCheck_Print" xml:space="preserve">
+    <value>Trotzdem drucken</value>
+  </data>
+  <data name="Catalog_Printer_Program" xml:space="preserve">
+    <value>Kein fester Drucker (Drucker der Seite Drucken)</value>
+  </data>
+  <data name="Catalog_Printer_Entry" xml:space="preserve">
+    <value>{0} ({1} dpi)</value>
+  </data>
+  <data name="Catalog_Printer_None" xml:space="preserve">
+    <value>Noch kein Drucker eingerichtet (Seite Drucker). Das Etikett lässt sich trotzdem gestalten und später drucken.</value>
+  </data>
+  <data name="Catalog_Props_Title" xml:space="preserve">
+    <value>Etiketteigenschaften</value>
+  </data>
+  <data name="Catalog_Props_PrinterText" xml:space="preserve">
+    <value>Das Etikett ist an diesen Drucker gebunden; dessen Auflösung gilt.</value>
+  </data>
+  <data name="Catalog_Props_AskSave" xml:space="preserve">
+    <value>Sie haben die Etiketteigenschaften geändert. Möchten Sie die Änderungen speichern?</value>
+  </data>
+  <data name="Catalog_Receipt_Hint" xml:space="preserve">
+    <value>Die Länge folgt dem Inhalt; die Etiketthöhe ist nur die Entwurfshöhe.</value>
+  </data>
+  <data name="Catalog_Section_Margins" xml:space="preserve">
+    <value>Ränder</value>
+  </data>
+  <data name="Catalog_Section_Radius" xml:space="preserve">
+    <value>Gerundete Ecken</value>
+  </data>
+  <data name="Catalog_Section_Across" xml:space="preserve">
+    <value>Mehrere Etiketten</value>
+  </data>
+  <data name="Catalog_Stock_AnyDpi" xml:space="preserve">
+    <value>Jede Auflösung</value>
+  </data>
+  <data name="Catalog_Stock_Apply" xml:space="preserve">
+    <value>Vorlage übernehmen</value>
+  </data>
+  <data name="Catalog_Stock_Revert" xml:space="preserve">
+    <value>Maße der Vorlage wiederherstellen</value>
+  </data>
+  <data name="Catalog_Stock_Clear" xml:space="preserve">
+    <value>Vom Katalog lösen</value>
+  </data>
+  <data name="Catalog_Stock_SaveAs" xml:space="preserve">
+    <value>Als eigene Vorlage speichern</value>
+  </data>
+  <data name="Catalog_Stock_Update" xml:space="preserve">
+    <value>Eigene Vorlage aus den Maßen aktualisieren</value>
+  </data>
+  <data name="Catalog_Stock_Manage" xml:space="preserve">
+    <value>Katalog verwalten …</value>
+  </data>
+  <data name="Catalog_Stock_Current" xml:space="preserve">
+    <value>Etikettenvorlage: {0}</value>
+  </data>
+  <data name="Catalog_Stock_Missing" xml:space="preserve">
+    <value>Die Etikettenvorlage „{0}“ gibt es in diesem Katalog nicht.</value>
+  </data>
+  <data name="Catalog_Stock_NoneChosen" xml:space="preserve">
+    <value>Keine Etikettenvorlage gewählt.</value>
+  </data>
+  <data name="Catalog_Stock_Mismatch" xml:space="preserve">
+    <value>Die Maße des Etiketts passen nicht mehr zu den Maßen der Etikettenvorlage.</value>
+  </data>
+  <data name="Catalog_Stock_Saved" xml:space="preserve">
+    <value>„{0}“ in den eigenen Einträgen gespeichert.</value>
+  </data>
+  <data name="Catalog_Style_Text" xml:space="preserve">
+    <value>Farbe des Etikettenmaterials im Designer (wird nicht gedruckt). Das Hintergrundbild steht in der Karte „Hintergrund“ des Etiketts.</value>
+  </data>
+  <data name="Catalog_Style_None" xml:space="preserve">
+    <value>Weiß (keine)</value>
+  </data>
+  <data name="Catalog_Style_Invalid" xml:space="preserve">
+    <value>Bitte eine Farbe als #RRGGBB oder #AARRGGBB eingeben.</value>
+  </data>
+  <data name="Catalog_Summary_Text" xml:space="preserve">
+    <value>Prüfen Sie die Angaben und klicken Sie auf Fertig. Alles lässt sich später in den Etiketteigenschaften ändern.</value>
+  </data>
+  <data name="Catalog_Summary_Printer" xml:space="preserve">
+    <value>Drucker: {0}, {1} dpi</value>
+  </data>
+  <data name="Catalog_Summary_Label" xml:space="preserve">
+    <value>Etikett: {0}, {1}</value>
+  </data>
+  <data name="Catalog_Summary_Across" xml:space="preserve">
+    <value>{0} × {1} Etiketten</value>
+  </data>
+  <data name="Catalog_Summary_Sheet" xml:space="preserve">
+    <value>Papier: {0}, {1}</value>
+  </data>
+  <data name="Catalog_Summary_Roll" xml:space="preserve">
+    <value>Rolle, Seite {0}</value>
+  </data>
+  <data name="Catalog_Summary_Receipt" xml:space="preserve">
+    <value>Beleg mit variabler Länge</value>
+  </data>
+  <data name="Catalog_Summary_Stock" xml:space="preserve">
+    <value>Etikettenvorlage: {0}</value>
+  </data>
+  <data name="Catalog_Summary_Unit" xml:space="preserve">
+    <value>Einheit: {0}</value>
+  </data>
+  <data name="Catalog_Unit_Program" xml:space="preserve">
+    <value>Wie in den Einstellungen ({0})</value>
+  </data>
+  <data name="Catalog_Wizard_Title" xml:space="preserve">
+    <value>Neues Etikett</value>
+  </data>
+  <data name="Catalog_Wizard_PrinterText" xml:space="preserve">
+    <value>Wählen Sie den Drucker für das neue Etikett. Plakette merkt ihn sich für das nächste Etikett.</value>
+  </data>
+  <data name="Catalog_Wizard_Back" xml:space="preserve">
+    <value>Zurück</value>
+  </data>
+  <data name="Catalog_Wizard_Next" xml:space="preserve">
+    <value>Weiter</value>
+  </data>
+  <data name="Catalog_Wizard_Finish" xml:space="preserve">
+    <value>Fertig</value>
+  </data>
+  <data name="Catalog_Zpl_Title" xml:space="preserve">
+    <value>ZPL</value>
+  </data>
+  <data name="Catalog_Zpl_Copy" xml:space="preserve">
+    <value>Kopieren</value>
+  </data>
+  <data name="Catalog_Zpl_Status" xml:space="preserve">
+    <value>{0} Zeilen, {1} Bytes</value>
+  </data>
+  <data name="Catalog_Zpl_LongLine" xml:space="preserve">
+    <value>In der Ansicht gekürzt; die Zeile hat {0} Zeichen („Kopieren“ nimmt sie ganz).</value>
+  </data>
+  <data name="Catalog_Check_More" xml:space="preserve">
+    <value>… und {0} weitere Befunde (die Zahl oben zählt alle).</value>
+  </data>
+</root>

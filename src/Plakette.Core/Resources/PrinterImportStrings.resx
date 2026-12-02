@@ -1,0 +1,863 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="PrinterImport_Common_Location" xml:space="preserve">
+    <value>line {0}, {1}</value>
+  </data>
+  <data name="PrinterImport_Common_LabelName" xml:space="preserve">
+    <value>Label {0}</value>
+  </data>
+  <data name="PrinterImport_Common_Error_Dpi" xml:space="preserve">
+    <value>The resolution “{0}” is not supported (203, 300 or 600 dpi).</value>
+  </data>
+  <data name="PrinterImport_Common_Error_Label" xml:space="preserve">
+    <value>Label {0} does not exist; the file contains {1} labels.</value>
+  </data>
+  <data name="PrinterImport_Common_Error_NoLabel" xml:space="preserve">
+    <value>“{0}” contains no printed label ({1}): no print command found.</value>
+  </data>
+  <data name="PrinterImport_Common_Error_Resources" xml:space="preserve">
+    <value>“{0}” needs more memory than an import may use (graphics too large); nothing was imported.</value>
+  </data>
+  <data name="PrinterImport_Epl2_DisplayName" xml:space="preserve">
+    <value>EPL2 file</value>
+  </data>
+  <data name="PrinterImport_Cpcl_DisplayName" xml:space="preserve">
+    <value>CPCL file</value>
+  </data>
+  <data name="PrinterImport_Tspl_DisplayName" xml:space="preserve">
+    <value>TSPL file</value>
+  </data>
+  <data name="PrinterImport_Common_Report_label" xml:space="preserve">
+    <value>Label “{0}” with {1} objects</value>
+  </data>
+  <data name="PrinterImport_Common_Report_setup" xml:space="preserve">
+    <value>Setting {0}</value>
+  </data>
+  <data name="PrinterImport_Common_Report_setup_dpi" xml:space="preserve">
+    <value>The file does not state its resolution: {0} dpi assumed (choose it on the start page under “Import printer data” › “Resolution of the file”)</value>
+  </data>
+  <data name="PrinterImport_Common_Report_setup_size" xml:space="preserve">
+    <value>No label size in the file: estimated from the content ({0} × {1} mm)</value>
+  </data>
+  <data name="PrinterImport_Common_Report_setup_clamped" xml:space="preserve">
+    <value>Size {0} mm limited to {1} mm</value>
+  </data>
+  <data name="PrinterImport_Common_Report_setup_media" xml:space="preserve">
+    <value>Media type {0} approximated</value>
+  </data>
+  <data name="PrinterImport_Common_Report_setup_speed" xml:space="preserve">
+    <value>Speed {0} taken as inches per second (the steps depend on the printer model)</value>
+  </data>
+  <data name="PrinterImport_Common_Report_setup_darkness" xml:space="preserve">
+    <value>{0}: darkness not taken over</value>
+  </data>
+  <data name="PrinterImport_Common_Report_setup_rotate" xml:space="preserve">
+    <value>{0}: printed rotated by 180°</value>
+  </data>
+  <data name="PrinterImport_Common_Report_setup_offset" xml:space="preserve">
+    <value>Origin ({0}) taken as label offset</value>
+  </data>
+  <data name="PrinterImport_Common_Report_setup_language" xml:space="preserve">
+    <value>Label bound to the printer language {0}: printers set up for ZPL also receive this label in {0} (change it in the designer under Print path › Printer language of the label)</value>
+  </data>
+  <data name="PrinterImport_Common_Report_quantity" xml:space="preserve">
+    <value>Print quantity {0} is chosen when printing</value>
+  </data>
+  <data name="PrinterImport_Common_Report_comment" xml:space="preserve">
+    <value>Comments taken into the label comments</value>
+  </data>
+  <data name="PrinterImport_Common_Report_encoding" xml:space="preserve">
+    <value>Character set {0} approximated</value>
+  </data>
+  <data name="PrinterImport_Common_Report_unknown" xml:space="preserve">
+    <value>Unknown command {0}</value>
+  </data>
+  <data name="PrinterImport_Common_Report_ignored" xml:space="preserve">
+    <value>{0} concerns the printer, not the label: not taken</value>
+  </data>
+  <data name="PrinterImport_Common_Report_notPrinted" xml:space="preserve">
+    <value>{0} objects after the last print command are not taken (no label is printed)</value>
+  </data>
+  <data name="PrinterImport_Common_Report_report_truncated" xml:space="preserve">
+    <value>{0} further report entries omitted</value>
+  </data>
+  <data name="PrinterImport_Common_Report_limit_labels" xml:space="preserve">
+    <value>More than {0} labels: the rest is not taken</value>
+  </data>
+  <data name="PrinterImport_Common_Report_limit_items" xml:space="preserve">
+    <value>More than {0} objects: the rest is not taken</value>
+  </data>
+  <data name="PrinterImport_Common_Report_text" xml:space="preserve">
+    <value>Text “{0}”</value>
+  </data>
+  <data name="PrinterImport_Common_Report_text_font" xml:space="preserve">
+    <value>Printer font {0} replaced by font 0 of the same size</value>
+  </data>
+  <data name="PrinterImport_Common_Report_text_fontSize" xml:space="preserve">
+    <value>Font size {0} dots limited to {1} mm</value>
+  </data>
+  <data name="PrinterImport_Common_Report_text_align" xml:space="preserve">
+    <value>Alignment {0} approximated</value>
+  </data>
+  <data name="PrinterImport_Common_Report_barcode" xml:space="preserve">
+    <value>Barcode {0} “{1}”</value>
+  </data>
+  <data name="PrinterImport_Common_Report_barcode_unsupported" xml:space="preserve">
+    <value>Barcode type {0} has no counterpart in Plakette</value>
+  </data>
+  <data name="PrinterImport_Common_Report_barcode_approximated" xml:space="preserve">
+    <value>{0}: size or options approximated</value>
+  </data>
+  <data name="PrinterImport_Common_Report_barcode_ratio" xml:space="preserve">
+    <value>Ratio {0}:1 limited to 2:1 … 3:1</value>
+  </data>
+  <data name="PrinterImport_Common_Report_line" xml:space="preserve">
+    <value>Line</value>
+  </data>
+  <data name="PrinterImport_Common_Report_box" xml:space="preserve">
+    <value>Rectangle</value>
+  </data>
+  <data name="PrinterImport_Common_Report_filled" xml:space="preserve">
+    <value>Filled rectangle</value>
+  </data>
+  <data name="PrinterImport_Common_Report_diagonal" xml:space="preserve">
+    <value>Diagonal line</value>
+  </data>
+  <data name="PrinterImport_Common_Report_circle" xml:space="preserve">
+    <value>Circle</value>
+  </data>
+  <data name="PrinterImport_Common_Report_ellipse" xml:space="preserve">
+    <value>Ellipse</value>
+  </data>
+  <data name="PrinterImport_Common_Report_inverse" xml:space="preserve">
+    <value>Inverted area</value>
+  </data>
+  <data name="PrinterImport_Common_Report_erase" xml:space="preserve">
+    <value>White area (erases what lies beneath)</value>
+  </data>
+  <data name="PrinterImport_Common_Report_graphic" xml:space="preserve">
+    <value>Graphic {0} × {1} dots as image</value>
+  </data>
+  <data name="PrinterImport_Common_Report_graphic_mode" xml:space="preserve">
+    <value>Graphic mode {0} ({1}) approximated: only the black dots are drawn</value>
+  </data>
+  <data name="PrinterImport_Common_Report_graphic_tooLarge" xml:space="preserve">
+    <value>Graphic {0} × {1} dots is too large (at most {2} × {3}) and was rejected</value>
+  </data>
+  <data name="PrinterImport_Common_Report_graphic_invalid" xml:space="preserve">
+    <value>The graphic data are invalid or incomplete</value>
+  </data>
+  <data name="PrinterImport_Common_Report_graphic_budget" xml:space="preserve">
+    <value>Graphics of more than {0} million dots in total are rejected</value>
+  </data>
+  <data name="PrinterImport_Common_Report_graphic_stored" xml:space="preserve">
+    <value>Graphic “{0}” stored in the printer is not part of the file: not taken</value>
+  </data>
+  <data name="PrinterImport_Common_Report_variable" xml:space="preserve">
+    <value>Variable {0}</value>
+  </data>
+  <data name="PrinterImport_Common_Report_counter" xml:space="preserve">
+    <value>Counter {0} (start value from the file, otherwise asked when printing)</value>
+  </data>
+  <data name="PrinterImport_Common_Report_expression" xml:space="preserve">
+    <value>Expression {0} is not evaluated (kept as text or left out)</value>
+  </data>
+  <data name="PrinterImport_Common_Report_syntax" xml:space="preserve">
+    <value>The command cannot be read: not taken</value>
+  </data>
+  <data name="PrinterImport_Common_Report_syntax_part" xml:space="preserve">
+    <value>Part {0} cannot be read: kept as text or approximated</value>
+  </data>
+  <data name="PrinterImport_Epl2_Report_form" xml:space="preserve">
+    <value>Form “{0}”</value>
+  </data>
+  <data name="PrinterImport_Epl2_Report_form_stored" xml:space="preserve">
+    <value>Stored form “{0}” is never recalled: taken as a label with its variables</value>
+  </data>
+  <data name="PrinterImport_Epl2_Report_form_missing" xml:space="preserve">
+    <value>Form “{0}” is not in the file: not taken</value>
+  </data>
+  <data name="PrinterImport_Epl2_Report_form_values" xml:space="preserve">
+    <value>{0} values for the variables of the form</value>
+  </data>
+  <data name="PrinterImport_Epl2_Report_form_value" xml:space="preserve">
+    <value>The value for {0} cannot be used</value>
+  </data>
+  <data name="PrinterImport_Epl2_Report_form_unterminated" xml:space="preserve">
+    <value>Form “{0}” has no FE: it ends at the end of the file</value>
+  </data>
+  <data name="PrinterImport_Cpcl_Report_session" xml:space="preserve">
+    <value>Label session</value>
+  </data>
+  <data name="PrinterImport_Cpcl_Report_session_unterminated" xml:space="preserve">
+    <value>Label session without PRINT: it ends at the next session or at the end of the file</value>
+  </data>
+  <data name="PrinterImport_Cpcl_Report_outsideSession" xml:space="preserve">
+    <value>{0} outside a label session: not taken</value>
+  </data>
+  <data name="PrinterImport_Cpcl_Report_utility" xml:space="preserve">
+    <value>Printer utility command {0}: not taken</value>
+  </data>
+  <data name="PrinterImport_Cpcl_Report_units" xml:space="preserve">
+    <value>Units {0} converted to dots</value>
+  </data>
+  <data name="PrinterImport_Cpcl_Report_block" xml:space="preserve">
+    <value>{0} is not supported: not taken</value>
+  </data>
+  <data name="PrinterImport_Tspl_Report_block" xml:space="preserve">
+    <value>Text block “{0}”</value>
+  </data>
+  <data name="PrinterImport_Tspl_Report_program" xml:space="preserve">
+    <value>Program “{0}”: its commands are read, variables and loops are not executed</value>
+  </data>
+  <data name="PrinterImport_Tspl_Report_file" xml:space="preserve">
+    <value>File “{0}” stored in the printer: not taken</value>
+  </data>
+  <data name="PrinterImport_Common_Error_Invalid" xml:space="preserve">
+    <value>“{0}” contains values Plakette cannot read (for example a position far outside any label); nothing was imported.</value>
+  </data>
+  <data name="PrinterImport_Common_Report_field_truncated" xml:space="preserve">
+    <value>Field content longer than {0} characters cut off (placeholders taken as fixed text)</value>
+  </data>
+  <data name="PrinterImport_Ui_FileType" xml:space="preserve">
+    <value>Printer data of other languages</value>
+  </data>
+  <data name="PrinterImport_Dpl_DisplayName" xml:space="preserve">
+    <value>DPL file</value>
+  </data>
+  <data name="PrinterImport_Dpl_Error_NoLabel" xml:space="preserve">
+    <value>“{0}” contains no DPL label (&lt;STX&gt;L … E).</value>
+  </data>
+  <data name="PrinterImport_Dpl_Error_Dpi" xml:space="preserve">
+    <value>The resolution “{0}” is not supported (203, 300 or 600 dpi).</value>
+  </data>
+  <data name="PrinterImport_Dpl_Error_Label" xml:space="preserve">
+    <value>Label {0} does not exist; the file contains {1} labels.</value>
+  </data>
+  <data name="PrinterImport_Dpl_Error_Resources" xml:space="preserve">
+    <value>“{0}” could not be read: an image or the file is too large or damaged.</value>
+  </data>
+  <data name="PrinterImport_Dpl_LabelName" xml:space="preserve">
+    <value>Label {0}</value>
+  </data>
+  <data name="PrinterImport_Dpl_Location" xml:space="preserve">
+    <value>line {0}, {1}</value>
+  </data>
+  <data name="PrinterImport_Dpl_LocationLabel" xml:space="preserve">
+    <value>label {0}, line {1}, {2}</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_label" xml:space="preserve">
+    <value>Label “{0}” with {1} objects</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_setup_dpi" xml:space="preserve">
+    <value>The file does not state its resolution: {0} dpi assumed (setting “dpi”)</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_setup_dpiFile" xml:space="preserve">
+    <value>Resolution {0} dpi taken from the image header</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_setup_dpiSetting" xml:space="preserve">
+    <value>Resolution {0} dpi taken from the image header; the setting {1} dpi is not used</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_setup_size" xml:space="preserve">
+    <value>No label size in the file: estimated from the content ({0} × {1} mm)</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_setup_clamped" xml:space="preserve">
+    <value>Size {0} mm limited to {1} mm</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_setup_media" xml:space="preserve">
+    <value>Media and label size: {0}</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_setup_darkness" xml:space="preserve">
+    <value>Darkness {0} taken as {1} (scale 0–30)</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_setup_speed" xml:space="preserve">
+    <value>Print speed {0} in/s</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_setup_cutter" xml:space="preserve">
+    <value>Cutter: {0}</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_setup_printMode" xml:space="preserve">
+    <value>Print mode: {0}</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_setup_offset" xml:space="preserve">
+    <value>Offset “{0}” applied to the positions</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_setup_rotate180" xml:space="preserve">
+    <value>“{0}”: label rotated by 180°</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_setup_units" xml:space="preserve">
+    <value>Measurements in metric units (“{0}”)</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_quantity" xml:space="preserve">
+    <value>Print quantity {0} is chosen when printing</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_encoding" xml:space="preserve">
+    <value>Texts read as {0}</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_text" xml:space="preserve">
+    <value>Text “{0}”</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_text_font" xml:space="preserve">
+    <value>Printer font “{0}” replaced by printer font 0 of similar size</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_text_rotated" xml:space="preserve">
+    <value>Rotation by {0}° (direction as read, not checked on real printers)</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_text_functions" xml:space="preserve">
+    <value>Printer functions in “{0}” are kept as text</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_barcode" xml:space="preserve">
+    <value>Barcode {0} “{1}”</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_barcode_unsupported" xml:space="preserve">
+    <value>Barcode type “{0}” is not supported</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_barcode_approximated" xml:space="preserve">
+    <value>Barcode option “{0}” not taken</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_line" xml:space="preserve">
+    <value>Line {0} mm long, {1} mm thick</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_box" xml:space="preserve">
+    <value>Rectangle {0} × {1} mm</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_circle" xml:space="preserve">
+    <value>Ellipse {0} × {1} mm</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_inverse" xml:space="preserve">
+    <value>Reverse area {0} × {1} mm</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_graphic" xml:space="preserve">
+    <value>Image {0} × {1} dots</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_graphic_stored" xml:space="preserve">
+    <value>Image “{0}” ({1} × {2} dots) loaded</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_graphic_missing" xml:space="preserve">
+    <value>Image “{0}” is not loaded in this file</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_graphic_format" xml:space="preserve">
+    <value>Image format of “{0}” is not read</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_graphic_invalid" xml:space="preserve">
+    <value>Image data of “{0}” is damaged or incomplete</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_graphic_tooLarge" xml:space="preserve">
+    <value>Image {0} × {1} dots is too large</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_counter" xml:space="preserve">
+    <value>Counter “{0}” created from the incrementing field</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_counter_approximated" xml:space="preserve">
+    <value>Counting “{0}” not taken exactly (field kept as text)</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_printer" xml:space="preserve">
+    <value>“{0}” is a printer setting or command, not part of the label</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_unknown" xml:space="preserve">
+    <value>“{0}” not understood – not taken</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_stray" xml:space="preserve">
+    <value>{0} bytes outside of commands ignored</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_format_unterminated" xml:space="preserve">
+    <value>Label without end command – taken up to the end</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_report_truncated" xml:space="preserve">
+    <value>{0} further entries omitted</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_limit_labels" xml:space="preserve">
+    <value>Only the first {0} labels are taken</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_limit_items" xml:space="preserve">
+    <value>Only {0} objects are taken</value>
+  </data>
+  <data name="PrinterImport_Dpl_Report_field_truncated" xml:space="preserve">
+    <value>Field data shortened to {0} characters</value>
+  </data>
+  <data name="PrinterImport_Sbpl_DisplayName" xml:space="preserve">
+    <value>SBPL file</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Error_NoLabel" xml:space="preserve">
+    <value>“{0}” contains no SBPL label (ESC A … ESC Z).</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Error_Dpi" xml:space="preserve">
+    <value>The resolution “{0}” is not supported (203, 300 or 600 dpi).</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Error_Label" xml:space="preserve">
+    <value>Label {0} does not exist; the file contains {1} labels.</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Error_Resources" xml:space="preserve">
+    <value>“{0}” could not be read: an image or the file is too large or damaged.</value>
+  </data>
+  <data name="PrinterImport_Sbpl_LabelName" xml:space="preserve">
+    <value>Label {0}</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Location" xml:space="preserve">
+    <value>command {0}, {1}</value>
+  </data>
+  <data name="PrinterImport_Sbpl_LocationLabel" xml:space="preserve">
+    <value>label {0}, command {1}, {2}</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_label" xml:space="preserve">
+    <value>Label “{0}” with {1} objects</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_setup_dpi" xml:space="preserve">
+    <value>The file does not state its resolution: {0} dpi assumed (setting “dpi”)</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_setup_dpiFile" xml:space="preserve">
+    <value>Resolution {0} dpi taken from the image header</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_setup_dpiSetting" xml:space="preserve">
+    <value>Resolution {0} dpi taken from the image header; the setting {1} dpi is not used</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_setup_size" xml:space="preserve">
+    <value>No label size in the file: estimated from the content ({0} × {1} mm)</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_setup_clamped" xml:space="preserve">
+    <value>Size {0} mm limited to {1} mm</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_setup_media" xml:space="preserve">
+    <value>Media and label size: {0}</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_setup_darkness" xml:space="preserve">
+    <value>Darkness {0} taken as {1} (scale 0–30)</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_setup_speed" xml:space="preserve">
+    <value>Print speed {0} in/s</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_setup_cutter" xml:space="preserve">
+    <value>Cutter: {0}</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_setup_printMode" xml:space="preserve">
+    <value>Print mode: {0}</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_setup_offset" xml:space="preserve">
+    <value>Offset “{0}” applied to the positions</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_setup_rotate180" xml:space="preserve">
+    <value>“{0}”: label rotated by 180°</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_setup_units" xml:space="preserve">
+    <value>Measurements in metric units (“{0}”)</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_quantity" xml:space="preserve">
+    <value>Print quantity {0} is chosen when printing</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_encoding" xml:space="preserve">
+    <value>Texts read as {0}</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_text" xml:space="preserve">
+    <value>Text “{0}”</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_text_font" xml:space="preserve">
+    <value>Printer font “{0}” replaced by printer font 0 of similar size</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_text_rotated" xml:space="preserve">
+    <value>Rotation by {0}° (direction as read, not checked on real printers)</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_text_functions" xml:space="preserve">
+    <value>Printer functions in “{0}” are kept as text</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_barcode" xml:space="preserve">
+    <value>Barcode {0} “{1}”</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_barcode_unsupported" xml:space="preserve">
+    <value>Barcode type “{0}” is not supported</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_barcode_approximated" xml:space="preserve">
+    <value>Barcode option “{0}” not taken</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_line" xml:space="preserve">
+    <value>Line {0} mm long, {1} mm thick</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_box" xml:space="preserve">
+    <value>Rectangle {0} × {1} mm</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_circle" xml:space="preserve">
+    <value>Ellipse {0} × {1} mm</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_inverse" xml:space="preserve">
+    <value>Reverse area {0} × {1} mm</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_graphic" xml:space="preserve">
+    <value>Image {0} × {1} dots</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_graphic_stored" xml:space="preserve">
+    <value>Image “{0}” ({1} × {2} dots) loaded</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_graphic_missing" xml:space="preserve">
+    <value>Image “{0}” is not loaded in this file</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_graphic_format" xml:space="preserve">
+    <value>Image format of “{0}” is not read</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_graphic_invalid" xml:space="preserve">
+    <value>Image data of “{0}” is damaged or incomplete</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_graphic_tooLarge" xml:space="preserve">
+    <value>Image {0} × {1} dots is too large</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_counter" xml:space="preserve">
+    <value>Counter “{0}” created from the incrementing field</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_counter_approximated" xml:space="preserve">
+    <value>Counting “{0}” not taken exactly (field kept as text)</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_printer" xml:space="preserve">
+    <value>“{0}” is a printer setting or command, not part of the label</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_unknown" xml:space="preserve">
+    <value>“{0}” not understood – not taken</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_stray" xml:space="preserve">
+    <value>{0} bytes outside of commands ignored</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_format_unterminated" xml:space="preserve">
+    <value>Label without end command – taken up to the end</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_report_truncated" xml:space="preserve">
+    <value>{0} further entries omitted</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_limit_labels" xml:space="preserve">
+    <value>Only the first {0} labels are taken</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_limit_items" xml:space="preserve">
+    <value>Only {0} objects are taken</value>
+  </data>
+  <data name="PrinterImport_Sbpl_Report_field_truncated" xml:space="preserve">
+    <value>Field data shortened to {0} characters</value>
+  </data>
+  <data name="PrinterImport_Jscript_DisplayName" xml:space="preserve">
+    <value>cab JScript file</value>
+  </data>
+  <data name="PrinterImport_Jscript_Error_NoLabel" xml:space="preserve">
+    <value>“{0}” contains no cab JScript label (J … A).</value>
+  </data>
+  <data name="PrinterImport_Jscript_Error_Dpi" xml:space="preserve">
+    <value>The resolution “{0}” is not supported (203, 300 or 600 dpi).</value>
+  </data>
+  <data name="PrinterImport_Jscript_Error_Label" xml:space="preserve">
+    <value>Label {0} does not exist; the file contains {1} labels.</value>
+  </data>
+  <data name="PrinterImport_Jscript_Error_Resources" xml:space="preserve">
+    <value>“{0}” could not be read: an image or the file is too large or damaged.</value>
+  </data>
+  <data name="PrinterImport_Jscript_LabelName" xml:space="preserve">
+    <value>Label {0}</value>
+  </data>
+  <data name="PrinterImport_Jscript_Location" xml:space="preserve">
+    <value>line {0}, {1}</value>
+  </data>
+  <data name="PrinterImport_Jscript_LocationLabel" xml:space="preserve">
+    <value>label {0}, line {1}, {2}</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_label" xml:space="preserve">
+    <value>Label “{0}” with {1} objects</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_setup_dpi" xml:space="preserve">
+    <value>The file does not state its resolution: {0} dpi assumed (setting “dpi”)</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_setup_dpiFile" xml:space="preserve">
+    <value>Resolution {0} dpi taken from the image header</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_setup_dpiSetting" xml:space="preserve">
+    <value>Resolution {0} dpi taken from the image header; the setting {1} dpi is not used</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_setup_size" xml:space="preserve">
+    <value>No label size in the file: estimated from the content ({0} × {1} mm)</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_setup_clamped" xml:space="preserve">
+    <value>Size {0} mm limited to {1} mm</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_setup_media" xml:space="preserve">
+    <value>Media and label size: {0}</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_setup_darkness" xml:space="preserve">
+    <value>Darkness {0} taken as {1} (scale 0–30)</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_setup_speed" xml:space="preserve">
+    <value>Print speed {0} in/s</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_setup_cutter" xml:space="preserve">
+    <value>Cutter: {0}</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_setup_printMode" xml:space="preserve">
+    <value>Print mode: {0}</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_setup_offset" xml:space="preserve">
+    <value>Offset “{0}” applied to the positions</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_setup_rotate180" xml:space="preserve">
+    <value>“{0}”: label rotated by 180°</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_setup_units" xml:space="preserve">
+    <value>Measurements in metric units (“{0}”)</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_quantity" xml:space="preserve">
+    <value>Print quantity {0} is chosen when printing</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_encoding" xml:space="preserve">
+    <value>Texts read as {0}</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_text" xml:space="preserve">
+    <value>Text “{0}”</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_text_font" xml:space="preserve">
+    <value>Printer font “{0}” replaced by printer font 0 of similar size</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_text_rotated" xml:space="preserve">
+    <value>Rotation by {0}° (direction as read, not checked on real printers)</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_text_functions" xml:space="preserve">
+    <value>Printer functions in “{0}” are kept as text</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_barcode" xml:space="preserve">
+    <value>Barcode {0} “{1}”</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_barcode_unsupported" xml:space="preserve">
+    <value>Barcode type “{0}” is not supported</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_barcode_approximated" xml:space="preserve">
+    <value>Barcode option “{0}” not taken</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_line" xml:space="preserve">
+    <value>Line {0} mm long, {1} mm thick</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_box" xml:space="preserve">
+    <value>Rectangle {0} × {1} mm</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_circle" xml:space="preserve">
+    <value>Ellipse {0} × {1} mm</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_inverse" xml:space="preserve">
+    <value>Reverse area {0} × {1} mm</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_graphic" xml:space="preserve">
+    <value>Image {0} × {1} dots</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_graphic_stored" xml:space="preserve">
+    <value>Image “{0}” ({1} × {2} dots) loaded</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_graphic_missing" xml:space="preserve">
+    <value>Image “{0}” is not loaded in this file</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_graphic_format" xml:space="preserve">
+    <value>Image format of “{0}” is not read</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_graphic_invalid" xml:space="preserve">
+    <value>Image data of “{0}” is damaged or incomplete</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_graphic_tooLarge" xml:space="preserve">
+    <value>Image {0} × {1} dots is too large</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_counter" xml:space="preserve">
+    <value>Counter “{0}” created from the incrementing field</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_counter_approximated" xml:space="preserve">
+    <value>Counting “{0}” not taken exactly (field kept as text)</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_printer" xml:space="preserve">
+    <value>“{0}” is a printer setting or command, not part of the label</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_unknown" xml:space="preserve">
+    <value>“{0}” not understood – not taken</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_stray" xml:space="preserve">
+    <value>{0} bytes outside of commands ignored</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_format_unterminated" xml:space="preserve">
+    <value>Label without end command – taken up to the end</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_report_truncated" xml:space="preserve">
+    <value>{0} further entries omitted</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_limit_labels" xml:space="preserve">
+    <value>Only the first {0} labels are taken</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_limit_items" xml:space="preserve">
+    <value>Only {0} objects are taken</value>
+  </data>
+  <data name="PrinterImport_Jscript_Report_field_truncated" xml:space="preserve">
+    <value>Field data shortened to {0} characters</value>
+  </data>
+  <data name="PrinterImport_Image_DisplayName" xml:space="preserve">
+    <value>Image (as new label)</value>
+  </data>
+  <data name="PrinterImport_Image_Error_Dpi" xml:space="preserve">
+    <value>Invalid resolution “{0}”: 203, 300 or 600 dpi are possible.</value>
+  </data>
+  <data name="PrinterImport_Image_Error_Label" xml:space="preserve">
+    <value>There is no page “{0}” in the file (it has {1} pages).</value>
+  </data>
+  <data name="PrinterImport_Image_Error_Read" xml:space="preserve">
+    <value>“{0}” cannot be read as an image: {1}</value>
+  </data>
+  <data name="PrinterImport_Image_LabelNamePage" xml:space="preserve">
+    <value>{0} – page {1}</value>
+  </data>
+  <data name="PrinterImport_Image_LocationPage" xml:space="preserve">
+    <value>page {0}</value>
+  </data>
+  <data name="PrinterImport_Image_Report_dpi_assumed" xml:space="preserve">
+    <value>The file does not state its resolution: {0} dpi assumed (command line: --dpi)</value>
+  </data>
+  <data name="PrinterImport_Image_Report_dpi_file" xml:space="preserve">
+    <value>Resolution {0} dpi from the file</value>
+  </data>
+  <data name="PrinterImport_Image_Report_image" xml:space="preserve">
+    <value>Image {0} × {1} pixels ({2}) as label {3} × {4} mm</value>
+  </data>
+  <data name="PrinterImport_Image_Report_limit_pages" xml:space="preserve">
+    <value>Only the first {0} of {1} pages are taken</value>
+  </data>
+  <data name="PrinterImport_Image_Report_scaled" xml:space="preserve">
+    <value>Image {0} × {1} mm is larger than the largest label: scaled to {2} × {3} mm</value>
+  </data>
+  <data name="PrinterImport_Image_Report_small" xml:space="preserve">
+    <value>Image {0} × {1} mm is smaller than the smallest label: label {2} × {3} mm</value>
+  </data>
+  <data name="PrinterImport_Image_Report_vector" xml:space="preserve">
+    <value>Page ({2}) as label {3} × {4} mm</value>
+  </data>
+  <data name="PrinterImport_Raster_DisplayName" xml:space="preserve">
+    <value>Brother raster data (QL, P-touch)</value>
+  </data>
+  <data name="PrinterImport_Raster_Error_Dpi" xml:space="preserve">
+    <value>Invalid resolution “{0}”: 203, 300 or 600 dpi are possible.</value>
+  </data>
+  <data name="PrinterImport_Raster_Error_Empty" xml:space="preserve">
+    <value>“{0}” contains no page with raster lines.</value>
+  </data>
+  <data name="PrinterImport_Raster_Error_Label" xml:space="preserve">
+    <value>There is no label “{0}” in the file (it has {1} labels).</value>
+  </data>
+  <data name="PrinterImport_Raster_Error_NotRaster" xml:space="preserve">
+    <value>“{0}” does not contain Brother raster data.</value>
+  </data>
+  <data name="PrinterImport_Raster_Error_Resources" xml:space="preserve">
+    <value>“{0}” could not be read: not enough memory for the raster image.</value>
+  </data>
+  <data name="PrinterImport_Raster_LabelName" xml:space="preserve">
+    <value>Page {0}</value>
+  </data>
+  <data name="PrinterImport_Raster_LocationCommand" xml:space="preserve">
+    <value>byte {0}, {1}</value>
+  </data>
+  <data name="PrinterImport_Raster_LocationPage" xml:space="preserve">
+    <value>page {0}</value>
+  </data>
+  <data name="PrinterImport_Raster_LocationPageCommand" xml:space="preserve">
+    <value>page {0}, byte {1}, {2}</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_compression" xml:space="preserve">
+    <value>Unknown compression mode {0}: raster lines read uncompressed</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_cut_chain" xml:space="preserve">
+    <value>Chain printing without auto cut: taken without cutter setting (Plakette feeds and cuts after the last label)</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_cut_count" xml:space="preserve">
+    <value>Cut every {0} labels: Plakette cuts this printer after each label</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_cut_endOfJob" xml:space="preserve">
+    <value>Cut at the end of the job</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_cut_everyN" xml:space="preserve">
+    <value>Cut every {0} labels</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_halfCut" xml:space="preserve">
+    <value>Half cut not taken</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_highResolution" xml:space="preserve">
+    <value>High-resolution printing (double resolution along the feed): the image keeps its size, Plakette prints it at normal resolution</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_image" xml:space="preserve">
+    <value>Raster image {0} × {1} dots as image</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_label" xml:space="preserve">
+    <value>Label for {0}, {1} × {2} mm</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_length" xml:space="preserve">
+    <value>Label length {0} mm is shorter than allowed ({1} to {2} mm): {3} mm set</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_limit_pages" xml:space="preserve">
+    <value>More than {0} pages: the rest is not taken</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_limit_raster" xml:space="preserve">
+    <value>More than {0} MB of raster data: the rest is not taken</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_lines_count" xml:space="preserve">
+    <value>The print information announces {0} raster lines, the page has {1}</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_margin" xml:space="preserve">
+    <value>Margin of {0} dots: Plakette always feeds {1} dots</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_medium_unknown" xml:space="preserve">
+    <value>Medium type {0}, width {1} mm is not in the media table: {2} assumed</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_mirror" xml:space="preserve">
+    <value>Mirror printing: the image is taken mirrored, as printed</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_mixed" xml:space="preserve">
+    <value>Raster line {0} of the other printer language not taken</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_mode" xml:space="preserve">
+    <value>Command mode {0} is not raster mode (ESC/P or template mode): the rest of the file is not taken</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_noEnd" xml:space="preserve">
+    <value>The page has no print command: taken anyway</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_page_empty" xml:space="preserve">
+    <value>Page without raster lines skipped</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_pages_repeated" xml:space="preserve">
+    <value>Pages {0} to {1} are identical: taken as one label (print it {2} times)</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_rasterParameter" xml:space="preserve">
+    <value>Unexpected parameter {0} in the raster line: ignored</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_raster_cropped" xml:space="preserve">
+    <value>{0} raster lines beyond the longest label not taken</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_raster_margin" xml:space="preserve">
+    <value>{0} black dots in the margin pins outside the print area not taken</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_specialTape" xml:space="preserve">
+    <value>Special tape (no cutting) not taken</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_tape_unknown" xml:space="preserve">
+    <value>Tape width {0} mm cannot be chosen in Plakette: {1} assumed</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_truncated" xml:space="preserve">
+    <value>The file ends inside the command {0}</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_twoColor" xml:space="preserve">
+    <value>Two-colour printing (black and red): both colours taken as black</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_unknown" xml:space="preserve">
+    <value>Unknown command {0}: {1} bytes skipped</value>
+  </data>
+  <data name="PrinterImport_Image_Error_NoDataSources" xml:space="preserve">
+    <value>“{0}” is an image or raster data and contains no data sources.</value>
+  </data>
+  <data name="PrinterImport_Image_Error_Resources" xml:space="preserve">
+    <value>“{0}” cannot be read as an image: not enough memory or the image is too large.</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_dpi_assumed" xml:space="preserve">
+    <value>The raster data does not state a label resolution: {0} dpi assumed (the printer prints at {1} dpi; command line: --dpi)</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_limit_report" xml:space="preserve">
+    <value>More than {0} report entries: {1} more are not listed</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_line_long" xml:space="preserve">
+    <value>Raster line of {0} bytes is longer than the print head ({1} bytes): the rest is cut off</value>
+  </data>
+  <data name="PrinterImport_Raster_Report_repeated" xml:space="preserve">
+    <value>The same note for {1} occurs {0} more times</value>
+  </data>
+</root>

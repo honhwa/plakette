@@ -1,0 +1,22 @@
+{
+  "name": "plakette",
+  "displayName": "Plakette",
+  "version": "1.0.0",
+  "description": "Design, check, preview and save labels with Plakette: the MCP server Plakette.exe mcp and a skill that explains the label model and the workflow.",
+  "author": {
+    "name": "ICT Baden GmbH",
+    "url": "https://ict-baden.de"
+  },
+  "homepage": "https://github.com/ict-baden/plakette/blob/main/docs/ai.md",
+  "repository": "https://github.com/ict-baden/plakette",
+  "license": "MIT",
+  "keywords": ["labels", "label printer", "zpl", "mcp"],
+  "userConfig": {
+    "plakette_path": {
+      "type": "file",
+      "title": "Plakette program",
+      "description": "Path of the Plakette program: Plakette.exe on Windows (e.g. C:\\Program Files\\Plakette\\Plakette.exe), /Applications/Plakette.app/Contents/MacOS/Plakette on macOS, the plakette command on Linux (/usr/bin/plakette from the .deb package, or .local/bin/plakette in your home folder after install.sh). Plakette.exe mcp --setup prints the path on Windows and macOS.",
+      "required": true
+    }
+  }
+}

@@ -1,0 +1,790 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <!-- Spanisch (es): maschinell vorübersetzt (Claude, 2026-11-28), Fachbegriffe nach docs/glossary.csv.
+       NOCH NICHT GEGENGELESEN – vor dem ersten öffentlichen Release liest ein Muttersprachler jede Zeile gegen.
+       Schlüssel und Platzhalter wie in der englischen Datei; LocalizationTests prüft beides. -->
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Device_Language_Zpl" xml:space="preserve">
+    <value>ZPL</value>
+  </data>
+  <data name="Device_Language_Epl2" xml:space="preserve">
+    <value>EPL2</value>
+  </data>
+  <data name="Device_Language_Cpcl" xml:space="preserve">
+    <value>CPCL</value>
+  </data>
+  <data name="Device_Language_Tspl" xml:space="preserve">
+    <value>TSPL/TSPL2</value>
+  </data>
+  <data name="Device_Language_Dpl" xml:space="preserve">
+    <value>DPL</value>
+  </data>
+  <data name="Device_Language_Sbpl" xml:space="preserve">
+    <value>SBPL</value>
+  </data>
+  <data name="Device_Language_Raster" xml:space="preserve">
+    <value>Ráster (controlador de la impresora del sistema)</value>
+  </data>
+  <data name="Device_Language_TagNotWritten" xml:space="preserve">
+    <value>{1} no puede escribir el {0}: las etiquetas RFID y NFC solo se escriben en ZPL.</value>
+  </data>
+  <data name="Device_Language_ElementImpossible" xml:space="preserve">
+    <value>«Siempre elemento de impresora»: en {0} este objeto solo se puede imprimir como gráfico.</value>
+  </data>
+  <data name="Device_Language_PrinterFields" xml:space="preserve">
+    <value>Los contadores y el reloj de la impresora solo funcionan con elementos de impresora ZPL, no en este lenguaje de impresora ni como gráfico.</value>
+  </data>
+  <data name="Device_Language_Unknown" xml:space="preserve">
+    <value>Lenguaje de impresora desconocido.</value>
+  </data>
+  <data name="Device_Language_Conflict" xml:space="preserve">
+    <value>La etiqueta está pensada para {0}, pero la impresora «{1}» usa {2}.</value>
+  </data>
+  <data name="Device_Language_RasterNeedsSystem" xml:space="preserve">
+    <value>La impresión ráster necesita una impresora del sistema (controlador) o un archivo; «{0}» no es ninguno de los dos.</value>
+  </data>
+  <data name="Device_Language_NotRaw" xml:space="preserve">
+    <value>El ráster no tiene comandos de impresora.</value>
+  </data>
+  <data name="Device_Sheet_DoesNotFit" xml:space="preserve">
+    <value>{0} × {1} etiquetas necesitan {2} × {3} mm con márgenes, pero la hoja solo mide {4} × {5} mm.</value>
+  </data>
+  <data name="Device_Raster_TooManyPages" xml:space="preserve">
+    <value>El trabajo necesitaría {0} páginas; se permiten como máximo {1}.</value>
+  </data>
+  <data name="Device_Raster_NotSupported" xml:space="preserve">
+    <value>{0} no puede enviar imágenes ráster a impresoras del sistema.</value>
+  </data>
+  <data name="Device_Serial_NoPort" xml:space="preserve">
+    <value>No hay ningún puerto serie configurado.</value>
+  </data>
+  <data name="Device_Serial_OpenFailed" xml:space="preserve">
+    <value>No se pudo abrir el puerto serie «{0}» ({1}).</value>
+  </data>
+  <data name="Device_Serial_NoData" xml:space="preserve">
+    <value>No llegaron datos de «{0}» en {1} ms.</value>
+  </data>
+  <data name="Device_Serial_StopMissing" xml:space="preserve">
+    <value>No llegó el texto de parada «{0}».</value>
+  </data>
+  <data name="Device_Serial_AddressInvalid" xml:space="preserve">
+    <value>«{0}» no es una dirección serie válida (ejemplo: COM3:9600,8,N,1).</value>
+  </data>
+  <data name="Device_Serial_SendTimeout" xml:space="preserve">
+    <value>El envío a «{0}» tardó más de {1} segundos.</value>
+  </data>
+  <data name="Device_Serial_SendFailed" xml:space="preserve">
+    <value>Falló el envío a «{0}» ({1}).</value>
+  </data>
+  <data name="Device_Tls_NoCertificate" xml:space="preserve">
+    <value>«{0}» no presentó ningún certificado.</value>
+  </data>
+  <data name="Device_Tls_FingerprintInvalid" xml:space="preserve">
+    <value>«{0}» no es una huella SHA-256 (64 dígitos hexadecimales).</value>
+  </data>
+  <data name="Device_Tls_FingerprintMismatch" xml:space="preserve">
+    <value>La impresora {0} presentó otro certificado (huella {1}). No se envió nada.</value>
+  </data>
+  <data name="Device_Tls_HandshakeFailed" xml:space="preserve">
+    <value>No hay conexión cifrada con {0} ({1}).</value>
+  </data>
+  <data name="Device_Tls_Failed" xml:space="preserve">
+    <value>Falló la impresión cifrada en {0} ({1}).</value>
+  </data>
+  <data name="Device_Restriction_Blocked" xml:space="preserve">
+    <value>La impresora «{0}» está bloqueada (regla «{1}»).</value>
+  </data>
+  <data name="Device_Restriction_NotAllowed" xml:space="preserve">
+    <value>La impresora «{0}» no está en la lista de impresoras permitidas.</value>
+  </data>
+  <data name="Device_Group_Empty" xml:space="preserve">
+    <value>El grupo de impresoras no tiene miembros.</value>
+  </data>
+  <data name="Device_Group_AllFailed" xml:space="preserve">
+    <value>Ninguna impresora del grupo «{0}» aceptó el trabajo. {1}</value>
+  </data>
+  <data name="Device_Profile_Zpl4" xml:space="preserve">
+    <value>Impresora de etiquetas ZPL, 4 pulgadas (104 mm)</value>
+  </data>
+  <data name="Device_Profile_Zpl6" xml:space="preserve">
+    <value>Impresora de etiquetas ZPL, 6 pulgadas (168 mm)</value>
+  </data>
+  <data name="Device_Profile_Zpl8" xml:space="preserve">
+    <value>Impresora de etiquetas ZPL, 8 pulgadas (216 mm)</value>
+  </data>
+  <data name="Device_Profile_ZplMobile" xml:space="preserve">
+    <value>Impresora móvil ZPL, 3 pulgadas (72 mm)</value>
+  </data>
+  <data name="Device_Profile_Epl2" xml:space="preserve">
+    <value>Impresora de etiquetas EPL2, 4 pulgadas</value>
+  </data>
+  <data name="Device_Profile_Cpcl" xml:space="preserve">
+    <value>Impresora móvil CPCL, 4 pulgadas</value>
+  </data>
+  <data name="Device_Profile_Tspl" xml:space="preserve">
+    <value>Impresora de etiquetas TSPL/TSPL2, 4 pulgadas</value>
+  </data>
+  <data name="Device_Profile_Dpl" xml:space="preserve">
+    <value>Impresora de etiquetas DPL, 4 pulgadas</value>
+  </data>
+  <data name="Device_Profile_Sbpl" xml:space="preserve">
+    <value>Impresora de etiquetas SBPL, 4 pulgadas</value>
+  </data>
+  <data name="Device_Profile_Raster" xml:space="preserve">
+    <value>Impresora del sistema (láser, tinta, hojas)</value>
+  </data>
+  <data name="Device_Font_Monospace" xml:space="preserve">
+    <value>Monoespaciada</value>
+  </data>
+  <data name="Device_Font_MonospaceUpper" xml:space="preserve">
+    <value>Monoespaciada, solo mayúsculas</value>
+  </data>
+  <data name="Device_Font_Standard" xml:space="preserve">
+    <value>Estándar</value>
+  </data>
+  <data name="Device_Font_Scalable" xml:space="preserve">
+    <value>Escalable</value>
+  </data>
+  <data name="Device_Query_NetworkOnly" xml:space="preserve">
+    <value>No se puede consultar «{0}»: solo responden las impresoras de red.</value>
+  </data>
+  <data name="Device_Query_Failed" xml:space="preserve">
+    <value>Falló la consulta de {0} ({1}).</value>
+  </data>
+  <data name="Device_Nfc_TooLarge" xml:space="preserve">
+    <value>El mensaje NDEF tiene {0} bytes; con contenedor de capacidades caben como máximo {1}.</value>
+  </data>
+  <data name="Device_Nfc_TextMissing" xml:space="preserve">
+    <value>El texto no está definido.</value>
+  </data>
+  <data name="Device_Nfc_LanguageMissing" xml:space="preserve">
+    <value>El código de idioma no está definido.</value>
+  </data>
+  <data name="Device_Nfc_LanguageDuplicate" xml:space="preserve">
+    <value>El código de idioma «{0}» se usa en más de un título.</value>
+  </data>
+  <data name="Device_Nfc_UriMissing" xml:space="preserve">
+    <value>La URI no está definida.</value>
+  </data>
+  <data name="Device_Nfc_PayloadMissing" xml:space="preserve">
+    <value>Faltan los datos útiles del registro personalizado.</value>
+  </data>
+  <data name="Device_Nfc_AddressMissing" xml:space="preserve">
+    <value>La dirección del dispositivo no está configurada.</value>
+  </data>
+  <data name="Device_Nfc_DeviceClassInvalid" xml:space="preserve">
+    <value>«{0}» no es una clase de dispositivo válida (3 bytes hexadecimales, p. ej. 080500).</value>
+  </data>
+  <data name="Device_Nfc_ServiceClassesInvalid" xml:space="preserve">
+    <value>«{0}» no son clases de servicio válidas (UUID de 16 bits como pares hexadecimales, p. ej. 1101).</value>
+  </data>
+  <data name="Device_Nfc_NotEncodable" xml:space="preserve">
+    <value>El mensaje no se puede codificar: «{0}» no es un código de idioma válido (letras ASCII, dígitos, «-», máximo 63).</value>
+  </data>
+  <data name="Device_Settings_AllowedPrinters" xml:space="preserve">
+    <value>Impresoras permitidas</value>
+  </data>
+  <data name="Device_Settings_BlockedPrinters" xml:space="preserve">
+    <value>Impresoras bloqueadas</value>
+  </data>
+  <data name="Device_Settings_DiscoveryMdns" xml:space="preserve">
+    <value>Búsqueda de impresoras por mDNS</value>
+  </data>
+  <data name="Device_Settings_DiscoverySnmp" xml:space="preserve">
+    <value>Búsqueda de impresoras por SNMP</value>
+  </data>
+  <data name="Device_Settings_SnmpCommunity" xml:space="preserve">
+    <value>Comunidad SNMP</value>
+  </data>
+  <data name="Device_Cap_Resolutions" xml:space="preserve">
+    <value>{0} ppp</value>
+  </data>
+  <data name="Device_Cap_Width" xml:space="preserve">
+    <value>ancho de impresión {0} mm</value>
+  </data>
+  <data name="Device_Cap_WidthPaper" xml:space="preserve">
+    <value>ancho de impresión: papel</value>
+  </data>
+  <data name="Device_Cap_Quantity" xml:space="preserve">
+    <value>hasta {0} por comando</value>
+  </data>
+  <data name="Device_Cap_Rotation" xml:space="preserve">
+    <value>elementos en pasos de {0}°</value>
+  </data>
+  <data name="Device_Cap_Color" xml:space="preserve">
+    <value>a todo color</value>
+  </data>
+  <data name="Device_Cap_Black" xml:space="preserve">
+    <value>negro</value>
+  </data>
+  <data name="Device_Cap_Duplex" xml:space="preserve">
+    <value>doble cara</value>
+  </data>
+  <data name="Device_Cap_Compressed" xml:space="preserve">
+    <value>gráficos comprimidos</value>
+  </data>
+  <data name="Device_Cap_Counters" xml:space="preserve">
+    <value>contadores y reloj de la impresora</value>
+  </data>
+  <data name="Device_Cap_Rfid" xml:space="preserve">
+    <value>RFID/NFC</value>
+  </data>
+  <data name="Device_Cap_Fonts" xml:space="preserve">
+    <value>fuentes: {0}</value>
+  </data>
+  <data name="Device_Cap_Version" xml:space="preserve">
+    <value>catálogo de perfiles {0}</value>
+  </data>
+  <data name="Device_Cli_Help" xml:space="preserve">
+    <value>Impresoras en la red:
+  {0} drucker-suchen|discover-printers [--mdns] [--snmp] [--port N] [--zpl-alle|--query-zpl-all] [--json]
+      Busca impresoras en las redes propias (puerto 9100); --mdns y --snmp consultan además por mDNS y SNMP.
+{1}
+  {0} drucker-abfragen|query-printer &lt;nombre o host[:puerto]&gt;
+      Lee identificación, estado y fuentes cargadas de una impresora de red ZPL; una impresora de otro lenguaje con consulta de estado (p. ej. cab JScript) solo informa su estado. Código de salida 0 si la impresora respondió de forma legible.
+«print» lee del dispositivo las variables con entrada serie («leer al imprimir») si --var no las indica.</value>
+  </data>
+  <data name="Device_Cli_QueryUsage" xml:space="preserve">
+    <value>Uso: {0} drucker-abfragen &lt;nombre o host[:puerto]&gt;</value>
+  </data>
+  <data name="Device_Kind_Serial" xml:space="preserve">
+    <value>Serie</value>
+  </data>
+  <data name="Device_Kind_Group" xml:space="preserve">
+    <value>Grupo de impresoras</value>
+  </data>
+  <data name="Device_Query_NoAnswer" xml:space="preserve">
+    <value>La impresora no respondió como una impresora ZPL.</value>
+  </data>
+  <data name="Device_Query_Identity" xml:space="preserve">
+    <value>{0}, firmware {1}, {2} ppp, memoria {3}</value>
+  </data>
+  <data name="Device_Query_Fonts" xml:space="preserve">
+    <value>Fuentes en la impresora: {0}</value>
+  </data>
+  <data name="Device_Query_NoFonts" xml:space="preserve">
+    <value>No hay fuentes cargadas en la impresora</value>
+  </data>
+  <data name="Device_Status_Ready" xml:space="preserve">
+    <value>lista</value>
+  </data>
+  <data name="Device_Status_PaperOut" xml:space="preserve">
+    <value>sin papel</value>
+  </data>
+  <data name="Device_Status_Paused" xml:space="preserve">
+    <value>en pausa</value>
+  </data>
+  <data name="Device_Status_HeadUp" xml:space="preserve">
+    <value>cabezal abierto</value>
+  </data>
+  <data name="Device_Status_RibbonOut" xml:space="preserve">
+    <value>sin cinta</value>
+  </data>
+  <data name="Device_Status_Length" xml:space="preserve">
+    <value>longitud de etiqueta {0} puntos</value>
+  </data>
+  <data name="Device_Ui_GraphicMode" xml:space="preserve">
+    <value>etiqueta completa como gráfico</value>
+  </data>
+  <data name="Device_Ui_Cancel" xml:space="preserve">
+    <value>Cancelar</value>
+  </data>
+  <data name="Device_Ui_Apply" xml:space="preserve">
+    <value>Aplicar</value>
+  </data>
+  <data name="Device_Ui_Language" xml:space="preserve">
+    <value>Lenguaje de impresora</value>
+  </data>
+  <data name="Device_Ui_Profile" xml:space="preserve">
+    <value>Familia de impresoras</value>
+  </data>
+  <data name="Device_Ui_Heads" xml:space="preserve">
+    <value>Cabezales</value>
+  </data>
+  <data name="Device_Ui_Head" xml:space="preserve">
+    <value>Cabezal {0}</value>
+  </data>
+  <data name="Device_Ui_Query" xml:space="preserve">
+    <value>Consultar impresora</value>
+  </data>
+  <data name="Device_Ui_QueryTip" xml:space="preserve">
+    <value>Lee identificación, estado y fuentes cargadas (ZPL ~HI, ~HS, ^HW); no cambia nada en la impresora.</value>
+  </data>
+  <data name="Device_Ui_Querying" xml:space="preserve">
+    <value>Consultando la impresora…</value>
+  </data>
+  <data name="Device_Ui_QueryDpi" xml:space="preserve">
+    <value>«{0}» indica {1} ppp, pero está configurada con {2} ppp.</value>
+  </data>
+  <data name="Device_Ui_DriverProperties" xml:space="preserve">
+    <value>Propiedades de la impresora</value>
+  </data>
+  <data name="Device_Ui_DriverPropertiesTip" xml:space="preserve">
+    <value>Abre las propiedades de la impresora en el sistema (diálogo del controlador en Windows, página web de CUPS en Linux y macOS).</value>
+  </data>
+  <data name="Device_Ui_DriverUnavailable" xml:space="preserve">
+    <value>«{0}» no tiene ajustes de controlador aquí.</value>
+  </data>
+  <data name="Device_Ui_TlsOn" xml:space="preserve">
+    <value>Cifrar (TLS)</value>
+  </data>
+  <data name="Device_Ui_TlsOff" xml:space="preserve">
+    <value>Desactivar cifrado</value>
+  </data>
+  <data name="Device_Ui_TlsOnTip" xml:space="preserve">
+    <value>Imprime por TLS (puerto 9143) con el certificado de la impresora fijado por su huella.</value>
+  </data>
+  <data name="Device_Ui_TlsPinned" xml:space="preserve">
+    <value>Cifrado; huella del certificado {0}</value>
+  </data>
+  <data name="Device_Ui_TlsConfirmTitle" xml:space="preserve">
+    <value>¿Confiar en el certificado?</value>
+  </data>
+  <data name="Device_Ui_TlsConfirm" xml:space="preserve">
+    <value>«{0}» presenta un certificado con la huella SHA-256
+{1}
+Compárela con la huella de la impresora. A partir de ahora solo se aceptará este certificado.</value>
+  </data>
+  <data name="Device_Ui_Discover" xml:space="preserve">
+    <value>Buscar en la red</value>
+  </data>
+  <data name="Device_Ui_DiscoverTitle" xml:space="preserve">
+    <value>Encontrar impresoras en la red</value>
+  </data>
+  <data name="Device_Ui_DiscoverText" xml:space="preserve">
+    <value>Prueba el puerto 9100 en cada dirección de las redes propias y sugiere un lenguaje de impresora y un perfil para cada impresora encontrada. mDNS y SNMP consultan a todos los dispositivos de la red y por eso solo se usan si los activa.</value>
+  </data>
+  <data name="Device_Ui_DiscoverMdns" xml:space="preserve">
+    <value>Buscar también por mDNS</value>
+  </data>
+  <data name="Device_Ui_DiscoverSnmp" xml:space="preserve">
+    <value>Consultar nombre y modelo de las impresoras encontradas por SNMP</value>
+  </data>
+  <data name="Device_Ui_Discovering" xml:space="preserve">
+    <value>Buscando…</value>
+  </data>
+  <data name="Device_Ui_DiscoverNone" xml:space="preserve">
+    <value>No se encontró ninguna impresora.</value>
+  </data>
+  <data name="Device_Ui_DiscoverFound" xml:space="preserve">
+    <value>{0} impresora(s) encontrada(s).</value>
+  </data>
+  <data name="Device_Ui_SerialTitle" xml:space="preserve">
+    <value>Impresora serie o Bluetooth</value>
+  </data>
+  <data name="Device_Ui_SerialText" xml:space="preserve">
+    <value>Envía los comandos de impresora a un puerto serie (impresoras Bluetooth a través de su conexión serie).</value>
+  </data>
+  <data name="Device_Ui_SerialPort" xml:space="preserve">
+    <value>Puerto</value>
+  </data>
+  <data name="Device_Ui_SerialBaud" xml:space="preserve">
+    <value>Velocidad en baudios</value>
+  </data>
+  <data name="Device_Ui_GroupTitle" xml:space="preserve">
+    <value>Grupo de impresoras</value>
+  </data>
+  <data name="Device_Ui_GroupText" xml:space="preserve">
+    <value>Varias impresoras actúan como una: imprime la primera accesible o los trabajos se reparten por turnos.</value>
+  </data>
+  <data name="Device_Ui_GroupName" xml:space="preserve">
+    <value>Nombre del grupo</value>
+  </data>
+  <data name="Device_Ui_GroupFailover" xml:space="preserve">
+    <value>Primera impresora accesible</value>
+  </data>
+  <data name="Device_Ui_GroupRoundRobin" xml:space="preserve">
+    <value>Por turnos</value>
+  </data>
+  <data name="Device_Ui_GroupIncomplete" xml:space="preserve">
+    <value>Escriba un nombre y elija al menos una impresora.</value>
+  </data>
+  <data name="Device_Ui_LabelLanguage" xml:space="preserve">
+    <value>Lenguaje de impresora de la etiqueta</value>
+  </data>
+  <data name="Device_Ui_WholeLabelAsGraphic" xml:space="preserve">
+    <value>Imprimir la etiqueta completa como gráfico</value>
+  </data>
+  <data name="Device_Ui_WholeLabelAsGraphicHint" xml:space="preserve">
+    <value>Siempre exactamente la vista previa, pero más datos y sin contadores de impresora. Las impresoras sin ZPL (láser, otros fabricantes) reciben siempre un gráfico.</value>
+  </data>
+  <data name="Device_Ui_PrintPathCard" xml:space="preserve">
+    <value>Vía de impresión</value>
+  </data>
+  <data name="Device_Ui_DriverSettings" xml:space="preserve">
+    <value>Ajustes del controlador…</value>
+  </data>
+  <data name="Device_Ui_DriverSettingsTip" xml:space="preserve">
+    <value>Ajustes del controlador de la impresora del sistema activa para esta etiqueta (bandeja, calidad…); se guardan en la etiqueta y se usan al imprimir en ráster con el mismo controlador.</value>
+  </data>
+  <data name="Device_Ui_DriverSettingsStored" xml:space="preserve">
+    <value>Ajustes del controlador guardados en la etiqueta ({0}).</value>
+  </data>
+  <data name="Device_Ui_DriverSettingsClear" xml:space="preserve">
+    <value>Quitar ajustes del controlador</value>
+  </data>
+  <data name="Device_Ui_DriverNeedsSystem" xml:space="preserve">
+    <value>Los ajustes del controlador necesitan una impresora del sistema como impresora activa.</value>
+  </data>
+  <data name="Device_Ui_DriverDefault" xml:space="preserve">
+    <value>Ajuste del controlador</value>
+  </data>
+  <data name="Device_Ui_SheetCard" xml:space="preserve">
+    <value>Hoja y diseño de página</value>
+  </data>
+  <data name="Device_Ui_SheetHint" xml:space="preserve">
+    <value>Las hojas, varias etiquetas por página y la impresión a doble cara se envían a impresoras del sistema (ráster) y a archivos PDF.</value>
+  </data>
+  <data name="Device_Ui_PaperKind" xml:space="preserve">
+    <value>Material</value>
+  </data>
+  <data name="Device_Ui_PaperRoll" xml:space="preserve">
+    <value>Rollo</value>
+  </data>
+  <data name="Device_Ui_PaperSheet" xml:space="preserve">
+    <value>Hoja</value>
+  </data>
+  <data name="Device_Ui_PaperFormat" xml:space="preserve">
+    <value>Tamaño de papel</value>
+  </data>
+  <data name="Device_Ui_PaperCustom" xml:space="preserve">
+    <value>Personalizado</value>
+  </data>
+  <data name="Device_Ui_PaperWidth" xml:space="preserve">
+    <value>Ancho de hoja</value>
+  </data>
+  <data name="Device_Ui_PaperHeight" xml:space="preserve">
+    <value>Alto de hoja</value>
+  </data>
+  <data name="Device_Ui_Orientation" xml:space="preserve">
+    <value>Orientación</value>
+  </data>
+  <data name="Device_Ui_Portrait" xml:space="preserve">
+    <value>Vertical</value>
+  </data>
+  <data name="Device_Ui_Landscape" xml:space="preserve">
+    <value>Horizontal</value>
+  </data>
+  <data name="Device_Ui_Borderless" xml:space="preserve">
+    <value>Impresión sin bordes</value>
+  </data>
+  <data name="Device_Ui_MediaType" xml:space="preserve">
+    <value>Tipo de soporte (controlador)</value>
+  </data>
+  <data name="Device_Ui_Columns" xml:space="preserve">
+    <value>Etiquetas en horizontal</value>
+  </data>
+  <data name="Device_Ui_Rows" xml:space="preserve">
+    <value>Etiquetas en vertical</value>
+  </data>
+  <data name="Device_Ui_GapX" xml:space="preserve">
+    <value>Separación horizontal</value>
+  </data>
+  <data name="Device_Ui_GapY" xml:space="preserve">
+    <value>Separación vertical</value>
+  </data>
+  <data name="Device_Ui_MarginLeft" xml:space="preserve">
+    <value>Margen izquierdo</value>
+  </data>
+  <data name="Device_Ui_MarginTop" xml:space="preserve">
+    <value>Margen superior</value>
+  </data>
+  <data name="Device_Ui_MarginRight" xml:space="preserve">
+    <value>Margen derecho</value>
+  </data>
+  <data name="Device_Ui_MarginBottom" xml:space="preserve">
+    <value>Margen inferior</value>
+  </data>
+  <data name="Device_Ui_Order" xml:space="preserve">
+    <value>Orden de llenado</value>
+  </data>
+  <data name="Device_Ui_OrderHorizontal" xml:space="preserve">
+    <value>Primero en horizontal</value>
+  </data>
+  <data name="Device_Ui_OrderVertical" xml:space="preserve">
+    <value>Primero en vertical</value>
+  </data>
+  <data name="Device_Ui_StartCorner" xml:space="preserve">
+    <value>Primera etiqueta en</value>
+  </data>
+  <data name="Device_Ui_CornerTopLeft" xml:space="preserve">
+    <value>Arriba a la izquierda</value>
+  </data>
+  <data name="Device_Ui_CornerTopRight" xml:space="preserve">
+    <value>Arriba a la derecha</value>
+  </data>
+  <data name="Device_Ui_CornerBottomLeft" xml:space="preserve">
+    <value>Abajo a la izquierda</value>
+  </data>
+  <data name="Device_Ui_CornerBottomRight" xml:space="preserve">
+    <value>Abajo a la derecha</value>
+  </data>
+  <data name="Device_Ui_Duplex" xml:space="preserve">
+    <value>Doble cara</value>
+  </data>
+  <data name="Device_Ui_DuplexNone" xml:space="preserve">
+    <value>Solo anverso</value>
+  </data>
+  <data name="Device_Ui_DuplexBoth" xml:space="preserve">
+    <value>Anverso y reverso</value>
+  </data>
+  <data name="Device_Ui_DuplexBack" xml:space="preserve">
+    <value>Solo reverso</value>
+  </data>
+  <data name="Device_Ui_RotateBack" xml:space="preserve">
+    <value>Girar el reverso 180°</value>
+  </data>
+  <data name="Device_Ui_SerialCard" xml:space="preserve">
+    <value>Entrada serie</value>
+  </data>
+  <data name="Device_Ui_SerialEnabled" xml:space="preserve">
+    <value>Leer el valor de un dispositivo serie</value>
+  </data>
+  <data name="Device_Ui_SerialHint" xml:space="preserve">
+    <value>Para básculas, escáneres y dispositivos similares; nunca para la impresora.</value>
+  </data>
+  <data name="Device_Ui_SerialDataBits" xml:space="preserve">
+    <value>Bits de datos</value>
+  </data>
+  <data name="Device_Ui_SerialParity" xml:space="preserve">
+    <value>Paridad</value>
+  </data>
+  <data name="Device_Ui_ParityNone" xml:space="preserve">
+    <value>Ninguna</value>
+  </data>
+  <data name="Device_Ui_ParityOdd" xml:space="preserve">
+    <value>Impar</value>
+  </data>
+  <data name="Device_Ui_ParityEven" xml:space="preserve">
+    <value>Par</value>
+  </data>
+  <data name="Device_Ui_ParityMark" xml:space="preserve">
+    <value>Marca</value>
+  </data>
+  <data name="Device_Ui_ParitySpace" xml:space="preserve">
+    <value>Espacio</value>
+  </data>
+  <data name="Device_Ui_SerialStopBits" xml:space="preserve">
+    <value>Bits de parada</value>
+  </data>
+  <data name="Device_Ui_SerialHandshake" xml:space="preserve">
+    <value>Control de flujo</value>
+  </data>
+  <data name="Device_Ui_HandshakeNone" xml:space="preserve">
+    <value>Ninguno</value>
+  </data>
+  <data name="Device_Ui_HandshakeSoftware" xml:space="preserve">
+    <value>Software (XON/XOFF)</value>
+  </data>
+  <data name="Device_Ui_HandshakeHardware" xml:space="preserve">
+    <value>Hardware (RTS/CTS)</value>
+  </data>
+  <data name="Device_Ui_HandshakeBoth" xml:space="preserve">
+    <value>Hardware y software</value>
+  </data>
+  <data name="Device_Ui_SerialIgnorePort" xml:space="preserve">
+    <value>Mantener los ajustes del puerto del sistema</value>
+  </data>
+  <data name="Device_Ui_SerialReadAtPrint" xml:space="preserve">
+    <value>Leer automáticamente al imprimir</value>
+  </data>
+  <data name="Device_Ui_SerialReceive" xml:space="preserve">
+    <value>Recepción (se permiten caracteres especiales como &lt;CR&gt;)</value>
+  </data>
+  <data name="Device_Ui_SerialInit" xml:space="preserve">
+    <value>Enviar una vez tras abrir</value>
+  </data>
+  <data name="Device_Ui_SerialPoll" xml:space="preserve">
+    <value>Solicitud (sondeo)</value>
+  </data>
+  <data name="Device_Ui_SerialPollInterval" xml:space="preserve">
+    <value>Repetir solicitud cada ms</value>
+  </data>
+  <data name="Device_Ui_SerialStart" xml:space="preserve">
+    <value>El valor empieza tras</value>
+  </data>
+  <data name="Device_Ui_SerialStop" xml:space="preserve">
+    <value>El valor termina antes de</value>
+  </data>
+  <data name="Device_Ui_SerialEnd" xml:space="preserve">
+    <value>Fin tras la secuencia</value>
+  </data>
+  <data name="Device_Ui_SerialIncludeEnd" xml:space="preserve">
+    <value>Los caracteres finales forman parte del valor</value>
+  </data>
+  <data name="Device_Ui_SerialCount" xml:space="preserve">
+    <value>Fin tras número de caracteres</value>
+  </data>
+  <data name="Device_Ui_SerialIdle" xml:space="preserve">
+    <value>Fin tras pausa de ms</value>
+  </data>
+  <data name="Device_Ui_SerialTimeout" xml:space="preserve">
+    <value>Esperar como máximo ms</value>
+  </data>
+  <data name="Device_Ui_SerialFilterStart" xml:space="preserve">
+    <value>Usar desde el carácter</value>
+  </data>
+  <data name="Device_Ui_SerialFilterEnd" xml:space="preserve">
+    <value>Usar hasta el carácter</value>
+  </data>
+  <data name="Device_Ui_SerialTrim" xml:space="preserve">
+    <value>Quitar espacios al inicio y al final</value>
+  </data>
+  <data name="Device_Ui_SerialTest" xml:space="preserve">
+    <value>Leer ahora</value>
+  </data>
+  <data name="Device_Ui_SerialTestResult" xml:space="preserve">
+    <value>Valor: {0} (recibido: {1})</value>
+  </data>
+  <data name="Device_Ui_SerialRead" xml:space="preserve">
+    <value>Leer del dispositivo</value>
+  </data>
+  <data name="Device_Ui_SerialReadTip" xml:space="preserve">
+    <value>Lee el valor del dispositivo serie en {0}.</value>
+  </data>
+  <data name="Device_Ui_SerialReadFailed" xml:space="preserve">
+    <value>No se pudo leer «{0}» del dispositivo: {1}</value>
+  </data>
+  <data name="Device_Language_Jscript" xml:space="preserve">
+    <value>cab JScript</value>
+  </data>
+  <data name="Device_Language_BrotherQl" xml:space="preserve">
+    <value>Brother QL ráster</value>
+  </data>
+  <data name="Device_Language_FromNewerVersion" xml:space="preserve">
+    <value>Lenguaje de impresora desconocido: configurado con una versión más reciente de Plakette</value>
+  </data>
+  <data name="Device_FileType_Zpl" xml:space="preserve">
+    <value>Archivo ZPL</value>
+  </data>
+  <data name="Device_FileType_Epl2" xml:space="preserve">
+    <value>Archivo EPL2</value>
+  </data>
+  <data name="Device_FileType_Cpcl" xml:space="preserve">
+    <value>Archivo CPCL</value>
+  </data>
+  <data name="Device_FileType_Tspl" xml:space="preserve">
+    <value>Archivo TSPL</value>
+  </data>
+  <data name="Device_FileType_Dpl" xml:space="preserve">
+    <value>Archivo DPL</value>
+  </data>
+  <data name="Device_FileType_Sbpl" xml:space="preserve">
+    <value>Archivo SBPL</value>
+  </data>
+  <data name="Device_FileType_Raster" xml:space="preserve">
+    <value>Documento PDF</value>
+  </data>
+  <data name="Device_FileType_Jscript" xml:space="preserve">
+    <value>Archivo cab JScript</value>
+  </data>
+  <data name="Device_FileType_BrotherQl" xml:space="preserve">
+    <value>Archivo ráster Brother QL</value>
+  </data>
+  <data name="Device_Status_Unreadable" xml:space="preserve">
+    <value>No se pudo leer la respuesta de la impresora: {0}</value>
+  </data>
+  <data name="Device_Profile_Omitted" xml:space="preserve">
+    <value>Esta impresora no evalúa «{0}».</value>
+  </data>
+  <data name="Device_Profile_Unchecked" xml:space="preserve">
+    <value>Los comandos para esta impresora no se han comprobado; pueden faltar códigos de barras nativos.</value>
+  </data>
+  <data name="Device_Language_RasterNotOnThisPath" xml:space="preserve">
+    <value>La impresión ráster (controlador de la impresora del sistema) no es posible en esta vía de impresión; imprima desde la página Imprimir o con el comando «print» (sin --csv).</value>
+  </data>
+  <data name="Device_Cli_UsageLanguage" xml:space="preserve">
+    <value>[--printer-language &lt;clave&gt;]</value>
+  </data>
+  <data name="Device_Cli_LanguageUnknown" xml:space="preserve">
+    <value>Lenguaje de impresora desconocido «{0}». Posibles: {1}.</value>
+  </data>
+  <data name="Device_Cli_LanguageNotPrinted" xml:space="preserve">
+    <value>El lenguaje de impresora «{0}» aún no se imprime en esta versión. Posibles: {1}.</value>
+  </data>
+  <data name="Device_Ui_ProfileSource" xml:space="preserve">
+    <value>Fuente: {0}</value>
+  </data>
+  <data name="Device_File_SaveTitle" xml:space="preserve">
+    <value>Guardar datos de impresión ({0})</value>
+  </data>
+  <data name="Device_File_Saved" xml:space="preserve">
+    <value>{0} etiqueta(s) guardada(s) como {2} en «{1}».</value>
+  </data>
+  <data name="Device_File_TargetIsLabelFile" xml:space="preserve">
+    <value>Los datos de impresión nunca se escriben en un archivo de etiqueta («{0}»): .plakette, .nlbl, .lbl y todo archivo que Plakette abre como etiqueta están protegidos. Elija un archivo con la extensión del lenguaje de impresora, p. ej. .zpl o .epl.</value>
+  </data>
+  <data name="Device_File_TargetIsOwnLabel" xml:space="preserve">
+    <value>Los datos de impresión no se pueden escribir en el propio archivo de etiqueta («{0}»).</value>
+  </data>
+  <data name="Device_Cli_RasterWithCsv" xml:space="preserve">
+    <value>Ráster (PDF) no se puede combinar con --csv; elija un lenguaje de impresora con comandos de impresora (p. ej. zpl o epl2).</value>
+  </data>
+  <data name="Device_Form_MetadataLeftOut" xml:space="preserve">
+    <value>Los metadatos de impresión de la acción solo se envían a impresoras ZPL; se omitieron para {0}.</value>
+  </data>
+  <data name="Device_Form_LanguageMismatch" xml:space="preserve">
+    <value>Las etiquetas de este trabajo de impresión necesitan lenguajes de impresora distintos ({0}); un trabajo se envía en un solo lenguaje de impresora.</value>
+  </data>
+  <data name="Device_Language_NotPrintedYet" xml:space="preserve">
+    <value>El lenguaje de impresora «{0}» aún no se imprime en esta versión: esta impresora no imprime.</value>
+  </data>
+  <data name="Device_File_Pdf" xml:space="preserve">
+    <value>PDF</value>
+  </data>
+  <data name="Device_File_SaveButton" xml:space="preserve">
+    <value>Guardar datos de impresión ({0}) …</value>
+  </data>
+  <data name="Device_File_Saving" xml:space="preserve">
+    <value>Creando {0} …</value>
+  </data>
+  <data name="Device_File_SaveCancelled" xml:space="preserve">
+    <value>Se canceló el guardado como {0}; no se guardó nada.</value>
+  </data>
+  <data name="Device_File_NoPrinterText" xml:space="preserve">
+    <value>Configure una impresora en la página Impresoras. Guardar datos de impresión ({0}) funciona sin impresora.</value>
+  </data>
+  <data name="Device_File_PdfReplaced" xml:space="preserve">
+    <value>Un PDF no se puede anexar a otro: «Anexar» no se aplica a ráster; el archivo se ha reemplazado.</value>
+  </data>
+  <data name="Device_File_PdfNotAppended" xml:space="preserve">
+    <value>Un PDF no se puede anexar a otro, por lo que no se escribió nada más (ráster escribe un PDF por archivo). Convierta cada etiqueta en su propio archivo, sin --append.</value>
+  </data>
+  <data name="Device_Language_DataMismatch" xml:space="preserve">
+    <value>Los datos de impresión están en {0}, pero la impresora «{1}» recibe {2}; no se le envió nada.</value>
+  </data>
+  <data name="Device_Query_NotForLanguage" xml:space="preserve">
+    <value>No se puede consultar «{0}»: su lenguaje de impresora o su perfil ({1}) no admite consultas; no se envió nada.</value>
+  </data>
+  <data name="Device_Query_NotAvailable" xml:space="preserve">
+    <value>No se puede consultar «{0}»: su lenguaje de impresora o su perfil ({1}) no admite consultas.</value>
+  </data>
+  <data name="Device_Query_LanguageNotPrintedYet" xml:space="preserve">
+    <value>No se consulta «{0}»: el lenguaje de impresora «{1}» aún no se imprime en esta versión; no se envió nada.</value>
+  </data>
+  <data name="Device_Transport_PartialNotDiscarded" xml:space="preserve">
+    <value>La conexión con la impresora {0} se interrumpió tras {1} de {2} bytes; el resto del trabajo no se envió. Es posible que la impresora aún conserve el trabajo incompleto: bórrelo en la impresora antes de volver a imprimir.</value>
+  </data>
+  <data name="Device_Reprint_LanguageUnknown" xml:space="preserve">
+    <value>No se conoce el lenguaje de impresora del trabajo original (su impresora ya no está configurada); reimprímalo solo en la impresora «{0}» en la que se imprimió.</value>
+  </data>
+  <data name="Device_Reprint_LanguageUndetermined" xml:space="preserve">
+    <value>No se puede determinar el lenguaje de impresora del trabajo original a partir de su impresora «{0}» (datos sin procesar enviados a un grupo o un lenguaje de impresora que esta versión no conoce); reimprímalo solo en la impresora «{0}» a la que se envió.</value>
+  </data>
+  <data name="Device_Reprint_GroupLanguagesDiffer" xml:space="preserve">
+    <value>No se puede determinar el lenguaje de impresora del trabajo original: las impresoras del grupo «{0}» imprimen esta etiqueta en lenguajes distintos ({1}) y el registro de impresión no indica cuál de ellas la imprimió. No se envió nada; imprima la etiqueta de nuevo.</value>
+  </data>
+  <data name="Device_Reprint_LanguageChanged" xml:space="preserve">
+    <value>Tal como está configurada ahora, «{0}» no puede imprimir esta etiqueta: su lenguaje de impresora (o los miembros del grupo) se cambió después de imprimir, por lo que no se puede determinar el lenguaje de impresora de los datos archivados. No se envió nada; imprima la etiqueta de nuevo.</value>
+  </data>
+  <data name="Device_Reprint_GroupLanguagesLabelDependent" xml:space="preserve">
+    <value>No se puede determinar el lenguaje de impresora del trabajo original: algunas impresoras del grupo «{0}» imprimen en un lenguaje de impresora propio y las demás en el lenguaje de la etiqueta, cuya versión guardada falta, y el registro de impresión no indica cuál de ellas la imprimió. No se envió nada; imprima la etiqueta de nuevo.</value>
+  </data>
+  <data name="Device_Cli_NotConverted" xml:space="preserve">
+    <value>No se escribieron datos de impresora:</value>
+  </data>
+</root>

@@ -1,0 +1,927 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Library_Check_ReadOnly" xml:space="preserve">
+    <value>Plakette kann nicht in „{0}“ schreiben: {1}</value>
+  </data>
+  <data name="Library_CheckedOut" xml:space="preserve">
+    <value>„{0}“ ist ausgecheckt – Sie können es jetzt bearbeiten.</value>
+  </data>
+  <data name="Library_Cli_Added" xml:space="preserve">
+    <value>{0}: als Version {1} hinzugefügt</value>
+  </data>
+  <data name="Library_Cli_Approved" xml:space="preserve">
+    <value>{0}: Version {1} freigegeben von {2} am {3}</value>
+  </data>
+  <data name="Library_Cli_BadVersion" xml:space="preserve">
+    <value>„{0}“ ist keine Versionsnummer.</value>
+  </data>
+  <data name="Library_Cli_BatchSummary" xml:space="preserve">
+    <value>{0} Datei(en) umgewandelt, {1} gescheitert.</value>
+  </data>
+  <data name="Library_Cli_CheckProblems" xml:space="preserve">
+    <value>{0}: {1} Fehler, {2} Hinweis(e)</value>
+  </data>
+  <data name="Library_Cli_CheckedIn" xml:space="preserve">
+    <value>{0}: als Version {1} eingecheckt</value>
+  </data>
+  <data name="Library_Cli_CheckedInUnchanged" xml:space="preserve">
+    <value>{0}: ohne Änderung eingecheckt (keine neue Version)</value>
+  </data>
+  <data name="Library_Cli_CheckedOut" xml:space="preserve">
+    <value>{0}: ausgecheckt von {1}</value>
+  </data>
+  <data name="Library_Cli_Created" xml:space="preserve">
+    <value>Bibliothek eingerichtet: {0}</value>
+  </data>
+  <data name="Library_Cli_CsvColumnIgnored" xml:space="preserve">
+    <value>Die Spalte „{0}“ ist keine Eingabe des Etiketts und wird übergangen.</value>
+  </data>
+  <data name="Library_Cli_CsvEmpty" xml:space="preserve">
+    <value>Die CSV-Datei „{0}“ hat keine Zeilen.</value>
+  </data>
+  <data name="Library_Cli_CsvRow" xml:space="preserve">
+    <value>Zeile {0}: {1}</value>
+  </data>
+  <data name="Library_Cli_CsvUnreadable" xml:space="preserve">
+    <value>Die CSV-Datei „{0}“ lässt sich nicht lesen: {1}</value>
+  </data>
+  <data name="Library_Cli_CsvWithDatabase" xml:space="preserve">
+    <value>--csv: Das Etikett hat eigene Datenbanken – diese (--datensaetze) statt --csv verwenden.</value>
+  </data>
+  <data name="Library_Cli_Deleted" xml:space="preserve">
+    <value>{0}: in den Papierkorb gelegt ({1})</value>
+  </data>
+  <data name="Library_Cli_Described" xml:space="preserve">
+    <value>{0}: Beschreibung gespeichert</value>
+  </data>
+  <data name="Library_Cli_Discarded" xml:space="preserve">
+    <value>{0}: Auschecken verworfen, die letzte Version gilt wieder</value>
+  </data>
+  <data name="Library_Cli_FileDone" xml:space="preserve">
+    <value>{0} → {1} ({2} übernommen, {3} angenähert, {4} nicht übernommen)</value>
+  </data>
+  <data name="Library_Cli_FileFailed" xml:space="preserve">
+    <value>{0}: {1}</value>
+  </data>
+  <data name="Library_Cli_Got" xml:space="preserve">
+    <value>{0}: Version {1} gespeichert als {2}</value>
+  </data>
+  <data name="Library_Cli_Help" xml:space="preserve">
+    <value>Bibliothek und Betrieb:
+  {0} umwandeln --stapel &lt;quellordner&gt; &lt;zielordner&gt; [--rekursiv] [--ueberschreiben] [--bibliothek &lt;ordner&gt;] [--passwort-datei &lt;datei&gt;]
+      alle Dateien, die ein installiertes Modul liest (ZPL, .nlbl/.lbl …), in .plakette umwandeln, mit Bericht je Datei
+  {0} importieren &lt;datei|ordner&gt; [&lt;ziel&gt;] [--bibliothek &lt;ordner&gt;] [--passwort-datei &lt;datei&gt;]
+      eine Datei oder einen Ordner umwandeln (auch in eine Bibliothek)
+  {0} migrieren &lt;datei|ordner&gt; [--ziel &lt;ordner&gt;] [--rekursiv] [--probe] [--ohne-sicherung]
+      ältere Plakette-Dateien auf die aktuelle Formatversion bringen (Sicherung *.v1.bak)
+  {0} pruefen &lt;etikett.plakette&gt;… [--var …] [--menge &lt;n&gt;] [--streng]
+      prüfen wie vor dem Druck, ohne zu drucken
+  {0} bild &lt;etikett.plakette&gt; &lt;bild.png|.pdf|.svg&gt; [--nummer &lt;n&gt;] [--skalierung &lt;f&gt;]
+      das Druckbild als PNG (1 Bit), PDF/SVG über einen installierten Exporter; auch: umwandeln &lt;etikett&gt; &lt;bild.png&gt;
+  {0} status [--drucker &lt;name&gt; | --netzwerk &lt;host[:port]&gt;]
+      einen Netzwerkdrucker nach seinem Zustand fragen (~HS)
+  {0} vergleichen &lt;a&gt; &lt;b&gt; [--bild &lt;unterschied.png&gt;] [--bericht &lt;bericht.md&gt;] [--passwort-datei &lt;datei&gt;]
+      zwei Etiketten nach Eigenschaften und Druckbild vergleichen, mit Abnahmebericht
+  {0} bibliothek &lt;befehl&gt; … [--bibliothek &lt;ordner&gt;]
+      Vorlagenbibliothek: einrichten, liste, suche, info, hinzufuegen, auschecken, einchecken, verwerfen, entsperren,
+      freigeben, widerrufen, verlauf, vergleichen, zurueckrollen, holen, schlagwoerter, beschreiben, verschieben,
+      loeschen, papierkorb, wiederherstellen, leeren, verbindung
+  {0} ablegen &lt;etikett.plakette&gt; --name &lt;NAME&gt; [--speicherort R|E|B] [Ziel] [--pruefen]
+      legt das Etikett im Drucker ab (wie drucken --speichern); --pruefen sucht es im Verzeichnis des Druckers (^HW)
+  {0} nachdrucken &lt;eintrag&gt; [--grund &lt;text&gt;] [--drucker &lt;name&gt;]   wie protokoll nachdrucken; drucken --gespeichert &lt;NAME&gt; = drucken --abrufen &lt;NAME&gt;
+  {0} verknuepfung &lt;etikett.plakette&gt; [--ordner &lt;ordner&gt;]
+      Desktop-Verknüpfung, die das Etikett auf der Seite Drucken öffnet
+  {0} schuetzen &lt;etikett.plakette&gt; [--aufheben]
+      Kennwortschutz gegen Bearbeiten (Kennwort aus stdin)
+  drucken und umwandeln kennen auch --setzen &lt;objekt&gt;=&lt;inhalt&gt; (nur für diesen Lauf), --csv &lt;datei&gt; (je Zeile ein
+  Etikett), --ip &lt;host[:port]&gt;, --anzahl &lt;n&gt;; zpl ist dasselbe wie umwandeln. Jeder Befehl kennt --json.
+Exitcodes: 0 erledigt · 1 teilweise (einzelne Dateien gescheitert) · 2 gefunden (Prüffehler, Unterschiede,
+  Druckerproblem) · 3 Fehler · 4 verweigert (Betriebsart oder Richtlinie, von anderem ausgecheckt)</value>
+  </data>
+  <data name="Library_Cli_Importers" xml:space="preserve">
+    <value>Die installierten Module lesen: {0}</value>
+  </data>
+  <data name="Library_Cli_JsonStdout" xml:space="preserve">
+    <value>--json geht nicht zusammen mit „-“ als Ausgabe: stdout gehört dort dem ZPL.</value>
+  </data>
+  <data name="Library_Cli_ListLine" xml:space="preserve">
+    <value>{0}  v{1}  {2}  {3}</value>
+  </data>
+  <data name="Library_Cli_ListSummary" xml:space="preserve">
+    <value>{0} Vorlage(n)</value>
+  </data>
+  <data name="Library_Cli_MigrateCurrent" xml:space="preserve">
+    <value>{0}: schon aktuell</value>
+  </data>
+  <data name="Library_Cli_MigrateSummary" xml:space="preserve">
+    <value>{0} migriert, {1} schon aktuell, {2} gescheitert.</value>
+  </data>
+  <data name="Library_Cli_MigrateWould" xml:space="preserve">
+    <value>{0}: würde von Formatversion {1} auf {2} gebracht</value>
+  </data>
+  <data name="Library_Cli_Migrated" xml:space="preserve">
+    <value>{0}: Formatversion {1} → {2}</value>
+  </data>
+  <data name="Library_Cli_MissingArgument" xml:space="preserve">
+    <value>Es fehlt eine Angabe.</value>
+  </data>
+  <data name="Library_Cli_MissingVerb" xml:space="preserve">
+    <value>Bitte einen Befehl der Bibliothek angeben (z. B. liste, einchecken, verlauf).</value>
+  </data>
+  <data name="Library_Cli_Moved" xml:space="preserve">
+    <value>{0} → {1}</value>
+  </data>
+  <data name="Library_Cli_NoExporter" xml:space="preserve">
+    <value>Für „{0}“ ist kein Exporter installiert.</value>
+  </data>
+  <data name="Library_Cli_NoImporters" xml:space="preserve">
+    <value>Es ist kein Import-Modul installiert (ZPL, .nlbl/.lbl und andere kommen als Modul).</value>
+  </data>
+  <data name="Library_Cli_NoLibrary" xml:space="preserve">
+    <value>Keine Bibliothek angegeben: --bibliothek &lt;ordner&gt; verwenden oder in den Einstellungen eine Bibliothek einrichten.</value>
+  </data>
+  <data name="Library_Cli_NoTags" xml:space="preserve">
+    <value>(keine Schlagwörter)</value>
+  </data>
+  <data name="Library_Cli_NoValue" xml:space="preserve">
+    <value>„{0}“ nimmt keinen Wert.</value>
+  </data>
+  <data name="Library_Cli_NothingToConvert" xml:space="preserve">
+    <value>Keine Datei im Ordner lässt sich mit einem installierten Modul lesen.</value>
+  </data>
+  <data name="Library_Cli_Purged" xml:space="preserve">
+    <value>{0} Eintrag/Einträge endgültig gelöscht</value>
+  </data>
+  <data name="Library_Cli_RenderExtension" xml:space="preserve">
+    <value>„{0}“: das Bild muss auf .png, .pdf oder .svg enden.</value>
+  </data>
+  <data name="Library_Cli_Rendered" xml:space="preserve">
+    <value>Bild gespeichert: {0}</value>
+  </data>
+  <data name="Library_Cli_Restored" xml:space="preserve">
+    <value>{0}: wiederhergestellt</value>
+  </data>
+  <data name="Library_Cli_Revoked" xml:space="preserve">
+    <value>{0}: Freigabe von Version {1} widerrufen</value>
+  </data>
+  <data name="Library_Cli_RolledBack" xml:space="preserve">
+    <value>{0}: Version {1} ist jetzt Version {2}</value>
+  </data>
+  <data name="Library_Cli_SaveRefused" xml:space="preserve">
+    <value>In der Betriebsart „{0}“ ist Speichern nicht erlaubt.</value>
+  </data>
+  <data name="Library_Cli_SetNoContent" xml:space="preserve">
+    <value>--setzen: „{0}“ hat keinen Inhalt, der sich setzen lässt.</value>
+  </data>
+  <data name="Library_Cli_SetUnknown" xml:space="preserve">
+    <value>--setzen: Das Etikett hat kein Objekt und keine Konstante „{0}“. Vorhanden: {1}</value>
+  </data>
+  <data name="Library_Cli_SetUnknownNone" xml:space="preserve">
+    <value>--setzen: Das Etikett hat kein Objekt und keine Konstante „{0}“.</value>
+  </data>
+  <data name="Library_Cli_SourceMissing" xml:space="preserve">
+    <value>„{0}“ gibt es nicht.</value>
+  </data>
+  <data name="Library_Cli_TestOk" xml:space="preserve">
+    <value>{0}: erreichbar und beschreibbar, {1} Vorlage(n), {2} ms</value>
+  </data>
+  <data name="Library_Cli_TrashLine" xml:space="preserve">
+    <value>{0}  {1}  {2}  {3}  {4} Version(en)</value>
+  </data>
+  <data name="Library_Cli_UnknownOption" xml:space="preserve">
+    <value>Unbekannte Option „{0}“.</value>
+  </data>
+  <data name="Library_Cli_UnknownVerb" xml:space="preserve">
+    <value>Unbekannter Befehl der Bibliothek „{0}“.</value>
+  </data>
+  <data name="Library_Cli_Unlocked" xml:space="preserve">
+    <value>{0}: Sperre aufgehoben</value>
+  </data>
+  <data name="Library_Cli_UsageBatch" xml:space="preserve">
+    <value>Aufruf: {0} umwandeln --stapel &lt;quellordner&gt; &lt;zielordner&gt; [--rekursiv] [--ueberschreiben] [--bibliothek &lt;ordner&gt;] [--details] [--passwort-datei &lt;datei&gt;] [--json]</value>
+  </data>
+  <data name="Library_Cli_UsageCheck" xml:space="preserve">
+    <value>Aufruf: {0} pruefen &lt;etikett.plakette&gt;… [--var &lt;name&gt;=&lt;wert&gt;]… [--start &lt;zähler&gt;=&lt;n&gt;]… [--setzen &lt;objekt&gt;=&lt;inhalt&gt;]… [--menge &lt;n&gt;] [--streng] [--json]</value>
+  </data>
+  <data name="Library_Cli_UsageCompare" xml:space="preserve">
+    <value>Aufruf: {0} vergleichen &lt;a&gt; &lt;b&gt; [--bild &lt;unterschied.png&gt;] [--bericht &lt;bericht.md&gt;] [--passwort-datei &lt;datei&gt;] [--json]</value>
+  </data>
+  <data name="Library_Cli_UsageImport" xml:space="preserve">
+    <value>Aufruf: {0} importieren &lt;datei|ordner&gt; [&lt;ziel&gt;] [--ausgabe …] [--dpi 203|300|600] [--etikett &lt;n&gt;] [--rekursiv] [--ueberschreiben] [--bibliothek &lt;ordner&gt;] [--details|--bericht] [--passwort-datei &lt;datei&gt;] [--json]</value>
+  </data>
+  <data name="Library_Cli_UsageLibrary" xml:space="preserve">
+    <value>Aufruf: {0} bibliothek &lt;befehl&gt; [angaben] [--bibliothek &lt;ordner&gt;] [--json] – Befehle: einrichten, liste, suche, info, hinzufuegen, auschecken, einchecken, verwerfen, entsperren, freigeben, widerrufen, verlauf, vergleichen, zurueckrollen, holen, schlagwoerter, beschreiben, verschieben, loeschen, papierkorb, wiederherstellen, leeren, verbindung</value>
+  </data>
+  <data name="Library_Cli_UsageMigrate" xml:space="preserve">
+    <value>Aufruf: {0} migrieren &lt;datei|ordner&gt; [--ziel &lt;ordner&gt;] [--rekursiv] [--probe] [--ohne-sicherung] [--json]</value>
+  </data>
+  <data name="Library_Cli_UsageProtect" xml:space="preserve">
+    <value>Aufruf: {0} schuetzen &lt;etikett.plakette&gt; [--aufheben] [--json] – das Kennwort kommt aus stdin</value>
+  </data>
+  <data name="Library_Cli_UsageRender" xml:space="preserve">
+    <value>Aufruf: {0} bild &lt;etikett.plakette&gt; &lt;bild.png|.pdf|.svg&gt; [--nummer &lt;n&gt;] [--skalierung &lt;f&gt;] [--var &lt;name&gt;=&lt;wert&gt;]… [--setzen &lt;objekt&gt;=&lt;inhalt&gt;]… [--json]</value>
+  </data>
+  <data name="Library_Cli_UsageShortcut" xml:space="preserve">
+    <value>Aufruf: {0} verknuepfung &lt;etikett.plakette&gt; [--ordner &lt;ordner&gt;] [--json]</value>
+  </data>
+  <data name="Library_Cli_UsageStatus" xml:space="preserve">
+    <value>Aufruf: {0} status [HOST[:PORT] | --drucker &lt;name&gt; | --netzwerk &lt;host[:port]&gt;] [--zeitlimit &lt;sekunden&gt;] [--json]</value>
+  </data>
+  <data name="Library_Compare_Added" xml:space="preserve">
+    <value>+ {0}: {1}</value>
+  </data>
+  <data name="Library_Compare_After" xml:space="preserve">
+    <value>Zweite Fassung</value>
+  </data>
+  <data name="Library_Compare_Before" xml:space="preserve">
+    <value>Erste Fassung</value>
+  </data>
+  <data name="Library_Compare_Changed" xml:space="preserve">
+    <value>~ {0}: {1} → {2}</value>
+  </data>
+  <data name="Library_Compare_Difference" xml:space="preserve">
+    <value>Unterschied (rot entfernt, grün hinzugekommen)</value>
+  </data>
+  <data name="Library_Compare_ImageDifferent" xml:space="preserve">
+    <value>Das Druckbild weicht ab: {0} Punkte nur in der ersten Fassung (rot), {1} Punkte nur in der zweiten (grün).</value>
+  </data>
+  <data name="Library_Compare_ImageSame" xml:space="preserve">
+    <value>Das Druckbild ist gleich.</value>
+  </data>
+  <data name="Library_Compare_PropertiesSame" xml:space="preserve">
+    <value>Keine Eigenschaft weicht ab.</value>
+  </data>
+  <data name="Library_Compare_Removed" xml:space="preserve">
+    <value>− {0}: {1}</value>
+  </data>
+  <data name="Library_Compare_Same" xml:space="preserve">
+    <value>Beide Fassungen sind gleich.</value>
+  </data>
+  <data name="Library_Compare_Summary" xml:space="preserve">
+    <value>Die Fassungen unterscheiden sich ({0} geänderte Eigenschaften).</value>
+  </data>
+  <data name="Library_Console_Added" xml:space="preserve">
+    <value>„{0}“ eingefügt (Kennung {1}).</value>
+  </data>
+  <data name="Library_Console_BadName" xml:space="preserve">
+    <value>„{0}“ ist kein gültiger Name (Buchstaben, Ziffern, Unterstrich; nicht mit einer Ziffer am Anfang).</value>
+  </data>
+  <data name="Library_Console_BarcodeName" xml:space="preserve">
+    <value>Barcode</value>
+  </data>
+  <data name="Library_Console_Empty" xml:space="preserve">
+    <value>Das Etikett ist leer.</value>
+  </data>
+  <data name="Library_Console_Help" xml:space="preserve">
+    <value>Befehle:
+hilfe – diese Hilfe
+liste – Objekte und Variablen
+neu text &lt;Inhalt&gt; – neuer Text
+neu barcode &lt;Inhalt&gt; – neuer Barcode (Code 128)
+neu variable &lt;Name&gt; [Standardwert] – neue Eingabe
+inhalt &lt;Objekt&gt; &lt;Inhalt&gt; – Inhalt eines Texts oder Barcodes setzen
+entfernen &lt;Objekt oder Variable&gt; – entfernen
+Objekte werden über Name oder Kennung gefunden. Strg+Z nimmt jede Änderung zurück. Die englischen Befehle (add text …) gehen auch.</value>
+  </data>
+  <data name="Library_Console_ListItem" xml:space="preserve">
+    <value>{0}  {1}  „{2}“  {3}</value>
+  </data>
+  <data name="Library_Console_ListVariable" xml:space="preserve">
+    <value>Variable „{0}“</value>
+  </data>
+  <data name="Library_Console_Locked" xml:space="preserve">
+    <value>Das Etikett ist gesperrt – nichts geändert.</value>
+  </data>
+  <data name="Library_Console_Missing" xml:space="preserve">
+    <value>Es fehlt ein Wert. „hilfe“ zeigt die Befehle.</value>
+  </data>
+  <data name="Library_Console_NameTaken" xml:space="preserve">
+    <value>Es gibt schon eine Datenquelle „{0}“.</value>
+  </data>
+  <data name="Library_Console_NoContent" xml:space="preserve">
+    <value>„{0}“ hat keinen Inhalt, der sich hier setzen lässt.</value>
+  </data>
+  <data name="Library_Console_NotFound" xml:space="preserve">
+    <value>Es gibt kein Objekt und keine Variable „{0}“.</value>
+  </data>
+  <data name="Library_Console_NumberedName" xml:space="preserve">
+    <value>{0} {1}</value>
+  </data>
+  <data name="Library_Console_Prompt" xml:space="preserve">
+    <value>Befehl (z. B. neu text Hallo)</value>
+  </data>
+  <data name="Library_Console_Removed" xml:space="preserve">
+    <value>„{0}“ entfernt.</value>
+  </data>
+  <data name="Library_Console_Set" xml:space="preserve">
+    <value>Inhalt von „{0}“ gesetzt.</value>
+  </data>
+  <data name="Library_Console_Step" xml:space="preserve">
+    <value>Konsolenbefehl</value>
+  </data>
+  <data name="Library_Console_TextName" xml:space="preserve">
+    <value>Text</value>
+  </data>
+  <data name="Library_Console_Title" xml:space="preserve">
+    <value>Entwickler-Konsole</value>
+  </data>
+  <data name="Library_Console_Unknown" xml:space="preserve">
+    <value>Unbekannter Befehl „{0}“. „hilfe“ zeigt die Befehle.</value>
+  </data>
+  <data name="Library_Console_VariableAdded" xml:space="preserve">
+    <value>Eingabe „{0}“ angelegt.</value>
+  </data>
+  <data name="Library_Designer_Menu" xml:space="preserve">
+    <value>Schutz und Bibliothek</value>
+  </data>
+  <data name="Library_Designer_OpenLibrary" xml:space="preserve">
+    <value>Zur Bibliothek</value>
+  </data>
+  <data name="Library_Diff_Field_Other" xml:space="preserve">
+    <value>{0} „{1}“</value>
+  </data>
+  <data name="Library_Diff_Field_assets" xml:space="preserve">
+    <value>Eingebettete Datei „{0}“</value>
+  </data>
+  <data name="Library_Diff_Field_databases" xml:space="preserve">
+    <value>Datenbank „{0}“</value>
+  </data>
+  <data name="Library_Diff_Field_fields" xml:space="preserve">
+    <value>Feld „{0}“</value>
+  </data>
+  <data name="Library_Diff_Field_forms" xml:space="preserve">
+    <value>Formular „{0}“</value>
+  </data>
+  <data name="Library_Diff_Field_functions" xml:space="preserve">
+    <value>Funktion „{0}“</value>
+  </data>
+  <data name="Library_Diff_Field_items" xml:space="preserve">
+    <value>Objekt „{0}“</value>
+  </data>
+  <data name="Library_Diff_Field_labels" xml:space="preserve">
+    <value>Etikett „{0}“</value>
+  </data>
+  <data name="Library_Diff_Field_layers" xml:space="preserve">
+    <value>Ebene „{0}“</value>
+  </data>
+  <data name="Library_Diff_Field_pages" xml:space="preserve">
+    <value>Seite „{0}“</value>
+  </data>
+  <data name="Library_Diff_Field_solutionVariables" xml:space="preserve">
+    <value>Solution-Variable „{0}“</value>
+  </data>
+  <data name="Library_Diff_Field_variables" xml:space="preserve">
+    <value>Variable „{0}“</value>
+  </data>
+  <data name="Library_Error_Broken" xml:space="preserve">
+    <value>Die Verwaltungsdatei „{0}“ der Bibliothek ist beschädigt.</value>
+  </data>
+  <data name="Library_Error_Busy" xml:space="preserve">
+    <value>Die Bibliothek ist gerade gesperrt, weil jemand anderes in sie schreibt. Bitte gleich noch einmal versuchen.</value>
+  </data>
+  <data name="Library_Error_Exists" xml:space="preserve">
+    <value>„{0}“ gibt es schon.</value>
+  </data>
+  <data name="Library_Error_FolderMissing" xml:space="preserve">
+    <value>Der Ordner „{0}“ ist nicht erreichbar.</value>
+  </data>
+  <data name="Library_Error_InvalidLabel" xml:space="preserve">
+    <value>„{0}“ ist kein gültiges Etikett: {1}</value>
+  </data>
+  <data name="Library_Error_InvalidPath" xml:space="preserve">
+    <value>„{0}“ ist kein gültiger Pfad in der Bibliothek (relativ, ohne „..“ und ohne versteckte Ordner).</value>
+  </data>
+  <data name="Library_Error_InvalidVersion" xml:space="preserve">
+    <value>Die Vorlage „{0}“ hat keine Version {1}.</value>
+  </data>
+  <data name="Library_Error_Io" xml:space="preserve">
+    <value>„{0}“: {1}</value>
+  </data>
+  <data name="Library_Error_Locked" xml:space="preserve">
+    <value>„{0}“ ist von {1} ({2}) seit {3} ausgecheckt.</value>
+  </data>
+  <data name="Library_Error_NoVersions" xml:space="preserve">
+    <value>„{0}“ hat noch keine Version – zuerst einchecken.</value>
+  </data>
+  <data name="Library_Error_NotApproved" xml:space="preserve">
+    <value>„{0}“ ist nicht freigegeben.</value>
+  </data>
+  <data name="Library_Error_NotCheckedOut" xml:space="preserve">
+    <value>„{0}“ ist nicht von Ihnen ausgecheckt.</value>
+  </data>
+  <data name="Library_Error_NotLibrary" xml:space="preserve">
+    <value>Der Ordner „{0}“ ist noch keine Vorlagenbibliothek.</value>
+  </data>
+  <data name="Library_Error_TemplateNotFound" xml:space="preserve">
+    <value>In der Bibliothek gibt es die Vorlage „{0}“ nicht.</value>
+  </data>
+  <data name="Library_Error_TrashNotFound" xml:space="preserve">
+    <value>Im Papierkorb gibt es den Eintrag „{0}“ nicht.</value>
+  </data>
+  <data name="Library_History_ApprovalLine" xml:space="preserve">
+    <value>Freigabe Version {0} · {1} · {2} · {3}</value>
+  </data>
+  <data name="Library_History_Approved" xml:space="preserve">
+    <value>– freigegeben von {0} am {1}</value>
+  </data>
+  <data name="Library_History_Line" xml:space="preserve">
+    <value>Version {0} · {1} · {2} ({3}) · {4}</value>
+  </data>
+  <data name="Library_History_NoComment" xml:space="preserve">
+    <value>(ohne Kommentar)</value>
+  </data>
+  <data name="Library_History_RevokedLine" xml:space="preserve">
+    <value>Freigabe Version {0} widerrufen · {1} · {2} · {3}</value>
+  </data>
+  <data name="Library_History_RolledBack" xml:space="preserve">
+    <value>– zurückgerollt auf Version {0}</value>
+  </data>
+  <data name="Library_Lock_ByOther" xml:space="preserve">
+    <value>„{0}“ ist seit {3} von {1} ({2}) ausgecheckt und schreibgeschützt geöffnet.</value>
+  </data>
+  <data name="Library_Lock_CheckOutFirst" xml:space="preserve">
+    <value>„{0}“ ist eine Vorlage der Bibliothek – vor dem Speichern auschecken.</value>
+  </data>
+  <data name="Library_Lock_NotCheckedOut" xml:space="preserve">
+    <value>„{0}“ ist eine Vorlage der Bibliothek und schreibgeschützt geöffnet. Zum Bearbeiten auschecken.</value>
+  </data>
+  <data name="Library_Lock_Operator" xml:space="preserve">
+    <value>Betriebsart „{0}“: Etiketten lassen sich ansehen und drucken, nicht bearbeiten.</value>
+  </data>
+  <data name="Library_Lock_Protected" xml:space="preserve">
+    <value>Das Bearbeiten des Etiketts ist gesperrt. Zum Bearbeiten entsperren.</value>
+  </data>
+  <data name="Library_Lock_ProtectedSave" xml:space="preserve">
+    <value>Das Etikett ist geschützt – vor dem Speichern entsperren.</value>
+  </data>
+  <data name="Library_Migrate_IntoLibrary" xml:space="preserve">
+    <value>In die Bibliothek {0}</value>
+  </data>
+  <data name="Library_Migrate_NoSource" xml:space="preserve">
+    <value>Bitte zuerst einen Ordner wählen.</value>
+  </data>
+  <data name="Library_Migrate_Overwrite" xml:space="preserve">
+    <value>Vorhandene Dateien ersetzen</value>
+  </data>
+  <data name="Library_Migrate_Pick" xml:space="preserve">
+    <value>Wählen…</value>
+  </data>
+  <data name="Library_Migrate_Recursive" xml:space="preserve">
+    <value>Unterordner einbeziehen</value>
+  </data>
+  <data name="Library_Migrate_Run" xml:space="preserve">
+    <value>Umwandeln</value>
+  </data>
+  <data name="Library_Migrate_SameFolder" xml:space="preserve">
+    <value>Neben die alten Dateien (derselbe Ordner)</value>
+  </data>
+  <data name="Library_Migrate_Source" xml:space="preserve">
+    <value>Ordner mit den alten Vorlagen</value>
+  </data>
+  <data name="Library_Migrate_Target" xml:space="preserve">
+    <value>Ziel</value>
+  </data>
+  <data name="Library_Mode_Full" xml:space="preserve">
+    <value>Alles erlaubt</value>
+  </data>
+  <data name="Library_Mode_NoSave" xml:space="preserve">
+    <value>Ändern und drucken, nicht speichern</value>
+  </data>
+  <data name="Library_Mode_PrintOnly" xml:space="preserve">
+    <value>Nur drucken (ohne Designer)</value>
+  </data>
+  <data name="Library_Mode_ReadOnly" xml:space="preserve">
+    <value>Nur lesen (ansehen und drucken)</value>
+  </data>
+  <data name="Library_Nav" xml:space="preserve">
+    <value>Bibliothek</value>
+  </data>
+  <data name="Library_Options_Default" xml:space="preserve">
+    <value>Standard:</value>
+  </data>
+  <data name="Library_Options_Folders" xml:space="preserve">
+    <value>Vorlagenbibliotheken</value>
+  </data>
+  <data name="Library_Options_FoldersDesc" xml:space="preserve">
+    <value>Ordner auf diesem Rechner oder auf einem Netzlaufwerk; mehrere Benutzer können in derselben Bibliothek arbeiten. Die erste ist die Standardbibliothek.</value>
+  </data>
+  <data name="Library_Options_Mode" xml:space="preserve">
+    <value>Betriebsart</value>
+  </data>
+  <data name="Library_Options_ModeDesc" xml:space="preserve">
+    <value>Für Bediener an einer Druckstation: nur lesen oder nur drucken. Administratoren erzwingen sie mit der Richtlinie operator.mode.</value>
+  </data>
+  <data name="Library_Options_NoFolders" xml:space="preserve">
+    <value>Keine Bibliothek eingerichtet.</value>
+  </data>
+  <data name="Library_Options_Remove" xml:space="preserve">
+    <value>Entfernen</value>
+  </data>
+  <data name="Library_Options_RequireCheckOut" xml:space="preserve">
+    <value>Vorlagen erst nach dem Auschecken bearbeiten</value>
+  </data>
+  <data name="Library_Options_RequireCheckOutDesc" xml:space="preserve">
+    <value>Vorlagen einer Bibliothek öffnen schreibgeschützt, bis Sie sie auschecken; solange kann niemand anderes sie ändern.</value>
+  </data>
+  <data name="Library_Options_Section" xml:space="preserve">
+    <value>Bibliothek und Betrieb</value>
+  </data>
+  <data name="Library_Options_UserName" xml:space="preserve">
+    <value>Name in der Bibliothek</value>
+  </data>
+  <data name="Library_Options_UserNameDesc" xml:space="preserve">
+    <value>Steht bei Versionen, Freigaben und beim Auschecken; leer = der Anmeldename ({0}).</value>
+  </data>
+  <data name="Library_Page_Subtitle" xml:space="preserve">
+    <value>Vorlagen mit Versionen, Freigabe und Papierkorb – lokal oder auf dem Netzlaufwerk</value>
+  </data>
+  <data name="Library_Protect_AlreadyProtected" xml:space="preserve">
+    <value>Das Etikett ist schon geschützt – das bisherige Kennwort in der zweiten Zeile von stdin angeben oder den Schutz zuerst aufheben.</value>
+  </data>
+  <data name="Library_Protect_Change" xml:space="preserve">
+    <value>Kennwort ändern…</value>
+  </data>
+  <data name="Library_Protect_Confirm" xml:space="preserve">
+    <value>Kennwort bestätigen</value>
+  </data>
+  <data name="Library_Protect_Empty" xml:space="preserve">
+    <value>Bitte ein Kennwort eingeben.</value>
+  </data>
+  <data name="Library_Protect_Menu" xml:space="preserve">
+    <value>Vor Bearbeitung schützen…</value>
+  </data>
+  <data name="Library_Protect_Mismatch" xml:space="preserve">
+    <value>Die beiden Kennwörter sind verschieden.</value>
+  </data>
+  <data name="Library_Protect_Password" xml:space="preserve">
+    <value>Kennwort</value>
+  </data>
+  <data name="Library_Protect_Removed" xml:space="preserve">
+    <value>Der Schutz von „{0}“ ist aufgehoben.</value>
+  </data>
+  <data name="Library_Protect_Set" xml:space="preserve">
+    <value>„{0}“ ist gegen Bearbeiten geschützt.</value>
+  </data>
+  <data name="Library_Protect_SetButton" xml:space="preserve">
+    <value>Schützen</value>
+  </data>
+  <data name="Library_Protect_Show" xml:space="preserve">
+    <value>Kennwort anzeigen</value>
+  </data>
+  <data name="Library_Protect_Step" xml:space="preserve">
+    <value>Etikett schützen</value>
+  </data>
+  <data name="Library_Protect_Text" xml:space="preserve">
+    <value>Ein Kennwort festlegen, um das Etikett vor Bearbeitung zu schützen. Ohne Kennwort lässt es sich nur ansehen und drucken. Der Schutz verhindert das Bearbeiten in Plakette – er verschlüsselt die Datei nicht.</value>
+  </data>
+  <data name="Library_Protect_Title" xml:space="preserve">
+    <value>Etikett schützen</value>
+  </data>
+  <data name="Library_Protect_Wrong" xml:space="preserve">
+    <value>Falsches Kennwort.</value>
+  </data>
+  <data name="Library_Relock_Menu" xml:space="preserve">
+    <value>Wieder sperren</value>
+  </data>
+  <data name="Library_Report_Different" xml:space="preserve">
+    <value>Ergebnis: verschieden</value>
+  </data>
+  <data name="Library_Report_Files" xml:space="preserve">
+    <value>Verglichen: `{0}` mit `{1}`</value>
+  </data>
+  <data name="Library_Report_Image" xml:space="preserve">
+    <value>Druckbild</value>
+  </data>
+  <data name="Library_Report_Properties" xml:space="preserve">
+    <value>Eigenschaften</value>
+  </data>
+  <data name="Library_Report_Same" xml:space="preserve">
+    <value>Ergebnis: gleich</value>
+  </data>
+  <data name="Library_Report_Time" xml:space="preserve">
+    <value>Datum: {0}</value>
+  </data>
+  <data name="Library_Report_Title" xml:space="preserve">
+    <value>Abnahmebericht</value>
+  </data>
+  <data name="Library_Saved_First" xml:space="preserve">
+    <value>„{0}“ liegt jetzt als Version 1 in der Bibliothek.</value>
+  </data>
+  <data name="Library_Shortcut_Comment" xml:space="preserve">
+    <value>Öffnet „{0}“ in Plakette zum Drucken</value>
+  </data>
+  <data name="Library_Shortcut_Created" xml:space="preserve">
+    <value>Verknüpfung zum Drucken angelegt: {0}</value>
+  </data>
+  <data name="Library_Shortcut_Failed" xml:space="preserve">
+    <value>Die Verknüpfung „{0}“ ließ sich nicht anlegen ({1}).</value>
+  </data>
+  <data name="Library_Shortcut_Name" xml:space="preserve">
+    <value>{0} drucken</value>
+  </data>
+  <data name="Library_Shortcut_SaveFirst" xml:space="preserve">
+    <value>Das Etikett zuerst speichern – die Verknüpfung öffnet die Datei.</value>
+  </data>
+  <data name="Library_Start_Migrate" xml:space="preserve">
+    <value>Alte Vorlagen umwandeln</value>
+  </data>
+  <data name="Library_Start_MigrateButton" xml:space="preserve">
+    <value>Umwandeln…</value>
+  </data>
+  <data name="Library_Start_MigrateText" xml:space="preserve">
+    <value>Einen ganzen Ordner mit Etiketten anderer Programme (ZPL, EPL2, CPCL, TSPL, DPL, SBPL, cab JScript, Brother QL/P-touch .bin, ZebraDesigner 3/NiceLabel .nlbl/.nsln/.lbl) in Plakette umwandeln, in einen Ordner oder in die Bibliothek, mit Bericht je Datei.</value>
+  </data>
+  <data name="Library_Start_Open" xml:space="preserve">
+    <value>Aus der Bibliothek öffnen</value>
+  </data>
+  <data name="Library_Start_OpenButton" xml:space="preserve">
+    <value>Bibliothek</value>
+  </data>
+  <data name="Library_Start_OpenText" xml:space="preserve">
+    <value>Gemeinsame Vorlagen mit Versionen und Freigabe, lokal oder auf dem Netzlaufwerk</value>
+  </data>
+  <data name="Library_State_Approved" xml:space="preserve">
+    <value>freigegeben</value>
+  </data>
+  <data name="Library_State_ApprovedOlder" xml:space="preserve">
+    <value>Version {0} freigegeben</value>
+  </data>
+  <data name="Library_State_CheckedOut" xml:space="preserve">
+    <value>ausgecheckt von {0}</value>
+  </data>
+  <data name="Library_State_Draft" xml:space="preserve">
+    <value>Entwurf</value>
+  </data>
+  <data name="Library_State_Modified" xml:space="preserve">
+    <value>geändert seit der letzten Version</value>
+  </data>
+  <data name="Library_State_New" xml:space="preserve">
+    <value>neu, nicht eingecheckt</value>
+  </data>
+  <data name="Library_Trash_Empty" xml:space="preserve">
+    <value>Der Papierkorb ist leer.</value>
+  </data>
+  <data name="Library_Ui_AddLibrary" xml:space="preserve">
+    <value>Bibliothek hinzufügen…</value>
+  </data>
+  <data name="Library_Ui_AllFolders" xml:space="preserve">
+    <value>Alle Ordner</value>
+  </data>
+  <data name="Library_Ui_AllTags" xml:space="preserve">
+    <value>Alle Schlagwörter</value>
+  </data>
+  <data name="Library_Ui_Approve" xml:space="preserve">
+    <value>Freigeben…</value>
+  </data>
+  <data name="Library_Ui_ApproveInfo" xml:space="preserve">
+    <value>Version {1} von „{0}“ freigeben – durch {2} am {3}.</value>
+  </data>
+  <data name="Library_Ui_ApproveModified" xml:space="preserve">
+    <value>Die Datei hat Änderungen, die nicht eingecheckt sind – die Freigabe gilt für die letzte eingecheckte Version.</value>
+  </data>
+  <data name="Library_Ui_ApprovedBy" xml:space="preserve">
+    <value>Version {0} freigegeben von {1} am {2}</value>
+  </data>
+  <data name="Library_Ui_Cancel" xml:space="preserve">
+    <value>Abbrechen</value>
+  </data>
+  <data name="Library_Ui_CheckIn" xml:space="preserve">
+    <value>Einchecken</value>
+  </data>
+  <data name="Library_Ui_CheckInInfo" xml:space="preserve">
+    <value>„{0}“ wird eine neue Version von {1}. Was hat sich geändert?</value>
+  </data>
+  <data name="Library_Ui_CheckInTitle" xml:space="preserve">
+    <value>Einchecken</value>
+  </data>
+  <data name="Library_Ui_CheckOut" xml:space="preserve">
+    <value>Auschecken</value>
+  </data>
+  <data name="Library_Ui_CheckOutOpen" xml:space="preserve">
+    <value>Auschecken und öffnen</value>
+  </data>
+  <data name="Library_Ui_Close" xml:space="preserve">
+    <value>Schließen</value>
+  </data>
+  <data name="Library_Ui_Comment" xml:space="preserve">
+    <value>Kommentar</value>
+  </data>
+  <data name="Library_Ui_Compare" xml:space="preserve">
+    <value>Vergleichen</value>
+  </data>
+  <data name="Library_Ui_CompareTitle" xml:space="preserve">
+    <value>{0}: Version {1} und Version {2}</value>
+  </data>
+  <data name="Library_Ui_CompareTitleCurrent" xml:space="preserve">
+    <value>{0}: Version {1} und die aktuelle Datei</value>
+  </data>
+  <data name="Library_Ui_CopyHistory" xml:space="preserve">
+    <value>Verlauf kopieren</value>
+  </data>
+  <data name="Library_Ui_CreateLibrary" xml:space="preserve">
+    <value>Bibliothek einrichten…</value>
+  </data>
+  <data name="Library_Ui_Delete" xml:space="preserve">
+    <value>In den Papierkorb</value>
+  </data>
+  <data name="Library_Ui_DeleteConfirm" xml:space="preserve">
+    <value>„{0}“ mit allen Versionen in den Papierkorb legen?</value>
+  </data>
+  <data name="Library_Ui_Description" xml:space="preserve">
+    <value>Beschreibung</value>
+  </data>
+  <data name="Library_Ui_Discard" xml:space="preserve">
+    <value>Auschecken verwerfen</value>
+  </data>
+  <data name="Library_Ui_EmptyTrash" xml:space="preserve">
+    <value>Papierkorb leeren</value>
+  </data>
+  <data name="Library_Ui_EmptyTrashConfirm" xml:space="preserve">
+    <value>Alles im Papierkorb endgültig löschen? Das lässt sich nicht rückgängig machen.</value>
+  </data>
+  <data name="Library_Ui_EntryLine" xml:space="preserve">
+    <value>{0} · Version {1} · {2}</value>
+  </data>
+  <data name="Library_Ui_FolderName" xml:space="preserve">
+    <value>Name des Ordners</value>
+  </data>
+  <data name="Library_Ui_History" xml:space="preserve">
+    <value>Verlauf</value>
+  </data>
+  <data name="Library_Ui_HistoryCopied" xml:space="preserve">
+    <value>Der Verlauf ist in der Zwischenablage.</value>
+  </data>
+  <data name="Library_Ui_Library" xml:space="preserve">
+    <value>Bibliothek</value>
+  </data>
+  <data name="Library_Ui_Move" xml:space="preserve">
+    <value>Verschieben oder umbenennen…</value>
+  </data>
+  <data name="Library_Ui_MoveTarget" xml:space="preserve">
+    <value>Pfad in der Bibliothek (Ordner/Name)</value>
+  </data>
+  <data name="Library_Ui_NewFolder" xml:space="preserve">
+    <value>Neuer Ordner…</value>
+  </data>
+  <data name="Library_Ui_NoLibrary" xml:space="preserve">
+    <value>Es ist noch keine Vorlagenbibliothek eingerichtet. Eine Bibliothek ist ein Ordner – auf diesem Rechner oder auf einem Netzlaufwerk – mit Vorlagen, Versionen, Freigaben und Papierkorb.</value>
+  </data>
+  <data name="Library_Ui_NoLibraryNote" xml:space="preserve">
+    <value>Vorhandene .plakette-Dateien im Ordner bleiben, wo sie sind, und bekommen beim Einchecken ihre erste Version.</value>
+  </data>
+  <data name="Library_Ui_NoTemplates" xml:space="preserve">
+    <value>Keine Vorlagen gefunden.</value>
+  </data>
+  <data name="Library_Ui_NoVersions" xml:space="preserve">
+    <value>Noch keine Version – die Vorlage einchecken.</value>
+  </data>
+  <data name="Library_Ui_Ok" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Library_Ui_Open" xml:space="preserve">
+    <value>Öffnen</value>
+  </data>
+  <data name="Library_Ui_OpenApproved" xml:space="preserve">
+    <value>Freigegebene Version öffnen</value>
+  </data>
+  <data name="Library_Ui_OpenVersion" xml:space="preserve">
+    <value>Version öffnen</value>
+  </data>
+  <data name="Library_Ui_Organize" xml:space="preserve">
+    <value>Ordnen</value>
+  </data>
+  <data name="Library_Ui_PickOneVersion" xml:space="preserve">
+    <value>Bitte genau eine Version im Verlauf wählen.</value>
+  </data>
+  <data name="Library_Ui_Purge" xml:space="preserve">
+    <value>Endgültig löschen</value>
+  </data>
+  <data name="Library_Ui_PurgeConfirm" xml:space="preserve">
+    <value>„{0}“ mit allen Versionen endgültig löschen? Das lässt sich nicht rückgängig machen.</value>
+  </data>
+  <data name="Library_Ui_Refresh" xml:space="preserve">
+    <value>Aktualisieren</value>
+  </data>
+  <data name="Library_Ui_Restore" xml:space="preserve">
+    <value>Wiederherstellen</value>
+  </data>
+  <data name="Library_Ui_Revoke" xml:space="preserve">
+    <value>Freigabe zurückziehen…</value>
+  </data>
+  <data name="Library_Ui_RevokeInfo" xml:space="preserve">
+    <value>Freigabe von Version {1} von „{0}“ widerrufen – durch {2} am {3}.</value>
+  </data>
+  <data name="Library_Ui_Rollback" xml:space="preserve">
+    <value>Zurückrollen…</value>
+  </data>
+  <data name="Library_Ui_RollbackInfo" xml:space="preserve">
+    <value>Der Inhalt von Version {1} wird die neueste Version von „{0}“. Nichts geht verloren – alle Versionen bleiben im Verlauf.</value>
+  </data>
+  <data name="Library_Ui_SaveCurrent" xml:space="preserve">
+    <value>Offenes Etikett hier speichern…</value>
+  </data>
+  <data name="Library_Ui_SaveTags" xml:space="preserve">
+    <value>Schlagwörter und Beschreibung speichern</value>
+  </data>
+  <data name="Library_Ui_Search" xml:space="preserve">
+    <value>Suchen</value>
+  </data>
+  <data name="Library_Ui_SearchHint" xml:space="preserve">
+    <value>Name, Schlagwort, Text suchen …</value>
+  </data>
+  <data name="Library_Ui_SelectTemplate" xml:space="preserve">
+    <value>Links eine Vorlage wählen.</value>
+  </data>
+  <data name="Library_Ui_Shortcut" xml:space="preserve">
+    <value>Verknüpfung zum Drucken erstellen</value>
+  </data>
+  <data name="Library_Ui_TagFilter" xml:space="preserve">
+    <value>Schlagwort</value>
+  </data>
+  <data name="Library_Ui_Tags" xml:space="preserve">
+    <value>Schlagwörter (durch Komma getrennt)</value>
+  </data>
+  <data name="Library_Ui_Test" xml:space="preserve">
+    <value>Verbindung prüfen</value>
+  </data>
+  <data name="Library_Ui_TopFolder" xml:space="preserve">
+    <value>oberste Ebene</value>
+  </data>
+  <data name="Library_Ui_Trash" xml:space="preserve">
+    <value>Papierkorb</value>
+  </data>
+  <data name="Library_Ui_TrashCount" xml:space="preserve">
+    <value>{0} Eintrag/Einträge im Papierkorb</value>
+  </data>
+  <data name="Library_Ui_TrashLine" xml:space="preserve">
+    <value>gelöscht von {0} am {1} · {2} Version(en)</value>
+  </data>
+  <data name="Library_Ui_TrashTip" xml:space="preserve">
+    <value>Gelöschte Vorlagen zeigen</value>
+  </data>
+  <data name="Library_Ui_Unlock" xml:space="preserve">
+    <value>Sperre aufheben</value>
+  </data>
+  <data name="Library_Ui_UnlockConfirm" xml:space="preserve">
+    <value>Die Sperre von {1} auf „{0}“ aufheben? Was {1} noch nicht eingecheckt hat, bleibt in der Datei, {1} kann es aber nicht mehr einchecken.</value>
+  </data>
+  <data name="Library_Ui_VersionOpened" xml:space="preserve">
+    <value>Version {1} von „{0}“ ist als neues, unbenanntes Etikett geöffnet.</value>
+  </data>
+  <data name="Library_Unlock_Button" xml:space="preserve">
+    <value>Entsperren</value>
+  </data>
+  <data name="Library_Unlock_Text" xml:space="preserve">
+    <value>Kennwort eingeben, um das Etikett zu bearbeiten.</value>
+  </data>
+  <data name="Library_Unlock_Title" xml:space="preserve">
+    <value>Entsperren</value>
+  </data>
+  <data name="Library_Unprotect_Menu" xml:space="preserve">
+    <value>Schutz aufheben</value>
+  </data>
+  <data name="Library_Unprotect_Step" xml:space="preserve">
+    <value>Schutz aufheben</value>
+  </data>
+  <data name="Library_Version_Added" xml:space="preserve">
+    <value>Aus {0} hinzugefügt</value>
+  </data>
+  <data name="Library_Version_Created" xml:space="preserve">
+    <value>Neu angelegt</value>
+  </data>
+  <data name="Library_Version_Imported" xml:space="preserve">
+    <value>Aus {0} umgewandelt</value>
+  </data>
+  <data name="Library_Version_RolledBack" xml:space="preserve">
+    <value>Zurückgerollt auf Version {0}</value>
+  </data>
+  <data name="Library_Cli_UsageStore" xml:space="preserve">
+    <value>Aufruf: {0} ablegen &lt;etikett.plakette&gt; --name &lt;NAME&gt; [--speicherort R|E|B] [--drucker &lt;name&gt; | --netzwerk &lt;host[:port]&gt; | --datei &lt;datei&gt;] [--var …] [--pruefen] [--json]</value>
+  </data>
+  <data name="Library_Cli_StoreVerified" xml:space="preserve">
+    <value>„{0}“ liegt im Drucker „{1}“.</value>
+  </data>
+  <data name="Library_Cli_StoreMissing" xml:space="preserve">
+    <value>„{0}“ wurde im Drucker „{1}“ nicht gefunden.</value>
+  </data>
+  <data name="Library_Cli_StoreVerifyNetworkOnly" xml:space="preserve">
+    <value>--pruefen braucht einen Netzwerkdrucker (--netzwerk oder einen in Plakette eingerichteten Netzwerkdrucker).</value>
+  </data>
+  <data name="Library_Revoke_DefaultReason" xml:space="preserve">
+    <value>Widerruf aus der Bibliothek</value>
+  </data>
+  <data name="Library_Cli_FileSkipped" xml:space="preserve">
+    <value>{0}: übersprungen – {1}</value>
+  </data>
+  <data name="Library_Cli_BatchSummarySkipped" xml:space="preserve">
+    <value>{0} Datei(en) umgewandelt, {1} übersprungen (gibt es schon), {2} übersprungen (Importmodul fehlt), {3} gescheitert.</value>
+  </data>
+  <data name="Library_Cli_ModuleMissingShort" xml:space="preserve">
+    <value>das Importmodul für {0}-Dateien ist nicht installiert</value>
+  </data>
+</root>

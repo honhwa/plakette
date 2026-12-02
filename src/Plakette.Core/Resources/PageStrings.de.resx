@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Page_Info_Components" xml:space="preserve">
+    <value>Enthaltene Komponenten</value>
+  </data>
+  <data name="Page_Info_ComponentsText" xml:space="preserve">
+    <value>Avalonia (MIT) für die Oberfläche, SkiaSharp und HarfBuzzSharp (MIT) für Zeichnen und Text, zxing-cpp (Apache-2.0) mit libzint (BSD-3-Clause) für Barcodes; Svg.Skia, LibTiff.NET, CoreJ2K und PDFium für Bilder; ExcelDataReader, SqlClient, Sqlite, Npgsql, MySqlConnector und ODBC für Datenbanken; System.IO.Ports für serielle Geräte, und weitere. Die vollständige Liste mit allen Lizenztexten steht in THIRD-PARTY-NOTICES.txt.</value>
+  </data>
+  <data name="Page_Info_License" xml:space="preserve">
+    <value>Lizenz</value>
+  </data>
+  <data name="Page_Info_LicenseMit" xml:space="preserve">
+    <value>MIT-Lizenz – © 2026 ICT Baden GmbH</value>
+  </data>
+  <data name="Page_Info_LicenseOpenName" xml:space="preserve">
+    <value>Den Text der MIT-Lizenz anzeigen</value>
+  </data>
+  <data name="Page_Info_LicenseTexts" xml:space="preserve">
+    <value>Lizenztexte</value>
+  </data>
+  <data name="Page_Info_LicenseTextsName" xml:space="preserve">
+    <value>Lizenztexte der mitgelieferten Bibliotheken anzeigen</value>
+  </data>
+  <data name="Page_Info_OpenInBrowser" xml:space="preserve">
+    <value>Im Browser öffnen</value>
+  </data>
+  <data name="Page_Info_Publisher" xml:space="preserve">
+    <value>Herausgeber</value>
+  </data>
+  <data name="Page_Info_ShowText" xml:space="preserve">
+    <value>Anzeigen</value>
+  </data>
+  <data name="Page_Info_SourceCode" xml:space="preserve">
+    <value>Quellcode und Fragen</value>
+  </data>
+  <data name="Page_Info_SourceCodeOpenName" xml:space="preserve">
+    <value>Repository von Plakette im Browser öffnen</value>
+  </data>
+  <data name="Page_Info_Tagline" xml:space="preserve">
+    <value>Etiketten gestalten und auf Etikettendruckern drucken</value>
+  </data>
+  <data name="Page_Info_Version" xml:space="preserve">
+    <value>Version {0} · .NET {1}</value>
+  </data>
+  <data name="Page_Info_VersionBuild" xml:space="preserve">
+    <value>Version {0} · Build {1} · .NET {2}</value>
+  </data>
+  <data name="Page_Info_Website" xml:space="preserve">
+    <value>Webseite</value>
+  </data>
+  <data name="Page_Info_WebsiteOpenName" xml:space="preserve">
+    <value>Webseite von ICT Baden GmbH im Browser öffnen</value>
+  </data>
+  <data name="Page_Settings_FilesSection" xml:space="preserve">
+    <value>Dateien</value>
+  </data>
+  <data name="Page_Settings_Folder" xml:space="preserve">
+    <value>Standardordner</value>
+  </data>
+  <data name="Page_Settings_FolderChoose" xml:space="preserve">
+    <value>Wählen …</value>
+  </data>
+  <data name="Page_Settings_FolderNone" xml:space="preserve">
+    <value>Noch nicht festgelegt – wird beim ersten Öffnen oder Speichern gemerkt.</value>
+  </data>
+  <data name="Page_Settings_FolderText" xml:space="preserve">
+    <value>Öffnen und Speichern beginnen hier: {0}</value>
+  </data>
+  <data name="Page_Settings_GeneralSection" xml:space="preserve">
+    <value>Allgemein</value>
+  </data>
+  <data name="Page_Settings_GridSection" xml:space="preserve">
+    <value>Raster</value>
+  </data>
+  <data name="Page_Settings_GridSize" xml:space="preserve">
+    <value>Rastergröße</value>
+  </data>
+  <data name="Page_Settings_GridSizeText" xml:space="preserve">
+    <value>Abstand der Rasterpunkte in Millimetern ({0} bis {1})</value>
+  </data>
+  <data name="Page_Settings_Language" xml:space="preserve">
+    <value>Sprache</value>
+  </data>
+  <data name="Page_Settings_LanguageHint" xml:space="preserve">
+    <value>Wird beim nächsten Start von Plakette wirksam.</value>
+  </data>
+  <data name="Page_Settings_OpenLast" xml:space="preserve">
+    <value>Beim Start zuletzt geöffnetes Etikett laden</value>
+  </data>
+  <data name="Page_Settings_OpenLastText" xml:space="preserve">
+    <value>Nur wenn Plakette ohne Datei gestartet wird</value>
+  </data>
+  <data name="Page_Settings_ProblemTitle" xml:space="preserve">
+    <value>Problem mit der Einstellungsdatei</value>
+  </data>
+  <data name="Page_Settings_ShowGrid" xml:space="preserve">
+    <value>Raster anzeigen</value>
+  </data>
+  <data name="Page_Settings_ShowGridText" xml:space="preserve">
+    <value>Punkte auf dem Etikett im Designer</value>
+  </data>
+  <data name="Page_Settings_Snap" xml:space="preserve">
+    <value>Am Raster ausrichten</value>
+  </data>
+  <data name="Page_Settings_SnapText" xml:space="preserve">
+    <value>Verschobene Objekte rasten auf den Rasterpunkten ein</value>
+  </data>
+  <data name="Page_Settings_StoreDemo" xml:space="preserve">
+    <value>Demo: Änderungen gelten nur bis zum Beenden und werden nicht gespeichert.</value>
+  </data>
+  <data name="Page_Settings_StoredIn" xml:space="preserve">
+    <value>Gespeichert in {0}</value>
+  </data>
+  <data name="Page_Settings_Unit" xml:space="preserve">
+    <value>Maßeinheit</value>
+  </data>
+  <data name="Page_Settings_UnitText" xml:space="preserve">
+    <value>Etiketten werden in Millimetern gespeichert; das ändert nur die Anzeige.</value>
+  </data>
+  <data name="Page_Shared_FolderMissing" xml:space="preserve">
+    <value>Der Ordner existiert noch nicht – Plakette legt ihn beim ersten Speichern an.</value>
+  </data>
+  <data name="Page_Shared_OpenFolder" xml:space="preserve">
+    <value>Ordner öffnen</value>
+  </data>
+  <data name="Page_Start_Create" xml:space="preserve">
+    <value>Etikett anlegen</value>
+  </data>
+  <data name="Page_Start_Dpi" xml:space="preserve">
+    <value>{0} dpi</value>
+  </data>
+  <data name="Page_Start_Height" xml:space="preserve">
+    <value>Höhe</value>
+  </data>
+  <data name="Page_Start_NewText" xml:space="preserve">
+    <value>Größe und Auflösung wählen oder mit einer gängigen Größe beginnen.</value>
+  </data>
+  <data name="Page_Start_NewTitle" xml:space="preserve">
+    <value>Neues Etikett</value>
+  </data>
+  <data name="Page_Start_NoRecent" xml:space="preserve">
+    <value>Noch keine Etiketten geöffnet.</value>
+  </data>
+  <data name="Page_Start_Open" xml:space="preserve">
+    <value>Etikett öffnen</value>
+  </data>
+  <data name="Page_Start_OpenButton" xml:space="preserve">
+    <value>Öffnen …</value>
+  </data>
+  <data name="Page_Start_OpenText" xml:space="preserve">
+    <value>Eine .plakette-Datei oder ein Etikett aus ZebraDesigner 3/NiceLabel oder ZPL öffnen</value>
+  </data>
+  <data name="Page_Start_Recent" xml:space="preserve">
+    <value>Zuletzt verwendet</value>
+  </data>
+  <data name="Page_Start_RecentTip" xml:space="preserve">
+    <value>{0} öffnen</value>
+  </data>
+  <data name="Page_Start_Resolution" xml:space="preserve">
+    <value>Auflösung</value>
+  </data>
+  <data name="Page_Start_SizeInch" xml:space="preserve">
+    <value>{0} × {1} Zoll</value>
+  </data>
+  <data name="Page_Start_SizeMm" xml:space="preserve">
+    <value>{0} × {1} mm</value>
+  </data>
+  <data name="Page_Start_TemplateTip" xml:space="preserve">
+    <value>{0} übernehmen</value>
+  </data>
+  <data name="Page_Start_Templates" xml:space="preserve">
+    <value>Gängige Größen</value>
+  </data>
+  <data name="Page_Start_Width" xml:space="preserve">
+    <value>Breite</value>
+  </data>
+</root>

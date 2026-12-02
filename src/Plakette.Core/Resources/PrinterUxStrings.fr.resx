@@ -1,0 +1,434 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <!-- Französisch (fr): maschinell vorübersetzt (Claude, 2026-12-01), Fachbegriffe nach docs/glossary.csv.
+       NOCH NICHT GEGENGELESEN – vor dem ersten öffentlichen Release liest ein Muttersprachler jede Zeile gegen.
+       Schlüssel und Platzhalter wie in der englischen Datei; LocalizationTests prüft beides. -->
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="PrinterUx_Manufacturer_Any" xml:space="preserve">
+    <value>Tous les fabricants (pilote)</value>
+  </data>
+  <data name="PrinterUx_Resolutions" xml:space="preserve">
+    <value>{0} ppp</value>
+  </data>
+  <data name="PrinterUx_Type_Industrial" xml:space="preserve">
+    <value>Imprimante d’étiquettes industrielle</value>
+  </data>
+  <data name="PrinterUx_Type_Desktop" xml:space="preserve">
+    <value>Imprimante d’étiquettes de bureau</value>
+  </data>
+  <data name="PrinterUx_Type_LabelRoll" xml:space="preserve">
+    <value>Imprimante à rouleaux d’étiquettes</value>
+  </data>
+  <data name="PrinterUx_Type_TapeLabeler" xml:space="preserve">
+    <value>Étiqueteuse à ruban</value>
+  </data>
+  <data name="PrinterUx_Type_Mobile" xml:space="preserve">
+    <value>Imprimante mobile et de tickets</value>
+  </data>
+  <data name="PrinterUx_Type_Office" xml:space="preserve">
+    <value>Imprimante de bureau et du système</value>
+  </data>
+  <data name="PrinterUx_TypeSummary_Industrial" xml:space="preserve">
+    <value>Grands rouleaux, gros volumes, transfert thermique – pour l’entrepôt, l’expédition et la production.</value>
+  </data>
+  <data name="PrinterUx_TypeSummary_Desktop" xml:space="preserve">
+    <value>Imprimantes compactes pour étiquettes jusqu’à environ 4 pouces au poste de travail.</value>
+  </data>
+  <data name="PrinterUx_TypeSummary_LabelRoll" xml:space="preserve">
+    <value>Ruban continu et étiquettes prédécoupées sur rouleaux Brother DK – adresses, classeurs, étagères.</value>
+  </data>
+  <data name="PrinterUx_TypeSummary_TapeLabeler" xml:space="preserve">
+    <value>Ruban TZe laminé de 6 à 24 mm – câbles, prises réseau, étagères, plaques signalétiques.</value>
+  </data>
+  <data name="PrinterUx_TypeSummary_Mobile" xml:space="preserve">
+    <value>Petites imprimantes sur batterie pour étiquettes et tickets en déplacement.</value>
+  </data>
+  <data name="PrinterUx_TypeSummary_Office" xml:space="preserve">
+    <value>Imprimantes laser et jet d’encre via leur pilote – planches d’étiquettes A4 ou Letter.</value>
+  </data>
+  <data name="PrinterUx_Media_LinerLabels" xml:space="preserve">
+    <value>Étiquettes sur support</value>
+  </data>
+  <data name="PrinterUx_Media_RollMedia" xml:space="preserve">
+    <value>Rouleaux continus et étiquettes prédécoupées</value>
+  </data>
+  <data name="PrinterUx_Media_LaminatedTape" xml:space="preserve">
+    <value>Ruban laminé (TZe)</value>
+  </data>
+  <data name="PrinterUx_Media_Paper" xml:space="preserve">
+    <value>Planches d’étiquettes et papier</value>
+  </data>
+  <data name="PrinterUx_Connection_SystemQueue" xml:space="preserve">
+    <value>USB/file d’attente du système</value>
+  </data>
+  <data name="PrinterUx_Connection_Network" xml:space="preserve">
+    <value>Réseau</value>
+  </data>
+  <data name="PrinterUx_Connection_File" xml:space="preserve">
+    <value>Fichier</value>
+  </data>
+  <data name="PrinterUx_Connection_Serial" xml:space="preserve">
+    <value>Série</value>
+  </data>
+  <data name="PrinterUx_TapeColor_White" xml:space="preserve">
+    <value>Blanc</value>
+  </data>
+  <data name="PrinterUx_TapeColor_Yellow" xml:space="preserve">
+    <value>Jaune</value>
+  </data>
+  <data name="PrinterUx_TapeColor_Red" xml:space="preserve">
+    <value>Rouge</value>
+  </data>
+  <data name="PrinterUx_TapeColor_Blue" xml:space="preserve">
+    <value>Bleu</value>
+  </data>
+  <data name="PrinterUx_TapeColor_Green" xml:space="preserve">
+    <value>Vert</value>
+  </data>
+  <data name="PrinterUx_TapeColor_Clear" xml:space="preserve">
+    <value>Transparent</value>
+  </data>
+  <data name="PrinterUx_Name_zpl" xml:space="preserve">
+    <value>Zebra ZPL</value>
+  </data>
+  <data name="PrinterUx_Name_cab" xml:space="preserve">
+    <value>cab</value>
+  </data>
+  <data name="PrinterUx_Name_honeywell" xml:space="preserve">
+    <value>Honeywell / Datamax</value>
+  </data>
+  <data name="PrinterUx_Name_sato" xml:space="preserve">
+    <value>SATO</value>
+  </data>
+  <data name="PrinterUx_Name_toshiba" xml:space="preserve">
+    <value>Toshiba BA400</value>
+  </data>
+  <data name="PrinterUx_Name_printronix" xml:space="preserve">
+    <value>Printronix T4000</value>
+  </data>
+  <data name="PrinterUx_Name_epl" xml:space="preserve">
+    <value>Zebra EPL2</value>
+  </data>
+  <data name="PrinterUx_Name_tspl" xml:space="preserve">
+    <value>TSC TSPL</value>
+  </data>
+  <data name="PrinterUx_Name_brothertd" xml:space="preserve">
+    <value>Brother TD/RJ</value>
+  </data>
+  <data name="PrinterUx_Name_bixolon" xml:space="preserve">
+    <value>Bixolon</value>
+  </data>
+  <data name="PrinterUx_Name_godex" xml:space="preserve">
+    <value>Godex</value>
+  </data>
+  <data name="PrinterUx_Name_citizen" xml:space="preserve">
+    <value>Citizen</value>
+  </data>
+  <data name="PrinterUx_Name_brotherql" xml:space="preserve">
+    <value>Brother QL</value>
+  </data>
+  <data name="PrinterUx_Name_brotherpt" xml:space="preserve">
+    <value>Brother P-touch</value>
+  </data>
+  <data name="PrinterUx_Name_mobile" xml:space="preserve">
+    <value>Mobile ZPL/CPCL</value>
+  </data>
+  <data name="PrinterUx_Name_office" xml:space="preserve">
+    <value>Imprimante de bureau</value>
+  </data>
+  <data name="PrinterUx_Summary_zpl" xml:space="preserve">
+    <value>Imprimantes d’étiquettes ZPL, le langage maison de Plakette : polices d’imprimante, codes-barres, RFID, interrogation d’état, jusqu’à 8 pouces.</value>
+  </data>
+  <data name="PrinterUx_Summary_cab" xml:space="preserve">
+    <value>SQUIX, MACH 4S, EOS et d’autres en cab JScript ou dans leur émulation ZPL.</value>
+  </data>
+  <data name="PrinterUx_Summary_honeywell" xml:space="preserve">
+    <value>Imprimantes Datamax et Honeywell en DPL ou dans les émulations DSim et ZSim.</value>
+  </data>
+  <data name="PrinterUx_Summary_sato" xml:space="preserve">
+    <value>Imprimantes SATO en SBPL ou dans l’émulation SZPL.</value>
+  </data>
+  <data name="PrinterUx_Summary_toshiba" xml:space="preserve">
+    <value>Série Toshiba BA400 dans son émulation ZPL.</value>
+  </data>
+  <data name="PrinterUx_Summary_printronix" xml:space="preserve">
+    <value>Printronix T4000 dans l’émulation ZGL.</value>
+  </data>
+  <data name="PrinterUx_Summary_epl" xml:space="preserve">
+    <value>Anciennes imprimantes de bureau Zebra avec EPL2.</value>
+  </data>
+  <data name="PrinterUx_Summary_tspl" xml:space="preserve">
+    <value>Imprimantes de bureau et industrielles TSC avec TSPL/TSPL2.</value>
+  </data>
+  <data name="PrinterUx_Summary_brothertd" xml:space="preserve">
+    <value>Brother TD-2, TD-4 et RJ en mode P-touch Template avec émulation ZPL.</value>
+  </data>
+  <data name="PrinterUx_Summary_bixolon" xml:space="preserve">
+    <value>Imprimantes de bureau Bixolon dans l’émulation BPL-Z.</value>
+  </data>
+  <data name="PrinterUx_Summary_godex" xml:space="preserve">
+    <value>Imprimantes de bureau Godex dans l’émulation GZPL.</value>
+  </data>
+  <data name="PrinterUx_Summary_citizen" xml:space="preserve">
+    <value>Imprimantes de bureau Citizen dans leur émulation ZPL.</value>
+  </data>
+  <data name="PrinterUx_Summary_brotherql" xml:space="preserve">
+    <value>QL-800, QL-810W et QL-820NWB : ruban continu de 12 à 62 mm et étiquettes prédécoupées, 300 ppp.</value>
+  </data>
+  <data name="PrinterUx_Summary_brotherpt" xml:space="preserve">
+    <value>PT-P710BT : ruban TZe laminé de 6, 9, 12, 18 et 24 mm, de longueur libre, 180 ppp.</value>
+  </data>
+  <data name="PrinterUx_Summary_mobile" xml:space="preserve">
+    <value>Imprimantes mobiles ZPL et CPCL jusqu’à 4 pouces pour étiquettes et tickets.</value>
+  </data>
+  <data name="PrinterUx_Summary_office" xml:space="preserve">
+    <value>Toute imprimante avec un pilote du système : Plakette imprime l’étiquette comme image (raster), aussi sur planches A4 et Letter.</value>
+  </data>
+  <data name="PrinterUx_Setup_zpl" xml:space="preserve">
+    <value>USB : installez le pilote du fabricant ou « Generic / Text Only » et choisissez sa file d’attente. Réseau : saisissez l’adresse IP, port 9100. Plakette envoie le ZPL directement – aucun réglage de pilote particulier.</value>
+  </data>
+  <data name="PrinterUx_Setup_cab" xml:space="preserve">
+    <value>Réseau (port 9100) ou la file d’attente du pilote cab. Sur la carte de l’imprimante, choisissez le langage cab JScript et la famille avec votre largeur d’impression ; pour l’émulation ZPL, passez d’abord l’interface de l’imprimante en ZPL.</value>
+  </data>
+  <data name="PrinterUx_Setup_honeywell" xml:space="preserve">
+    <value>Réseau (port 9100) ou la file d’attente avec un pilote de données brutes. Choisissez DPL, ou la famille ZSim et réglez l’imprimante sur ZSim.</value>
+  </data>
+  <data name="PrinterUx_Setup_sato" xml:space="preserve">
+    <value>Réseau (port 9100) ou la file d’attente avec un pilote de données brutes. Choisissez SBPL, ou la famille SZPL si l’imprimante utilise son émulation ZPL.</value>
+  </data>
+  <data name="PrinterUx_Setup_toshiba" xml:space="preserve">
+    <value>Réglez l’imprimante sur son émulation ZPL, puis connectez-la par le réseau (port 9100) ou via une file d’attente avec un pilote de données brutes.</value>
+  </data>
+  <data name="PrinterUx_Setup_printronix" xml:space="preserve">
+    <value>Réglez l’imprimante sur ZGL, puis connectez-la par le réseau (port 9100) ou via une file d’attente avec un pilote de données brutes.</value>
+  </data>
+  <data name="PrinterUx_Setup_epl" xml:space="preserve">
+    <value>File d’attente USB avec le pilote du fabricant ou un pilote de données brutes, ou réseau port 9100 ; puis choisissez le langage EPL2 sur la carte de l’imprimante.</value>
+  </data>
+  <data name="PrinterUx_Setup_tspl" xml:space="preserve">
+    <value>File d’attente USB avec le pilote TSC (Plakette propose TSPL d’après son nom) ou réseau port 9100.</value>
+  </data>
+  <data name="PrinterUx_Setup_brothertd" xml:space="preserve">
+    <value>Passez l’imprimante en mode P-touch Template avec émulation ZPL II, puis connectez-la via une file d’attente USB ou le réseau (port 9100).</value>
+  </data>
+  <data name="PrinterUx_Setup_bixolon" xml:space="preserve">
+    <value>Réglez l’imprimante sur BPL-Z, puis connectez-la via une file d’attente USB ou le réseau (port 9100).</value>
+  </data>
+  <data name="PrinterUx_Setup_godex" xml:space="preserve">
+    <value>Laissez l’imprimante basculer automatiquement ou réglez-la sur GZPL, puis connectez-la via une file d’attente USB ou le réseau (port 9100).</value>
+  </data>
+  <data name="PrinterUx_Setup_citizen" xml:space="preserve">
+    <value>Réglez l’émulation de l’imprimante sur ZPL, puis connectez-la via une file d’attente USB ou le réseau (port 9100).</value>
+  </data>
+  <data name="PrinterUx_Setup_brotherql" xml:space="preserve">
+    <value>USB : installez le pilote Brother, puis choisissez sa file d’attente – un nom de pilote contenant « Brother QL » reçoit le langage Brother QL raster. QL-810W/820NWB aussi par le réseau, port 9100.</value>
+  </data>
+  <data name="PrinterUx_Setup_brotherpt" xml:space="preserve">
+    <value>USB : installez le pilote Brother, puis choisissez la file d’attente « Brother PT-P710BT » – Plakette la reconnaît et règle le langage et le profil. Insérez le ruban pour lequel vous concevez.</value>
+  </data>
+  <data name="PrinterUx_Setup_mobile" xml:space="preserve">
+    <value>Bluetooth ou USB comme file d’attente du système ou port série, ou par Wi-Fi sur le port 9100. Choisissez CPCL ou ZPL sur la carte de l’imprimante.</value>
+  </data>
+  <data name="PrinterUx_Setup_office" xml:space="preserve">
+    <value>Choisissez la file d’attente du système de l’imprimante. Plakette imprime via son pilote sous forme d’image, donc toute imprimante convient – pour les planches, choisissez la planche dans la configuration de l’étiquette.</value>
+  </data>
+  <data name="PrinterUx_Start_Text" xml:space="preserve">
+    <value>Pour quelle imprimante ? Choisissez votre imprimante ou son type – Plakette propose des formats adaptés et règle le langage d’imprimante.</value>
+  </data>
+  <data name="PrinterUx_Start_FormatText" xml:space="preserve">
+    <value>Choisissez un format adapté à cette imprimante ou saisissez vos propres dimensions.</value>
+  </data>
+  <data name="PrinterUx_Start_Skip" xml:space="preserve">
+    <value>Passer</value>
+  </data>
+  <data name="PrinterUx_Start_SkipTip" xml:space="preserve">
+    <value>Créer directement avec largeur, hauteur et résolution, comme avant</value>
+  </data>
+  <data name="PrinterUx_Start_ChoosePrinter" xml:space="preserve">
+    <value>Choisir l’imprimante</value>
+  </data>
+  <data name="PrinterUx_Start_MyPrinters" xml:space="preserve">
+    <value>Mes imprimantes</value>
+  </data>
+  <data name="PrinterUx_Start_AllTypes" xml:space="preserve">
+    <value>Tous les types d’imprimantes</value>
+  </data>
+  <data name="PrinterUx_Start_Unknown" xml:space="preserve">
+    <value>Je ne sais pas</value>
+  </data>
+  <data name="PrinterUx_Start_UnknownText" xml:space="preserve">
+    <value>Étiquette générale – choisissez la taille vous-même, l’imprimante plus tard.</value>
+  </data>
+  <data name="PrinterUx_Start_Back" xml:space="preserve">
+    <value>Autre imprimante</value>
+  </data>
+  <data name="PrinterUx_Start_FamilyChoice" xml:space="preserve">
+    <value>Fabricant et langage</value>
+  </data>
+  <data name="PrinterUx_Start_Tapes" xml:space="preserve">
+    <value>Largeur du ruban</value>
+  </data>
+  <data name="PrinterUx_Start_Continuous" xml:space="preserve">
+    <value>Ruban continu</value>
+  </data>
+  <data name="PrinterUx_Start_DieCut" xml:space="preserve">
+    <value>Étiquettes prédécoupées</value>
+  </data>
+  <data name="PrinterUx_Start_Formats" xml:space="preserve">
+    <value>Formats adaptés du catalogue d’étiquettes</value>
+  </data>
+  <data name="PrinterUx_Start_Sheets" xml:space="preserve">
+    <value>Planches d’étiquettes</value>
+  </data>
+  <data name="PrinterUx_Start_More" xml:space="preserve">
+    <value>Autres formats du catalogue</value>
+  </data>
+  <data name="PrinterUx_Start_MoreCount" xml:space="preserve">
+    <value>Autres formats du catalogue ({0})</value>
+  </data>
+  <data name="PrinterUx_Start_Length" xml:space="preserve">
+    <value>Longueur</value>
+  </data>
+  <data name="PrinterUx_Start_FixedDpi" xml:space="preserve">
+    <value>Imprime toujours à {0} ppp</value>
+  </data>
+  <data name="PrinterUx_Start_Summary" xml:space="preserve">
+    <value>Nouvelle étiquette {0} × {1} mm · {2} · {3}</value>
+  </data>
+  <data name="PrinterUx_Start_PrinterTip" xml:space="preserve">
+    <value>Nouvelle étiquette pour « {0} »</value>
+  </data>
+  <data name="PrinterUx_Format_Continuous" xml:space="preserve">
+    <value>{0}, continu</value>
+  </data>
+  <data name="PrinterUx_Format_BlackMark" xml:space="preserve">
+    <value>{0}, marque noire</value>
+  </data>
+  <data name="PrinterUx_Chip_Unknown" xml:space="preserve">
+    <value>Langage d’imprimante inconnu</value>
+  </data>
+  <data name="PrinterUx_Chip_Tip" xml:space="preserve">
+    <value>Cliquez pour changer le ruban, le support ou la longueur – ou ouvrir la configuration de l’étiquette.</value>
+  </data>
+  <data name="PrinterUx_Chip_Size" xml:space="preserve">
+    <value>{0} × {1} mm</value>
+  </data>
+  <data name="PrinterUx_Chip_Mm" xml:space="preserve">
+    <value>{0} mm</value>
+  </data>
+  <data name="PrinterUx_Chip_Length" xml:space="preserve">
+    <value>{0} mm de long</value>
+  </data>
+  <data name="PrinterUx_Chip_NoTape" xml:space="preserve">
+    <value>aucun ruban ne convient</value>
+  </data>
+  <data name="PrinterUx_Chip_NoMedium" xml:space="preserve">
+    <value>aucun support ne convient</value>
+  </data>
+  <data name="PrinterUx_Chip_TapeColor" xml:space="preserve">
+    <value>Couleur du ruban (affichage seul)</value>
+  </data>
+  <data name="PrinterUx_Chip_TapeColorNote" xml:space="preserve">
+    <value>L’impression est noire sur le ruban inséré.</value>
+  </data>
+  <data name="PrinterUx_Chip_Properties" xml:space="preserve">
+    <value>Imprimante et configuration de l’étiquette …</value>
+  </data>
+  <data name="PrinterUx_Chip_HistoryMedium" xml:space="preserve">
+    <value>Support : {0}</value>
+  </data>
+  <data name="PrinterUx_Chip_HistoryLength" xml:space="preserve">
+    <value>Changer la longueur</value>
+  </data>
+  <data name="PrinterUx_Add_Intro" xml:space="preserve">
+    <value>Quel type d’imprimante ? Plakette montre comment la connecter et ce qu’il faut.</value>
+  </data>
+  <data name="PrinterUx_Add_HowTo" xml:space="preserve">
+    <value>Comment la connecter</value>
+  </data>
+  <data name="PrinterUx_Add_Connections" xml:space="preserve">
+    <value>Connexions : {0}</value>
+  </data>
+  <data name="PrinterUx_Add_NetworkPreset" xml:space="preserve">
+    <value>Une imprimante réseau ajoutée maintenant reçoit le langage {0} et la famille « {1} ».</value>
+  </data>
+  <data name="PrinterUx_Add_GoSystem" xml:space="preserve">
+    <value>Choisir la file d’attente</value>
+  </data>
+  <data name="PrinterUx_Add_GoNetwork" xml:space="preserve">
+    <value>Saisir l’adresse réseau</value>
+  </data>
+  <data name="PrinterUx_Add_GoFile" xml:space="preserve">
+    <value>Imprimer dans un fichier</value>
+  </data>
+  <data name="PrinterUx_Added_Recognized" xml:space="preserve">
+    <value>{0} reconnue – langage {1} et famille « {2} » définis.</value>
+  </data>
+  <data name="PrinterUx_Added_Guided" xml:space="preserve">
+    <value>« {0} » configurée comme {1} – langage {2} et famille « {3} » définis.</value>
+  </data>
+  <data name="PrinterUx_Added_Default" xml:space="preserve">
+    <value>« {0} » ajoutée – aucune imprimante particulière reconnue, langage {1} défini. Le langage et la famille se changent sur la carte.</value>
+  </data>
+  <data name="PrinterUx_Added_File" xml:space="preserve">
+    <value>« {0} » ajoutée – Plakette écrit du {1} dans le fichier (d’après son extension).</value>
+  </data>
+  <data name="PrinterUx_Added_Close" xml:space="preserve">
+    <value>Masquer l’indication</value>
+  </data>
+  <data name="PrinterUx_Overview_Title" xml:space="preserve">
+    <value>Imprimantes prises en charge</value>
+  </data>
+  <data name="PrinterUx_Overview_Open" xml:space="preserve">
+    <value>Toutes les imprimantes prises en charge …</value>
+  </data>
+  <data name="PrinterUx_Overview_Intro" xml:space="preserve">
+    <value>Plakette imprime sans pilote particulier dans les langages propres des imprimantes – et sur toute autre imprimante via son pilote du système. Ni logos ni logiciel du fabricant : tout d’après la documentation publique.</value>
+  </data>
+  <data name="PrinterUx_Overview_ByType" xml:space="preserve">
+    <value>Par type d’imprimante</value>
+  </data>
+  <data name="PrinterUx_Overview_ByMaker" xml:space="preserve">
+    <value>Par fabricant</value>
+  </data>
+  <data name="PrinterUx_Overview_Language" xml:space="preserve">
+    <value>Langage</value>
+  </data>
+  <data name="PrinterUx_Overview_Media" xml:space="preserve">
+    <value>Support</value>
+  </data>
+  <data name="PrinterUx_Overview_Connection" xml:space="preserve">
+    <value>Connexion</value>
+  </data>
+  <data name="PrinterUx_Overview_Docs" xml:space="preserve">
+    <value>Documentation : imprimantes prises en charge</value>
+  </data>
+  <data name="PrinterUx_Overview_DocsShort" xml:space="preserve">
+    <value>Documentation</value>
+  </data>
+  <data name="PrinterUx_Overview_DocsFor" xml:space="preserve">
+    <value>Documentation de {0}</value>
+  </data>
+  <data name="PrinterUx_Overview_Close" xml:space="preserve">
+    <value>Fermer</value>
+  </data>
+  <data name="PrinterUx_Demo_PtouchName" xml:space="preserve">
+    <value>P-touch au guichet de service</value>
+  </data>
+  <data name="PrinterUx_Demo_QlName" xml:space="preserve">
+    <value>Brother QL bureau</value>
+  </data>
+  <data name="PrinterUx_Demo_TapeText" xml:space="preserve">
+    <value>Panneau A · Port 12</value>
+  </data>
+  <data name="PrinterUx_Demo_RollTitle" xml:space="preserve">
+    <value>Salle 2.14</value>
+  </data>
+  <data name="PrinterUx_Demo_RollText" xml:space="preserve">
+    <value>Armoire réseau</value>
+  </data>
+</root>

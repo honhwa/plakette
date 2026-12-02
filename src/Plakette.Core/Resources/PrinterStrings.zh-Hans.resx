@@ -1,0 +1,293 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <!-- Chinesisch, vereinfacht (zh-Hans): maschinell vorübersetzt (Claude, 2026-11-27), Fachbegriffe nach docs/glossary.csv.
+       NOCH NICHT GEGENGELESEN – vor dem ersten öffentlichen Release liest ein Muttersprachler jede Zeile gegen.
+       Schlüssel und Platzhalter wie in der englischen Datei; LocalizationTests prüft beides. -->
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Printers_Demo_Name" xml:space="preserve">
+    <value>演示打印机（文件）</value>
+  </data>
+  <data name="Printers_Kind_File" xml:space="preserve">
+    <value>文件</value>
+  </data>
+  <data name="Printers_Kind_Network" xml:space="preserve">
+    <value>网络</value>
+  </data>
+  <data name="Printers_Kind_System" xml:space="preserve">
+    <value>系统队列</value>
+  </data>
+  <data name="Printers_None" xml:space="preserve">
+    <value>无打印机</value>
+  </data>
+  <data name="Printers_Platform_Unsupported" xml:space="preserve">
+    <value>{0} 上无法通过系统队列打印。</value>
+  </data>
+  <data name="Printers_SetUp" xml:space="preserve">
+    <value>设置打印机</value>
+  </data>
+  <data name="Transport_Queue_Missing" xml:space="preserve">
+    <value>此打印机未设置系统队列。</value>
+  </data>
+  <data name="Transport_Network_InvalidAddress" xml:space="preserve">
+    <value>“{0}”不是有效的网络地址 – 请使用 主机、主机:端口 或 [IPv6]:端口，端口范围为 1 到 65535。</value>
+  </data>
+  <data name="Transport_Network_HostNotFound" xml:space="preserve">
+    <value>找不到打印机地址“{0}”（网络中没有此名称）。</value>
+  </data>
+  <data name="Transport_Network_Refused" xml:space="preserve">
+    <value>打印机 {0} 拒绝了连接 – 请检查地址和端口，以及打印机是否已开机。</value>
+  </data>
+  <data name="Transport_Network_Unreachable" xml:space="preserve">
+    <value>无法通过网络访问打印机 {0}。</value>
+  </data>
+  <data name="Transport_Network_Timeout" xml:space="preserve">
+    <value>打印机 {0} 未在 {1} 秒内响应。</value>
+  </data>
+  <data name="Transport_Network_ConnectionLost" xml:space="preserve">
+    <value>发送时与打印机 {0} 的连接中断。</value>
+  </data>
+  <data name="Transport_Network_Failed" xml:space="preserve">
+    <value>发送到打印机 {0} 失败：{1}（错误 {2}）。</value>
+  </data>
+  <data name="Transport_File_NoPath" xml:space="preserve">
+    <value>此打印机未设置文件路径。</value>
+  </data>
+  <data name="Transport_File_FolderMissing" xml:space="preserve">
+    <value>文件夹“{0}”不存在。</value>
+  </data>
+  <data name="Transport_File_IsLabelFile" xml:space="preserve">
+    <value>ZPL 绝不会写入 .plakette 标签文件（“{0}”）——请选择扩展名为 .zpl 的文件。</value>
+  </data>
+  <data name="Transport_File_Failed" xml:space="preserve">
+    <value>无法写入文件“{0}”：{1}</value>
+  </data>
+  <data name="Spooler_QueueNotFound" xml:space="preserve">
+    <value>系统队列“{0}”不存在（错误 {1}）。</value>
+  </data>
+  <data name="Spooler_AccessDenied" xml:space="preserve">
+    <value>拒绝访问系统队列“{0}”（错误 {1}）。</value>
+  </data>
+  <data name="Spooler_OpenFailed" xml:space="preserve">
+    <value>无法打开系统队列“{0}”：{1}（错误 {2}）。</value>
+  </data>
+  <data name="Spooler_ServiceNotRunning" xml:space="preserve">
+    <value>Windows 打印服务（Print Spooler）未运行——它可能已崩溃。请重新启动它（服务 › Print Spooler），但请先删除等待中的打印作业（文件夹 {0} 中的文件，需要管理员权限），否则这些作业会被再次打印。</value>
+  </data>
+  <data name="Spooler_StartFailed" xml:space="preserve">
+    <value>无法在“{0}”上启动打印作业：{1}（错误 {2}）。</value>
+  </data>
+  <data name="Spooler_WriteFailed" xml:space="preserve">
+    <value>发送到系统队列“{0}”失败：{1}（错误 {2}）。</value>
+  </data>
+  <data name="Spooler_EndFailed" xml:space="preserve">
+    <value>无法完成“{0}”上的打印作业：{1}（错误 {2}）。</value>
+  </data>
+  <data name="Spooler_ListFailed" xml:space="preserve">
+    <value>无法列出系统队列：{0}（错误 {1}）。</value>
+  </data>
+  <data name="Cups_NotInstalled" xml:space="preserve">
+    <value>{0} 上的系统队列需要 CUPS（未找到 lp 和 lpstat 命令）– 网络打印机和文件不需要它。</value>
+  </data>
+  <data name="Cups_StartFailed" xml:space="preserve">
+    <value>无法启动命令“{0}”：{1}</value>
+  </data>
+  <data name="Cups_Timeout" xml:space="preserve">
+    <value>命令“{0}”未在 {1} 秒内完成。</value>
+  </data>
+  <data name="Cups_SendFailed" xml:space="preserve">
+    <value>CUPS 未接受“{0}”的打印作业：{1}（退出代码 {2}）。</value>
+  </data>
+  <data name="Cups_ListFailed" xml:space="preserve">
+    <value>无法列出 CUPS 队列：{0}（退出代码 {1}）。</value>
+  </data>
+  <data name="Cups_NoDetails" xml:space="preserve">
+    <value>无更多详细信息</value>
+  </data>
+  <data name="Cups_InvalidQueueName" xml:space="preserve">
+    <value>“{0}”不是有效的 CUPS 队列名称。</value>
+  </data>
+  <data name="Cups_SchedulerNotRunning" xml:space="preserve">
+    <value>CUPS 打印服务（cupsd）未运行 – 启动后才能使用 {0} 上的系统队列。</value>
+  </data>
+  <data name="Transport_Network_ResetAfterSend" xml:space="preserve">
+    <value>打印机 {0} 在发送后重置了连接 – 无法确定作业是否已完整送达。重新打印前请先检查打印机。</value>
+  </data>
+  <data name="Printers_Section_List" xml:space="preserve">
+    <value>已设置的打印机</value>
+  </data>
+  <data name="Printers_Section_Add" xml:space="preserve">
+    <value>添加打印机</value>
+  </data>
+  <data name="Printers_Empty_Title" xml:space="preserve">
+    <value>尚未设置打印机</value>
+  </data>
+  <data name="Printers_Empty_Text" xml:space="preserve">
+    <value>请在下方添加系统队列、网络打印机或文件。Plakette 自行生成 ZPL – 无需打印机驱动程序。</value>
+  </data>
+  <data name="Printers_Name" xml:space="preserve">
+    <value>打印机名称</value>
+  </data>
+  <data name="Printers_NameTip" xml:space="preserve">
+    <value>在 Plakette 中显示的名称 – 按 Enter 键或离开该字段即可保存。</value>
+  </data>
+  <data name="Printers_NameEmpty" xml:space="preserve">
+    <value>打印机需要名称 – 已保留原名称。</value>
+  </data>
+  <data name="Printers_Default" xml:space="preserve">
+    <value>默认</value>
+  </data>
+  <data name="Printers_SetDefault" xml:space="preserve">
+    <value>设为默认</value>
+  </data>
+  <data name="Printers_SetDefaultTip" xml:space="preserve">
+    <value>未选择其他打印机时，Plakette 使用默认打印机打印；状态卡片中会显示它。</value>
+  </data>
+  <data name="Printers_DefaultSet" xml:space="preserve">
+    <value>“{0}”现在是默认打印机。</value>
+  </data>
+  <data name="Printers_Resolution" xml:space="preserve">
+    <value>分辨率</value>
+  </data>
+  <data name="Printers_Dpi" xml:space="preserve">
+    <value>{0} dpi</value>
+  </data>
+  <data name="Printers_Target" xml:space="preserve">
+    <value>{0} · {1}</value>
+  </data>
+  <data name="Printers_DpiMismatch" xml:space="preserve">
+    <value>标签按 {0} dpi 创建，打印机为 {1} dpi</value>
+  </data>
+  <data name="Printers_DpiMismatchTip" xml:space="preserve">
+    <value>打印使用标签的分辨率，因此在此打印机上尺寸会不同。可在设计器中更改分辨率（标签属性）。</value>
+  </data>
+  <data name="Printers_Test" xml:space="preserve">
+    <value>打印测试标签</value>
+  </data>
+  <data name="Printers_TestTip" xml:space="preserve">
+    <value>向此打印机发送一张固定的小测试标签（50 × 25 mm，{0} dpi）</value>
+  </data>
+  <data name="Printers_TestBusy" xml:space="preserve">
+    <value>正在打印…</value>
+  </data>
+  <data name="Printers_TestResult" xml:space="preserve">
+    <value>测试标签：{0}</value>
+  </data>
+  <data name="Printers_TestLabel_Title" xml:space="preserve">
+    <value>Plakette 测试标签</value>
+  </data>
+  <data name="Printers_TestLabel_Details" xml:space="preserve">
+    <value>{0} dpi · {1}</value>
+  </data>
+  <data name="Printers_Remove" xml:space="preserve">
+    <value>移除</value>
+  </data>
+  <data name="Printers_RemoveTip" xml:space="preserve">
+    <value>从打印机中移除“{0}”</value>
+  </data>
+  <data name="Printers_RemoveTitle" xml:space="preserve">
+    <value>移除打印机？</value>
+  </data>
+  <data name="Printers_RemoveQuestion" xml:space="preserve">
+    <value>“{0}”将从 Plakette 中已设置的打印机里移除。标签、文件和打印机本身不受影响。</value>
+  </data>
+  <data name="Printers_Removed" xml:space="preserve">
+    <value>已移除“{0}”。</value>
+  </data>
+  <data name="Printers_Added" xml:space="preserve">
+    <value>已添加“{0}”。</value>
+  </data>
+  <data name="Printers_AlreadySetUp" xml:space="preserve">
+    <value>“{0}”已设置为“{1}”。</value>
+  </data>
+  <data name="Printers_Add" xml:space="preserve">
+    <value>添加</value>
+  </data>
+  <data name="Printers_System_Text" xml:space="preserve">
+    <value>在操作系统中设置的打印机（Windows 后台打印程序或 CUPS）。Plakette 原样（原始数据）发送 ZPL。</value>
+  </data>
+  <data name="Printers_System_Choose" xml:space="preserve">
+    <value>选择系统队列</value>
+  </data>
+  <data name="Printers_System_Loading" xml:space="preserve">
+    <value>正在读取系统队列…</value>
+  </data>
+  <data name="Printers_System_Empty" xml:space="preserve">
+    <value>在此计算机上未找到系统队列。</value>
+  </data>
+  <data name="Printers_System_Refresh" xml:space="preserve">
+    <value>重新读取列表</value>
+  </data>
+  <data name="Printers_System_IsDefault" xml:space="preserve">
+    <value>{0}（系统默认）</value>
+  </data>
+  <data name="Printers_Network_Title" xml:space="preserve">
+    <value>网络打印机</value>
+  </data>
+  <data name="Printers_Network_Text" xml:space="preserve">
+    <value>具有自己网络连接的打印机。Plakette 通过 TCP 发送 ZPL，未指定其他端口时使用端口 9100。</value>
+  </data>
+  <data name="Printers_Network_Host" xml:space="preserve">
+    <value>主机名或 IP 地址</value>
+  </data>
+  <data name="Printers_Network_HostPlaceholder" xml:space="preserve">
+    <value>例如 192.168.1.50 或 printer.local</value>
+  </data>
+  <data name="Printers_Network_Port" xml:space="preserve">
+    <value>端口</value>
+  </data>
+  <data name="Printers_Network_HostMissing" xml:space="preserve">
+    <value>请输入打印机的主机名或 IP 地址。</value>
+  </data>
+  <data name="Printers_File_Title" xml:space="preserve">
+    <value>ZPL 文件</value>
+  </data>
+  <data name="Printers_File_Text" xml:space="preserve">
+    <value>将 ZPL 写入文件而不是打印机 – 用于测试或供其他程序使用。每次打印都会替换该文件。</value>
+  </data>
+  <data name="Printers_File_Path" xml:space="preserve">
+    <value>.zpl 文件的路径</value>
+  </data>
+  <data name="Printers_File_Browse" xml:space="preserve">
+    <value>浏览…</value>
+  </data>
+  <data name="Printers_File_DialogTitle" xml:space="preserve">
+    <value>选择 ZPL 输出文件</value>
+  </data>
+  <data name="Printers_File_SuggestedName" xml:space="preserve">
+    <value>labels.zpl</value>
+  </data>
+  <data name="Printers_File_PathMissing" xml:space="preserve">
+    <value>请输入 .zpl 文件的路径。</value>
+  </data>
+  <data name="Printers_File_PathInvalid" xml:space="preserve">
+    <value>“{0}”不是有效的文件路径。</value>
+  </data>
+  <data name="Printers_File_IsFolder" xml:space="preserve">
+    <value>“{0}”是文件夹 – 请输入文件路径，例如以“.zpl”结尾。</value>
+  </data>
+  <data name="Printers_Demo_PlatformName" xml:space="preserve">
+    <value>演示</value>
+  </data>
+  <data name="Printers_Demo_QueueShipping" xml:space="preserve">
+    <value>标签打印机 发货</value>
+  </data>
+  <data name="Printers_Demo_QueueStock" xml:space="preserve">
+    <value>标签打印机 仓库</value>
+  </data>
+  <data name="Printers_Demo_NoSend" xml:space="preserve">
+    <value>演示队列不会打印 – 它们仅用于屏幕截图。</value>
+  </data>
+  <data name="Printers_File_PathRelative" xml:space="preserve">
+    <value>“{0}”不是完整路径 – 请输入包含驱动器或以“/”开头的完整路径，例如通过“浏览”。</value>
+  </data>
+  <data name="Printers_Demo_NetworkName" xml:space="preserve">
+    <value>标签打印机 办公室</value>
+  </data>
+  <data name="Printers_TestCancelled" xml:space="preserve">
+    <value>测试标签已取消。其中一部分可能已发送到打印机。</value>
+  </data>
+</root>

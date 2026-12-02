@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<!-- MIME-Typ der Etikettdateien (Spezifikation §5) für shared-mime-info: im .deb unter
+     /usr/share/mime/packages/plakette.xml, mit install.sh unter ~/.local/share/mime/packages/plakette.xml -->
+<mime-info xmlns="http://www.freedesktop.org/standards/shared-mime-info">
+  <mime-type type="application/x-plakette+json">
+    <comment>Plakette label</comment>
+    <comment xml:lang="de">Plakette-Etikett</comment>
+    <comment xml:lang="es">Etiqueta de Plakette</comment>
+    <comment xml:lang="fr">Étiquette Plakette</comment>
+    <comment xml:lang="zh_CN">Plakette 标签</comment>
+    <sub-class-of type="application/json"/>
+    <glob pattern="*.plakette"/>
+    <icon name="plakette"/>
+  </mime-type>
+</mime-info>

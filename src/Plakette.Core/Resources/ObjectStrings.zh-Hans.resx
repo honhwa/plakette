@@ -1,0 +1,569 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <!-- Chinesisch, vereinfacht (zh-Hans): maschinell vorübersetzt (Claude, 2026-11-28), Fachbegriffe nach docs/glossary.csv.
+       NOCH NICHT GEGENGELESEN – vor dem ersten öffentlichen Release liest ein Muttersprachler jede Zeile gegen.
+       Schlüssel und Platzhalter wie in der englischen Datei; LocalizationTests prüft beides. -->
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Object_RichText_Overflow" xml:space="preserve">
+    <value>文本放不进框内。</value>
+  </data>
+  <data name="Object_ArcText_TooSmall" xml:space="preserve">
+    <value>弧形小于字体。</value>
+  </data>
+  <data name="Object_Polygon_TooFewPoints" xml:space="preserve">
+    <value>多边形至少需要 {0} 个点。</value>
+  </data>
+  <data name="Object_Symbol_Unknown" xml:space="preserve">
+    <value>库“{1}”中没有符号“{0}”。</value>
+  </data>
+  <data name="Object_Table_Empty" xml:space="preserve">
+    <value>表格至少需要一列和一行。</value>
+  </data>
+  <data name="Object_Table_TooManyCells" xml:space="preserve">
+    <value>第 {0} 行的单元格多于表格的空闲列。</value>
+  </data>
+  <data name="Object_Tag_NotYetPrinted" xml:space="preserve">
+    <value>此版本尚不能打印对象类型“{0}”。</value>
+  </data>
+  <data name="Object_Shape_NoStyle" xml:space="preserve">
+    <value>轮廓和填充均为“无”，对象将不可见。</value>
+  </data>
+  <data name="Object_Insert_RichTextClipboard" xml:space="preserve">
+    <value>来自剪贴板的富文本</value>
+  </data>
+  <data name="Object_SymbolLibrary_ghs" xml:space="preserve">
+    <value>GHS 危险象形图</value>
+  </data>
+  <data name="Object_SymbolLibrary_arrows" xml:space="preserve">
+    <value>箭头</value>
+  </data>
+  <data name="Object_SymbolLibrary_recycling" xml:space="preserve">
+    <value>回收</value>
+  </data>
+  <data name="Object_SymbolLibrary_packaging" xml:space="preserve">
+    <value>包装（搬运）</value>
+  </data>
+  <data name="Object_Symbol_ghs01" xml:space="preserve">
+    <value>GHS01 爆炸弹</value>
+  </data>
+  <data name="Object_Symbol_ghs02" xml:space="preserve">
+    <value>GHS02 火焰</value>
+  </data>
+  <data name="Object_Symbol_ghs03" xml:space="preserve">
+    <value>GHS03 圆圈上方火焰</value>
+  </data>
+  <data name="Object_Symbol_ghs04" xml:space="preserve">
+    <value>GHS04 气瓶</value>
+  </data>
+  <data name="Object_Symbol_ghs05" xml:space="preserve">
+    <value>GHS05 腐蚀</value>
+  </data>
+  <data name="Object_Symbol_ghs06" xml:space="preserve">
+    <value>GHS06 骷髅和交叉骨</value>
+  </data>
+  <data name="Object_Symbol_ghs07" xml:space="preserve">
+    <value>GHS07 感叹号</value>
+  </data>
+  <data name="Object_Symbol_ghs08" xml:space="preserve">
+    <value>GHS08 健康危害</value>
+  </data>
+  <data name="Object_Symbol_ghs09" xml:space="preserve">
+    <value>GHS09 环境</value>
+  </data>
+  <data name="Object_Symbol_arrow_up" xml:space="preserve">
+    <value>向上箭头</value>
+  </data>
+  <data name="Object_Symbol_arrow_right" xml:space="preserve">
+    <value>向右箭头</value>
+  </data>
+  <data name="Object_Symbol_arrow_down" xml:space="preserve">
+    <value>向下箭头</value>
+  </data>
+  <data name="Object_Symbol_arrow_left" xml:space="preserve">
+    <value>向左箭头</value>
+  </data>
+  <data name="Object_Symbol_arrow_up_down" xml:space="preserve">
+    <value>上下箭头</value>
+  </data>
+  <data name="Object_Symbol_arrow_left_right" xml:space="preserve">
+    <value>左右箭头</value>
+  </data>
+  <data name="Object_Symbol_recycling" xml:space="preserve">
+    <value>回收循环</value>
+  </data>
+  <data name="Object_Symbol_fragile" xml:space="preserve">
+    <value>易碎</value>
+  </data>
+  <data name="Object_Symbol_this_way_up" xml:space="preserve">
+    <value>此面向上</value>
+  </data>
+  <data name="Object_Symbol_keep_dry" xml:space="preserve">
+    <value>保持干燥</value>
+  </data>
+  <data name="Object_Insert_Arrow" xml:space="preserve">
+    <value>箭头</value>
+  </data>
+  <data name="Object_Insert_Symbol" xml:space="preserve">
+    <value>符号</value>
+  </data>
+  <data name="Object_Insert_TracingImage" xml:space="preserve">
+    <value>描摹底图…</value>
+  </data>
+  <data name="Object_LineStyle_None" xml:space="preserve">
+    <value>无</value>
+  </data>
+  <data name="Object_LineStyle_Solid" xml:space="preserve">
+    <value>实线</value>
+  </data>
+  <data name="Object_LineStyle_Dashed" xml:space="preserve">
+    <value>虚线</value>
+  </data>
+  <data name="Object_LineStyle_Dotted" xml:space="preserve">
+    <value>点线</value>
+  </data>
+  <data name="Object_LineStyle_DashDot" xml:space="preserve">
+    <value>点划线</value>
+  </data>
+  <data name="Object_LineStyle_DashDotDot" xml:space="preserve">
+    <value>双点划线</value>
+  </data>
+  <data name="Object_LineStyle_Erase" xml:space="preserve">
+    <value>清除（白色）</value>
+  </data>
+  <data name="Object_FillStyle_None" xml:space="preserve">
+    <value>无</value>
+  </data>
+  <data name="Object_FillStyle_Solid" xml:space="preserve">
+    <value>实心</value>
+  </data>
+  <data name="Object_FillStyle_Erase" xml:space="preserve">
+    <value>清除（不透明白色）</value>
+  </data>
+  <data name="Object_FillStyle_Gray25" xml:space="preserve">
+    <value>灰色 25%</value>
+  </data>
+  <data name="Object_FillStyle_Gray50" xml:space="preserve">
+    <value>灰色 50%</value>
+  </data>
+  <data name="Object_FillStyle_Gray75" xml:space="preserve">
+    <value>灰色 75%</value>
+  </data>
+  <data name="Object_FillStyle_HatchRightDiagonal" xml:space="preserve">
+    <value>右斜线填充</value>
+  </data>
+  <data name="Object_FillStyle_HatchLeftDiagonal" xml:space="preserve">
+    <value>左斜线填充</value>
+  </data>
+  <data name="Object_FillStyle_HatchVertical" xml:space="preserve">
+    <value>竖线填充</value>
+  </data>
+  <data name="Object_FillStyle_HatchHorizontal" xml:space="preserve">
+    <value>横线填充</value>
+  </data>
+  <data name="Object_FillStyle_HatchCross" xml:space="preserve">
+    <value>十字填充</value>
+  </data>
+  <data name="Object_FillStyle_HatchDiagonalCross" xml:space="preserve">
+    <value>斜十字填充</value>
+  </data>
+  <data name="Object_Arrow_None" xml:space="preserve">
+    <value>无</value>
+  </data>
+  <data name="Object_Arrow_Filled" xml:space="preserve">
+    <value>实心</value>
+  </data>
+  <data name="Object_Arrow_Open" xml:space="preserve">
+    <value>开放</value>
+  </data>
+  <data name="Object_AutoFit_None" xml:space="preserve">
+    <value>无</value>
+  </data>
+  <data name="Object_AutoFit_FontSize" xml:space="preserve">
+    <value>调整字号</value>
+  </data>
+  <data name="Object_AutoFit_FontScale" xml:space="preserve">
+    <value>调整字宽</value>
+  </data>
+  <data name="Object_AutoFit_Height" xml:space="preserve">
+    <value>高度适应内容</value>
+  </data>
+  <data name="Object_Contour_Rectangular" xml:space="preserve">
+    <value>直边</value>
+  </data>
+  <data name="Object_Contour_TopBevel" xml:space="preserve">
+    <value>顶部斜切</value>
+  </data>
+  <data name="Object_Contour_BottomBevel" xml:space="preserve">
+    <value>底部斜切</value>
+  </data>
+  <data name="Object_Contour_MiddleCut" xml:space="preserve">
+    <value>中间留空</value>
+  </data>
+  <data name="Object_Contour_TopCut" xml:space="preserve">
+    <value>顶部留空</value>
+  </data>
+  <data name="Object_Contour_BottomCut" xml:space="preserve">
+    <value>底部留空</value>
+  </data>
+  <data name="Object_Cell_Empty" xml:space="preserve">
+    <value>空</value>
+  </data>
+  <data name="Object_Props_Stroke" xml:space="preserve">
+    <value>线条</value>
+  </data>
+  <data name="Object_Props_Style" xml:space="preserve">
+    <value>轮廓和填充</value>
+  </data>
+  <data name="Object_Props_OutlineStyle" xml:space="preserve">
+    <value>轮廓样式</value>
+  </data>
+  <data name="Object_Props_OutlineColor" xml:space="preserve">
+    <value>轮廓颜色</value>
+  </data>
+  <data name="Object_Props_FillStyle" xml:space="preserve">
+    <value>填充样式</value>
+  </data>
+  <data name="Object_Props_FillColor" xml:space="preserve">
+    <value>填充颜色</value>
+  </data>
+  <data name="Object_Props_LineStyle" xml:space="preserve">
+    <value>线条样式</value>
+  </data>
+  <data name="Object_Props_LineColor" xml:space="preserve">
+    <value>颜色</value>
+  </data>
+  <data name="Object_Props_TextColor" xml:space="preserve">
+    <value>文本颜色</value>
+  </data>
+  <data name="Object_Props_ColorDefault" xml:space="preserve">
+    <value>黑色</value>
+  </data>
+  <data name="Object_Props_ColorInvalid" xml:space="preserve">
+    <value>请以 #RRGGBB 输入颜色（例如 #000000），或留空。</value>
+  </data>
+  <data name="Object_Props_ColorHint" xml:space="preserve">
+    <value>打印机为黑白打印：深色打印为黑色，浅色打印为白色。</value>
+  </data>
+  <data name="Object_Props_Angle" xml:space="preserve">
+    <value>角度</value>
+  </data>
+  <data name="Object_Props_DegreeUnit" xml:space="preserve">
+    <value>°</value>
+  </data>
+  <data name="Object_Props_StartX" xml:space="preserve">
+    <value>起点 X</value>
+  </data>
+  <data name="Object_Props_StartY" xml:space="preserve">
+    <value>起点 Y</value>
+  </data>
+  <data name="Object_Props_EndX" xml:space="preserve">
+    <value>终点 X</value>
+  </data>
+  <data name="Object_Props_EndY" xml:space="preserve">
+    <value>终点 Y</value>
+  </data>
+  <data name="Object_Props_LineHint" xml:space="preserve">
+    <value>在画布上拖动端点或圆形手柄；按住 Shift 以 15° 为步长。倾斜至少 30° 的线条由打印机作为斜线打印（^GD）。</value>
+  </data>
+  <data name="Object_Props_CornerRadius" xml:space="preserve">
+    <value>圆角半径</value>
+  </data>
+  <data name="Object_Props_CornerRadiusHint" xml:space="preserve">
+    <value>打印机按较短边一半的 1/8 为步长圆角。</value>
+  </data>
+  <data name="Object_Props_InverseHint" xml:space="preserve">
+    <value>反转其下方所有内容的黑白（打印机 ^FR）。重叠的反色区域会相互抵消。</value>
+  </data>
+  <data name="Object_Props_Closed" xml:space="preserve">
+    <value>闭合（可填充）</value>
+  </data>
+  <data name="Object_Props_Points" xml:space="preserve">
+    <value>点</value>
+  </data>
+  <data name="Object_Props_PointsHint" xml:space="preserve">
+    <value>每行一个点，格式为“x; y”，单位 {0}，从对象左上角量起。</value>
+  </data>
+  <data name="Object_Props_PointsInvalid" xml:space="preserve">
+    <value>请至少输入两个“x; y”格式的点（每行一个，不能为负）。</value>
+  </data>
+  <data name="Object_Props_Arrow" xml:space="preserve">
+    <value>箭头</value>
+  </data>
+  <data name="Object_Props_ArrowStart" xml:space="preserve">
+    <value>起点</value>
+  </data>
+  <data name="Object_Props_ArrowEnd" xml:space="preserve">
+    <value>终点</value>
+  </data>
+  <data name="Object_Props_ArrowSize" xml:space="preserve">
+    <value>箭头长度</value>
+  </data>
+  <data name="Object_Props_Frame" xml:space="preserve">
+    <value>框</value>
+  </data>
+  <data name="Object_Props_TextFit" xml:space="preserve">
+    <value>文本适应</value>
+  </data>
+  <data name="Object_Props_AutoFit" xml:space="preserve">
+    <value>自动适应</value>
+  </data>
+  <data name="Object_Props_MinFont" xml:space="preserve">
+    <value>最小字号</value>
+  </data>
+  <data name="Object_Props_MaxFont" xml:space="preserve">
+    <value>最大字号</value>
+  </data>
+  <data name="Object_Props_MaxFontDefault" xml:space="preserve">
+    <value>字高</value>
+  </data>
+  <data name="Object_Props_MinScale" xml:space="preserve">
+    <value>最小宽度</value>
+  </data>
+  <data name="Object_Props_MaxScale" xml:space="preserve">
+    <value>最大宽度</value>
+  </data>
+  <data name="Object_Props_SizeGroup" xml:space="preserve">
+    <value>大小组</value>
+  </data>
+  <data name="Object_Props_SizeGroupNone" xml:space="preserve">
+    <value>无</value>
+  </data>
+  <data name="Object_Props_SizeGroupHint" xml:space="preserve">
+    <value>组名相同的所有文本字段获得相同（最小）的大小。</value>
+  </data>
+  <data name="Object_Props_IgnoreOverflow" xml:space="preserve">
+    <value>忽略多余文本（截断而不报错）</value>
+  </data>
+  <data name="Object_Props_Boundaries" xml:space="preserve">
+    <value>边界</value>
+  </data>
+  <data name="Object_Props_ContourLeft" xml:space="preserve">
+    <value>左边界</value>
+  </data>
+  <data name="Object_Props_ContourRight" xml:space="preserve">
+    <value>右边界</value>
+  </data>
+  <data name="Object_Props_ContourWidth" xml:space="preserve">
+    <value>留空宽度</value>
+  </data>
+  <data name="Object_Props_ContourHeight" xml:space="preserve">
+    <value>留空高度</value>
+  </data>
+  <data name="Object_Props_BoundariesHint" xml:space="preserve">
+    <value>文本沿边界换行。设置边界后，文本字段作为图形打印。</value>
+  </data>
+  <data name="Object_Props_EditRichText" xml:space="preserve">
+    <value>编辑…</value>
+  </data>
+  <data name="Object_Props_PasteRtf" xml:space="preserve">
+    <value>粘贴 RTF</value>
+  </data>
+  <data name="Object_Props_RichSummary" xml:space="preserve">
+    <value>{0} 个段落：{1}</value>
+  </data>
+  <data name="Object_Props_Arc" xml:space="preserve">
+    <value>弧</value>
+  </data>
+  <data name="Object_Props_StartAngle" xml:space="preserve">
+    <value>起始角</value>
+  </data>
+  <data name="Object_Props_CharacterAngle" xml:space="preserve">
+    <value>字符角度</value>
+  </data>
+  <data name="Object_Props_CharacterSpacing" xml:space="preserve">
+    <value>字符间距</value>
+  </data>
+  <data name="Object_Props_Clockwise" xml:space="preserve">
+    <value>顺时针（文本在弧的上方）</value>
+  </data>
+  <data name="Object_Props_ArcHint" xml:space="preserve">
+    <value>0° 位于顶部。对齐方式将文本的开头、中间或结尾放在起始角处。作为图形打印。</value>
+  </data>
+  <data name="Object_Props_SymbolLibrary" xml:space="preserve">
+    <value>库</value>
+  </data>
+  <data name="Object_Props_Symbol" xml:space="preserve">
+    <value>符号</value>
+  </data>
+  <data name="Object_Props_SymbolHint" xml:space="preserve">
+    <value>为 Plakette 绘制的矢量符号；由于打印机单色打印，GHS 象形图使用黑色边框。作为图形打印。</value>
+  </data>
+  <data name="Object_Props_Columns" xml:space="preserve">
+    <value>列</value>
+  </data>
+  <data name="Object_Props_Rows" xml:space="preserve">
+    <value>行</value>
+  </data>
+  <data name="Object_Props_ColumnWidths" xml:space="preserve">
+    <value>列宽</value>
+  </data>
+  <data name="Object_Props_RowHeights" xml:space="preserve">
+    <value>行高</value>
+  </data>
+  <data name="Object_Props_SizesHint" xml:space="preserve">
+    <value>以“;”分隔，单位 {0}。</value>
+  </data>
+  <data name="Object_Props_SizesInvalid" xml:space="preserve">
+    <value>请为每列或每行输入一个尺寸，以“;”分隔。</value>
+  </data>
+  <data name="Object_Props_Borders" xml:space="preserve">
+    <value>边框</value>
+  </data>
+  <data name="Object_Props_InnerBorders" xml:space="preserve">
+    <value>单元格之间的线</value>
+  </data>
+  <data name="Object_Props_CellPadding" xml:space="preserve">
+    <value>单元格内边距</value>
+  </data>
+  <data name="Object_Props_Cell" xml:space="preserve">
+    <value>单元格</value>
+  </data>
+  <data name="Object_Props_CellRow" xml:space="preserve">
+    <value>行</value>
+  </data>
+  <data name="Object_Props_CellColumn" xml:space="preserve">
+    <value>列</value>
+  </data>
+  <data name="Object_Props_CellContent" xml:space="preserve">
+    <value>内容</value>
+  </data>
+  <data name="Object_Props_ColumnSpan" xml:space="preserve">
+    <value>跨列</value>
+  </data>
+  <data name="Object_Props_RowSpan" xml:space="preserve">
+    <value>跨行</value>
+  </data>
+  <data name="Object_Props_CellCovered" xml:space="preserve">
+    <value>此处没有单元格开始（空位或合并单元格的一部分）。</value>
+  </data>
+  <data name="Object_Props_CellHint" xml:space="preserve">
+    <value>单元格中的文本和条码与其他对象一样以原生方式打印；其位置相对于内边距内的单元格。</value>
+  </data>
+  <data name="Object_Props_Opacity" xml:space="preserve">
+    <value>不透明度</value>
+  </data>
+  <data name="Object_Props_TracingHint" xml:space="preserve">
+    <value>用于描摹的旧标签扫描件。以半透明显示，从不打印或导出。</value>
+  </data>
+  <data name="Object_Props_RfidWrite" xml:space="preserve">
+    <value>写入标签</value>
+  </data>
+  <data name="Object_Props_TagType" xml:space="preserve">
+    <value>标签类型</value>
+  </data>
+  <data name="Object_Props_PrinterSetting" xml:space="preserve">
+    <value>打印机设置</value>
+  </data>
+  <data name="Object_Props_RfidBank" xml:space="preserve">
+    <value>存储区</value>
+  </data>
+  <data name="Object_Props_RfidData" xml:space="preserve">
+    <value>数据</value>
+  </data>
+  <data name="Object_Props_TagHint" xml:space="preserve">
+    <value>标签在标签纸上不可见。字段：{0}。此版本的 Plakette 打印时尚不写入 RFID 标签。</value>
+  </data>
+  <data name="Object_Props_NfcData" xml:space="preserve">
+    <value>NDEF 数据（十六进制）</value>
+  </data>
+  <data name="Object_Props_NfcLock" xml:space="preserve">
+    <value>写入后永久锁定标签</value>
+  </data>
+  <data name="Object_Props_NfcHint" xml:space="preserve">
+    <value>标签在标签纸上不可见。此版本的 Plakette 打印时尚不写入 NFC 标签。</value>
+  </data>
+  <data name="Object_Editor_Title" xml:space="preserve">
+    <value>编辑富文本</value>
+  </data>
+  <data name="Object_Editor_Bold" xml:space="preserve">
+    <value>粗体</value>
+  </data>
+  <data name="Object_Editor_BoldShort" xml:space="preserve">
+    <value>B</value>
+  </data>
+  <data name="Object_Editor_Italic" xml:space="preserve">
+    <value>斜体</value>
+  </data>
+  <data name="Object_Editor_ItalicShort" xml:space="preserve">
+    <value>I</value>
+  </data>
+  <data name="Object_Editor_Underline" xml:space="preserve">
+    <value>下划线</value>
+  </data>
+  <data name="Object_Editor_UnderlineShort" xml:space="preserve">
+    <value>U</value>
+  </data>
+  <data name="Object_Editor_Strikeout" xml:space="preserve">
+    <value>删除线</value>
+  </data>
+  <data name="Object_Editor_StrikeoutShort" xml:space="preserve">
+    <value>S</value>
+  </data>
+  <data name="Object_Editor_Font" xml:space="preserve">
+    <value>字体</value>
+  </data>
+  <data name="Object_Editor_Size" xml:space="preserve">
+    <value>字号（磅）</value>
+  </data>
+  <data name="Object_Editor_SizeUnit" xml:space="preserve">
+    <value>大小（磅）</value>
+  </data>
+  <data name="Object_Editor_Color" xml:space="preserve">
+    <value>颜色</value>
+  </data>
+  <data name="Object_Editor_Alignment" xml:space="preserve">
+    <value>对齐</value>
+  </data>
+  <data name="Object_Editor_LineSpacing" xml:space="preserve">
+    <value>附加行距（毫米）</value>
+  </data>
+  <data name="Object_Editor_LineSpacingUnit" xml:space="preserve">
+    <value>行距（毫米）</value>
+  </data>
+  <data name="Object_Editor_PasteRtf" xml:space="preserve">
+    <value>粘贴 RTF</value>
+  </data>
+  <data name="Object_Editor_Find" xml:space="preserve">
+    <value>查找</value>
+  </data>
+  <data name="Object_Editor_Replace" xml:space="preserve">
+    <value>替换为</value>
+  </data>
+  <data name="Object_Editor_MatchCase" xml:space="preserve">
+    <value>区分大小写</value>
+  </data>
+  <data name="Object_Editor_FindNext" xml:space="preserve">
+    <value>查找下一个</value>
+  </data>
+  <data name="Object_Editor_ReplaceOne" xml:space="preserve">
+    <value>替换</value>
+  </data>
+  <data name="Object_Editor_ReplaceAll" xml:space="preserve">
+    <value>全部替换</value>
+  </data>
+  <data name="Object_Editor_NotFound" xml:space="preserve">
+    <value>未找到。</value>
+  </data>
+  <data name="Object_Editor_Replaced" xml:space="preserve">
+    <value>已替换：{0}</value>
+  </data>
+  <data name="Object_Editor_NoRtf" xml:space="preserve">
+    <value>剪贴板中没有文本。</value>
+  </data>
+  <data name="Object_Editor_Text" xml:space="preserve">
+    <value>文本</value>
+  </data>
+  <data name="Object_Editor_Preview" xml:space="preserve">
+    <value>预览（与打印相同）</value>
+  </data>
+  <data name="Object_Editor_Apply" xml:space="preserve">
+    <value>应用</value>
+  </data>
+  <data name="Object_Editor_Cancel" xml:space="preserve">
+    <value>取消</value>
+  </data>
+</root>

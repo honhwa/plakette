@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <!-- Chinesisch, vereinfacht (zh-Hans): maschinell vorübersetzt (Claude, 2026-12-01), Fachbegriffe nach docs/glossary.csv.
+       NOCH NICHT GEGENGELESEN – vor dem ersten öffentlichen Release liest ein Muttersprachler jede Zeile gegen.
+       Schlüssel und Platzhalter wie in der englischen Datei; LocalizationTests prüft beides. -->
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Live_Protocol_Invalid" xml:space="preserve">
+    <value>实时连接发送了无效的消息。</value>
+  </data>
+  <data name="Live_Error_NoApp" xml:space="preserve">
+    <value>未找到已开启实时连接的正在运行的 Plakette。请启动 Plakette，并在“设置 › AI 助手”中开启实时连接。</value>
+  </data>
+  <data name="Live_Error_InstanceUnknown" xml:space="preserve">
+    <value>没有正在运行的 Plakette 应用“{0}”。正在运行：{1}。</value>
+  </data>
+  <data name="Live_Error_SeveralInstances" xml:space="preserve">
+    <value>有多个 Plakette 应用正在运行（{0}）。请通过 instance 选择一个（参见 live_status）。</value>
+  </data>
+  <data name="Live_Error_OtherInstance" xml:space="preserve">
+    <value>实时连接的是 Plakette“{1}”，而不是“{0}”。请先用 live_connect 连接到“{0}”。</value>
+  </data>
+  <data name="Live_Error_Unreachable" xml:space="preserve">
+    <value>正在运行的 Plakette 未在实时连接上响应（或已有其他 AI 助手与其连接）。请用 live_connect 重试。</value>
+  </data>
+  <data name="Live_Error_Lost" xml:space="preserve">
+    <value>与 Plakette 的实时连接已结束（在 Plakette 中断开、已关闭或 Plakette 已退出）。请用 live_connect 重新连接。</value>
+  </data>
+  <data name="Live_Denied_Token" xml:space="preserve">
+    <value>Plakette 拒绝了连接：令牌不匹配。</value>
+  </data>
+  <data name="Live_Denied_Process" xml:space="preserve">
+    <value>Plakette 拒绝了连接：对方不是本计算机上同一用户的这个 Plakette 程序。</value>
+  </data>
+  <data name="Live_Denied_Server" xml:space="preserve">
+    <value>未使用该实时连接：其背后的程序不是其文件中所列的该用户的 Plakette 应用。未发送任何内容。</value>
+  </data>
+  <data name="Live_Denied_Hello" xml:space="preserve">
+    <value>Plakette 拒绝了连接：连接必须以 hello 开始。</value>
+  </data>
+  <data name="Live_Denied_Version" xml:space="preserve">
+    <value>Plakette 拒绝了连接：协议版本不匹配。请为 MCP 服务器使用正在运行的应用的 Plakette.exe。</value>
+  </data>
+  <data name="Live_Denied_User" xml:space="preserve">
+    <value>用户未在 Plakette 中允许该连接。</value>
+  </data>
+  <data name="Live_Denied_Timeout" xml:space="preserve">
+    <value>{0} 秒内无人在 Plakette 中允许该连接，因此已被拒绝。</value>
+  </data>
+  <data name="Live_Busy_Dialog" xml:space="preserve">
+    <value>Plakette 正在显示对话框。请在其关闭后重试。</value>
+  </data>
+  <data name="Live_Busy_Gesture" xml:space="preserve">
+    <value>用户正在设计器中用鼠标移动内容。请稍后重试。</value>
+  </data>
+  <data name="Live_Busy_Revision" xml:space="preserve">
+    <value>Plakette 中的标签修订号为 {0}，而不是 {1}：它已被更改。请重新读取（label_get，document 为 "live"）。</value>
+  </data>
+  <data name="Live_Busy_Password" xml:space="preserve">
+    <value>Plakette 中打开了密码对话框。在其显示期间不提供窗口图像。</value>
+  </data>
+  <data name="Live_Protected" xml:space="preserve">
+    <value>Plakette 中打开的标签受保护或已锁定编辑（密码保护、库）；AI 助手只能读取它。</value>
+  </data>
+  <data name="Live_Edit_Remote" xml:space="preserve">
+    <value>该更改引用了其他不受信任计算机上的文件（{0}）。Plakette 不会采用（如果该计算机可信，请将其添加到 files.trustedHosts）。</value>
+  </data>
+  <data name="Live_Open_Remote" xml:space="preserve">
+    <value>该标签引用了其他不受信任计算机上的文件（{0}）。AI 助手不得在 Plakette 中打开它；如果您信任它，请自行打开。</value>
+  </data>
+  <data name="Live_Open_Failed" xml:space="preserve">
+    <value>Plakette 无法打开“{0}”（请参见 Plakette 中的消息）。</value>
+  </data>
+  <data name="Live_Save_Failed" xml:space="preserve">
+    <value>Plakette 无法保存“{0}”（请参见 Plakette 中的消息）。</value>
+  </data>
+  <data name="Live_Save_NoPath" xml:space="preserve">
+    <value>Plakette 中的标签还没有文件。请提供 path（可写入的文件夹中的 .plakette 文件）。</value>
+  </data>
+  <data name="Live_Page_Unknown" xml:space="preserve">
+    <value>未知页面“{0}”。可用：{1}。</value>
+  </data>
+  <data name="Live_Label_Unknown" xml:space="preserve">
+    <value>文件中没有标签 {0}（共有 {1} 个；第一个为 0）。</value>
+  </data>
+  <data name="Live_Capture_CanvasHidden" xml:space="preserve">
+    <value>设计区域未显示。请先显示设计器（live_show，page 为 "designer"）。</value>
+  </data>
+  <data name="Live_Capture_Target" xml:space="preserve">
+    <value>未知目标“{0}”。可用：window、canvas。</value>
+  </data>
+  <data name="Live_Capture_TooLarge" xml:space="preserve">
+    <value>窗口图像有 {0} 字节，超过 {1}。请用 maxPx 请求更小的图像。</value>
+  </data>
+  <data name="Live_EditPrefix" xml:space="preserve">
+    <value>AI：{0}</value>
+  </data>
+  <data name="Live_EditDefault" xml:space="preserve">
+    <value>更改标签</value>
+  </data>
+  <data name="Live_Notice_Edited" xml:space="preserve">
+    <value>{0}（撤消：Ctrl+Z）</value>
+  </data>
+  <data name="Live_Notice_EditedMac" xml:space="preserve">
+    <value>{0}（撤消：⌘Z）</value>
+  </data>
+  <data name="Live_Notice_Disconnected" xml:space="preserve">
+    <value>AI 助手已断开连接。</value>
+  </data>
+  <data name="Live_Notice_Idle" xml:space="preserve">
+    <value>AI 助手在 30 分钟未使用后已断开连接。</value>
+  </data>
+  <data name="Live_Notice_NotOffered" xml:space="preserve">
+    <value>未提供 AI 助手的实时连接：无法安全地创建文件夹“{0}”。</value>
+  </data>
+  <data name="Live_Indicator_Connected" xml:space="preserve">
+    <value>AI 已连接 – {0}</value>
+  </data>
+  <data name="Live_Indicator_Disconnect" xml:space="preserve">
+    <value>断开连接</value>
+  </data>
+  <data name="Live_Indicator_Tip" xml:space="preserve">
+    <value>AI 助手可以读取和更改打开的标签、切换页面并截取此窗口的图像。每项更改都可以撤消（Ctrl+Z）。点击“断开连接”即可结束。</value>
+  </data>
+  <data name="Live_Consent_Title" xml:space="preserve">
+    <value>允许 AI 助手？</value>
+  </data>
+  <data name="Live_Consent_Text" xml:space="preserve">
+    <value>{0} 想要操作 Plakette：读取和更改打开的标签、切换页面、截取此窗口的图像。</value>
+  </data>
+  <data name="Live_Consent_Hint" xml:space="preserve">
+    <value>仅当这是您自己发起的时才允许。该许可随连接结束而失效，且不会被记住。若 {0} 秒内无应答，请求将被拒绝。</value>
+  </data>
+  <data name="Live_Consent_Allow" xml:space="preserve">
+    <value>允许本次会话</value>
+  </data>
+  <data name="Live_Consent_Deny" xml:space="preserve">
+    <value>拒绝</value>
+  </data>
+  <data name="Live_Settings_Section" xml:space="preserve">
+    <value>AI 助手</value>
+  </data>
+  <data name="Live_Settings_Note" xml:space="preserve">
+    <value>Claude Code 等 AI 助手通过 MCP 服务器 Plakette.exe mcp 操作 Plakette。这些开关是防护栏，而不是安全边界：能够运行程序的助手也可以调用命令行。</value>
+  </data>
+  <data name="Live_Settings_Enabled" xml:space="preserve">
+    <value>允许 AI 助手</value>
+  </data>
+  <data name="Live_Settings_EnabledDesc" xml:space="preserve">
+    <value>关闭：AI 助手的所有请求都会被拒绝，实时连接也会关闭。</value>
+  </data>
+  <data name="Live_Settings_Live" xml:space="preserve">
+    <value>与此应用的实时连接</value>
+  </data>
+  <data name="Live_Settings_LiveDesc" xml:space="preserve">
+    <value>每次经您允许后，AI 助手可以连接到正在运行的 Plakette：读取和更改打开的标签（每项更改为一个撤消步骤）、切换页面、截取此窗口的图像。关闭会结束连接。</value>
+  </data>
+  <data name="Live_Settings_AllowWrite" xml:space="preserve">
+    <value>保存和导出</value>
+  </data>
+  <data name="Live_Settings_AllowWriteDesc" xml:space="preserve">
+    <value>AI 助手可以保存标签和导出文件，但仅限于可写入的文件夹。</value>
+  </data>
+  <data name="Live_Settings_Folders" xml:space="preserve">
+    <value>可写入的文件夹</value>
+  </data>
+  <data name="Live_Settings_FoldersDesc" xml:space="preserve">
+    <value>AI 助手唯一可以写入的文件夹。</value>
+  </data>
+  <data name="Live_Settings_FoldersDefault" xml:space="preserve">
+    <value>未设置：标签文件夹（如已设置）、plakette-ki 文件夹以及 Claude Code 的项目文件夹。</value>
+  </data>
+  <data name="Live_Settings_FolderAdd" xml:space="preserve">
+    <value>添加文件夹</value>
+  </data>
+  <data name="Live_Settings_FolderRemove" xml:space="preserve">
+    <value>移除</value>
+  </data>
+  <data name="Live_Settings_ReadData" xml:space="preserve">
+    <value>读取数据库内容</value>
+  </data>
+  <data name="Live_Settings_ReadDataDesc" xml:space="preserve">
+    <value>AI 助手可以读取数据库中的记录以及链接文件的文本（预览、数据、打印）。</value>
+  </data>
+  <data name="Live_Settings_AllowPrint" xml:space="preserve">
+    <value>打印</value>
+  </data>
+  <data name="Live_Settings_AllowPrintDesc" xml:space="preserve">
+    <value>AI 助手可以打印并查询打印机状态。在 MCP 服务器重新启动后生效（在 Claude Code 中：/mcp）。</value>
+  </data>
+  <data name="Live_Settings_MaxQuantity" xml:space="preserve">
+    <value>每次打印的最大标签数</value>
+  </data>
+  <data name="Live_Settings_MaxQuantityDesc" xml:space="preserve">
+    <value>通过 AI 助手进行一次打印的标签数：数量 × 份数；对于带记录的标签，为该记录的标签数 × 份数。</value>
+  </data>
+  <data name="Live_Settings_Setup" xml:space="preserve">
+    <value>在 Claude Code 中设置</value>
+  </data>
+  <data name="Live_Settings_SetupDesc" xml:space="preserve">
+    <value>在终端中运行一次该命令，或将该片段放入项目的 .mcp.json 中。Plakette 本身不会更改任何配置。</value>
+  </data>
+  <data name="Live_Settings_Copy" xml:space="preserve">
+    <value>复制</value>
+  </data>
+  <data name="Live_Settings_Copied" xml:space="preserve">
+    <value>说明已复制到剪贴板。</value>
+  </data>
+  <data name="Live_Settings_Privacy" xml:space="preserve">
+    <value>隐私：Plakette 本身不发送任何内容，也没有 AI 服务的密钥。AI 助手读取的内容（标签、此窗口的图像）会通过助手发送给其提供商，对于 Claude Code 即发送给 Anthropic。</value>
+  </data>
+</root>

@@ -1,0 +1,88 @@
+{
+  "formatVersion": 2,
+  "labels": [
+    {
+      "description": "Sample: pipe marker 200 × 40 mm – medium and flow direction",
+      "setup": {
+        "widthMm": 200,
+        "heightMm": 40
+      },
+      "variables": [
+        {
+          "type": "prompt",
+          "name": "Medium",
+          "prompt": "Medium",
+          "defaultValue": "COMPRESSED AIR 8 bar",
+          "required": true,
+          "maxLength": 30
+        },
+        {
+          "type": "prompt",
+          "name": "Flow",
+          "prompt": "Flow to the right (yes/no)",
+          "defaultValue": "yes",
+          "choices": [
+            "yes",
+            "no"
+          ]
+        }
+      ],
+      "pages": [
+        {
+          "items": [
+            {
+              "type": "rectangle",
+              "id": "71000001",
+              "name": "Band",
+              "x": 0,
+              "y": 0,
+              "widthMm": 200,
+              "heightMm": 40,
+              "thicknessMm": 2
+            },
+            {
+              "type": "symbol",
+              "id": "71000002",
+              "name": "Flow right",
+              "x": 170,
+              "y": 7,
+              "library": "arrows",
+              "symbolId": "arrow-right",
+              "widthMm": 26,
+              "heightMm": 26,
+              "condition": {
+                "left": "{Flow}",
+                "right": "yes"
+              }
+            },
+            {
+              "type": "symbol",
+              "id": "71000003",
+              "name": "Flow left",
+              "x": 4,
+              "y": 7,
+              "library": "arrows",
+              "symbolId": "arrow-left",
+              "widthMm": 26,
+              "heightMm": 26,
+              "condition": {
+                "left": "{Flow}",
+                "right": "no"
+              }
+            },
+            {
+              "type": "text",
+              "id": "71000004",
+              "name": "Medium",
+              "x": 34,
+              "y": 12,
+              "content": "{Medium}",
+              "fontHeightMm": 14,
+              "bold": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

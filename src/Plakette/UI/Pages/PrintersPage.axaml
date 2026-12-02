@@ -1,0 +1,126 @@
+<!-- SPDX-License-Identifier: MIT -->
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:l="clr-namespace:Plakette.Core.Resources;assembly=Plakette.Core"
+             x:Class="Plakette.UI.Pages.PrintersPage">
+    <ScrollViewer x:Name="Scroller" Classes="page">
+        <StackPanel MaxWidth="1000">
+
+            <!-- ========== Eingerichtete Drucker ========== -->
+            <TextBlock Text="{x:Static l:PrinterStrings.Printers_Section_List}" Classes="section" Margin="2,0,0,8"/>
+            <Border x:Name="EmptyCard" Classes="card" Padding="20,16" IsVisible="False">
+                <Grid ColumnDefinitions="Auto,*">
+                    <TextBlock Text="&#xE7F4;" Classes="icon" FontSize="22" Margin="0,2,16,0" VerticalAlignment="Top"
+                               Foreground="{DynamicResource AccentTextFillColorPrimaryBrush}"/>
+                    <StackPanel Grid.Column="1">
+                        <TextBlock Text="{x:Static l:PrinterStrings.Printers_Empty_Title}" Classes="bodyStrong"/>
+                        <TextBlock Text="{x:Static l:PrinterStrings.Printers_Empty_Text}" Classes="caption" FontSize="13" Margin="0,2,0,0"/>
+                    </StackPanel>
+                </Grid>
+            </Border>
+            <StackPanel x:Name="PrinterList"/>
+            <!-- C15: was beim Hinzufügen erkannt wurde (UI/PrinterUx/PrintersPage.PrinterUx.cs) -->
+            <StackPanel x:Name="AddedHintHost"/>
+
+            <!-- ========== Hinzufügen ========== -->
+            <TextBlock Text="{x:Static l:PrinterStrings.Printers_Section_Add}" Classes="section"/>
+            <!-- C15: Kacheln je Druckerart – wie verbunden wird und was Plakette braucht (UI/PrinterUx/PrintersPage.PrinterUx.cs) -->
+            <StackPanel x:Name="AddGuideHost" Margin="0,0,0,10"/>
+
+            <!-- System-Warteschlange (Windows-Spooler, CUPS) -->
+            <Border Classes="card">
+                <Grid ColumnDefinitions="Auto,*">
+                    <TextBlock Text="&#xE7F4;" Classes="icon" FontSize="18" Margin="2,2,18,0" VerticalAlignment="Top"/>
+                    <StackPanel Grid.Column="1">
+                        <TextBlock Text="{x:Static l:PrinterStrings.Printers_Kind_System}" Classes="body"/>
+                        <TextBlock Text="{x:Static l:PrinterStrings.Printers_System_Text}" Classes="caption" Margin="0,2,0,0"/>
+                        <Grid ColumnDefinitions="*,Auto,Auto" Margin="0,10,0,0">
+                            <ComboBox x:Name="QueueBox" HorizontalAlignment="Stretch"
+                                      PlaceholderText="{x:Static l:PrinterStrings.Printers_System_Choose}"
+                                      AutomationProperties.Name="{x:Static l:PrinterStrings.Printers_System_Choose}"/>
+                            <Button x:Name="RefreshButton" Grid.Column="1" Classes="ghost" Margin="8,0,0,0" Click="Refresh_Click"
+                                    ToolTip.Tip="{x:Static l:PrinterStrings.Printers_System_Refresh}"
+                                    AutomationProperties.Name="{x:Static l:PrinterStrings.Printers_System_Refresh}">
+                                <TextBlock Text="&#xE72C;" Classes="icon" FontSize="14"/>
+                            </Button>
+                            <Button x:Name="AddSystemButton" Grid.Column="2" Margin="8,0,0,0" Click="AddSystem_Click"
+                                    AutomationProperties.Name="{x:Static l:PrinterStrings.Printers_Add}">
+                                <StackPanel Orientation="Horizontal">
+                                    <TextBlock Text="&#xE710;" Classes="glyph"/>
+                                    <TextBlock Text="{x:Static l:PrinterStrings.Printers_Add}" VerticalAlignment="Center"/>
+                                </StackPanel>
+                            </Button>
+                        </Grid>
+                        <Grid x:Name="QueueHint" ColumnDefinitions="Auto,*" Margin="0,8,0,0" IsVisible="False">
+                            <TextBlock x:Name="QueueHintIcon" Text="&#xE946;" Classes="icon" FontSize="13" Margin="0,0,8,0" VerticalAlignment="Top"
+                                       Foreground="{DynamicResource AccentTextFillColorPrimaryBrush}"/>
+                            <TextBlock x:Name="QueueHintText" Grid.Column="1" Classes="caption" FontSize="13"/>
+                        </Grid>
+                    </StackPanel>
+                </Grid>
+            </Border>
+
+            <!-- Netzwerkdrucker (TCP, Standard-Port 9100) -->
+            <Border Classes="card">
+                <Grid ColumnDefinitions="Auto,*">
+                    <TextBlock Text="&#xE71B;" Classes="icon" FontSize="18" Margin="2,2,18,0" VerticalAlignment="Top"/>
+                    <StackPanel Grid.Column="1">
+                        <TextBlock Text="{x:Static l:PrinterStrings.Printers_Network_Title}" Classes="body"/>
+                        <TextBlock Text="{x:Static l:PrinterStrings.Printers_Network_Text}" Classes="caption" Margin="0,2,0,0"/>
+                        <Grid ColumnDefinitions="*,Auto,Auto" RowDefinitions="Auto,Auto" Margin="0,10,0,0">
+                            <TextBlock Text="{x:Static l:PrinterStrings.Printers_Network_Host}" Classes="caption" Margin="0,0,0,4"/>
+                            <TextBlock Grid.Column="1" Text="{x:Static l:PrinterStrings.Printers_Network_Port}" Classes="caption" Margin="8,0,0,4"/>
+                            <TextBox x:Name="HostBox" Grid.Row="1" HorizontalAlignment="Stretch"
+                                     PlaceholderText="{x:Static l:PrinterStrings.Printers_Network_HostPlaceholder}"
+                                     AutomationProperties.Name="{x:Static l:PrinterStrings.Printers_Network_Host}"/>
+                            <TextBox x:Name="PortBox" Grid.Row="1" Grid.Column="1" Width="96" Margin="8,0,0,0" PlaceholderText="9100"
+                                     AutomationProperties.Name="{x:Static l:PrinterStrings.Printers_Network_Port}"/>
+                            <Button x:Name="AddNetworkButton" Grid.Row="1" Grid.Column="2" Margin="8,0,0,0" Click="AddNetwork_Click"
+                                    AutomationProperties.Name="{x:Static l:PrinterStrings.Printers_Add}">
+                                <StackPanel Orientation="Horizontal">
+                                    <TextBlock Text="&#xE710;" Classes="glyph"/>
+                                    <TextBlock Text="{x:Static l:PrinterStrings.Printers_Add}" VerticalAlignment="Center"/>
+                                </StackPanel>
+                            </Button>
+                        </Grid>
+                        <TextBlock x:Name="NetworkError" Classes="caption" FontSize="13" Margin="0,8,0,0" IsVisible="False"
+                                   Foreground="{DynamicResource SystemFillColorCriticalBrush}"/>
+                    </StackPanel>
+                </Grid>
+            </Border>
+
+            <!-- Datei (.zpl) -->
+            <Border Classes="card">
+                <Grid ColumnDefinitions="Auto,*">
+                    <TextBlock Text="&#xE8A5;" Classes="icon" FontSize="18" Margin="2,2,18,0" VerticalAlignment="Top"/>
+                    <StackPanel Grid.Column="1">
+                        <TextBlock Text="{x:Static l:PrinterStrings.Printers_File_Title}" Classes="body"/>
+                        <TextBlock Text="{x:Static l:PrinterStrings.Printers_File_Text}" Classes="caption" Margin="0,2,0,0"/>
+                        <Grid ColumnDefinitions="*,Auto,Auto" Margin="0,10,0,0">
+                            <TextBox x:Name="PathBox" HorizontalAlignment="Stretch"
+                                     PlaceholderText="{x:Static l:PrinterStrings.Printers_File_Path}"
+                                     AutomationProperties.Name="{x:Static l:PrinterStrings.Printers_File_Path}"/>
+                            <Button x:Name="BrowseButton" Grid.Column="1" Margin="8,0,0,0" Click="Browse_Click">
+                                <StackPanel Orientation="Horizontal">
+                                    <TextBlock Text="&#xE838;" Classes="glyph"/>
+                                    <TextBlock Text="{x:Static l:PrinterStrings.Printers_File_Browse}" VerticalAlignment="Center"/>
+                                </StackPanel>
+                            </Button>
+                            <Button x:Name="AddFileButton" Grid.Column="2" Margin="8,0,0,0" Click="AddFile_Click"
+                                    AutomationProperties.Name="{x:Static l:PrinterStrings.Printers_Add}">
+                                <StackPanel Orientation="Horizontal">
+                                    <TextBlock Text="&#xE710;" Classes="glyph"/>
+                                    <TextBlock Text="{x:Static l:PrinterStrings.Printers_Add}" VerticalAlignment="Center"/>
+                                </StackPanel>
+                            </Button>
+                        </Grid>
+                        <TextBlock x:Name="FileError" Classes="caption" FontSize="13" Margin="0,8,0,0" IsVisible="False"
+                                   Foreground="{DynamicResource SystemFillColorCriticalBrush}"/>
+                    </StackPanel>
+                </Grid>
+            </Border>
+            <!-- B17: Druckersuche im Netz, serielle Drucker, Druckergruppen (PrintersPage.Devices.cs) -->
+            <StackPanel x:Name="DeviceCards"/>
+        </StackPanel>
+    </ScrollViewer>
+</UserControl>

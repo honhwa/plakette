@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<!-- Maschinell vorübersetzt (Claude, 2026-11-28), noch nicht gegengelesen. -->
+<policyDefinitionResources xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" revision="1.0" schemaVersion="1.0" xmlns="http://schemas.microsoft.com/GroupPolicy/2006/07/PolicyDefinitions">
+  <displayName>Plakette</displayName>
+  <description>Plakette 的策略（ICT Baden GmbH）。</description>
+  <resources>
+    <stringTable>
+      <string id="Cat_ICTBaden">ICT Baden</string>
+      <string id="Cat_Plakette">Plakette</string>
+      <string id="Cat_General">常规</string>
+      <string id="Cat_Folders">文件夹</string>
+      <string id="Cat_Printing">打印</string>
+      <string id="Cat_Functions">功能</string>
+      <string id="Cat_Privacy">隐私和更新</string>
+      <string id="Cat_Links">帮助链接</string>
+      <string id="Supported">Plakette 1.0 或更高版本</string>
+      <string id="CheckForUpdates">版本检查</string>
+      <string id="CheckForUpdates_Help">已启用：Plakette 启动时查询最新版本号。已禁用：版本检查关闭且隐藏其开关。未配置：由用户决定（默认关闭）。Plakette 从不发送有关用户或计算机的数据，也从不下载任何内容。</string>
+      <string id="UpdateFeedUrl">版本检查地址</string>
+      <string id="UpdateFeedUrl_Help">自有源的 https 地址：包含 "version" 和 "url" 的 JSON（或 GitHub 发布格式）。为空：Plakette 仓库的发布。</string>
+      <string id="AllowUnprotectedSecrets">无密钥环时的机密值</string>
+      <string id="AllowUnprotectedSecrets_Help">已禁用：在没有系统密钥环的情况下（Linux），机密值只保留到 Plakette 退出，而不是保存在仅用户可读的文件中。Windows 始终使用 DPAPI。</string>
+      <string id="Language">语言</string>
+      <string id="Language_Help">为所有用户固定 Plakette 的语言。</string>
+      <string id="Language_en">英语</string>
+      <string id="Language_de">德语</string>
+      <string id="Language_es">西班牙语</string>
+      <string id="Language_fr">法语</string>
+      <string id="Language_zh">简体中文</string>
+      <string id="Unit">度量单位</string>
+      <string id="Unit_Help">标尺和属性中使用毫米或英寸；标签始终以毫米保存。</string>
+      <string id="Unit_mm">毫米</string>
+      <string id="Unit_inch">英寸</string>
+      <string id="Theme">主题</string>
+      <string id="Theme_Help">浅色、深色或跟随系统。</string>
+      <string id="Theme_system">跟随系统</string>
+      <string id="Theme_light">浅色</string>
+      <string id="Theme_dark">深色</string>
+      <string id="ShowStartPage">从“开始”页面开始</string>
+      <string id="ShowStartPage_Help">已禁用：没有文件时，Plakette 直接在设计器中新建标签。</string>
+      <string id="SingleInstance">同一时间只运行一个 Plakette</string>
+      <string id="SingleInstance_Help">已启用：Plakette 运行时打开的文件交给同一用户正在运行的 Plakette。</string>
+      <string id="OpenInNewWindow">每个标签在单独窗口中</string>
+      <string id="OpenInNewWindow_Help">已启用：已打开标签时，“新建”和“打开”会启动单独的 Plakette 窗口。</string>
+      <string id="LabelsFolder">标签文件夹</string>
+      <string id="Folder_Help">对话框的起始位置以及查找缺失链接文件的位置。会展开 %USERPROFILE% 等环境变量。</string>
+      <string id="PicturesFolder">图片文件夹</string>
+      <string id="DatabaseFolder">数据库文件夹</string>
+      <string id="FormsFolder">表单文件夹</string>
+      <string id="AllowStoreInPrinter">存储到打印机</string>
+      <string id="AllowStoreInPrinter_Help">已禁用：从不将标签、图形和字体存储到打印机（devices.allowStore）。</string>
+      <string id="ConfirmPrintAbove">确认大型打印作业</string>
+      <string id="ConfirmPrintAbove_Help">打印超过此数量的标签前 Plakette 会询问（0 = 从不）。</string>
+      <string id="Printers">打印机</string>
+      <string id="Printers_Help">已设置的打印机，格式为与 einstellungen.json 相同的 JSON 列表，例如 [{"Id":"p1","Name":"Warehouse","Kind":"Network","Address":"192.168.1.50","Dpi":203}]。</string>
+      <string id="DefaultPrinterId">默认打印机</string>
+      <string id="DefaultPrinterId_Help">其中一台打印机的 Id。</string>
+      <string id="DisabledFeatures">已关闭的功能</string>
+      <string id="DisabledFeatures_Help">以逗号分隔的标识，例如 object.rfid、database.odbc、function.formula、print.store、print.file、print.network。使用它们的标签无法创建或打开。</string>
+      <string id="Links_UserGuide">链接：用户指南</string>
+      <string id="Link_Help">帮助和“开始”页面中此链接的自定义 https 地址（例如内网）。</string>
+      <string id="Links_Training">链接：培训</string>
+      <string id="Links_KnowledgeBase">链接：知识库</string>
+      <string id="Links_Support">链接：技术支持</string>
+      <string id="Links_HomePage">链接：主页</string>
+      <string id="CompanyStockCatalog">公司标签目录</string>
+      <string id="CompanyStockCatalog_Help">标签目录文件的路径（JSON，格式 plakette-label-catalog），通常位于共享位置。其条目在新建标签向导和标签属性中显示为公司目录；用户无法更改。</string>
+      <string id="Cat_Library">库与运行</string>
+      <string id="OperatorMode">操作员模式</string>
+      <string id="OperatorMode_Help">强制设置操作员模式：全部允许、可编辑和打印但不可保存、只读（查看和打印）或仅打印（无设计器，用于打印站）（operator.mode）。</string>
+      <string id="OperatorMode_Full">全部允许</string>
+      <string id="OperatorMode_NoSave">可编辑和打印，不可保存</string>
+      <string id="OperatorMode_ReadOnly">只读</string>
+      <string id="OperatorMode_PrintOnly">仅打印</string>
+      <string id="LibraryFolders">模板库</string>
+      <string id="LibraryFolders_Help">模板库的文件夹（本地或 UNC），用逗号分隔；第一个为默认库（library.folders）。</string>
+      <string id="LibraryRequireCheckOut">签出后才能编辑模板</string>
+      <string id="LibraryRequireCheckOut_Help">启用：库中的模板在签出前以只读方式打开（library.requireCheckOut）。</string>
+      <string id="FormActionsStartPrograms">表单：启动程序</string>
+      <string id="FormActionsStartPrograms_Help">启动程序或打开文档的表单操作：询问操作员、允许或从不。</string>
+      <string id="FormActionsWriteFiles">表单：写入文件</string>
+      <string id="FormActionsWriteFiles_Help">写入或删除文件的表单操作：询问操作员、允许或从不。</string>
+      <string id="FormActionsNetwork">表单：网络访问</string>
+      <string id="FormActionsNetwork_Help">访问网络的表单操作（TCP/IP、HTTP、Web 服务、打印机状态）：询问、允许或从不。</string>
+      <string id="FormActionsPrinter">表单：更改打印机</string>
+      <string id="FormActionsPrinter_Help">更改打印机、发送命令或存储到打印机的表单操作：询问、允许或从不。</string>
+      <string id="FormActionsDevices">表单：设备</string>
+      <string id="FormActionsDevices_Help">使用串口的表单操作：询问、允许或从不。</string>
+      <string id="FormActionsDatabases">表单：修改数据库</string>
+      <string id="FormActionsDatabases_Help">修改数据库（SQL）的表单操作：询问、允许或从不。</string>
+      <string id="PrintStationFolder">打印站：已发布模板</string>
+      <string id="PrintStationFolder_Help">打印站仅提供此文件夹中的标签。</string>
+      <string id="FormActions_confirm">询问操作员</string>
+      <string id="FormActions_allow">允许</string>
+      <string id="FormActions_deny">从不</string>
+      <string id="Cat_Security">安全</string>
+      <string id="RemoteFiles">其他计算机上的文件</string>
+      <string id="RemoteFiles_Help">文档引用的其他计算机上的文件（UNC 路径、已映射的网络驱动器、指向它们的链接）——图像、链接的文件、数据源、表单操作：每台计算机每个会话询问一次、始终打开或从不打开（files.remote）。缩略图从不打开它们。打开此类文件可能会将 Windows 登录信息发送到该计算机。</string>
+      <string id="RemoteFiles_Ask">询问</string>
+      <string id="RemoteFiles_Allow">始终打开</string>
+      <string id="RemoteFiles_Deny">从不</string>
+      <string id="TrustedFileHosts">受信任的文件计算机</string>
+      <string id="TrustedFileHosts_Help">以逗号分隔的计算机名称（例如 fileserver, fileserver.example.local），其文件无需询问即可打开（files.trustedHosts）。</string>
+      <string id="AllowUnencryptedDatabases">未经验证 TLS 的数据库服务器</string>
+      <string id="AllowUnencryptedDatabases_Help">启用：与其他计算机上的数据库服务器的连接也可以不使用带证书和名称检查的 TLS（database.allowUnencrypted）。禁用或未配置：使用经验证的 TLS。标签文件永远无法更改此设置。</string>
+      <string id="ApproverKeys">审批密钥（信任锚）</string>
+      <string id="ApproverKeys_Help">以逗号分隔的审批人公钥（Base64，ECDSA P-256），使用“approval-key create”创建。设置密钥后，只有用其中之一签名的审批才对审批锁定有效（production.approverKeys）。仅作为计算机策略；用户设置中的值永远不会使用。</string>
+      <string id="Supported03">Plakette 1.0 或更高版本</string>
+      <string id="Cat_Ai">AI 助手</string>
+      <string id="AiEnabled">AI 助手（MCP）</string>
+      <string id="AiEnabled_Help">已启用或未配置：Claude Code 等 AI 助手可以通过 Plakette 的 MCP 服务器（Plakette.exe mcp）操作 Plakette，受其他 AI 策略约束（ai.enabled，默认开启）。已禁用：每个 AI 工具都回答“已被组织关闭”，应用也不接受实时连接。这些开关是防护栏，而不是安全边界：能够运行程序的助手也可以调用命令行。</string>
+      <string id="AiAllowWrite">AI 助手：保存和导出</string>
+      <string id="AiAllowWrite_Help">已启用或未配置：AI 助手可以保存标签并导出到文件，但仅限允许的文件夹（ai.allowWrite，默认开启）。已禁用：只能在内存中编辑。</string>
+      <string id="AiFolders">AI 助手：可写入的文件夹</string>
+      <string id="AiFolders_Help">以逗号分隔的绝对文件夹路径，AI 助手可以写入其中（ai.folders）。未配置或为空：设置中的标签文件夹（如已设置）、用户的 plakette-ki 文件夹以及 Claude Code 的项目文件夹。其他计算机上的文件夹还需要“文件的受信任计算机”。</string>
+      <string id="AiReadData">AI 助手：读取数据库内容</string>
+      <string id="AiReadData_Help">已启用：AI 助手可以读取数据库记录和链接文件的文本（内容为文本的“链接到文件”），用于预览、解析后的值和打印（ai.readData）。即使如此，链接的文本文件也只有在名称固定（无占位符）、为文本文件类型（.txt、.csv、.tsv、.prn、.zpl）且不在隐藏文件夹中时才会读取；数据库文件需要其类型对应的文件扩展名。已禁用或未配置：只能看到结构和占位符。</string>
+      <string id="AiAllowPrint">AI 助手：打印</string>
+      <string id="AiAllowPrint_Help">已启用：AI 助手可以打印并查询打印机状态，每次打印最多为下面设置的标签数，并需用户在 Claude Code 中确认（ai.allowPrint）。已禁用或未配置：不能通过 AI 助手打印。</string>
+      <string id="AiMaxQuantity">AI 助手：每次打印的最多标签数</string>
+      <string id="AiMaxQuantity_Help">通过 AI 助手的一次打印最多可产生的标签数（数量 × 份数；对于带记录的标签，为该记录的标签数 × 份数），1 到 1,000,000（ai.maxQuantity，默认 10）。更大的作业会被拒绝；更多数量只能在应用中打印。</string>
+      <string id="AiLive">AI 助手：与应用的实时连接</string>
+      <string id="AiLive_Help">已启用：正在运行的应用在每次会话获得同意后接受同一用户的 AI 助手连接（ai.live）。已禁用或未配置：无实时连接。</string>
+    </stringTable>
+    <presentationTable>
+      <presentation id="UpdateFeedUrl"><textBox refId="UpdateFeedUrl"><label>值</label></textBox></presentation>
+      <presentation id="Language"><dropdownList refId="Language" defaultItem="0">语言</dropdownList></presentation>
+      <presentation id="Unit"><dropdownList refId="Unit" defaultItem="0">度量单位</dropdownList></presentation>
+      <presentation id="Theme"><dropdownList refId="Theme" defaultItem="0">主题</dropdownList></presentation>
+      <presentation id="LabelsFolder"><textBox refId="LabelsFolder"><label>值</label></textBox></presentation>
+      <presentation id="PicturesFolder"><textBox refId="PicturesFolder"><label>值</label></textBox></presentation>
+      <presentation id="DatabaseFolder"><textBox refId="DatabaseFolder"><label>值</label></textBox></presentation>
+      <presentation id="FormsFolder"><textBox refId="FormsFolder"><label>值</label></textBox></presentation>
+      <presentation id="ConfirmPrintAbove"><decimalTextBox refId="ConfirmPrintAbove" defaultValue="1000">标签数</decimalTextBox></presentation>
+      <presentation id="Printers"><textBox refId="Printers"><label>值</label></textBox></presentation>
+      <presentation id="DefaultPrinterId"><textBox refId="DefaultPrinterId"><label>值</label></textBox></presentation>
+      <presentation id="DisabledFeatures"><textBox refId="DisabledFeatures"><label>值</label></textBox></presentation>
+      <presentation id="Links_UserGuide"><textBox refId="Links_UserGuide"><label>值</label></textBox></presentation>
+      <presentation id="Links_Training"><textBox refId="Links_Training"><label>值</label></textBox></presentation>
+      <presentation id="Links_KnowledgeBase"><textBox refId="Links_KnowledgeBase"><label>值</label></textBox></presentation>
+      <presentation id="Links_Support"><textBox refId="Links_Support"><label>值</label></textBox></presentation>
+      <presentation id="Links_HomePage"><textBox refId="Links_HomePage"><label>值</label></textBox></presentation>
+      <presentation id="CompanyStockCatalog"><textBox refId="CompanyStockCatalog"><label>路径</label></textBox></presentation>
+      <presentation id="OperatorMode"><dropdownList refId="OperatorMode" defaultItem="0">操作员模式</dropdownList></presentation>
+      <presentation id="LibraryFolders"><textBox refId="LibraryFolders"><label>值</label></textBox></presentation>
+      <presentation id="FormActionsStartPrograms"><dropdownList refId="FormActionsStartPrograms" defaultItem="0">表单：启动程序</dropdownList></presentation>
+      <presentation id="FormActionsWriteFiles"><dropdownList refId="FormActionsWriteFiles" defaultItem="0">表单：写入文件</dropdownList></presentation>
+      <presentation id="FormActionsNetwork"><dropdownList refId="FormActionsNetwork" defaultItem="0">表单：网络访问</dropdownList></presentation>
+      <presentation id="FormActionsPrinter"><dropdownList refId="FormActionsPrinter" defaultItem="0">表单：更改打印机</dropdownList></presentation>
+      <presentation id="FormActionsDevices"><dropdownList refId="FormActionsDevices" defaultItem="0">表单：设备</dropdownList></presentation>
+      <presentation id="FormActionsDatabases"><dropdownList refId="FormActionsDatabases" defaultItem="0">表单：修改数据库</dropdownList></presentation>
+      <presentation id="PrintStationFolder"><textBox refId="PrintStationFolder"><label>值</label></textBox></presentation>
+      <presentation id="RemoteFiles"><dropdownList refId="RemoteFiles" defaultItem="0">其他计算机上的文件</dropdownList></presentation>
+      <presentation id="TrustedFileHosts"><textBox refId="TrustedFileHosts"><label>值</label></textBox></presentation>
+      <presentation id="ApproverKeys"><textBox refId="ApproverKeys"><label>值</label></textBox></presentation>
+      <presentation id="AiFolders"><textBox refId="AiFolders"><label>文件夹</label></textBox></presentation>
+      <presentation id="AiMaxQuantity"><decimalTextBox refId="AiMaxQuantity" defaultValue="10">标签</decimalTextBox></presentation>
+    </presentationTable>
+  </resources>
+</policyDefinitionResources>

@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <!-- Chinesisch, vereinfacht (zh-Hans): maschinell vorübersetzt (Claude, 2026-12-01), Fachbegriffe nach docs/glossary.csv.
+       NOCH NICHT GEGENGELESEN – vor dem ersten öffentlichen Release liest ein Muttersprachler jede Zeile gegen.
+       Schlüssel und Platzhalter wie in der englischen Datei; LocalizationTests prüft beides. -->
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="PtRaster_Language" xml:space="preserve">
+    <value>Brother P-touch 光栅</value>
+  </data>
+  <data name="PtRaster_FileType" xml:space="preserve">
+    <value>Brother P-touch 光栅文件</value>
+  </data>
+  <data name="PtRaster_Profile_P710bt" xml:space="preserve">
+    <value>Brother PT-P710BT，标签带 6–24 毫米</value>
+  </data>
+  <data name="PtRaster_Profile_Hint" xml:space="preserve">
+    <value>光栅模式，始终为 180 dpi（标签分辨率仅影响打印机字体和填充图案）。标签高度即标签带宽度（TZe 6、9、12、18 或 24 毫米），标签宽度为沿标签带方向的长度（5 至 400 毫米）。标签带边缘以及每张标签开头和结尾各 2 毫米不可打印；短于 24.5 毫米的标签会打印在 24.5 毫米长的一段标签带上。每张标签后或作业结束时切割。仅在直接通过 USB 发送时查询状态（标签带、错误）。</value>
+  </data>
+  <data name="PtRaster_Error_Setting" xml:space="preserve">
+    <value>标签：设置“{0}”在 Brother P-touch 光栅中不打印：{1}</value>
+  </data>
+  <data name="PtRaster_Reason_Dpi" xml:space="preserve">
+    <value>{1} dpi 不是标签分辨率（{2} dpi）；Brother P-touch 始终以 {0} dpi 打印。</value>
+  </data>
+  <data name="PtRaster_Reason_Media" xml:space="preserve">
+    <value>P-touch 标签带是连续介质；请将介质类型设为连续介质。</value>
+  </data>
+  <data name="PtRaster_Reason_Darkness" xml:space="preserve">
+    <value>光栅命令没有打印浓度；请保持打印机设置的打印浓度。</value>
+  </data>
+  <data name="PtRaster_Reason_Speed" xml:space="preserve">
+    <value>光栅命令没有打印速度；请保持打印机设置的打印速度。</value>
+  </data>
+  <data name="PtRaster_Reason_Tape" xml:space="preserve">
+    <value>标签高度 {0} 毫米与任何标签带都不匹配。在 Brother P-touch 中，标签高度即标签带宽度：{1}。</value>
+  </data>
+  <data name="PtRaster_Reason_Length" xml:space="preserve">
+    <value>P-touch 标签带上的标签长度必须为 {0} 至 {1} 毫米；其长度即标签宽度（标签：{2} 毫米）。</value>
+  </data>
+  <data name="PtRaster_Reason_CutMode" xml:space="preserve">
+    <value>Brother PT-P710BT 只能在每张标签后或作业结束时切割。</value>
+  </data>
+  <data name="PtRaster_Reason_CutCount" xml:space="preserve">
+    <value>Brother PT-P710BT 无法每 {0} 张标签切割一次，只能每张标签切割（1）。</value>
+  </data>
+  <data name="PtRaster_Reason_CutCondition" xml:space="preserve">
+    <value>Brother P-touch 无法根据条件切割。</value>
+  </data>
+  <data name="PtRaster_Tape" xml:space="preserve">
+    <value>{0} 毫米标签带</value>
+  </data>
+  <data name="PtRaster_Error_Margin" xml:space="preserve">
+    <value>Brother P-touch 光栅：不可打印边距中有黑色内容（{0}，距左侧 {1} 毫米、距顶部 {2} 毫米）。只打印标签纵向 {3} 至 {4} 毫米、横向 {5} 至 {6} 毫米的范围；请将内容向内移动。</value>
+  </data>
+  <data name="PtRaster_Error_OffsetOutside" xml:space="preserve">
+    <value>Brother P-touch 光栅：偏移（向右 {1} 毫米、向下 {2} 毫米）使 {0} 的整个打印区域移出标签，标签上的内容都无法打印。请在标签设置中减小“向右偏移”或“向下偏移”。</value>
+  </data>
+  <data name="PtRaster_Ui_TestTape" xml:space="preserve">
+    <value>测试标签的标签带</value>
+  </data>
+  <data name="PtRaster_Ui_TestTapeTip" xml:space="preserve">
+    <value>打印机中装入的标签带宽度；测试标签按此宽度排版。尚未验证打印机是否会拒绝其他标签带，因此请在打印测试标签前装入此标签带。</value>
+  </data>
+  <data name="PtRaster_Ui_TestTip" xml:space="preserve">
+    <value>向此打印机发送一张测试标签（{1}上 {0} mm，{2} dpi）；请先装入此标签带</value>
+  </data>
+  <data name="PtRaster_Usb_Media_Laminated" xml:space="preserve">
+    <value>覆膜</value>
+  </data>
+  <data name="PtRaster_Usb_Media_NonLaminated" xml:space="preserve">
+    <value>非覆膜</value>
+  </data>
+  <data name="PtRaster_Usb_Media_HeatShrink21" xml:space="preserve">
+    <value>热缩管 2:1</value>
+  </data>
+  <data name="PtRaster_Usb_Media_HeatShrink31" xml:space="preserve">
+    <value>热缩管 3:1</value>
+  </data>
+  <data name="PtRaster_Usb_Media_Unknown" xml:space="preserve">
+    <value>未知标签带类型（{0}）</value>
+  </data>
+  <data name="PtRaster_Usb_Color_White" xml:space="preserve">
+    <value>白色</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Other" xml:space="preserve">
+    <value>其他颜色</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Clear" xml:space="preserve">
+    <value>透明</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Red" xml:space="preserve">
+    <value>红色</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Blue" xml:space="preserve">
+    <value>蓝色</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Yellow" xml:space="preserve">
+    <value>黄色</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Green" xml:space="preserve">
+    <value>绿色</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Black" xml:space="preserve">
+    <value>黑色</value>
+  </data>
+  <data name="PtRaster_Usb_Color_ClearWhiteText" xml:space="preserve">
+    <value>透明（白字）</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Gold" xml:space="preserve">
+    <value>金色</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Silver" xml:space="preserve">
+    <value>银色</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Orange" xml:space="preserve">
+    <value>橙色</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Pink" xml:space="preserve">
+    <value>粉色</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Gray" xml:space="preserve">
+    <value>浅灰色</value>
+  </data>
+  <data name="PtRaster_Usb_Color_LimeGreen" xml:space="preserve">
+    <value>青柠绿</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Cleaning" xml:space="preserve">
+    <value>清洁带</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Stencil" xml:space="preserve">
+    <value>模板带</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Incompatible" xml:space="preserve">
+    <value>不支持</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Unknown" xml:space="preserve">
+    <value>未知（{0}）</value>
+  </data>
+  <data name="PtRaster_Usb_Style_Matte" xml:space="preserve">
+    <value>{0}，哑光</value>
+  </data>
+  <data name="PtRaster_Usb_Style_Satin" xml:space="preserve">
+    <value>{0}，缎面</value>
+  </data>
+  <data name="PtRaster_Usb_Style_Fluorescent" xml:space="preserve">
+    <value>{0}，荧光</value>
+  </data>
+  <data name="PtRaster_Usb_Style_HeatShrink" xml:space="preserve">
+    <value>{0}（热缩管）</value>
+  </data>
+  <data name="PtRaster_Usb_Style_FlexId" xml:space="preserve">
+    <value>{0}（柔性标识带）</value>
+  </data>
+  <data name="PtRaster_Usb_Error_NoMedia" xml:space="preserve">
+    <value>未装入标签带</value>
+  </data>
+  <data name="PtRaster_Usb_Error_CutterJam" xml:space="preserve">
+    <value>切刀卡住</value>
+  </data>
+  <data name="PtRaster_Usb_Error_WeakBatteries" xml:space="preserve">
+    <value>电池电量低</value>
+  </data>
+  <data name="PtRaster_Usb_Error_HighVoltage" xml:space="preserve">
+    <value>电源适配器错误（电压过高）</value>
+  </data>
+  <data name="PtRaster_Usb_Error_WrongMedia" xml:space="preserve">
+    <value>标签带错误，请更换标签带</value>
+  </data>
+  <data name="PtRaster_Usb_Error_CoverOpen" xml:space="preserve">
+    <value>盖子打开</value>
+  </data>
+  <data name="PtRaster_Usb_Error_Overheating" xml:space="preserve">
+    <value>过热</value>
+  </data>
+  <data name="PtRaster_Usb_Error_Other" xml:space="preserve">
+    <value>错误代码 {0}</value>
+  </data>
+  <data name="PtRaster_Usb_Error_Incompatible" xml:space="preserve">
+    <value>不支持此标签带</value>
+  </data>
+  <data name="PtRaster_Usb_Error_TurnedOff" xml:space="preserve">
+    <value>打印机已关闭</value>
+  </data>
+  <data name="PtRaster_Usb_Error_DuringPrint" xml:space="preserve">
+    <value>打印时出错</value>
+  </data>
+  <data name="PtRaster_Usb_PrinterError" xml:space="preserve">
+    <value>P-touch 打印机“{0}”报告：{1}。未打印任何内容。</value>
+  </data>
+  <data name="PtRaster_Usb_WrongTape" xml:space="preserve">
+    <value>P-touch 打印机“{0}”中装入的是{1}，但标签需要{2}。请装入该标签带，或将标签改为已装入的标签带。未打印任何内容。</value>
+  </data>
+  <data name="PtRaster_Usb_NotFound" xml:space="preserve">
+    <value>在 USB 端口 {1} 上未找到 P-touch 打印机“{0}”。请检查打印机是否已开启并已通过 USB 线连接。未打印任何内容。</value>
+  </data>
+  <data name="PtRaster_Usb_UnknownDevice" xml:space="preserve">
+    <value>“{0}”的 USB 端口 {1} 上连接的设备不是 Plakette 已知的 P-touch 打印机（厂商 {2}，产品 {3}）；未发送任何内容。Plakette 仅直接发送到 Brother PT-P710BT。如需通过 Windows 打印队列打印，请在打印机卡片上关闭“直接通过 USB 发送”。</value>
+  </data>
+  <data name="PtRaster_Usb_Busy" xml:space="preserve">
+    <value>无法打开 USB 端口 {1} 上的 P-touch 打印机“{0}”：{2} 是否有其他程序或 Windows 打印队列正在使用它？未打印任何内容。</value>
+  </data>
+  <data name="PtRaster_Usb_NoAnswer" xml:space="preserve">
+    <value>P-touch 打印机“{0}”未通过 USB 响应状态查询。打印机是否已开启？未打印任何内容。</value>
+  </data>
+  <data name="PtRaster_Usb_Unreadable" xml:space="preserve">
+    <value>P-touch 打印机“{0}”发送了 Plakette 无法读取的响应（{1}）。未打印任何内容。</value>
+  </data>
+  <data name="PtRaster_Usb_WriteTimeout" xml:space="preserve">
+    <value>P-touch 打印机“{0}”未在 {1} 秒内接收数据；作业已停止。</value>
+  </data>
+  <data name="PtRaster_Usb_WriteFailed" xml:space="preserve">
+    <value>通过 USB 发送到 P-touch 打印机“{0}”失败：{1}</value>
+  </data>
+  <data name="PtRaster_Usb_DirectOff" xml:space="preserve">
+    <value>“{0}”已关闭“直接通过 USB 发送”；Plakette 通过 Windows 打印队列打印，无法查询打印机。</value>
+  </data>
+  <data name="PtRaster_Usb_NotAvailable" xml:space="preserve">
+    <value>直接通过 USB 发送仅在 Windows 下可用；“{0}”通过系统打印队列打印。</value>
+  </data>
+  <data name="PtRaster_Usb_NotUsbPort" xml:space="preserve">
+    <value>“{0}”的打印队列未连接到 USB 端口（端口：{1}）；Plakette 通过 Windows 打印队列打印，无法查询打印机。</value>
+  </data>
+  <data name="PtRaster_Usb_Report_Device" xml:space="preserve">
+    <value>直接通过 USB（{0}，{1}）</value>
+  </data>
+  <data name="PtRaster_Usb_Report_Tape" xml:space="preserve">
+    <value>标签带：{0}，{1}；标签带颜色 {2}，文字颜色 {3}</value>
+  </data>
+  <data name="PtRaster_Usb_Report_Ready" xml:space="preserve">
+    <value>就绪</value>
+  </data>
+  <data name="PtRaster_Usb_Ui_Direct" xml:space="preserve">
+    <value>直接通过 USB 发送（绕过 Windows 打印服务）</value>
+  </data>
+  <data name="PtRaster_Usb_Ui_DirectTip" xml:space="preserve">
+    <value>适用于连接在 USB 端口上的 P-touch 打印机：Plakette 将作业直接写入打印机，先检查已装入的标签带和错误，然后等待标签打印完成。关闭：作业通过 Windows 打印队列和 Brother 驱动程序发送。</value>
+  </data>
+  <data name="PtRaster_Usb_Ui_Querying" xml:space="preserve">
+    <value>正在通过 USB 查询打印机…</value>
+  </data>
+  <data name="PtRaster_Usb_Ui_QueryTip" xml:space="preserve">
+    <value>直接通过 USB 读取已装入的标签带（宽度、类型、颜色）和错误；不会打印任何内容。测试标签的标签带将设为已装入的标签带。</value>
+  </data>
+</root>

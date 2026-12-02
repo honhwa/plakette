@@ -1,0 +1,1059 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <!-- Französisch (fr): maschinell vorübersetzt (Claude, 2026-11-28), Fachbegriffe nach docs/glossary.csv.
+       NOCH NICHT GEGENGELESEN – vor dem ersten öffentlichen Release liest ein Muttersprachler jede Zeile gegen.
+       Schlüssel und Platzhalter wie in der englischen Datei; LocalizationTests prüft beides. -->
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Database_Error_AccessWindowsOnly" xml:space="preserve">
+    <value>Les bases de données Access ne s’ouvrent que sous Windows (avec le pilote ODBC Access de Microsoft). Sous Linux et macOS, connectez les données via ODBC avec un pilote adapté.</value>
+  </data>
+  <data name="Database_Error_CodePage" xml:space="preserve">
+    <value>La page de codes {0} n’est pas disponible sur ce système.</value>
+  </data>
+  <data name="Database_Error_ColumnMissing" xml:space="preserve">
+    <value>Un champ n’existe pas dans la table : {0}</value>
+  </data>
+  <data name="Database_Error_CopiesInvalid" xml:space="preserve">
+    <value>Base de données « {0} » : les étiquettes par enregistrement « {1} » (enregistrement {2}) ne sont pas un nombre entier de 0 à {3}.</value>
+  </data>
+  <data name="Database_Error_CopiesTemplate" xml:space="preserve">
+    <value>Base de données « {0} » : impossible de déterminer les étiquettes par enregistrement : {1}</value>
+  </data>
+  <data name="Database_Error_CredentialMissing" xml:space="preserve">
+    <value>Base de données « {0} » : aucun mot de passe n’est enregistré sous la clé « {1} ». Saisissez-le dans la connexion de la base de données.</value>
+  </data>
+  <data name="Database_Error_FieldExcluded" xml:space="preserve">
+    <value>Le champ de base de données « {0} » n’est pas lu (« Lire le champ » est désactivé).</value>
+  </data>
+  <data name="Database_Error_FieldMissing" xml:space="preserve">
+    <value>Base de données « {0} » : le champ « {1} » (colonne « {2} ») n’existe pas dans la table.</value>
+  </data>
+  <data name="Database_Error_FileNotFound" xml:space="preserve">
+    <value>Le fichier « {0} » est introuvable.</value>
+  </data>
+  <data name="Database_Error_FileTooLarge" xml:space="preserve">
+    <value>Le fichier « {0} » est trop volumineux ({1} Mo, au maximum {2} Mo).</value>
+  </data>
+  <data name="Database_Error_FileUnreadable" xml:space="preserve">
+    <value>Impossible de lire le fichier « {0} » : {1}</value>
+  </data>
+  <data name="Database_Error_FilterType" xml:space="preserve">
+    <value>La valeur de filtre « {1} » ne correspond pas au champ « {0} » ({2}).</value>
+  </data>
+  <data name="Database_Error_FilterValue" xml:space="preserve">
+    <value>Valeur pour « {0} » : {1}</value>
+  </data>
+  <data name="Database_Error_InvalidDatabase" xml:space="preserve">
+    <value>Le fichier n’est pas une base de données valide : {0}</value>
+  </data>
+  <data name="Database_Error_InvalidFormat" xml:space="preserve">
+    <value>Le fichier « {0} » est endommagé ou a un format non valide.</value>
+  </data>
+  <data name="Database_Error_LinkCycle" xml:space="preserve">
+    <value>Les liaisons des bases de données forment un cycle ; aucune base de données ne pilote la tâche d’impression.</value>
+  </data>
+  <data name="Database_Error_LoginFailed" xml:space="preserve">
+    <value>La connexion à la base de données a échoué : {0}</value>
+  </data>
+  <data name="Database_Error_LoginRequired" xml:space="preserve">
+    <value>Base de données « {0} » : un nom d’utilisateur et un mot de passe sont nécessaires.</value>
+  </data>
+  <data name="Database_Error_NoLabels" xml:space="preserve">
+    <value>Les bases de données ne produisent aucune étiquette (chaque enregistrement a 0 étiquette).</value>
+  </data>
+  <data name="Database_Error_NoRecords" xml:space="preserve">
+    <value>La base de données « {0} » ne contient aucun enregistrement ; rien n’est imprimé.</value>
+  </data>
+  <data name="Database_Error_NoTable" xml:space="preserve">
+    <value>Base de données « {0} » : aucune table n’est choisie.</value>
+  </data>
+  <data name="Database_Error_NoneSelected" xml:space="preserve">
+    <value>Base de données « {0} » : aucun enregistrement n’est sélectionné.</value>
+  </data>
+  <data name="Database_Error_NotConnected" xml:space="preserve">
+    <value>Aucune connexion à la base de données : {0}</value>
+  </data>
+  <data name="Database_Error_NotOpened" xml:space="preserve">
+    <value>La base de données « {0} » n’est pas ouverte.</value>
+  </data>
+  <data name="Database_Error_NotSql" xml:space="preserve">
+    <value>La base de données « {0} » n’est pas une base de données SQL.</value>
+  </data>
+  <data name="Database_Error_OracleOdbc" xml:space="preserve">
+    <value>Les bases de données Oracle se connectent via ODBC : configurez une source de données (DSN) avec le pilote ODBC d’Oracle et choisissez-la ici.</value>
+  </data>
+  <data name="Database_Error_PackageTooLarge" xml:space="preserve">
+    <value>Le fichier « {0} » se décompresse en trop de données ou de parties et n’est pas ouvert (protection contre les fichiers manipulés).</value>
+  </data>
+  <data name="Database_Error_Parameter" xml:space="preserve">
+    <value>Base de données « {0} » : le paramètre de connexion « {1} » n’est pas valide pour ce pilote.</value>
+  </data>
+  <data name="Database_Error_ProviderNotFound" xml:space="preserve">
+    <value>Le pilote de base de données est introuvable : {0} Pour Access, installez Microsoft Access Database Engine (64 bits) ; pour ODBC, le pilote de la source de données.</value>
+  </data>
+  <data name="Database_Error_QuantityExceeds" xml:space="preserve">
+    <value>La quantité {0} dépasse le nombre d’étiquettes issues des bases de données ({1}).</value>
+  </data>
+  <data name="Database_Error_QueryFailed" xml:space="preserve">
+    <value>La requête a échoué : {0}</value>
+  </data>
+  <data name="Database_Error_Reconnect" xml:space="preserve">
+    <value>La connexion de la base de données « {0} » doit être choisie à nouveau.{1}</value>
+  </data>
+  <data name="Database_Error_RemoteBlocked" xml:space="preserve">
+    <value>« {0} » se trouve sur un autre ordinateur. Il n’est ouvert qu’après votre confirmation, afin qu’aucune donnée de connexion n’atteigne un ordinateur étranger.</value>
+  </data>
+  <data name="Database_Error_Required" xml:space="preserve">
+    <value>Base de données « {0} » : « {1} » est manquant.</value>
+  </data>
+  <data name="Database_Error_SearchNotFound" xml:space="preserve">
+    <value>Base de données « {0} » : aucun enregistrement avec « {1} » dans le champ « {2} ».</value>
+  </data>
+  <data name="Database_Error_SecretParameter" xml:space="preserve">
+    <value>Base de données « {0} » : le paramètre « {1} » serait un secret et n’est pas utilisé. Les mots de passe ne sont jamais enregistrés dans le fichier d’étiquette.</value>
+  </data>
+  <data name="Database_Error_SelectAtPrint" xml:space="preserve">
+    <value>Base de données « {0} » : choisissez les enregistrements à imprimer.</value>
+  </data>
+  <data name="Database_Error_SeveralTables" xml:space="preserve">
+    <value>La base de données « {0} » comporte plusieurs tables. Chaque base de données lit une table : créez une base de données pour chaque table supplémentaire et liez-les.</value>
+  </data>
+  <data name="Database_Error_SheetMissing" xml:space="preserve">
+    <value>La feuille de calcul « {0} » n’existe pas dans « {1} ».</value>
+  </data>
+  <data name="Database_Error_SingleSelected" xml:space="preserve">
+    <value>Base de données « {0} » : exactement un enregistrement doit être sélectionné ({1} sélectionné(s)).</value>
+  </data>
+  <data name="Database_Error_SkipTooLarge" xml:space="preserve">
+    <value>Base de données « {0} » : après avoir ignoré {1} enregistrements, il ne reste rien à imprimer (seulement {2} enregistrements).</value>
+  </data>
+  <data name="Database_Error_Source" xml:space="preserve">
+    <value>Base de données « {0} » : {1}</value>
+  </data>
+  <data name="Database_Error_TableNotOpened" xml:space="preserve">
+    <value>Impossible d’ouvrir la table : {0}</value>
+  </data>
+  <data name="Database_Error_Timeout" xml:space="preserve">
+    <value>La base de données n’a pas répondu à temps : {0}</value>
+  </data>
+  <data name="Database_Error_TooManyLabels" xml:space="preserve">
+    <value>La base de données « {0} » produit plus de {1} étiquettes.</value>
+  </data>
+  <data name="Database_Error_TooManyRecords" xml:space="preserve">
+    <value>Plus de {0} enregistrements : la table est trop volumineuse.</value>
+  </data>
+  <data name="Database_Error_UnknownFormat" xml:space="preserve">
+    <value>Le format de « {0} » est inconnu.</value>
+  </data>
+  <data name="Database_Name_Data" xml:space="preserve">
+    <value>Données</value>
+  </data>
+  <data name="Database_Name_Field" xml:space="preserve">
+    <value>Champ</value>
+  </data>
+  <data name="Database_Type_Text" xml:space="preserve">
+    <value>Texte</value>
+  </data>
+  <data name="Database_Type_Number" xml:space="preserve">
+    <value>Nombre</value>
+  </data>
+  <data name="Database_Type_Date" xml:space="preserve">
+    <value>Date/heure</value>
+  </data>
+  <data name="Database_Type_Boolean" xml:space="preserve">
+    <value>Oui/non</value>
+  </data>
+  <data name="Database_Type_Binary" xml:space="preserve">
+    <value>Binaire</value>
+  </data>
+  <data name="Database_Cli_Help" xml:space="preserve">
+    <value>Bases de données (étiquettes avec fichier texte/CSV, Excel, ODBC, Access, SQL Server, SQLite, PostgreSQL, MySQL/MariaDB, dBASE) :
+  Sans --quantity, les enregistrements déterminent le nombre d’étiquettes (avec les étiquettes par enregistrement de l’étiquette).
+  --records [&lt;base&gt;=]&lt;liste&gt;   n’imprimer que ces enregistrements, p. ex. 1-10,15 (numérotés après filtre et tri)
+  --search [&lt;base&gt;=]&lt;clé&gt;      rechercher l’enregistrement dont le champ de recherche a cette clé (scan)
+  Les chemins relatifs des fichiers de base de données partent du dossier du fichier d’étiquette. Les mots de passe ne
+  sont jamais dans le fichier d’étiquette : utilisez le magasin d’identifiants ou configurez la base dans Plakette. Sans
+  &lt;base&gt;=, l’option s’applique à chaque base de données principale. Mots-clés allemands : --datensaetze, --suche.
+Exemple :
+  {0} print expedition.plakette --file sortie.zpl --search 4711</value>
+  </data>
+  <data name="Database_Cli_Usage" xml:space="preserve">
+    <value>[--records [&lt;base&gt;=]&lt;liste&gt;]… [--search [&lt;base&gt;=]&lt;clé&gt;]…</value>
+  </data>
+  <data name="Database_Cli_RecordsInvalid" xml:space="preserve">
+    <value>{0} : « {1} » n’est pas une liste d’enregistrements (par exemple 1-10,15).</value>
+  </data>
+  <data name="Database_Cli_NoDatabases" xml:space="preserve">
+    <value>L’étiquette n’a aucune base de données ; --records et --search ne sont pas possibles.</value>
+  </data>
+  <data name="Database_Cli_UnknownDatabase" xml:space="preserve">
+    <value>L’étiquette n’a pas de base de données « {0} » (bases de données : {1}).</value>
+  </data>
+  <data name="Database_Kind_Csv" xml:space="preserve">
+    <value>Fichier texte (CSV)</value>
+  </data>
+  <data name="Database_Kind_Excel" xml:space="preserve">
+    <value>Excel</value>
+  </data>
+  <data name="Database_Kind_Access" xml:space="preserve">
+    <value>Access</value>
+  </data>
+  <data name="Database_Kind_Odbc" xml:space="preserve">
+    <value>Source de données ODBC</value>
+  </data>
+  <data name="Database_Kind_SqlServer" xml:space="preserve">
+    <value>SQL Server</value>
+  </data>
+  <data name="Database_Kind_Sqlite" xml:space="preserve">
+    <value>SQLite</value>
+  </data>
+  <data name="Database_Kind_PostgreSql" xml:space="preserve">
+    <value>PostgreSQL</value>
+  </data>
+  <data name="Database_Kind_MySql" xml:space="preserve">
+    <value>MySQL/MariaDB</value>
+  </data>
+  <data name="Database_Kind_Oracle" xml:space="preserve">
+    <value>Oracle (ODBC)</value>
+  </data>
+  <data name="Database_Kind_Dbase" xml:space="preserve">
+    <value>dBASE</value>
+  </data>
+  <data name="Database_KindHint_Csv" xml:space="preserve">
+    <value>Délimité ou à largeur fixe, tout encodage ; le fichier entier est une table.</value>
+  </data>
+  <data name="Database_KindHint_Excel" xml:space="preserve">
+    <value>.xlsx, .xlsm et .xls sans Office ; chaque feuille est une table, la première ligne contient les noms de champ.</value>
+  </data>
+  <data name="Database_KindHint_Access" xml:space="preserve">
+    <value>.accdb et .mdb via le pilote ODBC de Microsoft (Windows uniquement).</value>
+  </data>
+  <data name="Database_KindHint_SqlServer" xml:space="preserve">
+    <value>Serveur avec base de données, connexion Windows ou utilisateur et mot de passe ; aussi un fichier .mdf.</value>
+  </data>
+  <data name="Database_KindHint_Odbc" xml:space="preserve">
+    <value>Une source de données (DSN) configurée dans ODBC – sous Windows, Linux (unixODBC) et macOS.</value>
+  </data>
+  <data name="Database_KindHint_Sqlite" xml:space="preserve">
+    <value>Un fichier de base de données (.db, .sqlite), ouvert en lecture seule.</value>
+  </data>
+  <data name="Database_KindHint_Server" xml:space="preserve">
+    <value>Serveur avec base de données, utilisateur et mot de passe.</value>
+  </data>
+  <data name="Database_KindHint_Dbase" xml:space="preserve">
+    <value>Un fichier .dbf (dBASE, FoxPro).</value>
+  </data>
+  <data name="Database_Wizard_Title" xml:space="preserve">
+    <value>Assistant de base de données</value>
+  </data>
+  <data name="Database_Wizard_EditTitle" xml:space="preserve">
+    <value>Base de données « {0} »</value>
+  </data>
+  <data name="Database_Wizard_Steps" xml:space="preserve">
+    <value>Étapes</value>
+  </data>
+  <data name="Database_Wizard_Back" xml:space="preserve">
+    <value>Précédent</value>
+  </data>
+  <data name="Database_Wizard_Next" xml:space="preserve">
+    <value>Suivant</value>
+  </data>
+  <data name="Database_Wizard_Finish" xml:space="preserve">
+    <value>Terminer</value>
+  </data>
+  <data name="Database_Wizard_Cancel" xml:space="preserve">
+    <value>Annuler</value>
+  </data>
+  <data name="Database_Wizard_FileRequired" xml:space="preserve">
+    <value>Choisissez le fichier de la base de données.</value>
+  </data>
+  <data name="Database_Wizard_DsnRequired" xml:space="preserve">
+    <value>Choisissez ou saisissez la source de données ODBC (DSN).</value>
+  </data>
+  <data name="Database_Wizard_ServerRequired" xml:space="preserve">
+    <value>Saisissez le serveur.</value>
+  </data>
+  <data name="Database_Wizard_TableRequired" xml:space="preserve">
+    <value>Choisissez une table ou saisissez une requête personnalisée.</value>
+  </data>
+  <data name="Database_Wizard_FieldsRequired" xml:space="preserve">
+    <value>Au moins un champ doit être lu.</value>
+  </data>
+  <data name="Database_Step_Welcome" xml:space="preserve">
+    <value>Bienvenue</value>
+  </data>
+  <data name="Database_Step_Kind" xml:space="preserve">
+    <value>Type de base de données</value>
+  </data>
+  <data name="Database_Step_Connection" xml:space="preserve">
+    <value>Connexion</value>
+  </data>
+  <data name="Database_Step_TextStructure" xml:space="preserve">
+    <value>Définir le fichier texte</value>
+  </data>
+  <data name="Database_Step_Tables" xml:space="preserve">
+    <value>Tables et champs</value>
+  </data>
+  <data name="Database_Step_Data" xml:space="preserve">
+    <value>Données et paramètres de table</value>
+  </data>
+  <data name="Database_Step_Copies" xml:space="preserve">
+    <value>Étiquettes par enregistrement</value>
+  </data>
+  <data name="Database_Step_Objects" xml:space="preserve">
+    <value>Créer des objets</value>
+  </data>
+  <data name="Database_Step_Usage" xml:space="preserve">
+    <value>Utilisation</value>
+  </data>
+  <data name="Database_Welcome_Text" xml:space="preserve">
+    <value>Cet assistant relie l’étiquette à une base de données étape par étape. Ensuite, faites glisser les champs sur l’étiquette ; Plakette imprime une étiquette par enregistrement.</value>
+  </data>
+  <data name="Database_Welcome_Step1" xml:space="preserve">
+    <value>Choisissez le type et la connexion (fichier, serveur ou source ODBC) et testez-la.</value>
+  </data>
+  <data name="Database_Welcome_Step2" xml:space="preserve">
+    <value>Choisissez la table et les champs, ou saisissez votre propre requête avec paramètres.</value>
+  </data>
+  <data name="Database_Welcome_Step3" xml:space="preserve">
+    <value>Définissez filtre, tri et un champ de recherche pour le scan – avec aperçu en direct des enregistrements.</value>
+  </data>
+  <data name="Database_Welcome_Step4" xml:space="preserve">
+    <value>Définissez combien d’étiquettes chaque enregistrement imprime, fixe ou depuis un champ.</value>
+  </data>
+  <data name="Database_Welcome_Secrets" xml:space="preserve">
+    <value>Les mots de passe ne sont jamais enregistrés dans le fichier d’étiquette : Plakette les demande à l’ouverture ou les prend dans le magasin d’identifiants.</value>
+  </data>
+  <data name="Database_Connection_Intro" xml:space="preserve">
+    <value>Connexion à {0}</value>
+  </data>
+  <data name="Database_Connection_File" xml:space="preserve">
+    <value>Fichier</value>
+  </data>
+  <data name="Database_Connection_MdfFile" xml:space="preserve">
+    <value>Fichier de base de données (.mdf, facultatif)</value>
+  </data>
+  <data name="Database_Connection_Browse" xml:space="preserve">
+    <value>Parcourir…</value>
+  </data>
+  <data name="Database_Connection_AllFiles" xml:space="preserve">
+    <value>Tous les fichiers</value>
+  </data>
+  <data name="Database_Connection_RelativeHint" xml:space="preserve">
+    <value>Si le fichier se trouve dans le dossier de l’étiquette ou en dessous, le chemin est enregistré relatif à l’étiquette.</value>
+  </data>
+  <data name="Database_Connection_Server" xml:space="preserve">
+    <value>Serveur</value>
+  </data>
+  <data name="Database_Connection_HostWatermark" xml:space="preserve">
+    <value>serveur</value>
+  </data>
+  <data name="Database_Connection_InstanceWatermark" xml:space="preserve">
+    <value>serveur\instance</value>
+  </data>
+  <data name="Database_Connection_Port" xml:space="preserve">
+    <value>Port</value>
+  </data>
+  <data name="Database_Connection_PortHint" xml:space="preserve">
+    <value>Vide = port par défaut de la base de données.</value>
+  </data>
+  <data name="Database_Connection_Database" xml:space="preserve">
+    <value>Base de données</value>
+  </data>
+  <data name="Database_Connection_Dsn" xml:space="preserve">
+    <value>Source de données (DSN)</value>
+  </data>
+  <data name="Database_Connection_DsnNone" xml:space="preserve">
+    <value>Aucune source de données configurée</value>
+  </data>
+  <data name="Database_Connection_DsnName" xml:space="preserve">
+    <value>Nom de la source de données</value>
+  </data>
+  <data name="Database_Connection_DsnManual" xml:space="preserve">
+    <value>ou saisissez le nom</value>
+  </data>
+  <data name="Database_Connection_Driver" xml:space="preserve">
+    <value>Pilote : {0} ({1})</value>
+  </data>
+  <data name="Database_Connection_SystemDsn" xml:space="preserve">
+    <value>source de données système</value>
+  </data>
+  <data name="Database_Connection_UserDsn" xml:space="preserve">
+    <value>source de données utilisateur</value>
+  </data>
+  <data name="Database_Connection_OdbcAdmin" xml:space="preserve">
+    <value>Gérer les sources de données ODBC</value>
+  </data>
+  <data name="Database_Connection_OdbcFiles" xml:space="preserve">
+    <value>Les sources de données unixODBC/iODBC se configurent dans : {0}</value>
+  </data>
+  <data name="Database_Connection_Authentication" xml:space="preserve">
+    <value>Connexion</value>
+  </data>
+  <data name="Database_Connection_User" xml:space="preserve">
+    <value>Nom d’utilisateur</value>
+  </data>
+  <data name="Database_Connection_Password" xml:space="preserve">
+    <value>Mot de passe</value>
+  </data>
+  <data name="Database_Connection_PasswordHint" xml:space="preserve">
+    <value>Jamais enregistré dans le fichier d’étiquette – uniquement pour cette session ou dans le magasin d’identifiants.</value>
+  </data>
+  <data name="Database_Connection_CredentialKey" xml:space="preserve">
+    <value>Clé dans le magasin d’identifiants</value>
+  </data>
+  <data name="Database_Connection_CredentialKeyHint" xml:space="preserve">
+    <value>Le fichier d’étiquette ne contient que cette clé. Le mot de passe est lié au serveur, à la base et à l’utilisateur.</value>
+  </data>
+  <data name="Database_Auth_None" xml:space="preserve">
+    <value>Sans connexion</value>
+  </data>
+  <data name="Database_Auth_Integrated" xml:space="preserve">
+    <value>Connexion du système d’exploitation (intégrée)</value>
+  </data>
+  <data name="Database_Auth_Prompt" xml:space="preserve">
+    <value>Demander utilisateur et mot de passe à l’ouverture</value>
+  </data>
+  <data name="Database_Auth_CredentialStore" xml:space="preserve">
+    <value>Mot de passe du magasin d’identifiants</value>
+  </data>
+  <data name="Database_Connection_Advanced" xml:space="preserve">
+    <value>Avancé</value>
+  </data>
+  <data name="Database_Connection_Timeout" xml:space="preserve">
+    <value>Délai en secondes</value>
+  </data>
+  <data name="Database_Connection_TimeoutHint" xml:space="preserve">
+    <value>Pour la connexion et chaque requête ; vide = 15 s pour se connecter, 30 s par requête.</value>
+  </data>
+  <data name="Database_Connection_Parameters" xml:space="preserve">
+    <value>Autres paramètres de connexion</value>
+  </data>
+  <data name="Database_Connection_ParametersHint" xml:space="preserve">
+    <value>Un « nom=valeur » par ligne, tels que le pilote les connaît. Pas de mots de passe : ils sont refusés.</value>
+  </data>
+  <data name="Database_Connection_ParameterSyntax" xml:space="preserve">
+    <value>« {0} » n’est pas « nom=valeur ».</value>
+  </data>
+  <data name="Database_Connection_ParameterSecret" xml:space="preserve">
+    <value>Le paramètre « {0} » serait un secret ; saisissez les mots de passe ci-dessus (ils ne vont jamais dans le fichier d’étiquette).</value>
+  </data>
+  <data name="Database_Connection_Test" xml:space="preserve">
+    <value>Tester la connexion</value>
+  </data>
+  <data name="Database_Connection_Testing" xml:space="preserve">
+    <value>Test en cours…</value>
+  </data>
+  <data name="Database_Connection_TestOk" xml:space="preserve">
+    <value>La connexion fonctionne.</value>
+  </data>
+  <data name="Database_Text_Encoding" xml:space="preserve">
+    <value>Encodage</value>
+  </data>
+  <data name="Database_Text_EncodingAuto" xml:space="preserve">
+    <value>Automatique (recommandé)</value>
+  </data>
+  <data name="Database_Text_EncodingHint" xml:space="preserve">
+    <value>Automatique reconnaît UTF-8 et UTF-16 (aussi sans indicateur d’ordre des octets) et sinon prend Windows-1252.</value>
+  </data>
+  <data name="Database_Text_Utf16" xml:space="preserve">
+    <value>UTF-16 (little endian)</value>
+  </data>
+  <data name="Database_Text_Utf16BigEndian" xml:space="preserve">
+    <value>UTF-16 (big endian)</value>
+  </data>
+  <data name="Database_Text_CodePage" xml:space="preserve">
+    <value>Page de codes {0} ({1})</value>
+  </data>
+  <data name="Database_Text_Structure" xml:space="preserve">
+    <value>Structure</value>
+  </data>
+  <data name="Database_Text_Delimited" xml:space="preserve">
+    <value>Délimité</value>
+  </data>
+  <data name="Database_Text_FixedWidth" xml:space="preserve">
+    <value>Largeur fixe</value>
+  </data>
+  <data name="Database_Text_Delimiter" xml:space="preserve">
+    <value>Séparateur de champs</value>
+  </data>
+  <data name="Database_Text_Tab" xml:space="preserve">
+    <value>Tabulation</value>
+  </data>
+  <data name="Database_Text_Semicolon" xml:space="preserve">
+    <value>Point-virgule</value>
+  </data>
+  <data name="Database_Text_Comma" xml:space="preserve">
+    <value>Virgule</value>
+  </data>
+  <data name="Database_Text_Other" xml:space="preserve">
+    <value>Autre</value>
+  </data>
+  <data name="Database_Text_Qualifier" xml:space="preserve">
+    <value>Délimiteur de texte</value>
+  </data>
+  <data name="Database_Text_QualifierNone" xml:space="preserve">
+    <value>(aucun)</value>
+  </data>
+  <data name="Database_Text_QualifierHint" xml:space="preserve">
+    <value>Les valeurs entre délimiteurs peuvent contenir le séparateur et des sauts de ligne ; un délimiteur doublé se représente lui-même.</value>
+  </data>
+  <data name="Database_Text_Breaks" xml:space="preserve">
+    <value>Sauts de colonne</value>
+  </data>
+  <data name="Database_Text_BreaksHint" xml:space="preserve">
+    <value>Positions de caractère où commence un nouveau champ, séparées par des virgules (p. ex. 5, 15).</value>
+  </data>
+  <data name="Database_Text_SuggestBreaks" xml:space="preserve">
+    <value>Suggérer</value>
+  </data>
+  <data name="Database_Text_HeaderRow" xml:space="preserve">
+    <value>La première ligne contient les noms de champ</value>
+  </data>
+  <data name="Database_Text_StartRow" xml:space="preserve">
+    <value>Commencer à la ligne</value>
+  </data>
+  <data name="Database_Text_Detect" xml:space="preserve">
+    <value>Détecter les paramètres</value>
+  </data>
+  <data name="Database_Text_Preview" xml:space="preserve">
+    <value>Aperçu</value>
+  </data>
+  <data name="Database_Tables_Available" xml:space="preserve">
+    <value>Tables</value>
+  </data>
+  <data name="Database_Tables_SeveralHint" xml:space="preserve">
+    <value>Plusieurs tables deviennent chacune une base de données ; liez-les ensuite par des champs clés.</value>
+  </data>
+  <data name="Database_Tables_Loading" xml:space="preserve">
+    <value>Chargement des tables…</value>
+  </data>
+  <data name="Database_Tables_None" xml:space="preserve">
+    <value>La base de données n’a pas de tables.</value>
+  </data>
+  <data name="Database_Tables_FileHasOneTable" xml:space="preserve">
+    <value>Le fichier entier est une table ; il n’y a rien à choisir.</value>
+  </data>
+  <data name="Database_Tables_CustomQuery" xml:space="preserve">
+    <value>Requête SQL personnalisée</value>
+  </data>
+  <data name="Database_Tables_Query" xml:space="preserve">
+    <value>Requête</value>
+  </data>
+  <data name="Database_Tables_QueryHint" xml:space="preserve">
+    <value>Lecture seule. Les paramètres s’écrivent @nom (ou :nom) et sont transmis séparément, jamais insérés dans le texte.</value>
+  </data>
+  <data name="Database_Tables_Parameters" xml:space="preserve">
+    <value>Paramètres</value>
+  </data>
+  <data name="Database_Tables_ParametersHint" xml:space="preserve">
+    <value>Un « nom=valeur » par ligne ; la valeur peut contenir des espaces réservés comme {0}.</value>
+  </data>
+  <data name="Database_Tables_ToQuery" xml:space="preserve">
+    <value>Convertir la table en requête</value>
+  </data>
+  <data name="Database_Tables_ReadFields" xml:space="preserve">
+    <value>Lire les champs de la requête</value>
+  </data>
+  <data name="Database_Fields_Title" xml:space="preserve">
+    <value>Champs</value>
+  </data>
+  <data name="Database_Fields_Hint" xml:space="preserve">
+    <value>Chaque champ lu devient une source de données {0}. Renommez-le ici ; la colonne de la base reste.</value>
+  </data>
+  <data name="Database_Fields_None" xml:space="preserve">
+    <value>Pas encore de champs.</value>
+  </data>
+  <data name="Database_Fields_Add" xml:space="preserve">
+    <value>Ajouter un champ</value>
+  </data>
+  <data name="Database_Fields_Discover" xml:space="preserve">
+    <value>Relire les champs</value>
+  </data>
+  <data name="Database_Fields_Delete" xml:space="preserve">
+    <value>Supprimer le champ</value>
+  </data>
+  <data name="Database_Fields_DeleteQuery" xml:space="preserve">
+    <value>Impossible de supprimer des champs tant qu’une requête personnalisée est utilisée ; désactivez « Lire le champ ».</value>
+  </data>
+  <data name="Database_Fields_DeleteUsed" xml:space="preserve">
+    <value>Le champ « {0} » est utilisé dans l’étiquette et ne peut pas être supprimé.</value>
+  </data>
+  <data name="Database_Fields_Up" xml:space="preserve">
+    <value>Monter</value>
+  </data>
+  <data name="Database_Fields_Down" xml:space="preserve">
+    <value>Descendre</value>
+  </data>
+  <data name="Database_Field_Include" xml:space="preserve">
+    <value>Lire le champ</value>
+  </data>
+  <data name="Database_Field_Name" xml:space="preserve">
+    <value>Nom</value>
+  </data>
+  <data name="Database_Field_Column" xml:space="preserve">
+    <value>Colonne</value>
+  </data>
+  <data name="Database_Field_Type" xml:space="preserve">
+    <value>Type</value>
+  </data>
+  <data name="Database_Field_Offset" xml:space="preserve">
+    <value>Début</value>
+  </data>
+  <data name="Database_Field_Width" xml:space="preserve">
+    <value>Largeur</value>
+  </data>
+  <data name="Database_Field_DateFormat" xml:space="preserve">
+    <value>Format de date</value>
+  </data>
+  <data name="Database_Tab_Data" xml:space="preserve">
+    <value>Données</value>
+  </data>
+  <data name="Database_Tab_Filter" xml:space="preserve">
+    <value>Filtre</value>
+  </data>
+  <data name="Database_Tab_Sort" xml:space="preserve">
+    <value>Tri</value>
+  </data>
+  <data name="Database_Tab_Sql" xml:space="preserve">
+    <value>SQL</value>
+  </data>
+  <data name="Database_Tab_Search" xml:space="preserve">
+    <value>Recherche et liaison</value>
+  </data>
+  <data name="Database_Data_Limited" xml:space="preserve">
+    <value>Les {0} premiers enregistrements (limite de l’aperçu).</value>
+  </data>
+  <data name="Database_Filter_Enable" xml:space="preserve">
+    <value>Utiliser un filtre</value>
+  </data>
+  <data name="Database_Filter_Hint" xml:space="preserve">
+    <value>Seuls les enregistrements qui remplissent les conditions sont imprimés. Les valeurs peuvent contenir des espaces réservés comme {0} ; elles sont transmises comme paramètres de requête.</value>
+  </data>
+  <data name="Database_Filter_Logic" xml:space="preserve">
+    <value>Combinaison</value>
+  </data>
+  <data name="Database_Filter_And" xml:space="preserve">
+    <value>Récupérer les données si toutes les conditions sont remplies (ET)</value>
+  </data>
+  <data name="Database_Filter_Or" xml:space="preserve">
+    <value>Récupérer les données si une condition est remplie (OU)</value>
+  </data>
+  <data name="Database_Filter_Xor" xml:space="preserve">
+    <value>Récupérer les données si un nombre impair de conditions est rempli (OU exclusif)</value>
+  </data>
+  <data name="Database_Filter_Negate" xml:space="preserve">
+    <value>Non (inverser le résultat)</value>
+  </data>
+  <data name="Database_Filter_AddCondition" xml:space="preserve">
+    <value>Ajouter une condition</value>
+  </data>
+  <data name="Database_Filter_AddGroup" xml:space="preserve">
+    <value>Ajouter un groupe</value>
+  </data>
+  <data name="Database_Filter_RemoveCondition" xml:space="preserve">
+    <value>Supprimer la condition</value>
+  </data>
+  <data name="Database_Filter_RemoveGroup" xml:space="preserve">
+    <value>Supprimer le groupe</value>
+  </data>
+  <data name="Database_Filter_Field" xml:space="preserve">
+    <value>Champ</value>
+  </data>
+  <data name="Database_Filter_ChooseField" xml:space="preserve">
+    <value>Choisir un champ</value>
+  </data>
+  <data name="Database_Filter_Operator" xml:space="preserve">
+    <value>Comparaison</value>
+  </data>
+  <data name="Database_Filter_Value" xml:space="preserve">
+    <value>Valeur</value>
+  </data>
+  <data name="Database_Filter_ValueHint" xml:space="preserve">
+    <value>fixe ou {0}</value>
+  </data>
+  <data name="Database_Filter_Like" xml:space="preserve">
+    <value>comme (% et _)</value>
+  </data>
+  <data name="Database_Filter_IsEmpty" xml:space="preserve">
+    <value>est vide</value>
+  </data>
+  <data name="Database_Filter_IsNotEmpty" xml:space="preserve">
+    <value>n’est pas vide</value>
+  </data>
+  <data name="Database_Filter_FieldMissing" xml:space="preserve">
+    <value>Une condition de filtre n’a aucun champ de base de données sélectionné.</value>
+  </data>
+  <data name="Database_Sort_Hint" xml:space="preserve">
+    <value>Les enregistrements sont triés par ces champs dans cet ordre.</value>
+  </data>
+  <data name="Database_Sort_Add" xml:space="preserve">
+    <value>Ajouter un champ de tri</value>
+  </data>
+  <data name="Database_Sort_Descending" xml:space="preserve">
+    <value>Décroissant</value>
+  </data>
+  <data name="Database_Sort_Remove" xml:space="preserve">
+    <value>Supprimer le champ de tri</value>
+  </data>
+  <data name="Database_Sql_Hint" xml:space="preserve">
+    <value>La requête telle que Plakette l’envoie (avec la limite de l’aperçu). Les valeurs sont des paramètres et jamais une partie du texte.</value>
+  </data>
+  <data name="Database_Sql_File" xml:space="preserve">
+    <value>Les fichiers sont lus sans SQL ; le filtre et le tri s’appliquent à la lecture.</value>
+  </data>
+  <data name="Database_Sql_Parameter" xml:space="preserve">
+    <value>Paramètre {0} = {1}</value>
+  </data>
+  <data name="Database_Search_Field" xml:space="preserve">
+    <value>Champ de recherche (recherche par scan)</value>
+  </data>
+  <data name="Database_Search_Hint" xml:space="preserve">
+    <value>À l’impression, une clé scannée ou saisie trouve l’enregistrement avec cette valeur.</value>
+  </data>
+  <data name="Database_Search_None" xml:space="preserve">
+    <value>(aucun)</value>
+  </data>
+  <data name="Database_Search_PreviewLimit" xml:space="preserve">
+    <value>Enregistrements au maximum dans l’aperçu</value>
+  </data>
+  <data name="Database_Search_PreviewLimitHint" xml:space="preserve">
+    <value>Limite l’aperçu et le navigateur d’enregistrements dans le concepteur, pas la tâche d’impression.</value>
+  </data>
+  <data name="Database_Link_Title" xml:space="preserve">
+    <value>Lier à une autre base de données</value>
+  </data>
+  <data name="Database_Link_Hint" xml:space="preserve">
+    <value>Pour chaque enregistrement de la base principale, cette base fournit les enregistrements de même clé (p. ex. lignes par commande).</value>
+  </data>
+  <data name="Database_Link_Master" xml:space="preserve">
+    <value>Base de données principale</value>
+  </data>
+  <data name="Database_Link_MasterField" xml:space="preserve">
+    <value>Champ clé de la base principale</value>
+  </data>
+  <data name="Database_Link_DetailField" xml:space="preserve">
+    <value>Champ clé de cette base de données</value>
+  </data>
+  <data name="Database_Copies_Title" xml:space="preserve">
+    <value>Étiquettes par enregistrement</value>
+  </data>
+  <data name="Database_Copies_Hint" xml:space="preserve">
+    <value>0 ignore un enregistrement. La quantité de la tâche est la somme sur tous les enregistrements.</value>
+  </data>
+  <data name="Database_Copies_Fixed" xml:space="preserve">
+    <value>Nombre fixe</value>
+  </data>
+  <data name="Database_Copies_FromField" xml:space="preserve">
+    <value>Depuis un champ de l’enregistrement</value>
+  </data>
+  <data name="Database_Copies_FromSource" xml:space="preserve">
+    <value>Depuis une source de données (espaces réservés)</value>
+  </data>
+  <data name="Database_Copies_Changeable" xml:space="preserve">
+    <value>Le nombre peut être modifié à l’impression</value>
+  </data>
+  <data name="Database_Copies_SameRecord" xml:space="preserve">
+    <value>Utiliser le même enregistrement pour toute la tâche d’impression</value>
+  </data>
+  <data name="Database_Records_Mode" xml:space="preserve">
+    <value>Impression par défaut</value>
+  </data>
+  <data name="Database_Records_ShowAtPrint" xml:space="preserve">
+    <value>Afficher la sélection des enregistrements à l’impression</value>
+  </data>
+  <data name="Database_Records_Skip" xml:space="preserve">
+    <value>Ignorer les premiers enregistrements</value>
+  </data>
+  <data name="Database_Mode_All" xml:space="preserve">
+    <value>Tous les enregistrements</value>
+  </data>
+  <data name="Database_Mode_First" xml:space="preserve">
+    <value>Seulement le premier enregistrement</value>
+  </data>
+  <data name="Database_Mode_Last" xml:space="preserve">
+    <value>Seulement le dernier enregistrement</value>
+  </data>
+  <data name="Database_Mode_Selected" xml:space="preserve">
+    <value>Enregistrements sélectionnés à l’impression</value>
+  </data>
+  <data name="Database_Mode_SingleSelected" xml:space="preserve">
+    <value>Exactement un enregistrement sélectionné</value>
+  </data>
+  <data name="Database_Collect_Enable" xml:space="preserve">
+    <value>Regrouper plusieurs enregistrements dans une étiquette</value>
+  </data>
+  <data name="Database_Collect_Limit" xml:space="preserve">
+    <value>Au maximum par étiquette</value>
+  </data>
+  <data name="Database_Collect_LimitHint" xml:space="preserve">
+    <value>0 = tous les enregistrements sur une étiquette.</value>
+  </data>
+  <data name="Database_Collect_Delimiter" xml:space="preserve">
+    <value>Séparateur entre les valeurs</value>
+  </data>
+  <data name="Database_Collect_Span" xml:space="preserve">
+    <value>Répartir sur plusieurs étiquettes</value>
+  </data>
+  <data name="Database_Objects_Name" xml:space="preserve">
+    <value>Nom de la base de données</value>
+  </data>
+  <data name="Database_Objects_NameHint" xml:space="preserve">
+    <value>Les champs s’utilisent comme {0}.</value>
+  </data>
+  <data name="Database_Objects_Create" xml:space="preserve">
+    <value>Créer un objet texte par champ</value>
+  </data>
+  <data name="Database_Objects_None" xml:space="preserve">
+    <value>Ne pas créer d’objets</value>
+  </data>
+  <data name="Database_Objects_Hint" xml:space="preserve">
+    <value>Vous pouvez toujours faire glisser des champs de la liste « Bases de données » sur l’étiquette.</value>
+  </data>
+  <data name="Database_Usage_Title" xml:space="preserve">
+    <value>Utilisé dans l’étiquette</value>
+  </data>
+  <data name="Database_Usage_None" xml:space="preserve">
+    <value>Aucun objet n’utilise de champs de cette base de données.</value>
+  </data>
+  <data name="Database_Usage_Item" xml:space="preserve">
+    <value>{0} dans « {1} »</value>
+  </data>
+  <data name="Database_Usage_Link" xml:space="preserve">
+    <value>Liaison : {0}.{1} = {2}.{3}</value>
+  </data>
+  <data name="Database_Usage_RenameHint" xml:space="preserve">
+    <value>Renommer met à jour tous les espaces réservés de l’étiquette.</value>
+  </data>
+  <data name="Database_Panel_Title" xml:space="preserve">
+    <value>Bases de données</value>
+  </data>
+  <data name="Database_Panel_Empty" xml:space="preserve">
+    <value>Aucune base de données. Ajoutez-en une avec +.</value>
+  </data>
+  <data name="Database_Panel_Add" xml:space="preserve">
+    <value>Ajouter une base de données</value>
+  </data>
+  <data name="Database_Panel_AddKind" xml:space="preserve">
+    <value>{0}…</value>
+  </data>
+  <data name="Database_Panel_AddAll" xml:space="preserve">
+    <value>Toutes les bases de données…</value>
+  </data>
+  <data name="Database_Panel_Edit" xml:space="preserve">
+    <value>Modifier la base de données</value>
+  </data>
+  <data name="Database_Panel_Delete" xml:space="preserve">
+    <value>Supprimer la base de données</value>
+  </data>
+  <data name="Database_Panel_Records" xml:space="preserve">
+    <value>Afficher les enregistrements</value>
+  </data>
+  <data name="Database_Panel_Open" xml:space="preserve">
+    <value>Ouvrir les bases de données</value>
+  </data>
+  <data name="Database_Panel_OpenTip" xml:space="preserve">
+    <value>Désactivé : le concepteur affiche les espaces réservés au lieu des données du premier enregistrement.</value>
+  </data>
+  <data name="Database_Panel_State" xml:space="preserve">
+    <value>{0} · {1} enregistrements</value>
+  </data>
+  <data name="Database_Panel_Reconnect" xml:space="preserve">
+    <value>Choisir à nouveau la connexion</value>
+  </data>
+  <data name="Database_Panel_FieldTip" xml:space="preserve">
+    <value>{0} ({1}) – faites glisser sur l’étiquette ou double-cliquez</value>
+  </data>
+  <data name="Database_Panel_DeleteConfirm" xml:space="preserve">
+    <value>Supprimer la base de données « {0} » de l’étiquette ? Le fichier ou la base elle-même reste inchangé.</value>
+  </data>
+  <data name="Database_Panel_DeleteUsed" xml:space="preserve">
+    <value>La base de données « {0} » est utilisée dans l’étiquette ({1}) et ne peut pas être supprimée.</value>
+  </data>
+  <data name="Database_Browser_Title" xml:space="preserve">
+    <value>Enregistrements</value>
+  </data>
+  <data name="Database_Browser_SelectTitle" xml:space="preserve">
+    <value>Sélectionner les enregistrements à imprimer</value>
+  </data>
+  <data name="Database_Browser_Database" xml:space="preserve">
+    <value>Base de données</value>
+  </data>
+  <data name="Database_Browser_Search" xml:space="preserve">
+    <value>Rechercher dans les enregistrements</value>
+  </data>
+  <data name="Database_Browser_Refresh" xml:space="preserve">
+    <value>Actualiser</value>
+  </data>
+  <data name="Database_Browser_First" xml:space="preserve">
+    <value>Premier enregistrement</value>
+  </data>
+  <data name="Database_Browser_Previous" xml:space="preserve">
+    <value>Enregistrement précédent</value>
+  </data>
+  <data name="Database_Browser_Next" xml:space="preserve">
+    <value>Enregistrement suivant</value>
+  </data>
+  <data name="Database_Browser_Last" xml:space="preserve">
+    <value>Dernier enregistrement</value>
+  </data>
+  <data name="Database_Browser_Position" xml:space="preserve">
+    <value>Enregistrement {0} sur {1}</value>
+  </data>
+  <data name="Database_Browser_Checked" xml:space="preserve">
+    <value>{0} sélectionné(s)</value>
+  </data>
+  <data name="Database_Browser_Count" xml:space="preserve">
+    <value>{0} enregistrements</value>
+  </data>
+  <data name="Database_Browser_CountLimited" xml:space="preserve">
+    <value>Les {0} premiers sur {1} enregistrements</value>
+  </data>
+  <data name="Database_Browser_Loading" xml:space="preserve">
+    <value>Chargement…</value>
+  </data>
+  <data name="Database_Browser_NoDatabase" xml:space="preserve">
+    <value>L’étiquette n’a aucune base de données.</value>
+  </data>
+  <data name="Database_Browser_From" xml:space="preserve">
+    <value>De</value>
+  </data>
+  <data name="Database_Browser_To" xml:space="preserve">
+    <value>à</value>
+  </data>
+  <data name="Database_Browser_AddRange" xml:space="preserve">
+    <value>Sélectionner la plage</value>
+  </data>
+  <data name="Database_Browser_All" xml:space="preserve">
+    <value>Tous</value>
+  </data>
+  <data name="Database_Browser_None" xml:space="preserve">
+    <value>Aucun</value>
+  </data>
+  <data name="Database_Browser_Apply" xml:space="preserve">
+    <value>Appliquer</value>
+  </data>
+  <data name="Database_Browser_Close" xml:space="preserve">
+    <value>Fermer</value>
+  </data>
+  <data name="Database_Browser_UseForPreview" xml:space="preserve">
+    <value>Afficher dans le concepteur</value>
+  </data>
+  <data name="Database_Card_Title" xml:space="preserve">
+    <value>Enregistrements</value>
+  </data>
+  <data name="Database_Card_Loading" xml:space="preserve">
+    <value>Les bases de données sont en cours de chargement…</value>
+  </data>
+  <data name="Database_Card_Summary" xml:space="preserve">
+    <value>{0} : {1} enregistrements · {2}</value>
+  </data>
+  <data name="Database_Card_Chosen" xml:space="preserve">
+    <value>{0} sélectionné(s)</value>
+  </data>
+  <data name="Database_Card_Search" xml:space="preserve">
+    <value>recherché : « {0} »</value>
+  </data>
+  <data name="Database_Card_Detail" xml:space="preserve">
+    <value>{0} (liée) : {1} enregistrements</value>
+  </data>
+  <data name="Database_Card_ChooseHint" xml:space="preserve">
+    <value>Choisissez les enregistrements à imprimer.</value>
+  </data>
+  <data name="Database_Card_Choose" xml:space="preserve">
+    <value>Sélectionner des enregistrements…</value>
+  </data>
+  <data name="Database_Card_Reset" xml:space="preserve">
+    <value>Tous comme dans l’étiquette</value>
+  </data>
+  <data name="Database_Card_Lookup" xml:space="preserve">
+    <value>Rechercher (scanner ou saisir, Entrée)</value>
+  </data>
+  <data name="Database_Card_SearchHint" xml:space="preserve">
+    <value>Valeur de {0}</value>
+  </data>
+  <data name="Database_Card_Copies" xml:space="preserve">
+    <value>Étiquettes par enregistrement</value>
+  </data>
+  <data name="Database_Login_Title" xml:space="preserve">
+    <value>Se connecter à la base de données</value>
+  </data>
+  <data name="Database_Login_Text" xml:space="preserve">
+    <value>La base de données « {0} » demande un nom d’utilisateur et un mot de passe.</value>
+  </data>
+  <data name="Database_Login_Hint" xml:space="preserve">
+    <value>Conservé seulement jusqu’à la fermeture de Plakette, jamais dans le fichier d’étiquette.</value>
+  </data>
+  <data name="Database_Login_Button" xml:space="preserve">
+    <value>Se connecter</value>
+  </data>
+  <data name="Database_Remote_Title" xml:space="preserve">
+    <value>Ouvrir des données sur un autre ordinateur ?</value>
+  </data>
+  <data name="Database_Remote_Text" xml:space="preserve">
+    <value>La base de données « {1} » se trouve sur un autre ordinateur : {0}. À l’ouverture, votre ordinateur peut envoyer votre identification à cet ordinateur. Ne l’ouvrez que si vous faites confiance à l’étiquette et à l’ordinateur.</value>
+  </data>
+  <data name="Database_Remote_Allow" xml:space="preserve">
+    <value>Autoriser l’accès</value>
+  </data>
+  <data name="Database_Secret_Part" xml:space="preserve">
+    <value>{0} : {1}</value>
+  </data>
+  <data name="Database_Error_ParameterNotAllowed" xml:space="preserve">
+    <value>Base de données « {0} » : le paramètre « {1} » n’est pas repris du fichier. Serveur, fichier, pilote, connexion, chiffrement et mode proviennent uniquement des paramètres de la connexion.</value>
+  </data>
+  <data name="Database_Error_QueryNotConfirmed" xml:space="preserve">
+    <value>Base de données « {0} » : l’étiquette exécute sa propre requête SQL. Elle ne s’exécute qu’après votre confirmation.</value>
+  </data>
+  <data name="Database_Error_QueryNotReadOnly" xml:space="preserve">
+    <value>Seule une requête SELECT ou WITH unique est autorisée.</value>
+  </data>
+  <data name="Database_Error_QueryForbiddenWord" xml:space="preserve">
+    <value>« {0} » n’est pas autorisé dans une requête qui ne fait que lire.</value>
+  </data>
+  <data name="Database_Error_QueryRejected" xml:space="preserve">
+    <value>Base de données « {0} » : sa propre requête n’est pas utilisée. {1}</value>
+  </data>
+  <data name="Database_Error_TooManyColumns" xml:space="preserve">
+    <value>Les données comportent plus de {0} colonnes.</value>
+  </data>
+  <data name="Database_Error_RecordTooLong" xml:space="preserve">
+    <value>L’enregistrement {0} dépasse {1} Mo.</value>
+  </data>
+  <data name="Database_Error_FixedWidthInvalid" xml:space="preserve">
+    <value>Champ « {0} » : le début et la largeur ne peuvent pas être négatifs.</value>
+  </data>
+  <data name="Database_Error_FilterTimeout" xml:space="preserve">
+    <value>Base de données « {0} » : le filtre a pris trop de temps (le motif LIKE est trop complexe).</value>
+  </data>
+  <data name="Database_Error_IdentifierInvalid" xml:space="preserve">
+    <value>Le nom « {0} » ne peut pas être utilisé en SQL (caractères de contrôle ou caractères que cette base de données ne peut pas mettre entre guillemets).</value>
+  </data>
+  <data name="Database_Query_Title" xml:space="preserve">
+    <value>Exécuter la requête SQL propre à l’étiquette ?</value>
+  </data>
+  <data name="Database_Query_Text" xml:space="preserve">
+    <value>La base de données « {0} » exécute sa propre requête SQL sur {1} :
+
+{2}
+
+Plakette ne fait que lire (dans une transaction annulée), mais la requête s’exécute avec vos droits sur la base de données. Ne l’exécutez que si vous faites confiance à l’étiquette.</value>
+  </data>
+  <data name="Database_Query_Allow" xml:space="preserve">
+    <value>Exécuter la requête</value>
+  </data>
+  <data name="Database_Login_Server" xml:space="preserve">
+    <value>Serveur : {0}</value>
+  </data>
+  <data name="Database_Cli_HelpTrust" xml:space="preserve">
+    <value>Étiquettes d’autrui : les fichiers sur d’autres ordinateurs et les serveurs qui ne sont pas cet ordinateur ne s’ouvrent qu’avec --allow-remote
+  (allemand --netz-erlauben) ; la requête SQL propre à l’étiquette ne s’exécute qu’avec --allow-sql (--sql-erlauben), et seulement en lecture.</value>
+  </data>
+  <data name="Database_Cli_UsageTrust" xml:space="preserve">
+    <value>[--allow-remote] [--allow-sql]</value>
+  </data>
+</root>

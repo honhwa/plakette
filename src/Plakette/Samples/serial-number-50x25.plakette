@@ -1,0 +1,60 @@
+{
+  "formatVersion": 2,
+  "labels": [
+    {
+      "description": "Sample: serial number label 50 × 25 mm with counter, date and Code 128",
+      "setup": {
+        "widthMm": 50,
+        "heightMm": 25
+      },
+      "variables": [
+        {
+          "type": "counter",
+          "name": "Serial",
+          "start": 1000,
+          "digits": 6,
+          "promptForStart": true
+        },
+        {
+          "type": "datetime",
+          "name": "Made",
+          "format": "yyyy-MM-dd"
+        }
+      ],
+      "pages": [
+        {
+          "items": [
+            {
+              "type": "text",
+              "id": "5d000001",
+              "name": "Serial text",
+              "x": 2,
+              "y": 2,
+              "content": "S/N {Serial}",
+              "fontHeightMm": 3.5
+            },
+            {
+              "type": "text",
+              "id": "5d000002",
+              "name": "Date",
+              "x": 30,
+              "y": 2,
+              "content": "{Made}",
+              "fontHeightMm": 2.5
+            },
+            {
+              "type": "barcode",
+              "id": "5d000003",
+              "name": "Serial barcode",
+              "x": 2,
+              "y": 8,
+              "content": "{Serial}",
+              "heightMm": 10,
+              "moduleWidthDots": 2
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/ict-baden/plakette/raw/main/docs/schema/plakette-values-1.schema.json",
+  "title": "Plakette print values (.plakette-values), version 1",
+  "description": "Values of prompts and start values of counters for printing (Load values / Save values on the print page, --values on the command line).",
+  "type": "object",
+  "required": [
+    "plaketteValues"
+  ],
+  "properties": {
+    "plaketteValues": {
+      "type": "integer",
+      "const": 1
+    },
+    "label": {
+      "type": "string",
+      "description": "File name of the label the values were saved for (information only)."
+    },
+    "values": {
+      "type": "object",
+      "description": "Name of a prompt (or counter) → value.",
+      "additionalProperties": {
+        "type": [
+          "string",
+          "number",
+          "boolean",
+          "null"
+        ]
+      }
+    },
+    "counterStarts": {
+      "type": "object",
+      "description": "Name of a counter that asks for its start value → start value.",
+      "additionalProperties": {
+        "type": "integer"
+      }
+    }
+  }
+}

@@ -1,0 +1,124 @@
+<!-- SPDX-License-Identifier: MIT -->
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <!-- Zwei Ziele: net10.0-windows mit der Windows-Anbindung (Spooler), net10.0 mit den Anbindungen für Linux und macOS
+         (CUPS). Mit Runtime-Kennung (dotnet publish -r …) gilt nur das passende Ziel – so bleibt
+         „dotnet publish src/Plakette/Plakette.csproj -r win-x64“ bzw. „-r linux-x64“ ohne -f eindeutig. -->
+    <TargetFrameworks Condition="'$(RuntimeIdentifier)' == ''">net10.0;net10.0-windows10.0.19041.0</TargetFrameworks>
+    <TargetFramework Condition="'$(RuntimeIdentifier)' != '' and $(RuntimeIdentifier.StartsWith('win'))">net10.0-windows10.0.19041.0</TargetFramework>
+    <TargetFramework Condition="'$(RuntimeIdentifier)' != '' and !$(RuntimeIdentifier.StartsWith('win'))">net10.0</TargetFramework>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <RootNamespace>Plakette</RootNamespace>
+    <AssemblyName>Plakette</AssemblyName>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>Assets\plakette.ico</ApplicationIcon>
+    <Version>1.0.0</Version>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <Description>Etiketten gestalten und auf Etikettendruckern drucken</Description>
+    <!-- LibraryImport (Interop/Native.cs) -->
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <AvaloniaUseCompiledBindingsByDefault>true</AvaloniaUseCompiledBindingsByDefault>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(TargetFramework)' == 'net10.0-windows10.0.19041.0'">
+    <SupportedOSPlatformVersion>10.0.17763.0</SupportedOSPlatformVersion>
+    <DefineConstants>$(DefineConstants);PLAKETTE_WINDOWS</DefineConstants>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Using Include="System.IO" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Avalonia" Version="12.1.6" />
+    <PackageReference Include="Avalonia.Desktop" Version="12.1.6" />
+    <PackageReference Include="Avalonia.Themes.Fluent" Version="12.1.6" />
+    <PackageReference Include="Avalonia.Fonts.Inter" Version="12.1.6" />
+    <!-- Screenshots zeichnen ohne Bildschirm (auch in einer Dienst-Sitzung oder in CI ohne X-Server) -->
+    <PackageReference Include="Avalonia.Headless" Version="12.1.6" />
+    <PackageReference Include="Avalonia.Skia" Version="12.1.6" />
+    <!-- B9: SQL Server nur über die verwaltete Netzwerkschicht von Microsoft.Data.SqlClient (MIT, Schalter in
+         DatabaseConnector); die native SNI-Bibliothek steht unter einer nicht quelloffenen Lizenz und wird nicht mitgeliefert -->
+    <PackageReference Include="Microsoft.Data.SqlClient.SNI.runtime" Version="7.1.2" ExcludeAssets="all" />
+    <!-- C9 (Spezifikation 0.3 E8): MCP-Server „Plakette.exe mcp“ – nur das Kernpaket (Apache-2.0), ohne Hosting und DI;
+         Version fest, Anheben nur nach erneutem Test beider Protokollgenerationen -->
+    <PackageReference Include="ModelContextProtocol.Core" Version="2.4.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Plakette.Core\Plakette.Core.csproj" />
+    <!-- Import von ZebraDesigner-3-/NiceLabel-Dateien, fest eingebaut (Program.cs meldet ihn an) -->
+    <ProjectReference Include="..\Plakette.Import.NiceLabel\Plakette.Import.NiceLabel.csproj" />
+  </ItemGroup>
+
+  <!-- Systemanbindung je Ziel: Windows-Build mit Plakette.Platform.Windows, sonst Linux und macOS (Wahl zur Laufzeit) -->
+  <ItemGroup Condition="'$(TargetFramework)' == 'net10.0-windows10.0.19041.0'">
+    <ProjectReference Include="..\Plakette.Platform.Windows\Plakette.Platform.Windows.csproj" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(TargetFramework)' == 'net10.0'">
+    <ProjectReference Include="..\Plakette.Platform.Linux\Plakette.Platform.Linux.csproj" />
+    <ProjectReference Include="..\Plakette.Platform.MacOS\Plakette.Platform.MacOS.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <AvaloniaResource Include="Assets\**" />
+  </ItemGroup>
+
+  <!-- Lizenztexte der mitgelieferten Bibliotheken: neben Plakette.exe und eingebettet für die Info-Seite
+       (eine einzelne Plakette.exe zum Herunterladen hat keine Dateien daneben) -->
+  <ItemGroup>
+    <None Include="..\..\THIRD-PARTY-NOTICES.txt" Link="THIRD-PARTY-NOTICES.txt" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <EmbeddedResource Include="..\..\THIRD-PARTY-NOTICES.txt" LogicalName="THIRD-PARTY-NOTICES.txt" />
+    <!-- Die eigene Lizenz ebenso: neben dem Programm und für die Info-Seite eingebettet -->
+    <None Include="..\..\LICENSE" Link="LICENSE.txt" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <EmbeddedResource Include="..\..\LICENSE" LogicalName="LICENSE.txt" />
+  </ItemGroup>
+
+  <!-- C9: englische Doku für die Ressourcen plakette://docs/{name} des MCP-Servers (eingebettet, eine Exe ohne Dateien daneben) -->
+  <ItemGroup>
+    <EmbeddedResource Include="..\..\docs\file-format.md;..\..\docs\limitations.md;..\..\docs\usage.md;..\..\docs\zpl-output.md;..\..\docs\ai.md" LogicalName="Plakette.Docs.%(Filename)%(Extension)" />
+  </ItemGroup>
+
+  <!-- B18: Beispiel-Etiketten und Beispieldaten – eingebettet (Seite Start, Startangabe „beispiel“) und als Ordner Samples neben dem
+       Programm (MSI, deb, tar.gz, .app; Startmenü „Plakette-Beispiele“) -->
+  <ItemGroup>
+    <EmbeddedResource Include="Samples\*.plakette;Samples\*.csv" LogicalName="Plakette.Samples.%(Filename)%(Extension)" />
+    <None Include="Samples\*.plakette;Samples\*.csv" Link="Samples\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="Plakette.Tests" />
+  </ItemGroup>
+
+  <!-- SkiaSharp und HarfBuzzSharp bringen Debug-Symbole ihrer nativen Bibliotheken mit (gut 100 MB) – nicht ausliefern -->
+  <Target Name="PlaketteOhneNativeSymbole" AfterTargets="ComputeResolvedFilesToPublishList">
+    <ItemGroup>
+      <ResolvedFileToPublish Remove="@(ResolvedFileToPublish)" Condition="'%(Extension)' == '.pdb' and $([System.String]::Copy('%(Filename)').StartsWith('lib'))" />
+    </ItemGroup>
+  </Target>
+
+  <!-- Selbst gebaute zxing-cpp-Bibliothek statt der aus dem NuGet-Paket ZXingCpp (packaging/zxing/build.sh): Die aus dem
+       Paket braucht glibc 2.38, macOS 26 bzw. die VC++-Laufzeit. CI veröffentlicht mit -p:PlaketteZXingDir=<ordner>, darin
+       <rid>/ZXing.dll, libZXing.so oder libZXing.dylib. Ohne die Eigenschaft (Entwicklung, Tests) bleibt die aus dem Paket. -->
+  <Target Name="PlaketteEigenesZXing" AfterTargets="ComputeResolvedFilesToPublishList" Condition="'$(PlaketteZXingDir)' != ''">
+    <PropertyGroup>
+      <_PlaketteZXingName Condition="$(RuntimeIdentifier.StartsWith('win'))">ZXing.dll</_PlaketteZXingName>
+      <_PlaketteZXingName Condition="$(RuntimeIdentifier.StartsWith('linux'))">libZXing.so</_PlaketteZXingName>
+      <_PlaketteZXingName Condition="$(RuntimeIdentifier.StartsWith('osx'))">libZXing.dylib</_PlaketteZXingName>
+      <_PlaketteZXingFile>$([System.IO.Path]::GetFullPath('$(PlaketteZXingDir)/$(RuntimeIdentifier)/$(_PlaketteZXingName)'))</_PlaketteZXingFile>
+    </PropertyGroup>
+    <Error Condition="'$(_PlaketteZXingName)' == ''" Text="PlaketteZXingDir: unbekannte Runtime-Kennung '$(RuntimeIdentifier)'" />
+    <Error Condition="!Exists('$(_PlaketteZXingFile)')" Text="PlaketteZXingDir: $(_PlaketteZXingFile) fehlt (packaging/zxing/build.sh $(RuntimeIdentifier) …)" />
+    <ItemGroup>
+      <_PlaketteZXingAusPaket Include="@(ResolvedFileToPublish)" Condition="'%(Filename)%(Extension)' == '$(_PlaketteZXingName)'" />
+    </ItemGroup>
+    <Error Condition="'@(_PlaketteZXingAusPaket)' == ''" Text="PlaketteZXingDir: $(_PlaketteZXingName) aus dem NuGet-Paket ZXingCpp nicht unter den veröffentlichten Dateien – hat sich das Paket geändert?" />
+    <ItemGroup>
+      <ResolvedFileToPublish Remove="@(_PlaketteZXingAusPaket)" />
+      <!-- Gleiche Metadaten (RelativePath, AssetType …) wie die Datei aus dem Paket, nur eine andere Quelle -->
+      <ResolvedFileToPublish Include="@(_PlaketteZXingAusPaket->'$(_PlaketteZXingFile)')" />
+    </ItemGroup>
+    <Message Importance="high" Text="zxing-cpp: $(_PlaketteZXingFile)" />
+  </Target>
+</Project>

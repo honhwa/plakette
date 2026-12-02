@@ -1,0 +1,156 @@
+{
+  "formatVersion": 2,
+  "labels": [
+    {
+      "description": "Sample: shipping label 100 × 150 mm with sender, recipient and shipment number",
+      "setup": {
+        "widthMm": 100,
+        "heightMm": 150
+      },
+      "variables": [
+        {
+          "type": "prompt",
+          "name": "Recipient",
+          "prompt": "Recipient",
+          "defaultValue": "Example Ltd.",
+          "required": true,
+          "maxLength": 40
+        },
+        {
+          "type": "prompt",
+          "name": "Street",
+          "prompt": "Street",
+          "defaultValue": "1 Sample Street",
+          "maxLength": 40
+        },
+        {
+          "type": "prompt",
+          "name": "City",
+          "prompt": "Postcode and city",
+          "defaultValue": "12345 Sampletown",
+          "maxLength": 40
+        },
+        {
+          "type": "counter",
+          "name": "Shipment",
+          "start": 1,
+          "digits": 8
+        },
+        {
+          "type": "datetime",
+          "name": "Shipped",
+          "format": "yyyy-MM-dd"
+        }
+      ],
+      "pages": [
+        {
+          "items": [
+            {
+              "type": "rectangle",
+              "id": "5a000001",
+              "name": "Frame",
+              "x": 2,
+              "y": 2,
+              "widthMm": 96,
+              "heightMm": 146,
+              "thicknessMm": 0.8,
+              "rounding": 1
+            },
+            {
+              "type": "text",
+              "id": "5a000002",
+              "name": "From",
+              "x": 6,
+              "y": 6,
+              "content": "From: Plakette sample warehouse",
+              "fontHeightMm": 3
+            },
+            {
+              "type": "line",
+              "id": "5a000003",
+              "name": "Separator",
+              "x": 2,
+              "y": 14,
+              "lengthMm": 96,
+              "thicknessMm": 0.5
+            },
+            {
+              "type": "text",
+              "id": "5a000004",
+              "name": "To",
+              "x": 6,
+              "y": 20,
+              "content": "To:",
+              "fontHeightMm": 3
+            },
+            {
+              "type": "text",
+              "id": "5a000005",
+              "name": "Recipient",
+              "x": 6,
+              "y": 27,
+              "content": "{Recipient}",
+              "fontHeightMm": 6
+            },
+            {
+              "type": "text",
+              "id": "5a000006",
+              "name": "Street",
+              "x": 6,
+              "y": 36,
+              "content": "{Street}",
+              "fontHeightMm": 5
+            },
+            {
+              "type": "text",
+              "id": "5a000007",
+              "name": "City",
+              "x": 6,
+              "y": 44,
+              "content": "{City}",
+              "fontHeightMm": 5
+            },
+            {
+              "type": "line",
+              "id": "5a000008",
+              "name": "Separator 2",
+              "x": 2,
+              "y": 58,
+              "lengthMm": 96,
+              "thicknessMm": 0.5
+            },
+            {
+              "type": "text",
+              "id": "5a000009",
+              "name": "Shipment text",
+              "x": 6,
+              "y": 64,
+              "content": "Shipment {Shipment} · {Shipped}",
+              "fontHeightMm": 3
+            },
+            {
+              "type": "barcode",
+              "id": "5a00000a",
+              "name": "Shipment barcode",
+              "x": 10,
+              "y": 72,
+              "content": "{Shipment}",
+              "heightMm": 25,
+              "moduleWidthDots": 3
+            },
+            {
+              "type": "barcode",
+              "id": "5a00000b",
+              "name": "Tracking QR",
+              "x": 30,
+              "y": 108,
+              "symbology": "qrCode",
+              "content": "SHIPMENT {Shipment}",
+              "moduleWidthDots": 6
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

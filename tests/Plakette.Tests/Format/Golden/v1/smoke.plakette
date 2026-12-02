@@ -1,0 +1,40 @@
+{
+  "formatVersion": 1,
+  "description": "Smoke test label for the packages (packaging/smoke.sh)",
+  "setup": {
+    "widthMm": 50,
+    "heightMm": 25,
+    "dpi": 203
+  },
+  "items": [
+    {
+      "type": "text",
+      "id": "00000001",
+      "name": "Title",
+      "x": 2,
+      "y": 2,
+      "content": "Plakette",
+      "font": "graphic",
+      "fontHeightMm": 4
+    },
+    {
+      "type": "barcode",
+      "id": "00000002",
+      "name": "Code",
+      "x": 2,
+      "y": 8,
+      "symbology": "code128",
+      "content": "PLAKETTE-0001",
+      "heightMm": 8
+    },
+    {
+      "type": "barcode",
+      "id": "00000003",
+      "name": "QR",
+      "x": 36,
+      "y": 8,
+      "symbology": "qrCode",
+      "content": "Plakette"
+    }
+  ]
+}

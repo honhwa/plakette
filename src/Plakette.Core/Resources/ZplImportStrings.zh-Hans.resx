@@ -1,0 +1,398 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <!-- Chinesisch, vereinfacht (zh-Hans): maschinell vorübersetzt (Claude, 2026-11-28), Fachbegriffe nach docs/glossary.csv.
+       NOCH NICHT GEGENGELESEN – vor dem ersten öffentlichen Release liest ein Muttersprachler jede Zeile gegen.
+       Schlüssel und Platzhalter wie in der englischen Datei; LocalizationTests prüft beides. -->
+  <data name="ZplImport_DisplayName" xml:space="preserve">
+    <value>ZPL 文件</value>
+  </data>
+  <data name="ZplImport_Error_NoLabel" xml:space="preserve">
+    <value>“{0}”不包含 ZPL 标签（^XA … ^XZ）。</value>
+  </data>
+  <data name="ZplImport_Error_Dpi" xml:space="preserve">
+    <value>不支持分辨率“{0}”（203、300 或 600 dpi）。</value>
+  </data>
+  <data name="ZplImport_Error_Label" xml:space="preserve">
+    <value>标签 {0} 不存在；文件包含 {1} 个标签。</value>
+  </data>
+  <data name="ZplImport_LabelName" xml:space="preserve">
+    <value>标签 {0}</value>
+  </data>
+  <data name="ZplImport_LabelRecallName" xml:space="preserve">
+    <value>{0}（{1}）</value>
+  </data>
+  <data name="ZplImport_Location" xml:space="preserve">
+    <value>第 {0} 行，{1}</value>
+  </data>
+  <data name="ZplImport_LocationLabel" xml:space="preserve">
+    <value>标签 {0}，第 {1} 行</value>
+  </data>
+  <data name="ZplImport_LocationLabelCommand" xml:space="preserve">
+    <value>标签 {0}，第 {1} 行，{2}</value>
+  </data>
+  <data name="ZplImport_Report_label" xml:space="preserve">
+    <value>标签“{0}”，含 {1} 个对象</value>
+  </data>
+  <data name="ZplImport_Report_storedFormat" xml:space="preserve">
+    <value>已存储格式 {0}（{1} 个字段编号）作为标签导入；打印时 Plakette 发送完整内容</value>
+  </data>
+  <data name="ZplImport_Report_recall" xml:space="preserve">
+    <value>调用格式 {0}：标签包含该格式的对象和调用的值</value>
+  </data>
+  <data name="ZplImport_Report_recall_formatMissing" xml:space="preserve">
+    <value>文件中没有格式 {0}；仅导入了调用中的字段</value>
+  </data>
+  <data name="ZplImport_Report_recall_second" xml:space="preserve">
+    <value>同一格式中的第二次调用（{0}）未导入</value>
+  </data>
+  <data name="ZplImport_Report_recall_field" xml:space="preserve">
+    <value>字段编号 {0} 的值在格式中没有对应字段</value>
+  </data>
+  <data name="ZplImport_Report_settingsBlock" xml:space="preserve">
+    <value>无字段的格式：设置 {0} 适用于后续标签</value>
+  </data>
+  <data name="ZplImport_Report_setup" xml:space="preserve">
+    <value>标签设置 {0}</value>
+  </data>
+  <data name="ZplImport_Report_setup_dpi" xml:space="preserve">
+    <value>文件未注明分辨率：假定为 {0} dpi（导入时可选择）</value>
+  </data>
+  <data name="ZplImport_Report_setup_size" xml:space="preserve">
+    <value>无 ^PW/^LL：根据内容估算标签尺寸（{0} × {1} mm）</value>
+  </data>
+  <data name="ZplImport_Report_setup_clamped" xml:space="preserve">
+    <value>{0}：值 {1} 被限制为 {2}</value>
+  </data>
+  <data name="ZplImport_Report_setup_media" xml:space="preserve">
+    <value>介质类型 {0} 已近似处理</value>
+  </data>
+  <data name="ZplImport_Report_setup_printMode" xml:space="preserve">
+    <value>Plakette 不支持打印模式 {0}</value>
+  </data>
+  <data name="ZplImport_Report_setup_mirror" xml:space="preserve">
+    <value>不支持 ^PM（镜像整个标签）</value>
+  </data>
+  <data name="ZplImport_Report_setup_relativeDarkness" xml:space="preserve">
+    <value>^MD（相对打印机的浓度，{0}）在存在 ~SD 时与其相加</value>
+  </data>
+  <data name="ZplImport_Report_setup_units" xml:space="preserve">
+    <value>已将 ^MU 从 {0} 到 {1} dpi 的换算应用于坐标</value>
+  </data>
+  <data name="ZplImport_Report_encoding" xml:space="preserve">
+    <value>字符集 ^CI{0} 已近似处理</value>
+  </data>
+  <data name="ZplImport_Report_quantity" xml:space="preserve">
+    <value>打印数量 {0} 在打印时选择</value>
+  </data>
+  <data name="ZplImport_Report_comment" xml:space="preserve">
+    <value>注释（^FX）已导入标签注释</value>
+  </data>
+  <data name="ZplImport_Report_format_unterminated" xml:space="preserve">
+    <value>缺少 ^XZ 的格式在下一个 ^XA 或文件末尾结束</value>
+  </data>
+  <data name="ZplImport_Report_outsideFormat" xml:space="preserve">
+    <value>{0} 位于 ^XA … ^XZ 之外（打印机会忽略）</value>
+  </data>
+  <data name="ZplImport_Report_printer" xml:space="preserve">
+    <value>{0} 会更改打印机，出于安全原因从不导入</value>
+  </data>
+  <data name="ZplImport_Report_action" xml:space="preserve">
+    <value>{0} 会在打印机上触发操作，不导入</value>
+  </data>
+  <data name="ZplImport_Report_unknown" xml:space="preserve">
+    <value>未知命令 {0}</value>
+  </data>
+  <data name="ZplImport_Report_stray" xml:space="preserve">
+    <value>已忽略命令之外的 {0} 个字符</value>
+  </data>
+  <data name="ZplImport_Report_report_truncated" xml:space="preserve">
+    <value>省略了另外 {0} 条报告条目</value>
+  </data>
+  <data name="ZplImport_Report_limit_labels" xml:space="preserve">
+    <value>超过 {0} 个标签：其余部分不导入</value>
+  </data>
+  <data name="ZplImport_Report_limit_items" xml:space="preserve">
+    <value>超过 {0} 个对象：其余部分不导入</value>
+  </data>
+  <data name="ZplImport_Report_limit_graphics" xml:space="preserve">
+    <value>超过 {0} 个已存储图形：其余部分不导入</value>
+  </data>
+  <data name="ZplImport_Report_field_truncated" xml:space="preserve">
+    <value>超过 {0} 个字符的字段数据已截断</value>
+  </data>
+  <data name="ZplImport_Report_variable" xml:space="preserve">
+    <value>字段编号 {0} 作为变量 {1}</value>
+  </data>
+  <data name="ZplImport_Report_serial" xml:space="preserve">
+    <value>序列化作为计数器 {0}</value>
+  </data>
+  <data name="ZplImport_Report_serial_mask" xml:space="preserve">
+    <value>序列化掩码 {0} 未导入；文本保持固定</value>
+  </data>
+  <data name="ZplImport_Report_clock" xml:space="preserve">
+    <value>实时时钟（^FC）未导入；文本保持原样</value>
+  </data>
+  <data name="ZplImport_Report_text" xml:space="preserve">
+    <value>文本“{0}”</value>
+  </data>
+  <data name="ZplImport_Report_text_font" xml:space="preserve">
+    <value>打印机字体 {0} 已替换为字体 0</value>
+  </data>
+  <data name="ZplImport_Report_text_loadedFont" xml:space="preserve">
+    <value>字体 {0} 是打印机中的文件；预览需要在 Plakette 中加载该字体</value>
+  </data>
+  <data name="ZplImport_Report_text_typeset" xml:space="preserve">
+    <value>^FT（基线）已换算为左上角</value>
+  </data>
+  <data name="ZplImport_Report_text_lines" xml:space="preserve">
+    <value>超过 {0} 行的 ^FB 已限制</value>
+  </data>
+  <data name="ZplImport_Report_text_indent" xml:space="preserve">
+    <value>^FB 的悬挂缩进 {0} 未导入</value>
+  </data>
+  <data name="ZplImport_Report_text_reverse" xml:space="preserve">
+    <value>^FPR（反向）近似为从右到左</value>
+  </data>
+  <data name="ZplImport_Report_text_fontSize" xml:space="preserve">
+    <value>字号 {0} 点被限制为 {1} mm</value>
+  </data>
+  <data name="ZplImport_Report_font_alias" xml:space="preserve">
+    <value>字体字母 {0} 引用 {1}</value>
+  </data>
+  <data name="ZplImport_Report_font_download" xml:space="preserve">
+    <value>文件中的字体 {0} 不导入；文本引用其名称</value>
+  </data>
+  <data name="ZplImport_Report_barcode" xml:space="preserve">
+    <value>条码 {0}</value>
+  </data>
+  <data name="ZplImport_Report_barcode_unsupported" xml:space="preserve">
+    <value>条码命令 {0} 在 Plakette 中没有对应项</value>
+  </data>
+  <data name="ZplImport_Report_barcode_approximated" xml:space="preserve">
+    <value>{0}：{1} 已近似处理</value>
+  </data>
+  <data name="ZplImport_Report_barcode_addOn" xml:space="preserve">
+    <value>已附加附加码：{0}</value>
+  </data>
+  <data name="ZplImport_Report_barcode_addOnAlone" xml:space="preserve">
+    <value>{0} 前面没有 EAN/UPC 条码</value>
+  </data>
+  <data name="ZplImport_Report_barcode_typeset" xml:space="preserve">
+    <value>旋转条码的 ^FT 已近似处理</value>
+  </data>
+  <data name="ZplImport_Report_barcode_content" xml:space="preserve">
+    <value>无法编码条码 {0} 的内容；请在设计器中检查</value>
+  </data>
+  <data name="ZplImport_Report_barcode_humanReadable" xml:space="preserve">
+    <value>已从单独的文本字段识别条码 {0} 的可读文字</value>
+  </data>
+  <data name="ZplImport_Report_barcode_notShown" xml:space="preserve">
+    <value>条码 {0} 已导入，但此版本尚不能显示（对象上显示错误）</value>
+  </data>
+  <data name="ZplImport_Report_line" xml:space="preserve">
+    <value>直线</value>
+  </data>
+  <data name="ZplImport_Report_box" xml:space="preserve">
+    <value>矩形</value>
+  </data>
+  <data name="ZplImport_Report_circle" xml:space="preserve">
+    <value>圆</value>
+  </data>
+  <data name="ZplImport_Report_ellipse" xml:space="preserve">
+    <value>椭圆</value>
+  </data>
+  <data name="ZplImport_Report_diagonal" xml:space="preserve">
+    <value>斜线</value>
+  </data>
+  <data name="ZplImport_Report_diagonal_approximated" xml:space="preserve">
+    <value>斜线已近似处理</value>
+  </data>
+  <data name="ZplImport_Report_symbol" xml:space="preserve">
+    <value>图形符号作为文本“{0}”</value>
+  </data>
+  <data name="ZplImport_Report_symbol_unsupported" xml:space="preserve">
+    <value>图形符号 {0} 不可用</value>
+  </data>
+  <data name="ZplImport_Report_graphic" xml:space="preserve">
+    <value>图形 {0} × {1} 点作为图像</value>
+  </data>
+  <data name="ZplImport_Report_graphic_stored" xml:space="preserve">
+    <value>已存储图形 {0} 作为图像</value>
+  </data>
+  <data name="ZplImport_Report_graphic_download" xml:space="preserve">
+    <value>已读取图形 {0}（{1} × {2} 点）</value>
+  </data>
+  <data name="ZplImport_Report_graphic_missing" xml:space="preserve">
+    <value>文件中没有已存储图形 {0}</value>
+  </data>
+  <data name="ZplImport_Report_graphic_tooLarge" xml:space="preserve">
+    <value>图形 {0} × {1} 点过大（最多 {2} × {3}），已拒绝</value>
+  </data>
+  <data name="ZplImport_Report_graphic_invalid" xml:space="preserve">
+    <value>{0} 的图形数据无效</value>
+  </data>
+  <data name="ZplImport_Report_graphic_format" xml:space="preserve">
+    <value>无法读取图形格式 {0}</value>
+  </data>
+  <data name="ZplImport_Report_graphic_budget" xml:space="preserve">
+    <value>总计超过 {0} MiB 的图形将被拒绝</value>
+  </data>
+  <data name="ZplImport_Report_graphic_png" xml:space="preserve">
+    <value>PNG {0} × {1} 已转换为黑白</value>
+  </data>
+  <data name="ZplImport_Report_rfid" xml:space="preserve">
+    <value>RFID 数据（{0} 存储区）</value>
+  </data>
+  <data name="ZplImport_Report_rfid_read" xml:space="preserve">
+    <value>{0}：不导入在打印机上读取标签的操作</value>
+  </data>
+  <data name="ZplImport_Report_rfid_lock" xml:space="preserve">
+    <value>RFID 存储区锁定已近似处理</value>
+  </data>
+  <data name="ZplImport_Report_rfid_epc" xml:space="preserve">
+    <value>EPC 数据结构（^RB）已近似处理</value>
+  </data>
+  <data name="ZplImport_Report_rfid_setup" xml:space="preserve">
+    <value>RFID 设置 {0}</value>
+  </data>
+  <data name="ZplImport_Report_rfid_unsupported" xml:space="preserve">
+    <value>{0} 在模型中没有对应字段，已近似处理</value>
+  </data>
+  <data name="ZplImport_Start_Title" xml:space="preserve">
+    <value>导入打印数据</value>
+  </data>
+  <data name="ZplImport_Start_Text" xml:space="preserve">
+    <value>将 ZPL 及其他打印机语言的打印机数据（.zpl、.prn、.txt、打印到文件、已存储格式）作为新标签打开，并显示哪些内容已导入、近似处理或省略。</value>
+  </data>
+  <data name="ZplImport_Start_Choose" xml:space="preserve">
+    <value>选择文件 …</value>
+  </data>
+  <data name="ZplImport_Start_Capture" xml:space="preserve">
+    <value>捕获 …</value>
+  </data>
+  <data name="ZplImport_Start_Dpi" xml:space="preserve">
+    <value>文件分辨率</value>
+  </data>
+  <data name="ZplImport_Start_DpiValue" xml:space="preserve">
+    <value>{0} dpi</value>
+  </data>
+  <data name="ZplImport_FileType" xml:space="preserve">
+    <value>ZPL 文件</value>
+  </data>
+  <data name="ZplImport_ReportWindow_Title" xml:space="preserve">
+    <value>导入报告 – {0}</value>
+  </data>
+  <data name="ZplImport_ReportWindow_Summary" xml:space="preserve">
+    <value>已导入 {0} 项，近似处理 {1} 项，未导入 {2} 项</value>
+  </data>
+  <data name="ZplImport_ReportWindow_OnlyProblems" xml:space="preserve">
+    <value>仅显示近似处理和未导入的项</value>
+  </data>
+  <data name="ZplImport_ReportWindow_Close" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="ZplImport_Capture_Title" xml:space="preserve">
+    <value>捕获打印数据</value>
+  </data>
+  <data name="ZplImport_Capture_Intro" xml:space="preserve">
+    <value>Plakette 充当网络打印机（RAW），接收其他程序的打印数据。请在该程序中设置一台使用本计算机地址和下方端口的网络打印机，然后打印标签。Plakette 不会打印这些数据，也不会回应该程序。</value>
+  </data>
+  <data name="ZplImport_Capture_Port" xml:space="preserve">
+    <value>端口</value>
+  </data>
+  <data name="ZplImport_Capture_Network" xml:space="preserve">
+    <value>可从网络访问（否则仅限本计算机）</value>
+  </data>
+  <data name="ZplImport_Capture_Forward" xml:space="preserve">
+    <value>转发到打印机（主机:端口，可选）</value>
+  </data>
+  <data name="ZplImport_Capture_Start" xml:space="preserve">
+    <value>开始</value>
+  </data>
+  <data name="ZplImport_Capture_Stop" xml:space="preserve">
+    <value>停止</value>
+  </data>
+  <data name="ZplImport_Capture_Take" xml:space="preserve">
+    <value>导入</value>
+  </data>
+  <data name="ZplImport_Capture_Waiting" xml:space="preserve">
+    <value>正在 {0}:{1} 等待打印数据 …</value>
+  </data>
+  <data name="ZplImport_Capture_Received" xml:space="preserve">
+    <value>已从 {1} 接收 {0} 字节。</value>
+  </data>
+  <data name="ZplImport_Capture_Forwarded" xml:space="preserve">
+    <value>已从 {1} 接收 {0} 字节并转发到 {2}。</value>
+  </data>
+  <data name="ZplImport_Capture_Truncated" xml:space="preserve">
+    <value>接收数据超过 {0} MiB；该作业已丢弃。</value>
+  </data>
+  <data name="ZplImport_Capture_Failed" xml:space="preserve">
+    <value>捕获失败：{0}</value>
+  </data>
+  <data name="ZplImport_Capture_ForwardInvalid" xml:space="preserve">
+    <value>“{0}”不是打印机地址（主机:端口）。</value>
+  </data>
+  <data name="ZplImport_Capture_Empty" xml:space="preserve">
+    <value>未接收到打印数据。</value>
+  </data>
+  <data name="ZplImport_Cli_Help" xml:space="preserve">
+    <value>导入和捕获：
+  {0} import &lt;文件&gt; [--output 目标.plakette] [--dpi 203|300|600] [--label N] [--report] [--overwrite] [--password-file 文件]
+      将其他格式的文件（内置：ZPL .zpl/.prn/.txt、EPL2 .epl、CPCL .cpcl、TSPL .tspl、DPL .dpl、SBPL .sbpl、cab JScript .jscript、Brother QL/P-touch .bin、图像 .png/.jpg/.bmp/.gif/.tif/.webp/.pdf；ZebraDesigner 3/NiceLabel .nlbl/.nsln/.slnz/.slnx/.lbl/.xff）转换为标签，并列出近似处理或未导入的内容（--report：所有条目）。
+      不指定 --output 时，标签保存在原文件旁边。
+      ZebraDesigner 3/NiceLabel 文件的密码，按顺序取第一个已提供的：--password-file 文件、PLAKETTE_NLBL_PASSWORD_FILE、
+      PLAKETTE_NLBL_PASSWORD、已记住的密码；任何选项都不接受明文密码。
+  {0} capture [--port {1}] [--network] [--output 文件.zpl] [--forward 主机:端口 [--senders IP,…]] [--count N] [--import] [--dpi 203|300|600]
+      像网络打印机一样接收打印数据（不加 --network 时仅限本计算机），写入文件；使用 --forward 时原样转发到打印机。
+      --import 将捕获的数据转换为标签。
+  德语：importieren …（--ausgabe、--etikett、--bericht、--ueberschreiben、--passwort-datei），mitschneiden …（--netz、--weiterleiten、--anzahl、--importieren）。</value>
+  </data>
+  <data name="ZplImport_Cli_Imported" xml:space="preserve">
+    <value>{0} → {1}：{2} 个标签，已导入 {3} 项，近似处理 {4} 项，未导入 {5} 项</value>
+  </data>
+  <data name="ZplImport_Cli_ValueMissing" xml:space="preserve">
+    <value>选项 {0} 需要一个值。</value>
+  </data>
+  <data name="ZplImport_Cli_PortInvalid" xml:space="preserve">
+    <value>“{0}”不是端口（0 … 65535）。</value>
+  </data>
+  <data name="ZplImport_Cli_CountInvalid" xml:space="preserve">
+    <value>“{0}”不是有效的作业数（1 … 1000）。</value>
+  </data>
+  <data name="ZplImport_Cli_Listening" xml:space="preserve">
+    <value>正在 {0}:{1} 等待打印数据（Ctrl+C 结束）…</value>
+  </data>
+  <data name="ZplImport_Cli_Captured" xml:space="preserve">
+    <value>来自 {1} 的 {0} 字节 → {2}</value>
+  </data>
+  <data name="ZplImport_Cli_CapturedForwarded" xml:space="preserve">
+    <value>来自 {1} 的 {0} 字节 → {2}，已转发到 {3}</value>
+  </data>
+  <data name="ZplImport_Cli_CaptureTruncated" xml:space="preserve">
+    <value>来自 {1} 的数据超过 {0} MiB：已丢弃</value>
+  </data>
+  <data name="ZplImport_Report_text_hexBlock" xml:space="preserve">
+    <value>^FH\ 下带有 \&amp; 或 \\ 的字段块：参考文档未说明打印机是否为 ^FB 保留反斜杠；按换行处理</value>
+  </data>
+  <data name="ZplImport_Capture_Senders" xml:space="preserve">
+    <value>允许的发送方（IP 地址，用逗号分隔；从网络转发时需要）</value>
+  </data>
+  <data name="ZplImport_Capture_SendersInvalid" xml:space="preserve">
+    <value>“{0}”不是 IP 地址列表。</value>
+  </data>
+  <data name="ZplImport_Capture_BridgeNeedsSenders" xml:space="preserve">
+    <value>如果可从网络访问，该桥接会把任何发送方的作业转发到打印机。请输入允许的发送方。</value>
+  </data>
+  <data name="ZplImport_Cli_HelpSenders" xml:space="preserve">
+    <value>  --senders IP,…：只有这些发送方（以及本计算机）可以发送；同时使用 --network 和 --forward 时必须指定。</value>
+  </data>
+  <data name="ZplImport_Error_Resources" xml:space="preserve">
+    <value>“{0}”所需内存超过导入可使用的限制（图形过大）；未导入任何内容。</value>
+  </data>
+</root>

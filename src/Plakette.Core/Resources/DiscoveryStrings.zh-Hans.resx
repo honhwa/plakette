@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <!-- Chinesisch, vereinfacht (zh-Hans): maschinell vorübersetzt (Claude, 2026-11-30), Fachbegriffe nach docs/glossary.csv.
+       NOCH NICHT GEGENGELESEN – vor dem ersten öffentlichen Release liest ein Muttersprachler jede Zeile gegen.
+       Schlüssel und Platzhalter wie in der englischen Datei; LocalizationTests prüft beides. -->
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Discovery_Source_Driver" xml:space="preserve">
+    <value>驱动程序</value>
+  </data>
+  <data name="Discovery_Source_Mdns" xml:space="preserve">
+    <value>mDNS</value>
+  </data>
+  <data name="Discovery_Source_Snmp" xml:space="preserve">
+    <value>SNMP</value>
+  </data>
+  <data name="Discovery_Source_Zpl" xml:space="preserve">
+    <value>~HI</value>
+  </data>
+  <data name="Discovery_Reason_Driver" xml:space="preserve">
+    <value>驱动程序名称中的“{0}”</value>
+  </data>
+  <data name="Discovery_Reason_CommandSet" xml:space="preserve">
+    <value>命令集 {0}（{1}）</value>
+  </data>
+  <data name="Discovery_Reason_ZplAnswer" xml:space="preserve">
+    <value>对 ~HI 的应答（{0}）</value>
+  </data>
+  <data name="Discovery_Reason_ZplAnswerNoModel" xml:space="preserve">
+    <value>对 ~HI 的应答</value>
+  </data>
+  <data name="Discovery_Reason_Manufacturer" xml:space="preserve">
+    <value>制造商 {0}（{1}）</value>
+  </data>
+  <data name="Discovery_Reason_ManufacturerNoLanguage" xml:space="preserve">
+    <value>制造商 {0}（{1}），未识别语言</value>
+  </data>
+  <data name="Discovery_Reason_None" xml:space="preserve">
+    <value>没有打印机语言的线索</value>
+  </data>
+  <data name="Discovery_Reason_List" xml:space="preserve">
+    <value>{0}，{1}</value>
+  </data>
+  <data name="Discovery_LanguageWithProfile" xml:space="preserve">
+    <value>{0}（{1}）</value>
+  </data>
+  <data name="Discovery_Ui_Suggestion" xml:space="preserve">
+    <value>建议：{0} – 原因：{1}</value>
+  </data>
+  <data name="Discovery_Ui_NotQueried" xml:space="preserve">
+    <value>未查询标识 – 请启用 mDNS 或 SNMP</value>
+  </data>
+  <data name="Discovery_Ui_NotQueriedMdns" xml:space="preserve">
+    <value>未查询标识 – 请启用 mDNS</value>
+  </data>
+  <data name="Discovery_Ui_NotQueriedSnmp" xml:space="preserve">
+    <value>未查询标识 – 请启用 SNMP</value>
+  </data>
+  <data name="Discovery_Ui_IdentityRule" xml:space="preserve">
+    <value>仅向 mDNS 或 SNMP 显示支持 ZPL 的设备查询标识（~HI）。</value>
+  </data>
+  <data name="Discovery_Ui_AlreadySetUp" xml:space="preserve">
+    <value>已设置为“{0}” – 保持不变。</value>
+  </data>
+  <data name="Discovery_Cli_Help" xml:space="preserve">
+    <value>      每行：地址、名称、型号、建议语言、原因（以制表符分隔）。标识（~HI）仅发送给有 ZPL 线索（mDNS、SNMP）的设备；--query-zpl-all 将其发送给找到的每台设备。--json 输出所有字段。</value>
+  </data>
+</root>

@@ -1,0 +1,9 @@
+^XA
+^CI28
+^PW800
+^LL400
+^LH0,0
+^MNY
+^PON
+^PQ1,0,1,Y
+^XZ

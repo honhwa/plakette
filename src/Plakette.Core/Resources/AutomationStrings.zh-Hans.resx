@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <!-- Chinesisch, vereinfacht (zh-Hans): maschinell vorübersetzt (Claude, 2026-11-30), Fachbegriffe nach docs/glossary.csv.
+       NOCH NICHT GEGENGELESEN – vor dem ersten öffentlichen Release liest ein Muttersprachler jede Zeile gegen.
+       Schlüssel und Platzhalter wie in der englischen Datei; LocalizationTests prüft beides. -->
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Automation_Settings_AiEnabled" xml:space="preserve">
+    <value>AI 助手</value>
+  </data>
+  <data name="Automation_Settings_AiAllowWrite" xml:space="preserve">
+    <value>AI 助手：保存和导出</value>
+  </data>
+  <data name="Automation_Settings_AiFolders" xml:space="preserve">
+    <value>AI 助手：可写入的文件夹</value>
+  </data>
+  <data name="Automation_Settings_AiReadData" xml:space="preserve">
+    <value>AI 助手：读取数据库内容</value>
+  </data>
+  <data name="Automation_Settings_AiAllowPrint" xml:space="preserve">
+    <value>AI 助手：打印</value>
+  </data>
+  <data name="Automation_Settings_AiMaxQuantity" xml:space="preserve">
+    <value>AI 助手：每次打印的最多标签数</value>
+  </data>
+  <data name="Automation_Settings_AiLive" xml:space="preserve">
+    <value>AI 助手：与应用的实时连接</value>
+  </data>
+  <data name="Automation_Path_RemoteNotTrusted" xml:space="preserve">
+    <value>文件位于另一台计算机（{0}）上；AI 助手只能访问“files.trustedHosts”中列出的计算机。</value>
+  </data>
+  <data name="Automation_Size_Input" xml:space="preserve">
+    <value>请求过大（{0} 字节，最多 {1}）。</value>
+  </data>
+  <data name="Automation_Size_Operations" xml:space="preserve">
+    <value>操作过多（{0} 个，每次调用最多 {1} 个）。</value>
+  </data>
+  <data name="Automation_Size_PrinterCode" xml:space="preserve">
+    <value>打印机代码过长（{0} 个字符，最多 {1} 个）。</value>
+  </data>
+  <data name="Automation_Size_Image" xml:space="preserve">
+    <value>预览过大（{0} 字节，最多 {1}）；请选择更小的 maxPx。</value>
+  </data>
+  <data name="Automation_Path_TooLarge" xml:space="preserve">
+    <value>文件“{0}”大于 {1} MiB。</value>
+  </data>
+  <data name="Automation_Cursor_Invalid" xml:space="preserve">
+    <value>游标无效；请不带游标重新开始。</value>
+  </data>
+  <data name="Automation_Schema_Unknown" xml:space="preserve">
+    <value>未知的架构部分“{0}”。可用部分：{1}。</value>
+  </data>
+  <data name="Automation_Document_Limit" xml:space="preserve">
+    <value>最多可打开 {0} 个文档，且所有文档都有未保存的更改。请先保存其中一个，或用 label_close 关闭它。</value>
+  </data>
+  <data name="Automation_Document_Unknown" xml:space="preserve">
+    <value>未知文档“{0}”。文档在 2 小时未使用或服务器重启后失效；请重新打开标签。</value>
+  </data>
+  <data name="Automation_Disabled" xml:space="preserve">
+    <value>Plakette 已关闭 AI 助手（设置“ai.enabled”，通常由您的组织设定）。</value>
+  </data>
+  <data name="Automation_Mode" xml:space="preserve">
+    <value>操作员模式“{0}”不允许此操作。</value>
+  </data>
+  <data name="Automation_Write_Disabled" xml:space="preserve">
+    <value>已关闭通过 AI 助手保存和导出（设置“ai.allowWrite”）。</value>
+  </data>
+  <data name="Automation_Print_Disabled" xml:space="preserve">
+    <value>已关闭通过 AI 助手打印（设置“ai.allowPrint”）。</value>
+  </data>
+  <data name="Automation_Data_Disabled" xml:space="preserve">
+    <value>已关闭通过 AI 助手读取数据库内容（设置“ai.readData”）。</value>
+  </data>
+  <data name="Automation_Live_Disabled" xml:space="preserve">
+    <value>实时连接已关闭。请在 Plakette 的“设置 &gt; AI 助手”中开启；无需重新启动。</value>
+  </data>
+  <data name="Automation_Path_Extension" xml:space="preserve">
+    <value>AI 助手只能使用以下类型的文件：{0}。“{1}”不在其中。</value>
+  </data>
+  <data name="Automation_Path_NotInFolders" xml:space="preserve">
+    <value>AI 助手只能写入以下文件夹：{0}。“{1}”不在其中。</value>
+  </data>
+  <data name="Automation_Path_LinkOutside" xml:space="preserve">
+    <value>“{0}”通过链接（目录联接或符号链接）指向其所在的可写入文件夹之外。</value>
+  </data>
+  <data name="Automation_Path_Library" xml:space="preserve">
+    <value>“{0}”位于模板库中；模板库只能通过模板库本身更改。</value>
+  </data>
+  <data name="Automation_Path_IsFolder" xml:space="preserve">
+    <value>“{0}”是文件夹，不是文件。</value>
+  </data>
+  <data name="Automation_Path_Exists" xml:space="preserve">
+    <value>“{0}”已存在。要替换它，请设置 overwrite。</value>
+  </data>
+  <data name="Automation_Path_NotFound" xml:space="preserve">
+    <value>文件“{0}”不存在。</value>
+  </data>
+  <data name="Automation_Path_Invalid" xml:space="preserve">
+    <value>“{0}”不是有效路径。</value>
+  </data>
+  <data name="Automation_Path_UnsafeFolder" xml:space="preserve">
+    <value>文件夹“{0}”不属于您或是一个链接；AI 助手不会写入该处。</value>
+  </data>
+  <data name="Automation_Label_NotFound" xml:space="preserve">
+    <value>不存在标签 {0}；文件共有 {1} 个（从 0 开始计数）。</value>
+  </data>
+  <data name="Automation_Page_NotFound" xml:space="preserve">
+    <value>不存在页面“{0}”。页面：main、back、header、footer 或 {1} 之一。</value>
+  </data>
+  <data name="Automation_Op_ReadOnly" xml:space="preserve">
+    <value>此文档以只读方式打开（模板库中的模板）；AI 助手无法更改它。</value>
+  </data>
+  <data name="Automation_Op_Revision" xml:space="preserve">
+    <value>文档已更改（修订 {0}，预期 {1}）。请重新读取并重做更改。</value>
+  </data>
+  <data name="Automation_Op_Protected" xml:space="preserve">
+    <value>文档有防编辑的密码保护；AI 助手只能读取它。</value>
+  </data>
+  <data name="Automation_Op_NotList" xml:space="preserve">
+    <value>“operations”必须是操作列表。</value>
+  </data>
+  <data name="Automation_History_Edit" xml:space="preserve">
+    <value>AI 助手：{0} 个操作</value>
+  </data>
+  <data name="Automation_Op_NotObject" xml:space="preserve">
+    <value>操作必须是 JSON 对象。</value>
+  </data>
+  <data name="Automation_Op_Missing" xml:space="preserve">
+    <value>缺少“{0}”。</value>
+  </data>
+  <data name="Automation_Op_Unknown" xml:space="preserve">
+    <value>未知操作“{0}”。允许：{1}。</value>
+  </data>
+  <data name="Automation_Op_IdTaken" xml:space="preserve">
+    <value>标识“{0}”在此标签中已被使用。</value>
+  </data>
+  <data name="Automation_Op_InCell" xml:space="preserve">
+    <value>“{0}”是表格单元格的内容；只能用 update 更改。</value>
+  </data>
+  <data name="Automation_Op_Value" xml:space="preserve">
+    <value>“{0}”必须是以下之一：{1}。</value>
+  </data>
+  <data name="Automation_Op_SourceNotFound" xml:space="preserve">
+    <value>不存在此类数据源“{0}”。</value>
+  </data>
+  <data name="Automation_Op_NameInvalid" xml:space="preserve">
+    <value>“{0}”不是有效的数据源名称（以字母或 _ 开头，后跟字母、数字和 _）。</value>
+  </data>
+  <data name="Automation_Op_NameTaken" xml:space="preserve">
+    <value>名称“{0}”已被此标签的变量、函数或数据库使用。</value>
+  </data>
+  <data name="Automation_Op_GroupTwo" xml:space="preserve">
+    <value>分组至少需要同一容器（页面或组）中的两个不同对象。</value>
+  </data>
+  <data name="Automation_Op_NotGroup" xml:space="preserve">
+    <value>“{0}”不是组。</value>
+  </data>
+  <data name="Automation_Op_FeatureDisabled" xml:space="preserve">
+    <value>{0} 已被您的组织关闭。</value>
+  </data>
+  <data name="Automation_Op_Excluded" xml:space="preserve">
+    <value>AI 助手不得添加或更改自定义打印机命令或永久 RFID 锁定。</value>
+  </data>
+  <data name="Automation_Op_PropertyUnknown" xml:space="preserve">
+    <value>{0} 处的属性未知。允许的属性见“schema”。</value>
+  </data>
+  <data name="Automation_Op_PropertyMissing" xml:space="preserve">
+    <value>缺少必需属性 {0}。</value>
+  </data>
+  <data name="Automation_Op_PropertyType" xml:space="preserve">
+    <value>{0} 处的类型或值错误。允许的值见“schema”。</value>
+  </data>
+  <data name="Automation_Op_PropertyFixed" xml:space="preserve">
+    <value>{0} 无法更改。</value>
+  </data>
+  <data name="Automation_Op_LayerNotFound" xml:space="preserve">
+    <value>此页面上没有图层“{0}”。</value>
+  </data>
+  <data name="Automation_Op_ItemNotFound" xml:space="preserve">
+    <value>不存在标识为“{0}”的对象。</value>
+  </data>
+  <data name="Automation_Op_Prefix" xml:space="preserve">
+    <value>操作 {0}：{1}</value>
+  </data>
+  <data name="Automation_Preview_Record" xml:space="preserve">
+    <value>记录 {0} 不存在（共 {1} 条记录）。</value>
+  </data>
+  <data name="Automation_Size_LiveMessage" xml:space="preserve">
+    <value>实时连接的消息过大（{0} 字节，最多 {1}）。</value>
+  </data>
+  <data name="Automation_Preview_Failed" xml:space="preserve">
+    <value>无法绘制预览（过大或无法显示）；请选择更小的 maxPx。</value>
+  </data>
+  <data name="Automation_Preview_RemoteServer" xml:space="preserve">
+    <value>数据库“{0}”位于另一台计算机的服务器上（{1}）；AI 助手不会连接到该服务器。</value>
+  </data>
+  <data name="Automation_LinkedFile_Denied" xml:space="preserve">
+    <value>不会为 AI 助手读取“{0}”的链接文件：{1}</value>
+  </data>
+  <data name="Automation_LinkedFile_Placeholder" xml:space="preserve">
+    <value>AI 助手只能使用名称固定的链接文件；“{0}”包含占位符。</value>
+  </data>
+  <data name="Automation_LinkedFile_Hidden" xml:space="preserve">
+    <value>AI 助手不能使用隐藏文件或隐藏文件夹中的文件：“{0}”。</value>
+  </data>
+  <data name="Automation_LinkedFile_ShortName" xml:space="preserve">
+    <value>AI 助手不能使用短文件名（8.3，例如“SSH~1”），因为它们可能代表隐藏文件夹；请使用完整名称：“{0}”。</value>
+  </data>
+  <data name="Automation_Preview_RecordInvalid" xml:space="preserve">
+    <value>记录编号必须为 1 或更大（给出的是 {0}）。</value>
+  </data>
+  <data name="Automation_Outline_ArrangeFailed" xml:space="preserve">
+    <value>无法排列此页面上的对象；缺少它们的位置和大小。</value>
+  </data>
+</root>

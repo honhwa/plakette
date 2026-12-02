@@ -1,0 +1,8 @@
+^XA
+^PW812
+^LL600
+^FO40,40^A0N,30,30^FB400,3,4,L,0^FDErste Zeile\&Zweite Zeile\&Dritte^FS
+^FO40,200^A0N,28,28^FB500,2,0,C,0^FDMitte\&zentriert^FS
+^FO40,300^A0N,28,28^FB500,1,0,R,0^FDRechtsbuendig^FS
+^FO600,40^A0R,26,26^FB300,2,0,L,0^FDGedreht\&zwei^FS
+^XZ

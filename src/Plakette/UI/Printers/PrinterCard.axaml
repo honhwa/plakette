@@ -1,0 +1,64 @@
+<!-- SPDX-License-Identifier: MIT -->
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:l="clr-namespace:Plakette.Core.Resources;assembly=Plakette.Core"
+             x:Class="Plakette.UI.Printers.PrinterCard">
+    <!-- Ein eingerichteter Drucker: Art, Name, Ziel, dpi, Standard, Testetikett, Entfernen -->
+    <Border Classes="card" Padding="16,14">
+        <Grid ColumnDefinitions="Auto,*">
+            <Border x:Name="KindCircle" Width="36" Height="36" CornerRadius="18" VerticalAlignment="Top" Margin="0,2,0,0"
+                    Background="{DynamicResource ControlFillColorDefaultBrush}">
+                <TextBlock x:Name="KindGlyph" Classes="icon" FontSize="16" HorizontalAlignment="Center"/>
+            </Border>
+            <StackPanel Grid.Column="1" Margin="14,0,0,0">
+                <Grid ColumnDefinitions="*,Auto">
+                    <TextBox x:Name="NameBox" HorizontalAlignment="Stretch" FontWeight="SemiBold"
+                             AutomationProperties.Name="{x:Static l:PrinterStrings.Printers_Name}"
+                             ToolTip.Tip="{x:Static l:PrinterStrings.Printers_NameTip}"/>
+                    <Border x:Name="DefaultBadge" Grid.Column="1" CornerRadius="10" Padding="10,3" Margin="12,0,0,0" VerticalAlignment="Center"
+                            Background="{DynamicResource AccentFillColorDefaultBrush}">
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="&#xE73E;" Classes="icon" FontSize="11" Margin="0,0,6,0"
+                                       Foreground="{DynamicResource TextOnAccentFillColorPrimaryBrush}"/>
+                            <TextBlock Text="{x:Static l:PrinterStrings.Printers_Default}" FontSize="12" FontWeight="SemiBold" VerticalAlignment="Center"
+                                       Foreground="{DynamicResource TextOnAccentFillColorPrimaryBrush}"/>
+                        </StackPanel>
+                    </Border>
+                </Grid>
+                <TextBlock x:Name="TargetText" Classes="caption" FontSize="13" Margin="2,6,0,0" TextTrimming="CharacterEllipsis" TextWrapping="NoWrap"/>
+                <Grid x:Name="DpiHint" ColumnDefinitions="Auto,*" Margin="2,6,0,0" IsVisible="False">
+                    <TextBlock Text="&#xE7BA;" Classes="icon" FontSize="13" Margin="0,0,8,0" VerticalAlignment="Top"
+                               Foreground="{DynamicResource SystemFillColorCautionBrush}"/>
+                    <TextBlock x:Name="DpiHintText" Grid.Column="1" Classes="caption" FontSize="13"
+                               Foreground="{DynamicResource TextFillColorPrimaryBrush}"/>
+                </Grid>
+                <WrapPanel Margin="0,10,0,0">
+                    <StackPanel Orientation="Horizontal" Margin="0,0,16,6">
+                        <TextBlock Text="{x:Static l:PrinterStrings.Printers_Resolution}" Classes="caption" FontSize="13" VerticalAlignment="Center" Margin="2,0,8,0"/>
+                        <ComboBox x:Name="DpiBox" Width="120" AutomationProperties.Name="{x:Static l:PrinterStrings.Printers_Resolution}"/>
+                    </StackPanel>
+                    <Button x:Name="DefaultButton" Margin="0,0,8,6" ToolTip.Tip="{x:Static l:PrinterStrings.Printers_SetDefaultTip}">
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="&#xE73E;" Classes="glyph"/>
+                            <TextBlock Text="{x:Static l:PrinterStrings.Printers_SetDefault}" VerticalAlignment="Center"/>
+                        </StackPanel>
+                    </Button>
+                    <Button x:Name="TestButton" Margin="0,0,8,6">
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="&#xE768;" Classes="glyph"/>
+                            <TextBlock x:Name="TestText" Text="{x:Static l:PrinterStrings.Printers_Test}" VerticalAlignment="Center"/>
+                        </StackPanel>
+                    </Button>
+                    <Button x:Name="RemoveButton" Classes="ghost" Margin="0,0,0,6">
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="&#xE74D;" Classes="glyph"/>
+                            <TextBlock Text="{x:Static l:PrinterStrings.Printers_Remove}" VerticalAlignment="Center"/>
+                        </StackPanel>
+                    </Button>
+                </WrapPanel>
+                <!-- B17: Sprache, Familie, Abfrage, Treiber, Verschlüsselung (PrinterCard.Devices.cs) -->
+                <StackPanel x:Name="DeviceRow"/>
+            </StackPanel>
+        </Grid>
+    </Border>
+</UserControl>

@@ -1,0 +1,344 @@
+<!-- SPDX-License-Identifier: MIT -->
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="clr-namespace:Plakette.UI.Designer"
+             xmlns:db="clr-namespace:Plakette.UI.Databases"
+             xmlns:ui="clr-namespace:Plakette.UI"
+             xmlns:l="clr-namespace:Plakette.Core.Resources;assembly=Plakette.Core"
+             x:Class="Plakette.UI.Pages.DesignerPage">
+    <UserControl.Resources>
+        <ResourceDictionary>
+            <!-- Gesperrte Symbolknöpfe ohne grauen Hintergrund (nur das Symbol wird blasser) -->
+            <SolidColorBrush x:Key="ButtonBackgroundDisabled" Color="Transparent"/>
+            <SolidColorBrush x:Key="ButtonBorderBrushDisabled" Color="Transparent"/>
+        </ResourceDictionary>
+    </UserControl.Resources>
+    <UserControl.Styles>
+        <!-- Befehlsleiste: Symbolknöpfe dicht nebeneinander -->
+        <Style Selector="Button.tool, DropDownButton.tool, ToggleButton.tool">
+            <Setter Property="Background" Value="Transparent"/>
+            <Setter Property="BorderBrush" Value="Transparent"/>
+            <Setter Property="Padding" Value="8,6"/>
+            <Setter Property="MinWidth" Value="34"/>
+            <Setter Property="VerticalAlignment" Value="Center"/>
+        </Style>
+        <Style Selector="DropDownButton.toolList">
+            <Setter Property="Background" Value="Transparent"/>
+            <Setter Property="BorderBrush" Value="Transparent"/>
+            <Setter Property="Padding" Value="0,6"/>
+            <Setter Property="MinWidth" Value="14"/>
+            <Setter Property="Width" Value="16"/>
+            <Setter Property="VerticalAlignment" Value="Center"/>
+        </Style>
+        <Style Selector="Border.toolSeparator">
+            <Setter Property="Width" Value="1"/>
+            <Setter Property="Margin" Value="5,6"/>
+            <Setter Property="Background" Value="{DynamicResource DividerStrokeColorDefaultBrush}"/>
+        </Style>
+        <Style Selector="Path.toolIcon">
+            <Setter Property="Stroke" Value="{DynamicResource TextFillColorPrimaryBrush}"/>
+            <Setter Property="StrokeThickness" Value="1.5"/>
+            <Setter Property="StrokeLineCap" Value="Round"/>
+            <Setter Property="StrokeJoin" Value="Round"/>
+            <Setter Property="Width" Value="16"/>
+            <Setter Property="Height" Value="16"/>
+        </Style>
+        <Style Selector="Button.tool:disabled TextBlock.icon">
+            <Setter Property="Foreground" Value="{DynamicResource TextFillColorTertiaryBrush}"/>
+        </Style>
+        <Style Selector="Button:disabled Path.toolIcon, DropDownButton:disabled Path.toolIcon">
+            <Setter Property="Stroke" Value="{DynamicResource TextFillColorTertiaryBrush}"/>
+        </Style>
+        <Style Selector="TextBlock.listCaption">
+            <Setter Property="FontSize" Value="11"/>
+            <Setter Property="Foreground" Value="{DynamicResource TextFillColorSecondaryBrush}"/>
+        </Style>
+    </UserControl.Styles>
+
+    <!-- UX-005: schmale Ränder – die Fläche bekommt den Platz -->
+    <Grid x:Name="PageRoot" Margin="12,8,12,12" RowDefinitions="Auto,Auto,*">
+
+        <!-- ===================== Reiter (mehrere Dateien) ===================== -->
+        <ContentControl x:Name="TabsHost" Focusable="False"/>
+
+        <!-- ===================== Befehlsleiste ===================== -->
+        <Border Grid.Row="1" Classes="card" Padding="4" Margin="0,0,0,10">
+            <Grid ColumnDefinitions="*,Auto">
+                <!-- UX-005: eine Zeile; was nicht passt, steht im Menü „Weitere Befehle“ (…) statt in weiteren Zeilen -->
+                <ui:OverflowStrip x:Name="CommandPanel">
+                    <Button x:Name="NewButton" Classes="tool" Click="New_Click" ToolTip.Tip="{x:Static l:DesignerStrings.Designer_Command_New}"
+                            AutomationProperties.Name="{x:Static l:DesignerStrings.Designer_Command_New}">
+                        <TextBlock Text="&#xE8A5;" Classes="icon" FontSize="15"/>
+                    </Button>
+                    <Button x:Name="OpenButton" Classes="tool" Click="Open_Click" ToolTip.Tip="{x:Static l:DesignerStrings.Designer_Command_Open}"
+                            AutomationProperties.Name="{x:Static l:DesignerStrings.Designer_Command_Open}">
+                        <TextBlock Text="&#xE838;" Classes="icon" FontSize="15"/>
+                    </Button>
+                    <Button x:Name="SaveButton" Classes="tool" Click="Save_Click" ToolTip.Tip="{x:Static l:DesignerStrings.Designer_Command_Save}"
+                            AutomationProperties.Name="{x:Static l:DesignerStrings.Designer_Command_Save}">
+                        <TextBlock Text="&#xE74E;" Classes="icon" FontSize="15"/>
+                    </Button>
+                    <!-- B13: Exportieren (PDF, PNG, SVG, Formate der Module, als Bild kopieren) -->
+                    <DropDownButton x:Name="ExportButton" Classes="tool" ToolTip.Tip="{x:Static l:ExportStrings.Export_Ui_MenuTip}"
+                                    AutomationProperties.Name="{x:Static l:ExportStrings.Export_Ui_Menu}"
+                                    Content="{x:Static l:ExportStrings.Export_Ui_Menu}">
+                        <DropDownButton.Flyout>
+                            <MenuFlyout Placement="BottomEdgeAlignedLeft"/>
+                        </DropDownButton.Flyout>
+                    </DropDownButton>
+                    <Border Classes="toolSeparator"/>
+                    <!-- Rückgängig/Wiederholen: gezeichnete Pfeile (die Symbolschrift hat keine), daneben die Liste der Schritte -->
+                    <Button x:Name="UndoButton" Classes="tool" Click="Undo_Click" ToolTip.Tip="{x:Static l:DesignerStrings.Designer_Command_Undo}"
+                            AutomationProperties.Name="{x:Static l:DesignerStrings.Designer_Command_Undo}">
+                        <Path Classes="toolIcon" Data="M5.5,2.5 L2,6 L5.5,9.5 M2,6 H10 C12.5,6 14,7.8 14,10 C14,12.2 12.5,14 10,14 H7"/>
+                    </Button>
+                    <DropDownButton x:Name="UndoListButton" Classes="toolList" ToolTip.Tip="{x:Static l:CanvasStrings.Canvas_Command_UndoList}"
+                                    AutomationProperties.Name="{x:Static l:CanvasStrings.Canvas_Command_UndoList}">
+                        <DropDownButton.Flyout>
+                            <MenuFlyout Placement="BottomEdgeAlignedLeft"/>
+                        </DropDownButton.Flyout>
+                    </DropDownButton>
+                    <Button x:Name="RedoButton" Classes="tool" Click="Redo_Click" ToolTip.Tip="{x:Static l:DesignerStrings.Designer_Command_Redo}"
+                            AutomationProperties.Name="{x:Static l:DesignerStrings.Designer_Command_Redo}">
+                        <Path Classes="toolIcon" Data="M10.5,2.5 L14,6 L10.5,9.5 M14,6 H6 C3.5,6 2,7.8 2,10 C2,12.2 3.5,14 6,14 H9"/>
+                    </Button>
+                    <DropDownButton x:Name="RedoListButton" Classes="toolList" ToolTip.Tip="{x:Static l:CanvasStrings.Canvas_Command_RedoList}"
+                                    AutomationProperties.Name="{x:Static l:CanvasStrings.Canvas_Command_RedoList}">
+                        <DropDownButton.Flyout>
+                            <MenuFlyout Placement="BottomEdgeAlignedLeft"/>
+                        </DropDownButton.Flyout>
+                    </DropDownButton>
+                    <Border Classes="toolSeparator"/>
+                    <Button x:Name="CutButton" Classes="tool" Click="Cut_Click" ToolTip.Tip="{x:Static l:CanvasStrings.Canvas_Command_CutTip}"
+                            AutomationProperties.Name="{x:Static l:CanvasStrings.Canvas_Command_Cut}">
+                        <Path Classes="toolIcon" Data="M4,2 L11,11 M12,2 L5,11 M4.5,13.5 A2,2 0 1 1 4.5,9.5 A2,2 0 1 1 4.5,13.5 M11.5,13.5 A2,2 0 1 1 11.5,9.5 A2,2 0 1 1 11.5,13.5"/>
+                    </Button>
+                    <Button x:Name="CopyButton" Classes="tool" Click="Copy_Click" ToolTip.Tip="{x:Static l:CanvasStrings.Canvas_Command_CopyTip}"
+                            AutomationProperties.Name="{x:Static l:CanvasStrings.Canvas_Command_Copy}">
+                        <Path Classes="toolIcon" Data="M5,5 H13 V14 H5 Z M3,11 V2 H10"/>
+                    </Button>
+                    <Button x:Name="PasteButton" Classes="tool" Click="Paste_Click" ToolTip.Tip="{x:Static l:CanvasStrings.Canvas_Command_PasteTip}"
+                            AutomationProperties.Name="{x:Static l:CanvasStrings.Canvas_Command_Paste}">
+                        <Path Classes="toolIcon" Data="M4,3 H2.5 V14.5 H13.5 V3 H12 M5.5,1.5 H10.5 V4.5 H5.5 Z M5,8 H11 M5,11 H9"/>
+                    </Button>
+                    <ToggleButton x:Name="FormatPainterButton" Classes="tool" Click="FormatPainter_Click" ToolTip.Tip="{x:Static l:CanvasStrings.Canvas_Command_FormatPainterTip}"
+                                  AutomationProperties.Name="{x:Static l:CanvasStrings.Canvas_Command_FormatPainter}">
+                        <Path Classes="toolIcon" Data="M3,2 H12 V6 H3 Z M12,4 H14 V8.5 H8 V10.5 M7,10.5 H9 V14.5 H7 Z"/>
+                    </ToggleButton>
+                    <Border Classes="toolSeparator"/>
+                    <DropDownButton x:Name="InsertButton" Classes="tool" ToolTip.Tip="{x:Static l:DesignerStrings.Designer_Command_InsertTip}"
+                                    AutomationProperties.Name="{x:Static l:DesignerStrings.Designer_Command_Insert}">
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="&#xE710;" Classes="glyph"/>
+                            <TextBlock Text="{x:Static l:DesignerStrings.Designer_Command_Insert}" VerticalAlignment="Center"/>
+                        </StackPanel>
+                        <DropDownButton.Flyout>
+                            <MenuFlyout Placement="BottomEdgeAlignedLeft">
+                                <MenuItem x:Name="InsertText" Header="{x:Static l:DesignerStrings.Designer_Type_Text}" Click="InsertText_Click"/>
+                                <MenuItem x:Name="InsertBarcode" Header="{x:Static l:DesignerStrings.Designer_Type_Barcode}" Click="InsertBarcode_Click"/>
+                                <MenuItem Header="{x:Static l:DesignerStrings.Designer_Type_Line}" Click="InsertLine_Click"/>
+                                <MenuItem Header="{x:Static l:DesignerStrings.Designer_Type_Rectangle}" Click="InsertRectangle_Click"/>
+                                <MenuItem Header="{x:Static l:DesignerStrings.Designer_Type_Ellipse}" Click="InsertEllipse_Click"/>
+                                <MenuItem Header="{x:Static l:DesignerStrings.Designer_Insert_Image}" Click="InsertImage_Click"/>
+                                <MenuItem Header="{x:Static l:ImageStrings.Image_Insert_Linked}" Click="InsertLinkedImage_Click"/>
+                                <MenuItem Header="{x:Static l:ImageStrings.Image_Insert_Paste}" Click="PasteImage_Click"/>
+                            </MenuFlyout>
+                        </DropDownButton.Flyout>
+                    </DropDownButton>
+                    <DropDownButton x:Name="AlignButton" Classes="tool" ToolTip.Tip="{x:Static l:ArrangeStrings.Arrange_Align_Tip}"
+                                    AutomationProperties.Name="{x:Static l:DesignerStrings.Designer_Command_Align}"
+                                    Content="{x:Static l:DesignerStrings.Designer_Command_Align}">
+                        <DropDownButton.Flyout>
+                            <MenuFlyout Placement="BottomEdgeAlignedLeft"/>
+                        </DropDownButton.Flyout>
+                    </DropDownButton>
+                    <Border Classes="toolSeparator"/>
+                    <Button x:Name="GroupButton" Classes="tool" Click="Group_Click" ToolTip.Tip="{x:Static l:ArrangeStrings.Arrange_Command_GroupTip}"
+                            AutomationProperties.Name="{x:Static l:ArrangeStrings.Arrange_Command_Group}">
+                        <Path Classes="toolIcon" Data="M1.5,1.5 H4 M12,1.5 H14.5 V4 M14.5,12 V14.5 H12 M4,14.5 H1.5 V12 M1.5,4 V1.5 M4,4 H9 V9 H4 Z M7,7 H12 V12 H7 Z"/>
+                    </Button>
+                    <Button x:Name="UngroupButton" Classes="tool" Click="Ungroup_Click" ToolTip.Tip="{x:Static l:ArrangeStrings.Arrange_Command_UngroupTip}"
+                            AutomationProperties.Name="{x:Static l:ArrangeStrings.Arrange_Command_Ungroup}">
+                        <Path Classes="toolIcon" Data="M2,2 H8 V8 H2 Z M8,8 H14 V14 H8 Z"/>
+                    </Button>
+                    <Button x:Name="ForwardButton" Classes="tool" Click="Forward_Click" ToolTip.Tip="{x:Static l:ArrangeStrings.Arrange_Command_ForwardTip}"
+                            AutomationProperties.Name="{x:Static l:DesignerStrings.Designer_Command_Forward}">
+                        <TextBlock Text="&#xE74A;" Classes="icon" FontSize="14"/>
+                    </Button>
+                    <Button x:Name="BackwardButton" Classes="tool" Click="Backward_Click" ToolTip.Tip="{x:Static l:ArrangeStrings.Arrange_Command_BackwardTip}"
+                            AutomationProperties.Name="{x:Static l:DesignerStrings.Designer_Command_Backward}">
+                        <TextBlock Text="&#xE74B;" Classes="icon" FontSize="14"/>
+                    </Button>
+                    <DropDownButton x:Name="ArrangeButton" Classes="tool" ToolTip.Tip="{x:Static l:ArrangeStrings.Arrange_Command_Arrange}"
+                                    AutomationProperties.Name="{x:Static l:ArrangeStrings.Arrange_Command_Arrange}"
+                                    Content="{x:Static l:ArrangeStrings.Arrange_Command_Arrange}">
+                        <DropDownButton.Flyout>
+                            <MenuFlyout Placement="BottomEdgeAlignedLeft"/>
+                        </DropDownButton.Flyout>
+                    </DropDownButton>
+                    <Border Classes="toolSeparator"/>
+                    <Button x:Name="RotateButton" Classes="tool" Click="Rotate_Click" ToolTip.Tip="{x:Static l:CanvasStrings.Canvas_Command_RotateTip}"
+                            AutomationProperties.Name="{x:Static l:DesignerStrings.Designer_Command_Rotate}">
+                        <TextBlock Text="&#xE72C;" Classes="icon" FontSize="14"/>
+                    </Button>
+                    <Button x:Name="DuplicateButton" Classes="tool" Click="Duplicate_Click" ToolTip.Tip="{x:Static l:CanvasStrings.Canvas_Command_DuplicateTip}"
+                            AutomationProperties.Name="{x:Static l:DesignerStrings.Designer_Command_Duplicate}">
+                        <TextBlock Text="&#xE8C8;" Classes="icon" FontSize="14"/>
+                    </Button>
+                    <Button x:Name="DeleteButton" Classes="tool" Click="Delete_Click" ToolTip.Tip="{x:Static l:CanvasStrings.Canvas_Command_DeleteTip}"
+                            AutomationProperties.Name="{x:Static l:DesignerStrings.Designer_Command_Delete}">
+                        <TextBlock Text="&#xE74D;" Classes="icon" FontSize="14"/>
+                    </Button>
+                    <Border Classes="toolSeparator"/>
+                    <!-- Drucken als Akzentknopf (IC-363): zur Seite Drucken -->
+                    <Button x:Name="PrintButton" Classes="accent" Margin="2,0" VerticalAlignment="Center" Click="Print_Click"
+                            ToolTip.Tip="{x:Static l:CanvasStrings.Canvas_Command_PrintTip}" AutomationProperties.Name="{x:Static l:CanvasStrings.Canvas_Command_Print}">
+                        <StackPanel Orientation="Horizontal" Spacing="6">
+                            <TextBlock Text="&#xE768;" Classes="icon" FontSize="13" VerticalAlignment="Center"/>
+                            <TextBlock Text="{x:Static l:CanvasStrings.Canvas_Command_Print}" VerticalAlignment="Center"/>
+                        </StackPanel>
+                    </Button>
+                </ui:OverflowStrip>
+                <StackPanel x:Name="ZoomPanel" Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Top">
+                    <DropDownButton x:Name="ViewButton" Classes="tool" ToolTip.Tip="{x:Static l:CanvasStrings.Canvas_Command_View}"
+                                    AutomationProperties.Name="{x:Static l:CanvasStrings.Canvas_Command_View}"
+                                    Content="{x:Static l:CanvasStrings.Canvas_Command_View}">
+                        <DropDownButton.Flyout>
+                            <MenuFlyout Placement="BottomEdgeAlignedRight"/>
+                        </DropDownButton.Flyout>
+                    </DropDownButton>
+                    <Button x:Name="ZoomOutButton" Classes="tool" Click="ZoomOut_Click" ToolTip.Tip="{x:Static l:CanvasStrings.Canvas_Command_ZoomOutTip}"
+                            AutomationProperties.Name="{x:Static l:CanvasStrings.Canvas_Command_ZoomOut}">
+                        <Path Classes="toolIcon" Data="M6.5,1.5 A5,5 0 1 1 6.5,11.5 A5,5 0 1 1 6.5,1.5 M10,10 L14.5,14.5 M4,6.5 H9"/>
+                    </Button>
+                    <ComboBox x:Name="ZoomBox" Width="96" VerticalAlignment="Center" IsEditable="True" SelectionChanged="Zoom_SelectionChanged"
+                              ToolTip.Tip="{x:Static l:DesignerStrings.Designer_Zoom}" AutomationProperties.Name="{x:Static l:DesignerStrings.Designer_Zoom}"/>
+                    <Button x:Name="ZoomInButton" Classes="tool" Click="ZoomIn_Click" ToolTip.Tip="{x:Static l:CanvasStrings.Canvas_Command_ZoomInTip}"
+                            AutomationProperties.Name="{x:Static l:CanvasStrings.Canvas_Command_ZoomIn}">
+                        <Path Classes="toolIcon" Data="M6.5,1.5 A5,5 0 1 1 6.5,11.5 A5,5 0 1 1 6.5,1.5 M10,10 L14.5,14.5 M4,6.5 H9 M6.5,4 V9"/>
+                    </Button>
+                    <Button x:Name="FitButton" Classes="tool" Margin="2,0,0,0" Click="Fit_Click" ToolTip.Tip="{x:Static l:CanvasStrings.Canvas_Command_FitTip}"
+                            AutomationProperties.Name="{x:Static l:DesignerStrings.Designer_Command_Fit}">
+                        <TextBlock Text="&#xE71E;" Classes="icon" FontSize="14"/>
+                    </Button>
+                </StackPanel>
+            </Grid>
+        </Border>
+
+        <Grid x:Name="BodyGrid" Grid.Row="2" ColumnDefinitions="170,8,*,8,280">
+            <!-- Verschiebbare Trenner (B18, Größen in den Einstellungen gemerkt: UI/Options/PanelMemory.cs) -->
+            <GridSplitter x:Name="LeftSplitter" Grid.Column="1" Background="Transparent" ResizeDirection="Columns"/>
+            <GridSplitter x:Name="RightSplitter" Grid.Column="3" Background="Transparent" ResizeDirection="Columns"/>
+
+            <!-- ===================== Werkzeugkasten, Objekte und Variablen ===================== -->
+            <Grid x:Name="SideGrid" RowDefinitions="3*,10,2*,10,2*">
+                <GridSplitter x:Name="SideSplitter" Grid.Row="1" Background="Transparent" ResizeDirection="Rows"/>
+                <Border Classes="card" Padding="0" Margin="0">
+                    <DockPanel>
+                        <Grid DockPanel.Dock="Top" ColumnDefinitions="*,Auto" Margin="12,4,4,2">
+                            <TextBlock Text="{x:Static l:DesignerStrings.Designer_Objects}" Classes="bodyStrong" VerticalAlignment="Center"/>
+                            <Button x:Name="AddLayerButton" Grid.Column="1" Classes="tool" Click="AddLayer_Click" ToolTip.Tip="{x:Static l:ArrangeStrings.Arrange_Command_NewLayer}"
+                                    AutomationProperties.Name="{x:Static l:ArrangeStrings.Arrange_Command_NewLayer}">
+                                <Path Classes="toolIcon" Data="M8,2 L15,5.5 L8,9 L1,5.5 Z M1,9 L8,12.5 L15,9"/>
+                            </Button>
+                        </Grid>
+                        <TextBlock x:Name="NoObjectsText" DockPanel.Dock="Top" Text="{x:Static l:DesignerStrings.Designer_Objects_Empty}" Classes="caption" Margin="12,0,12,8"/>
+                        <ListBox x:Name="ObjectList" Classes="table" SelectionMode="Multiple"
+                                 ScrollViewer.HorizontalScrollBarVisibility="Disabled" Margin="0,0,0,6"
+                                 AutomationProperties.Name="{x:Static l:DesignerStrings.Designer_Objects}"/>
+                    </DockPanel>
+                </Border>
+                <Border Grid.Row="2" Classes="card" Padding="0" Margin="0">
+                    <DockPanel>
+                        <Grid DockPanel.Dock="Top" ColumnDefinitions="*,Auto,Auto" Margin="12,4,4,2">
+                            <TextBlock Text="{x:Static l:DesignerStrings.Designer_Variables}" Classes="bodyStrong" VerticalAlignment="Center"
+                                       TextWrapping="NoWrap" TextTrimming="CharacterEllipsis"/>
+                            <!-- Knopf mit Menü (ohne Pfeil, spart Platz in der schmalen Spalte) -->
+                            <Button x:Name="AddVariableButton" Grid.Column="1" Classes="tool" ToolTip.Tip="{x:Static l:DesignerStrings.Designer_Variable_Add}"
+                                    AutomationProperties.Name="{x:Static l:DesignerStrings.Designer_Variable_Add}">
+                                <TextBlock Text="&#xE710;" Classes="icon" FontSize="12"/>
+                                <Button.Flyout>
+                                    <MenuFlyout Placement="BottomEdgeAlignedRight">
+                                        <MenuItem Header="{x:Static l:DesignerStrings.Designer_VariableType_Prompt}" Click="AddPrompt_Click"/>
+                                        <MenuItem Header="{x:Static l:DesignerStrings.Designer_VariableType_Counter}" Click="AddCounter_Click"/>
+                                        <MenuItem Header="{x:Static l:DesignerStrings.Designer_VariableType_DateTime}" Click="AddDate_Click"/>
+                                    </MenuFlyout>
+                                </Button.Flyout>
+                            </Button>
+                            <Button x:Name="DeleteVariableButton" Grid.Column="2" Classes="tool" Click="DeleteVariable_Click"
+                                    ToolTip.Tip="{x:Static l:DesignerStrings.Designer_Variable_Delete}"
+                                    AutomationProperties.Name="{x:Static l:DesignerStrings.Designer_Variable_Delete}">
+                                <TextBlock Text="&#xE74D;" Classes="icon" FontSize="12"/>
+                            </Button>
+                        </Grid>
+                        <TextBlock x:Name="NoVariablesText" DockPanel.Dock="Top" Classes="caption" Margin="12,0,12,8"/>
+                        <ListBox x:Name="VariableList" Classes="table" SelectionMode="Single" SelectionChanged="VariableList_SelectionChanged"
+                                 ScrollViewer.HorizontalScrollBarVisibility="Disabled" Margin="0,0,0,6"
+                                 AutomationProperties.Name="{x:Static l:DesignerStrings.Designer_Variables}"/>
+                    </DockPanel>
+                </Border>
+                <!-- B9: Datenbanken mit ihren Feldern (Ziehen aufs Etikett) -->
+                <db:DatabasePanel x:Name="DatabasePanel" Grid.Row="4"/>
+            </Grid>
+
+            <!-- ===================== Arbeitsfläche ===================== -->
+            <Border Grid.Column="2" CornerRadius="8" ClipToBounds="True" BorderThickness="1" BorderBrush="{DynamicResource CardStrokeColorDefaultBrush}"
+                    Background="{DynamicResource ViewfinderBackground}">
+                <DockPanel>
+                <!-- C15: Druckerfamilie und Medium des Etiketts (UI/PrinterUx/DesignerPrinterChip.cs) in einer eigenen Leiste
+                     über der Fläche, damit der Chip nie Teile des Etiketts verdeckt -->
+                <Border DockPanel.Dock="Top" Background="{DynamicResource ApplicationBackgroundBrush}"
+                        BorderBrush="{DynamicResource DividerStrokeColorDefaultBrush}" BorderThickness="0,0,0,1" Padding="6,4">
+                    <ContentControl x:Name="MediaChipHost" HorizontalAlignment="Left" Focusable="False"/>
+                </Border>
+                <Grid RowDefinitions="Auto,*,Auto,Auto" ColumnDefinitions="Auto,Auto,*">
+                    <!-- Werkzeugkasten als senkrechte Leiste links an der Fläche -->
+                    <Border Grid.RowSpan="2" Background="{DynamicResource ApplicationBackgroundBrush}"
+                            BorderBrush="{DynamicResource DividerStrokeColorDefaultBrush}" BorderThickness="0,0,1,0">
+                        <ScrollViewer x:Name="ToolboxScroller" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled" Focusable="False"
+                                      AutomationProperties.Name="{x:Static l:CanvasStrings.Canvas_Toolbox}">
+                            <ContentControl x:Name="ToolboxHost" Focusable="False"/>
+                        </ScrollViewer>
+                    </Border>
+                    <Border Grid.Column="1" Width="22" Height="22" Background="{DynamicResource ApplicationBackgroundBrush}"
+                            BorderBrush="{DynamicResource DividerStrokeColorDefaultBrush}" BorderThickness="0,0,1,1"/>
+                    <d:RulerBar x:Name="TopRuler" Grid.Column="2" Orientation="Horizontal"/>
+                    <d:RulerBar x:Name="LeftRuler" Grid.Row="1" Grid.Column="1" Orientation="Vertical"/>
+                    <!-- Rollbalken immer sichtbar (UI-451) -->
+                    <ScrollViewer x:Name="CanvasScroller" Grid.Row="1" Grid.Column="2" HorizontalScrollBarVisibility="Visible" VerticalScrollBarVisibility="Visible"
+                                  AllowAutoHide="False" Background="{DynamicResource ViewfinderBackground}" Focusable="False">
+                        <LayoutTransformControl x:Name="ViewRotation">
+                            <Grid x:Name="CanvasLayer">
+                                <d:LabelCanvas x:Name="Canvas"/>
+                                <Canvas x:Name="OverlayLayer"/>
+                            </Grid>
+                        </LayoutTransformControl>
+                    </ScrollViewer>
+                    <Border Grid.Row="2" Grid.ColumnSpan="3" Background="{DynamicResource ApplicationBackgroundBrush}"
+                            BorderBrush="{DynamicResource DividerStrokeColorDefaultBrush}" BorderThickness="0,1,0,0" Padding="6,3">
+                        <Grid ColumnDefinitions="Auto,*,Auto,Auto">
+                            <ContentControl x:Name="PageTabsHost" Focusable="False" Margin="0,0,8,0"/>
+                            <TextBlock x:Name="SummaryText" Grid.Column="1" Classes="caption" TextTrimming="CharacterEllipsis" TextWrapping="NoWrap" VerticalAlignment="Center"/>
+                            <TextBlock x:Name="PositionText" Grid.Column="2" Classes="caption" TextWrapping="NoWrap" VerticalAlignment="Center" Margin="8,0,4,0"/>
+                            <!-- Zoom-Schieberegler (UI-435): nicht linear, 10 … 3000 % -->
+                            <Slider x:Name="ZoomSlider" Grid.Column="3" Width="130" Minimum="0" Maximum="1" VerticalAlignment="Center" Margin="4,-8,0,-8"
+                                    ToolTip.Tip="{x:Static l:DesignerStrings.Designer_Zoom}" AutomationProperties.Name="{x:Static l:CanvasStrings.Canvas_Zoom_Slider}"/>
+                        </Grid>
+                    </Border>
+                    <Border Grid.Row="3" Grid.ColumnSpan="3" Background="{DynamicResource ApplicationBackgroundBrush}"
+                            BorderBrush="{DynamicResource DividerStrokeColorDefaultBrush}" BorderThickness="0,1,0,0" Padding="10,3">
+                        <!-- Eine Zeile (die Fläche springt sonst beim Wählen); gekürzt steht der ganze Hinweis im Tooltip (UX-005) -->
+                        <TextBlock x:Name="HintText" Classes="caption" TextTrimming="CharacterEllipsis" TextWrapping="NoWrap"/>
+                    </Border>
+                </Grid>
+                </DockPanel>
+            </Border>
+
+            <!-- ===================== Eigenschaften ===================== -->
+            <ScrollViewer x:Name="PropertyScroller" Grid.Column="4" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled"
+                          Padding="0,0,10,0" Focusable="False">
+                <ContentControl x:Name="PropertyHost" Focusable="False"/>
+            </ScrollViewer>
+        </Grid>
+    </Grid>
+</UserControl>

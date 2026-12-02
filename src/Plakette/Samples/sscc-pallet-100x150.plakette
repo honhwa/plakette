@@ -1,0 +1,163 @@
+{
+  "formatVersion": 2,
+  "labels": [
+    {
+      "description": "Sample: SSCC pallet label 100 × 150 mm – GS1-128 with serial shipping container code, article, batch, quantity",
+      "setup": {
+        "widthMm": 100,
+        "heightMm": 150
+      },
+      "variables": [
+        {
+          "type": "prompt",
+          "name": "CompanyPrefix",
+          "prompt": "Extension digit and GS1 company prefix",
+          "defaultValue": "04012345",
+          "required": true,
+          "minLength": 8,
+          "maxLength": 8,
+          "allowed": "digits"
+        },
+        {
+          "type": "counter",
+          "name": "Serial",
+          "start": 1,
+          "digits": 9,
+          "promptForStart": true
+        },
+        {
+          "type": "prompt",
+          "name": "Gtin",
+          "prompt": "GTIN of the contents",
+          "defaultValue": "04012345678901",
+          "minLength": 14,
+          "maxLength": 14,
+          "allowed": "digits"
+        },
+        {
+          "type": "prompt",
+          "name": "Batch",
+          "prompt": "Batch",
+          "defaultValue": "L2026-11",
+          "maxLength": 20
+        },
+        {
+          "type": "prompt",
+          "name": "Count",
+          "prompt": "Number of trade units",
+          "defaultValue": "48",
+          "maxLength": 8,
+          "allowed": "digits"
+        },
+        {
+          "type": "prompt",
+          "name": "ShipTo",
+          "prompt": "Ship to",
+          "defaultValue": "Example Ltd., 12345 Sampletown",
+          "maxLength": 40
+        }
+      ],
+      "pages": [
+        {
+          "items": [
+            {
+              "type": "rectangle",
+              "id": "6d000001",
+              "name": "Frame",
+              "x": 2,
+              "y": 2,
+              "widthMm": 96,
+              "heightMm": 146,
+              "thicknessMm": 0.8
+            },
+            {
+              "type": "text",
+              "id": "6d000002",
+              "name": "Ship to caption",
+              "x": 6,
+              "y": 6,
+              "content": "SHIP TO",
+              "fontHeightMm": 2.5
+            },
+            {
+              "type": "text",
+              "id": "6d000003",
+              "name": "Ship to",
+              "x": 6,
+              "y": 11,
+              "content": "{ShipTo}",
+              "fontHeightMm": 4.5
+            },
+            {
+              "type": "line",
+              "id": "6d000004",
+              "name": "Separator",
+              "x": 2,
+              "y": 20,
+              "lengthMm": 96,
+              "thicknessMm": 0.5
+            },
+            {
+              "type": "text",
+              "id": "6d000005",
+              "name": "Content caption",
+              "x": 6,
+              "y": 24,
+              "content": "CONTENT (02) / BATCH (10) / COUNT (37)",
+              "fontHeightMm": 2.5
+            },
+            {
+              "type": "text",
+              "id": "6d000006",
+              "name": "Content",
+              "x": 6,
+              "y": 29,
+              "content": "{Gtin}  {Batch}  {Count}",
+              "fontHeightMm": 4
+            },
+            {
+              "type": "barcode",
+              "id": "6d000007",
+              "name": "Content barcode",
+              "x": 6,
+              "y": 38,
+              "content": "(02){Gtin}(10){Batch}(37){Count}",
+              "symbology": "gs1_128",
+              "heightMm": 20,
+              "moduleWidthDots": 2
+            },
+            {
+              "type": "line",
+              "id": "6d000008",
+              "name": "Separator 2",
+              "x": 2,
+              "y": 72,
+              "lengthMm": 96,
+              "thicknessMm": 0.5
+            },
+            {
+              "type": "text",
+              "id": "6d000009",
+              "name": "SSCC caption",
+              "x": 6,
+              "y": 76,
+              "content": "SSCC (00)",
+              "fontHeightMm": 2.5
+            },
+            {
+              "type": "barcode",
+              "id": "6d00000a",
+              "name": "SSCC",
+              "x": 6,
+              "y": 82,
+              "content": "{CompanyPrefix}{Serial}",
+              "symbology": "sscc",
+              "heightMm": 30,
+              "moduleWidthDots": 3
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

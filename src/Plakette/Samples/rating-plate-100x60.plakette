@@ -1,0 +1,137 @@
+{
+  "formatVersion": 2,
+  "labels": [
+    {
+      "description": "Sample: rating plate 100 × 60 mm – manufacturer, type, serial number counting up, electrical data, QR code",
+      "setup": {
+        "widthMm": 100,
+        "heightMm": 60
+      },
+      "variables": [
+        {
+          "type": "prompt",
+          "name": "Type",
+          "prompt": "Type",
+          "defaultValue": "PX-400",
+          "maxLength": 20
+        },
+        {
+          "type": "counter",
+          "name": "Serial",
+          "start": 260001,
+          "digits": 6,
+          "promptForStart": true
+        },
+        {
+          "type": "prompt",
+          "name": "Voltage",
+          "prompt": "Voltage",
+          "defaultValue": "230 V AC 50 Hz",
+          "maxLength": 20
+        },
+        {
+          "type": "prompt",
+          "name": "Power",
+          "prompt": "Power",
+          "defaultValue": "400 W",
+          "maxLength": 12
+        },
+        {
+          "type": "datetime",
+          "name": "Built",
+          "format": "yyyy-MM"
+        }
+      ],
+      "pages": [
+        {
+          "items": [
+            {
+              "type": "rectangle",
+              "id": "6f000001",
+              "name": "Frame",
+              "x": 1,
+              "y": 1,
+              "widthMm": 98,
+              "heightMm": 58,
+              "thicknessMm": 0.6,
+              "rounding": 2
+            },
+            {
+              "type": "text",
+              "id": "6f000002",
+              "name": "Manufacturer",
+              "x": 5,
+              "y": 4,
+              "content": "Example Machines Ltd. · 12345 Sampletown",
+              "fontHeightMm": 3
+            },
+            {
+              "type": "line",
+              "id": "6f000003",
+              "name": "Separator",
+              "x": 1,
+              "y": 10,
+              "lengthMm": 98,
+              "thicknessMm": 0.4
+            },
+            {
+              "type": "text",
+              "id": "6f000004",
+              "name": "Type",
+              "x": 5,
+              "y": 13,
+              "content": "Type: {Type}",
+              "fontHeightMm": 4
+            },
+            {
+              "type": "text",
+              "id": "6f000005",
+              "name": "Serial",
+              "x": 5,
+              "y": 21,
+              "content": "S/N: {Serial}",
+              "fontHeightMm": 4
+            },
+            {
+              "type": "text",
+              "id": "6f000006",
+              "name": "Voltage",
+              "x": 5,
+              "y": 29,
+              "content": "{Voltage}",
+              "fontHeightMm": 3.5
+            },
+            {
+              "type": "text",
+              "id": "6f000007",
+              "name": "Power",
+              "x": 5,
+              "y": 36,
+              "content": "{Power}",
+              "fontHeightMm": 3.5
+            },
+            {
+              "type": "text",
+              "id": "6f000008",
+              "name": "Built",
+              "x": 5,
+              "y": 43,
+              "content": "Built: {Built}",
+              "fontHeightMm": 3
+            },
+            {
+              "type": "barcode",
+              "id": "6f000009",
+              "name": "Device QR",
+              "x": 70,
+              "y": 14,
+              "content": "{Type};{Serial}",
+              "symbology": "qrCode",
+              "moduleWidthDots": 4
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,580 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <!-- Chinesisch, vereinfacht (zh-Hans): maschinell vorübersetzt (Claude, 2026-11-27), Fachbegriffe nach docs/glossary.csv.
+       NOCH NICHT GEGENGELESEN – vor dem ersten öffentlichen Release liest ein Muttersprachler jede Zeile gegen.
+       Schlüssel und Platzhalter wie in der englischen Datei; LocalizationTests prüft beides. -->
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="App_Command_ChooseFolder" xml:space="preserve">
+    <value>选择文件夹</value>
+  </data>
+  <data name="App_Command_Close" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="App_Command_New" xml:space="preserve">
+    <value>新建</value>
+  </data>
+  <data name="App_Command_Open" xml:space="preserve">
+    <value>打开</value>
+  </data>
+  <data name="App_Command_Save" xml:space="preserve">
+    <value>保存</value>
+  </data>
+  <data name="App_Command_SaveAs" xml:space="preserve">
+    <value>另存为</value>
+  </data>
+  <data name="App_Demo_Description" xml:space="preserve">
+    <value>运输标签（演示）</value>
+  </data>
+  <data name="App_Demo_Heading" xml:space="preserve">
+    <value>运输标签</value>
+  </data>
+  <data name="App_Demo_PromptCode" xml:space="preserve">
+    <value>商品编号</value>
+  </data>
+  <data name="App_Demo_Serial" xml:space="preserve">
+    <value>序号</value>
+  </data>
+  <data name="App_Dialog_FolderTitle" xml:space="preserve">
+    <value>选择默认文件夹</value>
+  </data>
+  <data name="App_Dialog_No" xml:space="preserve">
+    <value>否</value>
+  </data>
+  <data name="App_Dialog_OpenTitle" xml:space="preserve">
+    <value>打开标签</value>
+  </data>
+  <data name="App_Dialog_SaveTitle" xml:space="preserve">
+    <value>保存标签</value>
+  </data>
+  <data name="App_Dialog_Yes" xml:space="preserve">
+    <value>是</value>
+  </data>
+  <data name="App_Document_DialogFailed" xml:space="preserve">
+    <value>无法打开文件对话框：{0}</value>
+  </data>
+  <data name="App_Document_DialogUnavailable" xml:space="preserve">
+    <value>没有可用的文件对话框。</value>
+  </data>
+  <data name="App_Document_NoLocalPath" xml:space="preserve">
+    <value>所选位置不是本地文件。</value>
+  </data>
+  <data name="App_Document_RecentMissing" xml:space="preserve">
+    <value>“{0}”已不存在，已从列表中删除。</value>
+  </data>
+  <data name="App_Document_Saved" xml:space="preserve">
+    <value>已保存：{0}</value>
+  </data>
+  <data name="App_Document_Untitled" xml:space="preserve">
+    <value>未命名</value>
+  </data>
+  <data name="App_FileType_Label" xml:space="preserve">
+    <value>Plakette 标签</value>
+  </data>
+  <data name="App_Main_CloseNotice" xml:space="preserve">
+    <value>关闭消息</value>
+  </data>
+  <data name="App_Main_DemoName" xml:space="preserve">
+    <value>Plakette · 演示</value>
+  </data>
+  <data name="App_Main_StatusTip" xml:space="preserve">
+    <value>当前打印机 – 单击以管理打印机</value>
+  </data>
+  <data name="App_Main_Tagline" xml:space="preserve">
+    <value>设计和打印标签</value>
+  </data>
+  <data name="App_Main_WindowTitle" xml:space="preserve">
+    <value>Plakette – {0}{1}</value>
+  </data>
+  <data name="App_Main_WindowTitleDemo" xml:space="preserve">
+    <value>Plakette – 演示 – {0}{1}</value>
+  </data>
+  <data name="App_Nav_Designer" xml:space="preserve">
+    <value>设计器</value>
+  </data>
+  <data name="App_Nav_Info" xml:space="preserve">
+    <value>关于</value>
+  </data>
+  <data name="App_Nav_Print" xml:space="preserve">
+    <value>打印</value>
+  </data>
+  <data name="App_Nav_Printers" xml:space="preserve">
+    <value>打印机</value>
+  </data>
+  <data name="App_Nav_Settings" xml:space="preserve">
+    <value>设置</value>
+  </data>
+  <data name="App_Nav_Start" xml:space="preserve">
+    <value>开始</value>
+  </data>
+  <data name="App_NoDisplay_HintSession" xml:space="preserve">
+    <value>请在图形会话中启动 Plakette。</value>
+  </data>
+  <data name="App_NoDisplay_HintWayland" xml:space="preserve">
+    <value>在 Wayland 下窗口需要 XWayland – 请在桌面会话中启用（sway：“xwayland enable”）。</value>
+  </data>
+  <data name="App_NoDisplay_Message" xml:space="preserve">
+    <value>Plakette 无法打开窗口：没有 X 服务器（{0}）。{1} 命令行也可以不用窗口：plakette --help</value>
+  </data>
+  <data name="App_NoDisplay_NotSet" xml:space="preserve">
+    <value>未设置 DISPLAY</value>
+  </data>
+  <data name="App_NoDisplay_Unreachable" xml:space="preserve">
+    <value>无法连接 DISPLAY={0}</value>
+  </data>
+  <data name="App_Notices_Missing" xml:space="preserve">
+    <value>此 Plakette 版本中缺少许可证文本。</value>
+  </data>
+  <data name="App_Notices_OpenFailed" xml:space="preserve">
+    <value>无法打开许可证文本：{0}</value>
+  </data>
+  <data name="App_Page_DesignerSubtitle" xml:space="preserve">
+    <value>在标签上排列文本、条码、线条和图像</value>
+  </data>
+  <data name="App_Page_InfoSubtitle" xml:space="preserve">
+    <value>版本、许可证和发布者</value>
+  </data>
+  <data name="App_Page_PrintSubtitle" xml:space="preserve">
+    <value>在标签打印机上打印标签（ZPL 及其他打印机语言、光栅），或另存为 ZPL 或 PDF</value>
+  </data>
+  <data name="App_Page_PrintersSubtitle" xml:space="preserve">
+    <value>以系统队列、网络打印机和文件作为目标</value>
+  </data>
+  <data name="App_Page_SettingsSubtitle" xml:space="preserve">
+    <value>语言、单位、网格和文件 – 更改立即生效</value>
+  </data>
+  <data name="App_Page_StartSubtitle" xml:space="preserve">
+    <value>新建标签或打开已有标签</value>
+  </data>
+  <data name="App_Platform_ThisSystem" xml:space="preserve">
+    <value>此系统</value>
+  </data>
+  <data name="App_Platform_WindowsWithoutSupport" xml:space="preserve">
+    <value>Windows（不含 Windows 支持的版本）</value>
+  </data>
+  <data name="App_Screenshots_Failed" xml:space="preserve">
+    <value>截图失败：{0}</value>
+  </data>
+  <data name="App_Screenshots_Start" xml:space="preserve">
+    <value>Plakette {0} – 截图保存到 {1}</value>
+  </data>
+  <data name="App_Screenshots_Written" xml:space="preserve">
+    <value>已写入 {0} 张图像。</value>
+  </data>
+  <data name="App_Screenshots_WrongSize" xml:space="preserve">
+    <value>窗口为 {0:0}×{1:0} 点，而不是 {2:0}×{3:0} 点 – 图像会变形。</value>
+  </data>
+  <data name="App_Shell_BrowserFailed" xml:space="preserve">
+    <value>无法打开浏览器：{0}</value>
+  </data>
+  <data name="App_Shell_FolderFailed" xml:space="preserve">
+    <value>无法打开文件夹：{0}</value>
+  </data>
+  <data name="App_Shell_OnlyHttpLinks" xml:space="preserve">
+    <value>只打开 http 和 https 链接。</value>
+  </data>
+  <data name="App_State_SettingsSaveFailed" xml:space="preserve">
+    <value>无法保存设置：{0}</value>
+  </data>
+  <data name="App_State_SettingsUnreadable" xml:space="preserve">
+    <value>无法读取设置（{0}）。将使用默认值；本次会话中不保存任何内容。</value>
+  </data>
+  <data name="App_Toggle_Off" xml:space="preserve">
+    <value>关</value>
+  </data>
+  <data name="App_Toggle_On" xml:space="preserve">
+    <value>开</value>
+  </data>
+  <data name="App_Ui_Failure" xml:space="preserve">
+    <value>{0}：{1}</value>
+  </data>
+  <data name="App_UnexpectedError" xml:space="preserve">
+    <value>意外错误：{0}</value>
+  </data>
+  <data name="App_Unit_Inch" xml:space="preserve">
+    <value>英寸</value>
+  </data>
+  <data name="App_Unit_Inches" xml:space="preserve">
+    <value>英寸</value>
+  </data>
+  <data name="App_Unit_Millimeter" xml:space="preserve">
+    <value>毫米</value>
+  </data>
+  <data name="App_Unit_Mm" xml:space="preserve">
+    <value>mm</value>
+  </data>
+  <data name="App_Unsaved_Cancel" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="App_Unsaved_Discard" xml:space="preserve">
+    <value>不保存</value>
+  </data>
+  <data name="App_Unsaved_Save" xml:space="preserve">
+    <value>保存</value>
+  </data>
+  <data name="App_Unsaved_Text" xml:space="preserve">
+    <value>是否保存对“{0}”的更改？</value>
+  </data>
+  <data name="App_Unsaved_Title" xml:space="preserve">
+    <value>未保存的更改</value>
+  </data>
+  <data name="Core_File_AccessDenied" xml:space="preserve">
+    <value>访问被拒绝 – 没有权限、文件为只读或已在其他程序中打开</value>
+  </data>
+  <data name="Core_File_DiskFull" xml:space="preserve">
+    <value>驱动器空间不足</value>
+  </data>
+  <data name="Core_File_DriveNotFound" xml:space="preserve">
+    <value>找不到驱动器</value>
+  </data>
+  <data name="Core_File_DriveNotReady" xml:space="preserve">
+    <value>驱动器未就绪（例如 U 盘已拔出）</value>
+  </data>
+  <data name="Core_File_FolderNotFound" xml:space="preserve">
+    <value>找不到文件夹</value>
+  </data>
+  <data name="Core_File_InvalidName" xml:space="preserve">
+    <value>文件或文件夹名称无效</value>
+  </data>
+  <data name="Core_File_InvalidPath" xml:space="preserve">
+    <value>路径无效</value>
+  </data>
+  <data name="Core_File_NetworkPathUnreachable" xml:space="preserve">
+    <value>无法访问网络路径</value>
+  </data>
+  <data name="Core_File_NoFolder" xml:space="preserve">
+    <value>“{0}”没有文件夹。</value>
+  </data>
+  <data name="Core_File_NotFound" xml:space="preserve">
+    <value>找不到文件</value>
+  </data>
+  <data name="Core_File_OpenElsewhere" xml:space="preserve">
+    <value>文件已在其他程序中打开</value>
+  </data>
+  <data name="Core_File_PathTooLong" xml:space="preserve">
+    <value>路径过长</value>
+  </data>
+  <data name="Core_File_TooLarge" xml:space="preserve">
+    <value>文件异常大（{0} MB）。</value>
+  </data>
+  <data name="Core_File_Truncated" xml:space="preserve">
+    <value>文件在读取时变短 – 可能有其他程序正在写入</value>
+  </data>
+  <data name="Core_File_WriteProtected" xml:space="preserve">
+    <value>驱动器处于写保护状态</value>
+  </data>
+  <data name="Core_Format_Empty" xml:space="preserve">
+    <value>文件为空。</value>
+  </data>
+  <data name="Core_Format_InvalidContent" xml:space="preserve">
+    <value>内容不是 Plakette 标签（{0}）。</value>
+  </data>
+  <data name="Core_Format_InvalidJson" xml:space="preserve">
+    <value>内容不是有效的 JSON（第 {0} 行）。</value>
+  </data>
+  <data name="Core_Format_LoadFailed" xml:space="preserve">
+    <value>无法打开“{0}”：{1}</value>
+  </data>
+  <data name="Core_Format_SaveFailed" xml:space="preserve">
+    <value>无法保存“{0}”：{1}</value>
+  </data>
+  <data name="Core_Format_TooNew" xml:space="preserve">
+    <value>该标签由较新版本的 Plakette 创建（格式版本 {0}，此版本最高可读取格式版本 {1}）。请更新 Plakette。</value>
+  </data>
+  <data name="Core_Platform_UnknownSystem" xml:space="preserve">
+    <value>未知系统</value>
+  </data>
+  <data name="Core_Settings_BackupBeforeSave" xml:space="preserve">
+    <value>{0} 下次保存前，会将其原样备份在旁边，名为“{1}.defekt-…”。</value>
+  </data>
+  <data name="Core_Settings_BackupCreated" xml:space="preserve">
+    <value>旧的已损坏设置文件已备份为“{0}”。</value>
+  </data>
+  <data name="Core_Settings_BackupFailed" xml:space="preserve">
+    <value>无法备份已损坏的设置文件（{0}）。为确保不丢失任何内容，未覆盖该文件 – 更改在关闭 Plakette 之前有效。</value>
+  </data>
+  <data name="Core_Settings_Broken" xml:space="preserve">
+    <value>设置文件“{0}”已损坏，未加载。将使用默认值；只有下次保存设置时才会替换该文件。</value>
+  </data>
+  <data name="Core_Settings_BrokenAtLine" xml:space="preserve">
+    <value>设置文件“{0}”已损坏（第 {1} 行出错），未加载。将使用默认值；只有下次保存设置时才会替换该文件。</value>
+  </data>
+  <data name="Core_Settings_DefaultUsedFor" xml:space="preserve">
+    <value>以下项目使用了默认值：{0}。</value>
+  </data>
+  <data name="Core_Settings_EntriesRemovedFrom" xml:space="preserve">
+    <value>已从以下项目中删除不可用的条目：{0}。</value>
+  </data>
+  <data name="Core_Settings_Field_DefaultPrinterId" xml:space="preserve">
+    <value>默认打印机</value>
+  </data>
+  <data name="Core_Settings_Field_GridMm" xml:space="preserve">
+    <value>网格大小</value>
+  </data>
+  <data name="Core_Settings_Field_Language" xml:space="preserve">
+    <value>语言</value>
+  </data>
+  <data name="Core_Settings_Field_LastFolder" xml:space="preserve">
+    <value>默认文件夹</value>
+  </data>
+  <data name="Core_Settings_Field_OpenLastOnStart" xml:space="preserve">
+    <value>启动时打开上次的标签</value>
+  </data>
+  <data name="Core_Settings_Field_Printers" xml:space="preserve">
+    <value>打印机</value>
+  </data>
+  <data name="Core_Settings_Field_RecentFiles" xml:space="preserve">
+    <value>最近使用的文件</value>
+  </data>
+  <data name="Core_Settings_Field_ShowGrid" xml:space="preserve">
+    <value>显示网格</value>
+  </data>
+  <data name="Core_Settings_Field_SnapToGrid" xml:space="preserve">
+    <value>对齐网格</value>
+  </data>
+  <data name="Core_Settings_Field_Unit" xml:space="preserve">
+    <value>度量单位</value>
+  </data>
+  <data name="Core_Settings_MessageAndNote" xml:space="preserve">
+    <value>{0}{1}</value>
+  </data>
+  <data name="Core_Settings_NoFreeFileName" xml:space="preserve">
+    <value>没有可用的文件名</value>
+  </data>
+  <data name="Core_Settings_ReadError" xml:space="preserve">
+    <value>无法读取“{0}”中的设置（{1}）。将使用默认值。</value>
+  </data>
+  <data name="Core_Settings_ReadableAgain" xml:space="preserve">
+    <value>设置文件又可以读取了 – 现在使用其中的设置。</value>
+  </data>
+  <data name="Core_Settings_ReadableAgainMerged" xml:space="preserve">
+    <value>设置文件又可以读取了：您的更改已与已保存的设置合并。</value>
+  </data>
+  <data name="Core_Settings_SaveError" xml:space="preserve">
+    <value>无法将设置保存到“{0}”（{1}）。</value>
+  </data>
+  <data name="Core_Settings_SaveFailedUntilExit" xml:space="preserve">
+    <value>{0} 更改在关闭 Plakette 之前有效。</value>
+  </data>
+  <data name="Core_Settings_SaveWhenReadable" xml:space="preserve">
+    <value>{0} 在文件重新可读之前不会保存任何内容 – 不会用默认值覆盖该文件。</value>
+  </data>
+  <data name="Core_Settings_SomeInvalid" xml:space="preserve">
+    <value>“{0}”中的部分设置无效。</value>
+  </data>
+  <data name="Core_Settings_StillUnreadable" xml:space="preserve">
+    <value>设置文件“{0}”仍无法读取 – 更改在关闭 Plakette 之前有效，并会在文件重新可读后立即保存。这样就不会用默认值覆盖任何内容。</value>
+  </data>
+  <data name="Core_Settings_StillUnreadableReason" xml:space="preserve">
+    <value>设置文件“{0}”仍无法读取 – 更改在关闭 Plakette 之前有效，并会在文件重新可读后立即保存。这样就不会用默认值覆盖任何内容。（{1}）</value>
+  </data>
+  <data name="Core_Template_EmptyName" xml:space="preserve">
+    <value>第 {0} 个字符处的占位符为空。</value>
+  </data>
+  <data name="Core_Template_InvalidName" xml:space="preserve">
+    <value>第 {1} 个字符处的“{0}”不是有效的变量名。</value>
+  </data>
+  <data name="Core_Template_StrayClose" xml:space="preserve">
+    <value>第 {0} 个字符处的右大括号没有对应的左大括号（作为文本时请写两个）。</value>
+  </data>
+  <data name="Core_Template_Unclosed" xml:space="preserve">
+    <value>第 {0} 个字符处的大括号未闭合。</value>
+  </data>
+  <data name="Core_Template_UnknownName" xml:space="preserve">
+    <value>未知变量“{0}”。</value>
+  </data>
+  <data name="Language_MachineTranslated" xml:space="preserve">
+    <value>{0}（机器翻译）</value>
+  </data>
+  <data name="Language_System" xml:space="preserve">
+    <value>系统语言</value>
+  </data>
+  <data name="Data_Variable_NameEmpty" xml:space="preserve">
+    <value>有一个变量没有名称。</value>
+  </data>
+  <data name="Data_Variable_NameInvalid" xml:space="preserve">
+    <value>“{0}”不是有效的变量名：必须以字母或下划线开头，后接字母、数字或下划线，最多 {1} 个字符。</value>
+  </data>
+  <data name="Data_Variable_NameDuplicate" xml:space="preserve">
+    <value>变量名“{0}”出现了多次（不区分大小写）。</value>
+  </data>
+  <data name="Data_Prompt_Required" xml:space="preserve">
+    <value>“{0}”必须输入。</value>
+  </data>
+  <data name="Data_Prompt_TooLong" xml:space="preserve">
+    <value>“{0}”的输入有 {1} 个字符，最多允许 {2} 个。</value>
+  </data>
+  <data name="Data_Prompt_DigitsOnly" xml:space="preserve">
+    <value>“{0}”的输入只能包含数字 0–9。</value>
+  </data>
+  <data name="Data_Prompt_AlphanumericOnly" xml:space="preserve">
+    <value>“{0}”的输入只能包含字母和数字 0–9。</value>
+  </data>
+  <data name="Data_Prompt_MaxLengthInvalid" xml:space="preserve">
+    <value>“{0}”：最大长度必须在 1 到 {1} 之间。</value>
+  </data>
+  <data name="Data_Counter_StepZero" xml:space="preserve">
+    <value>计数器“{0}”：步长不能为 0。</value>
+  </data>
+  <data name="Data_Counter_RepeatInvalid" xml:space="preserve">
+    <value>计数器“{0}”：每个值必须至少用于 1 个标签。</value>
+  </data>
+  <data name="Data_Counter_DigitsInvalid" xml:space="preserve">
+    <value>计数器“{0}”：位数必须在 0 到 {1} 之间。</value>
+  </data>
+  <data name="Data_Counter_Overflow" xml:space="preserve">
+    <value>计数器“{0}”在第 {1} 个标签处超出数值范围。</value>
+  </data>
+  <data name="Data_Date_OffsetInvalid" xml:space="preserve">
+    <value>日期“{0}”：偏移必须在 −{1} 到 {1} 天之间。</value>
+  </data>
+  <data name="Data_Date_FormatInvalid" xml:space="preserve">
+    <value>日期“{0}”：格式“{1}”无效。</value>
+  </data>
+  <data name="Data_Date_OutOfRange" xml:space="preserve">
+    <value>日期“{0}”：偏移后的日期超出支持的范围。</value>
+  </data>
+  <data name="Data_Item_ContentError" xml:space="preserve">
+    <value>对象“{0}”：{1}</value>
+  </data>
+  <data name="Core_Format_DetailAt" xml:space="preserve">
+    <value>{0} 处的值不符合预期</value>
+  </data>
+  <data name="Core_Format_DetailStructure" xml:space="preserve">
+    <value>结构不符合预期</value>
+  </data>
+  <data name="Data_SourceNotYetSupported" xml:space="preserve">
+    <value>此版本尚不能计算数据源“{0}”（{1}）。</value>
+  </data>
+  <data name="Data_PropertyNotYetSupported" xml:space="preserve">
+    <value>变量“{0}”：此版本尚不能计算属性“{1}”。</value>
+  </data>
+  <data name="Data_Kind_Global" xml:space="preserve">
+    <value>全局变量</value>
+  </data>
+  <data name="Data_Kind_Function" xml:space="preserve">
+    <value>函数</value>
+  </data>
+  <data name="Data_Kind_DatabaseField" xml:space="preserve">
+    <value>数据库字段</value>
+  </data>
+  <data name="Data_Condition_FormulaNotYetSupported" xml:space="preserve">
+    <value>此版本尚不能计算带公式的条件。</value>
+  </data>
+  <data name="Data_Condition_OperatorUnknown" xml:space="preserve">
+    <value>条件的比较方式未知。</value>
+  </data>
+  <data name="Core_Module_LoadFailed" xml:space="preserve">
+    <value>无法加载模块“{0}”（{1}）。</value>
+  </data>
+  <data name="Core_Module_NoEntryPoint" xml:space="preserve">
+    <value>“{0}”不包含 Plakette 模块。</value>
+  </data>
+  <data name="Core_Module_RegisterFailed" xml:space="preserve">
+    <value>无法启动模块“{0}”（{1}）。</value>
+  </data>
+  <data name="Core_Import_NoImporter" xml:space="preserve">
+    <value>没有已安装的模块能够读取“{0}”。</value>
+  </data>
+  <data name="Core_Import_TooLarge" xml:space="preserve">
+    <value>“{0}”大于 {1} MiB，不予读取。</value>
+  </data>
+  <data name="Core_Import_Failed" xml:space="preserve">
+    <value>无法导入“{0}”：{1}</value>
+  </data>
+  <data name="Core_Import_TargetExists" xml:space="preserve">
+    <value>“{0}”已存在，未覆盖。</value>
+  </data>
+  <data name="Core_Import_Outcome_Taken" xml:space="preserve">
+    <value>已采用</value>
+  </data>
+  <data name="Core_Import_Outcome_Approximated" xml:space="preserve">
+    <value>近似</value>
+  </data>
+  <data name="Core_Import_Outcome_Missing" xml:space="preserve">
+    <value>未采用</value>
+  </data>
+  <data name="Core_Import_Entry" xml:space="preserve">
+    <value>{0}：{1}</value>
+  </data>
+  <data name="Core_Import_EntryAt" xml:space="preserve">
+    <value>{0} – {1}：{2}</value>
+  </data>
+  <data name="Core_Validate_ReferenceUnknown" xml:space="preserve">
+    <value>“{0}”引用了不存在的“{1}”。</value>
+  </data>
+  <data name="Core_Validate_PageDuplicate" xml:space="preserve">
+    <value>页面“{0}”的角色和面与另一页面相同。</value>
+  </data>
+  <data name="Core_Validate_NameDuplicate" xml:space="preserve">
+    <value>名称“{0}”被多次使用（变量、函数和数据库共用名称）。</value>
+  </data>
+  <data name="Core_Validate_Required" xml:space="preserve">
+    <value>“{0}”：缺少“{1}”。</value>
+  </data>
+  <data name="Core_Validate_Cycle" xml:space="preserve">
+    <value>“{0}”循环依赖于自身（{1}）。</value>
+  </data>
+  <data name="Core_Validate_DivideByZero" xml:space="preserve">
+    <value>函数“{0}”：除以 0。</value>
+  </data>
+  <data name="Core_Validate_Secret" xml:space="preserve">
+    <value>数据库“{0}”：参数“{1}”看起来是机密信息；密码不应保存在文件中。</value>
+  </data>
+  <data name="Core_Validate_Reconnect" xml:space="preserve">
+    <value>数据库“{0}”需要重新连接。</value>
+  </data>
+  <data name="Core_Validate_AssetMismatch" xml:space="preserve">
+    <value>嵌入文件“{0}”的标识与其数据不符。</value>
+  </data>
+  <data name="Core_Validate_NoStyle" xml:space="preserve">
+    <value>“{0}”：轮廓和填充均为“无”，对象不可见。</value>
+  </data>
+  <data name="Core_Validate_ItemNameDuplicate" xml:space="preserve">
+    <value>有多个对象名为“{0}”；按名称查找对象的命令使用第一个。</value>
+  </data>
+  <data name="Core_Path_Device" xml:space="preserve">
+    <value>“{0}”是设备而不是文件；Plakette 不读取它。</value>
+  </data>
+  <data name="Core_Path_RemoteBlocked" xml:space="preserve">
+    <value>文件位于另一台计算机（{0}）上。只有在您确认后 Plakette 才会打开它（访问可能会将您的 Windows 登录信息发送到该计算机）。</value>
+  </data>
+  <data name="Core_Path_RemoteDenied" xml:space="preserve">
+    <value>文件位于另一台计算机（{0}）上；设置“files.remote”不允许这样做。</value>
+  </data>
+  <data name="Core_Path_RemoteNotInPreview" xml:space="preserve">
+    <value>另一台计算机（{0}）上的文件：不会为缩略图打开。</value>
+  </data>
+  <data name="App_RemoteFiles_Title" xml:space="preserve">
+    <value>其他计算机上的文件</value>
+  </data>
+  <data name="App_RemoteFiles_Text" xml:space="preserve">
+    <value>此文件引用了其他计算机上的文件：
+{0}
+
+打开它们可能会将您的 Windows 登录信息发送到这些计算机。只有在您信任该文件和这些计算机时才允许。
+
+在本次会话中打开这些计算机上的文件？</value>
+  </data>
+  <data name="Core_Import_ModuleMissing" xml:space="preserve">
+    <value>暂时无法打开“{0}”：{1}</value>
+  </data>
+  <data name="Core_Import_NotRecognized" xml:space="preserve">
+    <value>“{0}”的扩展名已知，但 {1} 无法将其内容识别为该格式的标签。</value>
+  </data>
+  <data name="Core_Import_NotRecognizedAny" xml:space="preserve">
+    <value>“{0}”的扩展名已知，但以下导入均无法将其内容识别为标签：{1}。</value>
+  </data>
+  <data name="App_FileType_ModuleMissing" xml:space="preserve">
+    <value>其他标签软件的模板（{0}）– 需要导入模块</value>
+  </data>
+  <data name="Core_Import_ModuleHint" xml:space="preserve">
+    <value>{0} 文件是其他标签软件的模板，需要可选的导入模块。该模块不包含在标准安装包中，可向 ICT Baden GmbH 获取（ict-baden.de）；请将模块文件（Plakette.Import.*.dll）复制到程序文件夹并重新启动 Plakette。</value>
+  </data>
+  <data name="App_Command_More" xml:space="preserve">
+    <value>更多命令</value>
+  </data>
+</root>

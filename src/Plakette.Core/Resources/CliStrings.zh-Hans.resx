@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <!-- Chinesisch, vereinfacht (zh-Hans): maschinell vorübersetzt (Claude, 2026-11-27), Fachbegriffe nach docs/glossary.csv.
+       NOCH NICHT GEGENGELESEN – vor dem ersten öffentlichen Release liest ein Muttersprachler jede Zeile gegen.
+       Schlüssel und Platzhalter wie in der englischen Datei; LocalizationTests prüft beides. -->
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Cli_Cancelled" xml:space="preserve">
+    <value>已取消。</value>
+  </data>
+  <data name="Cli_Error" xml:space="preserve">
+    <value>错误：{0}</value>
+  </data>
+  <data name="Cli_Help" xml:space="preserve">
+    <value>Plakette {0} – 设计标签并在标签打印机上打印
+
+用法：
+  {1}
+      启动界面
+  {1} &lt;文件.plakette&gt;
+      打开标签
+  {1} --demo
+      使用演示标签和演示打印机（文件）
+  {1} --screenshots &lt;文件夹&gt; [--theme light|dark|both]
+      所有页面的图像，无需屏幕
+  {1} --print-station [文件.plakette]
+      打印站：选择模板、扫描、打印 (F9) 和重新打印 (F10)
+  {1} --read-only …
+      本次运行为只读模式：可打印和预览，但不保存任何内容
+  {1} print &lt;文件.plakette&gt; [目标] [选项]
+      打印标签；目标（最多一个，否则使用设置中的默认打印机）：
+        --printer &lt;名称&gt;          在 Plakette 中设置的打印机（名称或标识）
+        --network &lt;主机[:端口]&gt;   网络打印机（未指定端口时为 9100）
+        --file &lt;目标.zpl&gt;         将 ZPL 写入文件
+  {1} convert &lt;文件.plakette&gt; &lt;输出.zpl&gt; [选项]
+      将标签转换为 ZPL；输出为“-”时将 ZPL 写入 stdout（不显示成功消息）
+      ZPL 含非 ASCII 字符时，在 PowerShell 中最好指定输出文件：PowerShell 可能会重新编码“-”的字节
+  {1} --version
+      版本
+  {1} --help
+      本帮助
+
+print 和 convert 的选项：
+  --quantity &lt;n&gt;            不同标签的数量（1–{2}，默认 1）；计数器随之递增
+  --copies &lt;n&gt;              每个标签的份数（1–{3}，默认 1）
+  --var &lt;名称&gt;=&lt;值&gt;         输入提示的值（可重复）；未指定时使用其默认值
+  --start &lt;计数器&gt;=&lt;n&gt;      打印时询问起始值的计数器的起始值（可重复）
+  --no-status-check         发送前不查询网络打印机的状态
+
+示例：
+  {1} print versand.plakette --printer Lager --quantity 10 --var Kunde="Muster AG"
+
+德语和英语关键字都可以使用：drucken/print、umwandeln/convert、--drucker/--printer、--netzwerk/--network、--datei/--file、--menge/--quantity、--kopien/--copies、--hilfe/--help、hell|dunkel|beide/light|dark|both。“--quantity=10”与“--quantity 10”效果相同。
+退出代码：0 = 完成，1 = 部分完成（例如已发送，但打印机报告错误），2 = 已找到（检查、比较），3 = 错误或已取消（Ctrl+C；再按一次 Ctrl+C 立即退出），4 = 被拒绝（操作员模式、策略、审批锁定）。</value>
+  </data>
+  <data name="Cli_HelpHint" xml:space="preserve">
+    <value>帮助：{0} --help</value>
+  </data>
+  <data name="Cli_StandsAlone" xml:space="preserve">
+    <value>“{0}”不能带其他参数：{1} {0}</value>
+  </data>
+  <data name="Cli_UnknownCommand" xml:space="preserve">
+    <value>未知命令“{0}”。</value>
+  </data>
+  <data name="Cli_UsageScreenshots" xml:space="preserve">
+    <value>用法：{0} --screenshots &lt;文件夹&gt; [--theme light|dark|both]</value>
+  </data>
+  <data name="Cli_VersionLine" xml:space="preserve">
+    <value>Plakette {0} · .NET {1}</value>
+  </data>
+  <data name="Cli_VersionLineBuild" xml:space="preserve">
+    <value>Plakette {0} · 构建 {1} · .NET {2}</value>
+  </data>
+  <data name="Cli_UsagePrint" xml:space="preserve">
+    <value>用法：{0} print &lt;文件.plakette&gt; [--printer &lt;名称&gt; | --network &lt;主机[:端口]&gt; | --file &lt;目标.zpl&gt;] [--quantity &lt;n&gt;] [--copies &lt;n&gt;] [--var &lt;名称&gt;=&lt;值&gt;]… [--start &lt;计数器&gt;=&lt;n&gt;]…</value>
+  </data>
+  <data name="Cli_UsageConvert" xml:space="preserve">
+    <value>用法：{0} convert &lt;文件.plakette&gt; &lt;输出.zpl|-&gt; [--quantity &lt;n&gt;] [--copies &lt;n&gt;] [--var &lt;名称&gt;=&lt;值&gt;]… [--start &lt;计数器&gt;=&lt;n&gt;]…</value>
+  </data>
+  <data name="Cli_UnknownOption" xml:space="preserve">
+    <value>“{1}”的未知选项“{0}”。</value>
+  </data>
+  <data name="Cli_MissingValue" xml:space="preserve">
+    <value>“{0}”缺少值。</value>
+  </data>
+  <data name="Cli_DuplicateOption" xml:space="preserve">
+    <value>“{0}”被指定了多次。</value>
+  </data>
+  <data name="Cli_OneTarget" xml:space="preserve">
+    <value>只能指定一个目标：--printer、--network 或 --file。</value>
+  </data>
+  <data name="Cli_NoLabelFile" xml:space="preserve">
+    <value>缺少标签文件（.plakette）。</value>
+  </data>
+  <data name="Cli_NoOutputFile" xml:space="preserve">
+    <value>缺少输出文件（.zpl，或用“-”表示 stdout）。</value>
+  </data>
+  <data name="Cli_UnexpectedArgument" xml:space="preserve">
+    <value>意外的参数“{0}”。</value>
+  </data>
+  <data name="Cli_InvalidPath" xml:space="preserve">
+    <value>“{0}”不是有效的路径。</value>
+  </data>
+  <data name="Cli_NumberOutOfRange" xml:space="preserve">
+    <value>{0} 必须是 {2} 到 {3} 之间的整数，而不是“{1}”。</value>
+  </data>
+  <data name="Cli_AssignmentNeedsEquals" xml:space="preserve">
+    <value>{0} 后的“{1}”没有“=”——应为 名称=值。</value>
+  </data>
+  <data name="Cli_AssignmentNeedsName" xml:space="preserve">
+    <value>{0} 后的“{1}”：“=”前缺少名称。</value>
+  </data>
+  <data name="Cli_AssignmentDuplicate" xml:space="preserve">
+    <value>{0} 为“{1}”指定了多个值。</value>
+  </data>
+  <data name="Cli_StartNotNumber" xml:space="preserve">
+    <value>计数器“{0}”的起始值“{1}”不是整数。</value>
+  </data>
+  <data name="Cli_InvalidNetworkAddress" xml:space="preserve">
+    <value>“{0}”不是有效的网络地址（主机或 主机:端口，端口 1–65535）。</value>
+  </data>
+  <data name="Cli_OutputIsLabel" xml:space="preserve">
+    <value>不能将 ZPL 写入标签文件本身（“{0}”）。</value>
+  </data>
+  <data name="Cli_VarUnknown" xml:space="preserve">
+    <value>标签中没有输入提示“{0}”。输入提示：{1}。</value>
+  </data>
+  <data name="Cli_VarUnknownNoPrompts" xml:space="preserve">
+    <value>标签中没有输入提示“{0}”——它不要求任何输入。</value>
+  </data>
+  <data name="Cli_VarIsCounter" xml:space="preserve">
+    <value>“{0}”是计数器，不是输入提示——请用 --start {0}=&lt;n&gt; 设置其起始值。</value>
+  </data>
+  <data name="Cli_VarIsDateTime" xml:space="preserve">
+    <value>“{0}”是日期/时间，不是输入提示——其值在打印时生成。</value>
+  </data>
+  <data name="Cli_StartUnknown" xml:space="preserve">
+    <value>标签中没有计数器“{0}”。计数器：{1}。</value>
+  </data>
+  <data name="Cli_StartUnknownNoCounters" xml:space="preserve">
+    <value>标签中没有计数器“{0}”——它没有任何计数器。</value>
+  </data>
+  <data name="Cli_StartNotCounter" xml:space="preserve">
+    <value>“{0}”不是计数器——只有计数器才有起始值。</value>
+  </data>
+  <data name="Cli_StartFixed" xml:space="preserve">
+    <value>计数器“{0}”的起始值是固定的（{1}）；--start 仅适用于设置为“打印时询问起始值”的计数器。</value>
+  </data>
+  <data name="Cli_NoPrinter" xml:space="preserve">
+    <value>尚未设置打印机：请在“打印机”页面设置一台，或指定 --printer、--network 或 --file。</value>
+  </data>
+  <data name="Cli_PrinterUnknown" xml:space="preserve">
+    <value>Plakette 中未设置打印机“{0}”。已设置：{1}。</value>
+  </data>
+  <data name="Cli_PrinterUnknownNoPrinters" xml:space="preserve">
+    <value>Plakette 中未设置打印机“{0}”——“打印机”页面中尚未设置任何打印机。</value>
+  </data>
+  <data name="Cli_PrinterAmbiguous" xml:space="preserve">
+    <value>“{0}”与多台打印机匹配（{1}）——请指定标识。</value>
+  </data>
+  <data name="Cli_PrinterEntry" xml:space="preserve">
+    <value>“{0}”（标识 {1}）</value>
+  </data>
+  <data name="Cli_ListSeparator" xml:space="preserve">
+    <value>、</value>
+  </data>
+  <data name="Cli_Note" xml:space="preserve">
+    <value>提示：{0}</value>
+  </data>
+  <data name="Cli_DpiMismatch" xml:space="preserve">
+    <value>标签按 {0} dpi 创建，打印机“{1}”为 {2} dpi——将以 {0} dpi 打印。</value>
+  </data>
+  <data name="Cli_NotPrinted" xml:space="preserve">
+    <value>未打印任何内容：</value>
+  </data>
+  <data name="Cli_NotConverted" xml:space="preserve">
+    <value>未写入任何 ZPL：</value>
+  </data>
+  <data name="Cli_VarHint" xml:space="preserve">
+    <value>输入提示的值：--var &lt;名称&gt;=&lt;值&gt;</value>
+  </data>
+  <data name="Cli_Converted" xml:space="preserve">
+    <value>已将 {0} 个标签以 ZPL 格式保存到“{1}”。</value>
+  </data>
+  <data name="Cli_AtLabel" xml:space="preserve">
+    <value>第 {0} 个标签：{1}</value>
+  </data>
+  <data name="Cli_PrinterFileIsLabel" xml:space="preserve">
+    <value>打印机“{0}”会写入标签文件本身（“{1}”）——请在“打印机”页面为其选择其他文件，或用 --file 指定目标。</value>
+  </data>
+  <data name="Cli_FileDashNotStdout" xml:space="preserve">
+    <value>--file 不接受“-”：要将 ZPL 写入 stdout，请使用“{0} convert &lt;文件.plakette&gt; -”。</value>
+  </data>
+  <data name="Cli_OutputIsLabelFile" xml:space="preserve">
+    <value>ZPL 绝不会写入 .plakette 标签文件（“{0}”）——请选择扩展名为 .zpl 的文件。</value>
+  </data>
+  <data name="Cli_PrinterFileIsLabelFile" xml:space="preserve">
+    <value>打印机“{0}”会写入 .plakette 标签文件（“{1}”）——请在“打印机”页面为其选择 .zpl 文件，或用 --file 指定目标。</value>
+  </data>
+  <data name="Cli_CustomZplNeedsOption" xml:space="preserve">
+    <value>{0}
+文件中的自定义打印机命令仅在使用 --allow-custom-zpl（--eigene-zpl-erlauben）时发送。</value>
+  </data>
+  <data name="Cli_PermanentNeedsOption" xml:space="preserve">
+    <value>{0}：仅在使用 --allow-permanent（--dauerhaft-erlauben）时。</value>
+  </data>
+  <data name="Cli_Warning" xml:space="preserve">
+    <value>警告：{0}</value>
+  </data>
+</root>

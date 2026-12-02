@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="PtRaster_Language" xml:space="preserve">
+    <value>Brother P-touch-Raster</value>
+  </data>
+  <data name="PtRaster_FileType" xml:space="preserve">
+    <value>Brother-P-touch-Rasterdatei</value>
+  </data>
+  <data name="PtRaster_Profile_P710bt" xml:space="preserve">
+    <value>Brother PT-P710BT, Bänder 6–24 mm</value>
+  </data>
+  <data name="PtRaster_Profile_Hint" xml:space="preserve">
+    <value>Rastermodus, immer 180 dpi (die Auflösung des Etiketts zählt nur für Druckerschriften und Füllmuster). Die Etikettenhöhe ist die Bandbreite (TZe 6, 9, 12, 18 oder 24 mm), die Etikettenbreite die Länge entlang des Bandes (5 bis 400 mm). Die Ränder des Bandes und je 2 mm am Anfang und Ende jedes Etiketts sind nicht druckbar; ein Etikett unter 24,5 mm kommt auf einem 24,5 mm langen Stück. Schneidet nach jedem Etikett oder am Ende des Auftrags. Statusabfrage (Band, Fehler) nur beim direkten Senden über USB.</value>
+  </data>
+  <data name="PtRaster_Error_Setting" xml:space="preserve">
+    <value>Etikett: Die Einstellung „{0}“ wird bei Brother P-touch-Raster nicht gedruckt: {1}</value>
+  </data>
+  <data name="PtRaster_Reason_Dpi" xml:space="preserve">
+    <value>{1} dpi ist keine Auflösung für Etiketten ({2} dpi); Brother P-touch druckt immer mit {0} dpi.</value>
+  </data>
+  <data name="PtRaster_Reason_Media" xml:space="preserve">
+    <value>P-touch-Bänder sind Endlosmaterial; die Materialart auf Endlosmaterial stellen.</value>
+  </data>
+  <data name="PtRaster_Reason_Darkness" xml:space="preserve">
+    <value>Die Raster-Befehle kennen keine Schwärzung; die Schwärzung bei der Druckereinstellung lassen.</value>
+  </data>
+  <data name="PtRaster_Reason_Speed" xml:space="preserve">
+    <value>Die Raster-Befehle kennen keine Druckgeschwindigkeit; die Druckgeschwindigkeit bei der Druckereinstellung lassen.</value>
+  </data>
+  <data name="PtRaster_Reason_Tape" xml:space="preserve">
+    <value>Die Etikettenhöhe {0} mm passt zu keinem Band. Bei Brother P-touch ist die Etikettenhöhe die Bandbreite: {1}.</value>
+  </data>
+  <data name="PtRaster_Reason_Length" xml:space="preserve">
+    <value>Ein Etikett auf P-touch-Band muss {0} bis {1} mm lang sein; seine Länge ist die Etikettenbreite (Etikett: {2} mm).</value>
+  </data>
+  <data name="PtRaster_Reason_CutMode" xml:space="preserve">
+    <value>Brother PT-P710BT schneidet nur nach jedem Etikett oder am Ende des Auftrags.</value>
+  </data>
+  <data name="PtRaster_Reason_CutCount" xml:space="preserve">
+    <value>Brother PT-P710BT kann nicht nach je {0} Etiketten schneiden, nur nach jedem Etikett (1).</value>
+  </data>
+  <data name="PtRaster_Reason_CutCondition" xml:space="preserve">
+    <value>Brother P-touch kann nicht abhängig von einer Bedingung schneiden.</value>
+  </data>
+  <data name="PtRaster_Tape" xml:space="preserve">
+    <value>{0}-mm-Band</value>
+  </data>
+  <data name="PtRaster_Error_Margin" xml:space="preserve">
+    <value>Brother P-touch-Raster: Etwas Schwarzes liegt im nicht druckbaren Rand ({0}, bei {1} mm von links und {2} mm von oben). Gedruckt werden nur {3} bis {4} mm entlang und {5} bis {6} mm quer zum Etikett; den Inhalt nach innen verschieben.</value>
+  </data>
+  <data name="PtRaster_Error_OffsetOutside" xml:space="preserve">
+    <value>Brother P-touch-Raster: Der Versatz ({1} mm rechts, {2} mm unten) schiebt den ganzen Druckbereich von {0} vom Etikett, sodass nichts auf dem Etikett gedruckt werden kann. „Versatz rechts“ oder „Versatz unten“ in der Einrichtung des Etiketts verkleinern.</value>
+  </data>
+  <data name="PtRaster_Ui_TestTape" xml:space="preserve">
+    <value>Band des Testetiketts</value>
+  </data>
+  <data name="PtRaster_Ui_TestTapeTip" xml:space="preserve">
+    <value>Breite des eingelegten Bandes; das Testetikett wird dafür angelegt. Ob der Drucker ein anderes Band ablehnt, ist noch nicht geprüft – dieses Band vor dem Testdruck einlegen.</value>
+  </data>
+  <data name="PtRaster_Ui_TestTip" xml:space="preserve">
+    <value>Sendet ein Testetikett ({0} mm auf {1}, {2} dpi) an diesen Drucker; vorher dieses Band einlegen</value>
+  </data>
+  <data name="PtRaster_Usb_Media_Laminated" xml:space="preserve">
+    <value>laminiert</value>
+  </data>
+  <data name="PtRaster_Usb_Media_NonLaminated" xml:space="preserve">
+    <value>nicht laminiert</value>
+  </data>
+  <data name="PtRaster_Usb_Media_HeatShrink21" xml:space="preserve">
+    <value>Schrumpfschlauch 2:1</value>
+  </data>
+  <data name="PtRaster_Usb_Media_HeatShrink31" xml:space="preserve">
+    <value>Schrumpfschlauch 3:1</value>
+  </data>
+  <data name="PtRaster_Usb_Media_Unknown" xml:space="preserve">
+    <value>unbekannte Bandart ({0})</value>
+  </data>
+  <data name="PtRaster_Usb_Color_White" xml:space="preserve">
+    <value>weiß</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Other" xml:space="preserve">
+    <value>andere Farbe</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Clear" xml:space="preserve">
+    <value>transparent</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Red" xml:space="preserve">
+    <value>rot</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Blue" xml:space="preserve">
+    <value>blau</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Yellow" xml:space="preserve">
+    <value>gelb</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Green" xml:space="preserve">
+    <value>grün</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Black" xml:space="preserve">
+    <value>schwarz</value>
+  </data>
+  <data name="PtRaster_Usb_Color_ClearWhiteText" xml:space="preserve">
+    <value>transparent (weiße Schrift)</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Gold" xml:space="preserve">
+    <value>gold</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Silver" xml:space="preserve">
+    <value>silber</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Orange" xml:space="preserve">
+    <value>orange</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Pink" xml:space="preserve">
+    <value>rosa</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Gray" xml:space="preserve">
+    <value>hellgrau</value>
+  </data>
+  <data name="PtRaster_Usb_Color_LimeGreen" xml:space="preserve">
+    <value>hellgrün</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Cleaning" xml:space="preserve">
+    <value>Reinigungsband</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Stencil" xml:space="preserve">
+    <value>Schablonenband</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Incompatible" xml:space="preserve">
+    <value>nicht unterstützt</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Unknown" xml:space="preserve">
+    <value>unbekannt ({0})</value>
+  </data>
+  <data name="PtRaster_Usb_Style_Matte" xml:space="preserve">
+    <value>{0}, matt</value>
+  </data>
+  <data name="PtRaster_Usb_Style_Satin" xml:space="preserve">
+    <value>{0}, satiniert</value>
+  </data>
+  <data name="PtRaster_Usb_Style_Fluorescent" xml:space="preserve">
+    <value>{0}, fluoreszierend</value>
+  </data>
+  <data name="PtRaster_Usb_Style_HeatShrink" xml:space="preserve">
+    <value>{0} (Schrumpfschlauch)</value>
+  </data>
+  <data name="PtRaster_Usb_Style_FlexId" xml:space="preserve">
+    <value>{0} (Flexi-Band)</value>
+  </data>
+  <data name="PtRaster_Usb_Error_NoMedia" xml:space="preserve">
+    <value>kein Band eingelegt</value>
+  </data>
+  <data name="PtRaster_Usb_Error_CutterJam" xml:space="preserve">
+    <value>Schneidwerk blockiert</value>
+  </data>
+  <data name="PtRaster_Usb_Error_WeakBatteries" xml:space="preserve">
+    <value>Akku bzw. Batterien schwach</value>
+  </data>
+  <data name="PtRaster_Usb_Error_HighVoltage" xml:space="preserve">
+    <value>falsches Netzteil (Spannung zu hoch)</value>
+  </data>
+  <data name="PtRaster_Usb_Error_WrongMedia" xml:space="preserve">
+    <value>falsches Band – Band wechseln</value>
+  </data>
+  <data name="PtRaster_Usb_Error_CoverOpen" xml:space="preserve">
+    <value>Deckel offen</value>
+  </data>
+  <data name="PtRaster_Usb_Error_Overheating" xml:space="preserve">
+    <value>überhitzt</value>
+  </data>
+  <data name="PtRaster_Usb_Error_Other" xml:space="preserve">
+    <value>Fehlercode {0}</value>
+  </data>
+  <data name="PtRaster_Usb_Error_Incompatible" xml:space="preserve">
+    <value>Band nicht unterstützt</value>
+  </data>
+  <data name="PtRaster_Usb_Error_TurnedOff" xml:space="preserve">
+    <value>Drucker wurde ausgeschaltet</value>
+  </data>
+  <data name="PtRaster_Usb_Error_DuringPrint" xml:space="preserve">
+    <value>Fehler beim Drucken</value>
+  </data>
+  <data name="PtRaster_Usb_PrinterError" xml:space="preserve">
+    <value>Der P-touch-Drucker „{0}“ meldet: {1}. Es wurde nichts gedruckt.</value>
+  </data>
+  <data name="PtRaster_Usb_WrongTape" xml:space="preserve">
+    <value>Im P-touch-Drucker „{0}“ liegt ein {1}, das Etikett braucht aber ein {2}. Dieses Band einlegen oder das Etikett auf das eingelegte Band umstellen. Es wurde nichts gedruckt.</value>
+  </data>
+  <data name="PtRaster_Usb_NotFound" xml:space="preserve">
+    <value>Der P-touch-Drucker „{0}“ wurde am USB-Anschluss {1} nicht gefunden. Ist er eingeschaltet und mit dem USB-Kabel verbunden? Es wurde nichts gedruckt.</value>
+  </data>
+  <data name="PtRaster_Usb_UnknownDevice" xml:space="preserve">
+    <value>Am USB-Anschluss {1} von „{0}“ hängt ein Gerät, das Plakette nicht als P-touch-Drucker kennt (Hersteller {2}, Produkt {3}); es wurde nichts gesendet. Direkt sendet Plakette nur an den Brother PT-P710BT. Auf der Druckerkarte „Direkt über USB senden“ ausschalten, um über die Windows-Warteschlange zu drucken.</value>
+  </data>
+  <data name="PtRaster_Usb_Busy" xml:space="preserve">
+    <value>Der P-touch-Drucker „{0}“ am USB-Anschluss {1} lässt sich nicht öffnen: {2} Druckt gerade ein anderes Programm oder die Windows-Warteschlange darauf? Es wurde nichts gedruckt.</value>
+  </data>
+  <data name="PtRaster_Usb_NoAnswer" xml:space="preserve">
+    <value>Der P-touch-Drucker „{0}“ hat auf die Statusabfrage über USB nicht geantwortet. Ist er eingeschaltet? Es wurde nichts gedruckt.</value>
+  </data>
+  <data name="PtRaster_Usb_Unreadable" xml:space="preserve">
+    <value>Der P-touch-Drucker „{0}“ hat eine Antwort gesendet, die Plakette nicht lesen kann ({1}). Es wurde nichts gedruckt.</value>
+  </data>
+  <data name="PtRaster_Usb_WriteTimeout" xml:space="preserve">
+    <value>Der P-touch-Drucker „{0}“ hat die Daten nicht innerhalb von {1} Sekunden angenommen; der Auftrag wurde abgebrochen.</value>
+  </data>
+  <data name="PtRaster_Usb_WriteFailed" xml:space="preserve">
+    <value>Senden an den P-touch-Drucker „{0}“ über USB gescheitert: {1}</value>
+  </data>
+  <data name="PtRaster_Usb_DirectOff" xml:space="preserve">
+    <value>Für „{0}“ ist „Direkt über USB senden“ ausgeschaltet; Plakette druckt über die Windows-Warteschlange und kann den Drucker nicht abfragen.</value>
+  </data>
+  <data name="PtRaster_Usb_NotAvailable" xml:space="preserve">
+    <value>Direkt über USB senden gibt es nur unter Windows; „{0}“ wird über die Systemwarteschlange gedruckt.</value>
+  </data>
+  <data name="PtRaster_Usb_NotUsbPort" xml:space="preserve">
+    <value>Die Warteschlange von „{0}“ hängt an keinem USB-Anschluss (Anschluss: {1}); Plakette druckt über die Windows-Warteschlange und kann den Drucker nicht abfragen.</value>
+  </data>
+  <data name="PtRaster_Usb_Report_Device" xml:space="preserve">
+    <value>Direkt über USB ({0}, {1})</value>
+  </data>
+  <data name="PtRaster_Usb_Report_Tape" xml:space="preserve">
+    <value>Band: {0}, {1}; Bandfarbe {2}, Schriftfarbe {3}</value>
+  </data>
+  <data name="PtRaster_Usb_Report_Ready" xml:space="preserve">
+    <value>Bereit</value>
+  </data>
+  <data name="PtRaster_Usb_Ui_Direct" xml:space="preserve">
+    <value>Direkt über USB senden (am Windows-Druckdienst vorbei)</value>
+  </data>
+  <data name="PtRaster_Usb_Ui_DirectTip" xml:space="preserve">
+    <value>Für einen P-touch-Drucker an einem USB-Anschluss: Plakette schreibt den Auftrag direkt an den Drucker, prüft vorher eingelegtes Band und Fehler und wartet, bis das Etikett gedruckt ist. Aus: Der Auftrag geht über die Windows-Warteschlange und den Brother-Treiber.</value>
+  </data>
+  <data name="PtRaster_Usb_Ui_Querying" xml:space="preserve">
+    <value>Drucker wird über USB abgefragt …</value>
+  </data>
+  <data name="PtRaster_Usb_Ui_QueryTip" xml:space="preserve">
+    <value>Liest eingelegtes Band (Breite, Art, Farben) und Fehler direkt über USB; es wird nichts gedruckt. Das Band des Testetiketts wird auf das eingelegte Band gestellt.</value>
+  </data>
+</root>

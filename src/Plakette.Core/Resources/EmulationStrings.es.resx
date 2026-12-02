@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <!-- Spanisch (es): maschinell vorübersetzt (Claude, 2026-11-30), Fachbegriffe nach docs/glossary.csv.
+       NOCH NICHT GEGENGELESEN – vor dem ersten öffentlichen Release liest ein Muttersprachler jede Zeile gegen.
+       Schlüssel und Platzhalter wie in der englischen Datei; LocalizationTests prüft beides. -->
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Emulation_Profile_CabZpl" xml:space="preserve">
+    <value>cab – emulación ZPL</value>
+  </data>
+  <data name="Emulation_Profile_HoneywellZsim" xml:space="preserve">
+    <value>Honeywell – ZSim (emulación ZPL)</value>
+  </data>
+  <data name="Emulation_Profile_HoneywellDsim" xml:space="preserve">
+    <value>Honeywell – DSim (emulación DPL)</value>
+  </data>
+  <data name="Emulation_Profile_BrotherTdZpl" xml:space="preserve">
+    <value>Brother TD/RJ – emulación ZPL</value>
+  </data>
+  <data name="Emulation_Profile_BixolonBplz" xml:space="preserve">
+    <value>Bixolon – BPL-Z (emulación ZPL)</value>
+  </data>
+  <data name="Emulation_Profile_GodexGzpl" xml:space="preserve">
+    <value>Godex – GZPL (emulación ZPL)</value>
+  </data>
+  <data name="Emulation_Profile_CitizenZpl" xml:space="preserve">
+    <value>Citizen – emulación ZPL II</value>
+  </data>
+  <data name="Emulation_Profile_ToshibaBa400Zpl" xml:space="preserve">
+    <value>Toshiba BA400 – emulación ZPL</value>
+  </data>
+  <data name="Emulation_Profile_SatoSzpl" xml:space="preserve">
+    <value>SATO – SZPL (emulación ZPL)</value>
+  </data>
+  <data name="Emulation_Profile_PrintronixZgl" xml:space="preserve">
+    <value>Printronix – ZGL (emulación ZPL)</value>
+  </data>
+  <data name="Emulation_Hint_CabZpl" xml:space="preserve">
+    <value>Emulación ZPL de las impresoras cab a partir del firmware 5.35, solo para la generación X4 (SQUIX, MACH 4S, EOS2, EOS5, HERMES Q, PX Q, AXON, XC Q, XD Q). Ajuste en la impresora el intérprete de la interfaz a ZPL. Los comandos sin equivalente se ignoran sin aviso. Las impresoras cab más antiguas (X2, X3, Ax) usan cab JScript.</value>
+  </data>
+  <data name="Emulation_Hint_HoneywellZsim" xml:space="preserve">
+    <value>Emulación ZPL (ZSim) de las impresoras Honeywell: ajuste el lenguaje de comandos de la impresora a ZSim. Los comandos sin equivalente pueden ignorarse sin aviso.</value>
+  </data>
+  <data name="Emulation_Hint_HoneywellDsim" xml:space="preserve">
+    <value>Emulación DPL (DSim) de las impresoras Honeywell: ajuste el lenguaje de comandos de la impresora a DSim. Los comandos sin equivalente pueden ignorarse sin aviso.</value>
+  </data>
+  <data name="Emulation_Hint_BrotherTdZpl" xml:space="preserve">
+    <value>Emulación ZPL II de las impresoras Brother TD-2, TD-4 y RJ: ponga la impresora en el modo P-touch Template. No se evalúan la velocidad de impresión, la pausa y la acción al final del lote, el comando de cuchilla ^XB, los desplazamientos del reloj de la impresora, los códigos de barras Plessey ni los códigos de barras PLANET; los códigos QR usan una máscara fija.</value>
+  </data>
+  <data name="Emulation_Hint_BixolonBplz" xml:space="preserve">
+    <value>Emulación ZPL (BPL-Z) de las impresoras Bixolon: ajuste el lenguaje de la impresora a BPL-Z.</value>
+  </data>
+  <data name="Emulation_Hint_GodexGzpl" xml:space="preserve">
+    <value>Emulación ZPL (GZPL) de las impresoras Godex: la impresora detecta el lenguaje automáticamente; si no, ajústelo a GZPL.</value>
+  </data>
+  <data name="Emulation_Hint_CitizenZpl" xml:space="preserve">
+    <value>Emulación ZPL II de las impresoras Citizen: la impresora cambia automáticamente entre sus emulaciones (Cross-Emulation); la emulación Zebra también puede fijarse en la impresora.</value>
+  </data>
+  <data name="Emulation_Hint_ToshibaBa400Zpl" xml:space="preserve">
+    <value>Emulación ZPL de la serie Toshiba BA400: ajuste en la impresora el lenguaje ZPL II; el alcance de la emulación depende del modelo y del firmware.</value>
+  </data>
+  <data name="Emulation_Hint_SatoSzpl" xml:space="preserve">
+    <value>Emulación ZPL (SZPL) de las impresoras SATO como CL4NX Plus y CL6NX Plus: ajuste la emulación a SZPL o a la detección automática.</value>
+  </data>
+  <data name="Emulation_Hint_PrintronixZgl" xml:space="preserve">
+    <value>Emulación ZPL (ZGL) de las impresoras Printronix: ajuste el lenguaje de la impresora a ZGL.</value>
+  </data>
+  <data name="Emulation_Hint_Limited" xml:space="preserve">
+    <value>Con este perfil, Plakette envía los gráficos sin comprimir y no consulta el estado de la impresora. Plakette supone que esta familia no tiene RFID ni contadores de impresora: envía esos comandos tal como los define la etiqueta e informa de cada uno con una advertencia. No existe una lista pública completa de comandos, por lo que los códigos de barras nativos y otros comandos no están comprobados.</value>
+  </data>
+  <data name="Emulation_Hint_Uncompressed" xml:space="preserve">
+    <value>Plakette envía los gráficos sin comprimir y comprueba cada trabajo con la lista pública de comandos del fabricante.</value>
+  </data>
+  <data name="Emulation_Warning_Compression" xml:space="preserve">
+    <value>Esta impresora no acepta gráficos comprimidos; los gráficos se envían sin comprimir en lugar de «{0}».</value>
+  </data>
+  <data name="Emulation_Warning_CommandItem" xml:space="preserve">
+    <value>Esta impresora no evalúa el comando «{0}» del objeto «{1}».</value>
+  </data>
+  <data name="Emulation_Warning_CommandSetting" xml:space="preserve">
+    <value>Esta impresora no evalúa el comando «{0}» para «{1}».</value>
+  </data>
+  <data name="Emulation_Warning_CommandJob" xml:space="preserve">
+    <value>Esta impresora no evalúa el comando «{0}».</value>
+  </data>
+  <data name="Emulation_Warning_RestrictionItem" xml:space="preserve">
+    <value>Objeto «{0}» ({1}): {2}</value>
+  </data>
+  <data name="Emulation_Warning_RestrictionSetting" xml:space="preserve">
+    <value>«{0}» ({1}): {2}</value>
+  </data>
+  <data name="Emulation_Warning_RestrictionJob" xml:space="preserve">
+    <value>{0}: {1}</value>
+  </data>
+  <data name="Emulation_Restriction_QrMask" xml:space="preserve">
+    <value>la impresora usa una máscara fija y ningún modo mixto para los códigos QR; el código impreso puede verse distinto de la vista previa.</value>
+  </data>
+  <data name="Emulation_Restriction_UpcGuardBars" xml:space="preserve">
+    <value>sin texto legible, la impresora puede imprimir UPC-A sin las barras de guarda alargadas.</value>
+  </data>
+  <data name="Emulation_Restriction_VerticalText" xml:space="preserve">
+    <value>no se admite texto vertical en bloques de campo.</value>
+  </data>
+  <data name="Emulation_Restriction_CompressedBinary" xml:space="preserve">
+    <value>no se admiten datos gráficos binarios comprimidos.</value>
+  </data>
+  <data name="Emulation_Restriction_Pause" xml:space="preserve">
+    <value>la impresora no se detiene tras el número de etiquetas indicado.</value>
+  </data>
+  <data name="Emulation_Restriction_Postal" xml:space="preserve">
+    <value>la impresora ignora el ancho de módulo, la relación y la altura de los códigos de barras postales y no imprime texto legible.</value>
+  </data>
+  <data name="Emulation_Restriction_Planet" xml:space="preserve">
+    <value>la impresora solo imprime POSTNET; este tipo de código de barras postal no se admite.</value>
+  </data>
+  <data name="Emulation_Restriction_PostalBrother" xml:space="preserve">
+    <value>la impresora solo imprime POSTNET e Intelligent Mail; este tipo de código de barras postal no se admite.</value>
+  </data>
+  <data name="Emulation_Restriction_ClockWeek" xml:space="preserve">
+    <value>no se admite la semana del calendario del reloj de la impresora.</value>
+  </data>
+  <data name="Emulation_Restriction_FieldTypeset" xml:space="preserve">
+    <value>la impresora ignora la posición de Field Typeset y coloca el campo tras el anterior.</value>
+  </data>
+  <data name="Emulation_Restriction_CharacterSetReplacements" xml:space="preserve">
+    <value>la impresora ignora las sustituciones de caracteres tras el juego de caracteres.</value>
+  </data>
+  <data name="Emulation_Restriction_PrintMode" xml:space="preserve">
+    <value>la impresora usa «{1}» en lugar del modo de impresión «{0}».</value>
+  </data>
+  <data name="Emulation_Restriction_RfidBlockLock" xml:space="preserve">
+    <value>no se admite bloquear bloques individuales de la memoria de usuario de una etiqueta RFID.</value>
+  </data>
+  <data name="Emulation_Restriction_RfidTagType" xml:space="preserve">
+    <value>solo se admiten etiquetas RFID del tipo EPC Class 1 Gen 2.</value>
+  </data>
+</root>

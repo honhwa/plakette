@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="QlRaster_Profile_62mm" xml:space="preserve">
+    <value>Brother QL-800/810W/820NWB, 62 mm</value>
+  </data>
+  <data name="QlRaster_Profile_Hint" xml:space="preserve">
+    <value>Rastermodus, nur 300 dpi. Die Etikettengröße muss zu einer Rolle der Medientabelle passen (Endlosmaterial 12–62 mm oder Einzeletiketten); etwa 1,5 mm an den Seiten und 3 mm am Anfang und Ende jedes Etiketts sind nicht druckbar. Keine Statusabfrage.</value>
+  </data>
+  <data name="QlRaster_Error_Setting" xml:space="preserve">
+    <value>Etikett: Die Einstellung „{0}“ wird auf Brother QL-Raster nicht gedruckt: {1}</value>
+  </data>
+  <data name="QlRaster_Reason_Dpi" xml:space="preserve">
+    <value>Brother QL druckt nur mit {0} dpi (Etikett: {1} dpi).</value>
+  </data>
+  <data name="QlRaster_Reason_BlackMark" xml:space="preserve">
+    <value>Brother QL hat kein Material mit Schwarzmarke; Endlosmaterial oder Einzeletiketten (Lücke) wählen.</value>
+  </data>
+  <data name="QlRaster_Reason_Darkness" xml:space="preserve">
+    <value>Die Raster-Befehle kennen keine Schwärzung; die Schwärzung auf der Druckereinstellung lassen.</value>
+  </data>
+  <data name="QlRaster_Reason_Speed" xml:space="preserve">
+    <value>Die Raster-Befehle kennen keine Druckgeschwindigkeit; die Druckgeschwindigkeit auf der Druckereinstellung lassen.</value>
+  </data>
+  <data name="QlRaster_Reason_Format" xml:space="preserve">
+    <value>Dieses Etikettenformat gibt es für Brother QL nicht ({0} × {1} mm, {2}). Formate: {3}.</value>
+  </data>
+  <data name="QlRaster_Kind_Continuous" xml:space="preserve">
+    <value>Endlosmaterial</value>
+  </data>
+  <data name="QlRaster_Kind_DieCut" xml:space="preserve">
+    <value>Einzeletiketten</value>
+  </data>
+  <data name="QlRaster_Reason_Length" xml:space="preserve">
+    <value>Endlosmaterial muss {0} bis {1} mm lang sein (Etikett: {2} mm).</value>
+  </data>
+  <data name="QlRaster_Reason_CutMode" xml:space="preserve">
+    <value>Brother QL schneidet nur nach je n Etiketten oder am Ende des Auftrags.</value>
+  </data>
+  <data name="QlRaster_Reason_CutCondition" xml:space="preserve">
+    <value>Brother QL kann nicht abhängig von einer Bedingung schneiden.</value>
+  </data>
+  <data name="QlRaster_Reason_CutCount" xml:space="preserve">
+    <value>Brother QL schneidet nach 1 bis {0} Etiketten (Einstellung: {1}).</value>
+  </data>
+  <data name="QlRaster_Media_Continuous" xml:space="preserve">
+    <value>Endlosmaterial {0} mm</value>
+  </data>
+  <data name="QlRaster_Media_DieCut" xml:space="preserve">
+    <value>Einzeletiketten {0} × {1} mm</value>
+  </data>
+  <data name="QlRaster_Media_Round" xml:space="preserve">
+    <value>runde Etiketten {0} mm</value>
+  </data>
+  <data name="QlRaster_Error_Margin" xml:space="preserve">
+    <value>Brother QL-Raster: Etwas Schwarzes liegt im nicht druckbaren Rand ({0}, bei {1} mm von links und {2} mm von oben). Gedruckt werden nur {3} bis {4} mm quer und {5} bis {6} mm entlang des Etiketts; den Inhalt nach innen verschieben.</value>
+  </data>
+  <data name="QlRaster_Error_OffsetOutside" xml:space="preserve">
+    <value>Brother QL-Raster: Der Versatz ({1} mm rechts, {2} mm unten) schiebt den ganzen Druckbereich von {0} vom Etikett, sodass nichts auf dem Etikett gedruckt werden kann. „Versatz rechts“ oder „Versatz unten“ in der Einrichtung des Etiketts verkleinern.</value>
+  </data>
+</root>

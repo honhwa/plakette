@@ -1,0 +1,1070 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Options_Accent_Plakette" xml:space="preserve">
+    <value>Petrol des Plakette-Symbols</value>
+  </data>
+  <data name="Options_Accent_System" xml:space="preserve">
+    <value>Akzentfarbe des Systems</value>
+  </data>
+  <data name="Options_Admin_Defaults" xml:space="preserve">
+    <value>Vorgaben aus: {0}</value>
+  </data>
+  <data name="Options_Admin_Disabled" xml:space="preserve">
+    <value>Abgeschaltet: {0}</value>
+  </data>
+  <data name="Options_Admin_Locked" xml:space="preserve">
+    <value>Durch Richtlinie festgelegt: {0}</value>
+  </data>
+  <data name="Options_Admin_MachineFolder" xml:space="preserve">
+    <value>Ordner für defaults.json und policies.json: {0}</value>
+  </data>
+  <data name="Options_Admin_NoDefaults" xml:space="preserve">
+    <value>Keine Vorgaben des Rechners.</value>
+  </data>
+  <data name="Options_Admin_NoDisabled" xml:space="preserve">
+    <value>Keine Funktion ist abgeschaltet.</value>
+  </data>
+  <data name="Options_Admin_NoPolicies" xml:space="preserve">
+    <value>Es gilt keine Richtlinie.</value>
+  </data>
+  <data name="Options_Admin_Note" xml:space="preserve">
+    <value>Administratoren können Einstellungen für alle Benutzer eines Rechners vorgeben oder festlegen: mit defaults.json und policies.json, unter Windows auch mit Gruppenrichtlinien (ADMX-Vorlagen) und dem MSI.</value>
+  </data>
+  <data name="Options_Admin_Policies" xml:space="preserve">
+    <value>Richtlinien aus: {0}</value>
+  </data>
+  <data name="Options_Admin_Title" xml:space="preserve">
+    <value>Vorgaben und Richtlinien dieses Rechners</value>
+  </data>
+  <data name="Options_Cli_StartHelp" xml:space="preserve">
+    <value>Startangaben der Oberfläche (kombinierbar, auch als --option=wert):
+  {0} [&lt;datei&gt;] [--neu] [--seite start|designer|drucken|drucker|einstellungen|info]
+      [--sprache en|de|es|fr|zh-Hans] [--einstellungen &lt;datei.json&gt;] [--beispiel &lt;name&gt;] [--neues-fenster]
+      --neu: mit einem neuen Etikett beginnen; --beispiel: mit einem Beispiel-Etikett beginnen (z. B. shipping-label-100x150);
+      --einstellungen: eine andere Einstellungsdatei für diesen Lauf; --neues-fenster: nie an ein laufendes Plakette übergeben
+      Englische Namen: --new, --page, --language, --settings, --sample, --new-window</value>
+  </data>
+  <data name="Options_Color_Black" xml:space="preserve">
+    <value>#RRGGBB (leer = schwarz)</value>
+  </data>
+  <data name="Options_Desc_Accent" xml:space="preserve">
+    <value>Farbe von Knöpfen, Schaltern und Auswahl.</value>
+  </data>
+  <data name="Options_Desc_AllowStoreInPrinter" xml:space="preserve">
+    <value>Speichern von Etiketten, Grafiken und Schriften im Speicher des Druckers erlauben.</value>
+  </data>
+  <data name="Options_Desc_CheckForUpdates" xml:space="preserve">
+    <value>Beim Start die Release-Seite nach der neuesten Versionsnummer fragen (freiwillig, standardmäßig aus).</value>
+  </data>
+  <data name="Options_Desc_ConfirmPrintAbove" xml:space="preserve">
+    <value>Vor dem Druck von mehr Etiketten als diesen nachfragen (0 = nie).</value>
+  </data>
+  <data name="Options_Desc_ConfirmRemovePrinter" xml:space="preserve">
+    <value>Vor dem Entfernen eines Druckers auf der Seite Drucker nachfragen.</value>
+  </data>
+  <data name="Options_Desc_FirstRunDone" xml:space="preserve">
+    <value>Zeigt die Begrüßung mit den Beispiel-Etiketten auf der Seite Start noch einmal.</value>
+  </data>
+  <data name="Options_Desc_GridOffset" xml:space="preserve">
+    <value>Verschiebt das Raster vom Rand des Etiketts weg, z. B. für einen Rand, der nicht bedruckt wird.</value>
+  </data>
+  <data name="Options_Desc_GridYMm" xml:space="preserve">
+    <value>Die Rasterpunkte können senkrecht einen anderen Abstand haben (0,1 bis 20 mm).</value>
+  </data>
+  <data name="Options_Desc_Markers" xml:space="preserve">
+    <value>Kleine Hinweise auf der Arbeitsfläche; sie werden nie gedruckt.</value>
+  </data>
+  <data name="Options_Desc_NewLabel" xml:space="preserve">
+    <value>Größe und Auflösung für Neu (Strg+N); die Seite Start merkt sich die zuletzt angelegte Größe.</value>
+  </data>
+  <data name="Options_Desc_NewLabelPrinterId" xml:space="preserve">
+    <value>Neue Etiketten werden an diesen Drucker gebunden.</value>
+  </data>
+  <data name="Options_Desc_OpenInNewWindow" xml:space="preserve">
+    <value>Ist schon ein Etikett offen, starten Neu und Öffnen ein eigenes Plakette-Fenster.</value>
+  </data>
+  <data name="Options_Desc_PreviewMaxPages" xml:space="preserve">
+    <value>Die Druckvorschau zeigt höchstens so viele Etiketten (1 bis 10 000).</value>
+  </data>
+  <data name="Options_Desc_PrinterFontsOnly" xml:space="preserve">
+    <value>Bei der Schriftwahl nur die im Drucker eingebauten Schriften anbieten.</value>
+  </data>
+  <data name="Options_Desc_PrinterSettingsSource" xml:space="preserve">
+    <value>Ob neue Etiketten ihre eigene Schwärzung, Geschwindigkeit und ihr Material senden oder sie dem Drucker überlassen.</value>
+  </data>
+  <data name="Options_Desc_RecentFolders" xml:space="preserve">
+    <value>Die letzten zehn Ordner beim Öffnen und Speichern, neueste zuerst.</value>
+  </data>
+  <data name="Options_Desc_RememberLastStyle" xml:space="preserve">
+    <value>Ändern Sie Schrift, Linie oder Füllung eines Objekts, bekommen neue Objekte dieser Art dieselben Werte.</value>
+  </data>
+  <data name="Options_Desc_RubberBand" xml:space="preserve">
+    <value>Was ein auf dem Etikett aufgezogener Auswahlrahmen wählt.</value>
+  </data>
+  <data name="Options_Desc_ShowStartPage" xml:space="preserve">
+    <value>Ohne Datei beginnt Plakette mit der Seite Start; aus: gleich mit einem neuen Etikett im Designer.</value>
+  </data>
+  <data name="Options_Desc_ShowThumbnails" xml:space="preserve">
+    <value>Die Seite Start zeigt eine kleine Vorschau jedes zuletzt verwendeten Etiketts (zwischengespeichert auf diesem Rechner).</value>
+  </data>
+  <data name="Options_Desc_ShowToolboxLabels" xml:space="preserve">
+    <value>Die Namen der Werkzeuge neben ihren Symbolen zeigen.</value>
+  </data>
+  <data name="Options_Desc_SingleInstance" xml:space="preserve">
+    <value>Wird eine Datei geöffnet, während Plakette läuft, bekommt sie das laufende Plakette, statt ein zweites zu starten. Wirkt beim nächsten Start.</value>
+  </data>
+  <data name="Options_Desc_SnapToObjects" xml:space="preserve">
+    <value>Beim Ziehen ziehen Kanten und Mitten anderer Objekte das gezogene Objekt an.</value>
+  </data>
+  <data name="Options_Desc_Theme" xml:space="preserve">
+    <value>Hell, dunkel oder wie das System; wirkt sofort.</value>
+  </data>
+  <data name="Options_Desc_VariablePrefix" xml:space="preserve">
+    <value>Neue Variablen heißen Präfix plus Nummer (z. B. Var1); leer: nach Art (Eingabe1, Zähler1 …).</value>
+  </data>
+  <data name="Options_Drop_NotLabel" xml:space="preserve">
+    <value>„{0}“ ist kein Etikett, das Plakette öffnen kann.</value>
+  </data>
+  <data name="Options_Feature_Disabled" xml:space="preserve">
+    <value>{0} lässt sich nicht öffnen: Es verwendet Funktionen, die Ihre Organisation abgeschaltet hat ({1}).</value>
+  </data>
+  <data name="Options_Feature_DisabledInsert" xml:space="preserve">
+    <value>Ihre Organisation hat {0} abgeschaltet.</value>
+  </data>
+  <data name="Options_Feature_Group_database" xml:space="preserve">
+    <value>Datenbank</value>
+  </data>
+  <data name="Options_Feature_Group_function" xml:space="preserve">
+    <value>Funktion</value>
+  </data>
+  <data name="Options_Feature_Group_object" xml:space="preserve">
+    <value>Objekt</value>
+  </data>
+  <data name="Options_Feature_Group_print" xml:space="preserve">
+    <value>Druck</value>
+  </data>
+  <data name="Options_Feature_Group_variable" xml:space="preserve">
+    <value>Variable</value>
+  </data>
+  <data name="Options_Feature_Name" xml:space="preserve">
+    <value>{0}: {1}</value>
+  </data>
+  <data name="Options_Field_Accent" xml:space="preserve">
+    <value>Akzentfarbe</value>
+  </data>
+  <data name="Options_Field_AllowStoreInPrinter" xml:space="preserve">
+    <value>Speichern im Drucker</value>
+  </data>
+  <data name="Options_Field_AllowUnprotectedSecrets" xml:space="preserve">
+    <value>Geheime Werte ohne Schlüsselbund</value>
+  </data>
+  <data name="Options_Field_CheckForUpdates" xml:space="preserve">
+    <value>Nach neuen Versionen sehen</value>
+  </data>
+  <data name="Options_Field_ConfirmPrintAbove" xml:space="preserve">
+    <value>Große Druckaufträge bestätigen</value>
+  </data>
+  <data name="Options_Field_ConfirmRemovePrinter" xml:space="preserve">
+    <value>Entfernen eines Druckers bestätigen</value>
+  </data>
+  <data name="Options_Field_DatabaseFolder" xml:space="preserve">
+    <value>Ordner für Datenbanken</value>
+  </data>
+  <data name="Options_Field_DisabledFeatures" xml:space="preserve">
+    <value>Abgeschaltete Funktionen</value>
+  </data>
+  <data name="Options_Field_FirstRunDone" xml:space="preserve">
+    <value>Erster Start erledigt</value>
+  </data>
+  <data name="Options_Field_FormsFolder" xml:space="preserve">
+    <value>Ordner für Formulare</value>
+  </data>
+  <data name="Options_Field_GridOffsetXMm" xml:space="preserve">
+    <value>Rasterversatz waagerecht</value>
+  </data>
+  <data name="Options_Field_GridOffsetYMm" xml:space="preserve">
+    <value>Rasterversatz senkrecht</value>
+  </data>
+  <data name="Options_Field_GridYMm" xml:space="preserve">
+    <value>Rastergröße senkrecht</value>
+  </data>
+  <data name="Options_Field_LabelsFolder" xml:space="preserve">
+    <value>Ordner für Etiketten</value>
+  </data>
+  <data name="Options_Field_Links" xml:space="preserve">
+    <value>Hilfe-Links</value>
+  </data>
+  <data name="Options_Field_MainWindow" xml:space="preserve">
+    <value>Fensterposition</value>
+  </data>
+  <data name="Options_Field_NewEllipseFillColor" xml:space="preserve">
+    <value>Füllfarbe neuer Ellipsen</value>
+  </data>
+  <data name="Options_Field_NewEllipseFillStyle" xml:space="preserve">
+    <value>Füllung neuer Ellipsen</value>
+  </data>
+  <data name="Options_Field_NewEllipseLineColor" xml:space="preserve">
+    <value>Linienfarbe neuer Ellipsen</value>
+  </data>
+  <data name="Options_Field_NewEllipseOutlineStyle" xml:space="preserve">
+    <value>Linienstil neuer Ellipsen</value>
+  </data>
+  <data name="Options_Field_NewEllipseThicknessMm" xml:space="preserve">
+    <value>Linienstärke neuer Ellipsen</value>
+  </data>
+  <data name="Options_Field_NewLabelDpi" xml:space="preserve">
+    <value>Auflösung neuer Etiketten</value>
+  </data>
+  <data name="Options_Field_NewLabelHeightMm" xml:space="preserve">
+    <value>Höhe neuer Etiketten</value>
+  </data>
+  <data name="Options_Field_NewLabelPrinterId" xml:space="preserve">
+    <value>Drucker für neue Etiketten</value>
+  </data>
+  <data name="Options_Field_NewLabelWidthMm" xml:space="preserve">
+    <value>Breite neuer Etiketten</value>
+  </data>
+  <data name="Options_Field_NewLineColor" xml:space="preserve">
+    <value>Farbe neuer Linien</value>
+  </data>
+  <data name="Options_Field_NewLineStyle" xml:space="preserve">
+    <value>Strichart neuer Linien</value>
+  </data>
+  <data name="Options_Field_NewLineThicknessMm" xml:space="preserve">
+    <value>Stärke neuer Linien</value>
+  </data>
+  <data name="Options_Field_NewRectangleFillColor" xml:space="preserve">
+    <value>Füllfarbe neuer Rechtecke</value>
+  </data>
+  <data name="Options_Field_NewRectangleFillStyle" xml:space="preserve">
+    <value>Füllung neuer Rechtecke</value>
+  </data>
+  <data name="Options_Field_NewRectangleLineColor" xml:space="preserve">
+    <value>Linienfarbe neuer Rechtecke</value>
+  </data>
+  <data name="Options_Field_NewRectangleOutlineStyle" xml:space="preserve">
+    <value>Linienstil neuer Rechtecke</value>
+  </data>
+  <data name="Options_Field_NewRectangleRounding" xml:space="preserve">
+    <value>Eckenrundung neuer Rechtecke</value>
+  </data>
+  <data name="Options_Field_NewRectangleThicknessMm" xml:space="preserve">
+    <value>Linienstärke neuer Rechtecke</value>
+  </data>
+  <data name="Options_Field_NewTextBold" xml:space="preserve">
+    <value>Neue Texte fett</value>
+  </data>
+  <data name="Options_Field_NewTextFont" xml:space="preserve">
+    <value>Schrift neuer Texte</value>
+  </data>
+  <data name="Options_Field_NewTextFontFamily" xml:space="preserve">
+    <value>Schriftfamilie neuer Texte</value>
+  </data>
+  <data name="Options_Field_NewTextHeightMm" xml:space="preserve">
+    <value>Schriftgröße neuer Texte</value>
+  </data>
+  <data name="Options_Field_NewTextItalic" xml:space="preserve">
+    <value>Neue Texte kursiv</value>
+  </data>
+  <data name="Options_Field_OpenInNewWindow" xml:space="preserve">
+    <value>Jedes Etikett im eigenen Fenster</value>
+  </data>
+  <data name="Options_Field_Panels" xml:space="preserve">
+    <value>Größe der Bereiche</value>
+  </data>
+  <data name="Options_Field_PicturesFolder" xml:space="preserve">
+    <value>Ordner für Bilder</value>
+  </data>
+  <data name="Options_Field_PreviewMaxPages" xml:space="preserve">
+    <value>Seiten in der Druckvorschau</value>
+  </data>
+  <data name="Options_Field_PrinterFontsOnly" xml:space="preserve">
+    <value>Nur Druckerschriften</value>
+  </data>
+  <data name="Options_Field_PrinterSettingsSource" xml:space="preserve">
+    <value>Druckereinstellungen neuer Etiketten</value>
+  </data>
+  <data name="Options_Field_ProxyAddress" xml:space="preserve">
+    <value>Proxy</value>
+  </data>
+  <data name="Options_Field_ProxyUser" xml:space="preserve">
+    <value>Benutzer am Proxy</value>
+  </data>
+  <data name="Options_Field_RecentFolders" xml:space="preserve">
+    <value>Zuletzt verwendete Ordner</value>
+  </data>
+  <data name="Options_Field_RememberLastStyle" xml:space="preserve">
+    <value>Zuletzt benutzten Stil für neue Objekte</value>
+  </data>
+  <data name="Options_Field_RubberBand" xml:space="preserve">
+    <value>Auswahlrahmen</value>
+  </data>
+  <data name="Options_Field_ShowCounterMarker" xml:space="preserve">
+    <value>Marker: Zähler</value>
+  </data>
+  <data name="Options_Field_ShowDataSourceMarker" xml:space="preserve">
+    <value>Marker: Datenquelle</value>
+  </data>
+  <data name="Options_Field_ShowEventsMarker" xml:space="preserve">
+    <value>Marker: Ereignisse</value>
+  </data>
+  <data name="Options_Field_ShowLockedMarker" xml:space="preserve">
+    <value>Marker: gesperrt</value>
+  </data>
+  <data name="Options_Field_ShowNameMarker" xml:space="preserve">
+    <value>Marker: Objektname</value>
+  </data>
+  <data name="Options_Field_ShowPrinterElementMarker" xml:space="preserve">
+    <value>Marker: Druckerelement</value>
+  </data>
+  <data name="Options_Field_ShowStartPage" xml:space="preserve">
+    <value>Mit der Seite Start beginnen</value>
+  </data>
+  <data name="Options_Field_ShowThumbnails" xml:space="preserve">
+    <value>Vorschaubilder zuletzt verwendeter Etiketten</value>
+  </data>
+  <data name="Options_Field_ShowToolboxLabels" xml:space="preserve">
+    <value>Beschriftung im Werkzeugkasten</value>
+  </data>
+  <data name="Options_Field_SingleInstance" xml:space="preserve">
+    <value>Nur ein Plakette zur Zeit</value>
+  </data>
+  <data name="Options_Field_SnapToObjects" xml:space="preserve">
+    <value>An Objekten einrasten</value>
+  </data>
+  <data name="Options_Field_Theme" xml:space="preserve">
+    <value>Darstellung</value>
+  </data>
+  <data name="Options_Field_UpdateFeedUrl" xml:space="preserve">
+    <value>Adresse der Versionsabfrage</value>
+  </data>
+  <data name="Options_Field_VariablePrefix" xml:space="preserve">
+    <value>Namenspräfix neuer Variablen</value>
+  </data>
+  <data name="Options_FillStyle_Erase" xml:space="preserve">
+    <value>Löschen (weiß)</value>
+  </data>
+  <data name="Options_FillStyle_Gray25" xml:space="preserve">
+    <value>Grau 25 %</value>
+  </data>
+  <data name="Options_FillStyle_Gray50" xml:space="preserve">
+    <value>Grau 50 %</value>
+  </data>
+  <data name="Options_FillStyle_Gray75" xml:space="preserve">
+    <value>Grau 75 %</value>
+  </data>
+  <data name="Options_FillStyle_HatchCross" xml:space="preserve">
+    <value>Kreuzschraffur</value>
+  </data>
+  <data name="Options_FillStyle_HatchDiagonalCross" xml:space="preserve">
+    <value>Kreuz diagonal</value>
+  </data>
+  <data name="Options_FillStyle_HatchHorizontal" xml:space="preserve">
+    <value>Schraffur waagerecht</value>
+  </data>
+  <data name="Options_FillStyle_HatchLeftDiagonal" xml:space="preserve">
+    <value>Schraffur links</value>
+  </data>
+  <data name="Options_FillStyle_HatchRightDiagonal" xml:space="preserve">
+    <value>Schraffur rechts</value>
+  </data>
+  <data name="Options_FillStyle_HatchVertical" xml:space="preserve">
+    <value>Schraffur senkrecht</value>
+  </data>
+  <data name="Options_FillStyle_None" xml:space="preserve">
+    <value>Keine</value>
+  </data>
+  <data name="Options_FillStyle_Solid" xml:space="preserve">
+    <value>Voll</value>
+  </data>
+  <data name="Options_FirstRun_Show" xml:space="preserve">
+    <value>Begrüßung zeigen</value>
+  </data>
+  <data name="Options_Folder_Default" xml:space="preserve">
+    <value>Nicht festgelegt – der Ordner Dokumente</value>
+  </data>
+  <data name="Options_Folder_Reset" xml:space="preserve">
+    <value>Zurücksetzen</value>
+  </data>
+  <data name="Options_Folders_Note" xml:space="preserve">
+    <value>Wo die Dialoge beginnen, solange noch kein Ordner verwendet wurde, und wo Plakette verknüpfte Bilder, Datenbanken und Formulare sucht, die am gespeicherten Ort fehlen.</value>
+  </data>
+  <data name="Options_Group_Ellipse" xml:space="preserve">
+    <value>Neue Ellipsen</value>
+  </data>
+  <data name="Options_Group_GridOffset" xml:space="preserve">
+    <value>Rasterversatz</value>
+  </data>
+  <data name="Options_Group_Label" xml:space="preserve">
+    <value>Neue Etiketten</value>
+  </data>
+  <data name="Options_Group_Line" xml:space="preserve">
+    <value>Neue Linien</value>
+  </data>
+  <data name="Options_Group_Markers" xml:space="preserve">
+    <value>Marker an Objekten</value>
+  </data>
+  <data name="Options_Group_Rectangle" xml:space="preserve">
+    <value>Neue Rechtecke</value>
+  </data>
+  <data name="Options_Group_Text" xml:space="preserve">
+    <value>Neue Texte</value>
+  </data>
+  <data name="Options_Help_Link_HomePage" xml:space="preserve">
+    <value>Startseite im Netz</value>
+  </data>
+  <data name="Options_Help_Link_KnowledgeBase" xml:space="preserve">
+    <value>Wissensdatenbank</value>
+  </data>
+  <data name="Options_Help_Link_Support" xml:space="preserve">
+    <value>Technischer Support</value>
+  </data>
+  <data name="Options_Help_Link_Training" xml:space="preserve">
+    <value>Schulung</value>
+  </data>
+  <data name="Options_Help_Link_UserGuide" xml:space="preserve">
+    <value>Anleitung</value>
+  </data>
+  <data name="Options_Help_NoMatch" xml:space="preserve">
+    <value>Kein Thema enthält diesen Text.</value>
+  </data>
+  <data name="Options_Help_Open" xml:space="preserve">
+    <value>Hilfe</value>
+  </data>
+  <data name="Options_Help_OpenTip" xml:space="preserve">
+    <value>Hilfe öffnen (F1)</value>
+  </data>
+  <data name="Options_Help_SamplesFolder" xml:space="preserve">
+    <value>Beispieldateien</value>
+  </data>
+  <data name="Options_Help_Search" xml:space="preserve">
+    <value>Hilfe durchsuchen</value>
+  </data>
+  <data name="Options_Help_Topics" xml:space="preserve">
+    <value>Hilfethemen</value>
+  </data>
+  <data name="Options_Help_WindowTitle" xml:space="preserve">
+    <value>Plakette – Hilfe</value>
+  </data>
+  <data name="Options_Help_admin_Body" xml:space="preserve">
+    <value>## Installation
+
+Das MSI installiert still mit msiexec /i Plakette.msi /qn. Eigenschaften: INSTALLFOLDER, DESKTOPSHORTCUT=1, ASSOCIATEZPL=1 (Plakette bei Öffnen mit für .zpl und .prn anbieten), LANGUAGE=de (Standardsprache), UPDATECHECK=0 (Versionsabfrage per Richtlinie abschalten). Linux: .deb oder tar.gz mit install.sh; macOS: Plakette.app.
+
+## Vorgaben und Richtlinien
+
+• defaults.json – Werte für jede Einstellung, die ein Benutzer noch nicht geändert hat; neben dem Programm, im Ordner des Rechners (Windows %ProgramData%\Plakette, Linux /etc/plakette, macOS /Library/Application Support/Plakette) oder in der Registry HKLM\SOFTWARE\ICT-Baden\Plakette\Defaults.
+• policies.json und Gruppenrichtlinien – feste Werte, die der Benutzer nicht ändern kann; Windows: HKLM (vor HKCU) \SOFTWARE\Policies\ICT-Baden\Plakette, ADMX/ADML-Vorlagen liegen dem Release bei.
+• Schlüssel sind die Namen aus einstellungen.json, z. B. Language, CheckForUpdates, AllowStoreInPrinter, DisabledFeatures, Links.Support.
+
+Die Seite Einstellungen › Verwaltung zeigt, was auf diesem Rechner gilt. Mehrere Benutzer auf einem Terminalserver haben je eigene Einstellungen und geheime Werte.</value>
+  </data>
+  <data name="Options_Help_admin_Title" xml:space="preserve">
+    <value>Für Administratoren</value>
+  </data>
+  <data name="Options_Help_commandline_Body" xml:space="preserve">
+    <value>Plakette druckt und wandelt ohne Fenster:
+
+• plakette drucken etikett.plakette --drucker Lager --menge 10 --var Artikel=4711
+• plakette umwandeln etikett.plakette ausgabe.zpl
+• plakette --hilfe zeigt alle Befehle und Optionen.
+
+## Das Fenster starten
+
+• plakette etikett.plakette – ein Etikett öffnen
+• --neu – mit einem neuen Etikett beginnen, --beispiel NAME – mit einem Beispiel beginnen
+• --seite NAME – auf einer Seite beginnen (start, designer, drucken, drucker, einstellungen, info)
+• --sprache CODE – Sprache für diesen Lauf (en, de, es, fr, zh-Hans)
+• --einstellungen DATEI – eine andere Einstellungsdatei verwenden
+• --neues-fenster – immer ein eigenes Fenster
+
+Jede Option gibt es auch englisch (--new, --page, --language, --settings, --sample, --new-window).</value>
+  </data>
+  <data name="Options_Help_commandline_Title" xml:space="preserve">
+    <value>Befehlszeile</value>
+  </data>
+  <data name="Options_Help_data_Body" xml:space="preserve">
+    <value>Variablen bringen wechselnde Werte aufs Etikett. {{Name}} in einem Text oder Barcode setzt den Wert der Variablen Name ein; {{{{ und }}}} drucken geschweifte Klammern.
+
+• Eingabe – wird auf der Seite Drucken abgefragt (oder mit --var in der Befehlszeile), mit Standardwert, Höchstlänge und erlaubten Zeichen.
+• Zähler – Start, Schritt, Stellen; er zählt je Etikett und kann nach seinem Startwert fragen.
+• Datum/Uhrzeit – Format und Versatz in Tagen, ein Zeitpunkt je Druckauftrag.
+
+Das Namenspräfix neuer Variablen steht in Einstellungen › Neue Objekte und Etiketten. Ein unbekannter Platzhalter ist ein Fehler am Objekt und wird nie still gedruckt.</value>
+  </data>
+  <data name="Options_Help_data_Title" xml:space="preserve">
+    <value>Variablen und Platzhalter</value>
+  </data>
+  <data name="Options_Help_designer_Body" xml:space="preserve">
+    <value>Der Designer zeigt das Etikett in echter Größe zu den Linealen. Links stehen die Objekte, rechts die Eigenschaften der Auswahl.
+
+• Objekte über die Befehlsleiste einfügen; neue Objekte bekommen die Vorgaben aus Einstellungen › Neue Objekte und Etiketten oder den zuletzt benutzten Stil.
+• Ziehen verschiebt, Ziehen an einem Griff ändert die Größe; Raster und Fangen folgen Einstellungen › Raster und Fangen.
+• Pfeiltasten verschieben um einen Rasterschritt, mit Umschalt um 0,1 mm.
+• Ein roter Rahmen markiert ein Objekt, das so nicht gedruckt werden kann; die Meldung sagt, warum.
+• Die Trenner zwischen Listen, Arbeitsfläche und Eigenschaften lassen sich ziehen; Plakette merkt sich ihre Lage.
+
+Druckerschriften drucken am schnellsten, Grafikschriften genau wie angezeigt. Die Vorschau auf der Seite Drucken ist immer das gedruckte Ergebnis.</value>
+  </data>
+  <data name="Options_Help_designer_Title" xml:space="preserve">
+    <value>Etiketten gestalten</value>
+  </data>
+  <data name="Options_Help_files_Body" xml:space="preserve">
+    <value>Etiketten werden als .plakette-Dateien gespeichert: offenes JSON in Millimetern, lesbar und gut für die Versionsverwaltung. Ältere Dateien werden beim Öffnen umgestellt.
+
+• Eine .plakette-Datei doppelklicken, Öffnen mit verwenden oder auf das Plakette-Fenster ziehen.
+• Module im Programmordner können andere Formate einlesen; ohne Modul werden sie nicht angeboten.
+• Zuletzt verwendete Etiketten und Ordner stehen auf der Seite Start; die Vorschaubilder liegen nur auf diesem Rechner.
+
+## Beispiele
+
+Plakette bringt Beispiel-Etiketten mit (Versandetikett, Artikeletikett mit EAN-13, Regaletikett, Seriennummer, Inventaretikett) und Beispieldaten (articles.csv). Ein Beispiel öffnet als neues Etikett; das Original bleibt unverändert. Beispieldateien öffnet den Ordner damit.</value>
+  </data>
+  <data name="Options_Help_files_Title" xml:space="preserve">
+    <value>Dateien, Formate und Beispiele</value>
+  </data>
+  <data name="Options_Help_print_Body" xml:space="preserve">
+    <value>Die Seite Drucken zeigt das Etikett genau so, wie der Drucker es druckt – dasselbe Bild, aus dem das ZPL entsteht.
+
+• Drucker wählen, Eingaben, Menge und Kopien je Etikett eintragen.
+• In der Vorschau das erste und das letzte Etikett prüfen; Zähler zeigen ihre Werte.
+• Als ZPL speichern schreibt den Auftrag in eine Datei statt an einen Drucker.
+
+Plakette sendet die Druckdaten direkt in der Sprache des Druckers (Standard ZPL): an einen Netzwerkdrucker (TCP 9100), an eine Rohdaten-Warteschlange des Systems oder in eine Datei; Drucker ohne Etikettensprache drucken als Raster über ihren Treiber. Probleme werden gemeldet, bevor etwas gesendet wird; nichts wird halb gedruckt. Große Aufträge können vorher nachfragen (Einstellungen › Rückfragen).</value>
+  </data>
+  <data name="Options_Help_print_Title" xml:space="preserve">
+    <value>Drucken</value>
+  </data>
+  <data name="Options_Help_printers_Body" xml:space="preserve">
+    <value>Plakette braucht keinen Druckertreiber. Einen Drucker richten Sie auf der Seite Drucker ein:
+
+• Netzwerk – die Adresse des Druckers (Hostname oder IP, ohne Angabe Port 9100).
+• System – eine Warteschlange des Betriebssystems, die Daten unverändert weitergibt (unter Windows ein Drucker, der RAW annimmt, unter Linux und macOS eine CUPS-Rohdaten-Warteschlange).
+• Datei – eine .zpl-Datei, praktisch für Tests.
+
+Das Testetikett prüft die Verbindung. Der Standarddrucker gilt, wenn kein anderer gewählt ist; neue Etiketten lassen sich in Einstellungen › Drucken an einen Drucker binden.</value>
+  </data>
+  <data name="Options_Help_printers_Title" xml:space="preserve">
+    <value>Drucker einrichten</value>
+  </data>
+  <data name="Options_Help_privacy_Body" xml:space="preserve">
+    <value>Plakette arbeitet offline und sendet von sich aus nichts: keine Telemetrie, keine Nutzungsstatistik, kein Lizenzserver, kein Konto.
+
+• Verbindungen entstehen nur, wenn Sie an einen Netzwerkdrucker drucken, einen Link öffnen oder die Versionsabfrage einschalten.
+• Die Versionsabfrage sendet eine HTTPS-Anfrage ohne Daten über Sie oder den Rechner; sie lädt und installiert nie etwas.
+• Einstellungen, zuletzt verwendete Dateien und Fensterpositionen bleiben in Ihrem Benutzerordner; Vorschaubilder zuletzt verwendeter Etiketten liegen lokal.
+• Geheime Werte schützt das System (Windows DPAPI, macOS-Schlüsselbund, Linux Secret Service); sie erscheinen nie in Etiketten, Protokollen oder Meldungen. Ohne Schlüsselbund unter Linux liegen sie in einer Datei, die nur Ihr Konto lesen kann, und Plakette sagt das.</value>
+  </data>
+  <data name="Options_Help_privacy_Title" xml:space="preserve">
+    <value>Daten und Datenschutz</value>
+  </data>
+  <data name="Options_Help_settings_Body" xml:space="preserve">
+    <value>Jede Einstellung gilt und wird sofort gespeichert; es gibt keinen OK-Knopf. Die Knöpfe oben springen zu einem Abschnitt.
+
+• Allgemein – Sprache (ab dem nächsten Start), Maßeinheit, Darstellung und Akzentfarbe.
+• Ordner – wo Dialoge beginnen und wo fehlende verknüpfte Dateien gesucht werden.
+• Neue Objekte und Etiketten – Schrift, Linie, Füllung, Farben und Größe neuer Objekte, der zuletzt benutzte Stil, Namen von Variablen.
+• Raster und Fangen, Designer – Raster in beide Richtungen mit Versatz, Fangen, Auswahlrahmen, Marker.
+• Drucken, Start, Rückfragen – Drucker für neue Etiketten, Vorschau, Startseite, eigenes Fenster je Etikett, Einzelinstanz.
+• Datenschutz und Updates – die freiwillige Versionsabfrage.
+• Geheime Werte – Passwörter für Module und Datenquellen, vom System geschützt.
+
+Ein Schloss bedeutet: Ihre Organisation hat den Wert per Richtlinie festgelegt. Die Einstellungen stehen in einstellungen.json; Änderungen an der Datei außerhalb von Plakette werden automatisch übernommen.</value>
+  </data>
+  <data name="Options_Help_settings_Title" xml:space="preserve">
+    <value>Optionen und Einstellungen</value>
+  </data>
+  <data name="Options_Help_shortcuts_Body" xml:space="preserve">
+    <value>Unter macOS ersetzt Cmd die Strg-Taste.
+
+• F1 – Hilfe zur aktuellen Seite bzw. zum Bereich
+• Strg+, – Einstellungen
+• Strg+N – neues Etikett, Strg+O – öffnen, Strg+S – speichern, Strg+Umschalt+S – speichern unter
+• Strg+P – Seite Drucken
+• Strg+Z – rückgängig, Strg+Y oder Strg+Umschalt+Z – wiederholen
+• Strg+A – alles auswählen, Strg+D – duplizieren, Entf – löschen (Arbeitsfläche)
+• Pfeiltasten – um einen Rasterschritt verschieben, Umschalt+Pfeil – um 0,1 mm
+• F2 – Objekt umbenennen (Objektliste)
+• Strg+Mausrad – zoomen
+
+In einem Textfeld gehören Rückgängig und Wiederholen dem Feld.</value>
+  </data>
+  <data name="Options_Help_shortcuts_Title" xml:space="preserve">
+    <value>Tastenkürzel</value>
+  </data>
+  <data name="Options_Help_start_Body" xml:space="preserve">
+    <value>Plakette gestaltet Etiketten und druckt sie auf Etikettendruckern (ZPL, EPL2, CPCL, TSPL, DPL, SBPL, cab JScript, Brother QL raster, Brother P-touch raster) – ohne Treiber für den Etikettendrucker, unter Windows, Linux und macOS.
+
+## Ihr erstes Etikett
+
+• Auf der Seite Start Breite, Höhe und Auflösung eingeben oder eine gängige Größe wählen, dann Anlegen.
+• Oder ein Beispiel-Etikett öffnen: Es öffnet als neues, unbenanntes Etikett, das Beispiel selbst bleibt unverändert.
+• Im Designer Text, Barcodes, Linien, Rechtecke, Ellipsen und Bilder einfügen und an ihren Platz ziehen.
+• Mit Strg+S speichern, mit Strg+P drucken.
+
+## Seiten
+
+• Start – neues Etikett, Öffnen, zuletzt verwendete Etiketten mit Vorschau, Beispiele, Hilfe.
+• Designer – die Arbeitsfläche mit Objekten, Variablen und Eigenschaften.
+• Drucken – Eingaben, Menge, Vorschau genau wie gedruckt.
+• Drucker – Netzwerkdrucker, Warteschlangen des Systems und Dateien.
+• Einstellungen – alle Optionen; Änderungen gelten sofort.
+• Info – Version, Lizenzen, Module.
+
+F1 öffnet überall die Hilfe zur jeweiligen Seite.</value>
+  </data>
+  <data name="Options_Help_start_Title" xml:space="preserve">
+    <value>Erste Schritte</value>
+  </data>
+  <data name="Options_Help_support_Body" xml:space="preserve">
+    <value>• Ein roter Rahmen an einem Objekt: Die Meldung am Objekt sagt, was sich nicht drucken lässt; in den Eigenschaften beheben.
+• Der Drucker druckt nichts: auf der Seite Drucker das Testetikett drucken; Adresse, Port 9100 und eine Warteschlange prüfen, die Daten unverändert weitergibt.
+• Falsche Lage oder Größe: Etikettgröße und Auflösung mit dem Drucker vergleichen; die Vorschau auf der Seite Drucken ist das gedruckte Ergebnis.
+• Ein Problem mit der Einstellungsdatei steht oben auf der Seite Einstellungen; eine kaputte Datei wird gesichert, bevor sie ersetzt wird.
+
+Die Seite Info zeigt Version, Lizenzen und geladene Module. Technischer Support und die Anleitung sind unten verlinkt; hat Ihre Organisation eigene Links, fragen Sie zuerst Ihre Administration.</value>
+  </data>
+  <data name="Options_Help_support_Title" xml:space="preserve">
+    <value>Probleme und Support</value>
+  </data>
+  <data name="Options_Import_Done" xml:space="preserve">
+    <value>„{0}“ als neues Etikett importiert: {1} übernommen, {2} angenähert, {3} nicht übernommen.</value>
+  </data>
+  <data name="Options_Info_Formats" xml:space="preserve">
+    <value>Kann öffnen: {0}</value>
+  </data>
+  <data name="Options_Info_ModuleList" xml:space="preserve">
+    <value>Installiert: {0}</value>
+  </data>
+  <data name="Options_Info_ModuleProblem" xml:space="preserve">
+    <value>Nicht geladen: {0} – {1}</value>
+  </data>
+  <data name="Options_Info_Modules" xml:space="preserve">
+    <value>Module</value>
+  </data>
+  <data name="Options_Info_NoModules" xml:space="preserve">
+    <value>Kein optionales Modul installiert.</value>
+  </data>
+  <data name="Options_Info_Readme" xml:space="preserve">
+    <value>Liesmich</value>
+  </data>
+  <data name="Options_Info_ReadmeOpen" xml:space="preserve">
+    <value>Anzeigen</value>
+  </data>
+  <data name="Options_Info_ReadmeText" xml:space="preserve">
+    <value>Was Plakette kann und wie man beginnt (Hilfe, offline).</value>
+  </data>
+  <data name="Options_Info_Updates" xml:space="preserve">
+    <value>Updates</value>
+  </data>
+  <data name="Options_Label_Bold" xml:space="preserve">
+    <value>Fett</value>
+  </data>
+  <data name="Options_Label_FillColor" xml:space="preserve">
+    <value>Füllfarbe</value>
+  </data>
+  <data name="Options_Label_FillStyle" xml:space="preserve">
+    <value>Füllung</value>
+  </data>
+  <data name="Options_Label_Horizontal" xml:space="preserve">
+    <value>Waagerecht</value>
+  </data>
+  <data name="Options_Label_Italic" xml:space="preserve">
+    <value>Kursiv</value>
+  </data>
+  <data name="Options_Label_LineColor" xml:space="preserve">
+    <value>Linienfarbe</value>
+  </data>
+  <data name="Options_Label_LineStyle" xml:space="preserve">
+    <value>Linienstil</value>
+  </data>
+  <data name="Options_Label_Rounding" xml:space="preserve">
+    <value>Rundung (0–8)</value>
+  </data>
+  <data name="Options_Label_SameAsHorizontal" xml:space="preserve">
+    <value>Wie waagerecht</value>
+  </data>
+  <data name="Options_Label_SizePt" xml:space="preserve">
+    <value>Größe</value>
+  </data>
+  <data name="Options_Label_Thickness" xml:space="preserve">
+    <value>Stärke</value>
+  </data>
+  <data name="Options_Label_Vertical" xml:space="preserve">
+    <value>Senkrecht</value>
+  </data>
+  <data name="Options_LineStyle_DashDot" xml:space="preserve">
+    <value>Strich-Punkt</value>
+  </data>
+  <data name="Options_LineStyle_DashDotDot" xml:space="preserve">
+    <value>Strich-Punkt-Punkt</value>
+  </data>
+  <data name="Options_LineStyle_Dashed" xml:space="preserve">
+    <value>Gestrichelt</value>
+  </data>
+  <data name="Options_LineStyle_Dotted" xml:space="preserve">
+    <value>Gepunktet</value>
+  </data>
+  <data name="Options_LineStyle_Erase" xml:space="preserve">
+    <value>Löschen (weiß)</value>
+  </data>
+  <data name="Options_LineStyle_None" xml:space="preserve">
+    <value>Keine</value>
+  </data>
+  <data name="Options_LineStyle_Solid" xml:space="preserve">
+    <value>Durchgezogen</value>
+  </data>
+  <data name="Options_Marker_Counter" xml:space="preserve">
+    <value>Zähler</value>
+  </data>
+  <data name="Options_Marker_DataSource" xml:space="preserve">
+    <value>Datenquelle</value>
+  </data>
+  <data name="Options_Marker_Events" xml:space="preserve">
+    <value>Ereignisse</value>
+  </data>
+  <data name="Options_Marker_Locked" xml:space="preserve">
+    <value>Gesperrt</value>
+  </data>
+  <data name="Options_Marker_Name" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <data name="Options_Marker_PrinterElement" xml:space="preserve">
+    <value>Druckerelement</value>
+  </data>
+  <data name="Options_NewLabelPrinter_None" xml:space="preserve">
+    <value>Keiner (beim Drucken der Standarddrucker)</value>
+  </data>
+  <data name="Options_NewWindow_Failed" xml:space="preserve">
+    <value>Ein neues Plakette-Fenster ließ sich nicht starten: {0}</value>
+  </data>
+  <data name="Options_Policy_Broken" xml:space="preserve">
+    <value>{0} ist kein gültiges JSON-Objekt und wird übergangen.</value>
+  </data>
+  <data name="Options_Policy_Invalid" xml:space="preserve">
+    <value>{0}: unbrauchbare Werte übergangen bei: {1}</value>
+  </data>
+  <data name="Options_Policy_Locked" xml:space="preserve">
+    <value>Von Ihrer Organisation festgelegt</value>
+  </data>
+  <data name="Options_Policy_LockedTip" xml:space="preserve">
+    <value>Eine Richtlinie legt diesen Wert fest; er lässt sich hier nicht ändern.</value>
+  </data>
+  <data name="Options_Policy_ReadError" xml:space="preserve">
+    <value>{0} ließ sich nicht lesen: {1}</value>
+  </data>
+  <data name="Options_Policy_Unknown" xml:space="preserve">
+    <value>{0}: unbekannte Einstellungen übergangen: {1}</value>
+  </data>
+  <data name="Options_Print_ConfirmLarge" xml:space="preserve">
+    <value>{0} Etiketten auf „{1}“ drucken?</value>
+  </data>
+  <data name="Options_Print_ConfirmLargeTitle" xml:space="preserve">
+    <value>Viele Etiketten drucken?</value>
+  </data>
+  <data name="Options_PrinterSettings_Label" xml:space="preserve">
+    <value>Im Etikett gespeicherte Einstellungen</value>
+  </data>
+  <data name="Options_PrinterSettings_Printer" xml:space="preserve">
+    <value>Einstellungen des Druckers</value>
+  </data>
+  <data name="Options_Privacy_Note" xml:space="preserve">
+    <value>Plakette sendet von sich aus nichts ins Internet: keine Telemetrie, keine Lizenzprüfung, kein Konto. Nur was Sie hier einschalten, verlässt den Rechner.</value>
+  </data>
+  <data name="Options_Proxy_Password" xml:space="preserve">
+    <value>Passwort</value>
+  </data>
+  <data name="Options_Proxy_PasswordSaved" xml:space="preserve">
+    <value>Passwort des Proxys gespeichert.</value>
+  </data>
+  <data name="Options_Proxy_System" xml:space="preserve">
+    <value>Proxy des Systems</value>
+  </data>
+  <data name="Options_Proxy_Text" xml:space="preserve">
+    <value>Leer: der Proxy des Systems. Das Passwort liegt bei den geheimen Werten und wird nie angezeigt.</value>
+  </data>
+  <data name="Options_Proxy_Title" xml:space="preserve">
+    <value>Proxy für die Versionsabfrage</value>
+  </data>
+  <data name="Options_RecentFolders_Clear" xml:space="preserve">
+    <value>Liste leeren</value>
+  </data>
+  <data name="Options_RecentFolders_None" xml:space="preserve">
+    <value>Noch kein Ordner verwendet.</value>
+  </data>
+  <data name="Options_RubberBand_Enclosed" xml:space="preserve">
+    <value>Ganz eingeschlossene Objekte</value>
+  </data>
+  <data name="Options_RubberBand_Touching" xml:space="preserve">
+    <value>Berührte Objekte</value>
+  </data>
+  <data name="Options_SampleText_asset_tag_50x25" xml:space="preserve">
+    <value>Rahmen, Inventarnummer und QR-Code</value>
+  </data>
+  <data name="Options_SampleText_product_label_57x32" xml:space="preserve">
+    <value>Name, Preis und EAN-13</value>
+  </data>
+  <data name="Options_SampleText_serial_number_50x25" xml:space="preserve">
+    <value>Zähler, Datum und Code 128</value>
+  </data>
+  <data name="Options_SampleText_shelf_label_100x50" xml:space="preserve">
+    <value>Großer Lagerplatz mit QR-Code</value>
+  </data>
+  <data name="Options_SampleText_shipping_label_100x150" xml:space="preserve">
+    <value>Empfänger, Sendungsnummer mit Code 128 und QR-Code</value>
+  </data>
+  <data name="Options_Sample_OpenTip" xml:space="preserve">
+    <value>„{0}“ als neues Etikett öffnen</value>
+  </data>
+  <data name="Options_Sample_asset_tag_50x25" xml:space="preserve">
+    <value>Inventaretikett 50 × 25 mm</value>
+  </data>
+  <data name="Options_Sample_product_label_57x32" xml:space="preserve">
+    <value>Artikeletikett 57 × 32 mm</value>
+  </data>
+  <data name="Options_Sample_serial_number_50x25" xml:space="preserve">
+    <value>Seriennummer 50 × 25 mm</value>
+  </data>
+  <data name="Options_Sample_shelf_label_100x50" xml:space="preserve">
+    <value>Regaletikett 100 × 50 mm</value>
+  </data>
+  <data name="Options_Sample_shipping_label_100x150" xml:space="preserve">
+    <value>Versandetikett 100 × 150 mm</value>
+  </data>
+  <data name="Options_Secrets_Databases" xml:space="preserve">
+    <value>Datenquellen (Datenbanken)</value>
+  </data>
+  <data name="Options_Secrets_FileError" xml:space="preserve">
+    <value>Die Datei der geheimen Werte {0} lässt sich nicht verwenden: {1}</value>
+  </data>
+  <data name="Options_Secrets_InvalidName" xml:space="preserve">
+    <value>Modul und Schlüssel dürfen nur Buchstaben, Ziffern und . _ : - enthalten (höchstens 100 Zeichen).</value>
+  </data>
+  <data name="Options_Secrets_Key" xml:space="preserve">
+    <value>Schlüssel</value>
+  </data>
+  <data name="Options_Secrets_Module" xml:space="preserve">
+    <value>Für</value>
+  </data>
+  <data name="Options_Secrets_None" xml:space="preserve">
+    <value>Kein geheimer Wert abgelegt.</value>
+  </data>
+  <data name="Options_Secrets_Note" xml:space="preserve">
+    <value>Passwörter und Schlüssel für Module und Datenquellen werden vom System geschützt abgelegt und nie wieder angezeigt; Etiketten und die Einstellungsdatei enthalten sie nie.</value>
+  </data>
+  <data name="Options_Secrets_Override" xml:space="preserve">
+    <value>Wert setzen oder überschreiben</value>
+  </data>
+  <data name="Options_Secrets_OverrideText" xml:space="preserve">
+    <value>Das Feld schreibt nur: Der Wert wird nie angezeigt, auch nicht nach dem Speichern.</value>
+  </data>
+  <data name="Options_Secrets_ProtectFailed" xml:space="preserve">
+    <value>Das System konnte den Wert nicht verschlüsseln ({0}).</value>
+  </data>
+  <data name="Options_Secrets_Protection_FileOnly" xml:space="preserve">
+    <value>In einer Datei, die nur Ihr Benutzerkonto lesen kann (nicht verschlüsselt)</value>
+  </data>
+  <data name="Options_Secrets_Protection_LinuxSecretService" xml:space="preserve">
+    <value>Im Schlüsselbund Ihrer Sitzung (Secret Service)</value>
+  </data>
+  <data name="Options_Secrets_Protection_MacKeychain" xml:space="preserve">
+    <value>Im Schlüsselbund von macOS</value>
+  </data>
+  <data name="Options_Secrets_Protection_MemoryOnly" xml:space="preserve">
+    <value>Nur bis zum Beenden</value>
+  </data>
+  <data name="Options_Secrets_Protection_WindowsDpapi" xml:space="preserve">
+    <value>Von Windows für Ihr Benutzerkonto verschlüsselt (DPAPI)</value>
+  </data>
+  <data name="Options_Secrets_Remove" xml:space="preserve">
+    <value>Entfernen</value>
+  </data>
+  <data name="Options_Secrets_Save" xml:space="preserve">
+    <value>Speichern</value>
+  </data>
+  <data name="Options_Secrets_Saved" xml:space="preserve">
+    <value>Geheimer Wert „{0}“ gespeichert.</value>
+  </data>
+  <data name="Options_Secrets_Stored" xml:space="preserve">
+    <value>Abgelegte Werte</value>
+  </data>
+  <data name="Options_Secrets_Value" xml:space="preserve">
+    <value>Wert</value>
+  </data>
+  <data name="Options_Secrets_VaultFailed" xml:space="preserve">
+    <value>Der Schlüsselbund des Systems hat den Wert nicht angenommen: {0}</value>
+  </data>
+  <data name="Options_Secrets_WarningFileOnly" xml:space="preserve">
+    <value>Kein Schlüsselbund des Systems verfügbar: Geheime Werte liegen in einer Datei, die nur Ihr Benutzerkonto lesen kann, aber nicht verschlüsselt.</value>
+  </data>
+  <data name="Options_Secrets_WarningMemoryOnly" xml:space="preserve">
+    <value>Geheime Werte gelten nur bis zum Beenden (kein Schlüsselbund des Systems, und eine Richtlinie erlaubt keine unverschlüsselte Datei).</value>
+  </data>
+  <data name="Options_Section_Administration" xml:space="preserve">
+    <value>Verwaltung</value>
+  </data>
+  <data name="Options_Section_Appearance" xml:space="preserve">
+    <value>Darstellung</value>
+  </data>
+  <data name="Options_Section_Confirmations" xml:space="preserve">
+    <value>Rückfragen</value>
+  </data>
+  <data name="Options_Section_Defaults" xml:space="preserve">
+    <value>Neue Objekte und Etiketten</value>
+  </data>
+  <data name="Options_Section_Designer" xml:space="preserve">
+    <value>Designer</value>
+  </data>
+  <data name="Options_Section_Folders" xml:space="preserve">
+    <value>Ordner</value>
+  </data>
+  <data name="Options_Section_GridMore" xml:space="preserve">
+    <value>Raster und Fangen</value>
+  </data>
+  <data name="Options_Section_Printing" xml:space="preserve">
+    <value>Drucken</value>
+  </data>
+  <data name="Options_Section_Privacy" xml:space="preserve">
+    <value>Datenschutz und Updates</value>
+  </data>
+  <data name="Options_Section_Secrets" xml:space="preserve">
+    <value>Geheime Werte</value>
+  </data>
+  <data name="Options_Section_Start" xml:space="preserve">
+    <value>Start</value>
+  </data>
+  <data name="Options_Settings_ChangedOnDisk" xml:space="preserve">
+    <value>Die Einstellungsdatei wurde außerhalb von Plakette geändert – ihre Einstellungen gelten jetzt.</value>
+  </data>
+  <data name="Options_Start_Download" xml:space="preserve">
+    <value>Herunterladen</value>
+  </data>
+  <data name="Options_Start_Learn" xml:space="preserve">
+    <value>Lernen und Hilfe</value>
+  </data>
+  <data name="Options_Start_LearnText" xml:space="preserve">
+    <value>Die Hilfe funktioniert offline und in Ihrer Sprache; Links öffnen im Browser.</value>
+  </data>
+  <data name="Options_Start_NewVersion" xml:space="preserve">
+    <value>Neue Version verfügbar: {0}</value>
+  </data>
+  <data name="Options_Start_RecentInfo" xml:space="preserve">
+    <value>{0} · {1}</value>
+  </data>
+  <data name="Options_Start_Samples" xml:space="preserve">
+    <value>Neu aus einem Beispiel</value>
+  </data>
+  <data name="Options_Start_Software" xml:space="preserve">
+    <value>Softwareinformation</value>
+  </data>
+  <data name="Options_Start_Version" xml:space="preserve">
+    <value>Plakette {0}</value>
+  </data>
+  <data name="Options_Start_Welcome" xml:space="preserve">
+    <value>Willkommen bei Plakette</value>
+  </data>
+  <data name="Options_Start_WelcomeClose" xml:space="preserve">
+    <value>Verstanden</value>
+  </data>
+  <data name="Options_Start_WelcomeText" xml:space="preserve">
+    <value>Legen Sie ein Etikett mit seiner Größe an oder beginnen Sie mit einem der Beispiele unten. F1 öffnet auf jeder Seite die Hilfe.</value>
+  </data>
+  <data name="Options_Theme_Dark" xml:space="preserve">
+    <value>Dunkel</value>
+  </data>
+  <data name="Options_Theme_Light" xml:space="preserve">
+    <value>Hell</value>
+  </data>
+  <data name="Options_Theme_System" xml:space="preserve">
+    <value>Wie das System</value>
+  </data>
+  <data name="Options_Thumbnail_Info" xml:space="preserve">
+    <value>{0} × {1} mm · {2} dpi</value>
+  </data>
+  <data name="Options_Unit_Labels" xml:space="preserve">
+    <value>Etiketten</value>
+  </data>
+  <data name="Options_Update_Available" xml:space="preserve">
+    <value>Version {0} ist verfügbar (installiert: {1}).</value>
+  </data>
+  <data name="Options_Update_BadAnswer" xml:space="preserve">
+    <value>die Antwort enthält keine Versionsnummer</value>
+  </data>
+  <data name="Options_Update_CheckNow" xml:space="preserve">
+    <value>Jetzt prüfen</value>
+  </data>
+  <data name="Options_Update_Current" xml:space="preserve">
+    <value>Plakette {0} ist die neueste Version.</value>
+  </data>
+  <data name="Options_Update_Disabled" xml:space="preserve">
+    <value>Die Versionsabfrage ist abgeschaltet.</value>
+  </data>
+  <data name="Options_Update_Failed" xml:space="preserve">
+    <value>Die Versionsabfrage hat nicht geklappt: {0}</value>
+  </data>
+  <data name="Options_Update_HttpStatus" xml:space="preserve">
+    <value>der Server antwortete mit Status {0}</value>
+  </data>
+  <data name="Options_Update_NotChecked" xml:space="preserve">
+    <value>In dieser Sitzung nicht geprüft.</value>
+  </data>
+  <data name="Options_Update_NotHttps" xml:space="preserve">
+    <value>nur https-Adressen sind erlaubt</value>
+  </data>
+  <data name="Options_Update_Timeout" xml:space="preserve">
+    <value>keine Antwort innerhalb von 10 Sekunden</value>
+  </data>
+  <data name="Options_Update_Title" xml:space="preserve">
+    <value>Versionsabfrage</value>
+  </data>
+  <data name="Options_Update_WhatIsSent" xml:space="preserve">
+    <value>Eine einzige HTTPS-Anfrage ohne Daten über Sie oder diesen Rechner; Plakette zeigt nur die Nummer und einen Link, es lädt und installiert nie etwas.</value>
+  </data>
+  <data name="Options_VariablePrefix_None" xml:space="preserve">
+    <value>nach Art</value>
+  </data>
+  <data name="Options_Field_ShowPrintArea" xml:space="preserve">
+    <value>Druckbereich zeigen</value>
+  </data>
+  <data name="Options_Desc_ShowPrintArea" xml:space="preserve">
+    <value>Rote Linie an der Grenze des bedruckbaren Bereichs und die Ränder auf der Arbeitsfläche.</value>
+  </data>
+  <data name="Options_Field_Guides" xml:space="preserve">
+    <value>Hilfslinien</value>
+  </data>
+  <data name="Options_Desc_Guides" xml:space="preserve">
+    <value>Aus den Linealen gezogene Hilfslinien werden je Etikettdatei gemerkt und kommen beim nächsten Öffnen wieder.</value>
+  </data>
+  <data name="Options_Guides_Count" xml:space="preserve">
+    <value>Hilfslinien für {0} Etikettdateien gemerkt.</value>
+  </data>
+  <data name="Options_Guides_Clear" xml:space="preserve">
+    <value>Gemerkte Hilfslinien vergessen</value>
+  </data>
+  <data name="Options_Field_SecretNames" xml:space="preserve">
+    <value>Namen der geheimen Werte</value>
+  </data>
+  <data name="Options_Field_GlobalVariablesPath" xml:space="preserve">
+    <value>Datei der globalen Variablen</value>
+  </data>
+  <data name="Options_Desc_GlobalVariablesPath" xml:space="preserve">
+    <value>Gemeinsam für alle Etiketten mit globalen Variablen. Nicht gesetzt: {0}</value>
+  </data>
+  <data name="Options_GlobalVariables_Choose" xml:space="preserve">
+    <value>Datei wählen …</value>
+  </data>
+  <data name="Options_GlobalVariables_FileType" xml:space="preserve">
+    <value>Globale Variablen</value>
+  </data>
+  <data name="Options_Policy_Unprotected" xml:space="preserve">
+    <value>{0} wird übergangen: Auch andere Konten als Administratoren können die Datei ändern ({1}). Ordner und Datei dürfen nur Administratoren beschreiben können.</value>
+  </data>
+  <data name="Options_Secrets_Forms" xml:space="preserve">
+    <value>Anmeldungen der Formulare (Name: Schlüssel:Rechner:Port)</value>
+  </data>
+</root>

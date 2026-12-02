@@ -1,0 +1,19 @@
+SIZE 50 mm,30 mm
+GAP 2 mm,0
+CODEPAGE 1252
+DIRECTION 0
+REM Eigene Beispieldatei fuer den Import von TSPL (nach dem TSPL/TSPL2 Programming Manual, ohne Fremddateien)
+SET COUNTER @1 1
+@1 = "0001"
+CLS
+TEXT 20,10,"3",0,1,1,"Plakette"
+TEXT 20,40,"4",0,2,2,"Größe"
+TEXT 380,20,"2",90,1,1,"Drehung"
+TEXT 20,210,"1",0,1,1,"Nr. "+@1
+BARCODE 20,100,"128",60,2,0,2,2,"ABC-123"
+BARCODE 20,170,"EAN13",30,0,0,2,2,"400638133393"
+QRCODE 250,100,M,4,A,0,"https://example.com"
+DMATRIX 330,100,60,60,x5,"DM-Inhalt"
+BAR 10,5,380,2
+BOX 5,2,395,235,3
+PRINT 1,1

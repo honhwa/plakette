@@ -1,0 +1,1057 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <!-- Französisch (fr): maschinell vorübersetzt (Claude, 2026-11-28), Fachbegriffe nach docs/glossary.csv.
+       NOCH NICHT GEGENGELESEN – vor dem ersten öffentlichen Release liest ein Muttersprachler jede Zeile gegen.
+       Schlüssel und Platzhalter wie in der englischen Datei; LocalizationTests prüft beides. -->
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Production_Api_BadRequest" xml:space="preserve">
+    <value>Requête non valide.</value>
+  </data>
+  <data name="Production_Api_BindingLan" xml:space="preserve">
+    <value>cet ordinateur et les réseaux privés</value>
+  </data>
+  <data name="Production_Api_BindingLocal" xml:space="preserve">
+    <value>cet ordinateur uniquement</value>
+  </data>
+  <data name="Production_Api_BodyTooLarge" xml:space="preserve">
+    <value>La requête est trop volumineuse.</value>
+  </data>
+  <data name="Production_Api_Forbidden" xml:space="preserve">
+    <value>L’accès depuis cette adresse n’est pas autorisé.</value>
+  </data>
+  <data name="Production_Api_HeaderTooLarge" xml:space="preserve">
+    <value>L’en-tête de la requête est trop volumineux.</value>
+  </data>
+  <data name="Production_Api_LengthRequired" xml:space="preserve">
+    <value>La requête doit contenir « Content-Length » (le transfert par blocs n’est pas pris en charge).</value>
+  </data>
+  <data name="Production_Api_Method" xml:space="preserve">
+    <value>Cette méthode n’est pas autorisée ici.</value>
+  </data>
+  <data name="Production_Api_NoToken" xml:space="preserve">
+    <value>L’API d’impression n’a pas encore de jeton. Créez-en un dans Paramètres › Automatisation.</value>
+  </data>
+  <data name="Production_Api_NotFound" xml:space="preserve">
+    <value>Introuvable.</value>
+  </data>
+  <data name="Production_Api_OneJob" xml:space="preserve">
+    <value>Exactement un travail est attendu.</value>
+  </data>
+  <data name="Production_Api_PortBusy" xml:space="preserve">
+    <value>L’API d’impression ne peut pas écouter sur le port {0} : {1}</value>
+  </data>
+  <data name="Production_Api_Started" xml:space="preserve">
+    <value>API d’impression démarrée sur le port {0} ({1}).</value>
+  </data>
+  <data name="Production_Api_Stopped" xml:space="preserve">
+    <value>API d’impression arrêtée.</value>
+  </data>
+  <data name="Production_Api_Unauthorized" xml:space="preserve">
+    <value>Jeton manquant ou incorrect.</value>
+  </data>
+  <data name="Production_Approval_Broken" xml:space="preserve">
+    <value>La liste des validations « {0} » est endommagée.</value>
+  </data>
+  <data name="Production_Approval_DefaultMeaning" xml:space="preserve">
+    <value>Validé pour la production</value>
+  </data>
+  <data name="Production_Approval_FourEyes" xml:space="preserve">
+    <value>Principe des quatre yeux : {0} a enregistré cette version en dernier et ne peut pas la valider. Une autre personne doit la valider.</value>
+  </data>
+  <data name="Production_Approval_Locked" xml:space="preserve">
+    <value>La liste des validations « {0} » est verrouillée ou ne peut pas être ouverte.</value>
+  </data>
+  <data name="Production_Approval_ReasonMissing" xml:space="preserve">
+    <value>Veuillez indiquer un motif.</value>
+  </data>
+  <data name="Production_Approval_SignatureWrong" xml:space="preserve">
+    <value>Pour signer, saisissez exactement votre nom de connexion : {0}</value>
+  </data>
+  <data name="Production_Archive_Damaged" xml:space="preserve">
+    <value>Le travail archivé est endommagé ou a été modifié.</value>
+  </data>
+  <data name="Production_Archive_Missing" xml:space="preserve">
+    <value>Le travail archivé est manquant.</value>
+  </data>
+  <data name="Production_Batch_Action" xml:space="preserve">
+    <value>Action de l’imprimante après chaque lot</value>
+  </data>
+  <data name="Production_Batch_ActionFeed" xml:space="preserve">
+    <value>Avancer une étiquette vierge</value>
+  </data>
+  <data name="Production_Batch_ActionNone" xml:space="preserve">
+    <value>Aucune</value>
+  </data>
+  <data name="Production_Batch_ActionPause" xml:space="preserve">
+    <value>Mettre l’imprimante en pause</value>
+  </data>
+  <data name="Production_Batch_AddFooter" xml:space="preserve">
+    <value>Ajouter une étiquette de fin</value>
+  </data>
+  <data name="Production_Batch_AddHeader" xml:space="preserve">
+    <value>Ajouter une étiquette d’en-tête</value>
+  </data>
+  <data name="Production_Batch_Card" xml:space="preserve">
+    <value>Impression par lots</value>
+  </data>
+  <data name="Production_Batch_ConditionLeft" xml:space="preserve">
+    <value>Former des lots uniquement si (valeur)</value>
+  </data>
+  <data name="Production_Batch_ConditionRight" xml:space="preserve">
+    <value>… est égal à</value>
+  </data>
+  <data name="Production_Batch_Count" xml:space="preserve">
+    <value>Étiquettes par lot</value>
+  </data>
+  <data name="Production_Batch_Enable" xml:space="preserve">
+    <value>Étiquette d’en-tête et de fin par lot</value>
+  </data>
+  <data name="Production_Batch_Mode" xml:space="preserve">
+    <value>Un lot est</value>
+  </data>
+  <data name="Production_Batch_ModeFixedCount" xml:space="preserve">
+    <value>un nombre fixe d’étiquettes</value>
+  </data>
+  <data name="Production_Batch_ModeOnVariableChange" xml:space="preserve">
+    <value>nouveau quand une variable change</value>
+  </data>
+  <data name="Production_Batch_ModeVariableQuantity" xml:space="preserve">
+    <value>autant d’étiquettes qu’une variable l’indique</value>
+  </data>
+  <data name="Production_Batch_ModeWholeJob" xml:space="preserve">
+    <value>tout le travail d’impression</value>
+  </data>
+  <data name="Production_Batch_NoPages" xml:space="preserve">
+    <value>Pas encore d’étiquette d’en-tête ni de fin : créez-les ici ou avec les onglets de page au-dessus du plan de travail.</value>
+  </data>
+  <data name="Production_Batch_NoVariable" xml:space="preserve">
+    <value>(choisir)</value>
+  </data>
+  <data name="Production_Batch_Pages" xml:space="preserve">
+    <value>Étiquette d’en-tête : {0} · étiquette de fin : {1}</value>
+  </data>
+  <data name="Production_Batch_Variable" xml:space="preserve">
+    <value>Variable</value>
+  </data>
+  <data name="Production_Batch_VariableMissing" xml:space="preserve">
+    <value>Lot : ce type de lot nécessite une variable.</value>
+  </data>
+  <data name="Production_Change_Created" xml:space="preserve">
+    <value>Nouveau modèle</value>
+  </data>
+  <data name="Production_Change_DataAdded" xml:space="preserve">
+    <value>Source de données « {0} » ajoutée</value>
+  </data>
+  <data name="Production_Change_DataChanged" xml:space="preserve">
+    <value>Source de données « {0} » modifiée : {1}</value>
+  </data>
+  <data name="Production_Change_DataRemoved" xml:space="preserve">
+    <value>Source de données « {0} » supprimée</value>
+  </data>
+  <data name="Production_Change_DocumentChanged" xml:space="preserve">
+    <value>Fichier modifié : {1}</value>
+  </data>
+  <data name="Production_Change_ItemAdded" xml:space="preserve">
+    <value>Objet « {0} » ajouté</value>
+  </data>
+  <data name="Production_Change_ItemChanged" xml:space="preserve">
+    <value>Objet « {0} » modifié : {1}</value>
+  </data>
+  <data name="Production_Change_ItemRemoved" xml:space="preserve">
+    <value>Objet « {0} » supprimé</value>
+  </data>
+  <data name="Production_Change_LabelAdded" xml:space="preserve">
+    <value>Étiquette « {0} » ajoutée</value>
+  </data>
+  <data name="Production_Change_LabelChanged" xml:space="preserve">
+    <value>Étiquette « {0} » modifiée : {1}</value>
+  </data>
+  <data name="Production_Change_LabelRemoved" xml:space="preserve">
+    <value>Étiquette « {0} » supprimée</value>
+  </data>
+  <data name="Production_Change_More" xml:space="preserve">
+    <value>… et {1} autres modifications</value>
+  </data>
+  <data name="Production_Change_SetupChanged" xml:space="preserve">
+    <value>Configuration de « {0} » modifiée : {1}</value>
+  </data>
+  <data name="Production_Check_LogUnavailable" xml:space="preserve">
+    <value>Non imprimé car le journal d’impression ne peut pas être écrit : {0}</value>
+  </data>
+  <data name="Production_Check_NotApproved" xml:space="preserve">
+    <value>Le modèle « {0} » n’est pas validé dans cette version {1} (verrou de validation). Seuls les modèles validés peuvent être imprimés.</value>
+  </data>
+  <data name="Production_Check_ReadOnly" xml:space="preserve">
+    <value>Mode lecture seule : rien n’est envoyé à une imprimante.</value>
+  </data>
+  <data name="Production_Check_ReasonMissing" xml:space="preserve">
+    <value>Une réimpression nécessite un motif.</value>
+  </data>
+  <data name="Production_Cli_ApprovalLine" xml:space="preserve">
+    <value>{0}  {1}  validé par {2} le {3} : {4}</value>
+  </data>
+  <data name="Production_Cli_ApprovalLineRevoked" xml:space="preserve">
+    <value>{0}  {1}  validé par {2} le {3}, retiré par {5} : {6}</value>
+  </data>
+  <data name="Production_Cli_Approved" xml:space="preserve">
+    <value>{0} validé (version {1}) par {2} le {3}.</value>
+  </data>
+  <data name="Production_Cli_ArgumentMissing" xml:space="preserve">
+    <value>« {0} » nécessite un fichier ou un identifiant.</value>
+  </data>
+  <data name="Production_Cli_CurrentApproved" xml:space="preserve">
+    <value>Version actuelle {0} : validée par {1} le {2}.</value>
+  </data>
+  <data name="Production_Cli_CurrentNotApproved" xml:space="preserve">
+    <value>Version actuelle {0} : non validée.</value>
+  </data>
+  <data name="Production_Cli_DateInvalid" xml:space="preserve">
+    <value>{0} : « {1} » n’est pas une date (par ex. 2026-11-28 ou 2026-11-28T14:00).</value>
+  </data>
+  <data name="Production_Cli_EntryUnknown" xml:space="preserve">
+    <value>Il n’y a pas d’entrée « {0} » dans le journal d’impression.</value>
+  </data>
+  <data name="Production_Cli_Exported" xml:space="preserve">
+    <value>Rapport d’audit de {0} entrées enregistré : {1}</value>
+  </data>
+  <data name="Production_Cli_FileMissing" xml:space="preserve">
+    <value>Le fichier « {0} » n’existe pas.</value>
+  </data>
+  <data name="Production_Cli_FormatUnknown" xml:space="preserve">
+    <value>Format inconnu « {0} ».</value>
+  </data>
+  <data name="Production_Cli_Help" xml:space="preserve">
+    <value>Production, piste d’audit et automatisation :
+  {0} log [show] [--from DATE] [--to DATE] [--count N] [--json]   afficher le journal d’impression
+  {0} log verify                                                    vérifier la chaîne de hachage (code de sortie 3 = endommagée)
+  {0} log export &lt;rapport.html|.csv|.json&gt; [--from DATE] [--to DATE] exporter un rapport d’audit
+  {0} log reprint &lt;id&gt; --reason "&lt;texte&gt;" [--printer &lt;nom&gt;] [--no-status-check]  réimprimer exactement le travail enregistré
+  {0} approve &lt;etiquette.plakette&gt; --confirm &lt;nom de connexion&gt; [--comment "&lt;signification&gt;"]
+  {0} revoke &lt;etiquette.plakette|hachage&gt; --confirm &lt;nom de connexion&gt; --reason "&lt;texte&gt;"
+  {0} approvals [--all]                                             afficher les versions validées
+  {0} changes &lt;etiquette.plakette&gt;                                  journal des modifications d’un modèle
+  {0} run &lt;fichier de travail&gt; [--template X] [--template-folder D] [--printer P] [--format F] [--preview]
+  {0} watch [&lt;dossier&gt;] [--template X] [--template-folder D] [--printer P] [--format F] [--once] [--preview]
+  {0} serve [--port N]                                              dossiers surveillés et API d’impression des paramètres
+  {0} api-token                                                     créer un nouveau jeton pour l’API d’impression (affiché une fois)
+  --read-only à n’importe quelle position : rien n’est envoyé à une imprimante.
+  Fichiers de travail : CSV/texte, JSON, XML (print_job, variable, print_to_file), lignes (LABEL, SET, PRINT, PORT …),
+  XML Oracle WMS (SAP AII analogue), tout XML (enregistrements), blocs Nom=Valeur. Formats : auto, csv, json, xml, job,
+  oracle, sap, xml-records, keyvalue. Mots allemands : protokoll anzeigen/pruefen/export/nachdrucken, freigeben,
+  zurueckziehen, freigaben, aenderungen, befehlsdatei, ueberwachen, dienst, --nur-lesen.</value>
+  </data>
+  <data name="Production_Cli_LogEmpty" xml:space="preserve">
+    <value>Le journal d’impression est vide.</value>
+  </data>
+  <data name="Production_Cli_LogLine" xml:space="preserve">
+    <value>{0,5}  {1}  {2,-12}  {3}  {4}  [{5}]</value>
+  </data>
+  <data name="Production_Cli_NoApprovals" xml:space="preserve">
+    <value>Aucune version validée.</value>
+  </data>
+  <data name="Production_Cli_NoChanges" xml:space="preserve">
+    <value>Aucune entrée pour ce modèle.</value>
+  </data>
+  <data name="Production_Cli_NoHotfolders" xml:space="preserve">
+    <value>Aucun dossier surveillé n’est configuré. Indiquez un dossier ou configurez-en un dans Paramètres › Automatisation.</value>
+  </data>
+  <data name="Production_Cli_NotApproved" xml:space="preserve">
+    <value>« {0} » n’est pas validé.</value>
+  </data>
+  <data name="Production_Cli_NothingToServe" xml:space="preserve">
+    <value>Ni dossier surveillé ni API d’impression n’est activé.</value>
+  </data>
+  <data name="Production_Cli_Revoked" xml:space="preserve">
+    <value>Validation de {0} (version {1}) retirée.</value>
+  </data>
+  <data name="Production_Cli_TokenCreated" xml:space="preserve">
+    <value>Nouveau jeton pour l’API d’impression (visible uniquement maintenant ; seul son hachage est enregistré) : {0}</value>
+  </data>
+  <data name="Production_Cli_WatchOnce" xml:space="preserve">
+    <value>{0} : {1} fichiers traités, {2} en échec.</value>
+  </data>
+  <data name="Production_Cli_Watching" xml:space="preserve">
+    <value>{0} : surveillance de {1} (Ctrl+C pour arrêter).</value>
+  </data>
+  <data name="Production_Column_Details" xml:space="preserve">
+    <value>Détails</value>
+  </data>
+  <data name="Production_Column_Id" xml:space="preserve">
+    <value>Identifiant</value>
+  </data>
+  <data name="Production_Column_Kind" xml:space="preserve">
+    <value>Événement</value>
+  </data>
+  <data name="Production_Column_Printer" xml:space="preserve">
+    <value>Imprimante</value>
+  </data>
+  <data name="Production_Column_Quantity" xml:space="preserve">
+    <value>Quantité</value>
+  </data>
+  <data name="Production_Column_Result" xml:space="preserve">
+    <value>Résultat</value>
+  </data>
+  <data name="Production_Column_Sequence" xml:space="preserve">
+    <value>N°</value>
+  </data>
+  <data name="Production_Column_Source" xml:space="preserve">
+    <value>Origine</value>
+  </data>
+  <data name="Production_Column_Template" xml:space="preserve">
+    <value>Modèle</value>
+  </data>
+  <data name="Production_Column_Time" xml:space="preserve">
+    <value>Heure</value>
+  </data>
+  <data name="Production_Column_User" xml:space="preserve">
+    <value>Utilisateur</value>
+  </data>
+  <data name="Production_Column_Version" xml:space="preserve">
+    <value>Version</value>
+  </data>
+  <data name="Production_Command_At" xml:space="preserve">
+    <value>{0} : {1}</value>
+  </data>
+  <data name="Production_Command_CountInvalid" xml:space="preserve">
+    <value>« {0} » doit être un nombre entier de 1 à {2}, pas « {1} ».</value>
+  </data>
+  <data name="Production_Command_Job" xml:space="preserve">
+    <value>Travail {0}</value>
+  </data>
+  <data name="Production_Command_JsonInvalid" xml:space="preserve">
+    <value>Le JSON n’est pas valide : {0}</value>
+  </data>
+  <data name="Production_Command_JsonNotObject" xml:space="preserve">
+    <value>Chaque travail doit être un objet JSON.</value>
+  </data>
+  <data name="Production_Command_JsonVariables" xml:space="preserve">
+    <value>« variables » doit être un objet (nom → valeur).</value>
+  </data>
+  <data name="Production_Command_KeyValueSyntax" xml:space="preserve">
+    <value>« Nom=Valeur » ou « Nom : Valeur » attendu.</value>
+  </data>
+  <data name="Production_Command_Line" xml:space="preserve">
+    <value>Ligne {0}</value>
+  </data>
+  <data name="Production_Command_NotText" xml:space="preserve">
+    <value>« {0} » doit être une valeur unique.</value>
+  </data>
+  <data name="Production_Command_Quote" xml:space="preserve">
+    <value>Un guillemet n’est pas fermé.</value>
+  </data>
+  <data name="Production_Command_Record" xml:space="preserve">
+    <value>Enregistrement {0} (ligne {1})</value>
+  </data>
+  <data name="Production_Command_SetSyntax" xml:space="preserve">
+    <value>SET nom=valeur attendu.</value>
+  </data>
+  <data name="Production_Command_TooLarge" xml:space="preserve">
+    <value>Le fichier de travail dépasse {0} Mio.</value>
+  </data>
+  <data name="Production_Command_TooManyJobs" xml:space="preserve">
+    <value>Le fichier contient plus de {0} travaux.</value>
+  </data>
+  <data name="Production_Command_UnknownCommand" xml:space="preserve">
+    <value>Commande inconnue « {0} ». Connues : LABEL, PRINTER, SET, QUANTITY, COPIES, JOBNAME, PORT, CLEAR, PRINT, COMMENT.</value>
+  </data>
+  <data name="Production_Command_VariableName" xml:space="preserve">
+    <value>Une variable n’a pas de nom.</value>
+  </data>
+  <data name="Production_Command_XmlEmpty" xml:space="preserve">
+    <value>Le fichier XML est vide.</value>
+  </data>
+  <data name="Production_Command_XmlInvalid" xml:space="preserve">
+    <value>Le XML n’est pas valide (ligne {0}) : {1}</value>
+  </data>
+  <data name="Production_Describe_Approved" xml:space="preserve">
+    <value>{0} validé (version {1}) : {2}</value>
+  </data>
+  <data name="Production_Describe_Print" xml:space="preserve">
+    <value>{0} : quantité {1} × {2} copies sur {3}</value>
+  </data>
+  <data name="Production_Describe_Reason" xml:space="preserve">
+    <value>Motif : {0}</value>
+  </data>
+  <data name="Production_Describe_ReprintOf" xml:space="preserve">
+    <value>Réimpression de {0}</value>
+  </data>
+  <data name="Production_Describe_Revoked" xml:space="preserve">
+    <value>Validation de {0} retirée (version {1}) : {2}</value>
+  </data>
+  <data name="Production_Describe_Saved" xml:space="preserve">
+    <value>{0} enregistré ({1} modifications)</value>
+  </data>
+  <data name="Production_Describe_Trigger" xml:space="preserve">
+    <value>Déclencheur : {0}</value>
+  </data>
+  <data name="Production_Format_Auto" xml:space="preserve">
+    <value>Détecter</value>
+  </data>
+  <data name="Production_Format_Csv" xml:space="preserve">
+    <value>Texte/CSV</value>
+  </data>
+  <data name="Production_Format_Job" xml:space="preserve">
+    <value>Lignes de commande (LABEL, SET, PRINT)</value>
+  </data>
+  <data name="Production_Format_Json" xml:space="preserve">
+    <value>JSON</value>
+  </data>
+  <data name="Production_Format_KeyValue" xml:space="preserve">
+    <value>Blocs Nom=Valeur</value>
+  </data>
+  <data name="Production_Format_Oracle" xml:space="preserve">
+    <value>XML Oracle WMS</value>
+  </data>
+  <data name="Production_Format_Sap" xml:space="preserve">
+    <value>XML SAP AII</value>
+  </data>
+  <data name="Production_Format_Xml" xml:space="preserve">
+    <value>Fichier de commandes XML</value>
+  </data>
+  <data name="Production_Format_XmlRecords" xml:space="preserve">
+    <value>Tout XML (enregistrements)</value>
+  </data>
+  <data name="Production_Hotfolder_ErrorHeader" xml:space="preserve">
+    <value>Plakette n’a pas pu imprimer « {0} » entièrement ({1}) :</value>
+  </data>
+  <data name="Production_Hotfolder_FileDone" xml:space="preserve">
+    <value>{0} : {1} travaux, {2} étiquettes imprimées.</value>
+  </data>
+  <data name="Production_Hotfolder_FileFailed" xml:space="preserve">
+    <value>Échec de {0} : {1}</value>
+  </data>
+  <data name="Production_Hotfolder_FolderMissing" xml:space="preserve">
+    <value>Le dossier surveillé « {0} » n’existe pas.</value>
+  </data>
+  <data name="Production_Hotfolder_JobDone" xml:space="preserve">
+    <value>{0} : {1}</value>
+  </data>
+  <data name="Production_Hotfolder_NoJobs" xml:space="preserve">
+    <value>Le fichier ne contient aucun travail.</value>
+  </data>
+  <data name="Production_Hotfolder_SameFolder" xml:space="preserve">
+    <value>Les dossiers d’erreurs et de travaux terminés ne doivent pas être le dossier surveillé lui-même.</value>
+  </data>
+  <data name="Production_Hotfolder_Started" xml:space="preserve">
+    <value>Dossier surveillé démarré : {0}</value>
+  </data>
+  <data name="Production_Hotfolder_Stopped" xml:space="preserve">
+    <value>Dossier surveillé arrêté.</value>
+  </data>
+  <data name="Production_Import_Button" xml:space="preserve">
+    <value>Créer des variables depuis un fichier de travail …</value>
+  </data>
+  <data name="Production_Import_Card" xml:space="preserve">
+    <value>Fichiers de travail (ERP, Oracle WMS, SAP)</value>
+  </data>
+  <data name="Production_Import_Done" xml:space="preserve">
+    <value>{0} variables de saisie créées ({1} noms existaient déjà).</value>
+  </data>
+  <data name="Production_Import_FileType" xml:space="preserve">
+    <value>Fichiers de travail</value>
+  </data>
+  <data name="Production_Job_FeatureDisabled" xml:space="preserve">
+    <value>Désactivé par l’administrateur : {0}</value>
+  </data>
+  <data name="Production_Job_FileNameInvalid" xml:space="preserve">
+    <value>« {0} » n’est pas autorisé comme nom de fichier pour l’impression dans un fichier (uniquement un nom dans le dossier de sortie, pas de .plakette).</value>
+  </data>
+  <data name="Production_Job_FileNotAllowed" xml:space="preserve">
+    <value>L’impression dans un fichier n’est pas disponible pour ce déclencheur.</value>
+  </data>
+  <data name="Production_Job_NoPrinter" xml:space="preserve">
+    <value>Aucune imprimante n’est configurée.</value>
+  </data>
+  <data name="Production_Job_NoTemplate" xml:space="preserve">
+    <value>Le travail ne nomme aucun modèle et il n’y a pas de modèle par défaut.</value>
+  </data>
+  <data name="Production_Job_PrinterUnknown" xml:space="preserve">
+    <value>Il n’y a pas d’imprimante « {0} ».</value>
+  </data>
+  <data name="Production_Job_TemplateMissing" xml:space="preserve">
+    <value>Le modèle « {0} » n’existe pas.</value>
+  </data>
+  <data name="Production_Job_TemplateOutside" xml:space="preserve">
+    <value>« {0} » n’est pas un modèle du dossier des modèles.</value>
+  </data>
+  <data name="Production_Job_VariableUnknown" xml:space="preserve">
+    <value>Le modèle « {1} » n’a pas de variable de saisie « {0} ».</value>
+  </data>
+  <data name="Production_Kind_Approved" xml:space="preserve">
+    <value>Validé</value>
+  </data>
+  <data name="Production_Kind_Automation" xml:space="preserve">
+    <value>Automatisation</value>
+  </data>
+  <data name="Production_Kind_Blocked" xml:space="preserve">
+    <value>Bloqué</value>
+  </data>
+  <data name="Production_Kind_Cancelled" xml:space="preserve">
+    <value>Annulé</value>
+  </data>
+  <data name="Production_Kind_Exported" xml:space="preserve">
+    <value>Rapport exporté</value>
+  </data>
+  <data name="Production_Kind_Failed" xml:space="preserve">
+    <value>Échec</value>
+  </data>
+  <data name="Production_Kind_Printed" xml:space="preserve">
+    <value>Imprimé</value>
+  </data>
+  <data name="Production_Kind_Reprinted" xml:space="preserve">
+    <value>Réimpression</value>
+  </data>
+  <data name="Production_Kind_Revoked" xml:space="preserve">
+    <value>Validation retirée</value>
+  </data>
+  <data name="Production_Kind_Saved" xml:space="preserve">
+    <value>Enregistré</value>
+  </data>
+  <data name="Production_Log_Broken" xml:space="preserve">
+    <value>Le journal d’impression n’est pas intact à {0} : {1}</value>
+  </data>
+  <data name="Production_Log_ChainBroken" xml:space="preserve">
+    <value>le lien avec l’entrée précédente est incorrect (entrée supprimée, insérée ou déplacée)</value>
+  </data>
+  <data name="Production_Log_FolderFailed" xml:space="preserve">
+    <value>Impossible de créer le dossier du journal d’impression « {0} » : {1}</value>
+  </data>
+  <data name="Production_Log_HashMismatch" xml:space="preserve">
+    <value>l’entrée a été modifiée (le hachage ne correspond pas)</value>
+  </data>
+  <data name="Production_Log_LineUnreadable" xml:space="preserve">
+    <value>la ligne est illisible</value>
+  </data>
+  <data name="Production_Log_Locked" xml:space="preserve">
+    <value>Le journal d’impression dans « {0} » est verrouillé par un autre programme.</value>
+  </data>
+  <data name="Production_Log_NotRecorded" xml:space="preserve">
+    <value>Remarque : l’entrée n’a pas pu être écrite dans le journal d’impression : {0}</value>
+  </data>
+  <data name="Production_Log_ReadFailed" xml:space="preserve">
+    <value>Impossible de lire « {0} » : {1}</value>
+  </data>
+  <data name="Production_Log_SequenceGap" xml:space="preserve">
+    <value>l’entrée n° {1} suit alors que le n° {0} était attendu</value>
+  </data>
+  <data name="Production_Log_TailBroken" xml:space="preserve">
+    <value>La dernière entrée du journal d’impression « {0} » est endommagée. Vérifiez-la avec « log verify ».</value>
+  </data>
+  <data name="Production_Log_Where" xml:space="preserve">
+    <value>{0}, ligne {1}</value>
+  </data>
+  <data name="Production_Log_WriteFailed" xml:space="preserve">
+    <value>Impossible d’écrire « {0} » : {1}</value>
+  </data>
+  <data name="Production_Nav_History" xml:space="preserve">
+    <value>Historique</value>
+  </data>
+  <data name="Production_Options_ApiBinding" xml:space="preserve">
+    <value>Qui peut se connecter</value>
+  </data>
+  <data name="Production_Options_ApiBindingDesc" xml:space="preserve">
+    <value>Les autres adresses sont toujours refusées ; aucun accès depuis Internet.</value>
+  </data>
+  <data name="Production_Options_ApiCopy" xml:space="preserve">
+    <value>Copier</value>
+  </data>
+  <data name="Production_Options_ApiEnabled" xml:space="preserve">
+    <value>API d’impression locale</value>
+  </data>
+  <data name="Production_Options_ApiEnabledDesc" xml:space="preserve">
+    <value>D’autres programmes (ERP, MES, LIMS) impriment via HTTP et JSON. Désactivée par défaut ; chaque requête nécessite le jeton.</value>
+  </data>
+  <data name="Production_Options_ApiNewToken" xml:space="preserve">
+    <value>Créer un nouveau jeton</value>
+  </data>
+  <data name="Production_Options_ApiPort" xml:space="preserve">
+    <value>Port de l’API d’impression</value>
+  </data>
+  <data name="Production_Options_ApiTemplates" xml:space="preserve">
+    <value>Dossier des modèles de l’API d’impression</value>
+  </data>
+  <data name="Production_Options_ApiTemplatesDefault" xml:space="preserve">
+    <value>dossier des étiquettes</value>
+  </data>
+  <data name="Production_Options_ApiTemplatesDesc" xml:space="preserve">
+    <value>Les travaux n’accèdent qu’aux modèles de ce dossier.</value>
+  </data>
+  <data name="Production_Options_ApiToken" xml:space="preserve">
+    <value>Jeton de l’API d’impression</value>
+  </data>
+  <data name="Production_Options_ApiTokenMissing" xml:space="preserve">
+    <value>Pas encore de jeton – l’API d’impression n’accepte aucun travail.</value>
+  </data>
+  <data name="Production_Options_ApiTokenSet" xml:space="preserve">
+    <value>Un jeton est configuré. Seul son hachage est enregistré ; un nouveau jeton remplace l’ancien.</value>
+  </data>
+  <data name="Production_Options_ApiTokenShown" xml:space="preserve">
+    <value>Nouveau jeton créé. Copiez-le maintenant – il ne sera plus affiché.</value>
+  </data>
+  <data name="Production_Options_ApprovalList" xml:space="preserve">
+    <value>Liste des validations</value>
+  </data>
+  <data name="Production_Options_ApprovalListDesc" xml:space="preserve">
+    <value>Fichier des versions validées (liste de hachages) ; peut se trouver sur un partage pour plusieurs postes.</value>
+  </data>
+  <data name="Production_Options_ApprovalLock" xml:space="preserve">
+    <value>Verrou de validation</value>
+  </data>
+  <data name="Production_Options_ApprovalLockDesc" xml:space="preserve">
+    <value>Seules les versions validées des modèles sont imprimées – partout : application, ligne de commande, dossier surveillé, API.</value>
+  </data>
+  <data name="Production_Options_Default" xml:space="preserve">
+    <value>à côté du journal d’impression</value>
+  </data>
+  <data name="Production_Options_DefaultFolder" xml:space="preserve">
+    <value>Par défaut : {0}</value>
+  </data>
+  <data name="Production_Options_DefaultPrinter" xml:space="preserve">
+    <value>Imprimante par défaut</value>
+  </data>
+  <data name="Production_Options_FourEyes" xml:space="preserve">
+    <value>Principe des quatre yeux</value>
+  </data>
+  <data name="Production_Options_FourEyesDesc" xml:space="preserve">
+    <value>La personne qui a enregistré une version en dernier ne peut pas la valider.</value>
+  </data>
+  <data name="Production_Options_HotfolderAdd" xml:space="preserve">
+    <value>Ajouter un dossier surveillé</value>
+  </data>
+  <data name="Production_Options_HotfolderEnabled" xml:space="preserve">
+    <value>Surveiller</value>
+  </data>
+  <data name="Production_Options_HotfolderFolder" xml:space="preserve">
+    <value>Dossier</value>
+  </data>
+  <data name="Production_Options_HotfolderFormat" xml:space="preserve">
+    <value>Format</value>
+  </data>
+  <data name="Production_Options_HotfolderInfo" xml:space="preserve">
+    <value>Fichiers traités : {0} · fichiers en échec avec texte d’erreur : {1}</value>
+  </data>
+  <data name="Production_Options_HotfolderName" xml:space="preserve">
+    <value>Dossier surveillé {0}</value>
+  </data>
+  <data name="Production_Options_HotfolderNameLabel" xml:space="preserve">
+    <value>Nom</value>
+  </data>
+  <data name="Production_Options_HotfolderNoFolder" xml:space="preserve">
+    <value>Choisissez le dossier à surveiller.</value>
+  </data>
+  <data name="Production_Options_HotfolderPattern" xml:space="preserve">
+    <value>Fichiers</value>
+  </data>
+  <data name="Production_Options_HotfolderPreview" xml:space="preserve">
+    <value>Mode test (fichiers ZPL au lieu d’imprimer)</value>
+  </data>
+  <data name="Production_Options_HotfolderPrinter" xml:space="preserve">
+    <value>Imprimante</value>
+  </data>
+  <data name="Production_Options_HotfolderRemove" xml:space="preserve">
+    <value>Supprimer</value>
+  </data>
+  <data name="Production_Options_HotfolderSameFolder" xml:space="preserve">
+    <value>le dossier surveillé</value>
+  </data>
+  <data name="Production_Options_HotfolderTemplate" xml:space="preserve">
+    <value>Modèle par défaut</value>
+  </data>
+  <data name="Production_Options_HotfolderTemplateFolder" xml:space="preserve">
+    <value>Dossier des modèles</value>
+  </data>
+  <data name="Production_Options_Hotfolders" xml:space="preserve">
+    <value>Dossiers surveillés</value>
+  </data>
+  <data name="Production_Options_HotfoldersDesc" xml:space="preserve">
+    <value>Un ERP ou un autre programme dépose des fichiers de travail (CSV, JSON, XML, commandes) dans un dossier ; Plakette les imprime tant qu’il est ouvert (ou en service : « serve »).</value>
+  </data>
+  <data name="Production_Options_LogEnabled" xml:space="preserve">
+    <value>Tenir le journal d’impression</value>
+  </data>
+  <data name="Production_Options_LogEnabledDesc" xml:space="preserve">
+    <value>Chaque impression, réimpression, enregistrement et validation sous forme d’entrée chaînée : qui, quoi, quand, quelle imprimante, résultat.</value>
+  </data>
+  <data name="Production_Options_LogFolder" xml:space="preserve">
+    <value>Dossier du journal d’impression</value>
+  </data>
+  <data name="Production_Options_Note" xml:space="preserve">
+    <value>Pour la production et les environnements réglementés. Tout reste sur cet ordinateur ou sur votre propre partage ; rien n’est envoyé à l’extérieur.</value>
+  </data>
+  <data name="Production_Options_ReadOnly" xml:space="preserve">
+    <value>Mode lecture seule</value>
+  </data>
+  <data name="Production_Options_ReadOnlyDesc" xml:space="preserve">
+    <value>Rien n’est envoyé à une imprimante ; l’aperçu et « Enregistrer en ZPL » restent possibles. Aussi avec l’option de démarrage --read-only.</value>
+  </data>
+  <data name="Production_Options_Reason" xml:space="preserve">
+    <value>Les réimpressions nécessitent un motif</value>
+  </data>
+  <data name="Production_Options_ReasonDesc" xml:space="preserve">
+    <value>Le motif figure dans l’entrée de la réimpression.</value>
+  </data>
+  <data name="Production_Options_Section" xml:space="preserve">
+    <value>Production et automatisation</value>
+  </data>
+  <data name="Production_Options_StoreValues" xml:space="preserve">
+    <value>Enregistrer les valeurs pour les réimpressions</value>
+  </data>
+  <data name="Production_Options_StoreValuesDesc" xml:space="preserve">
+    <value>Les saisies et le ZPL envoyé sont conservés avec le journal, afin qu’une réimpression imprime exactement les mêmes étiquettes. Désactivé : le journal n’indique que modèle, quantité et imprimante.</value>
+  </data>
+  <data name="Production_Page_HistorySubtitle" xml:space="preserve">
+    <value>Travaux imprimés, réimpressions, validations et automatisation – le journal d’impression chaîné par hachage</value>
+  </data>
+  <data name="Production_Report_Amount" xml:space="preserve">
+    <value>{0} × {1} = {2}</value>
+  </data>
+  <data name="Production_Report_Created" xml:space="preserve">
+    <value>Créé le {0} par {1} sur {2}</value>
+  </data>
+  <data name="Production_Report_NoSuccess" xml:space="preserve">
+    <value>non</value>
+  </data>
+  <data name="Production_Report_Range" xml:space="preserve">
+    <value>Période : du {0} au {1}</value>
+  </data>
+  <data name="Production_Report_Success" xml:space="preserve">
+    <value>oui</value>
+  </data>
+  <data name="Production_Report_Title" xml:space="preserve">
+    <value>Journal d’impression Plakette – rapport d’audit</value>
+  </data>
+  <data name="Production_Reprint_NotStored" xml:space="preserve">
+    <value>Aucune réimpression n’est enregistrée pour ce travail (uniquement les impressions réussies avec « Enregistrer les valeurs pour les réimpressions »).</value>
+  </data>
+  <data name="Production_SampleText_asset_counter_50x25" xml:space="preserve">
+    <value>50 × 25 mm, numéro d’inventaire croissant par étiquette</value>
+  </data>
+  <data name="Production_SampleText_batch_header_footer_100x50" xml:space="preserve">
+    <value>100 × 50 mm, étiquette d’en-tête et de fin toutes les 10 étiquettes</value>
+  </data>
+  <data name="Production_SampleText_cable_patch_panel_50x12" xml:space="preserve">
+    <value>50 × 12 mm, de/vers avec baie et port, le port s’incrémente</value>
+  </data>
+  <data name="Production_SampleText_ghs_hazard_100x100" xml:space="preserve">
+    <value>100 × 100 mm, mention d’avertissement, mentions H et P, pictogrammes selon la saisie</value>
+  </data>
+  <data name="Production_SampleText_lab_tube_25x13_600dpi" xml:space="preserve">
+    <value>25 × 13 mm à 600 dpi, ID d’échantillon en Data Matrix</value>
+  </data>
+  <data name="Production_SampleText_packaging_data_100x50" xml:space="preserve">
+    <value>100 × 50 mm, matériau, consigne de tri, symbole de recyclage, code QR</value>
+  </data>
+  <data name="Production_SampleText_pipe_marker_200x40" xml:space="preserve">
+    <value>200 × 40 mm, fluide et sens d’écoulement</value>
+  </data>
+  <data name="Production_SampleText_rating_plate_100x60" xml:space="preserve">
+    <value>100 × 60 mm, type, numéro de série croissant, données électriques</value>
+  </data>
+  <data name="Production_SampleText_shelf_bin_100x40" xml:space="preserve">
+    <value>100 × 40 mm, grand code d’emplacement lisible de loin, flèche</value>
+  </data>
+  <data name="Production_SampleText_sscc_pallet_100x150" xml:space="preserve">
+    <value>100 × 150 mm, GS1-128 avec SSCC, contenu, lot et quantité</value>
+  </data>
+  <data name="Production_Sample_asset_counter_50x25" xml:space="preserve">
+    <value>Étiquette d’inventaire avec compteur</value>
+  </data>
+  <data name="Production_Sample_batch_header_footer_100x50" xml:space="preserve">
+    <value>Lot avec en-tête et fin</value>
+  </data>
+  <data name="Production_Sample_cable_patch_panel_50x12" xml:space="preserve">
+    <value>Câble et panneau de brassage</value>
+  </data>
+  <data name="Production_Sample_ghs_hazard_100x100" xml:space="preserve">
+    <value>Substance dangereuse (SGH)</value>
+  </data>
+  <data name="Production_Sample_lab_tube_25x13_600dpi" xml:space="preserve">
+    <value>Tube de laboratoire</value>
+  </data>
+  <data name="Production_Sample_packaging_data_100x50" xml:space="preserve">
+    <value>Information d’emballage</value>
+  </data>
+  <data name="Production_Sample_pipe_marker_200x40" xml:space="preserve">
+    <value>Marquage de tuyauterie</value>
+  </data>
+  <data name="Production_Sample_rating_plate_100x60" xml:space="preserve">
+    <value>Plaque signalétique</value>
+  </data>
+  <data name="Production_Sample_shelf_bin_100x40" xml:space="preserve">
+    <value>Emplacement d’étagère</value>
+  </data>
+  <data name="Production_Sample_sscc_pallet_100x150" xml:space="preserve">
+    <value>Étiquette palette SSCC</value>
+  </data>
+  <data name="Production_Source_Api" xml:space="preserve">
+    <value>API d’impression</value>
+  </data>
+  <data name="Production_Source_App" xml:space="preserve">
+    <value>Application</value>
+  </data>
+  <data name="Production_Source_CommandLine" xml:space="preserve">
+    <value>Ligne de commande</value>
+  </data>
+  <data name="Production_Source_Hotfolder" xml:space="preserve">
+    <value>Dossier surveillé</value>
+  </data>
+  <data name="Production_Source_Library" xml:space="preserve">
+    <value>Bibliothèque</value>
+  </data>
+  <data name="Production_Source_Other" xml:space="preserve">
+    <value>Autre</value>
+  </data>
+  <data name="Production_Ui_ApiOff" xml:space="preserve">
+    <value>API d’impression : désactivée</value>
+  </data>
+  <data name="Production_Ui_ApprovalLockOn" xml:space="preserve">
+    <value>Le verrou de validation est activé : seules les versions validées sont imprimées.</value>
+  </data>
+  <data name="Production_Ui_Approve" xml:space="preserve">
+    <value>Valider …</value>
+  </data>
+  <data name="Production_Ui_ApproveText" xml:space="preserve">
+    <value>Valider « {0} » dans la version {1}. La validation est enregistrée avec votre nom de connexion {2} et l’heure ; la version peut ensuite être imprimée même avec le verrou de validation.</value>
+  </data>
+  <data name="Production_Ui_ApproveTitle" xml:space="preserve">
+    <value>Valider le modèle</value>
+  </data>
+  <data name="Production_Ui_Approved" xml:space="preserve">
+    <value>Validé par {0} le {1} : {2}</value>
+  </data>
+  <data name="Production_Ui_Cancel" xml:space="preserve">
+    <value>Annuler</value>
+  </data>
+  <data name="Production_Ui_ChangeLog" xml:space="preserve">
+    <value>Journal des modifications ({0} entrées)</value>
+  </data>
+  <data name="Production_Ui_Configure" xml:space="preserve">
+    <value>Configurer …</value>
+  </data>
+  <data name="Production_Ui_ConfirmName" xml:space="preserve">
+    <value>Saisissez votre nom de connexion pour signer : {0}</value>
+  </data>
+  <data name="Production_Ui_Day" xml:space="preserve">
+    <value>{0} ({1} entrées)</value>
+  </data>
+  <data name="Production_Ui_Dirty" xml:space="preserve">
+    <value>Enregistrez d’abord le modèle – seule une version enregistrée peut être validée.</value>
+  </data>
+  <data name="Production_Ui_EntryDetails" xml:space="preserve">
+    <value>N° {0} · ID {1} · {2} sur {3} · {4} · version {5} · {6} étiquettes</value>
+  </data>
+  <data name="Production_Ui_Export" xml:space="preserve">
+    <value>Exporter le rapport d’audit …</value>
+  </data>
+  <data name="Production_Ui_Filter" xml:space="preserve">
+    <value>Rechercher (modèle, imprimante, utilisateur, valeur)</value>
+  </data>
+  <data name="Production_Ui_HotfolderRunning" xml:space="preserve">
+    <value>{0} : surveille {1} – {2} traités, {3} en échec</value>
+  </data>
+  <data name="Production_Ui_HotfolderStopped" xml:space="preserve">
+    <value>{0} : ne surveille pas {1} – {2} traités, {3} en échec</value>
+  </data>
+  <data name="Production_Ui_LogOff" xml:space="preserve">
+    <value>Le journal d’impression est désactivé.</value>
+  </data>
+  <data name="Production_Ui_LogOn" xml:space="preserve">
+    <value>Journal d’impression dans {0}</value>
+  </data>
+  <data name="Production_Ui_Meaning" xml:space="preserve">
+    <value>Signification de la signature</value>
+  </data>
+  <data name="Production_Ui_More" xml:space="preserve">
+    <value>Seules les {0} entrées les plus récentes sont affichées ; le rapport d’audit les contient toutes.</value>
+  </data>
+  <data name="Production_Ui_NoHotfolders" xml:space="preserve">
+    <value>Aucun dossier surveillé n’est actif.</value>
+  </data>
+  <data name="Production_Ui_NoMonitor" xml:space="preserve">
+    <value>La production n’est pas active dans cette fenêtre (démo ou test).</value>
+  </data>
+  <data name="Production_Ui_NotApproved" xml:space="preserve">
+    <value>Cette version n’est pas validée.</value>
+  </data>
+  <data name="Production_Ui_NotSaved" xml:space="preserve">
+    <value>L’étiquette ouverte n’est pas encore enregistrée. La validation et le journal des modifications concernent les modèles enregistrés.</value>
+  </data>
+  <data name="Production_Ui_Ok" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Production_Ui_OpenFolder" xml:space="preserve">
+    <value>Afficher le dossier</value>
+  </data>
+  <data name="Production_Ui_Printer" xml:space="preserve">
+    <value>Imprimante</value>
+  </data>
+  <data name="Production_Ui_PrintsOnly" xml:space="preserve">
+    <value>Impressions uniquement</value>
+  </data>
+  <data name="Production_Ui_Reason" xml:space="preserve">
+    <value>Motif</value>
+  </data>
+  <data name="Production_Ui_Refresh" xml:space="preserve">
+    <value>Actualiser</value>
+  </data>
+  <data name="Production_Ui_Reprint" xml:space="preserve">
+    <value>Réimprimer …</value>
+  </data>
+  <data name="Production_Ui_ReprintText" xml:space="preserve">
+    <value>Réimprimer exactement le travail enregistré : {0} (imprimé le {1}, {2} étiquettes). La réimpression est enregistrée avec votre nom, le motif et une référence au travail d’origine.</value>
+  </data>
+  <data name="Production_Ui_ReprintTitle" xml:space="preserve">
+    <value>Réimpression depuis l’historique</value>
+  </data>
+  <data name="Production_Ui_Revoke" xml:space="preserve">
+    <value>Retirer la validation …</value>
+  </data>
+  <data name="Production_Ui_RevokeText" xml:space="preserve">
+    <value>Retirer la validation de « {0} » dans la version {1}. Avec le verrou de validation, cette version ne pourra plus être imprimée.</value>
+  </data>
+  <data name="Production_Ui_RevokeTitle" xml:space="preserve">
+    <value>Retirer la validation</value>
+  </data>
+  <data name="Production_Ui_SectionAutomation" xml:space="preserve">
+    <value>Automatisation</value>
+  </data>
+  <data name="Production_Ui_SectionLog" xml:space="preserve">
+    <value>Journal d’impression</value>
+  </data>
+  <data name="Production_Ui_SectionTemplate" xml:space="preserve">
+    <value>Modèle ouvert</value>
+  </data>
+  <data name="Production_Ui_TemplateVersion" xml:space="preserve">
+    <value>{0} · version {1}</value>
+  </data>
+  <data name="Production_Ui_ValuesNotStored" xml:space="preserve">
+    <value>Les valeurs ne sont pas enregistrées : les réimpressions depuis l’historique ne sont pas possibles.</value>
+  </data>
+  <data name="Production_Ui_ValuesStored" xml:space="preserve">
+    <value>Les valeurs et le ZPL sont enregistrés pour des réimpressions exactes.</value>
+  </data>
+  <data name="Production_Ui_Verify" xml:space="preserve">
+    <value>Vérifier le journal</value>
+  </data>
+  <data name="Production_Verify_Ok" xml:space="preserve">
+    <value>Le journal d’impression est intact : {0} entrées dans {1} fichiers, dernière entrée n° {2}, valeur de contrôle {3}.</value>
+  </data>
+  <data name="Production_Log_KeyDowngrade" xml:space="preserve">
+    <value>une entrée sans clé suit des entrées avec clé (clé supprimée ou chaîne recalculée sans clé)</value>
+  </data>
+  <data name="Production_Log_ExpectedMissing" xml:space="preserve">
+    <value>Le journal d’impression ne contient pas la valeur de contrôle {0} : il a été raccourci ou remplacé.</value>
+  </data>
+  <data name="Production_Verify_Unkeyed" xml:space="preserve">
+    <value>Remarque : {0} entrées sont sans clé (écrites avant le journal avec clé) et {1} entrées ont été écrites avec la clé d’un autre compte ; seul leur chaînage a pu être vérifié.</value>
+  </data>
+  <data name="Production_Approval_KeyInvalid" xml:space="preserve">
+    <value>La stratégie « production.approverKeys » contient des clés inutilisables : {0}</value>
+  </data>
+  <data name="Production_Approval_KeyMissing" xml:space="preserve">
+    <value>Les validations doivent être signées (stratégie « production.approverKeys »), mais ce compte n’a pas de clé de validation. Créez-en une avec « approval-key create » et faites ajouter la clé publique à la stratégie par l’administrateur.</value>
+  </data>
+  <data name="Production_Approval_KeyNotTrusted" xml:space="preserve">
+    <value>Votre clé de validation {0} ne figure pas dans la stratégie « production.approverKeys » ; une validation avec elle ne compterait pas. Faites ajouter votre clé publique par l’administrateur.</value>
+  </data>
+  <data name="Production_Check_NotSigned" xml:space="preserve">
+    <value>Le modèle « {0} » a une validation pour la version {1}, mais sans signature valide d’un approbateur de la stratégie (verrou de validation). Il ne peut pas être imprimé.</value>
+  </data>
+  <data name="Production_Approval_Unsigned" xml:space="preserve">
+    <value>sans signature</value>
+  </data>
+  <data name="Production_Approval_SignedBy" xml:space="preserve">
+    <value>signé (clé {0})</value>
+  </data>
+  <data name="Production_Approval_SignatureInvalid" xml:space="preserve">
+    <value>signature NON valide</value>
+  </data>
+  <data name="Production_Approval_KeyUnknown" xml:space="preserve">
+    <value>clé {0} absente de la stratégie</value>
+  </data>
+  <data name="Production_Cli_KeyCreated" xml:space="preserve">
+    <value>Nouvelle clé de validation créée (la clé privée reste dans le magasin protégé de secrets de ce compte). Clé publique pour la stratégie « production.approverKeys » (clé {0}) :
+{1}</value>
+  </data>
+  <data name="Production_Cli_KeyShow" xml:space="preserve">
+    <value>Clé publique de validation de ce compte (clé {0}) :
+{1}</value>
+  </data>
+  <data name="Production_Cli_KeyNone" xml:space="preserve">
+    <value>Ce compte n’a pas encore de clé de validation (« approval-key create »).</value>
+  </data>
+  <data name="Production_Cli_KeyExists" xml:space="preserve">
+    <value>Ce compte a déjà une clé de validation ; « --replace » en crée une nouvelle (les validations signées avec l’ancienne ne comptent que tant que l’ancienne clé publique reste dans la stratégie).</value>
+  </data>
+  <data name="Production_Cli_HelpSecurity" xml:space="preserve">
+    <value>  {0} log verify [--expected &lt;valeur de contrôle&gt;] [--strict]   avec une valeur de contrôle notée auparavant ; --strict : les entrées sans clé propre sont une erreur
+  {0} approval-key [show|create [--replace]]             clé de validation de ce compte (clé publique pour la stratégie production.approverKeys)</value>
+  </data>
+  <data name="Production_Api_NoTemplateFolder" xml:space="preserve">
+    <value>L’API d’impression a besoin de son propre dossier de modèles (Options › Production › API d’impression). Sans lui, elle ne démarre pas – sinon toute étiquette du dossier Documents serait imprimable.</value>
+  </data>
+  <data name="Production_Api_ClientInvalid" xml:space="preserve">
+    <value>L’expéditeur autorisé « {0} » n’est ni une adresse ni un réseau (p. ex. 192.168.1.20 ou 10.1.0.0/16).</value>
+  </data>
+  <data name="Production_Api_LanNeedsTls" xml:space="preserve">
+    <value>Sur le réseau local, l’API d’impression ne démarre qu’en HTTPS (certificat dans les options). Sans chiffrement, le jeton et toutes les données circuleraient en clair ; si vous l’acceptez, activez « Autoriser sans chiffrement sur le LAN ».</value>
+  </data>
+  <data name="Production_Api_LanUnencrypted" xml:space="preserve">
+    <value>Attention : l’API d’impression répond sur le LAN sans chiffrement – quiconque lit le trafic réseau voit le jeton et peut imprimer.</value>
+  </data>
+  <data name="Production_Api_CertificateInvalid" xml:space="preserve">
+    <value>Le certificat « {0} » de l’API d’impression ne peut pas être chargé ou n’a pas de clé privée.</value>
+  </data>
+  <data name="Production_Api_Stopping" xml:space="preserve">
+    <value>L’API d’impression s’arrête ; le travail n’a pas été imprimé.</value>
+  </data>
+  <data name="Production_Api_Internal" xml:space="preserve">
+    <value>Erreur interne de l’API d’impression (requête {0}) ; les détails figurent dans la trace.</value>
+  </data>
+  <data name="Production_Api_Busy" xml:space="preserve">
+    <value>L’imprimante est encore occupée par un travail précédent ; ce travail n’a pas été imprimé. Réessayez plus tard.</value>
+  </data>
+  <data name="Production_Hotfolder_Orphaned" xml:space="preserve">
+    <value>« {0} » est resté en cours (plantage ou arrêt pendant le travail). Il n’a pas été réimprimé car une partie a peut-être déjà été imprimée – vérifiez et soumettez-le à nouveau si nécessaire.</value>
+  </data>
+  <data name="Production_Hotfolder_Unexpected" xml:space="preserve">
+    <value>Erreur inattendue ({0}) : {1}</value>
+  </data>
+  <data name="Production_Options_ApiCertificate" xml:space="preserve">
+    <value>Certificat pour HTTPS</value>
+  </data>
+  <data name="Production_Options_ApiCertificateDesc" xml:space="preserve">
+    <value>Un fichier .pfx/.p12 sans mot de passe ou un fichier .pem avec clé (lisible uniquement par le compte du service). Avec un certificat, l’API ne parle que HTTPS. Sous Windows, une empreinte du magasin de certificats peut aussi être indiquée dans le fichier de paramètres (CertificateThumbprint).</value>
+  </data>
+  <data name="Production_Options_ApiInsecure" xml:space="preserve">
+    <value>Autoriser sans chiffrement sur le LAN</value>
+  </data>
+  <data name="Production_Options_ApiInsecureDesc" xml:space="preserve">
+    <value>Déconseillé : sans certificat, le jeton et toutes les données des étiquettes circulent en clair sur le réseau. Quiconque lit le trafic peut imprimer.</value>
+  </data>
+  <data name="Production_Options_ApiClients" xml:space="preserve">
+    <value>Expéditeurs autorisés sur le LAN</value>
+  </data>
+  <data name="Production_Options_ApiClientsDesc" xml:space="preserve">
+    <value>Adresses ou réseaux séparés par des virgules (p. ex. 192.168.1.20, 10.1.0.0/16). Vide = tous les réseaux privés.</value>
+  </data>
+  <data name="Production_Options_ApiTemplatesRequired" xml:space="preserve">
+    <value>obligatoire</value>
+  </data>
+  <data name="Production_Kind_Sent" xml:space="preserve">
+    <value>Envoyé (non confirmé)</value>
+  </data>
+  <data name="Production_Check_NotApprovedVersion" xml:space="preserve">
+    <value>Le modèle « {0} » n’est pas validé dans la version {1} (verrou de validation). La version {2} est validée – imprimez-la avec « library get {3} --approved » (ou ouvrez-la dans la bibliothèque), ou validez d’abord la version {1}.</value>
+  </data>
+  <data name="Production_Check_NotApprovedNoVersion" xml:space="preserve">
+    <value>Le modèle « {0} » n’est pas validé dans la version {1} (verrou de validation) et aucune version n’est encore validée – validez-le d’abord (page Historique ou Bibliothèque ; ligne de commande : approve).</value>
+  </data>
+  <data name="Production_Ui_Agent" xml:space="preserve">
+    <value>IA : {0}</value>
+  </data>
+</root>

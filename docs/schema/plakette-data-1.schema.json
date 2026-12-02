@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/ict-baden/plakette/raw/main/docs/schema/plakette-data-1.schema.json",
+  "title": "Plakette data sources (.plakette-data), version 1",
+  "description": "Variables and functions exchanged between labels (export/import of the data model). Each entry has the same form as in a .plakette file.",
+  "type": "object",
+  "required": [
+    "plaketteDataSources"
+  ],
+  "properties": {
+    "plaketteDataSources": {
+      "type": "integer",
+      "const": 1
+    },
+    "variables": {
+      "type": "array",
+      "items": {
+        "$ref": "plakette-2.schema.json#/$defs/Variable"
+      }
+    },
+    "functions": {
+      "type": "array",
+      "items": {
+        "$ref": "plakette-2.schema.json#/$defs/DataFunction"
+      }
+    }
+  }
+}

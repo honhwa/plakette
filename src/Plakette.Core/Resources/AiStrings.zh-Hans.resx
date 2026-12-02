@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <!-- Chinesisch, vereinfacht (zh-Hans): maschinell vorübersetzt (Claude, 2026-11-30), Fachbegriffe nach docs/glossary.csv.
+       NOCH NICHT GEGENGELESEN – vor dem ersten öffentlichen Release liest ein Muttersprachler jede Zeile gegen.
+       Schlüssel und Platzhalter wie in der englischen Datei; LocalizationTests prüft beides. -->
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Ai_Argument_Unknown" xml:space="preserve">
+    <value>未知参数“{0}”。允许的参数：{1}。</value>
+  </data>
+  <data name="Ai_Argument_NotText" xml:space="preserve">
+    <value>参数“{0}”必须是文本。</value>
+  </data>
+  <data name="Ai_Argument_Missing" xml:space="preserve">
+    <value>缺少参数“{0}”。</value>
+  </data>
+  <data name="Ai_Argument_NotInteger" xml:space="preserve">
+    <value>参数“{0}”必须是 {1} 到 {2} 之间的整数。</value>
+  </data>
+  <data name="Ai_Argument_NotNumber" xml:space="preserve">
+    <value>参数“{0}”必须是 {1} 到 {2} 之间的数字。</value>
+  </data>
+  <data name="Ai_Argument_NotBoolean" xml:space="preserve">
+    <value>参数“{0}”必须是 true 或 false。</value>
+  </data>
+  <data name="Ai_Argument_OneOf" xml:space="preserve">
+    <value>参数“{0}”必须是以下值之一：{1}。</value>
+  </data>
+  <data name="Ai_Argument_NotObject" xml:space="preserve">
+    <value>参数“{0}”必须是由名称和值（文本、数字或 true/false）组成的对象。</value>
+  </data>
+  <data name="Ai_Argument_NotList" xml:space="preserve">
+    <value>参数“{0}”必须是文本列表。</value>
+  </data>
+  <data name="Ai_Argument_DocumentOrPath" xml:space="preserve">
+    <value>请指定“document”（文档 ID）或“path”（标签文件）之一，不要同时指定。</value>
+  </data>
+  <data name="Ai_Argument_StockOrSize" xml:space="preserve">
+    <value>请指定“stockId”或“widthMm”和“heightMm”之一，不要同时指定。</value>
+  </data>
+  <data name="Ai_Tool_Unknown" xml:space="preserve">
+    <value>未知工具“{0}”。</value>
+  </data>
+  <data name="Ai_Client_Unknown" xml:space="preserve">
+    <value>未知的 MCP 客户端</value>
+  </data>
+  <data name="Ai_Failed" xml:space="preserve">
+    <value>工具意外失败（{0}）。请将此作为 Plakette 的错误报告。</value>
+  </data>
+  <data name="Ai_Message_More" xml:space="preserve">
+    <value>… 另有 {0} 行</value>
+  </data>
+  <data name="Ai_Message_MoreOne" xml:space="preserve">
+    <value>… 另有 1 行</value>
+  </data>
+  <data name="Ai_Live_NotConnected" xml:space="preserve">
+    <value>没有与正在运行的 Plakette 应用的实时连接。在 Plakette 中开启“AI 助手 › 实时连接”后，请使用 live_connect 连接。</value>
+  </data>
+  <data name="Ai_Live_NotHere" xml:space="preserve">
+    <value>此工具仅适用于在此打开的文档，不适用于正在运行的应用中的标签（“live”）。</value>
+  </data>
+  <data name="Ai_Printer_NotFound" xml:space="preserve">
+    <value>未设置 ID 为“{0}”的打印机。已设置：{1}。</value>
+  </data>
+  <data name="Ai_Stock_NotFound" xml:space="preserve">
+    <value>不存在 ID 为“{0}”的标签模板。请使用 stock_search 搜索。</value>
+  </data>
+  <data name="Ai_Open_UseImport" xml:space="preserve">
+    <value>“{0}”不是 .plakette 文件。请使用 label_import 打开。</value>
+  </data>
+  <data name="Ai_Import_UseOpen" xml:space="preserve">
+    <value>“{0}”已经是 Plakette 标签。请使用 label_open 打开。</value>
+  </data>
+  <data name="Ai_Import_WrongFormat" xml:space="preserve">
+    <value>“{0}”未被识别为 {1}。省略“format”，由 Plakette 自行选择。</value>
+  </data>
+  <data name="Ai_Save_NoPath" xml:space="preserve">
+    <value>该文档还没有 .plakette 文件。请指定“path”。</value>
+  </data>
+  <data name="Ai_Export_SameFile" xml:space="preserve">
+    <value>导出将覆盖其读取的文件：{0}</value>
+  </data>
+  <data name="Ai_Language_Unknown" xml:space="preserve">
+    <value>未知的打印机语言“{0}”。可生成打印机代码的语言：{1}。</value>
+  </data>
+  <data name="Ai_Language_Raster" xml:space="preserve">
+    <value>光栅打印没有打印机代码（通过系统驱动程序打印）。请使用 label_export 并设置 format 为 pdf。</value>
+  </data>
+  <data name="Ai_Library_None" xml:space="preserve">
+    <value>Plakette 中未设置模板库。</value>
+  </data>
+  <data name="Ai_Library_Unknown" xml:space="preserve">
+    <value>Plakette 中未设置库“{0}”。已设置：{1}。</value>
+  </data>
+  <data name="Ai_Resource_Unknown" xml:space="preserve">
+    <value>未知资源：{0}</value>
+  </data>
+  <data name="Ai_Prompt_Unknown" xml:space="preserve">
+    <value>未知提示“{0}”。</value>
+  </data>
+  <data name="Ai_Setup_Unknown" xml:space="preserve">
+    <value>未知选项“{0}”</value>
+  </data>
+  <data name="Ai_Setup_Usage" xml:space="preserve">
+    <value>用法：{0} mcp --setup [--json]</value>
+  </data>
+  <data name="Ai_Setup_Intro" xml:space="preserve">
+    <value>Claude Code 和其他 MCP 客户端可以将 Plakette 用作 MCP 服务器（“Plakette mcp”，stdio）。此处仅显示设置方法，不会更改任何内容。</value>
+  </data>
+  <data name="Ai_Setup_Command" xml:space="preserve">
+    <value>为您的用户帐户将 Plakette 添加到 Claude Code（在终端中运行）：</value>
+  </data>
+  <data name="Ai_Setup_Json" xml:space="preserve">
+    <value>或者仅用于单个项目，写入项目的 .mcp.json 文件：</value>
+  </data>
+  <data name="Ai_Setup_Password" xml:space="preserve">
+    <value>请勿将密码（例如 PLAKETTE_NLBL_PASSWORD）写入 .mcp.json：Plakette 使用应用中保存的密码。</value>
+  </data>
+  <data name="Ai_Setup_NothingChanged" xml:space="preserve">
+    <value>AI 可以执行的操作在 Plakette 的“设置 › AI 助手”中设定（ai.* 设置和策略）。</value>
+  </data>
+  <data name="Ai_Print_Agent" xml:space="preserve">
+    <value>{0}（通过 MCP）</value>
+  </data>
+  <data name="Ai_Print_AgentUnknown" xml:space="preserve">
+    <value>MCP 客户端（通过 MCP）</value>
+  </data>
+  <data name="Ai_Print_AgentCommandLine" xml:space="preserve">
+    <value>Claude Code（通过命令行）</value>
+  </data>
+  <data name="Ai_Print_Quantity" xml:space="preserve">
+    <value>通过 AI 助手打印的标签过多：{0}（数量 × 份数），最多 {1}（设置“ai.maxQuantity”）。请直接在 Plakette 中打印更大的数量。</value>
+  </data>
+  <data name="Ai_Print_QuantityConfirm" xml:space="preserve">
+    <value>通过 AI 助手打印的标签过多：{0}。超过 {1} 个标签时，Plakette 会要求确认（设置“{2}”），而 AI 助手无法给出确认。请直接在 Plakette 中打印。</value>
+  </data>
+  <data name="Ai_Print_Risk" xml:space="preserve">
+    <value>此打印需要 AI 助手无法给出的确认：{0}。请直接在 Plakette 中打印。</value>
+  </data>
+  <data name="Ai_Print_Blocked" xml:space="preserve">
+    <value>无法使用打印机“{0}”：{1}</value>
+  </data>
+  <data name="Ai_Print_NeedsRecord" xml:space="preserve">
+    <value>该标签读取数据库（{0}）。请提供 record：要打印的记录编号（需要设置“ai.readData”）。</value>
+  </data>
+  <data name="Ai_Print_RecordQuantity" xml:space="preserve">
+    <value>使用记录时，由数据库决定该记录生成多少个标签（{0}）。请将 quantity 设为 1，需要更多时使用 copies。</value>
+  </data>
+  <data name="Ai_Print_StatusNotQueried" xml:space="preserve">
+    <value>Plakette 无法查询打印机“{0}”的状态：只有不使用 TLS 且打印机语言支持状态查询（例如 ZPL 或 cab JScript）的网络打印机才会应答。</value>
+  </data>
+  <data name="Ai_Cli_Help" xml:space="preserve">
+    <value>AI 助手（MCP）：
+  {0} mcp
+      通过标准输入和输出将 Plakette 作为 MCP 服务器运行，供 Claude Code 和其他 AI 助手使用（参见 docs/ai.md）。由 AI 助手启动，不会打开窗口。
+  {0} mcp --setup|--anleitung [--json]
+      输出适用于此安装的 “claude mcp add” 命令和 .mcp.json 片段；不更改任何配置。</value>
+  </data>
+</root>

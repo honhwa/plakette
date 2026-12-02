@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="QlRaster_Profile_62mm" xml:space="preserve">
+    <value>Brother QL-800/810W/820NWB, 62 mm</value>
+  </data>
+  <data name="QlRaster_Profile_Hint" xml:space="preserve">
+    <value>Raster mode, 300 dpi only. The label size must match a roll of the media table (continuous media 12–62 mm or die-cut labels); about 1.5 mm at the sides and 3 mm at the start and end of each label are not printable. No status query.</value>
+  </data>
+  <data name="QlRaster_Error_Setting" xml:space="preserve">
+    <value>Label: the setting “{0}” is not printed on Brother QL raster: {1}</value>
+  </data>
+  <data name="QlRaster_Reason_Dpi" xml:space="preserve">
+    <value>Brother QL prints with {0} dpi only (label: {1} dpi).</value>
+  </data>
+  <data name="QlRaster_Reason_BlackMark" xml:space="preserve">
+    <value>Brother QL has no black mark media; choose continuous media or die-cut labels (gap).</value>
+  </data>
+  <data name="QlRaster_Reason_Darkness" xml:space="preserve">
+    <value>The raster commands have no darkness; leave the darkness at the printer setting.</value>
+  </data>
+  <data name="QlRaster_Reason_Speed" xml:space="preserve">
+    <value>The raster commands have no print speed; leave the print speed at the printer setting.</value>
+  </data>
+  <data name="QlRaster_Reason_Format" xml:space="preserve">
+    <value>This label format does not exist for Brother QL ({0} × {1} mm, {2}). Formats: {3}.</value>
+  </data>
+  <data name="QlRaster_Kind_Continuous" xml:space="preserve">
+    <value>continuous media</value>
+  </data>
+  <data name="QlRaster_Kind_DieCut" xml:space="preserve">
+    <value>die-cut labels</value>
+  </data>
+  <data name="QlRaster_Reason_Length" xml:space="preserve">
+    <value>Continuous media must be {0} to {1} mm long (label: {2} mm).</value>
+  </data>
+  <data name="QlRaster_Reason_CutMode" xml:space="preserve">
+    <value>Brother QL cuts only after every n labels or at the end of the job.</value>
+  </data>
+  <data name="QlRaster_Reason_CutCondition" xml:space="preserve">
+    <value>Brother QL cannot cut depending on a condition.</value>
+  </data>
+  <data name="QlRaster_Reason_CutCount" xml:space="preserve">
+    <value>Brother QL cuts after 1 to {0} labels (setting: {1}).</value>
+  </data>
+  <data name="QlRaster_Media_Continuous" xml:space="preserve">
+    <value>{0} mm continuous media</value>
+  </data>
+  <data name="QlRaster_Media_DieCut" xml:space="preserve">
+    <value>{0} × {1} mm die-cut labels</value>
+  </data>
+  <data name="QlRaster_Media_Round" xml:space="preserve">
+    <value>{0} mm round labels</value>
+  </data>
+  <data name="QlRaster_Error_Margin" xml:space="preserve">
+    <value>Brother QL raster: something black lies in the non-printable margin ({0}, at {1} mm from the left and {2} mm from the top). Only {3} to {4} mm across and {5} to {6} mm along the label are printed; move the content inward.</value>
+  </data>
+  <data name="QlRaster_Error_OffsetOutside" xml:space="preserve">
+    <value>Brother QL raster: the offset ({1} mm right, {2} mm down) moves the whole print area of {0} off the label, so nothing on the label can be printed. Reduce “Offset right” or “Offset down” in the label setup.</value>
+  </data>
+</root>

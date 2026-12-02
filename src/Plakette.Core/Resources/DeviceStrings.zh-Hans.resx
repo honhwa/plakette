@@ -1,0 +1,790 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <!-- Chinesisch, vereinfacht (zh-Hans): maschinell vorübersetzt (Claude, 2026-11-28), Fachbegriffe nach docs/glossary.csv.
+       NOCH NICHT GEGENGELESEN – vor dem ersten öffentlichen Release liest ein Muttersprachler jede Zeile gegen.
+       Schlüssel und Platzhalter wie in der englischen Datei; LocalizationTests prüft beides. -->
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Device_Language_Zpl" xml:space="preserve">
+    <value>ZPL</value>
+  </data>
+  <data name="Device_Language_Epl2" xml:space="preserve">
+    <value>EPL2</value>
+  </data>
+  <data name="Device_Language_Cpcl" xml:space="preserve">
+    <value>CPCL</value>
+  </data>
+  <data name="Device_Language_Tspl" xml:space="preserve">
+    <value>TSPL/TSPL2</value>
+  </data>
+  <data name="Device_Language_Dpl" xml:space="preserve">
+    <value>DPL</value>
+  </data>
+  <data name="Device_Language_Sbpl" xml:space="preserve">
+    <value>SBPL</value>
+  </data>
+  <data name="Device_Language_Raster" xml:space="preserve">
+    <value>光栅（系统打印机驱动程序）</value>
+  </data>
+  <data name="Device_Language_TagNotWritten" xml:space="preserve">
+    <value>{1} 无法写入{0}：RFID 和 NFC 标签仅能以 ZPL 写入。</value>
+  </data>
+  <data name="Device_Language_ElementImpossible" xml:space="preserve">
+    <value>“始终为打印机元素”：在 {0} 中此对象只能作为图形打印。</value>
+  </data>
+  <data name="Device_Language_PrinterFields" xml:space="preserve">
+    <value>打印机计数器和打印机时钟仅适用于 ZPL 打印机元素，不适用于此打印机语言或图形方式。</value>
+  </data>
+  <data name="Device_Language_Unknown" xml:space="preserve">
+    <value>未知的打印机语言。</value>
+  </data>
+  <data name="Device_Language_Conflict" xml:space="preserve">
+    <value>该标签用于 {0}，但打印机“{1}”使用 {2}。</value>
+  </data>
+  <data name="Device_Language_RasterNeedsSystem" xml:space="preserve">
+    <value>光栅打印需要系统打印机（驱动程序）或文件；“{0}”两者都不是。</value>
+  </data>
+  <data name="Device_Language_NotRaw" xml:space="preserve">
+    <value>光栅没有打印机命令。</value>
+  </data>
+  <data name="Device_Sheet_DoesNotFit" xml:space="preserve">
+    <value>{0} × {1} 个标签（含边距）需要 {2} × {3} mm，但纸张只有 {4} × {5} mm。</value>
+  </data>
+  <data name="Device_Raster_TooManyPages" xml:space="preserve">
+    <value>该作业需要 {0} 页；最多允许 {1} 页。</value>
+  </data>
+  <data name="Device_Raster_NotSupported" xml:space="preserve">
+    <value>{0} 无法向系统打印机发送光栅图像。</value>
+  </data>
+  <data name="Device_Serial_NoPort" xml:space="preserve">
+    <value>未设置串口。</value>
+  </data>
+  <data name="Device_Serial_OpenFailed" xml:space="preserve">
+    <value>无法打开串口“{0}”（{1}）。</value>
+  </data>
+  <data name="Device_Serial_NoData" xml:space="preserve">
+    <value>在 {1} 毫秒内未收到来自“{0}”的数据。</value>
+  </data>
+  <data name="Device_Serial_StopMissing" xml:space="preserve">
+    <value>未收到停止文本“{0}”。</value>
+  </data>
+  <data name="Device_Serial_AddressInvalid" xml:space="preserve">
+    <value>“{0}”不是有效的串口地址（示例：COM3:9600,8,N,1）。</value>
+  </data>
+  <data name="Device_Serial_SendTimeout" xml:space="preserve">
+    <value>发送到“{0}”的时间超过 {1} 秒。</value>
+  </data>
+  <data name="Device_Serial_SendFailed" xml:space="preserve">
+    <value>发送到“{0}”失败（{1}）。</value>
+  </data>
+  <data name="Device_Tls_NoCertificate" xml:space="preserve">
+    <value>“{0}”未提供证书。</value>
+  </data>
+  <data name="Device_Tls_FingerprintInvalid" xml:space="preserve">
+    <value>“{0}”不是 SHA-256 指纹（64 位十六进制数字）。</value>
+  </data>
+  <data name="Device_Tls_FingerprintMismatch" xml:space="preserve">
+    <value>打印机 {0} 提供了不同的证书（指纹 {1}）。未发送任何内容。</value>
+  </data>
+  <data name="Device_Tls_HandshakeFailed" xml:space="preserve">
+    <value>无法与 {0} 建立加密连接（{1}）。</value>
+  </data>
+  <data name="Device_Tls_Failed" xml:space="preserve">
+    <value>向 {0} 的加密打印失败（{1}）。</value>
+  </data>
+  <data name="Device_Restriction_Blocked" xml:space="preserve">
+    <value>打印机“{0}”已被禁用（规则“{1}”）。</value>
+  </data>
+  <data name="Device_Restriction_NotAllowed" xml:space="preserve">
+    <value>打印机“{0}”不在允许的打印机列表中。</value>
+  </data>
+  <data name="Device_Group_Empty" xml:space="preserve">
+    <value>打印机组没有成员。</value>
+  </data>
+  <data name="Device_Group_AllFailed" xml:space="preserve">
+    <value>组“{0}”中没有打印机接受该作业。{1}</value>
+  </data>
+  <data name="Device_Profile_Zpl4" xml:space="preserve">
+    <value>ZPL 标签打印机，4 英寸（104 mm）</value>
+  </data>
+  <data name="Device_Profile_Zpl6" xml:space="preserve">
+    <value>ZPL 标签打印机，6 英寸（168 mm）</value>
+  </data>
+  <data name="Device_Profile_Zpl8" xml:space="preserve">
+    <value>ZPL 标签打印机，8 英寸（216 mm）</value>
+  </data>
+  <data name="Device_Profile_ZplMobile" xml:space="preserve">
+    <value>ZPL 移动打印机，3 英寸（72 mm）</value>
+  </data>
+  <data name="Device_Profile_Epl2" xml:space="preserve">
+    <value>EPL2 标签打印机，4 英寸</value>
+  </data>
+  <data name="Device_Profile_Cpcl" xml:space="preserve">
+    <value>CPCL 移动打印机，4 英寸</value>
+  </data>
+  <data name="Device_Profile_Tspl" xml:space="preserve">
+    <value>TSPL/TSPL2 标签打印机，4 英寸</value>
+  </data>
+  <data name="Device_Profile_Dpl" xml:space="preserve">
+    <value>DPL 标签打印机，4 英寸</value>
+  </data>
+  <data name="Device_Profile_Sbpl" xml:space="preserve">
+    <value>SBPL 标签打印机，4 英寸</value>
+  </data>
+  <data name="Device_Profile_Raster" xml:space="preserve">
+    <value>系统打印机（激光、喷墨、标签纸）</value>
+  </data>
+  <data name="Device_Font_Monospace" xml:space="preserve">
+    <value>等宽</value>
+  </data>
+  <data name="Device_Font_MonospaceUpper" xml:space="preserve">
+    <value>等宽，仅大写字母</value>
+  </data>
+  <data name="Device_Font_Standard" xml:space="preserve">
+    <value>标准</value>
+  </data>
+  <data name="Device_Font_Scalable" xml:space="preserve">
+    <value>可缩放</value>
+  </data>
+  <data name="Device_Query_NetworkOnly" xml:space="preserve">
+    <value>无法查询“{0}”：只有网络打印机会响应。</value>
+  </data>
+  <data name="Device_Query_Failed" xml:space="preserve">
+    <value>查询 {0} 失败（{1}）。</value>
+  </data>
+  <data name="Device_Nfc_TooLarge" xml:space="preserve">
+    <value>NDEF 消息有 {0} 字节；包含能力容器时最多可容纳 {1} 字节。</value>
+  </data>
+  <data name="Device_Nfc_TextMissing" xml:space="preserve">
+    <value>未定义文本。</value>
+  </data>
+  <data name="Device_Nfc_LanguageMissing" xml:space="preserve">
+    <value>未定义语言代码。</value>
+  </data>
+  <data name="Device_Nfc_LanguageDuplicate" xml:space="preserve">
+    <value>语言代码“{0}”用于多个标题。</value>
+  </data>
+  <data name="Device_Nfc_UriMissing" xml:space="preserve">
+    <value>未定义 URI。</value>
+  </data>
+  <data name="Device_Nfc_PayloadMissing" xml:space="preserve">
+    <value>缺少自定义记录的有效载荷。</value>
+  </data>
+  <data name="Device_Nfc_AddressMissing" xml:space="preserve">
+    <value>未设置设备地址。</value>
+  </data>
+  <data name="Device_Nfc_DeviceClassInvalid" xml:space="preserve">
+    <value>“{0}”不是有效的设备类别（3 个十六进制字节，例如 080500）。</value>
+  </data>
+  <data name="Device_Nfc_ServiceClassesInvalid" xml:space="preserve">
+    <value>“{0}”不是有效的服务类别（16 位 UUID 的十六进制对，例如 1101）。</value>
+  </data>
+  <data name="Device_Nfc_NotEncodable" xml:space="preserve">
+    <value>无法编码该消息：“{0}”不是有效的语言代码（ASCII 字母、数字、“-”，最多 63 个）。</value>
+  </data>
+  <data name="Device_Settings_AllowedPrinters" xml:space="preserve">
+    <value>允许的打印机</value>
+  </data>
+  <data name="Device_Settings_BlockedPrinters" xml:space="preserve">
+    <value>禁用的打印机</value>
+  </data>
+  <data name="Device_Settings_DiscoveryMdns" xml:space="preserve">
+    <value>通过 mDNS 搜索打印机</value>
+  </data>
+  <data name="Device_Settings_DiscoverySnmp" xml:space="preserve">
+    <value>通过 SNMP 搜索打印机</value>
+  </data>
+  <data name="Device_Settings_SnmpCommunity" xml:space="preserve">
+    <value>SNMP 团体名</value>
+  </data>
+  <data name="Device_Cap_Resolutions" xml:space="preserve">
+    <value>{0} dpi</value>
+  </data>
+  <data name="Device_Cap_Width" xml:space="preserve">
+    <value>打印宽度 {0} mm</value>
+  </data>
+  <data name="Device_Cap_WidthPaper" xml:space="preserve">
+    <value>打印宽度：纸张</value>
+  </data>
+  <data name="Device_Cap_Quantity" xml:space="preserve">
+    <value>每条命令最多 {0}</value>
+  </data>
+  <data name="Device_Cap_Rotation" xml:space="preserve">
+    <value>元素以 {0}° 为步长</value>
+  </data>
+  <data name="Device_Cap_Color" xml:space="preserve">
+    <value>全彩</value>
+  </data>
+  <data name="Device_Cap_Black" xml:space="preserve">
+    <value>黑色</value>
+  </data>
+  <data name="Device_Cap_Duplex" xml:space="preserve">
+    <value>双面</value>
+  </data>
+  <data name="Device_Cap_Compressed" xml:space="preserve">
+    <value>压缩图形</value>
+  </data>
+  <data name="Device_Cap_Counters" xml:space="preserve">
+    <value>打印机计数器和时钟</value>
+  </data>
+  <data name="Device_Cap_Rfid" xml:space="preserve">
+    <value>RFID/NFC</value>
+  </data>
+  <data name="Device_Cap_Fonts" xml:space="preserve">
+    <value>字体：{0}</value>
+  </data>
+  <data name="Device_Cap_Version" xml:space="preserve">
+    <value>配置文件目录 {0}</value>
+  </data>
+  <data name="Device_Cli_Help" xml:space="preserve">
+    <value>网络中的打印机：
+  {0} drucker-suchen|discover-printers [--mdns] [--snmp] [--port N] [--zpl-alle|--query-zpl-all] [--json]
+      在本机所在网络中搜索打印机（端口 9100）；--mdns 和 --snmp 另外通过 mDNS 和 SNMP 查询。
+{1}
+  {0} drucker-abfragen|query-printer &lt;名称或主机[:端口]&gt;
+      读取 ZPL 网络打印机的标识、状态和已加载字体；支持状态查询的其他语言打印机（例如 cab JScript）只报告其状态。打印机有可读应答时退出代码为 0。
+对于带串口输入（“打印时读取”）的变量，若 --var 未提供，“print” 会从设备读取。</value>
+  </data>
+  <data name="Device_Cli_QueryUsage" xml:space="preserve">
+    <value>用法：{0} drucker-abfragen &lt;名称或主机[:端口]&gt;</value>
+  </data>
+  <data name="Device_Kind_Serial" xml:space="preserve">
+    <value>串口</value>
+  </data>
+  <data name="Device_Kind_Group" xml:space="preserve">
+    <value>打印机组</value>
+  </data>
+  <data name="Device_Query_NoAnswer" xml:space="preserve">
+    <value>该打印机未以 ZPL 打印机的方式响应。</value>
+  </data>
+  <data name="Device_Query_Identity" xml:space="preserve">
+    <value>{0}，固件 {1}，{2} dpi，内存 {3}</value>
+  </data>
+  <data name="Device_Query_Fonts" xml:space="preserve">
+    <value>打印机中的字体：{0}</value>
+  </data>
+  <data name="Device_Query_NoFonts" xml:space="preserve">
+    <value>打印机中未加载字体</value>
+  </data>
+  <data name="Device_Status_Ready" xml:space="preserve">
+    <value>就绪</value>
+  </data>
+  <data name="Device_Status_PaperOut" xml:space="preserve">
+    <value>缺纸</value>
+  </data>
+  <data name="Device_Status_Paused" xml:space="preserve">
+    <value>已暂停</value>
+  </data>
+  <data name="Device_Status_HeadUp" xml:space="preserve">
+    <value>打印头打开</value>
+  </data>
+  <data name="Device_Status_RibbonOut" xml:space="preserve">
+    <value>碳带用完</value>
+  </data>
+  <data name="Device_Status_Length" xml:space="preserve">
+    <value>标签长度 {0} 点</value>
+  </data>
+  <data name="Device_Ui_GraphicMode" xml:space="preserve">
+    <value>整个标签作为图形</value>
+  </data>
+  <data name="Device_Ui_Cancel" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="Device_Ui_Apply" xml:space="preserve">
+    <value>应用</value>
+  </data>
+  <data name="Device_Ui_Language" xml:space="preserve">
+    <value>打印机语言</value>
+  </data>
+  <data name="Device_Ui_Profile" xml:space="preserve">
+    <value>打印机系列</value>
+  </data>
+  <data name="Device_Ui_Heads" xml:space="preserve">
+    <value>打印头</value>
+  </data>
+  <data name="Device_Ui_Head" xml:space="preserve">
+    <value>打印头 {0}</value>
+  </data>
+  <data name="Device_Ui_Query" xml:space="preserve">
+    <value>查询打印机</value>
+  </data>
+  <data name="Device_Ui_QueryTip" xml:space="preserve">
+    <value>读取标识、状态和已加载字体（ZPL ~HI、~HS、^HW）；不会更改打印机。</value>
+  </data>
+  <data name="Device_Ui_Querying" xml:space="preserve">
+    <value>正在查询打印机…</value>
+  </data>
+  <data name="Device_Ui_QueryDpi" xml:space="preserve">
+    <value>“{0}”报告 {1} dpi，但设置为 {2} dpi。</value>
+  </data>
+  <data name="Device_Ui_DriverProperties" xml:space="preserve">
+    <value>打印机属性</value>
+  </data>
+  <data name="Device_Ui_DriverPropertiesTip" xml:space="preserve">
+    <value>打开系统中的打印机属性（Windows 上为驱动程序对话框，Linux 和 macOS 上为 CUPS 网页）。</value>
+  </data>
+  <data name="Device_Ui_DriverUnavailable" xml:space="preserve">
+    <value>“{0}”在此处没有驱动程序设置。</value>
+  </data>
+  <data name="Device_Ui_TlsOn" xml:space="preserve">
+    <value>加密（TLS）</value>
+  </data>
+  <data name="Device_Ui_TlsOff" xml:space="preserve">
+    <value>关闭加密</value>
+  </data>
+  <data name="Device_Ui_TlsOnTip" xml:space="preserve">
+    <value>通过 TLS（端口 9143）打印，打印机证书按其指纹固定。</value>
+  </data>
+  <data name="Device_Ui_TlsPinned" xml:space="preserve">
+    <value>已加密；证书指纹 {0}</value>
+  </data>
+  <data name="Device_Ui_TlsConfirmTitle" xml:space="preserve">
+    <value>信任此证书？</value>
+  </data>
+  <data name="Device_Ui_TlsConfirm" xml:space="preserve">
+    <value>“{0}”提供的证书 SHA-256 指纹为
+{1}
+请与打印机上的指纹比较。今后只接受此证书。</value>
+  </data>
+  <data name="Device_Ui_Discover" xml:space="preserve">
+    <value>在网络中搜索</value>
+  </data>
+  <data name="Device_Ui_DiscoverTitle" xml:space="preserve">
+    <value>在网络中查找打印机</value>
+  </data>
+  <data name="Device_Ui_DiscoverText" xml:space="preserve">
+    <value>尝试本机网络中每个地址的 9100 端口，并为找到的每台打印机建议打印机语言和配置文件。mDNS 和 SNMP 会询问网络中的每台设备，因此仅在您启用时使用。</value>
+  </data>
+  <data name="Device_Ui_DiscoverMdns" xml:space="preserve">
+    <value>同时通过 mDNS 搜索</value>
+  </data>
+  <data name="Device_Ui_DiscoverSnmp" xml:space="preserve">
+    <value>通过 SNMP 查询已找到打印机的名称和型号</value>
+  </data>
+  <data name="Device_Ui_Discovering" xml:space="preserve">
+    <value>正在搜索…</value>
+  </data>
+  <data name="Device_Ui_DiscoverNone" xml:space="preserve">
+    <value>未找到打印机。</value>
+  </data>
+  <data name="Device_Ui_DiscoverFound" xml:space="preserve">
+    <value>找到 {0} 台打印机。</value>
+  </data>
+  <data name="Device_Ui_SerialTitle" xml:space="preserve">
+    <value>串口或蓝牙打印机</value>
+  </data>
+  <data name="Device_Ui_SerialText" xml:space="preserve">
+    <value>将打印机命令发送到串口（蓝牙打印机通过其串行连接）。</value>
+  </data>
+  <data name="Device_Ui_SerialPort" xml:space="preserve">
+    <value>端口</value>
+  </data>
+  <data name="Device_Ui_SerialBaud" xml:space="preserve">
+    <value>波特率</value>
+  </data>
+  <data name="Device_Ui_GroupTitle" xml:space="preserve">
+    <value>打印机组</value>
+  </data>
+  <data name="Device_Ui_GroupText" xml:space="preserve">
+    <value>多台打印机如同一台：由第一台可用的打印机打印，或作业轮流发送。</value>
+  </data>
+  <data name="Device_Ui_GroupName" xml:space="preserve">
+    <value>组名称</value>
+  </data>
+  <data name="Device_Ui_GroupFailover" xml:space="preserve">
+    <value>第一台可用的打印机</value>
+  </data>
+  <data name="Device_Ui_GroupRoundRobin" xml:space="preserve">
+    <value>轮流</value>
+  </data>
+  <data name="Device_Ui_GroupIncomplete" xml:space="preserve">
+    <value>请输入名称并至少选择一台打印机。</value>
+  </data>
+  <data name="Device_Ui_LabelLanguage" xml:space="preserve">
+    <value>标签的打印机语言</value>
+  </data>
+  <data name="Device_Ui_WholeLabelAsGraphic" xml:space="preserve">
+    <value>将整个标签作为图形打印</value>
+  </data>
+  <data name="Device_Ui_WholeLabelAsGraphicHint" xml:space="preserve">
+    <value>始终与预览完全一致，但数据更多且没有打印机计数器。不支持 ZPL 的打印机（激光、其他品牌）始终接收图形。</value>
+  </data>
+  <data name="Device_Ui_PrintPathCard" xml:space="preserve">
+    <value>打印路径</value>
+  </data>
+  <data name="Device_Ui_DriverSettings" xml:space="preserve">
+    <value>驱动程序设置…</value>
+  </data>
+  <data name="Device_Ui_DriverSettingsTip" xml:space="preserve">
+    <value>此标签的当前系统打印机驱动程序设置（纸盒、质量等）；它们保存在标签中，并在使用同一驱动程序进行光栅打印时使用。</value>
+  </data>
+  <data name="Device_Ui_DriverSettingsStored" xml:space="preserve">
+    <value>驱动程序设置已保存在标签中（{0}）。</value>
+  </data>
+  <data name="Device_Ui_DriverSettingsClear" xml:space="preserve">
+    <value>删除驱动程序设置</value>
+  </data>
+  <data name="Device_Ui_DriverNeedsSystem" xml:space="preserve">
+    <value>驱动程序设置需要将系统打印机设为当前打印机。</value>
+  </data>
+  <data name="Device_Ui_DriverDefault" xml:space="preserve">
+    <value>驱动程序设置</value>
+  </data>
+  <data name="Device_Ui_SheetCard" xml:space="preserve">
+    <value>纸张与页面布局</value>
+  </data>
+  <data name="Device_Ui_SheetHint" xml:space="preserve">
+    <value>纸张、每页多个标签和双面打印适用于系统打印机（光栅）和 PDF 文件。</value>
+  </data>
+  <data name="Device_Ui_PaperKind" xml:space="preserve">
+    <value>材料</value>
+  </data>
+  <data name="Device_Ui_PaperRoll" xml:space="preserve">
+    <value>卷</value>
+  </data>
+  <data name="Device_Ui_PaperSheet" xml:space="preserve">
+    <value>单张</value>
+  </data>
+  <data name="Device_Ui_PaperFormat" xml:space="preserve">
+    <value>纸张尺寸</value>
+  </data>
+  <data name="Device_Ui_PaperCustom" xml:space="preserve">
+    <value>自定义</value>
+  </data>
+  <data name="Device_Ui_PaperWidth" xml:space="preserve">
+    <value>纸张宽度</value>
+  </data>
+  <data name="Device_Ui_PaperHeight" xml:space="preserve">
+    <value>纸张高度</value>
+  </data>
+  <data name="Device_Ui_Orientation" xml:space="preserve">
+    <value>方向</value>
+  </data>
+  <data name="Device_Ui_Portrait" xml:space="preserve">
+    <value>纵向</value>
+  </data>
+  <data name="Device_Ui_Landscape" xml:space="preserve">
+    <value>横向</value>
+  </data>
+  <data name="Device_Ui_Borderless" xml:space="preserve">
+    <value>无边距打印</value>
+  </data>
+  <data name="Device_Ui_MediaType" xml:space="preserve">
+    <value>介质类型（驱动程序）</value>
+  </data>
+  <data name="Device_Ui_Columns" xml:space="preserve">
+    <value>横向标签数</value>
+  </data>
+  <data name="Device_Ui_Rows" xml:space="preserve">
+    <value>纵向标签数</value>
+  </data>
+  <data name="Device_Ui_GapX" xml:space="preserve">
+    <value>水平间距</value>
+  </data>
+  <data name="Device_Ui_GapY" xml:space="preserve">
+    <value>垂直间距</value>
+  </data>
+  <data name="Device_Ui_MarginLeft" xml:space="preserve">
+    <value>左边距</value>
+  </data>
+  <data name="Device_Ui_MarginTop" xml:space="preserve">
+    <value>上边距</value>
+  </data>
+  <data name="Device_Ui_MarginRight" xml:space="preserve">
+    <value>右边距</value>
+  </data>
+  <data name="Device_Ui_MarginBottom" xml:space="preserve">
+    <value>下边距</value>
+  </data>
+  <data name="Device_Ui_Order" xml:space="preserve">
+    <value>填充顺序</value>
+  </data>
+  <data name="Device_Ui_OrderHorizontal" xml:space="preserve">
+    <value>先横向</value>
+  </data>
+  <data name="Device_Ui_OrderVertical" xml:space="preserve">
+    <value>先纵向</value>
+  </data>
+  <data name="Device_Ui_StartCorner" xml:space="preserve">
+    <value>第一个标签位于</value>
+  </data>
+  <data name="Device_Ui_CornerTopLeft" xml:space="preserve">
+    <value>左上</value>
+  </data>
+  <data name="Device_Ui_CornerTopRight" xml:space="preserve">
+    <value>右上</value>
+  </data>
+  <data name="Device_Ui_CornerBottomLeft" xml:space="preserve">
+    <value>左下</value>
+  </data>
+  <data name="Device_Ui_CornerBottomRight" xml:space="preserve">
+    <value>右下</value>
+  </data>
+  <data name="Device_Ui_Duplex" xml:space="preserve">
+    <value>双面</value>
+  </data>
+  <data name="Device_Ui_DuplexNone" xml:space="preserve">
+    <value>仅正面</value>
+  </data>
+  <data name="Device_Ui_DuplexBoth" xml:space="preserve">
+    <value>正面和背面</value>
+  </data>
+  <data name="Device_Ui_DuplexBack" xml:space="preserve">
+    <value>仅背面</value>
+  </data>
+  <data name="Device_Ui_RotateBack" xml:space="preserve">
+    <value>背面旋转 180°</value>
+  </data>
+  <data name="Device_Ui_SerialCard" xml:space="preserve">
+    <value>串口输入</value>
+  </data>
+  <data name="Device_Ui_SerialEnabled" xml:space="preserve">
+    <value>从串口设备读取值</value>
+  </data>
+  <data name="Device_Ui_SerialHint" xml:space="preserve">
+    <value>用于秤、扫描器等设备；不用于打印机。</value>
+  </data>
+  <data name="Device_Ui_SerialDataBits" xml:space="preserve">
+    <value>数据位</value>
+  </data>
+  <data name="Device_Ui_SerialParity" xml:space="preserve">
+    <value>校验</value>
+  </data>
+  <data name="Device_Ui_ParityNone" xml:space="preserve">
+    <value>无</value>
+  </data>
+  <data name="Device_Ui_ParityOdd" xml:space="preserve">
+    <value>奇校验</value>
+  </data>
+  <data name="Device_Ui_ParityEven" xml:space="preserve">
+    <value>偶校验</value>
+  </data>
+  <data name="Device_Ui_ParityMark" xml:space="preserve">
+    <value>标记</value>
+  </data>
+  <data name="Device_Ui_ParitySpace" xml:space="preserve">
+    <value>空格</value>
+  </data>
+  <data name="Device_Ui_SerialStopBits" xml:space="preserve">
+    <value>停止位</value>
+  </data>
+  <data name="Device_Ui_SerialHandshake" xml:space="preserve">
+    <value>流控制</value>
+  </data>
+  <data name="Device_Ui_HandshakeNone" xml:space="preserve">
+    <value>无</value>
+  </data>
+  <data name="Device_Ui_HandshakeSoftware" xml:space="preserve">
+    <value>软件（XON/XOFF）</value>
+  </data>
+  <data name="Device_Ui_HandshakeHardware" xml:space="preserve">
+    <value>硬件（RTS/CTS）</value>
+  </data>
+  <data name="Device_Ui_HandshakeBoth" xml:space="preserve">
+    <value>硬件和软件</value>
+  </data>
+  <data name="Device_Ui_SerialIgnorePort" xml:space="preserve">
+    <value>保留系统的端口设置</value>
+  </data>
+  <data name="Device_Ui_SerialReadAtPrint" xml:space="preserve">
+    <value>打印时自动读取</value>
+  </data>
+  <data name="Device_Ui_SerialReceive" xml:space="preserve">
+    <value>接收（允许 &lt;CR&gt; 等特殊字符）</value>
+  </data>
+  <data name="Device_Ui_SerialInit" xml:space="preserve">
+    <value>打开后发送一次</value>
+  </data>
+  <data name="Device_Ui_SerialPoll" xml:space="preserve">
+    <value>请求（轮询）</value>
+  </data>
+  <data name="Device_Ui_SerialPollInterval" xml:space="preserve">
+    <value>每隔多少毫秒重复请求</value>
+  </data>
+  <data name="Device_Ui_SerialStart" xml:space="preserve">
+    <value>值起始于其后</value>
+  </data>
+  <data name="Device_Ui_SerialStop" xml:space="preserve">
+    <value>值结束于其前</value>
+  </data>
+  <data name="Device_Ui_SerialEnd" xml:space="preserve">
+    <value>在该字符序列后结束</value>
+  </data>
+  <data name="Device_Ui_SerialIncludeEnd" xml:space="preserve">
+    <value>结束字符属于值的一部分</value>
+  </data>
+  <data name="Device_Ui_SerialCount" xml:space="preserve">
+    <value>按字符数结束</value>
+  </data>
+  <data name="Device_Ui_SerialIdle" xml:space="preserve">
+    <value>暂停多少毫秒后结束</value>
+  </data>
+  <data name="Device_Ui_SerialTimeout" xml:space="preserve">
+    <value>最多等待毫秒</value>
+  </data>
+  <data name="Device_Ui_SerialFilterStart" xml:space="preserve">
+    <value>从第几个字符起使用</value>
+  </data>
+  <data name="Device_Ui_SerialFilterEnd" xml:space="preserve">
+    <value>使用到第几个字符</value>
+  </data>
+  <data name="Device_Ui_SerialTrim" xml:space="preserve">
+    <value>去除首尾空格</value>
+  </data>
+  <data name="Device_Ui_SerialTest" xml:space="preserve">
+    <value>立即读取</value>
+  </data>
+  <data name="Device_Ui_SerialTestResult" xml:space="preserve">
+    <value>值：{0}（收到：{1}）</value>
+  </data>
+  <data name="Device_Ui_SerialRead" xml:space="preserve">
+    <value>从设备读取</value>
+  </data>
+  <data name="Device_Ui_SerialReadTip" xml:space="preserve">
+    <value>从 {0} 上的串口设备读取值。</value>
+  </data>
+  <data name="Device_Ui_SerialReadFailed" xml:space="preserve">
+    <value>无法从设备读取“{0}”：{1}</value>
+  </data>
+  <data name="Device_Language_Jscript" xml:space="preserve">
+    <value>cab JScript</value>
+  </data>
+  <data name="Device_Language_BrotherQl" xml:space="preserve">
+    <value>Brother QL 光栅</value>
+  </data>
+  <data name="Device_Language_FromNewerVersion" xml:space="preserve">
+    <value>打印机语言未知 – 由较新版本的 Plakette 设置</value>
+  </data>
+  <data name="Device_FileType_Zpl" xml:space="preserve">
+    <value>ZPL 文件</value>
+  </data>
+  <data name="Device_FileType_Epl2" xml:space="preserve">
+    <value>EPL2 文件</value>
+  </data>
+  <data name="Device_FileType_Cpcl" xml:space="preserve">
+    <value>CPCL 文件</value>
+  </data>
+  <data name="Device_FileType_Tspl" xml:space="preserve">
+    <value>TSPL 文件</value>
+  </data>
+  <data name="Device_FileType_Dpl" xml:space="preserve">
+    <value>DPL 文件</value>
+  </data>
+  <data name="Device_FileType_Sbpl" xml:space="preserve">
+    <value>SBPL 文件</value>
+  </data>
+  <data name="Device_FileType_Raster" xml:space="preserve">
+    <value>PDF 文档</value>
+  </data>
+  <data name="Device_FileType_Jscript" xml:space="preserve">
+    <value>cab JScript 文件</value>
+  </data>
+  <data name="Device_FileType_BrotherQl" xml:space="preserve">
+    <value>Brother QL 光栅文件</value>
+  </data>
+  <data name="Device_Status_Unreadable" xml:space="preserve">
+    <value>无法读取打印机的应答：{0}</value>
+  </data>
+  <data name="Device_Profile_Omitted" xml:space="preserve">
+    <value>此打印机不处理“{0}”。</value>
+  </data>
+  <data name="Device_Profile_Unchecked" xml:space="preserve">
+    <value>未检查此打印机的命令；原生条码可能缺失。</value>
+  </data>
+  <data name="Device_Language_RasterNotOnThisPath" xml:space="preserve">
+    <value>此打印途径无法进行光栅打印（系统打印机驱动程序）；请从“打印”页面或使用命令“print”（不带 --csv）打印。</value>
+  </data>
+  <data name="Device_Cli_UsageLanguage" xml:space="preserve">
+    <value>[--printer-language &lt;代码&gt;]</value>
+  </data>
+  <data name="Device_Cli_LanguageUnknown" xml:space="preserve">
+    <value>未知的打印机语言“{0}”。可用：{1}。</value>
+  </data>
+  <data name="Device_Cli_LanguageNotPrinted" xml:space="preserve">
+    <value>此版本尚不支持打印打印机语言“{0}”。可用：{1}。</value>
+  </data>
+  <data name="Device_Ui_ProfileSource" xml:space="preserve">
+    <value>来源：{0}</value>
+  </data>
+  <data name="Device_File_SaveTitle" xml:space="preserve">
+    <value>保存打印数据（{0}）</value>
+  </data>
+  <data name="Device_File_Saved" xml:space="preserve">
+    <value>已将 {0} 个标签以 {2} 格式保存到“{1}”。</value>
+  </data>
+  <data name="Device_File_TargetIsLabelFile" xml:space="preserve">
+    <value>打印数据绝不会写入标签文件（“{0}”）——.plakette、.nlbl、.lbl 以及 Plakette 作为标签打开的所有文件均受保护。请选择带有打印机语言扩展名的文件，例如 .zpl 或 .epl。</value>
+  </data>
+  <data name="Device_File_TargetIsOwnLabel" xml:space="preserve">
+    <value>打印数据不能写入标签文件本身（“{0}”）。</value>
+  </data>
+  <data name="Device_Cli_RasterWithCsv" xml:space="preserve">
+    <value>光栅（PDF）不能与 --csv 一起使用；请选择带有打印机命令的打印机语言（例如 zpl 或 epl2）。</value>
+  </data>
+  <data name="Device_Form_MetadataLeftOut" xml:space="preserve">
+    <value>该操作的打印元数据只发送给 ZPL 打印机；对于 {0} 已省略。</value>
+  </data>
+  <data name="Device_Form_LanguageMismatch" xml:space="preserve">
+    <value>此打印作业的标签需要不同的打印机语言（{0}）；一个作业只能以一种打印机语言发送。</value>
+  </data>
+  <data name="Device_Language_NotPrintedYet" xml:space="preserve">
+    <value>此版本尚不打印打印机语言“{0}”——此打印机不打印。</value>
+  </data>
+  <data name="Device_File_Pdf" xml:space="preserve">
+    <value>PDF</value>
+  </data>
+  <data name="Device_File_SaveButton" xml:space="preserve">
+    <value>保存打印数据（{0}）…</value>
+  </data>
+  <data name="Device_File_Saving" xml:space="preserve">
+    <value>正在创建 {0}…</value>
+  </data>
+  <data name="Device_File_SaveCancelled" xml:space="preserve">
+    <value>已取消另存为 {0}，未保存任何内容。</value>
+  </data>
+  <data name="Device_File_NoPrinterText" xml:space="preserve">
+    <value>请在“打印机”页面设置打印机。保存打印数据（{0}）无需打印机。</value>
+  </data>
+  <data name="Device_File_PdfReplaced" xml:space="preserve">
+    <value>PDF 无法追加到另一个 PDF：“追加”不适用于光栅，文件已被替换。</value>
+  </data>
+  <data name="Device_File_PdfNotAppended" xml:space="preserve">
+    <value>PDF 无法追加到另一个 PDF，因此未再写入任何内容（光栅每个文件写入一个 PDF）。请将每个标签转换为单独的文件，不要使用 --append。</value>
+  </data>
+  <data name="Device_Language_DataMismatch" xml:space="preserve">
+    <value>打印数据为 {0}，但打印机“{1}”接收 {2}；未向其发送任何内容。</value>
+  </data>
+  <data name="Device_Query_NotForLanguage" xml:space="preserve">
+    <value>无法查询“{0}”：其打印机语言或打印机配置文件（{1}）不支持查询；未发送任何内容。</value>
+  </data>
+  <data name="Device_Query_NotAvailable" xml:space="preserve">
+    <value>无法查询“{0}”：其打印机语言或打印机配置文件（{1}）不支持查询。</value>
+  </data>
+  <data name="Device_Query_LanguageNotPrintedYet" xml:space="preserve">
+    <value>未查询“{0}”：此版本尚不打印打印机语言“{1}”；未发送任何内容。</value>
+  </data>
+  <data name="Device_Transport_PartialNotDiscarded" xml:space="preserve">
+    <value>与打印机 {0} 的连接在发送 {2} 字节中的 {1} 字节后中断；作业的其余部分未发送。打印机可能仍保留不完整的作业——再次打印前请在打印机上清除该作业。</value>
+  </data>
+  <data name="Device_Reprint_LanguageUnknown" xml:space="preserve">
+    <value>原始作业的打印机语言未知（其打印机已不再设置）；只能在打印它的打印机“{0}”上重新打印。</value>
+  </data>
+  <data name="Device_Reprint_LanguageUndetermined" xml:space="preserve">
+    <value>无法从原始作业的打印机“{0}”确定其打印机语言（发送到组的原始数据，或此版本不认识的打印机语言）；只能在其发送到的打印机“{0}”上重新打印。</value>
+  </data>
+  <data name="Device_Reprint_GroupLanguagesDiffer" xml:space="preserve">
+    <value>无法确定原始作业的打印机语言：组“{0}”中的打印机以不同语言（{1}）打印此标签，而打印日志未记录由哪台打印机打印。未发送任何内容；请改为重新打印该标签。</value>
+  </data>
+  <data name="Device_Reprint_LanguageChanged" xml:space="preserve">
+    <value>按“{0}”当前的设置，它无法打印此标签：其打印机语言（或组的成员）在打印后已被更改，因此无法确定存档数据的打印机语言。未发送任何内容；请改为重新打印该标签。</value>
+  </data>
+  <data name="Device_Reprint_GroupLanguagesLabelDependent" xml:space="preserve">
+    <value>无法确定原始作业的打印机语言：组“{0}”中的部分打印机使用自己的打印机语言打印，其余打印机使用标签的语言，而该标签的存档版本缺失，且打印日志未记录由哪台打印机打印。未发送任何内容；请改为重新打印该标签。</value>
+  </data>
+  <data name="Device_Cli_NotConverted" xml:space="preserve">
+    <value>未写入任何打印数据：</value>
+  </data>
+</root>

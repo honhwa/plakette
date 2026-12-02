@@ -1,0 +1,20 @@
+# SPDX-License-Identifier: MIT
+name: Wunsch / Feature request
+description: Eine Idee, was Plakette zusätzlich können sollte. / An idea for something new.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Welches Problem soll gelöst werden? / What problem should this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: vorschlag
+    attributes:
+      label: Vorschlag / Proposal
+  - type: textarea
+    id: heute
+    attributes:
+      label: Wie machen Sie es heute? / How do you do it today?
+      description: Z. B. welches andere Werkzeug oder welche ZPL-Befehle. / E.g. which other tool or which ZPL commands.

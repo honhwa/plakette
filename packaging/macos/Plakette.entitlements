@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- SPDX-License-Identifier: MIT -->
+<!-- Berechtigungen unter der Hardened Runtime (nur bei Developer-ID-Signatur, siehe package.sh): JIT für .NET.
+     Plakette braucht keine Kamera, kein Mikrofon und keine Bildschirmaufnahme; Drucken über CUPS (lp/lpstat) und
+     TCP 9100 braucht ohne App-Sandbox keine eigene Berechtigung. -->
+<plist version="1.0">
+<dict>
+  <key>com.apple.security.cs.allow-jit</key><true/>
+  <key>com.apple.security.cs.allow-unsigned-executable-memory</key><true/>
+</dict>
+</plist>

@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Automation_Settings_AiEnabled" xml:space="preserve">
+    <value>KI-Assistenten</value>
+  </data>
+  <data name="Automation_Settings_AiAllowWrite" xml:space="preserve">
+    <value>KI-Assistenten: speichern und exportieren</value>
+  </data>
+  <data name="Automation_Settings_AiFolders" xml:space="preserve">
+    <value>KI-Assistenten: Ordner zum Schreiben</value>
+  </data>
+  <data name="Automation_Settings_AiReadData" xml:space="preserve">
+    <value>KI-Assistenten: Datenbankinhalte lesen</value>
+  </data>
+  <data name="Automation_Settings_AiAllowPrint" xml:space="preserve">
+    <value>KI-Assistenten: drucken</value>
+  </data>
+  <data name="Automation_Settings_AiMaxQuantity" xml:space="preserve">
+    <value>KI-Assistenten: höchstens Etiketten je Druck</value>
+  </data>
+  <data name="Automation_Settings_AiLive" xml:space="preserve">
+    <value>KI-Assistenten: Live-Verbindung zur App</value>
+  </data>
+  <data name="Automation_Path_RemoteNotTrusted" xml:space="preserve">
+    <value>Die Datei liegt auf einem anderen Rechner ({0}); KI-Assistenten erreichen nur Rechner aus „files.trustedHosts“.</value>
+  </data>
+  <data name="Automation_Size_Input" xml:space="preserve">
+    <value>Die Anfrage ist zu groß ({0} Bytes, höchstens {1}).</value>
+  </data>
+  <data name="Automation_Size_Operations" xml:space="preserve">
+    <value>Zu viele Operationen ({0}, höchstens {1} je Aufruf).</value>
+  </data>
+  <data name="Automation_Size_PrinterCode" xml:space="preserve">
+    <value>Der Druckercode ist zu lang ({0} Zeichen, höchstens {1}).</value>
+  </data>
+  <data name="Automation_Size_Image" xml:space="preserve">
+    <value>Die Vorschau ist zu groß ({0} Bytes, höchstens {1}); wählen Sie ein kleineres maxPx.</value>
+  </data>
+  <data name="Automation_Path_TooLarge" xml:space="preserve">
+    <value>Die Datei „{0}“ ist größer als {1} MiB.</value>
+  </data>
+  <data name="Automation_Cursor_Invalid" xml:space="preserve">
+    <value>Der Cursor ist ungültig; beginnen Sie ohne Cursor von vorn.</value>
+  </data>
+  <data name="Automation_Schema_Unknown" xml:space="preserve">
+    <value>Unbekannter Abschnitt des Schemas „{0}“. Abschnitte: {1}.</value>
+  </data>
+  <data name="Automation_Document_Limit" xml:space="preserve">
+    <value>Es können höchstens {0} Dokumente offen sein, und alle haben ungespeicherte Änderungen. Speichern Sie zuerst eines oder schließen Sie es mit label_close.</value>
+  </data>
+  <data name="Automation_Document_Unknown" xml:space="preserve">
+    <value>Unbekanntes Dokument „{0}“. Dokumente verfallen nach 2 Stunden ohne Nutzung und beim Neustart des Servers; öffnen Sie das Etikett neu.</value>
+  </data>
+  <data name="Automation_Disabled" xml:space="preserve">
+    <value>KI-Assistenten sind für Plakette abgeschaltet (Einstellung „ai.enabled“, meist von Ihrer Organisation festgelegt).</value>
+  </data>
+  <data name="Automation_Mode" xml:space="preserve">
+    <value>Die Betriebsart „{0}“ erlaubt das nicht.</value>
+  </data>
+  <data name="Automation_Write_Disabled" xml:space="preserve">
+    <value>Speichern und Exportieren über KI-Assistenten ist abgeschaltet (Einstellung „ai.allowWrite“).</value>
+  </data>
+  <data name="Automation_Print_Disabled" xml:space="preserve">
+    <value>Drucken über KI-Assistenten ist abgeschaltet (Einstellung „ai.allowPrint“).</value>
+  </data>
+  <data name="Automation_Data_Disabled" xml:space="preserve">
+    <value>Datenbankinhalte über KI-Assistenten zu lesen ist abgeschaltet (Einstellung „ai.readData“).</value>
+  </data>
+  <data name="Automation_Live_Disabled" xml:space="preserve">
+    <value>Die Live-Verbindung ist abgeschaltet. Schalten Sie sie in Plakette unter Einstellungen &gt; KI-Assistenten ein; ein Neustart ist nicht nötig.</value>
+  </data>
+  <data name="Automation_Path_Extension" xml:space="preserve">
+    <value>KI-Assistenten dürfen nur Dateien dieser Arten verwenden: {0}. „{1}“ gehört nicht dazu.</value>
+  </data>
+  <data name="Automation_Path_NotInFolders" xml:space="preserve">
+    <value>KI-Assistenten dürfen nur in diese Ordner schreiben: {0}. „{1}“ liegt außerhalb.</value>
+  </data>
+  <data name="Automation_Path_LinkOutside" xml:space="preserve">
+    <value>„{0}“ führt über eine Verknüpfung (Verzeichnisverbindung oder symbolische Verknüpfung) aus dem Schreibordner hinaus, in dem es steht.</value>
+  </data>
+  <data name="Automation_Path_Library" xml:space="preserve">
+    <value>„{0}“ liegt in einer Vorlagenbibliothek; Bibliotheken werden nur über die Bibliothek selbst geändert.</value>
+  </data>
+  <data name="Automation_Path_IsFolder" xml:space="preserve">
+    <value>„{0}“ ist ein Ordner, keine Datei.</value>
+  </data>
+  <data name="Automation_Path_Exists" xml:space="preserve">
+    <value>„{0}“ gibt es schon. Setzen Sie overwrite, um die Datei zu ersetzen.</value>
+  </data>
+  <data name="Automation_Path_NotFound" xml:space="preserve">
+    <value>Die Datei „{0}“ gibt es nicht.</value>
+  </data>
+  <data name="Automation_Path_Invalid" xml:space="preserve">
+    <value>„{0}“ ist kein gültiger Pfad.</value>
+  </data>
+  <data name="Automation_Path_UnsafeFolder" xml:space="preserve">
+    <value>Der Ordner „{0}“ gehört nicht Ihnen oder ist eine Verknüpfung; KI-Assistenten schreiben dort nicht.</value>
+  </data>
+  <data name="Automation_Label_NotFound" xml:space="preserve">
+    <value>Es gibt kein Etikett {0}; die Datei hat {1} (gezählt ab 0).</value>
+  </data>
+  <data name="Automation_Page_NotFound" xml:space="preserve">
+    <value>Es gibt keine Seite „{0}“. Seiten: main, back, header, footer oder eine von {1}.</value>
+  </data>
+  <data name="Automation_Op_ReadOnly" xml:space="preserve">
+    <value>Dieses Dokument wurde schreibgeschützt geöffnet (Vorlage einer Bibliothek); KI-Assistenten können es nicht ändern.</value>
+  </data>
+  <data name="Automation_Op_Revision" xml:space="preserve">
+    <value>Das Dokument hat sich geändert (Revision {0}, erwartet {1}). Lesen Sie es neu und wiederholen Sie die Änderung.</value>
+  </data>
+  <data name="Automation_Op_Protected" xml:space="preserve">
+    <value>Das Dokument hat einen Kennwortschutz gegen Bearbeiten; KI-Assistenten können es nur lesen.</value>
+  </data>
+  <data name="Automation_Op_NotList" xml:space="preserve">
+    <value>„operations“ muss eine Liste von Operationen sein.</value>
+  </data>
+  <data name="Automation_History_Edit" xml:space="preserve">
+    <value>KI-Assistent: {0} Operation(en)</value>
+  </data>
+  <data name="Automation_Op_NotObject" xml:space="preserve">
+    <value>die Operation muss ein JSON-Objekt sein.</value>
+  </data>
+  <data name="Automation_Op_Missing" xml:space="preserve">
+    <value>„{0}“ fehlt.</value>
+  </data>
+  <data name="Automation_Op_Unknown" xml:space="preserve">
+    <value>unbekannte Operation „{0}“. Erlaubt: {1}.</value>
+  </data>
+  <data name="Automation_Op_IdTaken" xml:space="preserve">
+    <value>die Kennung „{0}“ ist in diesem Etikett schon vergeben.</value>
+  </data>
+  <data name="Automation_Op_InCell" xml:space="preserve">
+    <value>„{0}“ ist der Inhalt einer Tabellenzelle; er lässt sich nur mit update ändern.</value>
+  </data>
+  <data name="Automation_Op_Value" xml:space="preserve">
+    <value>„{0}“ muss eines davon sein: {1}.</value>
+  </data>
+  <data name="Automation_Op_SourceNotFound" xml:space="preserve">
+    <value>es gibt keine Datenquelle „{0}“ dieser Art.</value>
+  </data>
+  <data name="Automation_Op_NameInvalid" xml:space="preserve">
+    <value>„{0}“ ist kein gültiger Name für eine Datenquelle (zuerst ein Buchstabe oder _, dann Buchstaben, Ziffern und _).</value>
+  </data>
+  <data name="Automation_Op_NameTaken" xml:space="preserve">
+    <value>der Name „{0}“ ist schon von einer Variablen, Funktion oder Datenbank dieses Etiketts belegt.</value>
+  </data>
+  <data name="Automation_Op_GroupTwo" xml:space="preserve">
+    <value>Gruppieren braucht mindestens zwei verschiedene Objekte im selben Behälter (Seite oder Gruppe).</value>
+  </data>
+  <data name="Automation_Op_NotGroup" xml:space="preserve">
+    <value>„{0}“ ist keine Gruppe.</value>
+  </data>
+  <data name="Automation_Op_FeatureDisabled" xml:space="preserve">
+    <value>{0} ist von Ihrer Organisation abgeschaltet.</value>
+  </data>
+  <data name="Automation_Op_Excluded" xml:space="preserve">
+    <value>KI-Assistenten dürfen keine eigenen Druckerbefehle und keine dauerhaften RFID-Sperren hinzufügen oder ändern.</value>
+  </data>
+  <data name="Automation_Op_PropertyUnknown" xml:space="preserve">
+    <value>unbekannte Eigenschaft bei {0}. Die erlaubten Eigenschaften stehen in „schema“.</value>
+  </data>
+  <data name="Automation_Op_PropertyMissing" xml:space="preserve">
+    <value>die Pflichteigenschaft {0} fehlt.</value>
+  </data>
+  <data name="Automation_Op_PropertyType" xml:space="preserve">
+    <value>falscher Typ oder Wert bei {0}. Die erlaubten Werte stehen in „schema“.</value>
+  </data>
+  <data name="Automation_Op_PropertyFixed" xml:space="preserve">
+    <value>{0} lässt sich nicht ändern.</value>
+  </data>
+  <data name="Automation_Op_LayerNotFound" xml:space="preserve">
+    <value>auf dieser Seite gibt es keine Ebene „{0}“.</value>
+  </data>
+  <data name="Automation_Op_ItemNotFound" xml:space="preserve">
+    <value>es gibt kein Objekt mit der Kennung „{0}“.</value>
+  </data>
+  <data name="Automation_Op_Prefix" xml:space="preserve">
+    <value>Operation {0}: {1}</value>
+  </data>
+  <data name="Automation_Preview_Record" xml:space="preserve">
+    <value>Den Datensatz {0} gibt es nicht ({1} Datensätze).</value>
+  </data>
+  <data name="Automation_Size_LiveMessage" xml:space="preserve">
+    <value>Die Nachricht der Live-Verbindung ist zu groß ({0} Bytes, höchstens {1}).</value>
+  </data>
+  <data name="Automation_Preview_Failed" xml:space="preserve">
+    <value>Die Vorschau ließ sich nicht zeichnen (zu groß oder nicht darstellbar); wählen Sie ein kleineres maxPx.</value>
+  </data>
+  <data name="Automation_Preview_RemoteServer" xml:space="preserve">
+    <value>Die Datenbank „{0}“ liegt auf einem Server auf einem anderen Rechner ({1}); KI-Assistenten verbinden sich nicht damit.</value>
+  </data>
+  <data name="Automation_LinkedFile_Denied" xml:space="preserve">
+    <value>Die verknüpfte Datei von „{0}“ wird für KI-Assistenten nicht gelesen: {1}</value>
+  </data>
+  <data name="Automation_LinkedFile_Placeholder" xml:space="preserve">
+    <value>KI-Assistenten dürfen nur verknüpfte Dateien mit festem Namen verwenden; „{0}“ enthält Platzhalter.</value>
+  </data>
+  <data name="Automation_LinkedFile_Hidden" xml:space="preserve">
+    <value>KI-Assistenten dürfen keine versteckten Dateien und keine Dateien in versteckten Ordnern verwenden: „{0}“.</value>
+  </data>
+  <data name="Automation_LinkedFile_ShortName" xml:space="preserve">
+    <value>KI-Assistenten dürfen keine kurzen Dateinamen (8.3, z. B. „SSH~1“) verwenden, da sie für versteckte Ordner stehen können; bitte den vollen Namen angeben: „{0}“.</value>
+  </data>
+  <data name="Automation_Preview_RecordInvalid" xml:space="preserve">
+    <value>Die Nummer des Datensatzes muss 1 oder größer sein (angegeben: {0}).</value>
+  </data>
+  <data name="Automation_Outline_ArrangeFailed" xml:space="preserve">
+    <value>Die Objekte dieser Seite ließen sich nicht anordnen; ihre Lage und Größe fehlen.</value>
+  </data>
+</root>

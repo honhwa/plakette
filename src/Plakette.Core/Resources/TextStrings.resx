@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Text_Error_PrinterFontUnknown" xml:space="preserve">
+    <value>The printer font “{0}” does not exist.</value>
+  </data>
+  <data name="Text_Error_PrinterFontNotYetShown" xml:space="preserve">
+    <value>The printer font “{0}” is not shown in this version yet.</value>
+  </data>
+  <data name="Text_Error_LoadedFontMissing" xml:space="preserve">
+    <value>The loaded font “{0}” is not on this computer as file “{1}”, so the preview cannot show it. Load the font into the printer with Plakette or copy the file to “{2}”.</value>
+  </data>
+  <data name="Text_Error_AutoFitNeedsBox" xml:space="preserve">
+    <value>Auto-fit needs a text box (box width).</value>
+  </data>
+  <data name="Text_Error_AutoFitHeight" xml:space="preserve">
+    <value>Auto-fit “Height” is only available for text fields.</value>
+  </data>
+  <data name="Text_Error_Overflow" xml:space="preserve">
+    <value>The text does not fit into the text field ({0} lines fit). Make the font smaller or the field larger, choose auto-fit or “Cut off overflow”.</value>
+  </data>
+  <data name="Text_Error_FontSubstituted" xml:space="preserve">
+    <value>The font “{0}” is not installed on this computer; printing stops because the label forbids font substitution.</value>
+  </data>
+  <data name="Text_Download_NameInvalid" xml:space="preserve">
+    <value>“{0}” is not a valid name for a font in the printer. Use a drive, a colon, up to 16 letters, digits, _ or - and .TTF or .OTF, e.g. E:ARIAL.TTF.</value>
+  </data>
+  <data name="Text_Download_NotAFont" xml:space="preserve">
+    <value>The file is not a TrueType or OpenType font or is larger than {0} MB.</value>
+  </data>
+  <data name="Text_Download_OtfNeedsUnbounded" xml:space="preserve">
+    <value>OpenType fonts (.OTF) are loaded with ~DU.</value>
+  </data>
+  <data name="Text_Download_AliasInvalid" xml:space="preserve">
+    <value>“{0}” is not a valid font letter (A–Z or 0–9).</value>
+  </data>
+  <data name="Text_Download_Failed" xml:space="preserve">
+    <value>The font was not loaded into “{0}”: {1}</value>
+  </data>
+  <data name="Text_Download_JobName" xml:space="preserve">
+    <value>Plakette font</value>
+  </data>
+  <data name="Text_Download_Sent" xml:space="preserve">
+    <value>Font “{0}” was sent to “{1}”.</value>
+  </data>
+  <data name="Text_Download_SentNoCopy" xml:space="preserve">
+    <value>Font “{0}” was sent to “{1}”, but the copy for the preview could not be saved in “{2}”.</value>
+  </data>
+  <data name="Text_Settings_Field_DefaultPrinterFont" xml:space="preserve">
+    <value>Printer font for new texts</value>
+  </data>
+  <data name="Text_Settings_Field_PrinterFontsOnly" xml:space="preserve">
+    <value>Show printer fonts only</value>
+  </data>
+  <data name="Text_Settings_Field_SystemFonts" xml:space="preserve">
+    <value>System fonts in the font list</value>
+  </data>
+  <data name="Text_Props_FontName" xml:space="preserve">
+    <value>Font</value>
+  </data>
+  <data name="Text_Props_PrinterFontsOnly" xml:space="preserve">
+    <value>Show printer fonts only</value>
+  </data>
+  <data name="Text_Props_SizePt" xml:space="preserve">
+    <value>Size (pt)</value>
+  </data>
+  <data name="Text_Props_Grow" xml:space="preserve">
+    <value>Larger font</value>
+  </data>
+  <data name="Text_Props_Shrink" xml:space="preserve">
+    <value>Smaller font</value>
+  </data>
+  <data name="Text_Props_Scaling" xml:space="preserve">
+    <value>Font scaling (%)</value>
+  </data>
+  <data name="Text_Props_ResetScaling" xml:space="preserve">
+    <value>Reset scaling</value>
+  </data>
+  <data name="Text_Props_DownloadFont" xml:space="preserve">
+    <value>Load font into printer…</value>
+  </data>
+  <data name="Text_Props_SetDefault" xml:space="preserve">
+    <value>Use for new texts</value>
+  </data>
+  <data name="Text_Props_DefaultSet" xml:space="preserve">
+    <value>“{0}” is now the printer font for new texts.</value>
+  </data>
+  <data name="Text_Props_StyleCard" xml:space="preserve">
+    <value>Style</value>
+  </data>
+  <data name="Text_Props_Underline" xml:space="preserve">
+    <value>Underline</value>
+  </data>
+  <data name="Text_Props_Strikeout" xml:space="preserve">
+    <value>Strikethrough</value>
+  </data>
+  <data name="Text_Props_CharacterSpacing" xml:space="preserve">
+    <value>Character spacing</value>
+  </data>
+  <data name="Text_Props_LineSpacing" xml:space="preserve">
+    <value>Line spacing</value>
+  </data>
+  <data name="Text_Props_EffectsCard" xml:space="preserve">
+    <value>Effects</value>
+  </data>
+  <data name="Text_Props_Mirror" xml:space="preserve">
+    <value>Mirror</value>
+  </data>
+  <data name="Text_Props_RightToLeft" xml:space="preserve">
+    <value>Right to left</value>
+  </data>
+  <data name="Text_Props_Stacked" xml:space="preserve">
+    <value>Stacked text</value>
+  </data>
+  <data name="Text_Props_MaskCard" xml:space="preserve">
+    <value>Content mask</value>
+  </data>
+  <data name="Text_Props_Mask" xml:space="preserve">
+    <value>Mask</value>
+  </data>
+  <data name="Text_Props_MaskCharacter" xml:space="preserve">
+    <value>Mask character</value>
+  </data>
+  <data name="Text_Props_MaskCharacterInvalid" xml:space="preserve">
+    <value>Enter exactly one character.</value>
+  </data>
+  <data name="Text_Props_MaskHint" xml:space="preserve">
+    <value>Each mask character is replaced by the next character of the content; everything else is printed as it is (AB12 with **-** becomes AB-12).</value>
+  </data>
+  <data name="Text_Props_AutoFit" xml:space="preserve">
+    <value>Auto-fit</value>
+  </data>
+  <data name="Text_AutoFit_None" xml:space="preserve">
+    <value>None</value>
+  </data>
+  <data name="Text_AutoFit_FontSize" xml:space="preserve">
+    <value>Font size</value>
+  </data>
+  <data name="Text_AutoFit_FontScale" xml:space="preserve">
+    <value>Font width</value>
+  </data>
+  <data name="Text_Props_AutoFitMin" xml:space="preserve">
+    <value>Smallest size (pt)</value>
+  </data>
+  <data name="Text_Props_AutoFitMinScale" xml:space="preserve">
+    <value>Narrowest width (%)</value>
+  </data>
+  <data name="Text_Info_Graphic" xml:space="preserve">
+    <value>Graphic font: printed as a graphic, exactly like the preview.</value>
+  </data>
+  <data name="Text_Info_Scalable" xml:space="preserve">
+    <value>Scalable printer font from 10 dots, characters of code pages 850 and 1252. Sent as text: fast, counters in the printer possible.</value>
+  </data>
+  <data name="Text_Info_Bitmap" xml:space="preserve">
+    <value>Bitmap printer font, matrix {0} × {1} dots, character gap {2}; heights {3} … dots.</value>
+  </data>
+  <data name="Text_Info_Estimated" xml:space="preserve">
+    <value>Gap and baseline at this resolution are estimated (not in the ZPL reference).</value>
+  </data>
+  <data name="Text_Info_UppercaseOnly" xml:space="preserve">
+    <value>Uppercase letters only.</value>
+  </data>
+  <data name="Text_Info_Loaded" xml:space="preserve">
+    <value>Font loaded into the printer; the preview uses “{0}”.</value>
+  </data>
+  <data name="Text_Info_AsGraphic" xml:space="preserve">
+    <value>This text is printed as a graphic: the printer font cannot show its style, effect or characters.</value>
+  </data>
+  <data name="Text_Font_PrinterScalable" xml:space="preserve">
+    <value>{0} – printer font, scalable</value>
+  </data>
+  <data name="Text_Font_PrinterBitmap" xml:space="preserve">
+    <value>{0} – printer font {1} × {2} ({3})</value>
+  </data>
+  <data name="Text_Font_PrinterLoaded" xml:space="preserve">
+    <value>{0} – loaded font</value>
+  </data>
+  <data name="Text_Font_PrinterNotShown" xml:space="preserve">
+    <value>{0} – printer font (not shown yet)</value>
+  </data>
+  <data name="Text_Download_Title" xml:space="preserve">
+    <value>Load font into printer</value>
+  </data>
+  <data name="Text_Download_Hint" xml:space="preserve">
+    <value>The font goes into the printer’s memory (E: flash keeps it when switched off, R: only until then). Texts then print with it as text; Plakette keeps a copy for the preview.</value>
+  </data>
+  <data name="Text_Download_File" xml:space="preserve">
+    <value>Font file</value>
+  </data>
+  <data name="Text_Download_Choose" xml:space="preserve">
+    <value>Choose…</value>
+  </data>
+  <data name="Text_Download_NoFile" xml:space="preserve">
+    <value>No font file chosen.</value>
+  </data>
+  <data name="Text_Download_Name" xml:space="preserve">
+    <value>Name in the printer</value>
+  </data>
+  <data name="Text_Download_Command" xml:space="preserve">
+    <value>Command</value>
+  </data>
+  <data name="Text_Download_CommandDy" xml:space="preserve">
+    <value>~DY (TrueType)</value>
+  </data>
+  <data name="Text_Download_CommandDu" xml:space="preserve">
+    <value>~DU (large fonts, OpenType)</value>
+  </data>
+  <data name="Text_Download_Alias" xml:space="preserve">
+    <value>Font letter for ^CW (optional)</value>
+  </data>
+  <data name="Text_Download_Printer" xml:space="preserve">
+    <value>Printer</value>
+  </data>
+  <data name="Text_Download_NoPrinters" xml:space="preserve">
+    <value>No printer is set up. Set up a printer on the Printers page.</value>
+  </data>
+  <data name="Text_Download_Send" xml:space="preserve">
+    <value>Load</value>
+  </data>
+  <data name="Text_Download_Close" xml:space="preserve">
+    <value>Close</value>
+  </data>
+  <data name="Text_Download_FileType" xml:space="preserve">
+    <value>Fonts (TrueType, OpenType)</value>
+  </data>
+  <data name="Text_Download_ReadFailed" xml:space="preserve">
+    <value>The file “{0}” could not be read: {1}</value>
+  </data>
+  <data name="Text_Cli_Help" xml:space="preserve">
+    <value>Fonts:
+  {0} fonts [--printer-only] [--dpi 203|300|600]
+      Lists the printer fonts (with matrix) and the system fonts of this computer.
+  {0} load-font &lt;file&gt; (--printer NAME | --network HOST[:PORT] | --file PATH) [--name E:NAME.TTF] [--command dy|du] [--alias X]
+      Loads a TrueType/OpenType font into the printer (~DY or ~DU, ^CW with --alias) and keeps a copy for the preview.
+  German: schriften [--nur-drucker], schrift-laden … (--drucker, --netzwerk, --datei, --befehl, --kennung).</value>
+  </data>
+  <data name="Text_Cli_DpiInvalid" xml:space="preserve">
+    <value>“{0}” is not a resolution (203, 300 or 600).</value>
+  </data>
+  <data name="Text_Cli_PrinterFonts" xml:space="preserve">
+    <value>Printer fonts:</value>
+  </data>
+  <data name="Text_Cli_FontLine" xml:space="preserve">
+    <value>{0,-14} {1}</value>
+  </data>
+  <data name="Text_Cli_SystemFonts" xml:space="preserve">
+    <value>System fonts ({0}):</value>
+  </data>
+  <data name="Text_Cli_TooManyFiles" xml:space="preserve">
+    <value>Only one font file, “{0}” is too much.</value>
+  </data>
+  <data name="Text_Cli_CommandInvalid" xml:space="preserve">
+    <value>“{0}” is not a command (dy or du).</value>
+  </data>
+  <data name="Text_Cli_MissingFile" xml:space="preserve">
+    <value>Name the font file.</value>
+  </data>
+  <data name="Text_Cli_MissingTarget" xml:space="preserve">
+    <value>Name exactly one target: --printer, --network or --file.</value>
+  </data>
+  <data name="Text_Cli_PrinterUnknown" xml:space="preserve">
+    <value>There is no printer “{0}” in the settings.</value>
+  </data>
+  <data name="Text_Settings_Desc_SystemFonts" xml:space="preserve">
+    <value>Optional: the filter “Printer fonts only” decides. Always hide: only printer fonts are offered. Never hide: system fonts are always listed.</value>
+  </data>
+  <data name="Text_Settings_SystemFonts_Optional" xml:space="preserve">
+    <value>Optional</value>
+  </data>
+  <data name="Text_Settings_SystemFonts_AlwaysHide" xml:space="preserve">
+    <value>Always hide</value>
+  </data>
+  <data name="Text_Settings_SystemFonts_NeverHide" xml:space="preserve">
+    <value>Never hide</value>
+  </data>
+  <data name="Text_Settings_Desc_DefaultPrinterFont" xml:space="preserve">
+    <value>Printer font that new texts with a printer font start with.</value>
+  </data>
+  <data name="Text_Settings_PrinterFont" xml:space="preserve">
+    <value>Font {0} ({1})</value>
+    <comment>{0} = font name (0, A … H or a loaded font), {1} = character set</comment>
+  </data>
+</root>

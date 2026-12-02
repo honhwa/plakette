@@ -1,0 +1,1073 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <!-- Chinesisch, vereinfacht (zh-Hans): maschinell vorübersetzt (Claude, 2026-11-28), Fachbegriffe nach docs/glossary.csv.
+       NOCH NICHT GEGENGELESEN – vor dem ersten öffentlichen Release liest ein Muttersprachler jede Zeile gegen.
+       Schlüssel und Platzhalter wie in der englischen Datei; LocalizationTests prüft beides. -->
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Options_Accent_Plakette" xml:space="preserve">
+    <value>Plakette 图标的青色</value>
+  </data>
+  <data name="Options_Accent_System" xml:space="preserve">
+    <value>系统强调色</value>
+  </data>
+  <data name="Options_Admin_Defaults" xml:space="preserve">
+    <value>默认值来源：{0}</value>
+  </data>
+  <data name="Options_Admin_Disabled" xml:space="preserve">
+    <value>已关闭：{0}</value>
+  </data>
+  <data name="Options_Admin_Locked" xml:space="preserve">
+    <value>由策略设置：{0}</value>
+  </data>
+  <data name="Options_Admin_MachineFolder" xml:space="preserve">
+    <value>defaults.json 和 policies.json 所在文件夹：{0}</value>
+  </data>
+  <data name="Options_Admin_NoDefaults" xml:space="preserve">
+    <value>没有本机默认值。</value>
+  </data>
+  <data name="Options_Admin_NoDisabled" xml:space="preserve">
+    <value>没有关闭任何功能。</value>
+  </data>
+  <data name="Options_Admin_NoPolicies" xml:space="preserve">
+    <value>没有适用的策略。</value>
+  </data>
+  <data name="Options_Admin_Note" xml:space="preserve">
+    <value>管理员可以为一台计算机的所有用户预设或强制设置：使用 defaults.json 和 policies.json，在 Windows 上还可以使用组策略（ADMX 模板）和 MSI。</value>
+  </data>
+  <data name="Options_Admin_Policies" xml:space="preserve">
+    <value>策略来源：{0}</value>
+  </data>
+  <data name="Options_Admin_Title" xml:space="preserve">
+    <value>本机的默认值和策略</value>
+  </data>
+  <data name="Options_Cli_StartHelp" xml:space="preserve">
+    <value>界面的启动选项（可组合，也可写作 --选项=值）：
+  {0} [&lt;文件&gt;] [--new] [--page start|designer|print|printers|settings|about]
+      [--language en|de|es|fr|zh-Hans] [--settings &lt;文件.json&gt;] [--sample &lt;名称&gt;] [--new-window]
+      --new：以新标签开始；--sample：以示例标签开始（例如 shipping-label-100x150）；
+      --settings：本次运行使用其他设置文件；--new-window：从不交给正在运行的 Plakette
+      德语名称：--neu、--seite、--sprache、--einstellungen、--beispiel、--neues-fenster</value>
+  </data>
+  <data name="Options_Color_Black" xml:space="preserve">
+    <value>#RRGGBB（空 = 黑色）</value>
+  </data>
+  <data name="Options_Desc_Accent" xml:space="preserve">
+    <value>按钮、开关和选择的颜色。</value>
+  </data>
+  <data name="Options_Desc_AllowStoreInPrinter" xml:space="preserve">
+    <value>允许在打印机内存中存储标签、图形和字体。</value>
+  </data>
+  <data name="Options_Desc_CheckForUpdates" xml:space="preserve">
+    <value>启动时向发布页面查询最新版本号（可选，默认关闭）。</value>
+  </data>
+  <data name="Options_Desc_ConfirmPrintAbove" xml:space="preserve">
+    <value>打印超过此数量的标签前询问（0 = 从不）。</value>
+  </data>
+  <data name="Options_Desc_ConfirmRemovePrinter" xml:space="preserve">
+    <value>在“打印机”页面移除打印机前询问。</value>
+  </data>
+  <data name="Options_Desc_FirstRunDone" xml:space="preserve">
+    <value>在“开始”页面再次显示带示例标签的欢迎信息。</value>
+  </data>
+  <data name="Options_Desc_GridOffset" xml:space="preserve">
+    <value>将网格从标签边缘移开，例如用于不打印的边距。</value>
+  </data>
+  <data name="Options_Desc_GridYMm" xml:space="preserve">
+    <value>网格点的垂直间距可以不同（0.1 至 20 毫米）。</value>
+  </data>
+  <data name="Options_Desc_Markers" xml:space="preserve">
+    <value>设计区域上的小提示；从不打印。</value>
+  </data>
+  <data name="Options_Desc_NewLabel" xml:space="preserve">
+    <value>“新建”（Ctrl+N）的尺寸和分辨率；“开始”页面会记住最近创建的尺寸。</value>
+  </data>
+  <data name="Options_Desc_NewLabelPrinterId" xml:space="preserve">
+    <value>新标签绑定到此打印机。</value>
+  </data>
+  <data name="Options_Desc_OpenInNewWindow" xml:space="preserve">
+    <value>如果已打开标签，“新建”和“打开”会启动单独的 Plakette 窗口。</value>
+  </data>
+  <data name="Options_Desc_PreviewMaxPages" xml:space="preserve">
+    <value>打印预览最多显示这么多标签（1 至 10 000）。</value>
+  </data>
+  <data name="Options_Desc_PrinterFontsOnly" xml:space="preserve">
+    <value>选择字体时只提供打印机内置字体。</value>
+  </data>
+  <data name="Options_Desc_PrinterSettingsSource" xml:space="preserve">
+    <value>新标签是发送自己的浓度、速度和介质，还是交给打印机设置。</value>
+  </data>
+  <data name="Options_Desc_RecentFolders" xml:space="preserve">
+    <value>打开和保存时最近使用的十个文件夹，最新的在前。</value>
+  </data>
+  <data name="Options_Desc_RememberLastStyle" xml:space="preserve">
+    <value>更改对象的字体、线条或填充后，同类新对象将使用相同的值。</value>
+  </data>
+  <data name="Options_Desc_RubberBand" xml:space="preserve">
+    <value>在标签上拖出的选择框选中哪些对象。</value>
+  </data>
+  <data name="Options_Desc_ShowStartPage" xml:space="preserve">
+    <value>没有文件时，Plakette 从“开始”页面启动；关闭：直接在设计器中新建标签。</value>
+  </data>
+  <data name="Options_Desc_ShowThumbnails" xml:space="preserve">
+    <value>“开始”页面显示每个最近使用标签的小预览（缓存在本机）。</value>
+  </data>
+  <data name="Options_Desc_ShowToolboxLabels" xml:space="preserve">
+    <value>在工具图标旁显示名称。</value>
+  </data>
+  <data name="Options_Desc_SingleInstance" xml:space="preserve">
+    <value>Plakette 运行时打开文件，会交给正在运行的 Plakette，而不是再启动一个。下次启动时生效。</value>
+  </data>
+  <data name="Options_Desc_SnapToObjects" xml:space="preserve">
+    <value>拖动时，其他对象的边缘和中心会吸附被拖动的对象。</value>
+  </data>
+  <data name="Options_Desc_Theme" xml:space="preserve">
+    <value>浅色、深色或跟随系统；立即生效。</value>
+  </data>
+  <data name="Options_Desc_VariablePrefix" xml:space="preserve">
+    <value>新变量命名为前缀加编号（例如 Var1）；为空：按类型（输入1、计数器1…）。</value>
+  </data>
+  <data name="Options_Drop_NotLabel" xml:space="preserve">
+    <value>“{0}”不是 Plakette 可以打开的标签。</value>
+  </data>
+  <data name="Options_Feature_Disabled" xml:space="preserve">
+    <value>无法打开 {0}：它使用了您的组织已关闭的功能（{1}）。</value>
+  </data>
+  <data name="Options_Feature_DisabledInsert" xml:space="preserve">
+    <value>您的组织已关闭 {0}。</value>
+  </data>
+  <data name="Options_Feature_Group_database" xml:space="preserve">
+    <value>数据库</value>
+  </data>
+  <data name="Options_Feature_Group_function" xml:space="preserve">
+    <value>函数</value>
+  </data>
+  <data name="Options_Feature_Group_object" xml:space="preserve">
+    <value>对象</value>
+  </data>
+  <data name="Options_Feature_Group_print" xml:space="preserve">
+    <value>打印</value>
+  </data>
+  <data name="Options_Feature_Group_variable" xml:space="preserve">
+    <value>变量</value>
+  </data>
+  <data name="Options_Feature_Name" xml:space="preserve">
+    <value>{0}：{1}</value>
+  </data>
+  <data name="Options_Field_Accent" xml:space="preserve">
+    <value>强调色</value>
+  </data>
+  <data name="Options_Field_AllowStoreInPrinter" xml:space="preserve">
+    <value>存储到打印机</value>
+  </data>
+  <data name="Options_Field_AllowUnprotectedSecrets" xml:space="preserve">
+    <value>无密钥环时的机密值</value>
+  </data>
+  <data name="Options_Field_CheckForUpdates" xml:space="preserve">
+    <value>检查新版本</value>
+  </data>
+  <data name="Options_Field_ConfirmPrintAbove" xml:space="preserve">
+    <value>确认大型打印作业</value>
+  </data>
+  <data name="Options_Field_ConfirmRemovePrinter" xml:space="preserve">
+    <value>确认移除打印机</value>
+  </data>
+  <data name="Options_Field_DatabaseFolder" xml:space="preserve">
+    <value>数据库文件夹</value>
+  </data>
+  <data name="Options_Field_DisabledFeatures" xml:space="preserve">
+    <value>已关闭的功能</value>
+  </data>
+  <data name="Options_Field_FirstRunDone" xml:space="preserve">
+    <value>已完成首次启动</value>
+  </data>
+  <data name="Options_Field_FormsFolder" xml:space="preserve">
+    <value>表单文件夹</value>
+  </data>
+  <data name="Options_Field_GridOffsetXMm" xml:space="preserve">
+    <value>网格水平偏移</value>
+  </data>
+  <data name="Options_Field_GridOffsetYMm" xml:space="preserve">
+    <value>网格垂直偏移</value>
+  </data>
+  <data name="Options_Field_GridYMm" xml:space="preserve">
+    <value>垂直网格大小</value>
+  </data>
+  <data name="Options_Field_LabelsFolder" xml:space="preserve">
+    <value>标签文件夹</value>
+  </data>
+  <data name="Options_Field_Links" xml:space="preserve">
+    <value>帮助链接</value>
+  </data>
+  <data name="Options_Field_MainWindow" xml:space="preserve">
+    <value>窗口位置</value>
+  </data>
+  <data name="Options_Field_NewEllipseFillColor" xml:space="preserve">
+    <value>新椭圆的填充颜色</value>
+  </data>
+  <data name="Options_Field_NewEllipseFillStyle" xml:space="preserve">
+    <value>新椭圆的填充</value>
+  </data>
+  <data name="Options_Field_NewEllipseLineColor" xml:space="preserve">
+    <value>新椭圆的线条颜色</value>
+  </data>
+  <data name="Options_Field_NewEllipseOutlineStyle" xml:space="preserve">
+    <value>新椭圆的线条样式</value>
+  </data>
+  <data name="Options_Field_NewEllipseThicknessMm" xml:space="preserve">
+    <value>新椭圆的线条粗细</value>
+  </data>
+  <data name="Options_Field_NewLabelDpi" xml:space="preserve">
+    <value>新标签的分辨率</value>
+  </data>
+  <data name="Options_Field_NewLabelHeightMm" xml:space="preserve">
+    <value>新标签的高度</value>
+  </data>
+  <data name="Options_Field_NewLabelPrinterId" xml:space="preserve">
+    <value>新标签的打印机</value>
+  </data>
+  <data name="Options_Field_NewLabelWidthMm" xml:space="preserve">
+    <value>新标签的宽度</value>
+  </data>
+  <data name="Options_Field_NewLineColor" xml:space="preserve">
+    <value>新线条的颜色</value>
+  </data>
+  <data name="Options_Field_NewLineStyle" xml:space="preserve">
+    <value>新线条的样式</value>
+  </data>
+  <data name="Options_Field_NewLineThicknessMm" xml:space="preserve">
+    <value>新线条的粗细</value>
+  </data>
+  <data name="Options_Field_NewRectangleFillColor" xml:space="preserve">
+    <value>新矩形的填充颜色</value>
+  </data>
+  <data name="Options_Field_NewRectangleFillStyle" xml:space="preserve">
+    <value>新矩形的填充</value>
+  </data>
+  <data name="Options_Field_NewRectangleLineColor" xml:space="preserve">
+    <value>新矩形的线条颜色</value>
+  </data>
+  <data name="Options_Field_NewRectangleOutlineStyle" xml:space="preserve">
+    <value>新矩形的线条样式</value>
+  </data>
+  <data name="Options_Field_NewRectangleRounding" xml:space="preserve">
+    <value>新矩形的圆角</value>
+  </data>
+  <data name="Options_Field_NewRectangleThicknessMm" xml:space="preserve">
+    <value>新矩形的线条粗细</value>
+  </data>
+  <data name="Options_Field_NewTextBold" xml:space="preserve">
+    <value>新文本加粗</value>
+  </data>
+  <data name="Options_Field_NewTextFont" xml:space="preserve">
+    <value>新文本的字体</value>
+  </data>
+  <data name="Options_Field_NewTextFontFamily" xml:space="preserve">
+    <value>新文本的字体系列</value>
+  </data>
+  <data name="Options_Field_NewTextHeightMm" xml:space="preserve">
+    <value>新文本的字号</value>
+  </data>
+  <data name="Options_Field_NewTextItalic" xml:space="preserve">
+    <value>新文本斜体</value>
+  </data>
+  <data name="Options_Field_OpenInNewWindow" xml:space="preserve">
+    <value>每个标签在单独窗口中</value>
+  </data>
+  <data name="Options_Field_Panels" xml:space="preserve">
+    <value>面板大小</value>
+  </data>
+  <data name="Options_Field_PicturesFolder" xml:space="preserve">
+    <value>图片文件夹</value>
+  </data>
+  <data name="Options_Field_PreviewMaxPages" xml:space="preserve">
+    <value>打印预览中的页数</value>
+  </data>
+  <data name="Options_Field_PrinterFontsOnly" xml:space="preserve">
+    <value>仅打印机字体</value>
+  </data>
+  <data name="Options_Field_PrinterSettingsSource" xml:space="preserve">
+    <value>新标签的打印机设置</value>
+  </data>
+  <data name="Options_Field_ProxyAddress" xml:space="preserve">
+    <value>代理</value>
+  </data>
+  <data name="Options_Field_ProxyUser" xml:space="preserve">
+    <value>代理用户</value>
+  </data>
+  <data name="Options_Field_RecentFolders" xml:space="preserve">
+    <value>最近使用的文件夹</value>
+  </data>
+  <data name="Options_Field_RememberLastStyle" xml:space="preserve">
+    <value>新对象使用上次的样式</value>
+  </data>
+  <data name="Options_Field_RubberBand" xml:space="preserve">
+    <value>选择框</value>
+  </data>
+  <data name="Options_Field_ShowCounterMarker" xml:space="preserve">
+    <value>标记：计数器</value>
+  </data>
+  <data name="Options_Field_ShowDataSourceMarker" xml:space="preserve">
+    <value>标记：数据源</value>
+  </data>
+  <data name="Options_Field_ShowEventsMarker" xml:space="preserve">
+    <value>标记：事件</value>
+  </data>
+  <data name="Options_Field_ShowLockedMarker" xml:space="preserve">
+    <value>标记：已锁定</value>
+  </data>
+  <data name="Options_Field_ShowNameMarker" xml:space="preserve">
+    <value>标记：对象名称</value>
+  </data>
+  <data name="Options_Field_ShowPrinterElementMarker" xml:space="preserve">
+    <value>标记：打印机元素</value>
+  </data>
+  <data name="Options_Field_ShowStartPage" xml:space="preserve">
+    <value>从“开始”页面开始</value>
+  </data>
+  <data name="Options_Field_ShowThumbnails" xml:space="preserve">
+    <value>最近标签的缩略图</value>
+  </data>
+  <data name="Options_Field_ShowToolboxLabels" xml:space="preserve">
+    <value>工具箱标签</value>
+  </data>
+  <data name="Options_Field_SingleInstance" xml:space="preserve">
+    <value>同一时间只运行一个 Plakette</value>
+  </data>
+  <data name="Options_Field_SnapToObjects" xml:space="preserve">
+    <value>对齐到对象</value>
+  </data>
+  <data name="Options_Field_Theme" xml:space="preserve">
+    <value>主题</value>
+  </data>
+  <data name="Options_Field_UpdateFeedUrl" xml:space="preserve">
+    <value>版本检查地址</value>
+  </data>
+  <data name="Options_Field_VariablePrefix" xml:space="preserve">
+    <value>新变量的名称前缀</value>
+  </data>
+  <data name="Options_FillStyle_Erase" xml:space="preserve">
+    <value>擦除（白色）</value>
+  </data>
+  <data name="Options_FillStyle_Gray25" xml:space="preserve">
+    <value>灰色 25%</value>
+  </data>
+  <data name="Options_FillStyle_Gray50" xml:space="preserve">
+    <value>灰色 50%</value>
+  </data>
+  <data name="Options_FillStyle_Gray75" xml:space="preserve">
+    <value>灰色 75%</value>
+  </data>
+  <data name="Options_FillStyle_HatchCross" xml:space="preserve">
+    <value>十字线</value>
+  </data>
+  <data name="Options_FillStyle_HatchDiagonalCross" xml:space="preserve">
+    <value>斜十字线</value>
+  </data>
+  <data name="Options_FillStyle_HatchHorizontal" xml:space="preserve">
+    <value>横线</value>
+  </data>
+  <data name="Options_FillStyle_HatchLeftDiagonal" xml:space="preserve">
+    <value>左斜线</value>
+  </data>
+  <data name="Options_FillStyle_HatchRightDiagonal" xml:space="preserve">
+    <value>右斜线</value>
+  </data>
+  <data name="Options_FillStyle_HatchVertical" xml:space="preserve">
+    <value>竖线</value>
+  </data>
+  <data name="Options_FillStyle_None" xml:space="preserve">
+    <value>无</value>
+  </data>
+  <data name="Options_FillStyle_Solid" xml:space="preserve">
+    <value>实心</value>
+  </data>
+  <data name="Options_FirstRun_Show" xml:space="preserve">
+    <value>显示欢迎</value>
+  </data>
+  <data name="Options_Folder_Default" xml:space="preserve">
+    <value>未设置——“文档”文件夹</value>
+  </data>
+  <data name="Options_Folder_Reset" xml:space="preserve">
+    <value>重置</value>
+  </data>
+  <data name="Options_Folders_Note" xml:space="preserve">
+    <value>尚未使用任何文件夹时对话框的起始位置，以及 Plakette 在保存的路径中找不到链接的图片、数据库和表单时的查找位置。</value>
+  </data>
+  <data name="Options_Group_Ellipse" xml:space="preserve">
+    <value>新椭圆</value>
+  </data>
+  <data name="Options_Group_GridOffset" xml:space="preserve">
+    <value>网格偏移</value>
+  </data>
+  <data name="Options_Group_Label" xml:space="preserve">
+    <value>新标签</value>
+  </data>
+  <data name="Options_Group_Line" xml:space="preserve">
+    <value>新线条</value>
+  </data>
+  <data name="Options_Group_Markers" xml:space="preserve">
+    <value>对象标记</value>
+  </data>
+  <data name="Options_Group_Rectangle" xml:space="preserve">
+    <value>新矩形</value>
+  </data>
+  <data name="Options_Group_Text" xml:space="preserve">
+    <value>新文本</value>
+  </data>
+  <data name="Options_Help_Link_HomePage" xml:space="preserve">
+    <value>主页</value>
+  </data>
+  <data name="Options_Help_Link_KnowledgeBase" xml:space="preserve">
+    <value>知识库</value>
+  </data>
+  <data name="Options_Help_Link_Support" xml:space="preserve">
+    <value>技术支持</value>
+  </data>
+  <data name="Options_Help_Link_Training" xml:space="preserve">
+    <value>培训</value>
+  </data>
+  <data name="Options_Help_Link_UserGuide" xml:space="preserve">
+    <value>用户指南</value>
+  </data>
+  <data name="Options_Help_NoMatch" xml:space="preserve">
+    <value>没有主题包含此文本。</value>
+  </data>
+  <data name="Options_Help_Open" xml:space="preserve">
+    <value>帮助</value>
+  </data>
+  <data name="Options_Help_OpenTip" xml:space="preserve">
+    <value>打开帮助（F1）</value>
+  </data>
+  <data name="Options_Help_SamplesFolder" xml:space="preserve">
+    <value>示例文件</value>
+  </data>
+  <data name="Options_Help_Search" xml:space="preserve">
+    <value>搜索帮助</value>
+  </data>
+  <data name="Options_Help_Topics" xml:space="preserve">
+    <value>帮助主题</value>
+  </data>
+  <data name="Options_Help_WindowTitle" xml:space="preserve">
+    <value>Plakette – 帮助</value>
+  </data>
+  <data name="Options_Help_admin_Body" xml:space="preserve">
+    <value>## 安装
+
+MSI 可通过 msiexec /i Plakette.msi /qn 静默安装。属性：INSTALLFOLDER、DESKTOPSHORTCUT=1、ASSOCIATEZPL=1（在 .zpl 和 .prn 的“打开方式”中提供 Plakette）、LANGUAGE=de（默认语言）、UPDATECHECK=0（通过策略关闭版本检查）。Linux：.deb 或带 install.sh 的 tar.gz；macOS：Plakette.app。
+
+## 默认值和策略
+
+• defaults.json——用户尚未更改的每项设置的值；位于程序旁、本机文件夹（Windows %ProgramData%\Plakette、Linux /etc/plakette、macOS /Library/Application Support/Plakette）或注册表 HKLM\SOFTWARE\ICT-Baden\Plakette\Defaults。
+• policies.json 和组策略——用户无法更改的强制值；Windows：HKLM（优先于 HKCU）\SOFTWARE\Policies\ICT-Baden\Plakette，ADMX/ADML 模板随版本提供。
+• 键名即 einstellungen.json 中的名称，例如 Language、CheckForUpdates、AllowStoreInPrinter、DisabledFeatures、Links.Support。
+
+“设置 › 管理”页面显示本机适用的内容。终端服务器上的多个用户各有自己的设置和机密值。</value>
+  </data>
+  <data name="Options_Help_admin_Title" xml:space="preserve">
+    <value>管理员须知</value>
+  </data>
+  <data name="Options_Help_commandline_Body" xml:space="preserve">
+    <value>Plakette 无需窗口即可打印和转换：
+
+• plakette print label.plakette --printer Warehouse --quantity 10 --var Article=4711
+• plakette convert label.plakette output.zpl
+• plakette --help 显示所有命令和选项。
+
+## 启动窗口
+
+• plakette label.plakette——打开标签
+• --new——以新标签开始，--sample 名称——以示例开始
+• --page 名称——从某页面开始（start、designer、print、printers、settings、about）
+• --language 代码——本次运行的语言（en、de、es、fr、zh-Hans）
+• --settings 文件——使用其他设置文件
+• --new-window——始终使用单独窗口
+
+每个选项也有德语名称（--neu、--seite、--sprache、--einstellungen、--beispiel、--neues-fenster）。</value>
+  </data>
+  <data name="Options_Help_commandline_Title" xml:space="preserve">
+    <value>命令行</value>
+  </data>
+  <data name="Options_Help_data_Body" xml:space="preserve">
+    <value>变量将可变的值放到标签上。在文本或条形码中写入 {{名称}} 即可插入变量“名称”的值；{{{{ 和 }}}} 打印花括号。
+
+• 输入——在“打印”页面询问（或在命令行中使用 --var），可设默认值、最大长度和允许的字符。
+• 计数器——起始值、步长、位数；按标签计数，并可询问起始值。
+• 日期/时间——格式和以天为单位的偏移，每个打印作业一个时间戳。
+
+新变量的名称前缀在“设置 › 新对象和标签”中设置。未知的占位符是对象上的错误，绝不会被静默打印。</value>
+  </data>
+  <data name="Options_Help_data_Title" xml:space="preserve">
+    <value>变量和占位符</value>
+  </data>
+  <data name="Options_Help_designer_Body" xml:space="preserve">
+    <value>设计器以相对标尺的实际尺寸显示标签。左侧是对象，右侧是所选对象的属性。
+
+• 通过命令栏插入对象；新对象使用“设置 › 新对象和标签”中的默认值或上次使用的样式。
+• 拖动可移动，拖动控制点可调整大小；网格和对齐遵循“设置 › 网格和对齐”。
+• 方向键按一个网格步长移动，按住 Shift 移动 0.1 毫米。
+• 红色边框表示该对象无法按原样打印；消息会说明原因。
+• 可以拖动列表、工作区和属性之间的分隔条；Plakette 会记住其位置。
+
+打印机字体打印最快；图形字体与显示完全一致。“打印”页面上的预览始终是打印结果。</value>
+  </data>
+  <data name="Options_Help_designer_Title" xml:space="preserve">
+    <value>设计标签</value>
+  </data>
+  <data name="Options_Help_files_Body" xml:space="preserve">
+    <value>标签保存为 .plakette 文件：以毫米为单位的开放 JSON，易读且适合版本管理。旧文件在打开时会被转换。
+
+• 双击 .plakette 文件、使用“打开方式”，或将其拖到 Plakette 窗口上。
+• 程序文件夹中的模块可以导入其他格式；没有模块时不会提供这些格式。
+• 最近使用的标签和文件夹列在“开始”页面上；预览图仅保存在本机。
+
+## 示例
+
+Plakette 附带示例标签（发货标签、带 EAN-13 的商品标签、货架标签、序列号、资产标签）和示例数据（articles.csv）。示例会作为新标签打开；原始文件保持不变。“示例文件”会打开其所在文件夹。</value>
+  </data>
+  <data name="Options_Help_files_Title" xml:space="preserve">
+    <value>文件、格式和示例</value>
+  </data>
+  <data name="Options_Help_print_Body" xml:space="preserve">
+    <value>“打印”页面按打印机实际打印的样子显示标签——与生成 ZPL 的图像相同。
+
+• 选择打印机，输入内容、数量和每个标签的份数。
+• 在预览中检查第一个和最后一个标签；计数器会显示其值。
+• “另存为 ZPL”将作业写入文件而不是打印机。
+
+Plakette 以打印机的语言（默认 ZPL）直接发送打印数据：发送到网络打印机（TCP 9100）、系统的原始队列或文件；没有标签语言的打印机通过其驱动程序以光栅方式打印。发送前会报告问题；绝不会只打印一半。大型作业可先请求确认（设置 › 确认）。</value>
+  </data>
+  <data name="Options_Help_print_Title" xml:space="preserve">
+    <value>打印</value>
+  </data>
+  <data name="Options_Help_printers_Body" xml:space="preserve">
+    <value>Plakette 不需要打印机驱动程序。在“打印机”页面添加打印机：
+
+• 网络——打印机地址（主机名或 IP，未指定端口时为 9100）。
+• 系统——操作系统中原样传递数据的队列（Windows 上为接受 RAW 的打印机，Linux 和 macOS 上为 CUPS 原始队列）。
+• 文件——.zpl 文件，便于测试。
+
+测试标签用于检查连接。未选择其他打印机时使用默认打印机；可在“设置 › 打印”中将新标签绑定到某台打印机。</value>
+  </data>
+  <data name="Options_Help_printers_Title" xml:space="preserve">
+    <value>设置打印机</value>
+  </data>
+  <data name="Options_Help_privacy_Body" xml:space="preserve">
+    <value>Plakette 离线工作，不会主动发送任何内容：无遥测、无使用统计、无许可证服务器、无帐户。
+
+• 只有在打印到网络打印机、打开链接或开启版本检查时才会建立连接。
+• 版本检查发送一次不含您或本机数据的 HTTPS 请求；从不下载或安装任何内容。
+• 设置、最近使用的文件和窗口位置保存在您的用户文件夹中；最近标签的预览图缓存在本地。
+• 机密值由系统保护（Windows DPAPI、macOS 钥匙串、Linux Secret Service），从不出现在标签、日志或消息中。在没有密钥环的 Linux 上，它们保存在只有您的帐户可读取的文件中，Plakette 会提示这一点。</value>
+  </data>
+  <data name="Options_Help_privacy_Title" xml:space="preserve">
+    <value>数据和隐私</value>
+  </data>
+  <data name="Options_Help_settings_Body" xml:space="preserve">
+    <value>每项设置都会立即生效并保存；没有“确定”按钮。顶部的按钮可跳转到相应部分。
+
+• 常规——语言（下次启动时生效）、度量单位、主题和强调色。
+• 文件夹——对话框的起始位置以及查找缺失链接文件的位置。
+• 新对象和标签——新对象的字体、线条、填充、颜色和大小，上次使用的样式，变量名称。
+• 网格和对齐、设计器——两个方向的网格及偏移、对齐、选择框、标记。
+• 打印、启动、确认——新标签的打印机、预览、开始页面、每个标签单独窗口、单实例。
+• 隐私和更新——可选的版本检查。
+• 机密值——模块和数据源的密码，由系统保护。
+
+锁形图标表示您的组织已通过策略设置该值。设置保存在 einstellungen.json 中；在 Plakette 之外对该文件的更改会自动应用。</value>
+  </data>
+  <data name="Options_Help_settings_Title" xml:space="preserve">
+    <value>选项和设置</value>
+  </data>
+  <data name="Options_Help_shortcuts_Body" xml:space="preserve">
+    <value>在 macOS 上，用 Cmd 代替 Ctrl。
+
+• F1——当前页面或区域的帮助
+• Ctrl+,——设置
+• Ctrl+N——新建标签，Ctrl+O——打开，Ctrl+S——保存，Ctrl+Shift+S——另存为
+• Ctrl+P——“打印”页面
+• Ctrl+Z——撤销，Ctrl+Y 或 Ctrl+Shift+Z——重做
+• Ctrl+A——全选，Ctrl+D——复制，Delete——删除（工作区）
+• 方向键——移动一个网格步长，Shift+方向键——移动 0.1 毫米
+• F2——重命名对象（对象列表）
+• Ctrl+鼠标滚轮——缩放
+
+在文本字段中，撤销和重做由该字段处理。</value>
+  </data>
+  <data name="Options_Help_shortcuts_Title" xml:space="preserve">
+    <value>键盘快捷键</value>
+  </data>
+  <data name="Options_Help_start_Body" xml:space="preserve">
+    <value>Plakette 用于设计标签并在标签打印机（ZPL、EPL2、CPCL、TSPL、DPL、SBPL、cab JScript、Brother QL raster、Brother P-touch raster）上打印——标签打印机无需驱动程序，支持 Windows、Linux 和 macOS。
+
+## 您的第一个标签
+
+• 在“开始”页面输入宽度、高度和分辨率，或选择常用尺寸，然后单击“创建”。
+• 或打开一个示例标签：它会作为新的未命名标签打开，示例本身保持不变。
+• 在设计器中插入文本、条形码、线条、矩形、椭圆和图片，并拖到合适位置。
+• 按 Ctrl+S 保存，按 Ctrl+P 打印。
+
+## 页面
+
+• 开始——新建标签、打开、带预览的最近标签、示例、帮助。
+• 设计器——包含对象、变量和属性的工作区。
+• 打印——输入、数量、与打印完全一致的预览。
+• 打印机——网络打印机、系统队列和文件。
+• 设置——所有选项；更改立即生效。
+• 关于——版本、许可证、模块。
+
+在任何位置按 F1 都会打开该页面的帮助。</value>
+  </data>
+  <data name="Options_Help_start_Title" xml:space="preserve">
+    <value>入门</value>
+  </data>
+  <data name="Options_Help_support_Body" xml:space="preserve">
+    <value>• 对象上有红色边框：对象上的消息说明了无法打印的内容；请在属性中修正。
+• 打印机不打印：在“打印机”页面打印测试标签；检查地址、端口 9100，以及队列是否原样传递数据。
+• 位置或大小不对：将标签尺寸和分辨率与打印机进行比较；“打印”页面上的预览即打印结果。
+• 设置文件的问题显示在“设置”页面顶部；损坏的文件在被替换前会先备份。
+
+“关于”页面显示版本、许可证和已加载的模块。技术支持和用户指南的链接在下方；如果您的组织提供了自己的链接，请先咨询管理员。</value>
+  </data>
+  <data name="Options_Help_support_Title" xml:space="preserve">
+    <value>问题和支持</value>
+  </data>
+  <data name="Options_Import_Done" xml:space="preserve">
+    <value>已将“{0}”导入为新标签：{1} 项已采用，{2} 项为近似，{3} 项未采用。</value>
+  </data>
+  <data name="Options_Info_Formats" xml:space="preserve">
+    <value>可打开：{0}</value>
+  </data>
+  <data name="Options_Info_ModuleList" xml:space="preserve">
+    <value>已安装：{0}</value>
+  </data>
+  <data name="Options_Info_ModuleProblem" xml:space="preserve">
+    <value>未加载：{0} – {1}</value>
+  </data>
+  <data name="Options_Info_Modules" xml:space="preserve">
+    <value>模块</value>
+  </data>
+  <data name="Options_Info_NoModules" xml:space="preserve">
+    <value>未安装可选模块。</value>
+  </data>
+  <data name="Options_Info_Readme" xml:space="preserve">
+    <value>自述</value>
+  </data>
+  <data name="Options_Info_ReadmeOpen" xml:space="preserve">
+    <value>显示</value>
+  </data>
+  <data name="Options_Info_ReadmeText" xml:space="preserve">
+    <value>Plakette 的功能及入门方法（帮助，离线）。</value>
+  </data>
+  <data name="Options_Info_Updates" xml:space="preserve">
+    <value>更新</value>
+  </data>
+  <data name="Options_Label_Bold" xml:space="preserve">
+    <value>加粗</value>
+  </data>
+  <data name="Options_Label_FillColor" xml:space="preserve">
+    <value>填充颜色</value>
+  </data>
+  <data name="Options_Label_FillStyle" xml:space="preserve">
+    <value>填充</value>
+  </data>
+  <data name="Options_Label_Horizontal" xml:space="preserve">
+    <value>水平</value>
+  </data>
+  <data name="Options_Label_Italic" xml:space="preserve">
+    <value>斜体</value>
+  </data>
+  <data name="Options_Label_LineColor" xml:space="preserve">
+    <value>线条颜色</value>
+  </data>
+  <data name="Options_Label_LineStyle" xml:space="preserve">
+    <value>线条样式</value>
+  </data>
+  <data name="Options_Label_Rounding" xml:space="preserve">
+    <value>圆角（0–8）</value>
+  </data>
+  <data name="Options_Label_SameAsHorizontal" xml:space="preserve">
+    <value>与水平相同</value>
+  </data>
+  <data name="Options_Label_SizePt" xml:space="preserve">
+    <value>大小</value>
+  </data>
+  <data name="Options_Label_Thickness" xml:space="preserve">
+    <value>粗细</value>
+  </data>
+  <data name="Options_Label_Vertical" xml:space="preserve">
+    <value>垂直</value>
+  </data>
+  <data name="Options_LineStyle_DashDot" xml:space="preserve">
+    <value>点划线</value>
+  </data>
+  <data name="Options_LineStyle_DashDotDot" xml:space="preserve">
+    <value>双点划线</value>
+  </data>
+  <data name="Options_LineStyle_Dashed" xml:space="preserve">
+    <value>虚线</value>
+  </data>
+  <data name="Options_LineStyle_Dotted" xml:space="preserve">
+    <value>点线</value>
+  </data>
+  <data name="Options_LineStyle_Erase" xml:space="preserve">
+    <value>擦除（白色）</value>
+  </data>
+  <data name="Options_LineStyle_None" xml:space="preserve">
+    <value>无</value>
+  </data>
+  <data name="Options_LineStyle_Solid" xml:space="preserve">
+    <value>实线</value>
+  </data>
+  <data name="Options_Marker_Counter" xml:space="preserve">
+    <value>计数器</value>
+  </data>
+  <data name="Options_Marker_DataSource" xml:space="preserve">
+    <value>数据源</value>
+  </data>
+  <data name="Options_Marker_Events" xml:space="preserve">
+    <value>事件</value>
+  </data>
+  <data name="Options_Marker_Locked" xml:space="preserve">
+    <value>已锁定</value>
+  </data>
+  <data name="Options_Marker_Name" xml:space="preserve">
+    <value>名称</value>
+  </data>
+  <data name="Options_Marker_PrinterElement" xml:space="preserve">
+    <value>打印机元素</value>
+  </data>
+  <data name="Options_NewLabelPrinter_None" xml:space="preserve">
+    <value>无（打印时使用默认打印机）</value>
+  </data>
+  <data name="Options_NewWindow_Failed" xml:space="preserve">
+    <value>无法启动新的 Plakette 窗口：{0}</value>
+  </data>
+  <data name="Options_Policy_Broken" xml:space="preserve">
+    <value>{0} 不是有效的 JSON 对象，已忽略。</value>
+  </data>
+  <data name="Options_Policy_Invalid" xml:space="preserve">
+    <value>{0}：已忽略以下项的无效值：{1}</value>
+  </data>
+  <data name="Options_Policy_Locked" xml:space="preserve">
+    <value>由您的组织设置</value>
+  </data>
+  <data name="Options_Policy_LockedTip" xml:space="preserve">
+    <value>此值由策略设置，无法在此处更改。</value>
+  </data>
+  <data name="Options_Policy_ReadError" xml:space="preserve">
+    <value>无法读取 {0}：{1}</value>
+  </data>
+  <data name="Options_Policy_Unknown" xml:space="preserve">
+    <value>{0}：已忽略未知设置：{1}</value>
+  </data>
+  <data name="Options_Print_ConfirmLarge" xml:space="preserve">
+    <value>在“{1}”上打印 {0} 个标签？</value>
+  </data>
+  <data name="Options_Print_ConfirmLargeTitle" xml:space="preserve">
+    <value>要打印大量标签吗？</value>
+  </data>
+  <data name="Options_PrinterSettings_Label" xml:space="preserve">
+    <value>标签中保存的设置</value>
+  </data>
+  <data name="Options_PrinterSettings_Printer" xml:space="preserve">
+    <value>打印机的设置</value>
+  </data>
+  <data name="Options_Privacy_Note" xml:space="preserve">
+    <value>Plakette 不会主动向互联网发送任何内容：无遥测、无许可证检查、无帐户。只有您在此处开启的功能才会离开本机。</value>
+  </data>
+  <data name="Options_Proxy_Password" xml:space="preserve">
+    <value>密码</value>
+  </data>
+  <data name="Options_Proxy_PasswordSaved" xml:space="preserve">
+    <value>代理密码已保存。</value>
+  </data>
+  <data name="Options_Proxy_System" xml:space="preserve">
+    <value>系统代理</value>
+  </data>
+  <data name="Options_Proxy_Text" xml:space="preserve">
+    <value>为空：使用系统代理。密码与机密值一起保存，且从不显示。</value>
+  </data>
+  <data name="Options_Proxy_Title" xml:space="preserve">
+    <value>版本检查使用的代理</value>
+  </data>
+  <data name="Options_RecentFolders_Clear" xml:space="preserve">
+    <value>清空列表</value>
+  </data>
+  <data name="Options_RecentFolders_None" xml:space="preserve">
+    <value>尚未使用任何文件夹。</value>
+  </data>
+  <data name="Options_RubberBand_Enclosed" xml:space="preserve">
+    <value>完全在框内的对象</value>
+  </data>
+  <data name="Options_RubberBand_Touching" xml:space="preserve">
+    <value>接触到的对象</value>
+  </data>
+  <data name="Options_SampleText_asset_tag_50x25" xml:space="preserve">
+    <value>边框、资产编号和二维码</value>
+  </data>
+  <data name="Options_SampleText_product_label_57x32" xml:space="preserve">
+    <value>名称、价格和 EAN-13</value>
+  </data>
+  <data name="Options_SampleText_serial_number_50x25" xml:space="preserve">
+    <value>计数器、日期和 Code 128</value>
+  </data>
+  <data name="Options_SampleText_shelf_label_100x50" xml:space="preserve">
+    <value>大号库位和二维码</value>
+  </data>
+  <data name="Options_SampleText_shipping_label_100x150" xml:space="preserve">
+    <value>收件人、Code 128 运单号和二维码</value>
+  </data>
+  <data name="Options_Sample_OpenTip" xml:space="preserve">
+    <value>将“{0}”作为新标签打开</value>
+  </data>
+  <data name="Options_Sample_asset_tag_50x25" xml:space="preserve">
+    <value>资产标签 50 × 25 毫米</value>
+  </data>
+  <data name="Options_Sample_product_label_57x32" xml:space="preserve">
+    <value>商品标签 57 × 32 毫米</value>
+  </data>
+  <data name="Options_Sample_serial_number_50x25" xml:space="preserve">
+    <value>序列号 50 × 25 毫米</value>
+  </data>
+  <data name="Options_Sample_shelf_label_100x50" xml:space="preserve">
+    <value>货架标签 100 × 50 毫米</value>
+  </data>
+  <data name="Options_Sample_shipping_label_100x150" xml:space="preserve">
+    <value>发货标签 100 × 150 毫米</value>
+  </data>
+  <data name="Options_Secrets_Databases" xml:space="preserve">
+    <value>数据源（数据库）</value>
+  </data>
+  <data name="Options_Secrets_FileError" xml:space="preserve">
+    <value>无法使用机密值文件 {0}：{1}</value>
+  </data>
+  <data name="Options_Secrets_InvalidName" xml:space="preserve">
+    <value>模块和键只能包含字母、数字以及 . _ : -（最多 100 个字符）。</value>
+  </data>
+  <data name="Options_Secrets_Key" xml:space="preserve">
+    <value>键</value>
+  </data>
+  <data name="Options_Secrets_Module" xml:space="preserve">
+    <value>用于</value>
+  </data>
+  <data name="Options_Secrets_None" xml:space="preserve">
+    <value>未存储机密值。</value>
+  </data>
+  <data name="Options_Secrets_Note" xml:space="preserve">
+    <value>模块和数据源的密码与密钥由系统保护存储，且不会再次显示；标签和设置文件中从不包含它们。</value>
+  </data>
+  <data name="Options_Secrets_Override" xml:space="preserve">
+    <value>设置或覆盖值</value>
+  </data>
+  <data name="Options_Secrets_OverrideText" xml:space="preserve">
+    <value>该字段只写入：值从不显示，保存后也不显示。</value>
+  </data>
+  <data name="Options_Secrets_ProtectFailed" xml:space="preserve">
+    <value>系统无法加密该值（{0}）。</value>
+  </data>
+  <data name="Options_Secrets_Protection_FileOnly" xml:space="preserve">
+    <value>在只有您的用户帐户可读取的文件中（未加密）</value>
+  </data>
+  <data name="Options_Secrets_Protection_LinuxSecretService" xml:space="preserve">
+    <value>在您会话的密钥环中（Secret Service）</value>
+  </data>
+  <data name="Options_Secrets_Protection_MacKeychain" xml:space="preserve">
+    <value>在 macOS 钥匙串中</value>
+  </data>
+  <data name="Options_Secrets_Protection_MemoryOnly" xml:space="preserve">
+    <value>仅保留到退出</value>
+  </data>
+  <data name="Options_Secrets_Protection_WindowsDpapi" xml:space="preserve">
+    <value>由 Windows 为您的用户帐户加密（DPAPI）</value>
+  </data>
+  <data name="Options_Secrets_Remove" xml:space="preserve">
+    <value>移除</value>
+  </data>
+  <data name="Options_Secrets_Save" xml:space="preserve">
+    <value>保存</value>
+  </data>
+  <data name="Options_Secrets_Saved" xml:space="preserve">
+    <value>机密值“{0}”已保存。</value>
+  </data>
+  <data name="Options_Secrets_Stored" xml:space="preserve">
+    <value>已存储的值</value>
+  </data>
+  <data name="Options_Secrets_Value" xml:space="preserve">
+    <value>值</value>
+  </data>
+  <data name="Options_Secrets_VaultFailed" xml:space="preserve">
+    <value>系统密钥环未接受该值：{0}</value>
+  </data>
+  <data name="Options_Secrets_WarningFileOnly" xml:space="preserve">
+    <value>系统密钥环不可用：机密值保存在只有您的用户帐户可读取的文件中，但未加密。</value>
+  </data>
+  <data name="Options_Secrets_WarningMemoryOnly" xml:space="preserve">
+    <value>机密值仅保留到 Plakette 退出（系统密钥环不可用，且策略不允许未加密的文件）。</value>
+  </data>
+  <data name="Options_Section_Administration" xml:space="preserve">
+    <value>管理</value>
+  </data>
+  <data name="Options_Section_Appearance" xml:space="preserve">
+    <value>外观</value>
+  </data>
+  <data name="Options_Section_Confirmations" xml:space="preserve">
+    <value>确认</value>
+  </data>
+  <data name="Options_Section_Defaults" xml:space="preserve">
+    <value>新对象和标签</value>
+  </data>
+  <data name="Options_Section_Designer" xml:space="preserve">
+    <value>设计器</value>
+  </data>
+  <data name="Options_Section_Folders" xml:space="preserve">
+    <value>文件夹</value>
+  </data>
+  <data name="Options_Section_GridMore" xml:space="preserve">
+    <value>网格和对齐</value>
+  </data>
+  <data name="Options_Section_Printing" xml:space="preserve">
+    <value>打印</value>
+  </data>
+  <data name="Options_Section_Privacy" xml:space="preserve">
+    <value>隐私和更新</value>
+  </data>
+  <data name="Options_Section_Secrets" xml:space="preserve">
+    <value>机密值</value>
+  </data>
+  <data name="Options_Section_Start" xml:space="preserve">
+    <value>启动</value>
+  </data>
+  <data name="Options_Settings_ChangedOnDisk" xml:space="preserve">
+    <value>设置文件已在 Plakette 之外被修改，现已应用其中的设置。</value>
+  </data>
+  <data name="Options_Start_Download" xml:space="preserve">
+    <value>下载</value>
+  </data>
+  <data name="Options_Start_Learn" xml:space="preserve">
+    <value>学习和帮助</value>
+  </data>
+  <data name="Options_Start_LearnText" xml:space="preserve">
+    <value>帮助可离线使用并以您的语言显示；链接在浏览器中打开。</value>
+  </data>
+  <data name="Options_Start_NewVersion" xml:space="preserve">
+    <value>有新版本可用：{0}</value>
+  </data>
+  <data name="Options_Start_RecentInfo" xml:space="preserve">
+    <value>{0} · {1}</value>
+  </data>
+  <data name="Options_Start_Samples" xml:space="preserve">
+    <value>从示例新建</value>
+  </data>
+  <data name="Options_Start_Software" xml:space="preserve">
+    <value>软件信息</value>
+  </data>
+  <data name="Options_Start_Version" xml:space="preserve">
+    <value>Plakette {0}</value>
+  </data>
+  <data name="Options_Start_Welcome" xml:space="preserve">
+    <value>欢迎使用 Plakette</value>
+  </data>
+  <data name="Options_Start_WelcomeClose" xml:space="preserve">
+    <value>知道了</value>
+  </data>
+  <data name="Options_Start_WelcomeText" xml:space="preserve">
+    <value>按尺寸创建标签，或从下方的示例开始。在每个页面按 F1 都可打开帮助。</value>
+  </data>
+  <data name="Options_Theme_Dark" xml:space="preserve">
+    <value>深色</value>
+  </data>
+  <data name="Options_Theme_Light" xml:space="preserve">
+    <value>浅色</value>
+  </data>
+  <data name="Options_Theme_System" xml:space="preserve">
+    <value>跟随系统</value>
+  </data>
+  <data name="Options_Thumbnail_Info" xml:space="preserve">
+    <value>{0} × {1} 毫米 · {2} dpi</value>
+  </data>
+  <data name="Options_Unit_Labels" xml:space="preserve">
+    <value>个标签</value>
+  </data>
+  <data name="Options_Update_Available" xml:space="preserve">
+    <value>版本 {0} 可用（已安装：{1}）。</value>
+  </data>
+  <data name="Options_Update_BadAnswer" xml:space="preserve">
+    <value>响应中没有版本号</value>
+  </data>
+  <data name="Options_Update_CheckNow" xml:space="preserve">
+    <value>立即检查</value>
+  </data>
+  <data name="Options_Update_Current" xml:space="preserve">
+    <value>Plakette {0} 是最新版本。</value>
+  </data>
+  <data name="Options_Update_Disabled" xml:space="preserve">
+    <value>版本检查已关闭。</value>
+  </data>
+  <data name="Options_Update_Failed" xml:space="preserve">
+    <value>版本检查未成功：{0}</value>
+  </data>
+  <data name="Options_Update_HttpStatus" xml:space="preserve">
+    <value>服务器返回状态 {0}</value>
+  </data>
+  <data name="Options_Update_NotChecked" xml:space="preserve">
+    <value>本次会话中未检查。</value>
+  </data>
+  <data name="Options_Update_NotHttps" xml:space="preserve">
+    <value>只允许 https 地址</value>
+  </data>
+  <data name="Options_Update_Timeout" xml:space="preserve">
+    <value>10 秒内无响应</value>
+  </data>
+  <data name="Options_Update_Title" xml:space="preserve">
+    <value>版本检查</value>
+  </data>
+  <data name="Options_Update_WhatIsSent" xml:space="preserve">
+    <value>一次不含您或本机任何数据的 HTTPS 请求；Plakette 只显示版本号和链接，从不下载或安装任何内容。</value>
+  </data>
+  <data name="Options_VariablePrefix_None" xml:space="preserve">
+    <value>按类型</value>
+  </data>
+  <data name="Options_Field_ShowPrintArea" xml:space="preserve">
+    <value>显示打印区域</value>
+  </data>
+  <data name="Options_Desc_ShowPrintArea" xml:space="preserve">
+    <value>在工作区中以红线显示可打印区域的边界和边距。</value>
+  </data>
+  <data name="Options_Field_Guides" xml:space="preserve">
+    <value>参考线</value>
+  </data>
+  <data name="Options_Desc_Guides" xml:space="preserve">
+    <value>从标尺拖出的参考线按标签文件保存，再次打开时会恢复。</value>
+  </data>
+  <data name="Options_Guides_Count" xml:space="preserve">
+    <value>已为 {0} 个标签文件保存参考线。</value>
+  </data>
+  <data name="Options_Guides_Clear" xml:space="preserve">
+    <value>清除已保存的参考线</value>
+  </data>
+  <data name="Options_Field_SecretNames" xml:space="preserve">
+    <value>机密值的名称</value>
+  </data>
+  <data name="Options_Field_GlobalVariablesPath" xml:space="preserve">
+    <value>全局变量文件</value>
+  </data>
+  <data name="Options_Desc_GlobalVariablesPath" xml:space="preserve">
+    <value>所有使用全局变量的标签共用。未设置时：{0}</value>
+  </data>
+  <data name="Options_GlobalVariables_Choose" xml:space="preserve">
+    <value>选择文件 …</value>
+  </data>
+  <data name="Options_GlobalVariables_FileType" xml:space="preserve">
+    <value>全局变量</value>
+  </data>
+  <data name="Options_Policy_Unprotected" xml:space="preserve">
+    <value>已忽略 {0}：除管理员外的其他帐户也可以更改它（{1}）。只有管理员才能写入该文件夹和文件。</value>
+  </data>
+  <data name="Options_Secrets_Forms" xml:space="preserve">
+    <value>表单登录（名称：键:计算机:端口）</value>
+  </data>
+</root>

@@ -1,0 +1,937 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Barcode_AddOn_Auto" xml:space="preserve">
+    <value>2 or 5 digits (from the content)</value>
+  </data>
+  <data name="Barcode_AddOn_Five" xml:space="preserve">
+    <value>5 digits</value>
+  </data>
+  <data name="Barcode_AddOn_Length" xml:space="preserve">
+    <value>The add-on needs {0} digits, not {1} (separate it with a space or “+”).</value>
+    <comment>{0} = expected, {1} = actual</comment>
+  </data>
+  <data name="Barcode_AddOn_Two" xml:space="preserve">
+    <value>2 digits</value>
+  </data>
+  <data name="Barcode_Algorithm_Crc" xml:space="preserve">
+    <value>CRC (two hex characters)</value>
+  </data>
+  <data name="Barcode_Algorithm_Luhn" xml:space="preserve">
+    <value>Modulo 10 (Luhn)</value>
+  </data>
+  <data name="Barcode_Algorithm_Mod10" xml:space="preserve">
+    <value>Modulo 10</value>
+  </data>
+  <data name="Barcode_Algorithm_Mod1010" xml:space="preserve">
+    <value>Modulo 10/10</value>
+  </data>
+  <data name="Barcode_Algorithm_Mod11" xml:space="preserve">
+    <value>Modulo 11</value>
+  </data>
+  <data name="Barcode_Algorithm_Mod1110" xml:space="preserve">
+    <value>Modulo 11/10</value>
+  </data>
+  <data name="Barcode_Algorithm_Mod16" xml:space="preserve">
+    <value>Modulo 16</value>
+  </data>
+  <data name="Barcode_Algorithm_Mod43" xml:space="preserve">
+    <value>Modulo 43</value>
+  </data>
+  <data name="Barcode_Algorithm_Mod7" xml:space="preserve">
+    <value>Modulo 7</value>
+  </data>
+  <data name="Barcode_Algorithm_Unknown" xml:space="preserve">
+    <value>The check digit method “{0}” is not available for this barcode type.</value>
+    <comment>{0} = method name</comment>
+  </data>
+  <data name="Barcode_Allowed_Ascii7" xml:space="preserve">
+    <value>7-bit ASCII</value>
+  </data>
+  <data name="Barcode_Allowed_Custom" xml:space="preserve">
+    <value>Own character set</value>
+  </data>
+  <data name="Barcode_Allowed_DigitsUppercase" xml:space="preserve">
+    <value>Digits and capital letters</value>
+  </data>
+  <data name="Barcode_Allowed_Hexadecimal" xml:space="preserve">
+    <value>Hexadecimal 0–9, A–F</value>
+  </data>
+  <data name="Barcode_Allowed_Letters" xml:space="preserve">
+    <value>Letters A–Z</value>
+  </data>
+  <data name="Barcode_Allowed_NumericField" xml:space="preserve">
+    <value>Numeric field (digits and minus)</value>
+  </data>
+  <data name="Barcode_Allowed_Smart" xml:space="preserve">
+    <value>Character codes 1–255</value>
+  </data>
+  <data name="Barcode_AztecRune_Range" xml:space="preserve">
+    <value>An Aztec Rune encodes a number from 0 to 255.</value>
+  </data>
+  <data name="Barcode_Aztec_Compact" xml:space="preserve">
+    <value>Compact (15 × 15 to 27 × 27)</value>
+  </data>
+  <data name="Barcode_Aztec_Full" xml:space="preserve">
+    <value>Full (up to 151 × 151)</value>
+  </data>
+  <data name="Barcode_Aztec_Rune" xml:space="preserve">
+    <value>Aztec Rune (11 × 11)</value>
+  </data>
+  <data name="Barcode_Bearer_Frame" xml:space="preserve">
+    <value>Frame</value>
+  </data>
+  <data name="Barcode_Bearer_Horizontal" xml:space="preserve">
+    <value>Top and bottom</value>
+  </data>
+  <data name="Barcode_Bearer_None" xml:space="preserve">
+    <value>None</value>
+  </data>
+  <data name="Barcode_Bookland_Prefix" xml:space="preserve">
+    <value>Bookland (ISBN) begins with 978 or 979.</value>
+  </data>
+  <data name="Barcode_Card_BearerBar" xml:space="preserve">
+    <value>Bearer bar</value>
+  </data>
+  <data name="Barcode_Card_CheckDigit" xml:space="preserve">
+    <value>Check digit</value>
+  </data>
+  <data name="Barcode_Card_DataBar" xml:space="preserve">
+    <value>GS1 DataBar</value>
+  </data>
+  <data name="Barcode_Card_Details" xml:space="preserve">
+    <value>Details</value>
+  </data>
+  <data name="Barcode_Card_Gs1" xml:space="preserve">
+    <value>GS1 assistant</value>
+  </data>
+  <data name="Barcode_Card_HumanReadable" xml:space="preserve">
+    <value>Human-readable line</value>
+  </data>
+  <data name="Barcode_Card_Rules" xml:space="preserve">
+    <value>Content rules</value>
+  </data>
+  <data name="Barcode_Card_Structured" xml:space="preserve">
+    <value>Structured content</value>
+  </data>
+  <data name="Barcode_Card_TwoD" xml:space="preserve">
+    <value>2D details</value>
+  </data>
+  <data name="Barcode_CheckMode_Generate" xml:space="preserve">
+    <value>Calculate automatically</value>
+  </data>
+  <data name="Barcode_CheckMode_Verify" xml:space="preserve">
+    <value>Contained in the content, verify</value>
+  </data>
+  <data name="Barcode_Choice_Automatic" xml:space="preserve">
+    <value>Automatic</value>
+  </data>
+  <data name="Barcode_Choice_Off" xml:space="preserve">
+    <value>Off</value>
+  </data>
+  <data name="Barcode_Choice_On" xml:space="preserve">
+    <value>On</value>
+  </data>
+  <data name="Barcode_Choice_Standard" xml:space="preserve">
+    <value>Standard</value>
+  </data>
+  <data name="Barcode_Code128A_Character" xml:space="preserve">
+    <value>Code set A of Code 128 has no “{0}” (only capital letters, digits, punctuation and control characters).</value>
+    <comment>{0} = the character</comment>
+  </data>
+  <data name="Barcode_Code128B_Character" xml:space="preserve">
+    <value>Code set B of Code 128 has no “{0}” (only printable ASCII characters).</value>
+    <comment>{0} = the character</comment>
+  </data>
+  <data name="Barcode_Code128C_Digits" xml:space="preserve">
+    <value>Code 128-C only encodes digits; “{0}” is not a digit.</value>
+    <comment>{0} = the character</comment>
+  </data>
+  <data name="Barcode_Code128C_Even" xml:space="preserve">
+    <value>Code 128-C encodes pairs of digits and needs an even number of digits, not {0}.</value>
+    <comment>{0} = number of digits</comment>
+  </data>
+  <data name="Barcode_Code128Manual_Incomplete" xml:space="preserve">
+    <value>The content ends with “&gt;” or Shift; in manual encoding “&gt;” starts a control sequence (“&gt;0” is the character “&gt;”) and Shift needs one more character.</value>
+  </data>
+  <data name="Barcode_Code128Manual_Invalid" xml:space="preserve">
+    <value>The control sequence “{0}” is not allowed here (manual Code 128 encoding).</value>
+    <comment>{0} = e.g. &gt;5</comment>
+  </data>
+  <data name="Barcode_Code128_A" xml:space="preserve">
+    <value>Code set A</value>
+  </data>
+  <data name="Barcode_Code128_Auto" xml:space="preserve">
+    <value>Automatic (dynamic)</value>
+  </data>
+  <data name="Barcode_Code128_B" xml:space="preserve">
+    <value>Code set B</value>
+  </data>
+  <data name="Barcode_Code128_C" xml:space="preserve">
+    <value>Code set C</value>
+  </data>
+  <data name="Barcode_Code128_Manual" xml:space="preserve">
+    <value>Manual (control sequences)</value>
+  </data>
+  <data name="Barcode_CodePage_Character" xml:space="preserve">
+    <value>“{0}” does not exist in code page {1}.</value>
+    <comment>{0} = the character, {1} = code page</comment>
+  </data>
+  <data name="Barcode_CodePage_Default" xml:space="preserve">
+    <value>UTF-8 (standard)</value>
+  </data>
+  <data name="Barcode_CodePage_Unknown" xml:space="preserve">
+    <value>Code page {0} is not supported for 2D codes.</value>
+    <comment>{0} = code page number</comment>
+  </data>
+  <data name="Barcode_Compaction_Binary" xml:space="preserve">
+    <value>Binary</value>
+  </data>
+  <data name="Barcode_Composite_None" xml:space="preserve">
+    <value>None</value>
+  </data>
+  <data name="Barcode_DataBarLimited_Indicator" xml:space="preserve">
+    <value>GS1 DataBar Limited only encodes a GTIN-14 that begins with 0 or 1.</value>
+  </data>
+  <data name="Barcode_DataBar_Ean13Composite" xml:space="preserve">
+    <value>EAN-13 (composite)</value>
+  </data>
+  <data name="Barcode_DataBar_Ean8Composite" xml:space="preserve">
+    <value>EAN-8 (composite)</value>
+  </data>
+  <data name="Barcode_DataBar_Expanded" xml:space="preserve">
+    <value>GS1 DataBar Expanded</value>
+  </data>
+  <data name="Barcode_DataBar_ExpandedStacked" xml:space="preserve">
+    <value>GS1 DataBar Expanded Stacked</value>
+  </data>
+  <data name="Barcode_DataBar_Gs1128CompositeA" xml:space="preserve">
+    <value>GS1-128 with CC-A/B</value>
+  </data>
+  <data name="Barcode_DataBar_Gs1128CompositeC" xml:space="preserve">
+    <value>GS1-128 with CC-C</value>
+  </data>
+  <data name="Barcode_DataBar_Limited" xml:space="preserve">
+    <value>GS1 DataBar Limited</value>
+  </data>
+  <data name="Barcode_DataBar_Omni" xml:space="preserve">
+    <value>GS1 DataBar Omnidirectional</value>
+  </data>
+  <data name="Barcode_DataBar_Stacked" xml:space="preserve">
+    <value>GS1 DataBar Stacked</value>
+  </data>
+  <data name="Barcode_DataBar_StackedOmni" xml:space="preserve">
+    <value>GS1 DataBar Stacked Omnidirectional</value>
+  </data>
+  <data name="Barcode_DataBar_Truncated" xml:space="preserve">
+    <value>GS1 DataBar Truncated</value>
+  </data>
+  <data name="Barcode_DataBar_UpcAComposite" xml:space="preserve">
+    <value>UPC-A (composite)</value>
+  </data>
+  <data name="Barcode_DataBar_UpcEComposite" xml:space="preserve">
+    <value>UPC-E (composite)</value>
+  </data>
+  <data name="Barcode_DataMatrix_Size" xml:space="preserve">
+    <value>Data Matrix has no format {0} × {1} for this shape.</value>
+    <comment>{0} = rows, {1} = columns</comment>
+  </data>
+  <data name="Barcode_Date_Mmddyy" xml:space="preserve">
+    <value>MMDDYY</value>
+  </data>
+  <data name="Barcode_Date_Mmyy" xml:space="preserve">
+    <value>MMYY</value>
+  </data>
+  <data name="Barcode_Date_Yyjjj" xml:space="preserve">
+    <value>YYDDD (Julian)</value>
+  </data>
+  <data name="Barcode_Date_Yyjjjhh" xml:space="preserve">
+    <value>YYDDDHH (Julian)</value>
+  </data>
+  <data name="Barcode_Date_Yymmdd" xml:space="preserve">
+    <value>YYMMDD</value>
+  </data>
+  <data name="Barcode_Date_Yymmddhh" xml:space="preserve">
+    <value>YYMMDDHH</value>
+  </data>
+  <data name="Barcode_Date_Yyyymmdd" xml:space="preserve">
+    <value>YYYYMMDD</value>
+  </data>
+  <data name="Barcode_DigitalLink_PrimaryKey" xml:space="preserve">
+    <value>A GS1 Digital Link needs exactly one primary key (e.g. GTIN (01), SSCC (00), GLN (414)).</value>
+  </data>
+  <data name="Barcode_DigitalLink_Qualifier" xml:space="preserve">
+    <value>The application identifier ({0}) is not a key qualifier of ({1}) at this position; put it in the query (?{0}=…).</value>
+    <comment>{0} = AI, {1} = primary key AI</comment>
+  </data>
+  <data name="Barcode_DigitalLink_Uri" xml:space="preserve">
+    <value>The content is not a valid GS1 Digital Link URI (https://domain/AI/value/…).</value>
+  </data>
+  <data name="Barcode_Encoding_Alphanumeric" xml:space="preserve">
+    <value>Alphanumeric</value>
+  </data>
+  <data name="Barcode_Encoding_Byte" xml:space="preserve">
+    <value>Byte</value>
+  </data>
+  <data name="Barcode_Encoding_Kanji" xml:space="preserve">
+    <value>Kanji</value>
+  </data>
+  <data name="Barcode_Encoding_Numeric" xml:space="preserve">
+    <value>Numeric</value>
+  </data>
+  <data name="Barcode_Encoding_Text" xml:space="preserve">
+    <value>Text</value>
+  </data>
+  <data name="Barcode_Gs1_Add" xml:space="preserve">
+    <value>Add</value>
+  </data>
+  <data name="Barcode_Gs1_Ai" xml:space="preserve">
+    <value>Application identifier {0}</value>
+    <comment>{0} = row number</comment>
+  </data>
+  <data name="Barcode_Gs1_AutoCheckDigit" xml:space="preserve">
+    <value>Calculate check digit</value>
+  </data>
+  <data name="Barcode_Gs1_DigitalLinkBase" xml:space="preserve">
+    <value>Base URI</value>
+  </data>
+  <data name="Barcode_Gs1_Hint" xml:space="preserve">
+    <value>Each value is fixed text or a data source {0}. Fixed values are checked for length, check digit, date and character set 82.</value>
+  </data>
+  <data name="Barcode_Gs1_LeftBracket" xml:space="preserve">
+    <value>Left bracket (human-readable)</value>
+  </data>
+  <data name="Barcode_Gs1_Multiplier" xml:space="preserve">
+    <value>Multiplier</value>
+  </data>
+  <data name="Barcode_Gs1_NoMultiplier" xml:space="preserve">
+    <value>None</value>
+  </data>
+  <data name="Barcode_Gs1_NotBracketed" xml:space="preserve">
+    <value>The content is not a list of application identifiers in brackets (e.g. a data source or a URI).</value>
+  </data>
+  <data name="Barcode_Gs1_Output" xml:space="preserve">
+    <value>Output</value>
+  </data>
+  <data name="Barcode_Gs1_OutputBracketed" xml:space="preserve">
+    <value>With brackets</value>
+  </data>
+  <data name="Barcode_Gs1_OutputDigitalLink" xml:space="preserve">
+    <value>GS1 Digital Link (URI)</value>
+  </data>
+  <data name="Barcode_Gs1_OutputRaw" xml:space="preserve">
+    <value>Unformatted (FNC1 as separator)</value>
+  </data>
+  <data name="Barcode_Gs1_Remove" xml:space="preserve">
+    <value>Remove</value>
+  </data>
+  <data name="Barcode_Gs1_RightBracket" xml:space="preserve">
+    <value>Right bracket (human-readable)</value>
+  </data>
+  <data name="Barcode_Gs1_Source" xml:space="preserve">
+    <value>Data source</value>
+  </data>
+  <data name="Barcode_Gs1_Start" xml:space="preserve">
+    <value>Rebuild with the assistant</value>
+  </data>
+  <data name="Barcode_Gs1_Value" xml:space="preserve">
+    <value>Value {0}</value>
+    <comment>{0} = row number</comment>
+  </data>
+  <data name="Barcode_Gs1_ValueBrackets" xml:space="preserve">
+    <value>Brackets are not allowed in the value (they separate the application identifiers).</value>
+  </data>
+  <data name="Barcode_Hibc_Concatenated" xml:space="preserve">
+    <value>Concatenated</value>
+  </data>
+  <data name="Barcode_Hibc_DateField" xml:space="preserve">
+    <value>Date (e.g. expiry)</value>
+  </data>
+  <data name="Barcode_Hibc_DateFormat" xml:space="preserve">
+    <value>Date format</value>
+  </data>
+  <data name="Barcode_Hibc_FormatDollar" xml:space="preserve">
+    <value>+$ (lot)</value>
+  </data>
+  <data name="Barcode_Hibc_FormatDollarDollar" xml:space="preserve">
+    <value>+$$ (date and lot)</value>
+  </data>
+  <data name="Barcode_Hibc_FormatDollarDollarPlus" xml:space="preserve">
+    <value>+$$+ (date and serial number)</value>
+  </data>
+  <data name="Barcode_Hibc_FormatDollarPlus" xml:space="preserve">
+    <value>+$+ (serial number)</value>
+  </data>
+  <data name="Barcode_Hibc_FormatPlus" xml:space="preserve">
+    <value>+ (date)</value>
+  </data>
+  <data name="Barcode_Hibc_LabelerField" xml:space="preserve">
+    <value>Labeler ID code</value>
+  </data>
+  <data name="Barcode_Hibc_LotField" xml:space="preserve">
+    <value>Lot/batch</value>
+  </data>
+  <data name="Barcode_Hibc_Mode" xml:space="preserve">
+    <value>Mode</value>
+  </data>
+  <data name="Barcode_Hibc_Primary" xml:space="preserve">
+    <value>Primary</value>
+  </data>
+  <data name="Barcode_Hibc_PrimaryField" xml:space="preserve">
+    <value>Primary function (for a separate secondary code)</value>
+  </data>
+  <data name="Barcode_Hibc_ProductField" xml:space="preserve">
+    <value>Product or catalog number</value>
+  </data>
+  <data name="Barcode_Hibc_ProductionField" xml:space="preserve">
+    <value>Production date (YYYYMMDD, from 2.6)</value>
+  </data>
+  <data name="Barcode_Hibc_QuantityField" xml:space="preserve">
+    <value>Quantity</value>
+  </data>
+  <data name="Barcode_Hibc_Secondary" xml:space="preserve">
+    <value>Secondary</value>
+  </data>
+  <data name="Barcode_Hibc_SecondaryFormat" xml:space="preserve">
+    <value>Secondary format</value>
+  </data>
+  <data name="Barcode_Hibc_SerialField" xml:space="preserve">
+    <value>Serial number</value>
+  </data>
+  <data name="Barcode_Hibc_UnitField" xml:space="preserve">
+    <value>Unit of measure</value>
+  </data>
+  <data name="Barcode_Hibc_Version" xml:space="preserve">
+    <value>Version</value>
+  </data>
+  <data name="Barcode_Hibc_VersionNone" xml:space="preserve">
+    <value>Without version rules</value>
+  </data>
+  <data name="Barcode_Hri_FloatingAbove" xml:space="preserve">
+    <value>Floating above</value>
+  </data>
+  <data name="Barcode_Hri_FloatingBelow" xml:space="preserve">
+    <value>Floating below</value>
+  </data>
+  <data name="Barcode_Imb_BarcodeId" xml:space="preserve">
+    <value>Barcode ID (2 digits)</value>
+  </data>
+  <data name="Barcode_Imb_Data" xml:space="preserve">
+    <value>Intelligent Mail needs 20 digits tracking code (second digit 0–4) and a routing code of 0, 5, 9 or 11 digits.</value>
+  </data>
+  <data name="Barcode_Imb_MailerId" xml:space="preserve">
+    <value>Mailer ID (6 or 9 digits)</value>
+  </data>
+  <data name="Barcode_Imb_Routing" xml:space="preserve">
+    <value>Routing code (0, 5, 9 or 11 digits)</value>
+  </data>
+  <data name="Barcode_Imb_Serial" xml:space="preserve">
+    <value>Serial number (9 or 6 digits)</value>
+  </data>
+  <data name="Barcode_Imb_ServiceType" xml:space="preserve">
+    <value>Service type (3 digits)</value>
+  </data>
+  <data name="Barcode_Key_Length" xml:space="preserve">
+    <value>The content needs {0} digits (check digit is added) or {1} digits (check digit is verified), not {2}.</value>
+    <comment>{0} = without check digit, {1} = with, {2} = actual</comment>
+  </data>
+  <data name="Barcode_MaxiCode_Country" xml:space="preserve">
+    <value>The country code is three digits (ISO 3166, e.g. 840).</value>
+  </data>
+  <data name="Barcode_MaxiCode_Postal" xml:space="preserve">
+    <value>The postal code does not match the chosen postal code type.</value>
+  </data>
+  <data name="Barcode_MaxiCode_Service" xml:space="preserve">
+    <value>The service class is three digits.</value>
+  </data>
+  <data name="Barcode_MaxiCode_Structure" xml:space="preserve">
+    <value>MaxiCode modes 2 and 3 need postal code, country code and service class separated by GS, optionally after the header [)&gt; RS 01 GS yy.</value>
+  </data>
+  <data name="Barcode_MaxiMode_2" xml:space="preserve">
+    <value>2 – structured, numeric postal code</value>
+  </data>
+  <data name="Barcode_MaxiMode_3" xml:space="preserve">
+    <value>3 – structured, alphanumeric postal code</value>
+  </data>
+  <data name="Barcode_MaxiMode_4" xml:space="preserve">
+    <value>4 – standard</value>
+  </data>
+  <data name="Barcode_MaxiMode_5" xml:space="preserve">
+    <value>5 – enhanced error correction</value>
+  </data>
+  <data name="Barcode_MaxiMode_6" xml:space="preserve">
+    <value>6 – reader programming</value>
+  </data>
+  <data name="Barcode_Maxi_Account" xml:space="preserve">
+    <value>Shipper account number</value>
+  </data>
+  <data name="Barcode_Maxi_Address" xml:space="preserve">
+    <value>Recipient address</value>
+  </data>
+  <data name="Barcode_Maxi_AddressValidation" xml:space="preserve">
+    <value>Address validation (Y/N)</value>
+  </data>
+  <data name="Barcode_Maxi_City" xml:space="preserve">
+    <value>Recipient city</value>
+  </data>
+  <data name="Barcode_Maxi_Country" xml:space="preserve">
+    <value>Country code (ISO 3166)</value>
+  </data>
+  <data name="Barcode_Maxi_Header" xml:space="preserve">
+    <value>Transportation data format header</value>
+  </data>
+  <data name="Barcode_Maxi_PackageOf" xml:space="preserve">
+    <value>Package x of y</value>
+  </data>
+  <data name="Barcode_Maxi_PickupDay" xml:space="preserve">
+    <value>Julian day of pickup</value>
+  </data>
+  <data name="Barcode_Maxi_Postal" xml:space="preserve">
+    <value>Postal code of the recipient</value>
+  </data>
+  <data name="Barcode_Maxi_Postal5" xml:space="preserve">
+    <value>5 digits</value>
+  </data>
+  <data name="Barcode_Maxi_Postal5Plus4" xml:space="preserve">
+    <value>5 + 4 digits</value>
+  </data>
+  <data name="Barcode_Maxi_Postal5or9" xml:space="preserve">
+    <value>5 or 9 digits</value>
+  </data>
+  <data name="Barcode_Maxi_Postal6" xml:space="preserve">
+    <value>6 characters alphanumeric</value>
+  </data>
+  <data name="Barcode_Maxi_Postal9" xml:space="preserve">
+    <value>9 digits</value>
+  </data>
+  <data name="Barcode_Maxi_PostalExtension" xml:space="preserve">
+    <value>Four-digit postal code extension</value>
+  </data>
+  <data name="Barcode_Maxi_PostalType" xml:space="preserve">
+    <value>Postal code type</value>
+  </data>
+  <data name="Barcode_Maxi_Rules" xml:space="preserve">
+    <value>Postal code, country and service class form the primary message; the other fields are separated by GS.</value>
+  </data>
+  <data name="Barcode_Maxi_Scac" xml:space="preserve">
+    <value>SCAC</value>
+  </data>
+  <data name="Barcode_Maxi_Service" xml:space="preserve">
+    <value>Service class</value>
+  </data>
+  <data name="Barcode_Maxi_ShipmentId" xml:space="preserve">
+    <value>Shipment ID</value>
+  </data>
+  <data name="Barcode_Maxi_State" xml:space="preserve">
+    <value>Recipient state</value>
+  </data>
+  <data name="Barcode_Maxi_Tracking" xml:space="preserve">
+    <value>Tracking number</value>
+  </data>
+  <data name="Barcode_Maxi_Weight" xml:space="preserve">
+    <value>Package weight</value>
+  </data>
+  <data name="Barcode_Mh10_Identifier_Field" xml:space="preserve">
+    <value>Data identifier {0}</value>
+    <comment>{0} = row number</comment>
+  </data>
+  <data name="Barcode_Mh10_Numeric" xml:space="preserve">
+    <value>The data identifier {0} needs digits only.</value>
+    <comment>{0} = the identifier</comment>
+  </data>
+  <data name="Barcode_Mh10_ShortTitles" xml:space="preserve">
+    <value>Short titles</value>
+  </data>
+  <data name="Barcode_MicroPdf_Rows" xml:space="preserve">
+    <value>MicroPDF417 {0}×{1} is not possible for this content ({0}×{2} results).</value>
+    <comment>{0} = columns, {1} = requested rows, {2} = actual rows</comment>
+  </data>
+  <data name="Barcode_MicroPdf_Version" xml:space="preserve">
+    <value>“{0}” is not a MicroPDF417 size (columns×rows, e.g. 2x11).</value>
+    <comment>{0} = the text</comment>
+  </data>
+  <data name="Barcode_MicroQr_Version" xml:space="preserve">
+    <value>Micro QR has the versions M1 to M4 (1 to 4), not {0}.</value>
+    <comment>{0} = version</comment>
+  </data>
+  <data name="Barcode_Msi_Mod11Ten" xml:space="preserve">
+    <value>The modulo 11 check digit of this content would be 10, which MSI cannot encode; choose another check digit method.</value>
+  </data>
+  <data name="Barcode_Pdf417_Rows" xml:space="preserve">
+    <value>PDF417 with {0} rows is not possible for this content and these columns ({1} rows result).</value>
+    <comment>{0} = requested rows, {1} = actual rows</comment>
+  </data>
+  <data name="Barcode_Pharmacode_Range" xml:space="preserve">
+    <value>A Pharmacode is a number from {0} to {1}.</value>
+    <comment>{0} = minimum, {1} = maximum</comment>
+  </data>
+  <data name="Barcode_Plessey_Character" xml:space="preserve">
+    <value>Plessey only encodes 0–9 and A–F; “{0}” is not allowed.</value>
+    <comment>{0} = the character</comment>
+  </data>
+  <data name="Barcode_Postal_Length" xml:space="preserve">
+    <value>This postal code needs {0} digits (without check digit), not {1}.</value>
+    <comment>{0} = allowed lengths, e.g. 5, 9, 11; {1} = actual</comment>
+  </data>
+  <data name="Barcode_Props_ActualRatio" xml:space="preserve">
+    <value>Actual ratio {0} : 1 (narrow {1}, wide {2} dots)</value>
+    <comment>{0} = ratio, {1} = narrow dots, {2} = wide dots</comment>
+  </data>
+  <data name="Barcode_Props_AddOn" xml:space="preserve">
+    <value>Add-on</value>
+  </data>
+  <data name="Barcode_Props_Algorithm" xml:space="preserve">
+    <value>Method</value>
+  </data>
+  <data name="Barcode_Props_Allowed" xml:space="preserve">
+    <value>Allowed characters</value>
+  </data>
+  <data name="Barcode_Props_AutoScale" xml:space="preserve">
+    <value>Scale the font with the barcode</value>
+  </data>
+  <data name="Barcode_Props_AztecAppendCount" xml:space="preserve">
+    <value>Structured append: number of symbols</value>
+  </data>
+  <data name="Barcode_Props_AztecErrorCorrection" xml:space="preserve">
+    <value>Error correction</value>
+  </data>
+  <data name="Barcode_Props_AztecFormat" xml:space="preserve">
+    <value>Format</value>
+  </data>
+  <data name="Barcode_Props_AztecLayers" xml:space="preserve">
+    <value>Data layers</value>
+  </data>
+  <data name="Barcode_Props_AztecMenu" xml:space="preserve">
+    <value>Menu symbol</value>
+  </data>
+  <data name="Barcode_Props_BearerBar" xml:space="preserve">
+    <value>Bearer bar</value>
+  </data>
+  <data name="Barcode_Props_BearerThickness" xml:space="preserve">
+    <value>Thickness (× module)</value>
+  </data>
+  <data name="Barcode_Props_CheckDigitInText" xml:space="preserve">
+    <value>Show check digit in the human-readable line</value>
+  </data>
+  <data name="Barcode_Props_CheckDigitInclude" xml:space="preserve">
+    <value>Include check digit</value>
+  </data>
+  <data name="Barcode_Props_CheckDigitMode" xml:space="preserve">
+    <value>Check digit</value>
+  </data>
+  <data name="Barcode_Props_Code128ManualHint" xml:space="preserve">
+    <value>&gt;9, &gt;: and &gt;; start code set A, B or C; &gt;5, &gt;6, &gt;7 switch to C, B, A; &gt;8 is FNC1, &gt;3 FNC2, &gt;2 FNC3, &gt;4 Shift; &gt;0 is “&gt;”, &gt;&lt; “^”, &gt;= “~”, &gt;1 DEL. In code sets A and C every character is a pair of digits (A: the symbol value, e.g. 33 = “A”), as in ZPL ^BC.</value>
+  </data>
+  <data name="Barcode_Props_Code128Mode" xml:space="preserve">
+    <value>Encoding mode</value>
+  </data>
+  <data name="Barcode_Props_CodePage" xml:space="preserve">
+    <value>Code page</value>
+  </data>
+  <data name="Barcode_Props_Columns" xml:space="preserve">
+    <value>Columns</value>
+  </data>
+  <data name="Barcode_Props_Compaction" xml:space="preserve">
+    <value>Compaction</value>
+  </data>
+  <data name="Barcode_Props_Composite" xml:space="preserve">
+    <value>2D component (composite)</value>
+  </data>
+  <data name="Barcode_Props_CompositeHint" xml:space="preserve">
+    <value>The 2D component (CC-A/B/C) is not yet printed in this version.</value>
+  </data>
+  <data name="Barcode_Props_CustomCharacters" xml:space="preserve">
+    <value>Character set</value>
+  </data>
+  <data name="Barcode_Props_CustomFont" xml:space="preserve">
+    <value>Own font (prints as graphic)</value>
+  </data>
+  <data name="Barcode_Props_DataBarType" xml:space="preserve">
+    <value>Variant</value>
+  </data>
+  <data name="Barcode_Props_DescenderBars" xml:space="preserve">
+    <value>Descender bars</value>
+  </data>
+  <data name="Barcode_Props_Emulation" xml:space="preserve">
+    <value>Code 128 emulation</value>
+  </data>
+  <data name="Barcode_Props_Encoding" xml:space="preserve">
+    <value>Encoding</value>
+  </data>
+  <data name="Barcode_Props_FixedLength" xml:space="preserve">
+    <value>Fixed length (= maximum length)</value>
+  </data>
+  <data name="Barcode_Props_Gs1AsciiHint" xml:space="preserve">
+    <value>GS1 Data Matrix always uses ASCII encoding.</value>
+  </data>
+  <data name="Barcode_Props_HriAlignment" xml:space="preserve">
+    <value>Alignment</value>
+  </data>
+  <data name="Barcode_Props_InterCharacterGap" xml:space="preserve">
+    <value>Inter-character gap (× module)</value>
+  </data>
+  <data name="Barcode_Props_MacroCharacters" xml:space="preserve">
+    <value>Replace macro characters</value>
+  </data>
+  <data name="Barcode_Props_Mask" xml:space="preserve">
+    <value>Content mask</value>
+  </data>
+  <data name="Barcode_Props_MaskCharacter" xml:space="preserve">
+    <value>Mask character</value>
+  </data>
+  <data name="Barcode_Props_MaskCharacterError" xml:space="preserve">
+    <value>The mask character is exactly one character.</value>
+  </data>
+  <data name="Barcode_Props_MaskHint" xml:space="preserve">
+    <value>Each mask character is replaced in order by the next character of the content, everything else stays: content AD951, mask **C - **/*/ → ADC - 95/1/.</value>
+  </data>
+  <data name="Barcode_Props_MaxLength" xml:space="preserve">
+    <value>Maximum length</value>
+  </data>
+  <data name="Barcode_Props_MaxiCodeMode" xml:space="preserve">
+    <value>Mode</value>
+  </data>
+  <data name="Barcode_Props_MaxiCodeSize" xml:space="preserve">
+    <value>MaxiCode has a fixed size (28.14 × 26.91 mm).</value>
+  </data>
+  <data name="Barcode_Props_MinLength" xml:space="preserve">
+    <value>Minimum length</value>
+  </data>
+  <data name="Barcode_Props_MirrorHorizontal" xml:space="preserve">
+    <value>Mirror horizontally</value>
+  </data>
+  <data name="Barcode_Props_MirrorVertical" xml:space="preserve">
+    <value>Mirror vertically</value>
+  </data>
+  <data name="Barcode_Props_ModuleInfo" xml:space="preserve">
+    <value>= {0} mm · {1} mil at {2} dpi</value>
+    <comment>{0} = module in mm, {1} = mils, {2} = resolution</comment>
+  </data>
+  <data name="Barcode_Props_PrintElement" xml:space="preserve">
+    <value>Printed with the printer's barcode command.</value>
+  </data>
+  <data name="Barcode_Props_PrintGraphic" xml:space="preserve">
+    <value>Printed as a graphic ({0}).</value>
+    <comment>{0} = reason (property name)</comment>
+  </data>
+  <data name="Barcode_Props_QuietZoneMarkers" xml:space="preserve">
+    <value>Show quiet zone markers &lt; &gt;</value>
+  </data>
+  <data name="Barcode_Props_QuietZones" xml:space="preserve">
+    <value>Quiet zones</value>
+  </data>
+  <data name="Barcode_Props_ReaderInit" xml:space="preserve">
+    <value>Reader initialisation</value>
+  </data>
+  <data name="Barcode_Props_RowHeight" xml:space="preserve">
+    <value>Row height (× module)</value>
+  </data>
+  <data name="Barcode_Props_Rows" xml:space="preserve">
+    <value>Rows</value>
+  </data>
+  <data name="Barcode_Props_Security" xml:space="preserve">
+    <value>Security level</value>
+  </data>
+  <data name="Barcode_Props_Segments" xml:space="preserve">
+    <value>Segments per row</value>
+  </data>
+  <data name="Barcode_Props_Shape" xml:space="preserve">
+    <value>Shape</value>
+  </data>
+  <data name="Barcode_Props_Size" xml:space="preserve">
+    <value>Size</value>
+  </data>
+  <data name="Barcode_Props_SpaceCorrection" xml:space="preserve">
+    <value>Space correction</value>
+  </data>
+  <data name="Barcode_Props_StartStop" xml:space="preserve">
+    <value>Show start/stop characters (*)</value>
+  </data>
+  <data name="Barcode_Props_TildeEscapes" xml:space="preserve">
+    <value>Evaluate tilde sequences (~d065, ~x41, ~e000026)</value>
+  </data>
+  <data name="Barcode_Props_Truncated" xml:space="preserve">
+    <value>Truncated</value>
+  </data>
+  <data name="Barcode_Props_UpcNumberSystem" xml:space="preserve">
+    <value>Number system</value>
+  </data>
+  <data name="Barcode_Props_Version" xml:space="preserve">
+    <value>Version</value>
+  </data>
+  <data name="Barcode_Qr_EncodingCharacter" xml:space="preserve">
+    <value>“{0}” does not fit the chosen QR encoding.</value>
+    <comment>{0} = the character</comment>
+  </data>
+  <data name="Barcode_Royal_Character" xml:space="preserve">
+    <value>This postal code only encodes digits and capital letters A–Z; “{0}” is not allowed.</value>
+    <comment>{0} = the character</comment>
+  </data>
+  <data name="Barcode_Rules_Character" xml:space="preserve">
+    <value>The content rules of the object do not allow “{0}”.</value>
+    <comment>{0} = the character</comment>
+  </data>
+  <data name="Barcode_Rules_FixedLength" xml:space="preserve">
+    <value>The content must have exactly {0} characters, not {1}.</value>
+    <comment>{0} = required length, {1} = actual</comment>
+  </data>
+  <data name="Barcode_Rules_MaxLength" xml:space="preserve">
+    <value>The content may have at most {0} characters, not {1}.</value>
+    <comment>{0} = maximum, {1} = actual</comment>
+  </data>
+  <data name="Barcode_Rules_MinLength" xml:space="preserve">
+    <value>The content needs at least {0} characters, not {1}.</value>
+    <comment>{0} = minimum, {1} = actual</comment>
+  </data>
+  <data name="Barcode_Shape_Dmre" xml:space="preserve">
+    <value>Rectangular extended (DMRE)</value>
+  </data>
+  <data name="Barcode_Shape_Rectangle" xml:space="preserve">
+    <value>Rectangular</value>
+  </data>
+  <data name="Barcode_Shape_Square" xml:space="preserve">
+    <value>Square</value>
+  </data>
+  <data name="Barcode_Size_ColumnsRows" xml:space="preserve">
+    <value>{0} columns × {1} rows</value>
+    <comment>{0} = columns, {1} = rows</comment>
+  </data>
+  <data name="Barcode_Size_RowsColumns" xml:space="preserve">
+    <value>{0} × {1}</value>
+    <comment>{0} = rows, {1} = columns</comment>
+  </data>
+  <data name="Barcode_Structured_Card" xml:space="preserve">
+    <value>{0} – function “{1}”</value>
+    <comment>{0} = kind, {1} = function name</comment>
+  </data>
+  <data name="Barcode_Structured_Gs1" xml:space="preserve">
+    <value>Create GS1 function</value>
+  </data>
+  <data name="Barcode_Structured_Hibc" xml:space="preserve">
+    <value>Create HIBC function</value>
+  </data>
+  <data name="Barcode_Structured_Hint" xml:space="preserve">
+    <value>Structured content is created as a function (data source) of the label; the barcode uses it as {0}.</value>
+  </data>
+  <data name="Barcode_Structured_Imb" xml:space="preserve">
+    <value>Create Intelligent Mail content</value>
+  </data>
+  <data name="Barcode_Structured_MaxiCode" xml:space="preserve">
+    <value>Create MaxiCode content</value>
+  </data>
+  <data name="Barcode_Structured_Mh10" xml:space="preserve">
+    <value>Create ANSI MH10.8.2 function</value>
+  </data>
+  <data name="Barcode_Structured_Preview" xml:space="preserve">
+    <value>Result: {0}</value>
+    <comment>{0} = composed content</comment>
+  </data>
+  <data name="Barcode_Structured_Structured" xml:space="preserve">
+    <value>Structured fields</value>
+  </data>
+  <data name="Barcode_Structured_Tds" xml:space="preserve">
+    <value>Create transfer data syntax (ISO/IEC 15434)</value>
+  </data>
+  <data name="Barcode_Structured_Unstructured" xml:space="preserve">
+    <value>Unstructured data</value>
+  </data>
+  <data name="Barcode_TdsFormat_Asn" xml:space="preserve">
+    <value>ASN</value>
+  </data>
+  <data name="Barcode_TdsFormat_Binary" xml:space="preserve">
+    <value>Binary data</value>
+  </data>
+  <data name="Barcode_TdsFormat_Cii" xml:space="preserve">
+    <value>CII syntax</value>
+  </data>
+  <data name="Barcode_TdsFormat_CompleteEdi" xml:space="preserve">
+    <value>Complete EDI message</value>
+  </data>
+  <data name="Barcode_TdsFormat_Edifact" xml:space="preserve">
+    <value>UN/EDIFACT segments</value>
+  </data>
+  <data name="Barcode_TdsFormat_FreeText" xml:space="preserve">
+    <value>Free text</value>
+  </data>
+  <data name="Barcode_TdsFormat_Gs1" xml:space="preserve">
+    <value>GS1 application identifiers</value>
+  </data>
+  <data name="Barcode_TdsFormat_Mh10" xml:space="preserve">
+    <value>ASC MH10 data identifiers</value>
+  </data>
+  <data name="Barcode_TdsFormat_Reserved" xml:space="preserve">
+    <value>Reserved</value>
+  </data>
+  <data name="Barcode_TdsFormat_Tei" xml:space="preserve">
+    <value>Text element identifiers</value>
+  </data>
+  <data name="Barcode_TdsFormat_Transportation" xml:space="preserve">
+    <value>Transportation</value>
+  </data>
+  <data name="Barcode_TdsFormat_X12" xml:space="preserve">
+    <value>ASC X12 segments</value>
+  </data>
+  <data name="Barcode_Tds_AddBlock" xml:space="preserve">
+    <value>Add block</value>
+  </data>
+  <data name="Barcode_Tds_Block" xml:space="preserve">
+    <value>Format block {0}</value>
+    <comment>{0} = block number</comment>
+  </data>
+  <data name="Barcode_Tds_Bytes" xml:space="preserve">
+    <value>Number of bytes</value>
+  </data>
+  <data name="Barcode_Tds_Compression" xml:space="preserve">
+    <value>Compression</value>
+  </data>
+  <data name="Barcode_Tds_DataType" xml:space="preserve">
+    <value>Data type</value>
+  </data>
+  <data name="Barcode_Tds_Edition" xml:space="preserve">
+    <value>Edition</value>
+  </data>
+  <data name="Barcode_Tds_Elements" xml:space="preserve">
+    <value>Data elements of block {0} (one per line)</value>
+    <comment>{0} = block number</comment>
+  </data>
+  <data name="Barcode_Tds_Envelope" xml:space="preserve">
+    <value>The content begins with “[)&gt;” but is no valid message according to ISO/IEC 15434 ([)&gt; RS, format blocks ending with RS, EOT at the end).</value>
+  </data>
+  <data name="Barcode_Tds_NoBlocks" xml:space="preserve">
+    <value>The transfer data syntax needs at least one format block.</value>
+  </data>
+  <data name="Barcode_Tds_Release" xml:space="preserve">
+    <value>Release</value>
+  </data>
+  <data name="Barcode_Tds_RemoveBlock" xml:space="preserve">
+    <value>Remove block</value>
+  </data>
+  <data name="Barcode_Tds_Version" xml:space="preserve">
+    <value>Version</value>
+  </data>
+  <data name="Barcode_Tilde_EciPosition" xml:space="preserve">
+    <value>“~e” (ECI) is only allowed at the beginning of the content.</value>
+  </data>
+  <data name="Barcode_Tilde_Invalid" xml:space="preserve">
+    <value>“{0}” is not a valid tilde sequence (~dNNN, ~xHH, ~eNNNNNN or ~~).</value>
+    <comment>{0} = the sequence</comment>
+  </data>
+  <data name="Barcode_UpcNumberSystem_Content" xml:space="preserve">
+    <value>From the content</value>
+  </data>
+  <data name="Barcode_Fnc_NotAllowed" xml:space="preserve">
+    <value>The function character FNC{0} is not allowed in the barcode type {1}.</value>
+    <comment>{0} = 1 to 4, {1} = barcode type</comment>
+  </data>
+  <data name="Barcode_Fnc_Gs1Raw" xml:space="preserve">
+    <value>The GS1 data after FNC1 cannot be split into application identifiers. Write them as (01)… or separate data of variable length with &lt;FNC1&gt;.</value>
+  </data>
+  <data name="Barcode_Code128Manual_PairsA" xml:space="preserve">
+    <value>Code set A (manual encoding) expects each character as a pair of digits 00–95 (its symbol value, e.g. 33 = “A”); “{0}” is not one.</value>
+    <comment>{0} = the wrong character or pair</comment>
+  </data>
+</root>

@@ -1,0 +1,929 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <!-- Chinesisch, vereinfacht (zh-Hans): maschinell vorübersetzt (Claude, 2026-11-28), Fachbegriffe nach docs/glossary.csv.
+       NOCH NICHT GEGENGELESEN – vor dem ersten öffentlichen Release liest ein Muttersprachler jede Zeile gegen.
+       Schlüssel und Platzhalter wie in der englischen Datei; LocalizationTests prüft beides. -->
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Library_Check_ReadOnly" xml:space="preserve">
+    <value>Plakette 无法写入“{0}”：{1}</value>
+  </data>
+  <data name="Library_CheckedOut" xml:space="preserve">
+    <value>“{0}”已签出——现在可以编辑。</value>
+  </data>
+  <data name="Library_Cli_Added" xml:space="preserve">
+    <value>{0}：已添加为版本 {1}</value>
+  </data>
+  <data name="Library_Cli_Approved" xml:space="preserve">
+    <value>{0}：版本 {1} 由 {2} 于 {3} 批准</value>
+  </data>
+  <data name="Library_Cli_BadVersion" xml:space="preserve">
+    <value>“{0}”不是版本号。</value>
+  </data>
+  <data name="Library_Cli_BatchSummary" xml:space="preserve">
+    <value>已转换 {0} 个文件，{1} 个失败。</value>
+  </data>
+  <data name="Library_Cli_CheckProblems" xml:space="preserve">
+    <value>{0}：{1} 个错误，{2} 条提示</value>
+  </data>
+  <data name="Library_Cli_CheckedIn" xml:space="preserve">
+    <value>{0}：已签入为版本 {1}</value>
+  </data>
+  <data name="Library_Cli_CheckedInUnchanged" xml:space="preserve">
+    <value>{0}：已签入，无更改（无新版本）</value>
+  </data>
+  <data name="Library_Cli_CheckedOut" xml:space="preserve">
+    <value>{0}：已由 {1} 签出</value>
+  </data>
+  <data name="Library_Cli_Created" xml:space="preserve">
+    <value>已设置库：{0}</value>
+  </data>
+  <data name="Library_Cli_CsvColumnIgnored" xml:space="preserve">
+    <value>列“{0}”不是标签的输入，已忽略。</value>
+  </data>
+  <data name="Library_Cli_CsvEmpty" xml:space="preserve">
+    <value>CSV 文件“{0}”没有行。</value>
+  </data>
+  <data name="Library_Cli_CsvRow" xml:space="preserve">
+    <value>第 {0} 行：{1}</value>
+  </data>
+  <data name="Library_Cli_CsvUnreadable" xml:space="preserve">
+    <value>无法读取 CSV 文件“{0}”：{1}</value>
+  </data>
+  <data name="Library_Cli_CsvWithDatabase" xml:space="preserve">
+    <value>--csv：标签有自己的数据库——请使用它们（--records）而不是 --csv。</value>
+  </data>
+  <data name="Library_Cli_Deleted" xml:space="preserve">
+    <value>{0}：已移至回收站（{1}）</value>
+  </data>
+  <data name="Library_Cli_Described" xml:space="preserve">
+    <value>{0}：已保存说明</value>
+  </data>
+  <data name="Library_Cli_Discarded" xml:space="preserve">
+    <value>{0}：已放弃签出，已恢复最后版本</value>
+  </data>
+  <data name="Library_Cli_FileDone" xml:space="preserve">
+    <value>{0} → {1}（{2} 项已采用，{3} 项近似，{4} 项未采用）</value>
+  </data>
+  <data name="Library_Cli_FileFailed" xml:space="preserve">
+    <value>{0}：{1}</value>
+  </data>
+  <data name="Library_Cli_Got" xml:space="preserve">
+    <value>{0}：版本 {1} 已另存为 {2}</value>
+  </data>
+  <data name="Library_Cli_Help" xml:space="preserve">
+    <value>库与运行：
+  {0} convert --batch &lt;源文件夹&gt; &lt;目标文件夹&gt; [--recursive] [--overwrite] [--library &lt;文件夹&gt;] [--password-file &lt;文件&gt;]
+      将已安装模块可读取的所有文件（ZPL、.nlbl/.lbl …）转换为 .plakette，并为每个文件生成报告
+  {0} import &lt;文件|文件夹&gt; [&lt;目标&gt;] [--library &lt;文件夹&gt;] [--password-file &lt;文件&gt;]
+      转换一个文件或一个文件夹（也可转换到库中）
+  {0} migrate &lt;文件|文件夹&gt; [--output &lt;文件夹&gt;] [--recursive] [--dry-run] [--no-backup]
+      将旧的 Plakette 文件升级到当前格式版本（备份 *.v1.bak）
+  {0} check &lt;标签.plakette&gt;… [--var …] [--quantity &lt;n&gt;] [--strict]
+      像打印前一样检查，但不打印
+  {0} render &lt;标签.plakette&gt; &lt;图像.png|.pdf|.svg&gt; [--number &lt;n&gt;] [--scale &lt;f&gt;]
+      将打印图像保存为 PNG（1 位），PDF/SVG 通过已安装的导出器；也可：convert &lt;标签&gt; &lt;图像.png&gt;
+  {0} status [--printer &lt;名称&gt; | --network &lt;主机[:端口]&gt;]
+      查询网络打印机的状态（~HS）
+  {0} compare &lt;a&gt; &lt;b&gt; [--image &lt;差异.png&gt;] [--report &lt;报告.md&gt;] [--password-file &lt;文件&gt;]
+      按属性和打印图像比较两个标签，并生成验收报告
+  {0} library &lt;命令&gt; … [--library &lt;文件夹&gt;]
+      模板库：init、list、search、info、add、checkout、checkin、discard、unlock、approve、revoke、history、
+      diff、rollback、get、tags、describe、move、delete、trash、restore、purge、test
+  {0} store &lt;标签.plakette&gt; --name &lt;名称&gt; [--storage R|E|B] [目标] [--verify]
+      将标签存储到打印机（同 print --store）；--verify 在打印机目录中查找（^HW）
+  {0} reprint &lt;条目&gt; [--reason &lt;文本&gt;] [--printer &lt;名称&gt;]   同 log reprint；print --stored &lt;名称&gt; = print --recall &lt;名称&gt;
+  {0} shortcut &lt;标签.plakette&gt; [--folder &lt;文件夹&gt;]
+      在桌面创建快捷方式，在“打印”页面打开标签
+  {0} protect &lt;标签.plakette&gt; [--remove]
+      防编辑密码保护（密码从 stdin 读取）
+  print 和 convert 还支持 --set &lt;对象&gt;=&lt;内容&gt;（仅本次运行）、--csv &lt;文件&gt;（每行一张标签）、
+  --ip &lt;主机[:端口]&gt;、--anzahl &lt;n&gt;；zpl 与 convert 相同。所有命令都支持 --json。
+退出代码：0 完成 · 1 部分完成（部分文件失败）· 2 发现问题（检查错误、差异、打印机问题）· 3 错误 ·
+  4 拒绝（操作员模式或策略，已被他人签出）</value>
+  </data>
+  <data name="Library_Cli_Importers" xml:space="preserve">
+    <value>已安装的模块可读取：{0}</value>
+  </data>
+  <data name="Library_Cli_JsonStdout" xml:space="preserve">
+    <value>--json 不能与“-”输出一起使用：此时 stdout 用于 ZPL。</value>
+  </data>
+  <data name="Library_Cli_ListLine" xml:space="preserve">
+    <value>{0}  v{1}  {2}  {3}</value>
+  </data>
+  <data name="Library_Cli_ListSummary" xml:space="preserve">
+    <value>{0} 个模板</value>
+  </data>
+  <data name="Library_Cli_MigrateCurrent" xml:space="preserve">
+    <value>{0}：已是最新</value>
+  </data>
+  <data name="Library_Cli_MigrateSummary" xml:space="preserve">
+    <value>已迁移 {0} 个，{1} 个已是最新，{2} 个失败。</value>
+  </data>
+  <data name="Library_Cli_MigrateWould" xml:space="preserve">
+    <value>{0}：将从格式版本 {1} 迁移到 {2}</value>
+  </data>
+  <data name="Library_Cli_Migrated" xml:space="preserve">
+    <value>{0}：格式版本 {1} → {2}</value>
+  </data>
+  <data name="Library_Cli_MissingArgument" xml:space="preserve">
+    <value>缺少参数。</value>
+  </data>
+  <data name="Library_Cli_MissingVerb" xml:space="preserve">
+    <value>请指定库命令（例如 list、checkin、history）。</value>
+  </data>
+  <data name="Library_Cli_Moved" xml:space="preserve">
+    <value>{0} → {1}</value>
+  </data>
+  <data name="Library_Cli_NoExporter" xml:space="preserve">
+    <value>未安装“{0}”的导出器。</value>
+  </data>
+  <data name="Library_Cli_NoImporters" xml:space="preserve">
+    <value>未安装导入模块（ZPL、.nlbl/.lbl 等以模块形式提供）。</value>
+  </data>
+  <data name="Library_Cli_NoLibrary" xml:space="preserve">
+    <value>未指定库：请使用 --library &lt;文件夹&gt;，或在设置中设置库。</value>
+  </data>
+  <data name="Library_Cli_NoTags" xml:space="preserve">
+    <value>（无标记）</value>
+  </data>
+  <data name="Library_Cli_NoValue" xml:space="preserve">
+    <value>“{0}”不接受值。</value>
+  </data>
+  <data name="Library_Cli_NothingToConvert" xml:space="preserve">
+    <value>文件夹中没有可由已安装模块读取的文件。</value>
+  </data>
+  <data name="Library_Cli_Purged" xml:space="preserve">
+    <value>已永久删除 {0} 个条目</value>
+  </data>
+  <data name="Library_Cli_RenderExtension" xml:space="preserve">
+    <value>“{0}”：图像必须以 .png、.pdf 或 .svg 结尾。</value>
+  </data>
+  <data name="Library_Cli_Rendered" xml:space="preserve">
+    <value>图像已保存：{0}</value>
+  </data>
+  <data name="Library_Cli_Restored" xml:space="preserve">
+    <value>{0}：已恢复</value>
+  </data>
+  <data name="Library_Cli_Revoked" xml:space="preserve">
+    <value>{0}：已撤销版本 {1} 的批准</value>
+  </data>
+  <data name="Library_Cli_RolledBack" xml:space="preserve">
+    <value>{0}：版本 {1} 现为版本 {2}</value>
+  </data>
+  <data name="Library_Cli_SaveRefused" xml:space="preserve">
+    <value>在操作员模式“{0}”下不允许保存。</value>
+  </data>
+  <data name="Library_Cli_SetNoContent" xml:space="preserve">
+    <value>--set：“{0}”没有可设置的内容。</value>
+  </data>
+  <data name="Library_Cli_SetUnknown" xml:space="preserve">
+    <value>--set：标签中没有对象或常量“{0}”。现有：{1}</value>
+  </data>
+  <data name="Library_Cli_SetUnknownNone" xml:space="preserve">
+    <value>--set：标签中没有对象或常量“{0}”。</value>
+  </data>
+  <data name="Library_Cli_SourceMissing" xml:space="preserve">
+    <value>“{0}”不存在。</value>
+  </data>
+  <data name="Library_Cli_TestOk" xml:space="preserve">
+    <value>{0}：可访问且可写，{1} 个模板，{2} 毫秒</value>
+  </data>
+  <data name="Library_Cli_TrashLine" xml:space="preserve">
+    <value>{0}  {1}  {2}  {3}  {4} 个版本</value>
+  </data>
+  <data name="Library_Cli_UnknownOption" xml:space="preserve">
+    <value>未知选项“{0}”。</value>
+  </data>
+  <data name="Library_Cli_UnknownVerb" xml:space="preserve">
+    <value>未知的库命令“{0}”。</value>
+  </data>
+  <data name="Library_Cli_Unlocked" xml:space="preserve">
+    <value>{0}：已解除锁定</value>
+  </data>
+  <data name="Library_Cli_UsageBatch" xml:space="preserve">
+    <value>用法：{0} convert --batch &lt;源文件夹&gt; &lt;目标文件夹&gt; [--recursive] [--overwrite] [--library &lt;文件夹&gt;] [--details] [--password-file &lt;文件&gt;] [--json]</value>
+  </data>
+  <data name="Library_Cli_UsageCheck" xml:space="preserve">
+    <value>用法：{0} check &lt;标签.plakette&gt;… [--var &lt;名称&gt;=&lt;值&gt;]… [--start &lt;计数器&gt;=&lt;n&gt;]… [--set &lt;对象&gt;=&lt;内容&gt;]… [--quantity &lt;n&gt;] [--strict] [--json]</value>
+  </data>
+  <data name="Library_Cli_UsageCompare" xml:space="preserve">
+    <value>用法：{0} compare &lt;a&gt; &lt;b&gt; [--image &lt;差异.png&gt;] [--report &lt;报告.md&gt;] [--password-file &lt;文件&gt;] [--json]</value>
+  </data>
+  <data name="Library_Cli_UsageImport" xml:space="preserve">
+    <value>用法：{0} import &lt;文件|文件夹&gt; [&lt;目标&gt;] [--output …] [--dpi 203|300|600] [--label &lt;n&gt;] [--recursive] [--overwrite] [--library &lt;文件夹&gt;] [--details|--report] [--password-file &lt;文件&gt;] [--json]</value>
+  </data>
+  <data name="Library_Cli_UsageLibrary" xml:space="preserve">
+    <value>用法：{0} library &lt;命令&gt; [参数] [--library &lt;文件夹&gt;] [--json] – 命令：init、list、search、info、add、checkout、checkin、discard、unlock、approve、revoke、history、diff、rollback、get、tags、describe、move、delete、trash、restore、purge、test</value>
+  </data>
+  <data name="Library_Cli_UsageMigrate" xml:space="preserve">
+    <value>用法：{0} migrate &lt;文件|文件夹&gt; [--output &lt;文件夹&gt;] [--recursive] [--dry-run] [--no-backup] [--json]</value>
+  </data>
+  <data name="Library_Cli_UsageProtect" xml:space="preserve">
+    <value>用法：{0} protect &lt;标签.plakette&gt; [--remove] [--json] – 密码从 stdin 读取</value>
+  </data>
+  <data name="Library_Cli_UsageRender" xml:space="preserve">
+    <value>用法：{0} render &lt;标签.plakette&gt; &lt;图像.png|.pdf|.svg&gt; [--number &lt;n&gt;] [--scale &lt;f&gt;] [--var &lt;名称&gt;=&lt;值&gt;]… [--set &lt;对象&gt;=&lt;内容&gt;]… [--json]</value>
+  </data>
+  <data name="Library_Cli_UsageShortcut" xml:space="preserve">
+    <value>用法：{0} shortcut &lt;标签.plakette&gt; [--folder &lt;文件夹&gt;] [--json]</value>
+  </data>
+  <data name="Library_Cli_UsageStatus" xml:space="preserve">
+    <value>用法：{0} status [主机[:端口] | --printer &lt;名称&gt; | --network &lt;主机[:端口]&gt;] [--timeout &lt;秒&gt;] [--json]</value>
+  </data>
+  <data name="Library_Compare_Added" xml:space="preserve">
+    <value>+ {0}：{1}</value>
+  </data>
+  <data name="Library_Compare_After" xml:space="preserve">
+    <value>第二个版本</value>
+  </data>
+  <data name="Library_Compare_Before" xml:space="preserve">
+    <value>第一个版本</value>
+  </data>
+  <data name="Library_Compare_Changed" xml:space="preserve">
+    <value>~ {0}：{1} → {2}</value>
+  </data>
+  <data name="Library_Compare_Difference" xml:space="preserve">
+    <value>差异（红色为删除，绿色为新增）</value>
+  </data>
+  <data name="Library_Compare_ImageDifferent" xml:space="preserve">
+    <value>打印图像不同：{0} 个点仅在第一个版本中（红色），{1} 个点仅在第二个版本中（绿色）。</value>
+  </data>
+  <data name="Library_Compare_ImageSame" xml:space="preserve">
+    <value>打印图像相同。</value>
+  </data>
+  <data name="Library_Compare_PropertiesSame" xml:space="preserve">
+    <value>没有属性不同。</value>
+  </data>
+  <data name="Library_Compare_Removed" xml:space="preserve">
+    <value>− {0}：{1}</value>
+  </data>
+  <data name="Library_Compare_Same" xml:space="preserve">
+    <value>两个版本相同。</value>
+  </data>
+  <data name="Library_Compare_Summary" xml:space="preserve">
+    <value>版本不同（{0} 个属性已更改）。</value>
+  </data>
+  <data name="Library_Console_Added" xml:space="preserve">
+    <value>已添加“{0}”（ID {1}）。</value>
+  </data>
+  <data name="Library_Console_BadName" xml:space="preserve">
+    <value>“{0}”不是有效名称（字母、数字、下划线；不能以数字开头）。</value>
+  </data>
+  <data name="Library_Console_BarcodeName" xml:space="preserve">
+    <value>条码</value>
+  </data>
+  <data name="Library_Console_Empty" xml:space="preserve">
+    <value>标签为空。</value>
+  </data>
+  <data name="Library_Console_Help" xml:space="preserve">
+    <value>命令：
+help – 本帮助
+list – 对象和变量
+add text &lt;内容&gt; – 新文本
+add barcode &lt;内容&gt; – 新条码（Code 128）
+add variable &lt;名称&gt; [默认值] – 新输入
+set &lt;对象&gt; &lt;内容&gt; – 设置文本或条码的内容
+remove &lt;对象或变量&gt; – 删除
+按名称或 ID 查找对象。Ctrl+Z 可撤销每项更改。</value>
+  </data>
+  <data name="Library_Console_ListItem" xml:space="preserve">
+    <value>{0}  {1}  “{2}”  {3}</value>
+  </data>
+  <data name="Library_Console_ListVariable" xml:space="preserve">
+    <value>变量“{0}”</value>
+  </data>
+  <data name="Library_Console_Locked" xml:space="preserve">
+    <value>标签已锁定——未做任何更改。</value>
+  </data>
+  <data name="Library_Console_Missing" xml:space="preserve">
+    <value>缺少值。请输入“help”。</value>
+  </data>
+  <data name="Library_Console_NameTaken" xml:space="preserve">
+    <value>已存在数据源“{0}”。</value>
+  </data>
+  <data name="Library_Console_NoContent" xml:space="preserve">
+    <value>“{0}”没有可在此设置的内容。</value>
+  </data>
+  <data name="Library_Console_NotFound" xml:space="preserve">
+    <value>没有对象或变量“{0}”。</value>
+  </data>
+  <data name="Library_Console_NumberedName" xml:space="preserve">
+    <value>{0} {1}</value>
+  </data>
+  <data name="Library_Console_Prompt" xml:space="preserve">
+    <value>命令（例如 add text 你好）</value>
+  </data>
+  <data name="Library_Console_Removed" xml:space="preserve">
+    <value>已删除“{0}”。</value>
+  </data>
+  <data name="Library_Console_Set" xml:space="preserve">
+    <value>已设置“{0}”的内容。</value>
+  </data>
+  <data name="Library_Console_Step" xml:space="preserve">
+    <value>控制台命令</value>
+  </data>
+  <data name="Library_Console_TextName" xml:space="preserve">
+    <value>文本</value>
+  </data>
+  <data name="Library_Console_Title" xml:space="preserve">
+    <value>开发者控制台</value>
+  </data>
+  <data name="Library_Console_Unknown" xml:space="preserve">
+    <value>未知命令“{0}”。请输入“help”。</value>
+  </data>
+  <data name="Library_Console_VariableAdded" xml:space="preserve">
+    <value>已添加输入“{0}”。</value>
+  </data>
+  <data name="Library_Designer_Menu" xml:space="preserve">
+    <value>保护与库</value>
+  </data>
+  <data name="Library_Designer_OpenLibrary" xml:space="preserve">
+    <value>转到库</value>
+  </data>
+  <data name="Library_Diff_Field_Other" xml:space="preserve">
+    <value>{0}“{1}”</value>
+  </data>
+  <data name="Library_Diff_Field_assets" xml:space="preserve">
+    <value>嵌入文件“{0}”</value>
+  </data>
+  <data name="Library_Diff_Field_databases" xml:space="preserve">
+    <value>数据库“{0}”</value>
+  </data>
+  <data name="Library_Diff_Field_fields" xml:space="preserve">
+    <value>字段“{0}”</value>
+  </data>
+  <data name="Library_Diff_Field_forms" xml:space="preserve">
+    <value>表单“{0}”</value>
+  </data>
+  <data name="Library_Diff_Field_functions" xml:space="preserve">
+    <value>函数“{0}”</value>
+  </data>
+  <data name="Library_Diff_Field_items" xml:space="preserve">
+    <value>对象“{0}”</value>
+  </data>
+  <data name="Library_Diff_Field_labels" xml:space="preserve">
+    <value>标签“{0}”</value>
+  </data>
+  <data name="Library_Diff_Field_layers" xml:space="preserve">
+    <value>图层“{0}”</value>
+  </data>
+  <data name="Library_Diff_Field_pages" xml:space="preserve">
+    <value>页面“{0}”</value>
+  </data>
+  <data name="Library_Diff_Field_solutionVariables" xml:space="preserve">
+    <value>解决方案变量“{0}”</value>
+  </data>
+  <data name="Library_Diff_Field_variables" xml:space="preserve">
+    <value>变量“{0}”</value>
+  </data>
+  <data name="Library_Error_Broken" xml:space="preserve">
+    <value>库文件“{0}”已损坏。</value>
+  </data>
+  <data name="Library_Error_Busy" xml:space="preserve">
+    <value>库已被锁定，因为其他人正在写入。请稍后重试。</value>
+  </data>
+  <data name="Library_Error_Exists" xml:space="preserve">
+    <value>“{0}”已存在。</value>
+  </data>
+  <data name="Library_Error_FolderMissing" xml:space="preserve">
+    <value>无法访问文件夹“{0}”。</value>
+  </data>
+  <data name="Library_Error_InvalidLabel" xml:space="preserve">
+    <value>“{0}”不是有效的标签：{1}</value>
+  </data>
+  <data name="Library_Error_InvalidPath" xml:space="preserve">
+    <value>“{0}”不是库中的有效路径（必须是相对路径，不含“..”和隐藏文件夹）。</value>
+  </data>
+  <data name="Library_Error_InvalidVersion" xml:space="preserve">
+    <value>模板“{0}”没有版本 {1}。</value>
+  </data>
+  <data name="Library_Error_Io" xml:space="preserve">
+    <value>“{0}”：{1}</value>
+  </data>
+  <data name="Library_Error_Locked" xml:space="preserve">
+    <value>“{0}”自 {3} 起由 {1}（{2}）签出。</value>
+  </data>
+  <data name="Library_Error_NoVersions" xml:space="preserve">
+    <value>“{0}”还没有版本，请先签入。</value>
+  </data>
+  <data name="Library_Error_NotApproved" xml:space="preserve">
+    <value>“{0}”尚未批准。</value>
+  </data>
+  <data name="Library_Error_NotCheckedOut" xml:space="preserve">
+    <value>“{0}”不是由您签出的。</value>
+  </data>
+  <data name="Library_Error_NotLibrary" xml:space="preserve">
+    <value>文件夹“{0}”还不是模板库。</value>
+  </data>
+  <data name="Library_Error_TemplateNotFound" xml:space="preserve">
+    <value>库中没有模板“{0}”。</value>
+  </data>
+  <data name="Library_Error_TrashNotFound" xml:space="preserve">
+    <value>回收站中没有条目“{0}”。</value>
+  </data>
+  <data name="Library_History_ApprovalLine" xml:space="preserve">
+    <value>批准版本 {0} · {1} · {2} · {3}</value>
+  </data>
+  <data name="Library_History_Approved" xml:space="preserve">
+    <value>– 由 {0} 于 {1} 批准</value>
+  </data>
+  <data name="Library_History_Line" xml:space="preserve">
+    <value>版本 {0} · {1} · {2}（{3}）· {4}</value>
+  </data>
+  <data name="Library_History_NoComment" xml:space="preserve">
+    <value>（无注释）</value>
+  </data>
+  <data name="Library_History_RevokedLine" xml:space="preserve">
+    <value>撤销版本 {0} 的批准 · {1} · {2} · {3}</value>
+  </data>
+  <data name="Library_History_RolledBack" xml:space="preserve">
+    <value>– 已回滚到版本 {0}</value>
+  </data>
+  <data name="Library_Lock_ByOther" xml:space="preserve">
+    <value>“{0}”自 {3} 起由 {1}（{2}）签出，以只读方式打开。</value>
+  </data>
+  <data name="Library_Lock_CheckOutFirst" xml:space="preserve">
+    <value>“{0}”是库中的模板——保存前请先签出。</value>
+  </data>
+  <data name="Library_Lock_NotCheckedOut" xml:space="preserve">
+    <value>“{0}”是库中的模板，以只读方式打开。签出后才能编辑。</value>
+  </data>
+  <data name="Library_Lock_Operator" xml:space="preserve">
+    <value>操作员模式“{0}”：标签只能查看和打印，不能编辑。</value>
+  </data>
+  <data name="Library_Lock_Protected" xml:space="preserve">
+    <value>标签编辑已锁定。解锁后才能编辑。</value>
+  </data>
+  <data name="Library_Lock_ProtectedSave" xml:space="preserve">
+    <value>标签受保护——保存前请先解锁。</value>
+  </data>
+  <data name="Library_Migrate_IntoLibrary" xml:space="preserve">
+    <value>存入库 {0}</value>
+  </data>
+  <data name="Library_Migrate_NoSource" xml:space="preserve">
+    <value>请先选择文件夹。</value>
+  </data>
+  <data name="Library_Migrate_Overwrite" xml:space="preserve">
+    <value>替换现有文件</value>
+  </data>
+  <data name="Library_Migrate_Pick" xml:space="preserve">
+    <value>选择…</value>
+  </data>
+  <data name="Library_Migrate_Recursive" xml:space="preserve">
+    <value>包括子文件夹</value>
+  </data>
+  <data name="Library_Migrate_Run" xml:space="preserve">
+    <value>转换</value>
+  </data>
+  <data name="Library_Migrate_SameFolder" xml:space="preserve">
+    <value>放在旧文件旁边（同一文件夹）</value>
+  </data>
+  <data name="Library_Migrate_Source" xml:space="preserve">
+    <value>包含旧模板的文件夹</value>
+  </data>
+  <data name="Library_Migrate_Target" xml:space="preserve">
+    <value>目标</value>
+  </data>
+  <data name="Library_Mode_Full" xml:space="preserve">
+    <value>全部允许</value>
+  </data>
+  <data name="Library_Mode_NoSave" xml:space="preserve">
+    <value>可编辑和打印，不可保存</value>
+  </data>
+  <data name="Library_Mode_PrintOnly" xml:space="preserve">
+    <value>仅打印（无设计器）</value>
+  </data>
+  <data name="Library_Mode_ReadOnly" xml:space="preserve">
+    <value>只读（查看和打印）</value>
+  </data>
+  <data name="Library_Nav" xml:space="preserve">
+    <value>库</value>
+  </data>
+  <data name="Library_Options_Default" xml:space="preserve">
+    <value>默认：</value>
+  </data>
+  <data name="Library_Options_Folders" xml:space="preserve">
+    <value>模板库</value>
+  </data>
+  <data name="Library_Options_FoldersDesc" xml:space="preserve">
+    <value>本机或网络驱动器上的文件夹；多个用户可在同一个库中工作。第一个为默认库。</value>
+  </data>
+  <data name="Library_Options_Mode" xml:space="preserve">
+    <value>操作员模式</value>
+  </data>
+  <data name="Library_Options_ModeDesc" xml:space="preserve">
+    <value>适用于打印站操作员：只读或仅打印。管理员可通过策略 operator.mode 强制设置。</value>
+  </data>
+  <data name="Library_Options_NoFolders" xml:space="preserve">
+    <value>未设置库。</value>
+  </data>
+  <data name="Library_Options_Remove" xml:space="preserve">
+    <value>移除</value>
+  </data>
+  <data name="Library_Options_RequireCheckOut" xml:space="preserve">
+    <value>签出后才能编辑模板</value>
+  </data>
+  <data name="Library_Options_RequireCheckOutDesc" xml:space="preserve">
+    <value>库中的模板在签出前以只读方式打开；签出期间其他人无法更改。</value>
+  </data>
+  <data name="Library_Options_Section" xml:space="preserve">
+    <value>库与运行</value>
+  </data>
+  <data name="Library_Options_UserName" xml:space="preserve">
+    <value>库中的名称</value>
+  </data>
+  <data name="Library_Options_UserNameDesc" xml:space="preserve">
+    <value>显示在版本、批准和签出中；留空 = 登录名（{0}）。</value>
+  </data>
+  <data name="Library_Page_Subtitle" xml:space="preserve">
+    <value>带版本、批准和回收站的模板——本地或网络驱动器</value>
+  </data>
+  <data name="Library_Protect_AlreadyProtected" xml:space="preserve">
+    <value>标签已受保护——请在 stdin 的第二行提供当前密码，或先解除保护。</value>
+  </data>
+  <data name="Library_Protect_Change" xml:space="preserve">
+    <value>更改密码…</value>
+  </data>
+  <data name="Library_Protect_Confirm" xml:space="preserve">
+    <value>确认密码</value>
+  </data>
+  <data name="Library_Protect_Empty" xml:space="preserve">
+    <value>请输入密码。</value>
+  </data>
+  <data name="Library_Protect_Menu" xml:space="preserve">
+    <value>防止编辑…</value>
+  </data>
+  <data name="Library_Protect_Mismatch" xml:space="preserve">
+    <value>两次输入的密码不一致。</value>
+  </data>
+  <data name="Library_Protect_Password" xml:space="preserve">
+    <value>密码</value>
+  </data>
+  <data name="Library_Protect_Removed" xml:space="preserve">
+    <value>已解除“{0}”的保护。</value>
+  </data>
+  <data name="Library_Protect_Set" xml:space="preserve">
+    <value>“{0}”已受编辑保护。</value>
+  </data>
+  <data name="Library_Protect_SetButton" xml:space="preserve">
+    <value>保护</value>
+  </data>
+  <data name="Library_Protect_Show" xml:space="preserve">
+    <value>显示密码</value>
+  </data>
+  <data name="Library_Protect_Step" xml:space="preserve">
+    <value>保护标签</value>
+  </data>
+  <data name="Library_Protect_Text" xml:space="preserve">
+    <value>设置密码以防止编辑标签。没有密码时，标签只能查看和打印。此保护仅阻止在 Plakette 中编辑——不会加密文件。</value>
+  </data>
+  <data name="Library_Protect_Title" xml:space="preserve">
+    <value>保护标签</value>
+  </data>
+  <data name="Library_Protect_Wrong" xml:space="preserve">
+    <value>密码错误。</value>
+  </data>
+  <data name="Library_Relock_Menu" xml:space="preserve">
+    <value>重新锁定</value>
+  </data>
+  <data name="Library_Report_Different" xml:space="preserve">
+    <value>结果：不同</value>
+  </data>
+  <data name="Library_Report_Files" xml:space="preserve">
+    <value>比较：`{0}` 与 `{1}`</value>
+  </data>
+  <data name="Library_Report_Image" xml:space="preserve">
+    <value>打印图像</value>
+  </data>
+  <data name="Library_Report_Properties" xml:space="preserve">
+    <value>属性</value>
+  </data>
+  <data name="Library_Report_Same" xml:space="preserve">
+    <value>结果：相同</value>
+  </data>
+  <data name="Library_Report_Time" xml:space="preserve">
+    <value>日期：{0}</value>
+  </data>
+  <data name="Library_Report_Title" xml:space="preserve">
+    <value>验收报告</value>
+  </data>
+  <data name="Library_Saved_First" xml:space="preserve">
+    <value>“{0}”已作为版本 1 存入库中。</value>
+  </data>
+  <data name="Library_Shortcut_Comment" xml:space="preserve">
+    <value>在 Plakette 中打开“{0}”以打印</value>
+  </data>
+  <data name="Library_Shortcut_Created" xml:space="preserve">
+    <value>已创建打印快捷方式：{0}</value>
+  </data>
+  <data name="Library_Shortcut_Failed" xml:space="preserve">
+    <value>无法创建快捷方式“{0}”（{1}）。</value>
+  </data>
+  <data name="Library_Shortcut_Name" xml:space="preserve">
+    <value>打印 {0}</value>
+  </data>
+  <data name="Library_Shortcut_SaveFirst" xml:space="preserve">
+    <value>请先保存标签——快捷方式会打开该文件。</value>
+  </data>
+  <data name="Library_Start_Migrate" xml:space="preserve">
+    <value>转换旧模板</value>
+  </data>
+  <data name="Library_Start_MigrateButton" xml:space="preserve">
+    <value>转换…</value>
+  </data>
+  <data name="Library_Start_MigrateText" xml:space="preserve">
+    <value>将其他程序的整个标签文件夹（ZPL、EPL2、CPCL、TSPL、DPL、SBPL、cab JScript、Brother QL/P-touch .bin、ZebraDesigner 3/NiceLabel .nlbl/.nsln/.lbl）转换为 Plakette，存入文件夹或库中，并为每个文件生成报告。</value>
+  </data>
+  <data name="Library_Start_Open" xml:space="preserve">
+    <value>从库中打开</value>
+  </data>
+  <data name="Library_Start_OpenButton" xml:space="preserve">
+    <value>库</value>
+  </data>
+  <data name="Library_Start_OpenText" xml:space="preserve">
+    <value>带版本和批准的共享模板，本地或网络驱动器</value>
+  </data>
+  <data name="Library_State_Approved" xml:space="preserve">
+    <value>已批准</value>
+  </data>
+  <data name="Library_State_ApprovedOlder" xml:space="preserve">
+    <value>版本 {0} 已批准</value>
+  </data>
+  <data name="Library_State_CheckedOut" xml:space="preserve">
+    <value>由 {0} 签出</value>
+  </data>
+  <data name="Library_State_Draft" xml:space="preserve">
+    <value>草稿</value>
+  </data>
+  <data name="Library_State_Modified" xml:space="preserve">
+    <value>自上一版本以来已更改</value>
+  </data>
+  <data name="Library_State_New" xml:space="preserve">
+    <value>新建，未签入</value>
+  </data>
+  <data name="Library_Trash_Empty" xml:space="preserve">
+    <value>回收站为空。</value>
+  </data>
+  <data name="Library_Ui_AddLibrary" xml:space="preserve">
+    <value>添加库…</value>
+  </data>
+  <data name="Library_Ui_AllFolders" xml:space="preserve">
+    <value>所有文件夹</value>
+  </data>
+  <data name="Library_Ui_AllTags" xml:space="preserve">
+    <value>所有标记</value>
+  </data>
+  <data name="Library_Ui_Approve" xml:space="preserve">
+    <value>审批…</value>
+  </data>
+  <data name="Library_Ui_ApproveInfo" xml:space="preserve">
+    <value>批准“{0}”的版本 {1}——由 {2} 于 {3}。</value>
+  </data>
+  <data name="Library_Ui_ApproveModified" xml:space="preserve">
+    <value>文件有未签入的更改——批准适用于最后签入的版本。</value>
+  </data>
+  <data name="Library_Ui_ApprovedBy" xml:space="preserve">
+    <value>版本 {0} 由 {1} 于 {2} 批准</value>
+  </data>
+  <data name="Library_Ui_Cancel" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="Library_Ui_CheckIn" xml:space="preserve">
+    <value>签入</value>
+  </data>
+  <data name="Library_Ui_CheckInInfo" xml:space="preserve">
+    <value>“{0}”将成为 {1} 的新版本。有哪些更改？</value>
+  </data>
+  <data name="Library_Ui_CheckInTitle" xml:space="preserve">
+    <value>签入</value>
+  </data>
+  <data name="Library_Ui_CheckOut" xml:space="preserve">
+    <value>签出</value>
+  </data>
+  <data name="Library_Ui_CheckOutOpen" xml:space="preserve">
+    <value>签出并打开</value>
+  </data>
+  <data name="Library_Ui_Close" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="Library_Ui_Comment" xml:space="preserve">
+    <value>注释</value>
+  </data>
+  <data name="Library_Ui_Compare" xml:space="preserve">
+    <value>比较</value>
+  </data>
+  <data name="Library_Ui_CompareTitle" xml:space="preserve">
+    <value>{0}：版本 {1} 与版本 {2}</value>
+  </data>
+  <data name="Library_Ui_CompareTitleCurrent" xml:space="preserve">
+    <value>{0}：版本 {1} 与当前文件</value>
+  </data>
+  <data name="Library_Ui_CopyHistory" xml:space="preserve">
+    <value>复制历史记录</value>
+  </data>
+  <data name="Library_Ui_CreateLibrary" xml:space="preserve">
+    <value>设置库…</value>
+  </data>
+  <data name="Library_Ui_Delete" xml:space="preserve">
+    <value>移至回收站</value>
+  </data>
+  <data name="Library_Ui_DeleteConfirm" xml:space="preserve">
+    <value>将“{0}”及其所有版本移至回收站？</value>
+  </data>
+  <data name="Library_Ui_Description" xml:space="preserve">
+    <value>说明</value>
+  </data>
+  <data name="Library_Ui_Discard" xml:space="preserve">
+    <value>放弃签出</value>
+  </data>
+  <data name="Library_Ui_EmptyTrash" xml:space="preserve">
+    <value>清空回收站</value>
+  </data>
+  <data name="Library_Ui_EmptyTrashConfirm" xml:space="preserve">
+    <value>永久删除回收站中的所有内容？此操作无法撤销。</value>
+  </data>
+  <data name="Library_Ui_EntryLine" xml:space="preserve">
+    <value>{0} · 版本 {1} · {2}</value>
+  </data>
+  <data name="Library_Ui_FolderName" xml:space="preserve">
+    <value>文件夹名称</value>
+  </data>
+  <data name="Library_Ui_History" xml:space="preserve">
+    <value>历史记录</value>
+  </data>
+  <data name="Library_Ui_HistoryCopied" xml:space="preserve">
+    <value>历史记录已复制到剪贴板。</value>
+  </data>
+  <data name="Library_Ui_Library" xml:space="preserve">
+    <value>库</value>
+  </data>
+  <data name="Library_Ui_Move" xml:space="preserve">
+    <value>移动或重命名…</value>
+  </data>
+  <data name="Library_Ui_MoveTarget" xml:space="preserve">
+    <value>库中的路径（文件夹/名称）</value>
+  </data>
+  <data name="Library_Ui_NewFolder" xml:space="preserve">
+    <value>新建文件夹…</value>
+  </data>
+  <data name="Library_Ui_NoLibrary" xml:space="preserve">
+    <value>尚未设置模板库。库是一个文件夹（本机或网络驱动器），包含模板、版本、批准和回收站。</value>
+  </data>
+  <data name="Library_Ui_NoLibraryNote" xml:space="preserve">
+    <value>文件夹中现有的 .plakette 文件保持原位，签入时获得第一个版本。</value>
+  </data>
+  <data name="Library_Ui_NoTemplates" xml:space="preserve">
+    <value>未找到模板。</value>
+  </data>
+  <data name="Library_Ui_NoVersions" xml:space="preserve">
+    <value>还没有版本——请签入模板。</value>
+  </data>
+  <data name="Library_Ui_Ok" xml:space="preserve">
+    <value>确定</value>
+  </data>
+  <data name="Library_Ui_Open" xml:space="preserve">
+    <value>打开</value>
+  </data>
+  <data name="Library_Ui_OpenApproved" xml:space="preserve">
+    <value>打开已批准版本</value>
+  </data>
+  <data name="Library_Ui_OpenVersion" xml:space="preserve">
+    <value>打开版本</value>
+  </data>
+  <data name="Library_Ui_Organize" xml:space="preserve">
+    <value>整理</value>
+  </data>
+  <data name="Library_Ui_PickOneVersion" xml:space="preserve">
+    <value>请在历史记录中只选择一个版本。</value>
+  </data>
+  <data name="Library_Ui_Purge" xml:space="preserve">
+    <value>永久删除</value>
+  </data>
+  <data name="Library_Ui_PurgeConfirm" xml:space="preserve">
+    <value>永久删除“{0}”及其所有版本？此操作无法撤销。</value>
+  </data>
+  <data name="Library_Ui_Refresh" xml:space="preserve">
+    <value>刷新</value>
+  </data>
+  <data name="Library_Ui_Restore" xml:space="preserve">
+    <value>恢复</value>
+  </data>
+  <data name="Library_Ui_Revoke" xml:space="preserve">
+    <value>撤回审批…</value>
+  </data>
+  <data name="Library_Ui_RevokeInfo" xml:space="preserve">
+    <value>撤销“{0}”版本 {1} 的批准——由 {2} 于 {3}。</value>
+  </data>
+  <data name="Library_Ui_Rollback" xml:space="preserve">
+    <value>回滚…</value>
+  </data>
+  <data name="Library_Ui_RollbackInfo" xml:space="preserve">
+    <value>版本 {1} 的内容将成为“{0}”的最新版本。不会丢失任何内容——所有版本都保留在历史记录中。</value>
+  </data>
+  <data name="Library_Ui_SaveCurrent" xml:space="preserve">
+    <value>将打开的标签保存到此处…</value>
+  </data>
+  <data name="Library_Ui_SaveTags" xml:space="preserve">
+    <value>保存标记和说明</value>
+  </data>
+  <data name="Library_Ui_Search" xml:space="preserve">
+    <value>搜索</value>
+  </data>
+  <data name="Library_Ui_SearchHint" xml:space="preserve">
+    <value>搜索名称、标记、文本…</value>
+  </data>
+  <data name="Library_Ui_SelectTemplate" xml:space="preserve">
+    <value>请在左侧选择模板。</value>
+  </data>
+  <data name="Library_Ui_Shortcut" xml:space="preserve">
+    <value>创建打印快捷方式</value>
+  </data>
+  <data name="Library_Ui_TagFilter" xml:space="preserve">
+    <value>标记</value>
+  </data>
+  <data name="Library_Ui_Tags" xml:space="preserve">
+    <value>标记（用逗号分隔）</value>
+  </data>
+  <data name="Library_Ui_Test" xml:space="preserve">
+    <value>测试连接</value>
+  </data>
+  <data name="Library_Ui_TopFolder" xml:space="preserve">
+    <value>顶层</value>
+  </data>
+  <data name="Library_Ui_Trash" xml:space="preserve">
+    <value>回收站</value>
+  </data>
+  <data name="Library_Ui_TrashCount" xml:space="preserve">
+    <value>回收站中有 {0} 个条目</value>
+  </data>
+  <data name="Library_Ui_TrashLine" xml:space="preserve">
+    <value>由 {0} 于 {1} 删除 · {2} 个版本</value>
+  </data>
+  <data name="Library_Ui_TrashTip" xml:space="preserve">
+    <value>显示已删除的模板</value>
+  </data>
+  <data name="Library_Ui_Unlock" xml:space="preserve">
+    <value>解除锁定</value>
+  </data>
+  <data name="Library_Ui_UnlockConfirm" xml:space="preserve">
+    <value>解除 {1} 对“{0}”的锁定？{1} 尚未签入的更改仍保留在文件中，但 {1} 将无法再签入。</value>
+  </data>
+  <data name="Library_Ui_VersionOpened" xml:space="preserve">
+    <value>“{0}”的版本 {1} 已作为新的未命名标签打开。</value>
+  </data>
+  <data name="Library_Unlock_Button" xml:space="preserve">
+    <value>解锁</value>
+  </data>
+  <data name="Library_Unlock_Text" xml:space="preserve">
+    <value>输入密码以编辑标签。</value>
+  </data>
+  <data name="Library_Unlock_Title" xml:space="preserve">
+    <value>解锁</value>
+  </data>
+  <data name="Library_Unprotect_Menu" xml:space="preserve">
+    <value>解除保护</value>
+  </data>
+  <data name="Library_Unprotect_Step" xml:space="preserve">
+    <value>解除保护</value>
+  </data>
+  <data name="Library_Version_Added" xml:space="preserve">
+    <value>从 {0} 添加</value>
+  </data>
+  <data name="Library_Version_Created" xml:space="preserve">
+    <value>已创建</value>
+  </data>
+  <data name="Library_Version_Imported" xml:space="preserve">
+    <value>从 {0} 转换</value>
+  </data>
+  <data name="Library_Version_RolledBack" xml:space="preserve">
+    <value>已回滚到版本 {0}</value>
+  </data>
+  <data name="Library_Cli_UsageStore" xml:space="preserve">
+    <value>用法：{0} store &lt;标签.plakette&gt; --name &lt;名称&gt; [--storage R|E|B] [--printer &lt;名称&gt; | --network &lt;主机[:端口]&gt; | --file &lt;文件&gt;] [--var …] [--verify] [--json]</value>
+  </data>
+  <data name="Library_Cli_StoreVerified" xml:space="preserve">
+    <value>“{0}”已存储在打印机“{1}”中。</value>
+  </data>
+  <data name="Library_Cli_StoreMissing" xml:space="preserve">
+    <value>在打印机“{1}”中未找到“{0}”。</value>
+  </data>
+  <data name="Library_Cli_StoreVerifyNetworkOnly" xml:space="preserve">
+    <value>--verify 需要网络打印机（--network 或在 Plakette 中设置的网络打印机）。</value>
+  </data>
+  <data name="Library_Revoke_DefaultReason" xml:space="preserve">
+    <value>已在库中撤销</value>
+  </data>
+  <data name="Library_Cli_FileSkipped" xml:space="preserve">
+    <value>{0}：已跳过 – {1}</value>
+  </data>
+  <data name="Library_Cli_BatchSummarySkipped" xml:space="preserve">
+    <value>已转换 {0} 个文件，{1} 个因已存在而跳过，{2} 个因缺少导入模块而跳过，{3} 个失败。</value>
+  </data>
+  <data name="Library_Cli_ModuleMissingShort" xml:space="preserve">
+    <value>未安装 {0} 文件的导入模块</value>
+  </data>
+</root>

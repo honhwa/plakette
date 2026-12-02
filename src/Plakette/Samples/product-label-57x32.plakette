@@ -1,0 +1,73 @@
+{
+  "formatVersion": 2,
+  "labels": [
+    {
+      "description": "Sample: product label 57 × 32 mm with name, price and EAN-13",
+      "setup": {
+        "widthMm": 57,
+        "heightMm": 32
+      },
+      "variables": [
+        {
+          "type": "prompt",
+          "name": "Product",
+          "prompt": "Product name",
+          "defaultValue": "Penne rigate 500 g",
+          "required": true,
+          "maxLength": 30
+        },
+        {
+          "type": "prompt",
+          "name": "Price",
+          "prompt": "Price",
+          "defaultValue": "1.49",
+          "maxLength": 10
+        },
+        {
+          "type": "prompt",
+          "name": "EAN",
+          "prompt": "EAN-13 (13 digits)",
+          "defaultValue": "4006381333931",
+          "allowed": "digits",
+          "maxLength": 13,
+          "required": true
+        }
+      ],
+      "pages": [
+        {
+          "items": [
+            {
+              "type": "text",
+              "id": "5b000001",
+              "name": "Product",
+              "x": 3,
+              "y": 2,
+              "content": "{Product}",
+              "fontHeightMm": 4
+            },
+            {
+              "type": "text",
+              "id": "5b000002",
+              "name": "Price",
+              "x": 3,
+              "y": 8,
+              "content": "{Price}",
+              "fontHeightMm": 6
+            },
+            {
+              "type": "barcode",
+              "id": "5b000003",
+              "name": "EAN-13",
+              "x": 6,
+              "y": 16,
+              "symbology": "ean13",
+              "content": "{EAN}",
+              "heightMm": 10,
+              "moduleWidthDots": 2
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

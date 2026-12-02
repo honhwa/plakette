@@ -1,0 +1,78 @@
+{
+  "formatVersion": 2,
+  "labels": [
+    {
+      "description": "Sample: laboratory tube label 25 × 13 mm at 600 dpi – sample ID as Data Matrix and plain text, date",
+      "setup": {
+        "widthMm": 25,
+        "heightMm": 13,
+        "dpi": 600
+      },
+      "variables": [
+        {
+          "type": "prompt",
+          "name": "SampleId",
+          "prompt": "Sample ID",
+          "defaultValue": "S-2026-000123",
+          "required": true,
+          "maxLength": 16
+        },
+        {
+          "type": "prompt",
+          "name": "Patient",
+          "prompt": "Study or patient code",
+          "defaultValue": "ST-42",
+          "maxLength": 12
+        },
+        {
+          "type": "datetime",
+          "name": "Taken",
+          "format": "yyyy-MM-dd"
+        }
+      ],
+      "pages": [
+        {
+          "items": [
+            {
+              "type": "barcode",
+              "id": "6e000001",
+              "name": "Sample code",
+              "x": 1,
+              "y": 1,
+              "content": "{SampleId}",
+              "symbology": "dataMatrix",
+              "moduleWidthDots": 5
+            },
+            {
+              "type": "text",
+              "id": "6e000002",
+              "name": "Sample ID",
+              "x": 12,
+              "y": 1.5,
+              "content": "{SampleId}",
+              "fontHeightMm": 1.8
+            },
+            {
+              "type": "text",
+              "id": "6e000003",
+              "name": "Code",
+              "x": 12,
+              "y": 5,
+              "content": "{Patient}",
+              "fontHeightMm": 1.8
+            },
+            {
+              "type": "text",
+              "id": "6e000004",
+              "name": "Date",
+              "x": 12,
+              "y": 8.5,
+              "content": "{Taken}",
+              "fontHeightMm": 1.6
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

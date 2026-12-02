@@ -1,0 +1,899 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <!-- Chinesisch, vereinfacht (zh-Hans): maschinell vorübersetzt (Claude, 2026-11-28), Fachbegriffe nach docs/glossary.csv.
+       NOCH NICHT GEGENGELESEN – vor dem ersten öffentlichen Release liest ein Muttersprachler jede Zeile gegen.
+       Schlüssel und Platzhalter wie in der englischen Datei; LocalizationTests prüft beides. -->
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Barcode_AddOn_Auto" xml:space="preserve">
+    <value>2 或 5 位（根据内容）</value>
+  </data>
+  <data name="Barcode_AddOn_Five" xml:space="preserve">
+    <value>5 位</value>
+  </data>
+  <data name="Barcode_AddOn_Length" xml:space="preserve">
+    <value>附加码需要 {0} 位数字，而不是 {1} 位（用空格或“+”分隔）。</value>
+  </data>
+  <data name="Barcode_AddOn_Two" xml:space="preserve">
+    <value>2 位</value>
+  </data>
+  <data name="Barcode_Algorithm_Crc" xml:space="preserve">
+    <value>CRC（两个十六进制字符）</value>
+  </data>
+  <data name="Barcode_Algorithm_Luhn" xml:space="preserve">
+    <value>模 10（Luhn）</value>
+  </data>
+  <data name="Barcode_Algorithm_Mod10" xml:space="preserve">
+    <value>模 10</value>
+  </data>
+  <data name="Barcode_Algorithm_Mod1010" xml:space="preserve">
+    <value>模 10/10</value>
+  </data>
+  <data name="Barcode_Algorithm_Mod11" xml:space="preserve">
+    <value>模 11</value>
+  </data>
+  <data name="Barcode_Algorithm_Mod1110" xml:space="preserve">
+    <value>模 11/10</value>
+  </data>
+  <data name="Barcode_Algorithm_Mod16" xml:space="preserve">
+    <value>模 16</value>
+  </data>
+  <data name="Barcode_Algorithm_Mod43" xml:space="preserve">
+    <value>模 43</value>
+  </data>
+  <data name="Barcode_Algorithm_Mod7" xml:space="preserve">
+    <value>模 7</value>
+  </data>
+  <data name="Barcode_Algorithm_Unknown" xml:space="preserve">
+    <value>此条码类型没有“{0}”校验位方法。</value>
+  </data>
+  <data name="Barcode_Allowed_Ascii7" xml:space="preserve">
+    <value>7 位 ASCII</value>
+  </data>
+  <data name="Barcode_Allowed_Custom" xml:space="preserve">
+    <value>自定义字符集</value>
+  </data>
+  <data name="Barcode_Allowed_DigitsUppercase" xml:space="preserve">
+    <value>数字和大写字母</value>
+  </data>
+  <data name="Barcode_Allowed_Hexadecimal" xml:space="preserve">
+    <value>十六进制 0–9、A–F</value>
+  </data>
+  <data name="Barcode_Allowed_Letters" xml:space="preserve">
+    <value>字母 A–Z</value>
+  </data>
+  <data name="Barcode_Allowed_NumericField" xml:space="preserve">
+    <value>数字字段（数字和减号）</value>
+  </data>
+  <data name="Barcode_Allowed_Smart" xml:space="preserve">
+    <value>字符代码 1–255</value>
+  </data>
+  <data name="Barcode_AztecRune_Range" xml:space="preserve">
+    <value>Aztec Rune 编码 0 到 255 之间的数字。</value>
+  </data>
+  <data name="Barcode_Aztec_Compact" xml:space="preserve">
+    <value>紧凑（15 × 15 至 27 × 27）</value>
+  </data>
+  <data name="Barcode_Aztec_Full" xml:space="preserve">
+    <value>完整（最大 151 × 151）</value>
+  </data>
+  <data name="Barcode_Aztec_Rune" xml:space="preserve">
+    <value>Aztec Rune（11 × 11）</value>
+  </data>
+  <data name="Barcode_Bearer_Frame" xml:space="preserve">
+    <value>边框</value>
+  </data>
+  <data name="Barcode_Bearer_Horizontal" xml:space="preserve">
+    <value>上下</value>
+  </data>
+  <data name="Barcode_Bearer_None" xml:space="preserve">
+    <value>无</value>
+  </data>
+  <data name="Barcode_Bookland_Prefix" xml:space="preserve">
+    <value>Bookland (ISBN) 以 978 或 979 开头。</value>
+  </data>
+  <data name="Barcode_Card_BearerBar" xml:space="preserve">
+    <value>支撑条</value>
+  </data>
+  <data name="Barcode_Card_CheckDigit" xml:space="preserve">
+    <value>校验位</value>
+  </data>
+  <data name="Barcode_Card_DataBar" xml:space="preserve">
+    <value>GS1 DataBar</value>
+  </data>
+  <data name="Barcode_Card_Details" xml:space="preserve">
+    <value>详细信息</value>
+  </data>
+  <data name="Barcode_Card_Gs1" xml:space="preserve">
+    <value>GS1 助手</value>
+  </data>
+  <data name="Barcode_Card_HumanReadable" xml:space="preserve">
+    <value>人眼可读文字</value>
+  </data>
+  <data name="Barcode_Card_Rules" xml:space="preserve">
+    <value>内容规则</value>
+  </data>
+  <data name="Barcode_Card_Structured" xml:space="preserve">
+    <value>结构化内容</value>
+  </data>
+  <data name="Barcode_Card_TwoD" xml:space="preserve">
+    <value>二维码详细信息</value>
+  </data>
+  <data name="Barcode_CheckMode_Generate" xml:space="preserve">
+    <value>自动计算</value>
+  </data>
+  <data name="Barcode_CheckMode_Verify" xml:space="preserve">
+    <value>包含在内容中，进行校验</value>
+  </data>
+  <data name="Barcode_Choice_Automatic" xml:space="preserve">
+    <value>自动</value>
+  </data>
+  <data name="Barcode_Choice_Off" xml:space="preserve">
+    <value>关</value>
+  </data>
+  <data name="Barcode_Choice_On" xml:space="preserve">
+    <value>开</value>
+  </data>
+  <data name="Barcode_Choice_Standard" xml:space="preserve">
+    <value>标准</value>
+  </data>
+  <data name="Barcode_Code128A_Character" xml:space="preserve">
+    <value>Code 128 的字符集 A 不包含“{0}”（仅大写字母、数字、标点和控制字符）。</value>
+  </data>
+  <data name="Barcode_Code128B_Character" xml:space="preserve">
+    <value>Code 128 的字符集 B 不包含“{0}”（仅可打印 ASCII 字符）。</value>
+  </data>
+  <data name="Barcode_Code128C_Digits" xml:space="preserve">
+    <value>Code 128-C 只编码数字；“{0}”不是数字。</value>
+  </data>
+  <data name="Barcode_Code128C_Even" xml:space="preserve">
+    <value>Code 128-C 编码数字对，需要偶数个数字，而不是 {0} 个。</value>
+  </data>
+  <data name="Barcode_Code128Manual_Incomplete" xml:space="preserve">
+    <value>内容以“&gt;”或 Shift 结尾；手动编码时“&gt;”开始一个控制序列（“&gt;0”表示字符“&gt;”），Shift 之后还缺少一个字符。</value>
+  </data>
+  <data name="Barcode_Code128Manual_Invalid" xml:space="preserve">
+    <value>此处不允许控制序列“{0}”（Code 128 手动编码）。</value>
+  </data>
+  <data name="Barcode_Code128_A" xml:space="preserve">
+    <value>字符集 A</value>
+  </data>
+  <data name="Barcode_Code128_Auto" xml:space="preserve">
+    <value>自动（动态）</value>
+  </data>
+  <data name="Barcode_Code128_B" xml:space="preserve">
+    <value>字符集 B</value>
+  </data>
+  <data name="Barcode_Code128_C" xml:space="preserve">
+    <value>字符集 C</value>
+  </data>
+  <data name="Barcode_Code128_Manual" xml:space="preserve">
+    <value>手动（控制序列）</value>
+  </data>
+  <data name="Barcode_CodePage_Character" xml:space="preserve">
+    <value>代码页 {1} 中不存在“{0}”。</value>
+  </data>
+  <data name="Barcode_CodePage_Default" xml:space="preserve">
+    <value>UTF-8（标准）</value>
+  </data>
+  <data name="Barcode_CodePage_Unknown" xml:space="preserve">
+    <value>2D 码不支持代码页 {0}。</value>
+  </data>
+  <data name="Barcode_Compaction_Binary" xml:space="preserve">
+    <value>二进制</value>
+  </data>
+  <data name="Barcode_Composite_None" xml:space="preserve">
+    <value>无</value>
+  </data>
+  <data name="Barcode_DataBarLimited_Indicator" xml:space="preserve">
+    <value>GS1 DataBar Limited 只编码以 0 或 1 开头的 GTIN-14。</value>
+  </data>
+  <data name="Barcode_DataBar_Ean13Composite" xml:space="preserve">
+    <value>EAN-13（复合码）</value>
+  </data>
+  <data name="Barcode_DataBar_Ean8Composite" xml:space="preserve">
+    <value>EAN-8（复合码）</value>
+  </data>
+  <data name="Barcode_DataBar_Expanded" xml:space="preserve">
+    <value>GS1 DataBar 扩展式</value>
+  </data>
+  <data name="Barcode_DataBar_ExpandedStacked" xml:space="preserve">
+    <value>GS1 DataBar 扩展层叠式</value>
+  </data>
+  <data name="Barcode_DataBar_Gs1128CompositeA" xml:space="preserve">
+    <value>GS1-128 带 CC-A/B</value>
+  </data>
+  <data name="Barcode_DataBar_Gs1128CompositeC" xml:space="preserve">
+    <value>GS1-128 带 CC-C</value>
+  </data>
+  <data name="Barcode_DataBar_Limited" xml:space="preserve">
+    <value>GS1 DataBar 限定式</value>
+  </data>
+  <data name="Barcode_DataBar_Omni" xml:space="preserve">
+    <value>GS1 DataBar 全向</value>
+  </data>
+  <data name="Barcode_DataBar_Stacked" xml:space="preserve">
+    <value>GS1 DataBar 层叠</value>
+  </data>
+  <data name="Barcode_DataBar_StackedOmni" xml:space="preserve">
+    <value>GS1 DataBar 全向层叠</value>
+  </data>
+  <data name="Barcode_DataBar_Truncated" xml:space="preserve">
+    <value>GS1 DataBar 截短</value>
+  </data>
+  <data name="Barcode_DataBar_UpcAComposite" xml:space="preserve">
+    <value>UPC-A（复合码）</value>
+  </data>
+  <data name="Barcode_DataBar_UpcEComposite" xml:space="preserve">
+    <value>UPC-E（复合码）</value>
+  </data>
+  <data name="Barcode_DataMatrix_Size" xml:space="preserve">
+    <value>此形状的 Data Matrix 没有 {0} × {1} 格式。</value>
+  </data>
+  <data name="Barcode_Date_Mmddyy" xml:space="preserve">
+    <value>MMDDYY</value>
+  </data>
+  <data name="Barcode_Date_Mmyy" xml:space="preserve">
+    <value>MMYY</value>
+  </data>
+  <data name="Barcode_Date_Yyjjj" xml:space="preserve">
+    <value>YYDDD（儒略日）</value>
+  </data>
+  <data name="Barcode_Date_Yyjjjhh" xml:space="preserve">
+    <value>YYDDDHH（儒略日）</value>
+  </data>
+  <data name="Barcode_Date_Yymmdd" xml:space="preserve">
+    <value>YYMMDD</value>
+  </data>
+  <data name="Barcode_Date_Yymmddhh" xml:space="preserve">
+    <value>YYMMDDHH</value>
+  </data>
+  <data name="Barcode_Date_Yyyymmdd" xml:space="preserve">
+    <value>YYYYMMDD</value>
+  </data>
+  <data name="Barcode_DigitalLink_PrimaryKey" xml:space="preserve">
+    <value>GS1 Digital Link 需要且只需要一个主键（例如 GTIN (01)、SSCC (00)、GLN (414)）。</value>
+  </data>
+  <data name="Barcode_DigitalLink_Qualifier" xml:space="preserve">
+    <value>应用标识符 ({0}) 在此位置不是 ({1}) 的键限定符；应放在查询中 (?{0}=…)。</value>
+  </data>
+  <data name="Barcode_DigitalLink_Uri" xml:space="preserve">
+    <value>内容不是有效的 GS1 Digital Link URI（https://域名/AI/值/…）。</value>
+  </data>
+  <data name="Barcode_Encoding_Alphanumeric" xml:space="preserve">
+    <value>字母数字</value>
+  </data>
+  <data name="Barcode_Encoding_Byte" xml:space="preserve">
+    <value>字节</value>
+  </data>
+  <data name="Barcode_Encoding_Kanji" xml:space="preserve">
+    <value>汉字（Kanji）</value>
+  </data>
+  <data name="Barcode_Encoding_Numeric" xml:space="preserve">
+    <value>数字</value>
+  </data>
+  <data name="Barcode_Encoding_Text" xml:space="preserve">
+    <value>文本</value>
+  </data>
+  <data name="Barcode_Gs1_Add" xml:space="preserve">
+    <value>添加</value>
+  </data>
+  <data name="Barcode_Gs1_Ai" xml:space="preserve">
+    <value>应用标识符 {0}</value>
+  </data>
+  <data name="Barcode_Gs1_AutoCheckDigit" xml:space="preserve">
+    <value>计算校验位</value>
+  </data>
+  <data name="Barcode_Gs1_DigitalLinkBase" xml:space="preserve">
+    <value>基础 URI</value>
+  </data>
+  <data name="Barcode_Gs1_Hint" xml:space="preserve">
+    <value>每个值都是固定文本或数据源 {0}。固定值会检查长度、校验位、日期和字符集 82。</value>
+  </data>
+  <data name="Barcode_Gs1_LeftBracket" xml:space="preserve">
+    <value>左括号（人眼可读文字）</value>
+  </data>
+  <data name="Barcode_Gs1_Multiplier" xml:space="preserve">
+    <value>乘数</value>
+  </data>
+  <data name="Barcode_Gs1_NoMultiplier" xml:space="preserve">
+    <value>无</value>
+  </data>
+  <data name="Barcode_Gs1_NotBracketed" xml:space="preserve">
+    <value>内容不是括号中的应用标识符列表（例如数据源或 URI）。</value>
+  </data>
+  <data name="Barcode_Gs1_Output" xml:space="preserve">
+    <value>输出</value>
+  </data>
+  <data name="Barcode_Gs1_OutputBracketed" xml:space="preserve">
+    <value>带括号</value>
+  </data>
+  <data name="Barcode_Gs1_OutputDigitalLink" xml:space="preserve">
+    <value>GS1 Digital Link（URI）</value>
+  </data>
+  <data name="Barcode_Gs1_OutputRaw" xml:space="preserve">
+    <value>无格式（FNC1 作分隔符）</value>
+  </data>
+  <data name="Barcode_Gs1_Remove" xml:space="preserve">
+    <value>删除</value>
+  </data>
+  <data name="Barcode_Gs1_RightBracket" xml:space="preserve">
+    <value>右括号（人眼可读文字）</value>
+  </data>
+  <data name="Barcode_Gs1_Source" xml:space="preserve">
+    <value>数据源</value>
+  </data>
+  <data name="Barcode_Gs1_Start" xml:space="preserve">
+    <value>使用助手重新构建</value>
+  </data>
+  <data name="Barcode_Gs1_Value" xml:space="preserve">
+    <value>值 {0}</value>
+  </data>
+  <data name="Barcode_Gs1_ValueBrackets" xml:space="preserve">
+    <value>值中不允许使用括号（括号用于分隔应用标识符）。</value>
+  </data>
+  <data name="Barcode_Hibc_Concatenated" xml:space="preserve">
+    <value>连接</value>
+  </data>
+  <data name="Barcode_Hibc_DateField" xml:space="preserve">
+    <value>日期（例如有效期）</value>
+  </data>
+  <data name="Barcode_Hibc_DateFormat" xml:space="preserve">
+    <value>日期格式</value>
+  </data>
+  <data name="Barcode_Hibc_FormatDollar" xml:space="preserve">
+    <value>+$（批次）</value>
+  </data>
+  <data name="Barcode_Hibc_FormatDollarDollar" xml:space="preserve">
+    <value>+$$（日期和批次）</value>
+  </data>
+  <data name="Barcode_Hibc_FormatDollarDollarPlus" xml:space="preserve">
+    <value>+$$+（日期和序列号）</value>
+  </data>
+  <data name="Barcode_Hibc_FormatDollarPlus" xml:space="preserve">
+    <value>+$+（序列号）</value>
+  </data>
+  <data name="Barcode_Hibc_FormatPlus" xml:space="preserve">
+    <value>+（日期）</value>
+  </data>
+  <data name="Barcode_Hibc_LabelerField" xml:space="preserve">
+    <value>厂商代码（LIC）</value>
+  </data>
+  <data name="Barcode_Hibc_LotField" xml:space="preserve">
+    <value>批次</value>
+  </data>
+  <data name="Barcode_Hibc_Mode" xml:space="preserve">
+    <value>模式</value>
+  </data>
+  <data name="Barcode_Hibc_Primary" xml:space="preserve">
+    <value>主数据</value>
+  </data>
+  <data name="Barcode_Hibc_PrimaryField" xml:space="preserve">
+    <value>主函数（用于单独的次码）</value>
+  </data>
+  <data name="Barcode_Hibc_ProductField" xml:space="preserve">
+    <value>产品号或目录号</value>
+  </data>
+  <data name="Barcode_Hibc_ProductionField" xml:space="preserve">
+    <value>生产日期（YYYYMMDD，2.6 起）</value>
+  </data>
+  <data name="Barcode_Hibc_QuantityField" xml:space="preserve">
+    <value>数量</value>
+  </data>
+  <data name="Barcode_Hibc_Secondary" xml:space="preserve">
+    <value>次数据</value>
+  </data>
+  <data name="Barcode_Hibc_SecondaryFormat" xml:space="preserve">
+    <value>次数据格式</value>
+  </data>
+  <data name="Barcode_Hibc_SerialField" xml:space="preserve">
+    <value>序列号</value>
+  </data>
+  <data name="Barcode_Hibc_UnitField" xml:space="preserve">
+    <value>计量单位</value>
+  </data>
+  <data name="Barcode_Hibc_Version" xml:space="preserve">
+    <value>版本</value>
+  </data>
+  <data name="Barcode_Hibc_VersionNone" xml:space="preserve">
+    <value>无版本规则</value>
+  </data>
+  <data name="Barcode_Hri_FloatingAbove" xml:space="preserve">
+    <value>浮动在上方</value>
+  </data>
+  <data name="Barcode_Hri_FloatingBelow" xml:space="preserve">
+    <value>浮动在下方</value>
+  </data>
+  <data name="Barcode_Imb_BarcodeId" xml:space="preserve">
+    <value>条码 ID（2 位）</value>
+  </data>
+  <data name="Barcode_Imb_Data" xml:space="preserve">
+    <value>Intelligent Mail 需要 20 位跟踪码（第二位为 0–4）和 0、5、9 或 11 位的邮政编码。</value>
+  </data>
+  <data name="Barcode_Imb_MailerId" xml:space="preserve">
+    <value>邮寄者 ID（6 或 9 位）</value>
+  </data>
+  <data name="Barcode_Imb_Routing" xml:space="preserve">
+    <value>路由码（0、5、9 或 11 位）</value>
+  </data>
+  <data name="Barcode_Imb_Serial" xml:space="preserve">
+    <value>序列号（9 或 6 位）</value>
+  </data>
+  <data name="Barcode_Imb_ServiceType" xml:space="preserve">
+    <value>服务类型（3 位）</value>
+  </data>
+  <data name="Barcode_Key_Length" xml:space="preserve">
+    <value>内容需要 {0} 位数字（补充校验位）或 {1} 位数字（检查校验位），而不是 {2} 位。</value>
+  </data>
+  <data name="Barcode_MaxiCode_Country" xml:space="preserve">
+    <value>国家代码为三位数字（ISO 3166，例如 840）。</value>
+  </data>
+  <data name="Barcode_MaxiCode_Postal" xml:space="preserve">
+    <value>邮政编码与所选的邮政编码类型不符。</value>
+  </data>
+  <data name="Barcode_MaxiCode_Service" xml:space="preserve">
+    <value>服务等级为三位数字。</value>
+  </data>
+  <data name="Barcode_MaxiCode_Structure" xml:space="preserve">
+    <value>MaxiCode 模式 2 和 3 需要用 GS 分隔的邮政编码、国家代码和服务等级，可在报头 [)&gt; RS 01 GS yy 之后。</value>
+  </data>
+  <data name="Barcode_MaxiMode_2" xml:space="preserve">
+    <value>2 – 结构化，数字邮政编码</value>
+  </data>
+  <data name="Barcode_MaxiMode_3" xml:space="preserve">
+    <value>3 – 结构化，字母数字邮政编码</value>
+  </data>
+  <data name="Barcode_MaxiMode_4" xml:space="preserve">
+    <value>4 – 标准</value>
+  </data>
+  <data name="Barcode_MaxiMode_5" xml:space="preserve">
+    <value>5 – 增强纠错</value>
+  </data>
+  <data name="Barcode_MaxiMode_6" xml:space="preserve">
+    <value>6 – 阅读器编程</value>
+  </data>
+  <data name="Barcode_Maxi_Account" xml:space="preserve">
+    <value>发货人账号</value>
+  </data>
+  <data name="Barcode_Maxi_Address" xml:space="preserve">
+    <value>收件人地址</value>
+  </data>
+  <data name="Barcode_Maxi_AddressValidation" xml:space="preserve">
+    <value>地址验证（Y/N）</value>
+  </data>
+  <data name="Barcode_Maxi_City" xml:space="preserve">
+    <value>收件人城市</value>
+  </data>
+  <data name="Barcode_Maxi_Country" xml:space="preserve">
+    <value>国家代码（ISO 3166）</value>
+  </data>
+  <data name="Barcode_Maxi_Header" xml:space="preserve">
+    <value>运输数据格式头</value>
+  </data>
+  <data name="Barcode_Maxi_PackageOf" xml:space="preserve">
+    <value>包裹 x / y</value>
+  </data>
+  <data name="Barcode_Maxi_PickupDay" xml:space="preserve">
+    <value>取件儒略日</value>
+  </data>
+  <data name="Barcode_Maxi_Postal" xml:space="preserve">
+    <value>收件人邮政编码</value>
+  </data>
+  <data name="Barcode_Maxi_Postal5" xml:space="preserve">
+    <value>5 位数字</value>
+  </data>
+  <data name="Barcode_Maxi_Postal5Plus4" xml:space="preserve">
+    <value>5 + 4 位数字</value>
+  </data>
+  <data name="Barcode_Maxi_Postal5or9" xml:space="preserve">
+    <value>5 或 9 位数字</value>
+  </data>
+  <data name="Barcode_Maxi_Postal6" xml:space="preserve">
+    <value>6 个字母数字字符</value>
+  </data>
+  <data name="Barcode_Maxi_Postal9" xml:space="preserve">
+    <value>9 位数字</value>
+  </data>
+  <data name="Barcode_Maxi_PostalExtension" xml:space="preserve">
+    <value>四位邮政编码扩展</value>
+  </data>
+  <data name="Barcode_Maxi_PostalType" xml:space="preserve">
+    <value>邮政编码类型</value>
+  </data>
+  <data name="Barcode_Maxi_Rules" xml:space="preserve">
+    <value>邮政编码、国家和服务等级构成主消息；其他字段用 GS 分隔。</value>
+  </data>
+  <data name="Barcode_Maxi_Scac" xml:space="preserve">
+    <value>SCAC</value>
+  </data>
+  <data name="Barcode_Maxi_Service" xml:space="preserve">
+    <value>服务等级</value>
+  </data>
+  <data name="Barcode_Maxi_ShipmentId" xml:space="preserve">
+    <value>货件 ID</value>
+  </data>
+  <data name="Barcode_Maxi_State" xml:space="preserve">
+    <value>收件人州</value>
+  </data>
+  <data name="Barcode_Maxi_Tracking" xml:space="preserve">
+    <value>跟踪号</value>
+  </data>
+  <data name="Barcode_Maxi_Weight" xml:space="preserve">
+    <value>包裹重量</value>
+  </data>
+  <data name="Barcode_Mh10_Identifier_Field" xml:space="preserve">
+    <value>数据标识符 {0}</value>
+  </data>
+  <data name="Barcode_Mh10_Numeric" xml:space="preserve">
+    <value>数据标识符 {0} 只能包含数字。</value>
+  </data>
+  <data name="Barcode_Mh10_ShortTitles" xml:space="preserve">
+    <value>短标题</value>
+  </data>
+  <data name="Barcode_MicroPdf_Rows" xml:space="preserve">
+    <value>使用此内容无法生成 MicroPDF417 {0}×{1}（结果为 {0}×{2}）。</value>
+  </data>
+  <data name="Barcode_MicroPdf_Version" xml:space="preserve">
+    <value>“{0}”不是 MicroPDF417 尺寸（列×行，例如 2x11）。</value>
+  </data>
+  <data name="Barcode_MicroQr_Version" xml:space="preserve">
+    <value>Micro QR 的版本为 M1 到 M4（1 到 4），而不是 {0}。</value>
+  </data>
+  <data name="Barcode_Msi_Mod11Ten" xml:space="preserve">
+    <value>此内容的模 11 校验位将为 10，MSI 无法编码；请选择其他校验位方法。</value>
+  </data>
+  <data name="Barcode_Pdf417_Rows" xml:space="preserve">
+    <value>使用此内容和列数无法生成 {0} 行的 PDF417（结果为 {1} 行）。</value>
+  </data>
+  <data name="Barcode_Pharmacode_Range" xml:space="preserve">
+    <value>Pharmacode 是 {0} 到 {1} 之间的数字。</value>
+  </data>
+  <data name="Barcode_Plessey_Character" xml:space="preserve">
+    <value>Plessey 只编码 0–9 和 A–F；不允许“{0}”。</value>
+  </data>
+  <data name="Barcode_Postal_Length" xml:space="preserve">
+    <value>此邮政条码需要 {0} 位数字（不含校验位），而不是 {1} 位。</value>
+  </data>
+  <data name="Barcode_Props_ActualRatio" xml:space="preserve">
+    <value>实际比例 {0} : 1（窄 {1}，宽 {2} 点）</value>
+  </data>
+  <data name="Barcode_Props_AddOn" xml:space="preserve">
+    <value>附加码</value>
+  </data>
+  <data name="Barcode_Props_Algorithm" xml:space="preserve">
+    <value>方法</value>
+  </data>
+  <data name="Barcode_Props_Allowed" xml:space="preserve">
+    <value>允许的字符</value>
+  </data>
+  <data name="Barcode_Props_AutoScale" xml:space="preserve">
+    <value>字体随条码缩放</value>
+  </data>
+  <data name="Barcode_Props_AztecAppendCount" xml:space="preserve">
+    <value>结构化追加：符号数量</value>
+  </data>
+  <data name="Barcode_Props_AztecErrorCorrection" xml:space="preserve">
+    <value>纠错</value>
+  </data>
+  <data name="Barcode_Props_AztecFormat" xml:space="preserve">
+    <value>格式</value>
+  </data>
+  <data name="Barcode_Props_AztecLayers" xml:space="preserve">
+    <value>数据层</value>
+  </data>
+  <data name="Barcode_Props_AztecMenu" xml:space="preserve">
+    <value>菜单符号</value>
+  </data>
+  <data name="Barcode_Props_BearerBar" xml:space="preserve">
+    <value>支撑条</value>
+  </data>
+  <data name="Barcode_Props_BearerThickness" xml:space="preserve">
+    <value>厚度（× 模块）</value>
+  </data>
+  <data name="Barcode_Props_CheckDigitInText" xml:space="preserve">
+    <value>在人眼可读文字中显示校验位</value>
+  </data>
+  <data name="Barcode_Props_CheckDigitInclude" xml:space="preserve">
+    <value>包含校验位</value>
+  </data>
+  <data name="Barcode_Props_CheckDigitMode" xml:space="preserve">
+    <value>校验位</value>
+  </data>
+  <data name="Barcode_Props_Code128ManualHint" xml:space="preserve">
+    <value>&gt;9、&gt;: 和 &gt;; 启动字符集 A、B 或 C；&gt;5、&gt;6、&gt;7 切换到 C、B、A；&gt;8 为 FNC1，&gt;3 为 FNC2，&gt;2 为 FNC3，&gt;4 为 Shift；&gt;0 为“&gt;”，&gt;&lt; 为“^”，&gt;= 为“~”，&gt;1 为 DEL。在字符集 A 和 C 中，每个字符是一对数字（A：符号值，例如 33 = “A”），与 ZPL ^BC 相同。</value>
+  </data>
+  <data name="Barcode_Props_Code128Mode" xml:space="preserve">
+    <value>编码模式</value>
+  </data>
+  <data name="Barcode_Props_CodePage" xml:space="preserve">
+    <value>代码页</value>
+  </data>
+  <data name="Barcode_Props_Columns" xml:space="preserve">
+    <value>列</value>
+  </data>
+  <data name="Barcode_Props_Compaction" xml:space="preserve">
+    <value>压缩方式</value>
+  </data>
+  <data name="Barcode_Props_Composite" xml:space="preserve">
+    <value>二维组件（复合码）</value>
+  </data>
+  <data name="Barcode_Props_CompositeHint" xml:space="preserve">
+    <value>此版本尚不打印二维组件（CC-A/B/C）。</value>
+  </data>
+  <data name="Barcode_Props_CustomCharacters" xml:space="preserve">
+    <value>字符集</value>
+  </data>
+  <data name="Barcode_Props_CustomFont" xml:space="preserve">
+    <value>自定义字体（以图形打印）</value>
+  </data>
+  <data name="Barcode_Props_DataBarType" xml:space="preserve">
+    <value>变体</value>
+  </data>
+  <data name="Barcode_Props_DescenderBars" xml:space="preserve">
+    <value>加长保护条</value>
+  </data>
+  <data name="Barcode_Props_Emulation" xml:space="preserve">
+    <value>Code 128 仿真</value>
+  </data>
+  <data name="Barcode_Props_Encoding" xml:space="preserve">
+    <value>编码</value>
+  </data>
+  <data name="Barcode_Props_FixedLength" xml:space="preserve">
+    <value>固定长度（= 最大长度）</value>
+  </data>
+  <data name="Barcode_Props_Gs1AsciiHint" xml:space="preserve">
+    <value>GS1 Data Matrix 始终使用 ASCII 编码。</value>
+  </data>
+  <data name="Barcode_Props_HriAlignment" xml:space="preserve">
+    <value>对齐</value>
+  </data>
+  <data name="Barcode_Props_InterCharacterGap" xml:space="preserve">
+    <value>字符间距（× 模块）</value>
+  </data>
+  <data name="Barcode_Props_MacroCharacters" xml:space="preserve">
+    <value>替换宏字符</value>
+  </data>
+  <data name="Barcode_Props_Mask" xml:space="preserve">
+    <value>内容掩码</value>
+  </data>
+  <data name="Barcode_Props_MaskCharacter" xml:space="preserve">
+    <value>掩码字符</value>
+  </data>
+  <data name="Barcode_Props_MaskCharacterError" xml:space="preserve">
+    <value>掩码字符必须正好是一个字符。</value>
+  </data>
+  <data name="Barcode_Props_MaskHint" xml:space="preserve">
+    <value>每个掩码字符依次被内容中的下一个字符替换，其余保持不变：内容 AD951，掩码 **C - **/*/ → ADC - 95/1/。</value>
+  </data>
+  <data name="Barcode_Props_MaxLength" xml:space="preserve">
+    <value>最大长度</value>
+  </data>
+  <data name="Barcode_Props_MaxiCodeMode" xml:space="preserve">
+    <value>模式</value>
+  </data>
+  <data name="Barcode_Props_MaxiCodeSize" xml:space="preserve">
+    <value>MaxiCode 尺寸固定（28.14 × 26.91 mm）。</value>
+  </data>
+  <data name="Barcode_Props_MinLength" xml:space="preserve">
+    <value>最小长度</value>
+  </data>
+  <data name="Barcode_Props_MirrorHorizontal" xml:space="preserve">
+    <value>水平镜像</value>
+  </data>
+  <data name="Barcode_Props_MirrorVertical" xml:space="preserve">
+    <value>垂直镜像</value>
+  </data>
+  <data name="Barcode_Props_ModuleInfo" xml:space="preserve">
+    <value>= {0} mm · {1} mil（{2} dpi）</value>
+  </data>
+  <data name="Barcode_Props_PrintElement" xml:space="preserve">
+    <value>使用打印机的条码命令打印。</value>
+  </data>
+  <data name="Barcode_Props_PrintGraphic" xml:space="preserve">
+    <value>以图形方式打印（{0}）。</value>
+  </data>
+  <data name="Barcode_Props_QuietZoneMarkers" xml:space="preserve">
+    <value>显示空白区标记 &lt; &gt;</value>
+  </data>
+  <data name="Barcode_Props_QuietZones" xml:space="preserve">
+    <value>空白区</value>
+  </data>
+  <data name="Barcode_Props_ReaderInit" xml:space="preserve">
+    <value>阅读器初始化</value>
+  </data>
+  <data name="Barcode_Props_RowHeight" xml:space="preserve">
+    <value>行高（× 模块）</value>
+  </data>
+  <data name="Barcode_Props_Rows" xml:space="preserve">
+    <value>行</value>
+  </data>
+  <data name="Barcode_Props_Security" xml:space="preserve">
+    <value>安全级别</value>
+  </data>
+  <data name="Barcode_Props_Segments" xml:space="preserve">
+    <value>每行段数</value>
+  </data>
+  <data name="Barcode_Props_Shape" xml:space="preserve">
+    <value>形状</value>
+  </data>
+  <data name="Barcode_Props_Size" xml:space="preserve">
+    <value>尺寸</value>
+  </data>
+  <data name="Barcode_Props_SpaceCorrection" xml:space="preserve">
+    <value>间隙修正</value>
+  </data>
+  <data name="Barcode_Props_StartStop" xml:space="preserve">
+    <value>显示起始/终止符 (*)</value>
+  </data>
+  <data name="Barcode_Props_TildeEscapes" xml:space="preserve">
+    <value>解析波浪号序列（~d065、~x41、~e000026）</value>
+  </data>
+  <data name="Barcode_Props_Truncated" xml:space="preserve">
+    <value>截短</value>
+  </data>
+  <data name="Barcode_Props_UpcNumberSystem" xml:space="preserve">
+    <value>数字系统</value>
+  </data>
+  <data name="Barcode_Props_Version" xml:space="preserve">
+    <value>版本</value>
+  </data>
+  <data name="Barcode_Qr_EncodingCharacter" xml:space="preserve">
+    <value>“{0}”不符合所选的 QR 编码。</value>
+  </data>
+  <data name="Barcode_Royal_Character" xml:space="preserve">
+    <value>此邮政条码只编码数字和大写字母 A–Z；不允许“{0}”。</value>
+  </data>
+  <data name="Barcode_Rules_Character" xml:space="preserve">
+    <value>对象的内容规则不允许“{0}”。</value>
+  </data>
+  <data name="Barcode_Rules_FixedLength" xml:space="preserve">
+    <value>内容必须正好有 {0} 个字符，而不是 {1} 个。</value>
+  </data>
+  <data name="Barcode_Rules_MaxLength" xml:space="preserve">
+    <value>内容最多只能有 {0} 个字符，而不是 {1} 个。</value>
+  </data>
+  <data name="Barcode_Rules_MinLength" xml:space="preserve">
+    <value>内容至少需要 {0} 个字符，而不是 {1} 个。</value>
+  </data>
+  <data name="Barcode_Shape_Dmre" xml:space="preserve">
+    <value>扩展矩形（DMRE）</value>
+  </data>
+  <data name="Barcode_Shape_Rectangle" xml:space="preserve">
+    <value>矩形</value>
+  </data>
+  <data name="Barcode_Shape_Square" xml:space="preserve">
+    <value>正方形</value>
+  </data>
+  <data name="Barcode_Size_ColumnsRows" xml:space="preserve">
+    <value>{0} 列 × {1} 行</value>
+  </data>
+  <data name="Barcode_Size_RowsColumns" xml:space="preserve">
+    <value>{0} × {1}</value>
+  </data>
+  <data name="Barcode_Structured_Card" xml:space="preserve">
+    <value>{0} – 函数“{1}”</value>
+  </data>
+  <data name="Barcode_Structured_Gs1" xml:space="preserve">
+    <value>创建 GS1 函数</value>
+  </data>
+  <data name="Barcode_Structured_Hibc" xml:space="preserve">
+    <value>创建 HIBC 函数</value>
+  </data>
+  <data name="Barcode_Structured_Hint" xml:space="preserve">
+    <value>结构化内容作为标签的函数（数据源）创建；条码以 {0} 使用它。</value>
+  </data>
+  <data name="Barcode_Structured_Imb" xml:space="preserve">
+    <value>创建 Intelligent Mail 内容</value>
+  </data>
+  <data name="Barcode_Structured_MaxiCode" xml:space="preserve">
+    <value>创建 MaxiCode 内容</value>
+  </data>
+  <data name="Barcode_Structured_Mh10" xml:space="preserve">
+    <value>创建 ANSI MH10.8.2 函数</value>
+  </data>
+  <data name="Barcode_Structured_Preview" xml:space="preserve">
+    <value>结果：{0}</value>
+  </data>
+  <data name="Barcode_Structured_Structured" xml:space="preserve">
+    <value>结构化字段</value>
+  </data>
+  <data name="Barcode_Structured_Tds" xml:space="preserve">
+    <value>创建传输数据语法（ISO/IEC 15434）</value>
+  </data>
+  <data name="Barcode_Structured_Unstructured" xml:space="preserve">
+    <value>非结构化数据</value>
+  </data>
+  <data name="Barcode_TdsFormat_Asn" xml:space="preserve">
+    <value>ASN</value>
+  </data>
+  <data name="Barcode_TdsFormat_Binary" xml:space="preserve">
+    <value>二进制数据</value>
+  </data>
+  <data name="Barcode_TdsFormat_Cii" xml:space="preserve">
+    <value>CII 语法</value>
+  </data>
+  <data name="Barcode_TdsFormat_CompleteEdi" xml:space="preserve">
+    <value>完整 EDI 报文</value>
+  </data>
+  <data name="Barcode_TdsFormat_Edifact" xml:space="preserve">
+    <value>UN/EDIFACT 段</value>
+  </data>
+  <data name="Barcode_TdsFormat_FreeText" xml:space="preserve">
+    <value>自由文本</value>
+  </data>
+  <data name="Barcode_TdsFormat_Gs1" xml:space="preserve">
+    <value>GS1 应用标识符</value>
+  </data>
+  <data name="Barcode_TdsFormat_Mh10" xml:space="preserve">
+    <value>ASC MH10 数据标识符</value>
+  </data>
+  <data name="Barcode_TdsFormat_Reserved" xml:space="preserve">
+    <value>保留</value>
+  </data>
+  <data name="Barcode_TdsFormat_Tei" xml:space="preserve">
+    <value>文本元素标识符</value>
+  </data>
+  <data name="Barcode_TdsFormat_Transportation" xml:space="preserve">
+    <value>运输</value>
+  </data>
+  <data name="Barcode_TdsFormat_X12" xml:space="preserve">
+    <value>ASC X12 段</value>
+  </data>
+  <data name="Barcode_Tds_AddBlock" xml:space="preserve">
+    <value>添加块</value>
+  </data>
+  <data name="Barcode_Tds_Block" xml:space="preserve">
+    <value>格式块 {0}</value>
+  </data>
+  <data name="Barcode_Tds_Bytes" xml:space="preserve">
+    <value>字节数</value>
+  </data>
+  <data name="Barcode_Tds_Compression" xml:space="preserve">
+    <value>压缩</value>
+  </data>
+  <data name="Barcode_Tds_DataType" xml:space="preserve">
+    <value>数据类型</value>
+  </data>
+  <data name="Barcode_Tds_Edition" xml:space="preserve">
+    <value>版次</value>
+  </data>
+  <data name="Barcode_Tds_Elements" xml:space="preserve">
+    <value>块 {0} 的数据元素（每行一个）</value>
+  </data>
+  <data name="Barcode_Tds_Envelope" xml:space="preserve">
+    <value>内容以“[)&gt;”开头，但不是符合 ISO/IEC 15434 的有效消息（[)&gt; RS、以 RS 结尾的格式块、最后为 EOT）。</value>
+  </data>
+  <data name="Barcode_Tds_NoBlocks" xml:space="preserve">
+    <value>传输数据语法至少需要一个格式块。</value>
+  </data>
+  <data name="Barcode_Tds_Release" xml:space="preserve">
+    <value>发布</value>
+  </data>
+  <data name="Barcode_Tds_RemoveBlock" xml:space="preserve">
+    <value>删除块</value>
+  </data>
+  <data name="Barcode_Tds_Version" xml:space="preserve">
+    <value>版本</value>
+  </data>
+  <data name="Barcode_Tilde_EciPosition" xml:space="preserve">
+    <value>“~e”（ECI）只允许出现在内容开头。</value>
+  </data>
+  <data name="Barcode_Tilde_Invalid" xml:space="preserve">
+    <value>“{0}”不是有效的波浪号序列（~dNNN、~xHH、~eNNNNNN 或 ~~）。</value>
+  </data>
+  <data name="Barcode_UpcNumberSystem_Content" xml:space="preserve">
+    <value>根据内容</value>
+  </data>
+  <data name="Barcode_Fnc_NotAllowed" xml:space="preserve">
+    <value>条码类型 {1} 中不允许使用功能字符 FNC{0}。</value>
+  </data>
+  <data name="Barcode_Fnc_Gs1Raw" xml:space="preserve">
+    <value>FNC1 之后的 GS1 数据无法拆分为应用标识符。请写成 (01)… 的形式，或用 &lt;FNC1&gt; 分隔可变长度的数据。</value>
+  </data>
+  <data name="Barcode_Code128Manual_PairsA" xml:space="preserve">
+    <value>字符集 A（手动编码）要求每个字符为 00–95 的一对数字（其符号值，例如 33 = “A”）；“{0}”不是。</value>
+  </data>
+</root>

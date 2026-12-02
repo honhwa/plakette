@@ -1,0 +1,11 @@
+{
+  "$comment": "Plakette: defaults for every user of this computer (values a user has not changed yet). Windows: %ProgramData%\\Plakette\\defaults.json, Linux: /etc/plakette/defaults.json, macOS: /Library/Application Support/Plakette/defaults.json. Keys as in einstellungen.json; see docs/settings.md.",
+  "Language": "de",
+  "Unit": "Millimeter",
+  "LabelsFolder": "/srv/labels",
+  "Printers": [
+    { "Id": "lager", "Name": "Warehouse", "Kind": "Network", "Address": "192.168.1.50", "Dpi": 203 }
+  ],
+  "DefaultPrinterId": "lager",
+  "CheckForUpdates": false
+}

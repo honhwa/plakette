@@ -1,0 +1,11 @@
+{
+  "formatVersion": 1,
+  "description": "Versand – Grüße",
+  "setup": { "widthMm": 101.6, "heightMm": 152.4, "dpi": 300, "media": "blackMark", "darkness": 25, "speedIps": 4, "rotate180": true, "offsetXMm": 1.5, "offsetYMm": 2 },
+  "variables": [
+    { "type": "prompt", "name": "Artikel", "description": "Nummer", "prompt": "Artikelnummer?", "defaultValue": "4711", "required": true, "maxLength": 13, "allowed": "digits" },
+    { "type": "counter", "name": "Zähler", "start": -5, "step": -2, "repeatEach": 3, "digits": 6, "promptForStart": true },
+    { "type": "datetime", "name": "MHD", "format": "yyyy-MM-dd", "offsetDays": 30 }
+  ],
+  "items": []
+}

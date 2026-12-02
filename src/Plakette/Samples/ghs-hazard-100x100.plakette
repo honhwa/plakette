@@ -1,0 +1,201 @@
+{
+  "formatVersion": 2,
+  "labels": [
+    {
+      "description": "Sample: GHS hazardous substance label 100 × 100 mm – product, signal word, hazard and precautionary statements, pictograms switched on by inputs",
+      "setup": {
+        "widthMm": 100,
+        "heightMm": 100
+      },
+      "variables": [
+        {
+          "type": "prompt",
+          "name": "Product",
+          "prompt": "Product name",
+          "defaultValue": "Isopropanol 70 %",
+          "required": true,
+          "maxLength": 40
+        },
+        {
+          "type": "prompt",
+          "name": "SignalWord",
+          "prompt": "Signal word",
+          "defaultValue": "Danger",
+          "choices": [
+            "Danger",
+            "Warning"
+          ]
+        },
+        {
+          "type": "prompt",
+          "name": "Hazards",
+          "prompt": "Hazard statements (H)",
+          "defaultValue": "H225 Highly flammable liquid and vapour. H319 Causes serious eye irritation. H336 May cause drowsiness or dizziness."
+        },
+        {
+          "type": "prompt",
+          "name": "Precautions",
+          "prompt": "Precautionary statements (P)",
+          "defaultValue": "P210 Keep away from heat and open flames. P233 Keep container tightly closed. P305+P351+P338 IF IN EYES: Rinse cautiously with water."
+        },
+        {
+          "type": "prompt",
+          "name": "Flammable",
+          "prompt": "Pictogram flame (yes/no)",
+          "defaultValue": "yes",
+          "choices": [
+            "yes",
+            "no"
+          ]
+        },
+        {
+          "type": "prompt",
+          "name": "Corrosive",
+          "prompt": "Pictogram corrosion (yes/no)",
+          "defaultValue": "no",
+          "choices": [
+            "yes",
+            "no"
+          ]
+        },
+        {
+          "type": "prompt",
+          "name": "Irritant",
+          "prompt": "Pictogram exclamation mark (yes/no)",
+          "defaultValue": "yes",
+          "choices": [
+            "yes",
+            "no"
+          ]
+        },
+        {
+          "type": "prompt",
+          "name": "Supplier",
+          "prompt": "Supplier",
+          "defaultValue": "Example Chemicals Ltd., 1 Sample Street, 12345 Sampletown, +49 123 456789"
+        }
+      ],
+      "pages": [
+        {
+          "items": [
+            {
+              "type": "rectangle",
+              "id": "6a000001",
+              "name": "Frame",
+              "x": 1,
+              "y": 1,
+              "widthMm": 98,
+              "heightMm": 98,
+              "thicknessMm": 0.8
+            },
+            {
+              "type": "text",
+              "id": "6a000002",
+              "name": "Product",
+              "x": 5,
+              "y": 4,
+              "content": "{Product}",
+              "fontHeightMm": 6
+            },
+            {
+              "type": "text",
+              "id": "6a000003",
+              "name": "Signal word",
+              "x": 5,
+              "y": 13,
+              "content": "{SignalWord}",
+              "fontHeightMm": 5
+            },
+            {
+              "type": "symbol",
+              "id": "6a000004",
+              "name": "Flame",
+              "x": 5,
+              "y": 21,
+              "library": "ghs",
+              "symbolId": "ghs02",
+              "widthMm": 22,
+              "heightMm": 22,
+              "condition": {
+                "left": "{Flammable}",
+                "right": "yes"
+              }
+            },
+            {
+              "type": "symbol",
+              "id": "6a000005",
+              "name": "Corrosion",
+              "x": 30,
+              "y": 21,
+              "library": "ghs",
+              "symbolId": "ghs05",
+              "widthMm": 22,
+              "heightMm": 22,
+              "condition": {
+                "left": "{Corrosive}",
+                "right": "yes"
+              }
+            },
+            {
+              "type": "symbol",
+              "id": "6a000006",
+              "name": "Exclamation mark",
+              "x": 55,
+              "y": 21,
+              "library": "ghs",
+              "symbolId": "ghs07",
+              "widthMm": 22,
+              "heightMm": 22,
+              "condition": {
+                "left": "{Irritant}",
+                "right": "yes"
+              }
+            },
+            {
+              "type": "textBox",
+              "id": "6a000007",
+              "name": "Hazard statements",
+              "x": 5,
+              "y": 46,
+              "content": "{Hazards}",
+              "fontHeightMm": 2.5,
+              "widthMm": 90,
+              "heightMm": 18
+            },
+            {
+              "type": "textBox",
+              "id": "6a000008",
+              "name": "Precautionary statements",
+              "x": 5,
+              "y": 65,
+              "content": "{Precautions}",
+              "fontHeightMm": 2.5,
+              "widthMm": 90,
+              "heightMm": 18
+            },
+            {
+              "type": "line",
+              "id": "6a000009",
+              "name": "Separator",
+              "x": 1,
+              "y": 85,
+              "lengthMm": 98,
+              "thicknessMm": 0.5
+            },
+            {
+              "type": "textBox",
+              "id": "6a00000a",
+              "name": "Supplier",
+              "x": 5,
+              "y": 87,
+              "content": "{Supplier}",
+              "fontHeightMm": 2.2,
+              "widthMm": 90,
+              "heightMm": 10
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

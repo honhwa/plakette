@@ -1,0 +1,76 @@
+{
+  "formatVersion": 2,
+  "labels": [
+    {
+      "description": "Sample: asset tag 50 × 25 mm with frame, inventory number and QR code",
+      "setup": {
+        "widthMm": 50,
+        "heightMm": 25
+      },
+      "variables": [
+        {
+          "type": "prompt",
+          "name": "Inventory",
+          "prompt": "Inventory number",
+          "defaultValue": "INV-2026-0042",
+          "required": true,
+          "maxLength": 20
+        }
+      ],
+      "pages": [
+        {
+          "items": [
+            {
+              "type": "rectangle",
+              "id": "5e000001",
+              "name": "Frame",
+              "x": 1,
+              "y": 1,
+              "widthMm": 48,
+              "heightMm": 23,
+              "thicknessMm": 0.5,
+              "rounding": 3
+            },
+            {
+              "type": "text",
+              "id": "5e000002",
+              "name": "Owner",
+              "x": 3,
+              "y": 3,
+              "content": "Property of",
+              "fontHeightMm": 2.5
+            },
+            {
+              "type": "text",
+              "id": "5e000003",
+              "name": "Company",
+              "x": 3,
+              "y": 7,
+              "content": "Example Ltd.",
+              "fontHeightMm": 3.5
+            },
+            {
+              "type": "text",
+              "id": "5e000004",
+              "name": "Inventory",
+              "x": 3,
+              "y": 16,
+              "content": "{Inventory}",
+              "fontHeightMm": 3
+            },
+            {
+              "type": "barcode",
+              "id": "5e000005",
+              "name": "Inventory QR",
+              "x": 33,
+              "y": 4,
+              "symbology": "qrCode",
+              "content": "{Inventory}",
+              "moduleWidthDots": 3
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

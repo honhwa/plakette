@@ -1,0 +1,823 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <!-- Chinesisch, vereinfacht (zh-Hans): maschinell vorübersetzt (Claude, 2026-11-28), Fachbegriffe nach docs/glossary.csv.
+       NOCH NICHT GEGENGELESEN – vor dem ersten öffentlichen Release liest ein Muttersprachler jede Zeile gegen.
+       Schlüssel und Platzhalter wie in der englischen Datei; LocalizationTests prüft beides. -->
+  <data name="Catalog_Unit_Cm" xml:space="preserve">
+    <value>厘米</value>
+  </data>
+  <data name="Catalog_Unit_Dots" xml:space="preserve">
+    <value>点</value>
+  </data>
+  <data name="Catalog_Unit_Pixel" xml:space="preserve">
+    <value>像素</value>
+  </data>
+  <data name="Catalog_Unit_Point" xml:space="preserve">
+    <value>磅</value>
+  </data>
+  <data name="Catalog_Unit_Mil" xml:space="preserve">
+    <value>密耳</value>
+  </data>
+  <data name="Catalog_UnitName_Millimeter" xml:space="preserve">
+    <value>毫米</value>
+  </data>
+  <data name="Catalog_UnitName_Centimeter" xml:space="preserve">
+    <value>厘米</value>
+  </data>
+  <data name="Catalog_UnitName_Inch" xml:space="preserve">
+    <value>英寸</value>
+  </data>
+  <data name="Catalog_UnitName_Dots" xml:space="preserve">
+    <value>打印机点</value>
+  </data>
+  <data name="Catalog_UnitName_Pixel" xml:space="preserve">
+    <value>屏幕像素（100%）</value>
+  </data>
+  <data name="Catalog_UnitName_Point" xml:space="preserve">
+    <value>磅（1/72 英寸）</value>
+  </data>
+  <data name="Catalog_UnitName_Mil" xml:space="preserve">
+    <value>密耳（1/1000 英寸）</value>
+  </data>
+  <data name="Catalog_Stock_Size" xml:space="preserve">
+    <value>{0} × {1} {2}</value>
+  </data>
+  <data name="Catalog_Stock_SizeAcross" xml:space="preserve">
+    <value>{0} · {1} × {2}</value>
+  </data>
+  <data name="Catalog_Error_Unreadable" xml:space="preserve">
+    <value>无法读取标签目录。</value>
+  </data>
+  <data name="Catalog_Error_NotFound" xml:space="preserve">
+    <value>目录文件“{0}”不存在。</value>
+  </data>
+  <data name="Catalog_Error_TooLarge" xml:space="preserve">
+    <value>目录文件“{0}”大于 {1} MB。</value>
+  </data>
+  <data name="Catalog_Error_ReadFailed" xml:space="preserve">
+    <value>无法读取目录文件“{0}”：{1}</value>
+  </data>
+  <data name="Catalog_Error_Broken" xml:space="preserve">
+    <value>目录文件“{0}”已损坏（第 {1} 行）。</value>
+  </data>
+  <data name="Catalog_Error_NotACatalog" xml:space="preserve">
+    <value>“{0}”不是 Plakette 标签目录。</value>
+  </data>
+  <data name="Catalog_Error_Newer" xml:space="preserve">
+    <value>目录文件“{0}”由较新版本的 Plakette 创建（版本 {1}）。</value>
+  </data>
+  <data name="Catalog_Error_TooManyEntries" xml:space="preserve">
+    <value>“{0}”的条目超过 {1} 个；其余已跳过。</value>
+  </data>
+  <data name="Catalog_Error_EntrySkipped" xml:space="preserve">
+    <value>{0}：已跳过条目“{1}”——{2}</value>
+  </data>
+  <data name="Catalog_Error_WriteFailed" xml:space="preserve">
+    <value>无法保存目录文件“{0}”：{1}</value>
+  </data>
+  <data name="Catalog_Error_IdMissing" xml:space="preserve">
+    <value>缺少标识。</value>
+  </data>
+  <data name="Catalog_Error_Size" xml:space="preserve">
+    <value>标签尺寸必须为宽 {0} … {1} 毫米、高 {2} … {3} 毫米。</value>
+  </data>
+  <data name="Catalog_Error_Across" xml:space="preserve">
+    <value>横向和纵向标签数必须为 1 … {0}。</value>
+  </data>
+  <data name="Catalog_Error_Negative" xml:space="preserve">
+    <value>边距、间距和半径不能为负数。</value>
+  </data>
+  <data name="Catalog_Error_Offset" xml:space="preserve">
+    <value>打印偏移必须为 0 … {0} 毫米。</value>
+  </data>
+  <data name="Catalog_Error_PaperSize" xml:space="preserve">
+    <value>纸张需要有效的宽度和高度。</value>
+  </data>
+  <data name="Catalog_Error_NoUserFile" xml:space="preserve">
+    <value>没有用于自定义目录条目的文件。</value>
+  </data>
+  <data name="Catalog_Error_NameTaken" xml:space="preserve">
+    <value>此系列中已存在名称“{0}”（条目“{1}”）。</value>
+  </data>
+  <data name="Catalog_Import_Exists" xml:space="preserve">
+    <value>条目“{0}”已存在，保持不变。</value>
+  </data>
+  <data name="Catalog_Family_None" xml:space="preserve">
+    <value>无系列</value>
+  </data>
+  <data name="Catalog_Family_roll" xml:space="preserve">
+    <value>卷装热敏标签（毫米）</value>
+  </data>
+  <data name="Catalog_Family_rollInch" xml:space="preserve">
+    <value>卷装热敏标签（英寸）</value>
+  </data>
+  <data name="Catalog_Family_shipping" xml:space="preserve">
+    <value>运输标签</value>
+  </data>
+  <data name="Catalog_Family_lab" xml:space="preserve">
+    <value>实验室（试管、载玻片、样品袋）</value>
+  </data>
+  <data name="Catalog_Family_shelf" xml:space="preserve">
+    <value>货架与仓库</value>
+  </data>
+  <data name="Catalog_Family_continuous" xml:space="preserve">
+    <value>连续介质</value>
+  </data>
+  <data name="Catalog_Family_receipt" xml:space="preserve">
+    <value>收据</value>
+  </data>
+  <data name="Catalog_Family_sheetA4" xml:space="preserve">
+    <value>A4 纸张</value>
+  </data>
+  <data name="Catalog_Family_sheetLetter" xml:space="preserve">
+    <value>Letter 纸张</value>
+  </data>
+  <data name="Catalog_Flag_directThermal" xml:space="preserve">
+    <value>热敏</value>
+  </data>
+  <data name="Catalog_Flag_thermalTransfer" xml:space="preserve">
+    <value>热转印</value>
+  </data>
+  <data name="Catalog_Flag_shipping" xml:space="preserve">
+    <value>运输</value>
+  </data>
+  <data name="Catalog_Flag_tube" xml:space="preserve">
+    <value>试管</value>
+  </data>
+  <data name="Catalog_Flag_freezer" xml:space="preserve">
+    <value>冷冻</value>
+  </data>
+  <data name="Catalog_Flag_slide" xml:space="preserve">
+    <value>载玻片</value>
+  </data>
+  <data name="Catalog_Flag_bag" xml:space="preserve">
+    <value>样品袋</value>
+  </data>
+  <data name="Catalog_Flag_shelf" xml:space="preserve">
+    <value>货架</value>
+  </data>
+  <data name="Catalog_Flag_receipt" xml:space="preserve">
+    <value>收据</value>
+  </data>
+  <data name="Catalog_Flag_laser" xml:space="preserve">
+    <value>激光打印机</value>
+  </data>
+  <data name="Catalog_Source_BuiltIn" xml:space="preserve">
+    <value>Plakette</value>
+  </data>
+  <data name="Catalog_Source_Company" xml:space="preserve">
+    <value>公司目录</value>
+  </data>
+  <data name="Catalog_Source_User" xml:space="preserve">
+    <value>我的条目</value>
+  </data>
+  <data name="Catalog_Check_StockMismatch" xml:space="preserve">
+    <value>标签尺寸与目录条目“{0}”不再一致。</value>
+  </data>
+  <data name="Catalog_Check_FixRevertStock" xml:space="preserve">
+    <value>恢复目录尺寸</value>
+  </data>
+  <data name="Catalog_Check_PrinterDpi" xml:space="preserve">
+    <value>标签为 {0} dpi，打印机“{1}”以 {2} dpi 打印。</value>
+  </data>
+  <data name="Catalog_Check_FixDpi" xml:space="preserve">
+    <value>将分辨率设为 {0} dpi</value>
+  </data>
+  <data name="Catalog_Check_OutsideAll" xml:space="preserve">
+    <value>对象“{0}”位于打印区域之外，不会打印。</value>
+  </data>
+  <data name="Catalog_Check_OutsidePart" xml:space="preserve">
+    <value>对象“{0}”超出打印区域，会被截断。</value>
+  </data>
+  <data name="Catalog_Check_FixMoveInside" xml:space="preserve">
+    <value>移入打印区域</value>
+  </data>
+  <data name="Catalog_Check_FontTooSmall" xml:space="preserve">
+    <value>对象“{0}”：文字高度 {1} 毫米在 {3} dpi 下仅为 {2} 点——太小无法阅读；{4} 点（{5} 毫米）起可读。</value>
+  </data>
+  <data name="Catalog_Check_FixFont" xml:space="preserve">
+    <value>将文字放大到 {0} 毫米</value>
+  </data>
+  <data name="Catalog_Check_LightColor" xml:space="preserve">
+    <value>对象“{0}”：颜色 {1} 打印为白色，在白色介质上不可见。</value>
+  </data>
+  <data name="Catalog_Check_FixBlack" xml:space="preserve">
+    <value>以黑色打印</value>
+  </data>
+  <data name="Catalog_Check_ModuleTooSmall" xml:space="preserve">
+    <value>条码“{0}”：窄条宽度 {1} 毫米（{3} dpi 下 {2} 点）低于 {4} 毫米——许多扫描器无法读取。</value>
+  </data>
+  <data name="Catalog_Check_FixModule" xml:space="preserve">
+    <value>将窄条宽度设为 {0} 点（{1} 毫米）</value>
+  </data>
+  <data name="Catalog_Check_QuietZoneEdge" xml:space="preserve">
+    <value>条码“{0}”：空白区（{1} 毫米）超出标签边缘。</value>
+  </data>
+  <data name="Catalog_Check_FixQuietZone" xml:space="preserve">
+    <value>移动使空白区完整</value>
+  </data>
+  <data name="Catalog_Check_QuietZoneObject" xml:space="preserve">
+    <value>条码“{0}”：对象“{1}”位于空白区（{2} 毫米）内。</value>
+  </data>
+  <data name="Catalog_Check_BarcodeInverted" xml:space="preserve">
+    <value>条码“{0}”反色打印（深色上的浅色条）——许多扫描器只能读取浅色背景上的深色条。</value>
+  </data>
+  <data name="Catalog_Check_FixNotInverted" xml:space="preserve">
+    <value>正常打印</value>
+  </data>
+  <data name="Catalog_Check_InverseOver" xml:space="preserve">
+    <value>条码“{0}”：“{1}”位于其上并将其反色。</value>
+  </data>
+  <data name="Catalog_Check_DarkBackground" xml:space="preserve">
+    <value>条码“{0}”位于深色区域“{1}”上——没有对比度。</value>
+  </data>
+  <data name="Catalog_Check_BarcodeOverlap" xml:space="preserve">
+    <value>条码“{0}”与条码“{1}”重叠。</value>
+  </data>
+  <data name="Catalog_Check_RecordsInvalid" xml:space="preserve">
+    <value>对象“{0}”：{2} 条记录中有 {1} 条无效（首条：记录 {3}：{4}）</value>
+  </data>
+  <data name="Catalog_Check_RecordsLimit" xml:space="preserve">
+    <value>仅检查了 {1} 条记录中的前 {0} 条。</value>
+  </data>
+  <data name="Catalog_Validate_CornerRadius" xml:space="preserve">
+    <value>标签：圆角半径（{0} 毫米）大于标签宽度或高度的一半。</value>
+  </data>
+  <data name="Catalog_Validate_PaperTooSmall" xml:space="preserve">
+    <value>标签：{0} × {1} 个标签无法放在纸张上（{2} × {3} 毫米）。</value>
+  </data>
+  <data name="Catalog_Card_Title" xml:space="preserve">
+    <value>标签模板与版式</value>
+  </data>
+  <data name="Catalog_Command_Properties" xml:space="preserve">
+    <value>标签属性…</value>
+  </data>
+  <data name="Catalog_Command_PropertiesMenu" xml:space="preserve">
+    <value>标签属性…</value>
+  </data>
+  <data name="Catalog_Command_PropertiesTip" xml:space="preserve">
+    <value>标签属性：打印机、尺寸、纸张、目录、样式、信息（双击空白处）</value>
+  </data>
+  <data name="Catalog_Command_ChooseStock" xml:space="preserve">
+    <value>从目录中选择…</value>
+  </data>
+  <data name="Catalog_Command_NewWizard" xml:space="preserve">
+    <value>使用向导新建标签…</value>
+  </data>
+  <data name="Catalog_Command_NewWizardTip" xml:space="preserve">
+    <value>使用向导新建标签：打印机、尺寸、目录、版式（Ctrl+L）</value>
+  </data>
+  <data name="Catalog_Command_Check" xml:space="preserve">
+    <value>检查</value>
+  </data>
+  <data name="Catalog_Command_CheckTip" xml:space="preserve">
+    <value>标签检查：显示在打印机或扫描器上会出错的内容</value>
+  </data>
+  <data name="Catalog_Command_Zpl" xml:space="preserve">
+    <value>ZPL</value>
+  </data>
+  <data name="Catalog_Command_ZplTip" xml:space="preserve">
+    <value>画布旁的实时 ZPL 视图</value>
+  </data>
+  <data name="Catalog_Check_Title" xml:space="preserve">
+    <value>标签检查</value>
+  </data>
+  <data name="Catalog_Check_Header" xml:space="preserve">
+    <value>标签检查：{0}</value>
+  </data>
+  <data name="Catalog_Check_None" xml:space="preserve">
+    <value>未发现问题</value>
+  </data>
+  <data name="Catalog_Check_Summary" xml:space="preserve">
+    <value>{0} 个错误，{1} 个警告</value>
+  </data>
+  <data name="Catalog_Check_Fix" xml:space="preserve">
+    <value>修复</value>
+  </data>
+  <data name="Catalog_Check_FixAll" xml:space="preserve">
+    <value>全部修复</value>
+  </data>
+  <data name="Catalog_Check_Records" xml:space="preserve">
+    <value>检查所有记录</value>
+  </data>
+  <data name="Catalog_Check_Hide" xml:space="preserve">
+    <value>隐藏</value>
+  </data>
+  <data name="Catalog_Check_Loading" xml:space="preserve">
+    <value>数据库仍在加载；请稍后再次检查记录。</value>
+  </data>
+  <data name="Catalog_Cli_Help" xml:space="preserve">
+    <value>标签检查与标签目录：
+  {0} check &lt;文件.plakette&gt; [--no-records]
+      检查标签（文字对分辨率而言太小、空白区、窄条宽度、打印区域、对比度、每条记录的内容…）。
+      退出码 0 = 无错误（列出警告），2 = 错误（使用 --strict 时警告也算），3 = 调用或文件错误。
+  {0} catalog list [搜索词]
+  {0} catalog export &lt;文件.json&gt; [--all]
+  {0} catalog import &lt;文件.json&gt; [--replace]
+      列出、导出或导入标签目录条目（自定义条目；--all = 包括内置和公司目录）。
+  德语命令：pruefen [--ohne-datensaetze]，katalog liste|export|import [--alle] [--ersetzen]。</value>
+  </data>
+  <data name="Catalog_Cli_NoFile" xml:space="preserve">
+    <value>请指定一个文件。</value>
+  </data>
+  <data name="Catalog_Cli_NoAction" xml:space="preserve">
+    <value>请指定操作：list、export 或 import。</value>
+  </data>
+  <data name="Catalog_Cli_NoFindings" xml:space="preserve">
+    <value>{0}：未发现问题。</value>
+  </data>
+  <data name="Catalog_Cli_Error" xml:space="preserve">
+    <value>错误</value>
+  </data>
+  <data name="Catalog_Cli_Warning" xml:space="preserve">
+    <value>警告</value>
+  </data>
+  <data name="Catalog_Cli_Finding" xml:space="preserve">
+    <value>{0}：{1} [{2}]</value>
+  </data>
+  <data name="Catalog_Cli_Fix" xml:space="preserve">
+    <value>修复：{0}</value>
+  </data>
+  <data name="Catalog_Cli_Entry" xml:space="preserve">
+    <value>{0}	{1}	{2}	{3}</value>
+  </data>
+  <data name="Catalog_Corner_TopLeft" xml:space="preserve">
+    <value>左上</value>
+  </data>
+  <data name="Catalog_Corner_TopRight" xml:space="preserve">
+    <value>右上</value>
+  </data>
+  <data name="Catalog_Corner_BottomLeft" xml:space="preserve">
+    <value>左下</value>
+  </data>
+  <data name="Catalog_Corner_BottomRight" xml:space="preserve">
+    <value>右下</value>
+  </data>
+  <data name="Catalog_Order_Horizontal" xml:space="preserve">
+    <value>先横向</value>
+  </data>
+  <data name="Catalog_Order_Vertical" xml:space="preserve">
+    <value>先纵向</value>
+  </data>
+  <data name="Catalog_Order_Entry" xml:space="preserve">
+    <value>{0}，从{1}开始</value>
+  </data>
+  <data name="Catalog_Dialog_Ok" xml:space="preserve">
+    <value>确定</value>
+  </data>
+  <data name="Catalog_Dialog_Cancel" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="Catalog_Dialog_Save" xml:space="preserve">
+    <value>保存</value>
+  </data>
+  <data name="Catalog_Dialog_Discard" xml:space="preserve">
+    <value>不保存</value>
+  </data>
+  <data name="Catalog_Field_Printer" xml:space="preserve">
+    <value>打印机</value>
+  </data>
+  <data name="Catalog_Field_Unit" xml:space="preserve">
+    <value>度量单位</value>
+  </data>
+  <data name="Catalog_Field_Width" xml:space="preserve">
+    <value>标签宽度</value>
+  </data>
+  <data name="Catalog_Field_Height" xml:space="preserve">
+    <value>标签高度</value>
+  </data>
+  <data name="Catalog_Field_BottomOffset" xml:space="preserve">
+    <value>底部间距</value>
+  </data>
+  <data name="Catalog_Field_MarginLeft" xml:space="preserve">
+    <value>左边距</value>
+  </data>
+  <data name="Catalog_Field_MarginTop" xml:space="preserve">
+    <value>上边距</value>
+  </data>
+  <data name="Catalog_Field_MarginRight" xml:space="preserve">
+    <value>右边距</value>
+  </data>
+  <data name="Catalog_Field_MarginBottom" xml:space="preserve">
+    <value>下边距</value>
+  </data>
+  <data name="Catalog_Field_RadiusX" xml:space="preserve">
+    <value>水平圆角半径</value>
+  </data>
+  <data name="Catalog_Field_RadiusY" xml:space="preserve">
+    <value>垂直圆角半径</value>
+  </data>
+  <data name="Catalog_Field_Columns" xml:space="preserve">
+    <value>横向标签数</value>
+  </data>
+  <data name="Catalog_Field_Rows" xml:space="preserve">
+    <value>纵向标签数</value>
+  </data>
+  <data name="Catalog_Field_GapX" xml:space="preserve">
+    <value>水平间距</value>
+  </data>
+  <data name="Catalog_Field_GapY" xml:space="preserve">
+    <value>垂直间距</value>
+  </data>
+  <data name="Catalog_Field_Order" xml:space="preserve">
+    <value>处理顺序</value>
+  </data>
+  <data name="Catalog_Field_PaperFormat" xml:space="preserve">
+    <value>纸张</value>
+  </data>
+  <data name="Catalog_Field_PaperWidth" xml:space="preserve">
+    <value>纸张宽度</value>
+  </data>
+  <data name="Catalog_Field_PaperHeight" xml:space="preserve">
+    <value>纸张高度</value>
+  </data>
+  <data name="Catalog_Field_PaperKind" xml:space="preserve">
+    <value>纸张类型</value>
+  </data>
+  <data name="Catalog_Field_Orientation" xml:space="preserve">
+    <value>方向</value>
+  </data>
+  <data name="Catalog_Field_Rotated" xml:space="preserve">
+    <value>旋转（旋转 180° 打印）</value>
+  </data>
+  <data name="Catalog_Field_PrintOffsetX" xml:space="preserve">
+    <value>打印向右偏移</value>
+  </data>
+  <data name="Catalog_Field_PrintOffsetY" xml:space="preserve">
+    <value>打印向下偏移</value>
+  </data>
+  <data name="Catalog_Field_Background" xml:space="preserve">
+    <value>背景颜色</value>
+  </data>
+  <data name="Catalog_Field_Name" xml:space="preserve">
+    <value>名称</value>
+  </data>
+  <data name="Catalog_Field_Description" xml:space="preserve">
+    <value>描述</value>
+  </data>
+  <data name="Catalog_Field_Author" xml:space="preserve">
+    <value>作者</value>
+  </data>
+  <data name="Catalog_Field_Comments" xml:space="preserve">
+    <value>备注</value>
+  </data>
+  <data name="Catalog_Field_Family" xml:space="preserve">
+    <value>材料系列</value>
+  </data>
+  <data name="Catalog_Field_Manufacturer" xml:space="preserve">
+    <value>制造商或供应商</value>
+  </data>
+  <data name="Catalog_Field_PartNumber" xml:space="preserve">
+    <value>部件号</value>
+  </data>
+  <data name="Catalog_Field_Title" xml:space="preserve">
+    <value>标题</value>
+  </data>
+  <data name="Catalog_Field_Flags" xml:space="preserve">
+    <value>特性（逗号分隔）</value>
+  </data>
+  <data name="Catalog_Field_NotANumber" xml:space="preserve">
+    <value>请输入数字。</value>
+  </data>
+  <data name="Catalog_Field_Range" xml:space="preserve">
+    <value>允许范围：{0} … {1} {2}</value>
+  </data>
+  <data name="Catalog_History_Properties" xml:space="preserve">
+    <value>更新标签属性</value>
+  </data>
+  <data name="Catalog_Info_Dimensions" xml:space="preserve">
+    <value>标签尺寸：{0}</value>
+  </data>
+  <data name="Catalog_Info_Across" xml:space="preserve">
+    <value>横向标签：{0} × {1}</value>
+  </data>
+  <data name="Catalog_Info_Gaps" xml:space="preserve">
+    <value>间距：水平 {0}，垂直 {1}</value>
+  </data>
+  <data name="Catalog_Info_Media" xml:space="preserve">
+    <value>介质：{0}</value>
+  </data>
+  <data name="Catalog_Info_Sheet" xml:space="preserve">
+    <value>纸张：{0}，{1}</value>
+  </data>
+  <data name="Catalog_Info_Roll" xml:space="preserve">
+    <value>卷装标签</value>
+  </data>
+  <data name="Catalog_Info_Radius" xml:space="preserve">
+    <value>圆角半径：{0}</value>
+  </data>
+  <data name="Catalog_Info_Dpi" xml:space="preserve">
+    <value>推荐分辨率：{0} dpi</value>
+  </data>
+  <data name="Catalog_Info_Family" xml:space="preserve">
+    <value>系列：{0}</value>
+  </data>
+  <data name="Catalog_Info_Manufacturer" xml:space="preserve">
+    <value>制造商：{0}</value>
+  </data>
+  <data name="Catalog_Info_PartNumber" xml:space="preserve">
+    <value>部件号：{0}</value>
+  </data>
+  <data name="Catalog_Info_Flags" xml:space="preserve">
+    <value>特性：{0}</value>
+  </data>
+  <data name="Catalog_Info_Title" xml:space="preserve">
+    <value>标题：{0}</value>
+  </data>
+  <data name="Catalog_Info_Description" xml:space="preserve">
+    <value>描述：{0}</value>
+  </data>
+  <data name="Catalog_Info_Author" xml:space="preserve">
+    <value>作者：{0}</value>
+  </data>
+  <data name="Catalog_Layout_Horizontal" xml:space="preserve">
+    <value>水平</value>
+  </data>
+  <data name="Catalog_Layout_Vertical" xml:space="preserve">
+    <value>垂直</value>
+  </data>
+  <data name="Catalog_Layout_Axis" xml:space="preserve">
+    <value>{0}：边距 {1} + {2} × {3} + {4} × 间距 {5} + 边距 {6} = {7} {8}</value>
+  </data>
+  <data name="Catalog_Layout_PrinterDefines" xml:space="preserve">
+    <value>此标签使用打印机的设置——旋转现在由打印机决定。</value>
+  </data>
+  <data name="Catalog_Margins_Hint" xml:space="preserve">
+    <value>在纸张上，右边距和下边距由纸张尺寸减去版式得出；在卷装上它们是固定的。</value>
+  </data>
+  <data name="Catalog_Manager_Title" xml:space="preserve">
+    <value>标签目录</value>
+  </data>
+  <data name="Catalog_Manager_New" xml:space="preserve">
+    <value>新建</value>
+  </data>
+  <data name="Catalog_Manager_FromLabel" xml:space="preserve">
+    <value>从标签创建</value>
+  </data>
+  <data name="Catalog_Manager_Duplicate" xml:space="preserve">
+    <value>复制到我的条目</value>
+  </data>
+  <data name="Catalog_Manager_Delete" xml:space="preserve">
+    <value>删除</value>
+  </data>
+  <data name="Catalog_Manager_Import" xml:space="preserve">
+    <value>导入…</value>
+  </data>
+  <data name="Catalog_Manager_Export" xml:space="preserve">
+    <value>导出…</value>
+  </data>
+  <data name="Catalog_Manager_Save" xml:space="preserve">
+    <value>保存条目</value>
+  </data>
+  <data name="Catalog_Manager_Close" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="Catalog_Manager_NewHint" xml:space="preserve">
+    <value>新条目——填写字段后保存。</value>
+  </data>
+  <data name="Catalog_Manager_CopyName" xml:space="preserve">
+    <value>{0}（副本）</value>
+  </data>
+  <data name="Catalog_Manager_Deleted" xml:space="preserve">
+    <value>已删除“{0}”。</value>
+  </data>
+  <data name="Catalog_Manager_Imported" xml:space="preserve">
+    <value>已导入：新增 {0} 个，替换 {1} 个，跳过 {2} 个。</value>
+  </data>
+  <data name="Catalog_Manager_Exported" xml:space="preserve">
+    <value>已将 {0} 个条目导出到“{1}”。</value>
+  </data>
+  <data name="Catalog_Manager_FileType" xml:space="preserve">
+    <value>标签目录</value>
+  </data>
+  <data name="Catalog_Manager_StoredHint" xml:space="preserve">
+    <value>此条目还包含打印机、背景或库存信息；这些信息会保留但不会应用。</value>
+  </data>
+  <data name="Catalog_Orientation_Portrait" xml:space="preserve">
+    <value>纵向</value>
+  </data>
+  <data name="Catalog_Orientation_Landscape" xml:space="preserve">
+    <value>横向</value>
+  </data>
+  <data name="Catalog_PageSize_Roll" xml:space="preserve">
+    <value>在标签卷上打印（页面尺寸随标签而定）</value>
+  </data>
+  <data name="Catalog_PageSize_Sheet" xml:space="preserve">
+    <value>在纸张上打印</value>
+  </data>
+  <data name="Catalog_PageSize_Stock" xml:space="preserve">
+    <value>从标签目录加载设置</value>
+  </data>
+  <data name="Catalog_PageSize_Receipt" xml:space="preserve">
+    <value>可变长度收据（连续介质）</value>
+  </data>
+  <data name="Catalog_Page_Printer" xml:space="preserve">
+    <value>打印机</value>
+  </data>
+  <data name="Catalog_Page_PageSize" xml:space="preserve">
+    <value>页面尺寸</value>
+  </data>
+  <data name="Catalog_Page_Layout" xml:space="preserve">
+    <value>页面版式</value>
+  </data>
+  <data name="Catalog_Page_Dimensions" xml:space="preserve">
+    <value>标签尺寸</value>
+  </data>
+  <data name="Catalog_Page_Paper" xml:space="preserve">
+    <value>纸张</value>
+  </data>
+  <data name="Catalog_Page_Stock" xml:space="preserve">
+    <value>目录</value>
+  </data>
+  <data name="Catalog_Page_Style" xml:space="preserve">
+    <value>样式</value>
+  </data>
+  <data name="Catalog_Page_Info" xml:space="preserve">
+    <value>信息</value>
+  </data>
+  <data name="Catalog_Page_Summary" xml:space="preserve">
+    <value>摘要</value>
+  </data>
+  <data name="Catalog_Pages" xml:space="preserve">
+    <value>页面</value>
+  </data>
+  <data name="Catalog_Paper_Custom" xml:space="preserve">
+    <value>自定义</value>
+  </data>
+  <data name="Catalog_Picker_All" xml:space="preserve">
+    <value>全部</value>
+  </data>
+  <data name="Catalog_Picker_Type" xml:space="preserve">
+    <value>目录类型</value>
+  </data>
+  <data name="Catalog_Picker_Search" xml:space="preserve">
+    <value>搜索…</value>
+  </data>
+  <data name="Catalog_Picker_SearchLabel" xml:space="preserve">
+    <value>搜索（名称、尺寸、系列、部件号…）</value>
+  </data>
+  <data name="Catalog_Picker_Tree" xml:space="preserve">
+    <value>目录条目</value>
+  </data>
+  <data name="Catalog_Picker_Info" xml:space="preserve">
+    <value>信息</value>
+  </data>
+  <data name="Catalog_Picker_NoSelection" xml:space="preserve">
+    <value>选择一个条目以查看其详细信息。</value>
+  </data>
+  <data name="Catalog_Preview_Screen" xml:space="preserve">
+    <value>屏幕版式</value>
+  </data>
+  <data name="Catalog_Preview_Printer" xml:space="preserve">
+    <value>打印机版式（出纸时的样子）</value>
+  </data>
+  <data name="Catalog_PrintCheck_Title" xml:space="preserve">
+    <value>打印前检查</value>
+  </data>
+  <data name="Catalog_PrintCheck_Text" xml:space="preserve">
+    <value>标签检查发现以下问题。请修复能修复的问题，或仍然打印。</value>
+  </data>
+  <data name="Catalog_PrintCheck_Print" xml:space="preserve">
+    <value>仍然打印</value>
+  </data>
+  <data name="Catalog_Printer_Program" xml:space="preserve">
+    <value>不固定打印机（使用“打印”页的打印机）</value>
+  </data>
+  <data name="Catalog_Printer_Entry" xml:space="preserve">
+    <value>{0}（{1} dpi）</value>
+  </data>
+  <data name="Catalog_Printer_None" xml:space="preserve">
+    <value>尚未设置打印机（“打印机”页）。仍可设计标签并稍后打印。</value>
+  </data>
+  <data name="Catalog_Props_Title" xml:space="preserve">
+    <value>标签属性</value>
+  </data>
+  <data name="Catalog_Props_PrinterText" xml:space="preserve">
+    <value>标签绑定到此打印机；使用其分辨率。</value>
+  </data>
+  <data name="Catalog_Props_AskSave" xml:space="preserve">
+    <value>您已更改标签属性。是否保存更改？</value>
+  </data>
+  <data name="Catalog_Receipt_Hint" xml:space="preserve">
+    <value>长度随内容而定；标签高度只是设计高度。</value>
+  </data>
+  <data name="Catalog_Section_Margins" xml:space="preserve">
+    <value>边距</value>
+  </data>
+  <data name="Catalog_Section_Radius" xml:space="preserve">
+    <value>圆角</value>
+  </data>
+  <data name="Catalog_Section_Across" xml:space="preserve">
+    <value>多个标签</value>
+  </data>
+  <data name="Catalog_Stock_AnyDpi" xml:space="preserve">
+    <value>任意分辨率</value>
+  </data>
+  <data name="Catalog_Stock_Apply" xml:space="preserve">
+    <value>使用此条目</value>
+  </data>
+  <data name="Catalog_Stock_Revert" xml:space="preserve">
+    <value>恢复模板尺寸</value>
+  </data>
+  <data name="Catalog_Stock_Clear" xml:space="preserve">
+    <value>与目录解除关联</value>
+  </data>
+  <data name="Catalog_Stock_SaveAs" xml:space="preserve">
+    <value>另存为我的条目</value>
+  </data>
+  <data name="Catalog_Stock_Update" xml:space="preserve">
+    <value>用标签更新我的条目</value>
+  </data>
+  <data name="Catalog_Stock_Manage" xml:space="preserve">
+    <value>管理目录…</value>
+  </data>
+  <data name="Catalog_Stock_Current" xml:space="preserve">
+    <value>标签模板：{0}</value>
+  </data>
+  <data name="Catalog_Stock_Missing" xml:space="preserve">
+    <value>此目录中没有标签模板“{0}”。</value>
+  </data>
+  <data name="Catalog_Stock_NoneChosen" xml:space="preserve">
+    <value>未选择标签模板。</value>
+  </data>
+  <data name="Catalog_Stock_Mismatch" xml:space="preserve">
+    <value>当前标签尺寸与预定义模板尺寸不再一致。</value>
+  </data>
+  <data name="Catalog_Stock_Saved" xml:space="preserve">
+    <value>已将“{0}”保存到我的条目。</value>
+  </data>
+  <data name="Catalog_Style_Text" xml:space="preserve">
+    <value>设计器中标签材料的颜色（不打印）。背景图片位于标签的“背景”卡片中。</value>
+  </data>
+  <data name="Catalog_Style_None" xml:space="preserve">
+    <value>白色（无）</value>
+  </data>
+  <data name="Catalog_Style_Invalid" xml:space="preserve">
+    <value>请以 #RRGGBB 或 #AARRGGBB 格式输入颜色。</value>
+  </data>
+  <data name="Catalog_Summary_Text" xml:space="preserve">
+    <value>请检查设置并单击“完成”。之后可在标签属性中更改所有内容。</value>
+  </data>
+  <data name="Catalog_Summary_Printer" xml:space="preserve">
+    <value>打印机：{0}，{1} dpi</value>
+  </data>
+  <data name="Catalog_Summary_Label" xml:space="preserve">
+    <value>标签：{0}，{1}</value>
+  </data>
+  <data name="Catalog_Summary_Across" xml:space="preserve">
+    <value>{0} × {1} 个标签</value>
+  </data>
+  <data name="Catalog_Summary_Sheet" xml:space="preserve">
+    <value>纸张：{0}，{1}</value>
+  </data>
+  <data name="Catalog_Summary_Roll" xml:space="preserve">
+    <value>卷装，页面 {0}</value>
+  </data>
+  <data name="Catalog_Summary_Receipt" xml:space="preserve">
+    <value>可变长度收据</value>
+  </data>
+  <data name="Catalog_Summary_Stock" xml:space="preserve">
+    <value>标签模板：{0}</value>
+  </data>
+  <data name="Catalog_Summary_Unit" xml:space="preserve">
+    <value>单位：{0}</value>
+  </data>
+  <data name="Catalog_Unit_Program" xml:space="preserve">
+    <value>与设置相同（{0}）</value>
+  </data>
+  <data name="Catalog_Wizard_Title" xml:space="preserve">
+    <value>新建标签</value>
+  </data>
+  <data name="Catalog_Wizard_PrinterText" xml:space="preserve">
+    <value>为新标签选择打印机。Plakette 会为下一个标签记住它。</value>
+  </data>
+  <data name="Catalog_Wizard_Back" xml:space="preserve">
+    <value>上一步</value>
+  </data>
+  <data name="Catalog_Wizard_Next" xml:space="preserve">
+    <value>下一步</value>
+  </data>
+  <data name="Catalog_Wizard_Finish" xml:space="preserve">
+    <value>完成</value>
+  </data>
+  <data name="Catalog_Zpl_Title" xml:space="preserve">
+    <value>ZPL</value>
+  </data>
+  <data name="Catalog_Zpl_Copy" xml:space="preserve">
+    <value>复制</value>
+  </data>
+  <data name="Catalog_Zpl_Status" xml:space="preserve">
+    <value>{0} 行，{1} 字节</value>
+  </data>
+  <data name="Catalog_Zpl_LongLine" xml:space="preserve">
+    <value>视图中已截断；该行共 {0} 个字符（“复制”会复制完整内容）。</value>
+  </data>
+  <data name="Catalog_Check_More" xml:space="preserve">
+    <value>… 另有 {0} 项结果（上方的数量包含全部）。</value>
+  </data>
+</root>

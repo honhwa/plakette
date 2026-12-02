@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Cli_Cancelled" xml:space="preserve">
+    <value>Cancelled.</value>
+  </data>
+  <data name="Cli_Error" xml:space="preserve">
+    <value>Error: {0}</value>
+  </data>
+  <data name="Cli_Help" xml:space="preserve">
+    <value>Plakette {0} – design labels and print them on label printers
+
+Usage:
+  {1}
+      start the user interface
+  {1} &lt;file.plakette&gt;
+      open a label
+  {1} --demo
+      with a demo label and a demo printer (file)
+  {1} --screenshots &lt;folder&gt; [--theme light|dark|both]
+      images of all pages, without a screen
+  {1} --print-station [file.plakette]
+      print station: choose a template, scan, print (F9) and reprint (F10)
+  {1} --read-only …
+      read-only mode for this run: print and preview, but nothing is saved
+  {1} print &lt;file.plakette&gt; [target] [options]
+      print a label; target (at most one, otherwise the default printer from the settings):
+        --printer &lt;name&gt;          a printer set up in Plakette (name or ID)
+        --network &lt;host[:port]&gt;   network printer (port 9100 if none is given)
+        --file &lt;target.zpl&gt;       write the ZPL to a file
+  {1} convert &lt;file.plakette&gt; &lt;output.zpl&gt; [options]
+      convert a label to ZPL; “-” as output writes the ZPL to stdout (without a success message)
+      with non-ASCII characters in the ZPL, prefer an output file in PowerShell: PowerShell may re-encode the bytes of “-”
+  {1} --version
+      version
+  {1} --help
+      this help
+
+Options for print and convert:
+  --quantity &lt;n&gt;            number of different labels (1–{2}, default 1); counters run across them
+  --copies &lt;n&gt;              copies of each label (1–{3}, default 1)
+  --var &lt;name&gt;=&lt;value&gt;      value of a prompt (repeatable); without it, its default value applies
+  --start &lt;counter&gt;=&lt;n&gt;     start value of a counter that asks for it when printing (repeatable)
+  --no-status-check         do not ask a network printer for its status before sending
+
+Example:
+  {1} print shipping.plakette --printer Warehouse --quantity 10 --var Customer="Sample Ltd"
+
+German and English keywords both work: drucken/print, umwandeln/convert, --drucker/--printer, --netzwerk/--network, --datei/--file, --menge/--quantity, --kopien/--copies, --hilfe/--help, hell|dunkel|beide/light|dark|both. “--quantity=10” works as well as “--quantity 10”.
+Exit codes: 0 = done, 1 = partly done (e.g. sent, but the printer reports an error), 2 = found (check, compare), 3 = error or cancelled (Ctrl+C; a second Ctrl+C exits immediately), 4 = refused (operator mode, policy, approval lock).</value>
+    <comment>{0} = version, {1} = command name, {2} = maximum quantity, {3} = maximum copies</comment>
+  </data>
+  <data name="Cli_HelpHint" xml:space="preserve">
+    <value>Help: {0} --help</value>
+  </data>
+  <data name="Cli_StandsAlone" xml:space="preserve">
+    <value>“{0}” takes no further arguments: {1} {0}</value>
+  </data>
+  <data name="Cli_UnknownCommand" xml:space="preserve">
+    <value>Unknown command “{0}”.</value>
+  </data>
+  <data name="Cli_UsageScreenshots" xml:space="preserve">
+    <value>Usage: {0} --screenshots &lt;folder&gt; [--theme light|dark|both]</value>
+  </data>
+  <data name="Cli_VersionLine" xml:space="preserve">
+    <value>Plakette {0} · .NET {1}</value>
+  </data>
+  <data name="Cli_VersionLineBuild" xml:space="preserve">
+    <value>Plakette {0} · build {1} · .NET {2}</value>
+  </data>
+  <data name="Cli_UsagePrint" xml:space="preserve">
+    <value>Usage: {0} print &lt;file.plakette&gt; [--printer &lt;name&gt; | --network &lt;host[:port]&gt; | --file &lt;target.zpl&gt;] [--quantity &lt;n&gt;] [--copies &lt;n&gt;] [--var &lt;name&gt;=&lt;value&gt;]… [--start &lt;counter&gt;=&lt;n&gt;]…</value>
+    <comment>{0} = command name</comment>
+  </data>
+  <data name="Cli_UsageConvert" xml:space="preserve">
+    <value>Usage: {0} convert &lt;file.plakette&gt; &lt;output.zpl|-&gt; [--quantity &lt;n&gt;] [--copies &lt;n&gt;] [--var &lt;name&gt;=&lt;value&gt;]… [--start &lt;counter&gt;=&lt;n&gt;]…</value>
+    <comment>{0} = command name</comment>
+  </data>
+  <data name="Cli_UnknownOption" xml:space="preserve">
+    <value>Unknown option “{0}” for “{1}”.</value>
+    <comment>{0} = option, {1} = command</comment>
+  </data>
+  <data name="Cli_MissingValue" xml:space="preserve">
+    <value>“{0}” needs a value.</value>
+    <comment>{0} = option</comment>
+  </data>
+  <data name="Cli_DuplicateOption" xml:space="preserve">
+    <value>“{0}” is given more than once.</value>
+    <comment>{0} = option</comment>
+  </data>
+  <data name="Cli_OneTarget" xml:space="preserve">
+    <value>Give only one target: --printer, --network or --file.</value>
+  </data>
+  <data name="Cli_NoLabelFile" xml:space="preserve">
+    <value>The label file (.plakette) is missing.</value>
+  </data>
+  <data name="Cli_NoOutputFile" xml:space="preserve">
+    <value>The output file (.zpl, or “-” for stdout) is missing.</value>
+  </data>
+  <data name="Cli_UnexpectedArgument" xml:space="preserve">
+    <value>Unexpected argument “{0}”.</value>
+    <comment>{0} = argument</comment>
+  </data>
+  <data name="Cli_InvalidPath" xml:space="preserve">
+    <value>“{0}” is not a valid path.</value>
+    <comment>{0} = path as given</comment>
+  </data>
+  <data name="Cli_NumberOutOfRange" xml:space="preserve">
+    <value>{0} must be a whole number from {2} to {3}, not “{1}”.</value>
+    <comment>{0} = option, {1} = value as given, {2} = minimum, {3} = maximum</comment>
+  </data>
+  <data name="Cli_AssignmentNeedsEquals" xml:space="preserve">
+    <value>“{1}” after {0} has no “=” – expected is name=value.</value>
+    <comment>{0} = option (--var, --start), {1} = value as given</comment>
+  </data>
+  <data name="Cli_AssignmentNeedsName" xml:space="preserve">
+    <value>“{1}” after {0}: the name before “=” is missing.</value>
+    <comment>{0} = option (--var, --start), {1} = value as given</comment>
+  </data>
+  <data name="Cli_AssignmentDuplicate" xml:space="preserve">
+    <value>{0} gives a value for “{1}” more than once.</value>
+    <comment>{0} = option (--var, --start), {1} = variable name</comment>
+  </data>
+  <data name="Cli_StartNotNumber" xml:space="preserve">
+    <value>The start value “{1}” for counter “{0}” is not a whole number.</value>
+    <comment>{0} = counter name, {1} = value as given</comment>
+  </data>
+  <data name="Cli_InvalidNetworkAddress" xml:space="preserve">
+    <value>“{0}” is not a valid network address (host or host:port, port 1–65535).</value>
+    <comment>{0} = address as given</comment>
+  </data>
+  <data name="Cli_OutputIsLabel" xml:space="preserve">
+    <value>The ZPL cannot be written to the label file itself (“{0}”).</value>
+    <comment>{0} = path</comment>
+  </data>
+  <data name="Cli_VarUnknown" xml:space="preserve">
+    <value>The label has no prompt “{0}”. Prompts: {1}.</value>
+    <comment>{0} = name, {1} = list of prompt names</comment>
+  </data>
+  <data name="Cli_VarUnknownNoPrompts" xml:space="preserve">
+    <value>The label has no prompt “{0}” – it does not ask for any input.</value>
+    <comment>{0} = name</comment>
+  </data>
+  <data name="Cli_VarIsCounter" xml:space="preserve">
+    <value>“{0}” is a counter, not a prompt – set its start value with --start {0}=&lt;n&gt;.</value>
+    <comment>{0} = counter name</comment>
+  </data>
+  <data name="Cli_VarIsDateTime" xml:space="preserve">
+    <value>“{0}” is a date/time, not a prompt – its value is set when printing.</value>
+    <comment>{0} = variable name</comment>
+  </data>
+  <data name="Cli_StartUnknown" xml:space="preserve">
+    <value>The label has no counter “{0}”. Counters: {1}.</value>
+    <comment>{0} = name, {1} = list of counter names</comment>
+  </data>
+  <data name="Cli_StartUnknownNoCounters" xml:space="preserve">
+    <value>The label has no counter “{0}” – it has no counters.</value>
+    <comment>{0} = name</comment>
+  </data>
+  <data name="Cli_StartNotCounter" xml:space="preserve">
+    <value>“{0}” is not a counter – only counters have a start value.</value>
+    <comment>{0} = variable name</comment>
+  </data>
+  <data name="Cli_StartFixed" xml:space="preserve">
+    <value>Counter “{0}” has a fixed start value ({1}); --start only applies to counters set to “ask for start value when printing”.</value>
+    <comment>{0} = counter name, {1} = fixed start value</comment>
+  </data>
+  <data name="Cli_NoPrinter" xml:space="preserve">
+    <value>No printer is set up: set one up on the Printers page or give --printer, --network or --file.</value>
+  </data>
+  <data name="Cli_PrinterUnknown" xml:space="preserve">
+    <value>There is no printer “{0}” set up in Plakette. Set up: {1}.</value>
+    <comment>{0} = name or ID as given, {1} = list of printers</comment>
+  </data>
+  <data name="Cli_PrinterUnknownNoPrinters" xml:space="preserve">
+    <value>There is no printer “{0}” set up in Plakette – no printer is set up on the Printers page.</value>
+    <comment>{0} = name or ID as given</comment>
+  </data>
+  <data name="Cli_PrinterAmbiguous" xml:space="preserve">
+    <value>“{0}” matches several printers ({1}) – please give the ID.</value>
+    <comment>{0} = name as given, {1} = list of printers</comment>
+  </data>
+  <data name="Cli_PrinterEntry" xml:space="preserve">
+    <value>“{0}” (ID {1})</value>
+    <comment>{0} = printer name, {1} = printer ID</comment>
+  </data>
+  <data name="Cli_ListSeparator" xml:space="preserve">
+    <value>, </value>
+    <comment>separator between list entries (with trailing space where the language uses one)</comment>
+  </data>
+  <data name="Cli_Note" xml:space="preserve">
+    <value>Note: {0}</value>
+    <comment>{0} = note</comment>
+  </data>
+  <data name="Cli_DpiMismatch" xml:space="preserve">
+    <value>The label is set up for {0} dpi, printer “{1}” has {2} dpi – printing uses {0} dpi.</value>
+    <comment>{0} = label dpi, {1} = printer name, {2} = printer dpi</comment>
+  </data>
+  <data name="Cli_NotPrinted" xml:space="preserve">
+    <value>Nothing was printed:</value>
+  </data>
+  <data name="Cli_NotConverted" xml:space="preserve">
+    <value>No ZPL was written:</value>
+  </data>
+  <data name="Cli_VarHint" xml:space="preserve">
+    <value>Values for prompts: --var &lt;name&gt;=&lt;value&gt;</value>
+  </data>
+  <data name="Cli_Converted" xml:space="preserve">
+    <value>{0} label(s) saved as ZPL to “{1}”.</value>
+    <comment>{0} = number of labels, {1} = path</comment>
+  </data>
+  <data name="Cli_AtLabel" xml:space="preserve">
+    <value>At label {0}: {1}</value>
+    <comment>{0} = label number (1-based), {1} = error message of the object</comment>
+  </data>
+  <data name="Cli_PrinterFileIsLabel" xml:space="preserve">
+    <value>The printer “{0}” writes to the label file itself (“{1}”) – choose another file for it on the Printers page or give a target with --file.</value>
+    <comment>{0} = printer name, {1} = path of the label file</comment>
+  </data>
+  <data name="Cli_FileDashNotStdout" xml:space="preserve">
+    <value>--file does not accept “-”: to write the ZPL to stdout, use “{0} convert &lt;file.plakette&gt; -”.</value>
+    <comment>{0} = command name</comment>
+  </data>
+  <data name="Cli_OutputIsLabelFile" xml:space="preserve">
+    <value>ZPL is never written to a .plakette label file (“{0}”) – choose a file ending in .zpl.</value>
+    <comment>{0} = path</comment>
+  </data>
+  <data name="Cli_PrinterFileIsLabelFile" xml:space="preserve">
+    <value>The printer “{0}” writes to a .plakette label file (“{1}”) – choose a .zpl file for it on the Printers page or give a target with --file.</value>
+    <comment>{0} = printer name, {1} = path of the file printer</comment>
+  </data>
+  <data name="Cli_CustomZplNeedsOption" xml:space="preserve">
+    <value>{0}
+Own printer commands from the file are only sent with --allow-custom-zpl (--eigene-zpl-erlauben).</value>
+    <comment>{0} = the question text listing the commands</comment>
+  </data>
+  <data name="Cli_PermanentNeedsOption" xml:space="preserve">
+    <value>{0}: only with --allow-permanent (--dauerhaft-erlauben).</value>
+    <comment>{0} = title, e.g. Lock RFID tags</comment>
+  </data>
+  <data name="Cli_Warning" xml:space="preserve">
+    <value>Warning: {0}</value>
+  </data>
+</root>

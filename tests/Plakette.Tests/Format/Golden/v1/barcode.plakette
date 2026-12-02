@@ -1,0 +1,7 @@
+{
+  "formatVersion": 1,
+  "items": [
+    { "type": "barcode", "id": "00000010", "x": 3, "y": 3, "rotation": "r180", "symbology": "gs1_128", "content": "(01)04012345678901(10)A1", "moduleWidthDots": 3, "heightMm": 12, "humanReadable": "above", "checkDigit": false, "ratio": 2.5, "qrErrorCorrection": "q" },
+    { "type": "barcode", "id": "00000011", "x": 50, "y": 3, "symbology": "qrCode", "content": "https://example.org", "qrErrorCorrection": "h" }
+  ]
+}

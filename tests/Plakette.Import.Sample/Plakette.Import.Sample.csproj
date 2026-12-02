@@ -1,0 +1,14 @@
+<!-- SPDX-License-Identifier: MIT -->
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <!-- Beispiel- und Testmodul: zeigt, wie ein optionales Import-Modul aussieht (Plakette.Import.*.dll im Programmordner).
+         Wird nur von den Tests geladen und nie mit Plakette ausgeliefert. -->
+    <TargetFramework>net10.0</TargetFramework>
+    <IsPackable>false</IsPackable>
+    <RootNamespace>Plakette.Import.Sample</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Plakette.Core\Plakette.Core.csproj" Private="false" />
+  </ItemGroup>
+</Project>

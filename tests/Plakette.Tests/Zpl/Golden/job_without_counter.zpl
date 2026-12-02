@@ -1,0 +1,13 @@
+^XA
+^CI28
+^PW800
+^LL400
+^LH0,0
+^MNY
+^PON
+^FO16,16
+^A0N,32,32
+^FH\
+^FDCharge L-17 vom 2026-11-27^FS
+^PQ12,0,1,Y
+^XZ

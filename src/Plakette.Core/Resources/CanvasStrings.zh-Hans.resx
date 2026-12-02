@@ -1,0 +1,437 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <!-- Chinesisch, vereinfacht (zh-Hans): maschinell vorübersetzt (Claude, 2026-11-28), Fachbegriffe nach docs/glossary.csv.
+       NOCH NICHT GEGENGELESEN – vor dem ersten öffentlichen Release liest ein Muttersprachler jede Zeile gegen.
+       Schlüssel und Platzhalter wie in der englischen Datei; LocalizationTests prüft beides. -->
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Canvas_History_Change" xml:space="preserve">
+    <value>更改属性</value>
+  </data>
+  <data name="Canvas_History_Rename" xml:space="preserve">
+    <value>重命名 {0}</value>
+  </data>
+  <data name="Canvas_History_Add" xml:space="preserve">
+    <value>添加 {0}</value>
+  </data>
+  <data name="Canvas_History_Delete" xml:space="preserve">
+    <value>删除 {0}</value>
+  </data>
+  <data name="Canvas_History_DeleteMany" xml:space="preserve">
+    <value>删除 {0} 个元素</value>
+  </data>
+  <data name="Canvas_History_Duplicate" xml:space="preserve">
+    <value>复制 {0}</value>
+  </data>
+  <data name="Canvas_History_DuplicateMany" xml:space="preserve">
+    <value>复制 {0} 个元素</value>
+  </data>
+  <data name="Canvas_History_Move" xml:space="preserve">
+    <value>移动 {0}</value>
+  </data>
+  <data name="Canvas_History_MoveMany" xml:space="preserve">
+    <value>移动 {0} 个元素</value>
+  </data>
+  <data name="Canvas_History_Rotate" xml:space="preserve">
+    <value>旋转 {0}</value>
+  </data>
+  <data name="Canvas_History_RotateMany" xml:space="preserve">
+    <value>旋转 {0} 个元素</value>
+  </data>
+  <data name="Canvas_History_Resize" xml:space="preserve">
+    <value>调整 {0} 的大小</value>
+  </data>
+  <data name="Canvas_History_ResizeMany" xml:space="preserve">
+    <value>调整 {0} 个元素的大小</value>
+  </data>
+  <data name="Canvas_History_Anchor" xml:space="preserve">
+    <value>设置 {0} 的锚点</value>
+  </data>
+  <data name="Canvas_History_SetText" xml:space="preserve">
+    <value>设置文本内容</value>
+  </data>
+  <data name="Canvas_History_Cut" xml:space="preserve">
+    <value>剪切 {0}</value>
+  </data>
+  <data name="Canvas_History_CutMany" xml:space="preserve">
+    <value>剪切 {0} 个元素</value>
+  </data>
+  <data name="Canvas_History_Paste" xml:space="preserve">
+    <value>粘贴 {0}</value>
+  </data>
+  <data name="Canvas_History_PasteMany" xml:space="preserve">
+    <value>粘贴 {0} 个元素</value>
+  </data>
+  <data name="Canvas_History_PasteText" xml:space="preserve">
+    <value>粘贴文本</value>
+  </data>
+  <data name="Canvas_History_PasteImage" xml:space="preserve">
+    <value>粘贴图片</value>
+  </data>
+  <data name="Canvas_History_ApplyFormat" xml:space="preserve">
+    <value>应用格式</value>
+  </data>
+  <data name="Canvas_Marker_DataSource" xml:space="preserve">
+    <value>{{ }}</value>
+  </data>
+  <data name="Canvas_Marker_Counter" xml:space="preserve">
+    <value>#</value>
+  </data>
+  <data name="Canvas_Marker_PrinterElement" xml:space="preserve">
+    <value>P</value>
+  </data>
+  <data name="Canvas_Marker_Graphic" xml:space="preserve">
+    <value>G</value>
+  </data>
+  <data name="Canvas_Hover_Name" xml:space="preserve">
+    <value>对象名称：{0}</value>
+  </data>
+  <data name="Canvas_Hover_DataSource" xml:space="preserve">
+    <value>数据源：{0}</value>
+  </data>
+  <data name="Canvas_Hint_Constrain" xml:space="preserve">
+    <value>按住 Shift 仅水平或垂直移动。</value>
+  </data>
+  <data name="Canvas_Hint_KeepAspect" xml:space="preserve">
+    <value>按住 Shift 在调整大小时保持纵横比。</value>
+  </data>
+  <data name="Canvas_Command_UndoList" xml:space="preserve">
+    <value>撤消多步</value>
+  </data>
+  <data name="Canvas_Command_RedoList" xml:space="preserve">
+    <value>重做多步</value>
+  </data>
+  <data name="Canvas_Command_Cut" xml:space="preserve">
+    <value>剪切</value>
+  </data>
+  <data name="Canvas_Command_CutTip" xml:space="preserve">
+    <value>剪切（Ctrl+X）</value>
+  </data>
+  <data name="Canvas_Command_Copy" xml:space="preserve">
+    <value>复制</value>
+  </data>
+  <data name="Canvas_Command_CopyTip" xml:space="preserve">
+    <value>复制（Ctrl+C）</value>
+  </data>
+  <data name="Canvas_Command_Paste" xml:space="preserve">
+    <value>粘贴</value>
+  </data>
+  <data name="Canvas_Command_PasteTip" xml:space="preserve">
+    <value>粘贴（Ctrl+V；在鼠标位置）</value>
+  </data>
+  <data name="Canvas_Command_FormatPainter" xml:space="preserve">
+    <value>格式刷</value>
+  </data>
+  <data name="Canvas_Command_FormatPainterTip" xml:space="preserve">
+    <value>格式刷：获取所选对象的样式并单击其他对象（Ctrl+Shift+C / Ctrl+Shift+V，Esc 结束）</value>
+  </data>
+  <data name="Canvas_Command_CopyFormat" xml:space="preserve">
+    <value>复制格式</value>
+  </data>
+  <data name="Canvas_Command_ApplyFormat" xml:space="preserve">
+    <value>应用格式</value>
+  </data>
+  <data name="Canvas_Command_CopyDocument" xml:space="preserve">
+    <value>复制整个标签</value>
+  </data>
+  <data name="Canvas_Command_EditText" xml:space="preserve">
+    <value>编辑文本</value>
+  </data>
+  <data name="Canvas_Command_Properties" xml:space="preserve">
+    <value>属性</value>
+  </data>
+  <data name="Canvas_Command_RotateTip" xml:space="preserve">
+    <value>旋转 90°（Ctrl+R）；使用圆形控点自由旋转</value>
+  </data>
+  <data name="Canvas_Command_DuplicateTip" xml:space="preserve">
+    <value>复制（Ctrl+D）</value>
+  </data>
+  <data name="Canvas_Command_DeleteTip" xml:space="preserve">
+    <value>删除（Delete）</value>
+  </data>
+  <data name="Canvas_Command_View" xml:space="preserve">
+    <value>视图</value>
+  </data>
+  <data name="Canvas_Command_ZoomIn" xml:space="preserve">
+    <value>放大</value>
+  </data>
+  <data name="Canvas_Command_ZoomInTip" xml:space="preserve">
+    <value>放大（Ctrl+Num+，Ctrl+鼠标滚轮）</value>
+  </data>
+  <data name="Canvas_Command_ZoomOut" xml:space="preserve">
+    <value>缩小</value>
+  </data>
+  <data name="Canvas_Command_ZoomOutTip" xml:space="preserve">
+    <value>缩小（Ctrl+Num−，Ctrl+鼠标滚轮）</value>
+  </data>
+  <data name="Canvas_Command_FitTip" xml:space="preserve">
+    <value>整个标签（Ctrl+0）</value>
+  </data>
+  <data name="Canvas_Command_FitObjects" xml:space="preserve">
+    <value>所有对象</value>
+  </data>
+  <data name="Canvas_Command_RotateView" xml:space="preserve">
+    <value>旋转视图</value>
+  </data>
+  <data name="Canvas_Command_RotateViewTip" xml:space="preserve">
+    <value>将视图旋转 90°（打印不变）</value>
+  </data>
+  <data name="Canvas_FormatPainter_PickFirst" xml:space="preserve">
+    <value>请先选择要应用其格式的对象。</value>
+  </data>
+  <data name="Canvas_Paste_Nothing" xml:space="preserve">
+    <value>剪贴板中没有可以粘贴到标签上的内容。</value>
+  </data>
+  <data name="Canvas_Anchor_TopLeft" xml:space="preserve">
+    <value>左上</value>
+  </data>
+  <data name="Canvas_Anchor_TopCenter" xml:space="preserve">
+    <value>上中</value>
+  </data>
+  <data name="Canvas_Anchor_TopRight" xml:space="preserve">
+    <value>右上</value>
+  </data>
+  <data name="Canvas_Anchor_MiddleLeft" xml:space="preserve">
+    <value>左中</value>
+  </data>
+  <data name="Canvas_Anchor_Center" xml:space="preserve">
+    <value>中心</value>
+  </data>
+  <data name="Canvas_Anchor_MiddleRight" xml:space="preserve">
+    <value>右中</value>
+  </data>
+  <data name="Canvas_Anchor_BottomLeft" xml:space="preserve">
+    <value>左下</value>
+  </data>
+  <data name="Canvas_Anchor_BottomCenter" xml:space="preserve">
+    <value>下中</value>
+  </data>
+  <data name="Canvas_Anchor_BottomRight" xml:space="preserve">
+    <value>右下</value>
+  </data>
+  <data name="Canvas_Props_Angle" xml:space="preserve">
+    <value>旋转角度</value>
+  </data>
+  <data name="Canvas_Props_AngleSlider" xml:space="preserve">
+    <value>旋转角度（滑块）</value>
+  </data>
+  <data name="Canvas_Props_Anchor" xml:space="preserve">
+    <value>锚点</value>
+  </data>
+  <data name="Canvas_Props_KeepAspect" xml:space="preserve">
+    <value>保持纵横比</value>
+  </data>
+  <data name="Canvas_Props_Visible" xml:space="preserve">
+    <value>可见</value>
+  </data>
+  <data name="Canvas_Props_Printable" xml:space="preserve">
+    <value>可打印</value>
+  </data>
+  <data name="Canvas_Props_RelativeHint" xml:space="preserve">
+    <value>相对定位：X 和 Y 显示计算出的位置。</value>
+  </data>
+  <data name="Canvas_Props_Shared" xml:space="preserve">
+    <value>共同属性</value>
+  </data>
+  <data name="Canvas_Props_Mixed" xml:space="preserve">
+    <value>不同</value>
+  </data>
+  <data name="Canvas_Props_NoShared" xml:space="preserve">
+    <value>所选对象没有其他共同属性。</value>
+  </data>
+  <data name="Canvas_Hint_Nothing" xml:space="preserve">
+    <value>未选择任何内容。单击对象或工具；键盘快捷键见用户指南。</value>
+  </data>
+  <data name="Canvas_Hint_Selected" xml:space="preserve">
+    <value>方向键移动，按住 Ctrl 小步移动；Shift+方向键调整大小。双击或按 Enter 显示属性。</value>
+  </data>
+  <data name="Canvas_Hint_Text" xml:space="preserve">
+    <value>按 F2 直接在标签上编辑文本，或按住 Ctrl 双击。</value>
+  </data>
+  <data name="Canvas_Hint_Group" xml:space="preserve">
+    <value>双击组以选择其成员；按 Esc 退出。</value>
+  </data>
+  <data name="Canvas_Hint_Tool" xml:space="preserve">
+    <value>单击标签插入，或拖出一个框；按 Esc 取消。</value>
+  </data>
+  <data name="Canvas_Hint_FormatPainter" xml:space="preserve">
+    <value>单击要应用该格式的对象；按 Esc 结束。</value>
+  </data>
+  <data name="Canvas_Hint_Inline" xml:space="preserve">
+    <value>按 Enter 应用文本，Shift+Enter 换行，Esc 结束编辑。</value>
+  </data>
+  <data name="Canvas_History_AddPage" xml:space="preserve">
+    <value>添加页面 {0}</value>
+  </data>
+  <data name="Canvas_History_RemovePage" xml:space="preserve">
+    <value>删除页面 {0}</value>
+  </data>
+  <data name="Canvas_History_AddLabel" xml:space="preserve">
+    <value>添加标签</value>
+  </data>
+  <data name="Canvas_History_RemoveLabel" xml:space="preserve">
+    <value>删除标签</value>
+  </data>
+  <data name="Canvas_Inline_Name" xml:space="preserve">
+    <value>标签上的文本</value>
+  </data>
+  <data name="Canvas_Inline_Placeholder" xml:space="preserve">
+    <value>输入文本……</value>
+  </data>
+  <data name="Canvas_Markers_Name" xml:space="preserve">
+    <value>对象名称</value>
+  </data>
+  <data name="Canvas_Markers_PrinterElement" xml:space="preserve">
+    <value>打印机元素或图形</value>
+  </data>
+  <data name="Canvas_Markers_Events" xml:space="preserve">
+    <value>事件</value>
+  </data>
+  <data name="Canvas_Markers_DataSource" xml:space="preserve">
+    <value>数据源</value>
+  </data>
+  <data name="Canvas_Markers_Counter" xml:space="preserve">
+    <value>计数器</value>
+  </data>
+  <data name="Canvas_Markers_Locked" xml:space="preserve">
+    <value>锁定的对象</value>
+  </data>
+  <data name="Canvas_Pages_Add" xml:space="preserve">
+    <value>添加页面或标签</value>
+  </data>
+  <data name="Canvas_Pages_AddLabel" xml:space="preserve">
+    <value>此文件中的另一个标签</value>
+  </data>
+  <data name="Canvas_Pages_Remove" xml:space="preserve">
+    <value>删除此页面</value>
+  </data>
+  <data name="Canvas_Pages_RemoveLabel" xml:space="preserve">
+    <value>删除此标签</value>
+  </data>
+  <data name="Canvas_Pages_Label" xml:space="preserve">
+    <value>文件中的标签</value>
+  </data>
+  <data name="Canvas_Pages_LabelName" xml:space="preserve">
+    <value>标签 {0}</value>
+  </data>
+  <data name="Canvas_Pages_Name" xml:space="preserve">
+    <value>{0} · {1}</value>
+  </data>
+  <data name="Canvas_Pages_Body" xml:space="preserve">
+    <value>主体</value>
+  </data>
+  <data name="Canvas_Pages_Header" xml:space="preserve">
+    <value>页眉</value>
+  </data>
+  <data name="Canvas_Pages_Footer" xml:space="preserve">
+    <value>页脚</value>
+  </data>
+  <data name="Canvas_Pages_Front" xml:space="preserve">
+    <value>正面</value>
+  </data>
+  <data name="Canvas_Pages_Back" xml:space="preserve">
+    <value>背面</value>
+  </data>
+  <data name="Canvas_Ruler_Tip" xml:space="preserve">
+    <value>从标尺拖出可创建参考线；将其拖回标尺即可删除。</value>
+  </data>
+  <data name="Canvas_Snap_Objects" xml:space="preserve">
+    <value>对齐到对象</value>
+  </data>
+  <data name="Canvas_Snap_Grid" xml:space="preserve">
+    <value>对齐到网格</value>
+  </data>
+  <data name="Canvas_Snap_None" xml:space="preserve">
+    <value>不对齐</value>
+  </data>
+  <data name="Canvas_Status_Position" xml:space="preserve">
+    <value>X {0} · Y {1} {2} · 网格 {3}</value>
+  </data>
+  <data name="Canvas_Tabs_New" xml:space="preserve">
+    <value>在新标签页中新建标签（Ctrl+Shift+N）</value>
+  </data>
+  <data name="Canvas_Tabs_OpenInTab" xml:space="preserve">
+    <value>在新标签页中打开……（Ctrl+Shift+O）</value>
+  </data>
+  <data name="Canvas_Tabs_Close" xml:space="preserve">
+    <value>关闭 {0}（Ctrl+F4，鼠标中键）</value>
+  </data>
+  <data name="Canvas_Tabs_CloseShort" xml:space="preserve">
+    <value>关闭标签页</value>
+  </data>
+  <data name="Canvas_Toolbox" xml:space="preserve">
+    <value>工具箱</value>
+  </data>
+  <data name="Canvas_Toolbox_Tip" xml:space="preserve">
+    <value>{0}：单击后再单击标签、拖出一个框或拖到标签上</value>
+  </data>
+  <data name="Canvas_Toolbox_QuickSource" xml:space="preserve">
+    <value>快速数据源</value>
+  </data>
+  <data name="Canvas_Toolbox_QuickSourceFor" xml:space="preserve">
+    <value>{0} 的快速数据源</value>
+  </data>
+  <data name="Canvas_Toolbox_PickSource" xml:space="preserve">
+    <value>选择现有数据源</value>
+  </data>
+  <data name="Canvas_Toolbox_NewSource" xml:space="preserve">
+    <value>新建数据源</value>
+  </data>
+  <data name="Canvas_Toolbox_ShowLabels" xml:space="preserve">
+    <value>显示文字</value>
+  </data>
+  <data name="Canvas_View_Snap" xml:space="preserve">
+    <value>对齐和网格</value>
+  </data>
+  <data name="Canvas_View_ShowGrid" xml:space="preserve">
+    <value>显示网格</value>
+  </data>
+  <data name="Canvas_View_Markers" xml:space="preserve">
+    <value>对象标记</value>
+  </data>
+  <data name="Canvas_View_PartialFrame" xml:space="preserve">
+    <value>框选也选择部分覆盖的对象</value>
+  </data>
+  <data name="Canvas_View_PrintArea" xml:space="preserve">
+    <value>显示打印区域</value>
+  </data>
+  <data name="Canvas_View_PixelView" xml:space="preserve">
+    <value>像素视图（打印栅格）</value>
+  </data>
+  <data name="Canvas_View_ToolboxLabels" xml:space="preserve">
+    <value>工具箱文字</value>
+  </data>
+  <data name="Canvas_View_ClearGuides" xml:space="preserve">
+    <value>删除所有参考线</value>
+  </data>
+  <data name="Canvas_Palette_Placeholder" xml:space="preserve">
+    <value>输入命令……</value>
+  </data>
+  <data name="Canvas_Palette_Name" xml:space="preserve">
+    <value>命令面板（Ctrl+K）</value>
+  </data>
+  <data name="Canvas_Command_Print" xml:space="preserve">
+    <value>打印</value>
+  </data>
+  <data name="Canvas_Command_PrintTip" xml:space="preserve">
+    <value>打印……（Ctrl+P）</value>
+  </data>
+  <data name="Canvas_Tabs_Reload" xml:space="preserve">
+    <value>从文件重新加载</value>
+  </data>
+  <data name="Canvas_Zoom_Slider" xml:space="preserve">
+    <value>缩放（滑块）</value>
+  </data>
+  <data name="Canvas_Key_Ctrl" xml:space="preserve">
+    <value>Ctrl</value>
+  </data>
+  <data name="Canvas_Menu_NewObject" xml:space="preserve">
+    <value>新建对象</value>
+  </data>
+  <data name="Canvas_Recovery_Restored" xml:space="preserve">
+    <value>意外结束后已恢复：{0} 个有未保存更改的标签，各自在单独的标签页中。</value>
+  </data>
+</root>

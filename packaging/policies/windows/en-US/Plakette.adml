@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<policyDefinitionResources xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" revision="1.0" schemaVersion="1.0" xmlns="http://schemas.microsoft.com/GroupPolicy/2006/07/PolicyDefinitions">
+  <displayName>Plakette</displayName>
+  <description>Policies for Plakette (ICT Baden GmbH).</description>
+  <resources>
+    <stringTable>
+      <string id="Cat_ICTBaden">ICT Baden</string>
+      <string id="Cat_Plakette">Plakette</string>
+      <string id="Cat_General">General</string>
+      <string id="Cat_Folders">Folders</string>
+      <string id="Cat_Printing">Printing</string>
+      <string id="Cat_Functions">Functions</string>
+      <string id="Cat_Privacy">Privacy and updates</string>
+      <string id="Cat_Links">Help links</string>
+      <string id="Supported">Plakette 1.0 or later</string>
+      <string id="CheckForUpdates">Version check</string>
+      <string id="CheckForUpdates_Help">Enabled: Plakette asks the release page for the newest version number at start. Disabled: the version check is off and its switch is hidden. Not configured: users decide (off by default). Plakette never sends data about the user or the computer and never downloads anything.</string>
+      <string id="UpdateFeedUrl">Address of the version check</string>
+      <string id="UpdateFeedUrl_Help">An https address of an own feed: JSON with "version" and "url" (or the GitHub release format). Empty: the releases of the Plakette repository.</string>
+      <string id="AllowUnprotectedSecrets">Secret values without keyring</string>
+      <string id="AllowUnprotectedSecrets_Help">Disabled: without a keyring of the system (Linux), secret values are kept only until Plakette quits instead of in a file only the user can read. Windows always uses DPAPI.</string>
+      <string id="Language">Language</string>
+      <string id="Language_Help">Fixes the language of Plakette for all users.</string>
+      <string id="Language_en">English</string>
+      <string id="Language_de">German</string>
+      <string id="Language_es">Spanish</string>
+      <string id="Language_fr">French</string>
+      <string id="Language_zh">Chinese (simplified)</string>
+      <string id="Unit">Unit of measurement</string>
+      <string id="Unit_Help">Millimetres or inches in rulers and properties; labels are always stored in millimetres.</string>
+      <string id="Unit_mm">Millimetres</string>
+      <string id="Unit_inch">Inches</string>
+      <string id="Theme">Theme</string>
+      <string id="Theme_Help">Light, dark or following the system.</string>
+      <string id="Theme_system">Like the system</string>
+      <string id="Theme_light">Light</string>
+      <string id="Theme_dark">Dark</string>
+      <string id="ShowStartPage">Begin with the start page</string>
+      <string id="ShowStartPage_Help">Disabled: without a file Plakette begins directly with a new label in the Designer.</string>
+      <string id="SingleInstance">Only one Plakette at a time</string>
+      <string id="SingleInstance_Help">Enabled: a file opened while Plakette runs goes to the running Plakette of the same user.</string>
+      <string id="OpenInNewWindow">Each label in its own window</string>
+      <string id="OpenInNewWindow_Help">Enabled: New and Open start a separate Plakette window when a label is already open.</string>
+      <string id="LabelsFolder">Labels folder</string>
+      <string id="Folder_Help">Where dialogs start and where missing linked files are searched. Environment variables such as %USERPROFILE% are expanded.</string>
+      <string id="PicturesFolder">Pictures folder</string>
+      <string id="DatabaseFolder">Databases folder</string>
+      <string id="FormsFolder">Forms folder</string>
+      <string id="AllowStoreInPrinter">Storing in the printer</string>
+      <string id="AllowStoreInPrinter_Help">Disabled: labels, graphics and fonts are never stored in the printer (devices.allowStore).</string>
+      <string id="ConfirmPrintAbove">Confirm large print jobs</string>
+      <string id="ConfirmPrintAbove_Help">Plakette asks before printing more labels than this (0 = never).</string>
+      <string id="Printers">Printers</string>
+      <string id="Printers_Help">The set-up printers as a JSON list like in einstellungen.json, e.g. [{"Id":"p1","Name":"Warehouse","Kind":"Network","Address":"192.168.1.50","Dpi":203}].</string>
+      <string id="DefaultPrinterId">Default printer</string>
+      <string id="DefaultPrinterId_Help">The Id of one of the printers.</string>
+      <string id="DisabledFeatures">Switched-off functions</string>
+      <string id="DisabledFeatures_Help">Comma-separated IDs such as object.rfid, database.odbc, function.formula, print.store, print.file, print.network. Labels using them cannot be created or opened.</string>
+      <string id="Links_UserGuide">Link: user guide</string>
+      <string id="Link_Help">An own https address for this link in the help and on the page Start (e.g. the intranet).</string>
+      <string id="Links_Training">Link: training</string>
+      <string id="Links_KnowledgeBase">Link: knowledge base</string>
+      <string id="Links_Support">Link: technical support</string>
+      <string id="Links_HomePage">Link: home page</string>
+      <string id="CompanyStockCatalog">Company label catalog</string>
+      <string id="CompanyStockCatalog_Help">Path of a label catalog file (JSON, format plakette-label-catalog), usually on a share. Its entries appear as the company catalog in the new-label wizard and the label properties; users cannot change them.</string>
+      <string id="Cat_Library">Library and operation</string>
+      <string id="OperatorMode">Operator mode</string>
+      <string id="OperatorMode_Help">Enforces the operator mode: everything allowed, edit and print without saving, read only (view and print), or print only (no Designer) for print stations (operator.mode).</string>
+      <string id="OperatorMode_Full">Everything allowed</string>
+      <string id="OperatorMode_NoSave">Edit and print, no saving</string>
+      <string id="OperatorMode_ReadOnly">Read only</string>
+      <string id="OperatorMode_PrintOnly">Print only</string>
+      <string id="LibraryFolders">Template libraries</string>
+      <string id="LibraryFolders_Help">Comma-separated folders (local or UNC) of the template libraries; the first one is the default library (library.folders).</string>
+      <string id="LibraryRequireCheckOut">Edit templates only after checking them out</string>
+      <string id="LibraryRequireCheckOut_Help">Enabled: templates of a library open read-only until they are checked out (library.requireCheckOut).</string>
+      <string id="FormActionsStartPrograms">Forms: start programs</string>
+      <string id="FormActionsStartPrograms_Help">Form actions that start programs or open documents: ask the operator, allow, or never.</string>
+      <string id="FormActionsWriteFiles">Forms: write files</string>
+      <string id="FormActionsWriteFiles_Help">Form actions that write or delete files: ask the operator, allow, or never.</string>
+      <string id="FormActionsNetwork">Forms: network access</string>
+      <string id="FormActionsNetwork_Help">Form actions that use the network (TCP/IP, HTTP, web services, printer status): ask, allow, or never.</string>
+      <string id="FormActionsPrinter">Forms: change printers</string>
+      <string id="FormActionsPrinter_Help">Form actions that change printers, send custom commands or store in the printer: ask, allow, or never.</string>
+      <string id="FormActionsDevices">Forms: devices</string>
+      <string id="FormActionsDevices_Help">Form actions that use serial ports: ask, allow, or never.</string>
+      <string id="FormActionsDatabases">Forms: change databases</string>
+      <string id="FormActionsDatabases_Help">Form actions that change databases (SQL): ask, allow, or never.</string>
+      <string id="PrintStationFolder">Print station: released templates</string>
+      <string id="PrintStationFolder_Help">The print station offers only the labels in this folder.</string>
+      <string id="FormActions_confirm">Ask the operator</string>
+      <string id="FormActions_allow">Allow</string>
+      <string id="FormActions_deny">Never</string>
+      <string id="Cat_Security">Security</string>
+      <string id="RemoteFiles">Files on other computers</string>
+      <string id="RemoteFiles_Help">Files on other computers that a document names (UNC paths, mapped network drives, links pointing there) – images, linked files, data sources, form actions: ask once per computer and session, always open, or never (files.remote). Thumbnails never open them. Opening such a file can send the Windows sign-in to that computer.</string>
+      <string id="RemoteFiles_Ask">Ask</string>
+      <string id="RemoteFiles_Allow">Always open</string>
+      <string id="RemoteFiles_Deny">Never</string>
+      <string id="TrustedFileHosts">Trusted computers for files</string>
+      <string id="TrustedFileHosts_Help">Comma-separated computer names (e.g. fileserver, fileserver.example.local) whose files open without asking (files.trustedHosts).</string>
+      <string id="AllowUnencryptedDatabases">Database servers without verified TLS</string>
+      <string id="AllowUnencryptedDatabases_Help">Enabled: connections to database servers on other computers may also run without TLS with certificate and name check (database.allowUnencrypted). Disabled or not configured: TLS with verification. A label file can never change this.</string>
+      <string id="ApproverKeys">Approval keys (trust anchors)</string>
+      <string id="ApproverKeys_Help">Comma-separated public keys (Base64, ECDSA P-256) of the approvers, created with “approval-key create”. With keys set, only approvals signed with one of them count for the approval lock (production.approverKeys). Computer policy only; a value in the user’s settings is never used.</string>
+      <string id="Supported03">Plakette 1.0 or later</string>
+      <string id="Cat_Ai">AI assistants</string>
+      <string id="AiEnabled">AI assistants (MCP)</string>
+      <string id="AiEnabled_Help">Enabled or not configured: AI assistants such as Claude Code may operate Plakette through its MCP server (Plakette.exe mcp), within the other AI policies (ai.enabled, on by default). Disabled: every AI tool answers “switched off by the organisation”, and the app accepts no live connection. These switches are guard rails, not a security boundary: an assistant that can run programs can also call the command line.</string>
+      <string id="AiAllowWrite">AI assistants: save and export</string>
+      <string id="AiAllowWrite_Help">Enabled or not configured: AI assistants may save labels and export them to files, only in the allowed folders (ai.allowWrite, on by default). Disabled: they edit in memory only.</string>
+      <string id="AiFolders">AI assistants: folders for writing</string>
+      <string id="AiFolders_Help">Comma-separated absolute folders that AI assistants may write into (ai.folders). Not configured or empty: the labels folder of the settings (if one is set), a folder plakette-ki of the user and the project folder of Claude Code. Folders on other computers also need “Trusted computers for files”.</string>
+      <string id="AiReadData">AI assistants: read database contents</string>
+      <string id="AiReadData_Help">Enabled: AI assistants may read records of databases and the text of linked files (“Link to file” with text content) for previews, resolved values and printing (ai.readData). Even then, a linked text file is only read with a fixed name (no placeholders), a text file type (.txt, .csv, .tsv, .prn, .zpl) and not in a hidden folder; database files need the file type of their kind. Disabled or not configured: they only see the structure and placeholders.</string>
+      <string id="AiAllowPrint">AI assistants: print</string>
+      <string id="AiAllowPrint_Help">Enabled: AI assistants may print and ask printers for their status, at most the number of labels below per print and with a confirmation of the user in Claude Code (ai.allowPrint). Disabled or not configured: no printing through AI assistants.</string>
+      <string id="AiMaxQuantity">AI assistants: most labels per print</string>
+      <string id="AiMaxQuantity_Help">Highest number of labels (quantity × copies; for a label with a record, the labels of that record × copies) one print through an AI assistant may produce, 1 to 1,000,000 (ai.maxQuantity, default 10). Larger jobs are refused; printing more is only possible in the app.</string>
+      <string id="AiLive">AI assistants: live connection to the app</string>
+      <string id="AiLive_Help">Enabled: the running app accepts connections of AI assistants of the same user after a consent per session (ai.live). Disabled or not configured: no live connection.</string>
+    </stringTable>
+    <presentationTable>
+      <presentation id="UpdateFeedUrl"><textBox refId="UpdateFeedUrl"><label>Value</label></textBox></presentation>
+      <presentation id="Language"><dropdownList refId="Language" defaultItem="0">Language</dropdownList></presentation>
+      <presentation id="Unit"><dropdownList refId="Unit" defaultItem="0">Unit of measurement</dropdownList></presentation>
+      <presentation id="Theme"><dropdownList refId="Theme" defaultItem="0">Theme</dropdownList></presentation>
+      <presentation id="LabelsFolder"><textBox refId="LabelsFolder"><label>Value</label></textBox></presentation>
+      <presentation id="PicturesFolder"><textBox refId="PicturesFolder"><label>Value</label></textBox></presentation>
+      <presentation id="DatabaseFolder"><textBox refId="DatabaseFolder"><label>Value</label></textBox></presentation>
+      <presentation id="FormsFolder"><textBox refId="FormsFolder"><label>Value</label></textBox></presentation>
+      <presentation id="ConfirmPrintAbove"><decimalTextBox refId="ConfirmPrintAbove" defaultValue="1000">Labels</decimalTextBox></presentation>
+      <presentation id="Printers"><textBox refId="Printers"><label>Value</label></textBox></presentation>
+      <presentation id="DefaultPrinterId"><textBox refId="DefaultPrinterId"><label>Value</label></textBox></presentation>
+      <presentation id="DisabledFeatures"><textBox refId="DisabledFeatures"><label>Value</label></textBox></presentation>
+      <presentation id="Links_UserGuide"><textBox refId="Links_UserGuide"><label>Value</label></textBox></presentation>
+      <presentation id="Links_Training"><textBox refId="Links_Training"><label>Value</label></textBox></presentation>
+      <presentation id="Links_KnowledgeBase"><textBox refId="Links_KnowledgeBase"><label>Value</label></textBox></presentation>
+      <presentation id="Links_Support"><textBox refId="Links_Support"><label>Value</label></textBox></presentation>
+      <presentation id="Links_HomePage"><textBox refId="Links_HomePage"><label>Value</label></textBox></presentation>
+      <presentation id="CompanyStockCatalog"><textBox refId="CompanyStockCatalog"><label>Path</label></textBox></presentation>
+      <presentation id="OperatorMode"><dropdownList refId="OperatorMode" defaultItem="0">Operator mode</dropdownList></presentation>
+      <presentation id="LibraryFolders"><textBox refId="LibraryFolders"><label>Value</label></textBox></presentation>
+      <presentation id="FormActionsStartPrograms"><dropdownList refId="FormActionsStartPrograms" defaultItem="0">Forms: start programs</dropdownList></presentation>
+      <presentation id="FormActionsWriteFiles"><dropdownList refId="FormActionsWriteFiles" defaultItem="0">Forms: write files</dropdownList></presentation>
+      <presentation id="FormActionsNetwork"><dropdownList refId="FormActionsNetwork" defaultItem="0">Forms: network access</dropdownList></presentation>
+      <presentation id="FormActionsPrinter"><dropdownList refId="FormActionsPrinter" defaultItem="0">Forms: change printers</dropdownList></presentation>
+      <presentation id="FormActionsDevices"><dropdownList refId="FormActionsDevices" defaultItem="0">Forms: devices</dropdownList></presentation>
+      <presentation id="FormActionsDatabases"><dropdownList refId="FormActionsDatabases" defaultItem="0">Forms: change databases</dropdownList></presentation>
+      <presentation id="PrintStationFolder"><textBox refId="PrintStationFolder"><label>Value</label></textBox></presentation>
+      <presentation id="RemoteFiles"><dropdownList refId="RemoteFiles" defaultItem="0">Files on other computers</dropdownList></presentation>
+      <presentation id="TrustedFileHosts"><textBox refId="TrustedFileHosts"><label>Value</label></textBox></presentation>
+      <presentation id="ApproverKeys"><textBox refId="ApproverKeys"><label>Value</label></textBox></presentation>
+      <presentation id="AiFolders"><textBox refId="AiFolders"><label>Folders</label></textBox></presentation>
+      <presentation id="AiMaxQuantity"><decimalTextBox refId="AiMaxQuantity" defaultValue="10">Labels</decimalTextBox></presentation>
+    </presentationTable>
+  </resources>
+</policyDefinitionResources>

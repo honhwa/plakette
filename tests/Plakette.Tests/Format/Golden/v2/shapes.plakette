@@ -1,0 +1,50 @@
+{
+  "formatVersion": 2,
+  "labels": [
+    {
+      "pages": [
+        {
+          "items": [
+            {
+              "type": "line",
+              "id": "00000020",
+              "x": 1,
+              "y": 2,
+              "angle": 270,
+              "lengthMm": 50,
+              "thicknessMm": 1
+            },
+            {
+              "type": "rectangle",
+              "id": "00000021",
+              "x": 3,
+              "y": 4,
+              "inverted": true,
+              "widthMm": 40,
+              "heightMm": 10,
+              "thicknessMm": 2,
+              "fillStyle": "solid",
+              "rounding": 4
+            },
+            {
+              "type": "rectangle",
+              "id": "00000022",
+              "x": 5,
+              "y": 6
+            },
+            {
+              "type": "ellipse",
+              "id": "00000023",
+              "x": 7,
+              "y": 8,
+              "widthMm": 12,
+              "heightMm": 9,
+              "thicknessMm": 0.8,
+              "fillStyle": "solid"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

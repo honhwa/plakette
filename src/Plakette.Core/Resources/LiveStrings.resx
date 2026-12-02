@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Live_Protocol_Invalid" xml:space="preserve">
+    <value>The live connection sent an invalid message.</value>
+  </data>
+  <data name="Live_Error_NoApp" xml:space="preserve">
+    <value>No running Plakette with the live connection switched on was found. Start Plakette and switch on Settings › AI assistants › Live connection.</value>
+  </data>
+  <data name="Live_Error_InstanceUnknown" xml:space="preserve">
+    <value>There is no running Plakette app “{0}”. Running: {1}.</value>
+  </data>
+  <data name="Live_Error_SeveralInstances" xml:space="preserve">
+    <value>Several Plakette apps are running ({0}). Pass instance to choose one (see live_status).</value>
+  </data>
+  <data name="Live_Error_OtherInstance" xml:space="preserve">
+    <value>The live connection is to Plakette “{1}”, not “{0}”. Connect to “{0}” with live_connect first.</value>
+  </data>
+  <data name="Live_Error_Unreachable" xml:space="preserve">
+    <value>The running Plakette did not answer on its live connection (or another AI assistant is connected to it). Try again with live_connect.</value>
+  </data>
+  <data name="Live_Error_Lost" xml:space="preserve">
+    <value>The live connection to Plakette has ended (closed in Plakette, switched off or Plakette closed). Connect again with live_connect.</value>
+  </data>
+  <data name="Live_Denied_Token" xml:space="preserve">
+    <value>Plakette refused the connection: the token does not match.</value>
+  </data>
+  <data name="Live_Denied_Process" xml:space="preserve">
+    <value>Plakette refused the connection: the other side is not this Plakette program of the same user on this computer.</value>
+  </data>
+  <data name="Live_Denied_Server" xml:space="preserve">
+    <value>The live connection was not used: the program behind it is not the Plakette app of this user named in its file. Nothing was sent.</value>
+  </data>
+  <data name="Live_Denied_Hello" xml:space="preserve">
+    <value>Plakette refused the connection: it has to start with hello.</value>
+  </data>
+  <data name="Live_Denied_Version" xml:space="preserve">
+    <value>Plakette refused the connection: the protocol version does not match. Use the Plakette.exe of the running app for the MCP server.</value>
+  </data>
+  <data name="Live_Denied_User" xml:space="preserve">
+    <value>The user did not allow the connection in Plakette.</value>
+  </data>
+  <data name="Live_Denied_Timeout" xml:space="preserve">
+    <value>Nobody allowed the connection in Plakette within {0} seconds, so it was refused.</value>
+  </data>
+  <data name="Live_Busy_Dialog" xml:space="preserve">
+    <value>Plakette is showing a dialog. Try again when it is closed.</value>
+  </data>
+  <data name="Live_Busy_Gesture" xml:space="preserve">
+    <value>The user is just moving something with the mouse in the designer. Try again in a moment.</value>
+  </data>
+  <data name="Live_Busy_Revision" xml:space="preserve">
+    <value>The label in Plakette has revision {0}, not {1}: it was changed in the meantime. Read it again (label_get with document "live").</value>
+  </data>
+  <data name="Live_Busy_Password" xml:space="preserve">
+    <value>A password dialog is open in Plakette. There is no image of the window while it is shown.</value>
+  </data>
+  <data name="Live_Protected" xml:space="preserve">
+    <value>The label open in Plakette is protected or locked for editing (password protection, library); the AI assistant can only read it.</value>
+  </data>
+  <data name="Live_Edit_Remote" xml:space="preserve">
+    <value>The change names files on other computers that are not trusted ({0}). Plakette does not take it over (add the computer to files.trustedHosts if it is trustworthy).</value>
+  </data>
+  <data name="Live_Open_Remote" xml:space="preserve">
+    <value>The label names files on other computers that are not trusted ({0}). The AI assistant may not open it in Plakette; open it yourself if you trust it.</value>
+  </data>
+  <data name="Live_Open_Failed" xml:space="preserve">
+    <value>Plakette could not open “{0}” (see the message in Plakette).</value>
+  </data>
+  <data name="Live_Save_Failed" xml:space="preserve">
+    <value>Plakette could not save “{0}” (see the message in Plakette).</value>
+  </data>
+  <data name="Live_Save_NoPath" xml:space="preserve">
+    <value>The label in Plakette has no file yet. Pass path (a .plakette file in a folder for writing).</value>
+  </data>
+  <data name="Live_Page_Unknown" xml:space="preserve">
+    <value>Unknown page “{0}”. Possible: {1}.</value>
+  </data>
+  <data name="Live_Label_Unknown" xml:space="preserve">
+    <value>There is no label {0} in the file (it has {1}; the first is 0).</value>
+  </data>
+  <data name="Live_Capture_CanvasHidden" xml:space="preserve">
+    <value>The design area is not shown. Show the designer first (live_show with page "designer").</value>
+  </data>
+  <data name="Live_Capture_Target" xml:space="preserve">
+    <value>Unknown target “{0}”. Possible: window, canvas.</value>
+  </data>
+  <data name="Live_Capture_TooLarge" xml:space="preserve">
+    <value>The image of the window has {0} bytes, more than {1}. Ask for a smaller one with maxPx.</value>
+  </data>
+  <data name="Live_EditPrefix" xml:space="preserve">
+    <value>AI: {0}</value>
+  </data>
+  <data name="Live_EditDefault" xml:space="preserve">
+    <value>change label</value>
+  </data>
+  <data name="Live_Notice_Edited" xml:space="preserve">
+    <value>{0} (Undo: Ctrl+Z)</value>
+  </data>
+  <data name="Live_Notice_EditedMac" xml:space="preserve">
+    <value>{0} (Undo: ⌘Z)</value>
+  </data>
+  <data name="Live_Notice_Disconnected" xml:space="preserve">
+    <value>The AI assistant is disconnected.</value>
+  </data>
+  <data name="Live_Notice_Idle" xml:space="preserve">
+    <value>The AI assistant was disconnected after 30 minutes without use.</value>
+  </data>
+  <data name="Live_Notice_NotOffered" xml:space="preserve">
+    <value>The live connection for AI assistants is not offered: the folder “{0}” could not be created safely.</value>
+  </data>
+  <data name="Live_Indicator_Connected" xml:space="preserve">
+    <value>AI connected – {0}</value>
+  </data>
+  <data name="Live_Indicator_Disconnect" xml:space="preserve">
+    <value>Disconnect</value>
+  </data>
+  <data name="Live_Indicator_Tip" xml:space="preserve">
+    <value>An AI assistant can read and change the open label, switch pages and take images of this window. Every change can be undone (Ctrl+Z). Disconnect ends it.</value>
+  </data>
+  <data name="Live_Consent_Title" xml:space="preserve">
+    <value>Allow AI assistant?</value>
+  </data>
+  <data name="Live_Consent_Text" xml:space="preserve">
+    <value>{0} wants to operate Plakette: read and change the open label, switch pages, take images of this window.</value>
+  </data>
+  <data name="Live_Consent_Hint" xml:space="preserve">
+    <value>Only allow it if you started this yourself. The permission ends with the connection and is never remembered. Without an answer within {0} seconds the request is refused.</value>
+  </data>
+  <data name="Live_Consent_Allow" xml:space="preserve">
+    <value>Allow for this session</value>
+  </data>
+  <data name="Live_Consent_Deny" xml:space="preserve">
+    <value>Deny</value>
+  </data>
+  <data name="Live_Settings_Section" xml:space="preserve">
+    <value>AI assistants</value>
+  </data>
+  <data name="Live_Settings_Note" xml:space="preserve">
+    <value>AI assistants such as Claude Code operate Plakette through the MCP server Plakette.exe mcp. These switches are guard rails, not a security boundary: an assistant that can run programs can also call the command line.</value>
+  </data>
+  <data name="Live_Settings_Enabled" xml:space="preserve">
+    <value>Allow AI assistants</value>
+  </data>
+  <data name="Live_Settings_EnabledDesc" xml:space="preserve">
+    <value>Off: every request of an AI assistant is refused and the live connection is closed.</value>
+  </data>
+  <data name="Live_Settings_Live" xml:space="preserve">
+    <value>Live connection to this app</value>
+  </data>
+  <data name="Live_Settings_LiveDesc" xml:space="preserve">
+    <value>An AI assistant may connect to the running Plakette after you allow it each time: read and change the open label (every change is one undo step), switch pages, take images of this window. Off ends a connection.</value>
+  </data>
+  <data name="Live_Settings_AllowWrite" xml:space="preserve">
+    <value>Save and export</value>
+  </data>
+  <data name="Live_Settings_AllowWriteDesc" xml:space="preserve">
+    <value>AI assistants may save labels and export files, only into the folders for writing.</value>
+  </data>
+  <data name="Live_Settings_Folders" xml:space="preserve">
+    <value>Folders for writing</value>
+  </data>
+  <data name="Live_Settings_FoldersDesc" xml:space="preserve">
+    <value>The only folders AI assistants may write into.</value>
+  </data>
+  <data name="Live_Settings_FoldersDefault" xml:space="preserve">
+    <value>None set: the labels folder (if one is set), the folder plakette-ki and the project folder of Claude Code.</value>
+  </data>
+  <data name="Live_Settings_FolderAdd" xml:space="preserve">
+    <value>Add folder</value>
+  </data>
+  <data name="Live_Settings_FolderRemove" xml:space="preserve">
+    <value>Remove</value>
+  </data>
+  <data name="Live_Settings_ReadData" xml:space="preserve">
+    <value>Read database contents</value>
+  </data>
+  <data name="Live_Settings_ReadDataDesc" xml:space="preserve">
+    <value>AI assistants may read records of databases and the text of linked files (preview, data, printing).</value>
+  </data>
+  <data name="Live_Settings_AllowPrint" xml:space="preserve">
+    <value>Print</value>
+  </data>
+  <data name="Live_Settings_AllowPrintDesc" xml:space="preserve">
+    <value>AI assistants may print and ask for the state of printers. Takes effect after the MCP server is started again (in Claude Code: /mcp).</value>
+  </data>
+  <data name="Live_Settings_MaxQuantity" xml:space="preserve">
+    <value>Most labels per print</value>
+  </data>
+  <data name="Live_Settings_MaxQuantityDesc" xml:space="preserve">
+    <value>Labels of one print through an AI assistant: quantity × copies; for a label with a record, the labels of that record × copies.</value>
+  </data>
+  <data name="Live_Settings_Setup" xml:space="preserve">
+    <value>Set up in Claude Code</value>
+  </data>
+  <data name="Live_Settings_SetupDesc" xml:space="preserve">
+    <value>Run the command once in a terminal, or put the snippet into the .mcp.json of a project. Plakette changes no configuration itself.</value>
+  </data>
+  <data name="Live_Settings_Copy" xml:space="preserve">
+    <value>Copy</value>
+  </data>
+  <data name="Live_Settings_Copied" xml:space="preserve">
+    <value>The instructions are on the clipboard.</value>
+  </data>
+  <data name="Live_Settings_Privacy" xml:space="preserve">
+    <value>Privacy: Plakette itself sends nothing and has no key for AI services. What an AI assistant reads (labels, images of this window) goes through the assistant to its provider, for Claude Code to Anthropic.</value>
+  </data>
+</root>

@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="PtRaster_Language" xml:space="preserve">
+    <value>Brother P-touch raster</value>
+  </data>
+  <data name="PtRaster_FileType" xml:space="preserve">
+    <value>Brother P-touch raster file</value>
+  </data>
+  <data name="PtRaster_Profile_P710bt" xml:space="preserve">
+    <value>Brother PT-P710BT, tapes 6–24 mm</value>
+  </data>
+  <data name="PtRaster_Profile_Hint" xml:space="preserve">
+    <value>Raster mode, always 180 dpi (the resolution of the label only matters for printer fonts and fill patterns). The label height is the tape width (TZe 6, 9, 12, 18 or 24 mm), the label width is the length along the tape (5 to 400 mm). The edges of the tape and 2 mm at the start and end of each label are not printable; a label shorter than 24.5 mm comes out on a piece of 24.5 mm. Cuts after each label or at the end of the job. Status query (tape, errors) only when sending directly over USB.</value>
+  </data>
+  <data name="PtRaster_Error_Setting" xml:space="preserve">
+    <value>Label: the setting “{0}” is not printed on Brother P-touch raster: {1}</value>
+  </data>
+  <data name="PtRaster_Reason_Dpi" xml:space="preserve">
+    <value>{1} dpi is not a resolution of labels ({2} dpi); Brother P-touch always prints at {0} dpi.</value>
+  </data>
+  <data name="PtRaster_Reason_Media" xml:space="preserve">
+    <value>P-touch tapes are continuous media; set the media type to continuous media.</value>
+  </data>
+  <data name="PtRaster_Reason_Darkness" xml:space="preserve">
+    <value>The raster commands have no darkness; leave the darkness at the printer setting.</value>
+  </data>
+  <data name="PtRaster_Reason_Speed" xml:space="preserve">
+    <value>The raster commands have no print speed; leave the print speed at the printer setting.</value>
+  </data>
+  <data name="PtRaster_Reason_Tape" xml:space="preserve">
+    <value>The label height {0} mm matches no tape. On Brother P-touch the label height is the tape width: {1}.</value>
+  </data>
+  <data name="PtRaster_Reason_Length" xml:space="preserve">
+    <value>A label on P-touch tape must be {0} to {1} mm long; its length is the label width (label: {2} mm).</value>
+  </data>
+  <data name="PtRaster_Reason_CutMode" xml:space="preserve">
+    <value>Brother PT-P710BT cuts only after each label or at the end of the job.</value>
+  </data>
+  <data name="PtRaster_Reason_CutCount" xml:space="preserve">
+    <value>Brother PT-P710BT cannot cut after every {0} labels, only after each label (1).</value>
+  </data>
+  <data name="PtRaster_Reason_CutCondition" xml:space="preserve">
+    <value>Brother P-touch cannot cut depending on a condition.</value>
+  </data>
+  <data name="PtRaster_Tape" xml:space="preserve">
+    <value>{0} mm tape</value>
+  </data>
+  <data name="PtRaster_Error_Margin" xml:space="preserve">
+    <value>Brother P-touch raster: something black lies in the non-printable margin ({0}, at {1} mm from the left and {2} mm from the top). Only {3} to {4} mm along and {5} to {6} mm across the label are printed; move the content inward.</value>
+  </data>
+  <data name="PtRaster_Error_OffsetOutside" xml:space="preserve">
+    <value>Brother P-touch raster: the offset ({1} mm right, {2} mm down) moves the whole print area of {0} off the label, so nothing on the label can be printed. Reduce “Offset right” or “Offset down” in the label setup.</value>
+  </data>
+  <data name="PtRaster_Ui_TestTape" xml:space="preserve">
+    <value>Test label tape</value>
+  </data>
+  <data name="PtRaster_Ui_TestTapeTip" xml:space="preserve">
+    <value>Width of the tape loaded in the printer; the test label is laid out for it. Whether the printer refuses a different tape is not yet checked, so load this tape before printing the test label.</value>
+  </data>
+  <data name="PtRaster_Ui_TestTip" xml:space="preserve">
+    <value>Sends a test label ({0} mm of {1}, {2} dpi) to this printer; load this tape first</value>
+  </data>
+  <data name="PtRaster_Usb_Media_Laminated" xml:space="preserve">
+    <value>laminated</value>
+  </data>
+  <data name="PtRaster_Usb_Media_NonLaminated" xml:space="preserve">
+    <value>non-laminated</value>
+  </data>
+  <data name="PtRaster_Usb_Media_HeatShrink21" xml:space="preserve">
+    <value>heat-shrink tube 2:1</value>
+  </data>
+  <data name="PtRaster_Usb_Media_HeatShrink31" xml:space="preserve">
+    <value>heat-shrink tube 3:1</value>
+  </data>
+  <data name="PtRaster_Usb_Media_Unknown" xml:space="preserve">
+    <value>unknown tape type ({0})</value>
+  </data>
+  <data name="PtRaster_Usb_Color_White" xml:space="preserve">
+    <value>white</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Other" xml:space="preserve">
+    <value>other colour</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Clear" xml:space="preserve">
+    <value>clear</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Red" xml:space="preserve">
+    <value>red</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Blue" xml:space="preserve">
+    <value>blue</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Yellow" xml:space="preserve">
+    <value>yellow</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Green" xml:space="preserve">
+    <value>green</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Black" xml:space="preserve">
+    <value>black</value>
+  </data>
+  <data name="PtRaster_Usb_Color_ClearWhiteText" xml:space="preserve">
+    <value>clear (white text)</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Gold" xml:space="preserve">
+    <value>gold</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Silver" xml:space="preserve">
+    <value>silver</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Orange" xml:space="preserve">
+    <value>orange</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Pink" xml:space="preserve">
+    <value>pink</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Gray" xml:space="preserve">
+    <value>light grey</value>
+  </data>
+  <data name="PtRaster_Usb_Color_LimeGreen" xml:space="preserve">
+    <value>lime green</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Cleaning" xml:space="preserve">
+    <value>cleaning tape</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Stencil" xml:space="preserve">
+    <value>stencil tape</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Incompatible" xml:space="preserve">
+    <value>not supported</value>
+  </data>
+  <data name="PtRaster_Usb_Color_Unknown" xml:space="preserve">
+    <value>unknown ({0})</value>
+  </data>
+  <data name="PtRaster_Usb_Style_Matte" xml:space="preserve">
+    <value>{0}, matte</value>
+  </data>
+  <data name="PtRaster_Usb_Style_Satin" xml:space="preserve">
+    <value>{0}, satin</value>
+  </data>
+  <data name="PtRaster_Usb_Style_Fluorescent" xml:space="preserve">
+    <value>{0}, fluorescent</value>
+  </data>
+  <data name="PtRaster_Usb_Style_HeatShrink" xml:space="preserve">
+    <value>{0} (heat-shrink tube)</value>
+  </data>
+  <data name="PtRaster_Usb_Style_FlexId" xml:space="preserve">
+    <value>{0} (flexible ID tape)</value>
+  </data>
+  <data name="PtRaster_Usb_Error_NoMedia" xml:space="preserve">
+    <value>no tape inserted</value>
+  </data>
+  <data name="PtRaster_Usb_Error_CutterJam" xml:space="preserve">
+    <value>cutter jammed</value>
+  </data>
+  <data name="PtRaster_Usb_Error_WeakBatteries" xml:space="preserve">
+    <value>batteries weak</value>
+  </data>
+  <data name="PtRaster_Usb_Error_HighVoltage" xml:space="preserve">
+    <value>wrong power adapter (voltage too high)</value>
+  </data>
+  <data name="PtRaster_Usb_Error_WrongMedia" xml:space="preserve">
+    <value>wrong tape – replace the tape</value>
+  </data>
+  <data name="PtRaster_Usb_Error_CoverOpen" xml:space="preserve">
+    <value>cover open</value>
+  </data>
+  <data name="PtRaster_Usb_Error_Overheating" xml:space="preserve">
+    <value>overheated</value>
+  </data>
+  <data name="PtRaster_Usb_Error_Other" xml:space="preserve">
+    <value>error code {0}</value>
+  </data>
+  <data name="PtRaster_Usb_Error_Incompatible" xml:space="preserve">
+    <value>tape not supported</value>
+  </data>
+  <data name="PtRaster_Usb_Error_TurnedOff" xml:space="preserve">
+    <value>printer was switched off</value>
+  </data>
+  <data name="PtRaster_Usb_Error_DuringPrint" xml:space="preserve">
+    <value>error while printing</value>
+  </data>
+  <data name="PtRaster_Usb_PrinterError" xml:space="preserve">
+    <value>The P-touch printer “{0}” reports: {1}. Nothing was printed.</value>
+  </data>
+  <data name="PtRaster_Usb_WrongTape" xml:space="preserve">
+    <value>The P-touch printer “{0}” has a {1} inserted, but the label needs a {2}. Insert that tape or change the label to the inserted tape. Nothing was printed.</value>
+  </data>
+  <data name="PtRaster_Usb_NotFound" xml:space="preserve">
+    <value>The P-touch printer “{0}” was not found at USB port {1}. Check that it is switched on and connected with the USB cable. Nothing was printed.</value>
+  </data>
+  <data name="PtRaster_Usb_UnknownDevice" xml:space="preserve">
+    <value>At USB port {1} of “{0}” there is a device Plakette does not know as a P-touch printer (vendor {2}, product {3}); nothing was sent. Plakette sends directly only to the Brother PT-P710BT. Switch off “Send directly over USB” on the printer card to print through the Windows queue.</value>
+  </data>
+  <data name="PtRaster_Usb_Busy" xml:space="preserve">
+    <value>The P-touch printer “{0}” at USB port {1} cannot be opened: {2} Is another program or the Windows print queue using it right now? Nothing was printed.</value>
+  </data>
+  <data name="PtRaster_Usb_NoAnswer" xml:space="preserve">
+    <value>The P-touch printer “{0}” did not answer the status request over USB. Is it switched on? Nothing was printed.</value>
+  </data>
+  <data name="PtRaster_Usb_Unreadable" xml:space="preserve">
+    <value>The P-touch printer “{0}” sent an answer Plakette cannot read ({1}). Nothing was printed.</value>
+  </data>
+  <data name="PtRaster_Usb_WriteTimeout" xml:space="preserve">
+    <value>The P-touch printer “{0}” did not accept the data within {1} seconds; the job was stopped.</value>
+  </data>
+  <data name="PtRaster_Usb_WriteFailed" xml:space="preserve">
+    <value>Sending to the P-touch printer “{0}” over USB failed: {1}</value>
+  </data>
+  <data name="PtRaster_Usb_DirectOff" xml:space="preserve">
+    <value>“Send directly over USB” is switched off for “{0}”; Plakette prints through the Windows queue and cannot ask the printer.</value>
+  </data>
+  <data name="PtRaster_Usb_NotAvailable" xml:space="preserve">
+    <value>Sending directly over USB is only available under Windows; “{0}” is printed through the system queue.</value>
+  </data>
+  <data name="PtRaster_Usb_NotUsbPort" xml:space="preserve">
+    <value>The queue of “{0}” is not on a USB port (port: {1}); Plakette prints through the Windows queue and cannot ask the printer.</value>
+  </data>
+  <data name="PtRaster_Usb_Report_Device" xml:space="preserve">
+    <value>Directly over USB ({0}, {1})</value>
+  </data>
+  <data name="PtRaster_Usb_Report_Tape" xml:space="preserve">
+    <value>Tape: {0}, {1}; tape colour {2}, text colour {3}</value>
+  </data>
+  <data name="PtRaster_Usb_Report_Ready" xml:space="preserve">
+    <value>Ready</value>
+  </data>
+  <data name="PtRaster_Usb_Ui_Direct" xml:space="preserve">
+    <value>Send directly over USB (bypassing the Windows print service)</value>
+  </data>
+  <data name="PtRaster_Usb_Ui_DirectTip" xml:space="preserve">
+    <value>For a P-touch printer on a USB port: Plakette writes the job straight to the printer, first checks the inserted tape and errors and then waits until the label is printed. Off: the job goes through the Windows print queue and the Brother driver.</value>
+  </data>
+  <data name="PtRaster_Usb_Ui_Querying" xml:space="preserve">
+    <value>Asking the printer over USB …</value>
+  </data>
+  <data name="PtRaster_Usb_Ui_QueryTip" xml:space="preserve">
+    <value>Reads the inserted tape (width, type, colours) and errors directly over USB; nothing is printed. The test label tape is set to the inserted tape.</value>
+  </data>
+</root>

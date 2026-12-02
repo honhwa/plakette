@@ -1,0 +1,49 @@
+<!-- SPDX-License-Identifier: MIT -->
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:opt="clr-namespace:Plakette.UI.Options"
+        xmlns:l="clr-namespace:Plakette.Core.Resources;assembly=Plakette.Core"
+        x:Class="Plakette.UI.Options.HelpWindow"
+        Title="{x:Static l:OptionsStrings.Options_Help_WindowTitle}" Width="900" Height="640" MinWidth="560" MinHeight="400"
+        WindowStartupLocation="CenterOwner" FontFamily="{DynamicResource UiFont}" Foreground="{DynamicResource TextFillColorPrimaryBrush}"
+        Background="{DynamicResource ApplicationBackgroundBrush}" UseLayoutRounding="True"
+        Icon="avares://Plakette/Assets/plakette.ico">
+    <Grid ColumnDefinitions="260,*" RowDefinitions="*,Auto">
+
+        <!-- ===================== Themen ===================== -->
+        <DockPanel Margin="16,16,8,12">
+            <TextBox x:Name="SearchBox" DockPanel.Dock="Top" Margin="0,0,0,10" PlaceholderText="{x:Static l:OptionsStrings.Options_Help_Search}"
+                     AutomationProperties.Name="{x:Static l:OptionsStrings.Options_Help_Search}" TextChanged="Search_TextChanged"/>
+            <TextBlock x:Name="NoMatchText" DockPanel.Dock="Top" Text="{x:Static l:OptionsStrings.Options_Help_NoMatch}" Classes="caption"
+                       IsVisible="False" Margin="4,0,0,8"/>
+            <ListBox x:Name="TopicList" Classes="table" SelectionMode="Single" SelectionChanged="TopicList_SelectionChanged"
+                     AutomationProperties.Name="{x:Static l:OptionsStrings.Options_Help_Topics}">
+                <ListBox.ItemTemplate>
+                    <DataTemplate x:DataType="opt:HelpTopic">
+                        <TextBlock Text="{Binding Title}" TextWrapping="Wrap" Margin="4,2"/>
+                    </DataTemplate>
+                </ListBox.ItemTemplate>
+            </ListBox>
+        </DockPanel>
+
+        <!-- ===================== Text ===================== -->
+        <ScrollViewer x:Name="TextScroller" Grid.Column="1" Classes="page" Margin="0,4,0,0">
+            <StackPanel MaxWidth="720" Margin="0,0,24,0">
+                <TextBlock x:Name="TopicTitle" Classes="title" TextWrapping="Wrap" Margin="0,8,0,12"/>
+                <StackPanel x:Name="TopicBody" Spacing="8"/>
+            </StackPanel>
+        </ScrollViewer>
+
+        <!-- ===================== Links ===================== -->
+        <Border Grid.Row="1" Grid.ColumnSpan="2" BorderBrush="{DynamicResource DividerStrokeColorDefaultBrush}" BorderThickness="0,1,0,0" Padding="16,10">
+            <WrapPanel x:Name="LinkPanel" Orientation="Horizontal" ItemSpacing="8" LineSpacing="6">
+                <Button x:Name="SamplesButton" Click="Samples_Click">
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock Text="&#xE838;" Classes="glyph"/>
+                        <TextBlock Text="{x:Static l:OptionsStrings.Options_Help_SamplesFolder}" VerticalAlignment="Center"/>
+                    </StackPanel>
+                </Button>
+            </WrapPanel>
+        </Border>
+    </Grid>
+</Window>

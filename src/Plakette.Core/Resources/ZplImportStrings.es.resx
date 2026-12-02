@@ -1,0 +1,398 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <!-- Spanisch (es): maschinell vorübersetzt (Claude, 2026-11-28), Fachbegriffe nach docs/glossary.csv.
+       NOCH NICHT GEGENGELESEN – vor dem ersten öffentlichen Release liest ein Muttersprachler jede Zeile gegen.
+       Schlüssel und Platzhalter wie in der englischen Datei; LocalizationTests prüft beides. -->
+  <data name="ZplImport_DisplayName" xml:space="preserve">
+    <value>Archivo ZPL</value>
+  </data>
+  <data name="ZplImport_Error_NoLabel" xml:space="preserve">
+    <value>«{0}» no contiene ninguna etiqueta ZPL (^XA … ^XZ).</value>
+  </data>
+  <data name="ZplImport_Error_Dpi" xml:space="preserve">
+    <value>La resolución «{0}» no es compatible (203, 300 o 600 ppp).</value>
+  </data>
+  <data name="ZplImport_Error_Label" xml:space="preserve">
+    <value>La etiqueta {0} no existe; el archivo contiene {1} etiquetas.</value>
+  </data>
+  <data name="ZplImport_LabelName" xml:space="preserve">
+    <value>Etiqueta {0}</value>
+  </data>
+  <data name="ZplImport_LabelRecallName" xml:space="preserve">
+    <value>{0} ({1})</value>
+  </data>
+  <data name="ZplImport_Location" xml:space="preserve">
+    <value>línea {0}, {1}</value>
+  </data>
+  <data name="ZplImport_LocationLabel" xml:space="preserve">
+    <value>etiqueta {0}, línea {1}</value>
+  </data>
+  <data name="ZplImport_LocationLabelCommand" xml:space="preserve">
+    <value>etiqueta {0}, línea {1}, {2}</value>
+  </data>
+  <data name="ZplImport_Report_label" xml:space="preserve">
+    <value>Etiqueta «{0}» con {1} objetos</value>
+  </data>
+  <data name="ZplImport_Report_storedFormat" xml:space="preserve">
+    <value>Formato almacenado {0} con {1} números de campo adoptado como etiqueta; Plakette lo envía completo al imprimir</value>
+  </data>
+  <data name="ZplImport_Report_recall" xml:space="preserve">
+    <value>Llamada del formato {0}: etiqueta con los objetos del formato y los valores llamados</value>
+  </data>
+  <data name="ZplImport_Report_recall_formatMissing" xml:space="preserve">
+    <value>El formato {0} no está en el archivo; solo se adoptaron los campos de la llamada</value>
+  </data>
+  <data name="ZplImport_Report_recall_second" xml:space="preserve">
+    <value>Segunda llamada ({0}) en el mismo formato no adoptada</value>
+  </data>
+  <data name="ZplImport_Report_recall_field" xml:space="preserve">
+    <value>El valor del número de campo {0} no tiene campo en el formato</value>
+  </data>
+  <data name="ZplImport_Report_settingsBlock" xml:space="preserve">
+    <value>Formato sin campos: los ajustes {0} se aplican a las etiquetas siguientes</value>
+  </data>
+  <data name="ZplImport_Report_setup" xml:space="preserve">
+    <value>Ajustes de la etiqueta {0}</value>
+  </data>
+  <data name="ZplImport_Report_setup_dpi" xml:space="preserve">
+    <value>El archivo no indica la resolución: se asume {0} ppp (se puede elegir al importar)</value>
+  </data>
+  <data name="ZplImport_Report_setup_size" xml:space="preserve">
+    <value>Sin ^PW/^LL: tamaño de etiqueta estimado a partir del contenido ({0} × {1} mm)</value>
+  </data>
+  <data name="ZplImport_Report_setup_clamped" xml:space="preserve">
+    <value>{0}: valor {1} limitado a {2}</value>
+  </data>
+  <data name="ZplImport_Report_setup_media" xml:space="preserve">
+    <value>Tipo de material {0} aproximado</value>
+  </data>
+  <data name="ZplImport_Report_setup_printMode" xml:space="preserve">
+    <value>Plakette no conoce el modo de impresión {0}</value>
+  </data>
+  <data name="ZplImport_Report_setup_mirror" xml:space="preserve">
+    <value>^PM (reflejar toda la etiqueta) no es compatible</value>
+  </data>
+  <data name="ZplImport_Report_setup_relativeDarkness" xml:space="preserve">
+    <value>^MD (oscuridad relativa a la impresora, {0}) sumado a ~SD si existe</value>
+  </data>
+  <data name="ZplImport_Report_setup_units" xml:space="preserve">
+    <value>Conversión ^MU de {0} a {1} ppp aplicada a las coordenadas</value>
+  </data>
+  <data name="ZplImport_Report_encoding" xml:space="preserve">
+    <value>Juego de caracteres ^CI{0} aproximado</value>
+  </data>
+  <data name="ZplImport_Report_quantity" xml:space="preserve">
+    <value>La cantidad {0} se elige al imprimir</value>
+  </data>
+  <data name="ZplImport_Report_comment" xml:space="preserve">
+    <value>Comentarios (^FX) adoptados en los comentarios de la etiqueta</value>
+  </data>
+  <data name="ZplImport_Report_format_unterminated" xml:space="preserve">
+    <value>Formato sin ^XZ terminado en el siguiente ^XA o al final del archivo</value>
+  </data>
+  <data name="ZplImport_Report_outsideFormat" xml:space="preserve">
+    <value>{0} fuera de ^XA … ^XZ (la impresora lo ignora)</value>
+  </data>
+  <data name="ZplImport_Report_printer" xml:space="preserve">
+    <value>{0} modifica la impresora y nunca se adopta (seguridad)</value>
+  </data>
+  <data name="ZplImport_Report_action" xml:space="preserve">
+    <value>{0} activa una acción en la impresora y no se adopta</value>
+  </data>
+  <data name="ZplImport_Report_unknown" xml:space="preserve">
+    <value>Comando desconocido {0}</value>
+  </data>
+  <data name="ZplImport_Report_stray" xml:space="preserve">
+    <value>{0} caracteres fuera de comandos ignorados</value>
+  </data>
+  <data name="ZplImport_Report_report_truncated" xml:space="preserve">
+    <value>{0} entradas más del informe omitidas</value>
+  </data>
+  <data name="ZplImport_Report_limit_labels" xml:space="preserve">
+    <value>Más de {0} etiquetas: el resto no se adopta</value>
+  </data>
+  <data name="ZplImport_Report_limit_items" xml:space="preserve">
+    <value>Más de {0} objetos: el resto no se adopta</value>
+  </data>
+  <data name="ZplImport_Report_limit_graphics" xml:space="preserve">
+    <value>Más de {0} gráficos almacenados: el resto no se adopta</value>
+  </data>
+  <data name="ZplImport_Report_field_truncated" xml:space="preserve">
+    <value>Datos de campo de más de {0} caracteres recortados</value>
+  </data>
+  <data name="ZplImport_Report_variable" xml:space="preserve">
+    <value>Número de campo {0} como variable {1}</value>
+  </data>
+  <data name="ZplImport_Report_serial" xml:space="preserve">
+    <value>Serialización como contador {0}</value>
+  </data>
+  <data name="ZplImport_Report_serial_mask" xml:space="preserve">
+    <value>Máscara de serialización {0} no adoptada; el texto queda fijo</value>
+  </data>
+  <data name="ZplImport_Report_clock" xml:space="preserve">
+    <value>Reloj en tiempo real (^FC) no adoptado; el texto queda como está escrito</value>
+  </data>
+  <data name="ZplImport_Report_text" xml:space="preserve">
+    <value>Texto «{0}»</value>
+  </data>
+  <data name="ZplImport_Report_text_font" xml:space="preserve">
+    <value>Fuente de impresora {0} sustituida por la fuente 0</value>
+  </data>
+  <data name="ZplImport_Report_text_loadedFont" xml:space="preserve">
+    <value>La fuente {0} es un archivo de la impresora; la vista previa necesita que esté cargada en Plakette</value>
+  </data>
+  <data name="ZplImport_Report_text_typeset" xml:space="preserve">
+    <value>^FT (línea base) convertido a la esquina superior izquierda</value>
+  </data>
+  <data name="ZplImport_Report_text_lines" xml:space="preserve">
+    <value>^FB con más de {0} líneas limitado</value>
+  </data>
+  <data name="ZplImport_Report_text_indent" xml:space="preserve">
+    <value>Sangría francesa {0} de ^FB no adoptada</value>
+  </data>
+  <data name="ZplImport_Report_text_reverse" xml:space="preserve">
+    <value>^FPR (inverso) aproximado como de derecha a izquierda</value>
+  </data>
+  <data name="ZplImport_Report_text_fontSize" xml:space="preserve">
+    <value>Tamaño de fuente {0} puntos limitado a {1} mm</value>
+  </data>
+  <data name="ZplImport_Report_font_alias" xml:space="preserve">
+    <value>La letra de fuente {0} remite a {1}</value>
+  </data>
+  <data name="ZplImport_Report_font_download" xml:space="preserve">
+    <value>La fuente {0} del archivo no se adopta; los textos remiten a su nombre</value>
+  </data>
+  <data name="ZplImport_Report_barcode" xml:space="preserve">
+    <value>Código de barras {0}</value>
+  </data>
+  <data name="ZplImport_Report_barcode_unsupported" xml:space="preserve">
+    <value>El comando de código de barras {0} no tiene equivalente en Plakette</value>
+  </data>
+  <data name="ZplImport_Report_barcode_approximated" xml:space="preserve">
+    <value>{0}: {1} aproximado</value>
+  </data>
+  <data name="ZplImport_Report_barcode_addOn" xml:space="preserve">
+    <value>Código adicional añadido: {0}</value>
+  </data>
+  <data name="ZplImport_Report_barcode_addOnAlone" xml:space="preserve">
+    <value>{0} sin código EAN/UPC delante</value>
+  </data>
+  <data name="ZplImport_Report_barcode_typeset" xml:space="preserve">
+    <value>^FT de un código de barras girado aproximado</value>
+  </data>
+  <data name="ZplImport_Report_barcode_content" xml:space="preserve">
+    <value>El contenido del código {0} no se puede codificar; compruébelo en el diseñador</value>
+  </data>
+  <data name="ZplImport_Report_barcode_humanReadable" xml:space="preserve">
+    <value>Línea de interpretación del código {0} reconocida a partir de campos de texto propios</value>
+  </data>
+  <data name="ZplImport_Report_barcode_notShown" xml:space="preserve">
+    <value>El código {0} se adoptó, pero esta versión aún no lo muestra (error en el objeto)</value>
+  </data>
+  <data name="ZplImport_Report_line" xml:space="preserve">
+    <value>Línea</value>
+  </data>
+  <data name="ZplImport_Report_box" xml:space="preserve">
+    <value>Rectángulo</value>
+  </data>
+  <data name="ZplImport_Report_circle" xml:space="preserve">
+    <value>Círculo</value>
+  </data>
+  <data name="ZplImport_Report_ellipse" xml:space="preserve">
+    <value>Elipse</value>
+  </data>
+  <data name="ZplImport_Report_diagonal" xml:space="preserve">
+    <value>Línea diagonal</value>
+  </data>
+  <data name="ZplImport_Report_diagonal_approximated" xml:space="preserve">
+    <value>Línea diagonal aproximada</value>
+  </data>
+  <data name="ZplImport_Report_symbol" xml:space="preserve">
+    <value>Símbolo gráfico como texto «{0}»</value>
+  </data>
+  <data name="ZplImport_Report_symbol_unsupported" xml:space="preserve">
+    <value>El símbolo gráfico {0} no está disponible</value>
+  </data>
+  <data name="ZplImport_Report_graphic" xml:space="preserve">
+    <value>Gráfico de {0} × {1} puntos como imagen</value>
+  </data>
+  <data name="ZplImport_Report_graphic_stored" xml:space="preserve">
+    <value>Gráfico almacenado {0} como imagen</value>
+  </data>
+  <data name="ZplImport_Report_graphic_download" xml:space="preserve">
+    <value>Gráfico {0} ({1} × {2} puntos) leído</value>
+  </data>
+  <data name="ZplImport_Report_graphic_missing" xml:space="preserve">
+    <value>El gráfico almacenado {0} no está en el archivo</value>
+  </data>
+  <data name="ZplImport_Report_graphic_tooLarge" xml:space="preserve">
+    <value>El gráfico de {0} × {1} puntos es demasiado grande (máximo {2} × {3}) y se rechazó</value>
+  </data>
+  <data name="ZplImport_Report_graphic_invalid" xml:space="preserve">
+    <value>Los datos gráficos de {0} no son válidos</value>
+  </data>
+  <data name="ZplImport_Report_graphic_format" xml:space="preserve">
+    <value>No se puede leer el formato gráfico {0}</value>
+  </data>
+  <data name="ZplImport_Report_graphic_budget" xml:space="preserve">
+    <value>Se rechazan gráficos de más de {0} MiB en total</value>
+  </data>
+  <data name="ZplImport_Report_graphic_png" xml:space="preserve">
+    <value>PNG {0} × {1} convertido a blanco y negro</value>
+  </data>
+  <data name="ZplImport_Report_rfid" xml:space="preserve">
+    <value>Datos RFID (memoria {0})</value>
+  </data>
+  <data name="ZplImport_Report_rfid_read" xml:space="preserve">
+    <value>{0}: la lectura de la etiqueta en la impresora no se adopta</value>
+  </data>
+  <data name="ZplImport_Report_rfid_lock" xml:space="preserve">
+    <value>Bloqueo de la memoria RFID aproximado</value>
+  </data>
+  <data name="ZplImport_Report_rfid_epc" xml:space="preserve">
+    <value>Estructura de datos EPC (^RB) aproximada</value>
+  </data>
+  <data name="ZplImport_Report_rfid_setup" xml:space="preserve">
+    <value>Ajuste RFID {0}</value>
+  </data>
+  <data name="ZplImport_Report_rfid_unsupported" xml:space="preserve">
+    <value>{0} no tiene campo en el modelo y se aproxima</value>
+  </data>
+  <data name="ZplImport_Start_Title" xml:space="preserve">
+    <value>Adoptar datos de impresión</value>
+  </data>
+  <data name="ZplImport_Start_Text" xml:space="preserve">
+    <value>Abre ZPL y datos de impresora de otros lenguajes de impresora (.zpl, .prn, .txt, impresión a archivo, formatos almacenados) como etiqueta nueva y muestra qué se adoptó, aproximó u omitió.</value>
+  </data>
+  <data name="ZplImport_Start_Choose" xml:space="preserve">
+    <value>Elegir archivo …</value>
+  </data>
+  <data name="ZplImport_Start_Capture" xml:space="preserve">
+    <value>Captura …</value>
+  </data>
+  <data name="ZplImport_Start_Dpi" xml:space="preserve">
+    <value>Resolución del archivo</value>
+  </data>
+  <data name="ZplImport_Start_DpiValue" xml:space="preserve">
+    <value>{0} ppp</value>
+  </data>
+  <data name="ZplImport_FileType" xml:space="preserve">
+    <value>Archivos ZPL</value>
+  </data>
+  <data name="ZplImport_ReportWindow_Title" xml:space="preserve">
+    <value>Informe de importación – {0}</value>
+  </data>
+  <data name="ZplImport_ReportWindow_Summary" xml:space="preserve">
+    <value>{0} adoptados, {1} aproximados, {2} no adoptados</value>
+  </data>
+  <data name="ZplImport_ReportWindow_OnlyProblems" xml:space="preserve">
+    <value>Solo lo aproximado y lo no adoptado</value>
+  </data>
+  <data name="ZplImport_ReportWindow_Close" xml:space="preserve">
+    <value>Cerrar</value>
+  </data>
+  <data name="ZplImport_Capture_Title" xml:space="preserve">
+    <value>Capturar datos de impresión</value>
+  </data>
+  <data name="ZplImport_Capture_Intro" xml:space="preserve">
+    <value>Plakette se hace pasar por una impresora de red (RAW) y recibe los datos de impresión de otro programa. Configure en él una impresora de red con la dirección de este equipo y el puerto de abajo e imprima la etiqueta. Plakette no imprime los datos ni responde al programa.</value>
+  </data>
+  <data name="ZplImport_Capture_Port" xml:space="preserve">
+    <value>Puerto</value>
+  </data>
+  <data name="ZplImport_Capture_Network" xml:space="preserve">
+    <value>Accesible desde la red (si no, solo desde este equipo)</value>
+  </data>
+  <data name="ZplImport_Capture_Forward" xml:space="preserve">
+    <value>Reenviar a la impresora (host:puerto, opcional)</value>
+  </data>
+  <data name="ZplImport_Capture_Start" xml:space="preserve">
+    <value>Iniciar</value>
+  </data>
+  <data name="ZplImport_Capture_Stop" xml:space="preserve">
+    <value>Detener</value>
+  </data>
+  <data name="ZplImport_Capture_Take" xml:space="preserve">
+    <value>Adoptar</value>
+  </data>
+  <data name="ZplImport_Capture_Waiting" xml:space="preserve">
+    <value>Esperando datos de impresión en {0}:{1} …</value>
+  </data>
+  <data name="ZplImport_Capture_Received" xml:space="preserve">
+    <value>{0} bytes recibidos de {1}.</value>
+  </data>
+  <data name="ZplImport_Capture_Forwarded" xml:space="preserve">
+    <value>{0} bytes recibidos de {1} y reenviados a {2}.</value>
+  </data>
+  <data name="ZplImport_Capture_Truncated" xml:space="preserve">
+    <value>Se recibieron más de {0} MiB; el trabajo se descartó.</value>
+  </data>
+  <data name="ZplImport_Capture_Failed" xml:space="preserve">
+    <value>La captura falló: {0}</value>
+  </data>
+  <data name="ZplImport_Capture_ForwardInvalid" xml:space="preserve">
+    <value>«{0}» no es una dirección de impresora (host:puerto).</value>
+  </data>
+  <data name="ZplImport_Capture_Empty" xml:space="preserve">
+    <value>No se recibieron datos de impresión.</value>
+  </data>
+  <data name="ZplImport_Cli_Help" xml:space="preserve">
+    <value>Importación y captura:
+  {0} import &lt;archivo&gt; [--output DESTINO.plakette] [--dpi 203|300|600] [--label N] [--report] [--overwrite] [--password-file ARCHIVO]
+      Convierte un archivo de otro formato (integrado: ZPL .zpl/.prn/.txt, EPL2 .epl, CPCL .cpcl, TSPL .tspl, DPL .dpl, SBPL .sbpl, cab JScript .jscript, Brother QL/P-touch .bin, imágenes .png/.jpg/.bmp/.gif/.tif/.webp/.pdf; ZebraDesigner 3/NiceLabel .nlbl/.nsln/.slnz/.slnx/.lbl/.xff) en una etiqueta y lista lo aproximado o no adoptado
+      (--report: cada entrada). Sin --output la etiqueta se crea junto al archivo.
+      Contraseña de los archivos de ZebraDesigner 3/NiceLabel, la primera indicada: --password-file ARCHIVO, PLAKETTE_NLBL_PASSWORD_FILE,
+      PLAKETTE_NLBL_PASSWORD, la recordada; ninguna opción acepta la contraseña en texto plano.
+  {0} capture [--port {1}] [--network] [--output ARCHIVO.zpl] [--forward HOST:PUERTO [--senders IP,…]] [--count N] [--import] [--dpi 203|300|600]
+      Recibe datos de impresión como una impresora de red (sin --network solo desde este equipo), los escribe en un archivo y,
+      con --forward, los reenvía sin cambios a la impresora. --import convierte la captura en una etiqueta.
+  Alemán: importieren … (--ausgabe, --etikett, --bericht, --ueberschreiben, --passwort-datei), mitschneiden … (--netz, --weiterleiten, --anzahl, --importieren).</value>
+  </data>
+  <data name="ZplImport_Cli_Imported" xml:space="preserve">
+    <value>{0} → {1}: {2} etiqueta(s), {3} adoptados, {4} aproximados, {5} no adoptados</value>
+  </data>
+  <data name="ZplImport_Cli_ValueMissing" xml:space="preserve">
+    <value>La opción {0} necesita un valor.</value>
+  </data>
+  <data name="ZplImport_Cli_PortInvalid" xml:space="preserve">
+    <value>«{0}» no es un puerto (0 … 65535).</value>
+  </data>
+  <data name="ZplImport_Cli_CountInvalid" xml:space="preserve">
+    <value>«{0}» no es un número de trabajos (1 … 1000).</value>
+  </data>
+  <data name="ZplImport_Cli_Listening" xml:space="preserve">
+    <value>Esperando datos de impresión en {0}:{1} (Ctrl+C termina) …</value>
+  </data>
+  <data name="ZplImport_Cli_Captured" xml:space="preserve">
+    <value>{0} bytes de {1} → {2}</value>
+  </data>
+  <data name="ZplImport_Cli_CapturedForwarded" xml:space="preserve">
+    <value>{0} bytes de {1} → {2}, reenviados a {3}</value>
+  </data>
+  <data name="ZplImport_Cli_CaptureTruncated" xml:space="preserve">
+    <value>Más de {0} MiB de {1}: descartado</value>
+  </data>
+  <data name="ZplImport_Report_text_hexBlock" xml:space="preserve">
+    <value>Bloque de campo bajo ^FH\ con \&amp; o \\: la referencia no indica si la impresora conserva la barra invertida para ^FB; adoptado como salto de línea</value>
+  </data>
+  <data name="ZplImport_Capture_Senders" xml:space="preserve">
+    <value>Remitentes permitidos (direcciones IP separadas por comas; necesario para reenviar desde la red)</value>
+  </data>
+  <data name="ZplImport_Capture_SendersInvalid" xml:space="preserve">
+    <value>«{0}» no es una lista de direcciones IP.</value>
+  </data>
+  <data name="ZplImport_Capture_BridgeNeedsSenders" xml:space="preserve">
+    <value>Accesible desde la red, el puente reenviaría a la impresora los trabajos de cualquier remitente. Indique los remitentes permitidos.</value>
+  </data>
+  <data name="ZplImport_Cli_HelpSenders" xml:space="preserve">
+    <value>  --senders IP,…: solo estos remitentes (además de este equipo) pueden enviar; obligatorio para --network junto con --forward.</value>
+  </data>
+  <data name="ZplImport_Error_Resources" xml:space="preserve">
+    <value>«{0}» necesita más memoria de la que puede usar una importación (gráficos demasiado grandes); no se ha importado nada.</value>
+  </data>
+</root>

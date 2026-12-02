@@ -1,0 +1,1005 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Job_Check_BatchLayout" xml:space="preserve">
+    <value>Batches with header and footer labels cannot be combined with several labels per page.</value>
+  </data>
+  <data name="Job_Check_BatchVariable" xml:space="preserve">
+    <value>The batch needs a variable (batch size from a variable or new batch on value change).</value>
+  </data>
+  <data name="Job_Check_CutterMode" xml:space="preserve">
+    <value>The cutter cannot be used with the print mode “{0}”.</value>
+  </data>
+  <data name="Job_Check_CutterVariable" xml:space="preserve">
+    <value>The cutter needs a variable (cut on value change or after a quantity from a variable).</value>
+  </data>
+  <data name="Job_Check_LeftShift" xml:space="preserve">
+    <value>The horizontal print correction of {0} mm is outside the range of the printer.</value>
+  </data>
+  <data name="Job_Check_NoBackPage" xml:space="preserve">
+    <value>Double-sided printing is switched on, but the label has no back side.</value>
+  </data>
+  <data name="Job_Check_NoBatchPages" xml:space="preserve">
+    <value>Batch printing is switched on, but the label has neither a header nor a footer label.</value>
+  </data>
+  <data name="Job_Check_TopShift" xml:space="preserve">
+    <value>The vertical print correction of {0} mm is outside the range of the printer (±{1} dots).</value>
+  </data>
+  <data name="Job_Check_VariableLengthBatch" xml:space="preserve">
+    <value>Variable length cannot be combined with batch printing (header and footer are part of the receipt).</value>
+  </data>
+  <data name="Job_Check_VariableLengthLayout" xml:space="preserve">
+    <value>Variable length cannot be combined with several labels per page or with sheets.</value>
+  </data>
+  <data name="Job_Cli_Help" xml:space="preserve">
+    <value>Job options for print and convert:
+  --pages N            quantity in pages (several labels per page)
+  --unlimited          all records, until a counter reaches its limit, otherwise the printer repeats the label
+  --sets N             repeat the whole sequence N times
+  --skip N             leave N positions empty on the first page
+  --test               test print: one label with the initial values
+  --store NAME         store the label in the printer (^DF) instead of printing
+  --recall NAME        recall the stored format (^XF) and send only the values
+  --storage R|E|B      printer memory for --store/--recall (RAM, flash, card)
+  --darkness N, --speed N, --print-mode tear-off|peel-off|cutter|delayed-cut|rewind|applicator|kiosk
+                       printer settings for this job only
+  --label N|all        print label N of the file (from 1) or all labels
+  --append             print/convert to file: append instead of replacing
+  --values FILE        initial values from a .values/.defaults file (name=value or XML)
+Printer status:
+  {0} status HOST[:PORT] | status --printer NAME
+                       state of a network printer (~HS); exit code 0 OK, 1 warning, 2 critical, 3 unknown</value>
+  </data>
+  <data name="Job_Cli_LabelMissing" xml:space="preserve">
+    <value>The file has no label {0} (it has {1}).</value>
+  </data>
+  <data name="Job_Cli_ModeInvalid" xml:space="preserve">
+    <value>{0}: unknown print mode “{1}”.</value>
+  </data>
+  <data name="Job_Cli_StateCritical" xml:space="preserve">
+    <value>CRITICAL</value>
+  </data>
+  <data name="Job_Cli_StateOk" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Job_Cli_StateUnknown" xml:space="preserve">
+    <value>UNKNOWN</value>
+  </data>
+  <data name="Job_Cli_StateWarning" xml:space="preserve">
+    <value>WARNING</value>
+  </data>
+  <data name="Job_Cli_StatusLine" xml:space="preserve">
+    <value>{0} – {1}</value>
+  </data>
+  <data name="Job_Cli_StorageInvalid" xml:space="preserve">
+    <value>{0}: unknown printer memory “{1}” (R, E or B).</value>
+  </data>
+  <data name="Job_Cli_StoreQuantity" xml:space="preserve">
+    <value>--store stores one format; it cannot be combined with --pages or --unlimited.</value>
+  </data>
+  <data name="Job_Confirm_Custom" xml:space="preserve">
+    <value>This label contains its own printer commands that are sent unchanged:
+{0}
+
+Only print if you trust the source of the file. Print?</value>
+  </data>
+  <data name="Job_Confirm_CustomTitle" xml:space="preserve">
+    <value>Own printer commands</value>
+  </data>
+  <data name="Job_Confirm_Lock" xml:space="preserve">
+    <value>The RFID tags will be locked or permanently changed. Permanent locks cannot be undone. Print?</value>
+  </data>
+  <data name="Job_Confirm_LockTitle" xml:space="preserve">
+    <value>Lock RFID tags</value>
+  </data>
+  <data name="Job_Confirm_Permanent" xml:space="preserve">
+    <value>The label is stored permanently in the printer (flash or memory card) and stays there after switching off. Store?</value>
+  </data>
+  <data name="Job_Confirm_PermanentTitle" xml:space="preserve">
+    <value>Store permanently</value>
+  </data>
+  <data name="Job_Custom_After" xml:space="preserve">
+    <value>Label “{0}”: after the label</value>
+  </data>
+  <data name="Job_Custom_Before" xml:space="preserve">
+    <value>Label “{0}”: before the label</value>
+  </data>
+  <data name="Job_Custom_Field" xml:space="preserve">
+    <value>Object “{0}”</value>
+  </data>
+  <data name="Job_Custom_Variable" xml:space="preserve">
+    <value>Variable “{0}”</value>
+  </data>
+  <data name="Job_Epc_Character" xml:space="preserve">
+    <value>The character “{0}” is not allowed in “{1}”.</value>
+  </data>
+  <data name="Job_Epc_FieldInvalid" xml:space="preserve">
+    <value>The EPC field “{0}” has an invalid value “{1}”.</value>
+  </data>
+  <data name="Job_Epc_FieldMissing" xml:space="preserve">
+    <value>The EPC field “{0}” is missing.</value>
+  </data>
+  <data name="Job_Epc_Filter" xml:space="preserve">
+    <value>The EPC filter value {0} must be 0 to {1}.</value>
+  </data>
+  <data name="Job_Epc_ReferenceLength" xml:space="preserve">
+    <value>With a company prefix of {1} digits the reference must have {0} digits (“{2}”).</value>
+  </data>
+  <data name="Job_Epc_SchemeUnsupported" xml:space="preserve">
+    <value>The EPC scheme {0} cannot be encoded (64-bit schemes need the company prefix index table of GS1).</value>
+  </data>
+  <data name="Job_Field_VariableNeedsElement" xml:space="preserve">
+    <value>The object uses a data source but would be printed as a graphic; this label allows variable content only in printer elements.</value>
+  </data>
+  <data name="Job_File_AppendFailed" xml:space="preserve">
+    <value>Could not append to “{0}”: {1}</value>
+  </data>
+  <data name="Job_Layout_DoesNotFit" xml:space="preserve">
+    <value>The labels with margins and gaps do not fit on the sheet ({0} × {1} mm).</value>
+  </data>
+  <data name="Job_Page_Append" xml:space="preserve">
+    <value>Append to the file</value>
+  </data>
+  <data name="Job_Page_Darkness" xml:space="preserve">
+    <value>Darkness</value>
+  </data>
+  <data name="Job_Page_Label" xml:space="preserve">
+    <value>Label of the file</value>
+  </data>
+  <data name="Job_Page_LabelNumber" xml:space="preserve">
+    <value>Label {0}</value>
+  </data>
+  <data name="Job_Page_ModeLabels" xml:space="preserve">
+    <value>Number of labels</value>
+  </data>
+  <data name="Job_Page_ModePages" xml:space="preserve">
+    <value>Number of pages</value>
+  </data>
+  <data name="Job_Page_ModeUnlimited" xml:space="preserve">
+    <value>All (unlimited)</value>
+  </data>
+  <data name="Job_Page_More" xml:space="preserve">
+    <value>More quantity settings</value>
+  </data>
+  <data name="Job_Page_PagePosition" xml:space="preserve">
+    <value>Page {0} of {1}</value>
+  </data>
+  <data name="Job_Page_Pages" xml:space="preserve">
+    <value>Pages</value>
+  </data>
+  <data name="Job_Page_PartBack" xml:space="preserve">
+    <value>Back</value>
+  </data>
+  <data name="Job_Page_PartFooter" xml:space="preserve">
+    <value>Footer</value>
+  </data>
+  <data name="Job_Page_PartFront" xml:space="preserve">
+    <value>Front</value>
+  </data>
+  <data name="Job_Page_PartHeader" xml:space="preserve">
+    <value>Header</value>
+  </data>
+  <data name="Job_Page_PreviewPart" xml:space="preserve">
+    <value>Page shown</value>
+  </data>
+  <data name="Job_Page_Recall" xml:space="preserve">
+    <value>Recall from the printer instead of sending</value>
+  </data>
+  <data name="Job_Page_Sets" xml:space="preserve">
+    <value>Label sets</value>
+  </data>
+  <data name="Job_Page_Settings" xml:space="preserve">
+    <value>Printer settings for this job</value>
+  </data>
+  <data name="Job_Page_SettingsHint" xml:space="preserve">
+    <value>Apply only to this job and are not stored in the label.</value>
+  </data>
+  <data name="Job_Page_Skipped" xml:space="preserve">
+    <value>Skipped labels</value>
+  </data>
+  <data name="Job_Page_Speed" xml:space="preserve">
+    <value>Speed</value>
+  </data>
+  <data name="Job_Page_Status" xml:space="preserve">
+    <value>Printer status</value>
+  </data>
+  <data name="Job_Page_StatusLine" xml:space="preserve">
+    <value>{0}: {1}</value>
+  </data>
+  <data name="Job_Page_StatusQuerying" xml:space="preserve">
+    <value>Asking the printer…</value>
+  </data>
+  <data name="Job_Page_Store" xml:space="preserve">
+    <value>Store in printer</value>
+  </data>
+  <data name="Job_Page_StoreHint" xml:space="preserve">
+    <value>Stores the label as a format with numbered fields; afterwards printing with recall sends only the values.</value>
+  </data>
+  <data name="Job_Page_StoreNotAllowed" xml:space="preserve">
+    <value>Storing in the printer is switched off in the settings.</value>
+  </data>
+  <data name="Job_Page_TestPrint" xml:space="preserve">
+    <value>Test print</value>
+  </data>
+  <data name="Job_Page_ToFile" xml:space="preserve">
+    <value>Print to file</value>
+  </data>
+  <data name="Job_Plan_BatchQuantityInvalid" xml:space="preserve">
+    <value>The batch size from “{0}” is not a whole number ≥ 1 (value “{1}”).</value>
+  </data>
+  <data name="Job_Plan_CutAndPause" xml:space="preserve">
+    <value>Cutting and pausing cannot be combined in one job.</value>
+  </data>
+  <data name="Job_Plan_CutQuantityInvalid" xml:space="preserve">
+    <value>The number of labels per cut from “{0}” is not a whole number ≥ 1 (value “{1}”).</value>
+  </data>
+  <data name="Job_Plan_TooManyLabels" xml:space="preserve">
+    <value>The job is too large: labels times sets must not exceed {0:N0}.</value>
+  </data>
+  <data name="Job_Plan_TooManySeparate" xml:space="preserve">
+    <value>Sending every label separately is possible for at most {0:N0} labels.</value>
+  </data>
+  <data name="Job_Plan_TooManySlots" xml:space="preserve">
+    <value>With several labels per page or double-sided printing, a job can hold at most {0:N0} labels.</value>
+  </data>
+  <data name="Job_Quantity_FromCounter" xml:space="preserve">
+    <value>{0:N0} label(s) – until a counter reaches its limit</value>
+  </data>
+  <data name="Job_Quantity_FromDatabase" xml:space="preserve">
+    <value>{0:N0} label(s) from the database records</value>
+  </data>
+  <data name="Job_Quantity_FromPages" xml:space="preserve">
+    <value>{0:N0} label(s) to fill the pages</value>
+  </data>
+  <data name="Job_Quantity_JobMaximum" xml:space="preserve">
+    <value>{0:N0} label(s) – the most a job can hold</value>
+  </data>
+  <data name="Job_Quantity_PrinterMaximum" xml:space="preserve">
+    <value>Unlimited: the printer repeats the label (up to {0:N0})</value>
+  </data>
+  <data name="Job_Rfid_AsciiInvalid" xml:space="preserve">
+    <value>The RFID data “{0}” contains characters outside ASCII.</value>
+  </data>
+  <data name="Job_Rfid_BankNotGen2" xml:space="preserve">
+    <value>The memory bank {0} does not exist on Gen 2 tags.</value>
+  </data>
+  <data name="Job_Rfid_BankNotLockable" xml:space="preserve">
+    <value>The memory bank {0} cannot be locked.</value>
+  </data>
+  <data name="Job_Rfid_BlockList" xml:space="preserve">
+    <value>The block list “{0}” is invalid (example: 1,3,5-7).</value>
+  </data>
+  <data name="Job_Rfid_BlockLock" xml:space="preserve">
+    <value>Single blocks can only be locked permanently, and only in user memory.</value>
+  </data>
+  <data name="Job_Rfid_EpcHeader" xml:space="preserve">
+    <value>The EPC data “{1}” does not start with the header {0}.</value>
+  </data>
+  <data name="Job_Rfid_HexInvalid" xml:space="preserve">
+    <value>The RFID data “{0}” is not hexadecimal with whole bytes.</value>
+  </data>
+  <data name="Job_Rfid_LabelsToTry" xml:space="preserve">
+    <value>The number of labels to try after a write error ({0}) must be 1 to {1}.</value>
+  </data>
+  <data name="Job_Rfid_LockNeedsPassword" xml:space="preserve">
+    <value>Locking or unlocking needs an access password other than 00000000.</value>
+  </data>
+  <data name="Job_Rfid_NotPrinted" xml:space="preserve">
+    <value>The RFID setting “{0}” is not sent to the printer in this version.</value>
+  </data>
+  <data name="Job_Rfid_NumberInvalid" xml:space="preserve">
+    <value>The RFID data “{0}” is not a whole number.</value>
+  </data>
+  <data name="Job_Rfid_PasswordInvalid" xml:space="preserve">
+    <value>An RFID password must be 8 hex characters, a number up to 4294967295 or 4 ASCII characters.</value>
+  </data>
+  <data name="Job_Rfid_ReadLength" xml:space="preserve">
+    <value>Read &amp; Print needs a length (only the tag ID has a standard length).</value>
+  </data>
+  <data name="Job_Rfid_ReadNeedsElement" xml:space="preserve">
+    <value>Read &amp; Print works only with a printer element (printer font or printer barcode), not as a graphic.</value>
+  </data>
+  <data name="Job_Rfid_ReadStart" xml:space="preserve">
+    <value>Read &amp; Print by bytes must start at an even byte (Gen 2 reads whole words).</value>
+  </data>
+  <data name="Job_Rfid_Retries" xml:space="preserve">
+    <value>The number of write retries ({0}) must be 0 to {1}.</value>
+  </data>
+  <data name="Job_Rfid_TagType" xml:space="preserve">
+    <value>The tag type “{0}” is not supported (Plakette writes UHF Gen 2 tags).</value>
+  </data>
+  <data name="Job_Rfid_TidReadOnly" xml:space="preserve">
+    <value>The tag ID (TID) is read-only and cannot be written.</value>
+  </data>
+  <data name="Job_Rfid_WordLength" xml:space="preserve">
+    <value>The RFID data “{0}” must fill whole words (2 bytes).</value>
+  </data>
+  <data name="Job_Service_Stored" xml:space="preserve">
+    <value>Label stored in printer “{0}”.</value>
+  </data>
+  <data name="Job_Service_Unlimited" xml:space="preserve">
+    <value>Sent to “{0}”: the printer repeats the label until it is stopped.</value>
+  </data>
+  <data name="Job_Status_BufferFull" xml:space="preserve">
+    <value>Receive buffer full</value>
+  </data>
+  <data name="Job_Status_Calibrate" xml:space="preserve">
+    <value>Media needs calibration</value>
+  </data>
+  <data name="Job_Status_CleanHead" xml:space="preserve">
+    <value>Clean the printhead</value>
+  </data>
+  <data name="Job_Status_CorruptRam" xml:space="preserve">
+    <value>Printer memory corrupt</value>
+  </data>
+  <data name="Job_Status_CutterFault" xml:space="preserve">
+    <value>Cutter fault</value>
+  </data>
+  <data name="Job_Status_HeadOpen" xml:space="preserve">
+    <value>Printhead open</value>
+  </data>
+  <data name="Job_Status_Invalid" xml:space="preserve">
+    <value>The printer sent an unreadable status.</value>
+  </data>
+  <data name="Job_Status_NoAnswer" xml:space="preserve">
+    <value>No answer (printer offline or no status over this connection)</value>
+  </data>
+  <data name="Job_Status_NotNetwork" xml:space="preserve">
+    <value>The status can only be read from network printers (TCP).</value>
+  </data>
+  <data name="Job_Status_OtherErrors" xml:space="preserve">
+    <value>Printer error (code {0})</value>
+  </data>
+  <data name="Job_Status_OverTemperature" xml:space="preserve">
+    <value>Overheated</value>
+  </data>
+  <data name="Job_Status_PaperLow" xml:space="preserve">
+    <value>Media nearly used up</value>
+  </data>
+  <data name="Job_Status_PaperOut" xml:space="preserve">
+    <value>Media out</value>
+  </data>
+  <data name="Job_Status_PartialFormat" xml:space="preserve">
+    <value>A format was only partly received</value>
+  </data>
+  <data name="Job_Status_Paused" xml:space="preserve">
+    <value>Paused</value>
+  </data>
+  <data name="Job_Status_Printing" xml:space="preserve">
+    <value>ready, {0} label(s) still to print</value>
+  </data>
+  <data name="Job_Status_Ready" xml:space="preserve">
+    <value>ready</value>
+  </data>
+  <data name="Job_Status_ReplaceHead" xml:space="preserve">
+    <value>Replace the printhead</value>
+  </data>
+  <data name="Job_Status_RibbonOut" xml:space="preserve">
+    <value>Ribbon out</value>
+  </data>
+  <data name="Job_Status_UnderTemperature" xml:space="preserve">
+    <value>Printhead too cold</value>
+  </data>
+  <data name="Job_Store_Condition" xml:space="preserve">
+    <value>“{0}” has a condition; formats stored in the printer cannot hide objects.</value>
+  </data>
+  <data name="Job_Store_FontMissing" xml:space="preserve">
+    <value>The loaded font {0} has no copy on this computer and cannot be stored with the label.</value>
+  </data>
+  <data name="Job_Store_GraphicVariable" xml:space="preserve">
+    <value>The object uses a data source but would be stored as a graphic; only printer elements stay variable in the printer.</value>
+  </data>
+  <data name="Job_Store_LayerCondition" xml:space="preserve">
+    <value>A layer has a print condition; formats stored in the printer cannot hide layers.</value>
+  </data>
+  <data name="Job_Store_NameInvalid" xml:space="preserve">
+    <value>The format name “{0}” is invalid (1 to {1} characters A–Z, 0–9, _ and -).</value>
+  </data>
+  <data name="Job_Store_NotWithLayout" xml:space="preserve">
+    <value>Storing in the printer works only for single labels (not with several labels per page, variable length, batches or double-sided printing).</value>
+  </data>
+  <data name="Job_Store_TooManyFields" xml:space="preserve">
+    <value>The label has too many variable objects for a format stored in the printer.</value>
+  </data>
+  <data name="Job_Ui_AbortOnFont" xml:space="preserve">
+    <value>Stop printing if a font would have to be replaced</value>
+  </data>
+  <data name="Job_Ui_AccessPassword" xml:space="preserve">
+    <value>Access password</value>
+  </data>
+  <data name="Job_Ui_AlternativePrinter" xml:space="preserve">
+    <value>Alternative printer</value>
+  </data>
+  <data name="Job_Ui_Antenna" xml:space="preserve">
+    <value>Antenna</value>
+  </data>
+  <data name="Job_Ui_Batch" xml:space="preserve">
+    <value>Batches with header and footer label</value>
+  </data>
+  <data name="Job_Ui_BatchCount" xml:space="preserve">
+    <value>Labels per batch</value>
+  </data>
+  <data name="Job_Ui_BatchHint" xml:space="preserve">
+    <value>Header and footer are the pages with the roles header and footer.</value>
+  </data>
+  <data name="Job_Ui_BatchMode" xml:space="preserve">
+    <value>A batch is</value>
+  </data>
+  <data name="Job_Ui_BatchVariable" xml:space="preserve">
+    <value>Variable of the batch</value>
+  </data>
+  <data name="Job_Ui_Batch_Change" xml:space="preserve">
+    <value>New batch when the variable changes</value>
+  </data>
+  <data name="Job_Ui_Batch_Fixed" xml:space="preserve">
+    <value>A fixed number of labels</value>
+  </data>
+  <data name="Job_Ui_Batch_Quantity" xml:space="preserve">
+    <value>A number of labels from a variable</value>
+  </data>
+  <data name="Job_Ui_Batch_Whole" xml:space="preserve">
+    <value>The whole job</value>
+  </data>
+  <data name="Job_Ui_BottomGap" xml:space="preserve">
+    <value>Gap below the last object</value>
+  </data>
+  <data name="Job_Ui_BoundPrinter" xml:space="preserve">
+    <value>Printer of this label</value>
+  </data>
+  <data name="Job_Ui_Columns" xml:space="preserve">
+    <value>Labels across</value>
+  </data>
+  <data name="Job_Ui_Comments" xml:space="preserve">
+    <value>Comments with variable names in the stored format</value>
+  </data>
+  <data name="Job_Ui_Compression" xml:space="preserve">
+    <value>Graphic compression</value>
+  </data>
+  <data name="Job_Ui_Compression_Acs" xml:space="preserve">
+    <value>ASCII compression</value>
+  </data>
+  <data name="Job_Ui_Compression_None" xml:space="preserve">
+    <value>None</value>
+  </data>
+  <data name="Job_Ui_Compression_Z64" xml:space="preserve">
+    <value>Z64 (zlib)</value>
+  </data>
+  <data name="Job_Ui_Condition" xml:space="preserve">
+    <value>Only if a condition is met</value>
+  </data>
+  <data name="Job_Ui_ConditionLeft" xml:space="preserve">
+    <value>Value</value>
+  </data>
+  <data name="Job_Ui_ConditionOperator" xml:space="preserve">
+    <value>Comparison</value>
+  </data>
+  <data name="Job_Ui_ConditionRight" xml:space="preserve">
+    <value>Compared with</value>
+  </data>
+  <data name="Job_Ui_Corner_BottomLeft" xml:space="preserve">
+    <value>Bottom left</value>
+  </data>
+  <data name="Job_Ui_Corner_BottomRight" xml:space="preserve">
+    <value>Bottom right</value>
+  </data>
+  <data name="Job_Ui_Corner_TopLeft" xml:space="preserve">
+    <value>Top left</value>
+  </data>
+  <data name="Job_Ui_Corner_TopRight" xml:space="preserve">
+    <value>Top right</value>
+  </data>
+  <data name="Job_Ui_CutAfterLast" xml:space="preserve">
+    <value>Always cut after the last label</value>
+  </data>
+  <data name="Job_Ui_CutCount" xml:space="preserve">
+    <value>Labels per cut</value>
+  </data>
+  <data name="Job_Ui_CutMode" xml:space="preserve">
+    <value>Cut</value>
+  </data>
+  <data name="Job_Ui_CutVariable" xml:space="preserve">
+    <value>Variable</value>
+  </data>
+  <data name="Job_Ui_Cut_EndOfJob" xml:space="preserve">
+    <value>After the last label</value>
+  </data>
+  <data name="Job_Ui_Cut_EveryN" xml:space="preserve">
+    <value>After a number of labels</value>
+  </data>
+  <data name="Job_Ui_Cut_OnChange" xml:space="preserve">
+    <value>When a variable changes</value>
+  </data>
+  <data name="Job_Ui_Cut_Quantity" xml:space="preserve">
+    <value>After a number of labels from a variable</value>
+  </data>
+  <data name="Job_Ui_CutterCard" xml:space="preserve">
+    <value>Cutter</value>
+  </data>
+  <data name="Job_Ui_CutterEnabled" xml:space="preserve">
+    <value>Use the cutter</value>
+  </data>
+  <data name="Job_Ui_DriverDataKept" xml:space="preserve">
+    <value>The label carries settings of a printer driver; Plakette keeps them unchanged.</value>
+  </data>
+  <data name="Job_Ui_Duplex" xml:space="preserve">
+    <value>Double-sided</value>
+  </data>
+  <data name="Job_Ui_Duplex_BackOnly" xml:space="preserve">
+    <value>Back only</value>
+  </data>
+  <data name="Job_Ui_Duplex_Both" xml:space="preserve">
+    <value>Front and back</value>
+  </data>
+  <data name="Job_Ui_Duplex_None" xml:space="preserve">
+    <value>Front only</value>
+  </data>
+  <data name="Job_Ui_Element_Always" xml:space="preserve">
+    <value>Always use printer element</value>
+  </data>
+  <data name="Job_Ui_Element_Auto" xml:space="preserve">
+    <value>Use printer element if supported</value>
+  </data>
+  <data name="Job_Ui_Element_Graphic" xml:space="preserve">
+    <value>Always print as graphic</value>
+  </data>
+  <data name="Job_Ui_ErrorHandling" xml:space="preserve">
+    <value>After failed attempts</value>
+  </data>
+  <data name="Job_Ui_Error_Error" xml:space="preserve">
+    <value>Error state</value>
+  </data>
+  <data name="Job_Ui_Error_None" xml:space="preserve">
+    <value>Continue</value>
+  </data>
+  <data name="Job_Ui_Error_Pause" xml:space="preserve">
+    <value>Pause</value>
+  </data>
+  <data name="Job_Ui_FeedWithoutPrint" xml:space="preserve">
+    <value>Only encode, do not print</value>
+  </data>
+  <data name="Job_Ui_FieldZpl" xml:space="preserve">
+    <value>Own ZPL of the field (after ^FO)</value>
+  </data>
+  <data name="Job_Ui_FormatName" xml:space="preserve">
+    <value>Name in the printer</value>
+  </data>
+  <data name="Job_Ui_Format_Ascii" xml:space="preserve">
+    <value>ASCII</value>
+  </data>
+  <data name="Job_Ui_Format_Hex" xml:space="preserve">
+    <value>Hexadecimal</value>
+  </data>
+  <data name="Job_Ui_Format_Numeric" xml:space="preserve">
+    <value>Numeric</value>
+  </data>
+  <data name="Job_Ui_FromLayout" xml:space="preserve">
+    <value>from the layout</value>
+  </data>
+  <data name="Job_Ui_HeadOffset" xml:space="preserve">
+    <value>Feed before</value>
+  </data>
+  <data name="Job_Ui_HorizontalGap" xml:space="preserve">
+    <value>Horizontal gap</value>
+  </data>
+  <data name="Job_Ui_IdenticalAsCopies" xml:space="preserve">
+    <value>Send identical labels as copies (^PQ)</value>
+  </data>
+  <data name="Job_Ui_IgnoreStored" xml:space="preserve">
+    <value>Ignore the printer settings stored in the label</value>
+  </data>
+  <data name="Job_Ui_InternalOnly" xml:space="preserve">
+    <value>Only printer elements stay variable</value>
+  </data>
+  <data name="Job_Ui_JobCard" xml:space="preserve">
+    <value>Print job</value>
+  </data>
+  <data name="Job_Ui_JobName" xml:space="preserve">
+    <value>Job name in the queue</value>
+  </data>
+  <data name="Job_Ui_KillPassword" xml:space="preserve">
+    <value>Kill password</value>
+  </data>
+  <data name="Job_Ui_Landscape" xml:space="preserve">
+    <value>Landscape</value>
+  </data>
+  <data name="Job_Ui_LayoutCard" xml:space="preserve">
+    <value>Page layout</value>
+  </data>
+  <data name="Job_Ui_LeftShift" xml:space="preserve">
+    <value>Print correction horizontal</value>
+  </data>
+  <data name="Job_Ui_LockHint" xml:space="preserve">
+    <value>Locks with a block list are permanent and only for user memory; locking needs an access password.</value>
+  </data>
+  <data name="Job_Ui_Lock_Lock" xml:space="preserve">
+    <value>Lock</value>
+  </data>
+  <data name="Job_Ui_Lock_PermanentLock" xml:space="preserve">
+    <value>Lock permanently</value>
+  </data>
+  <data name="Job_Ui_Lock_PermanentRelock" xml:space="preserve">
+    <value>Relock permanently</value>
+  </data>
+  <data name="Job_Ui_Lock_PermanentUnlock" xml:space="preserve">
+    <value>Unlock permanently</value>
+  </data>
+  <data name="Job_Ui_Lock_Preserve" xml:space="preserve">
+    <value>Keep</value>
+  </data>
+  <data name="Job_Ui_Lock_Relock" xml:space="preserve">
+    <value>Relock</value>
+  </data>
+  <data name="Job_Ui_Lock_Unlock" xml:space="preserve">
+    <value>Unlock</value>
+  </data>
+  <data name="Job_Ui_MarginBottom" xml:space="preserve">
+    <value>Bottom margin</value>
+  </data>
+  <data name="Job_Ui_MarginLeft" xml:space="preserve">
+    <value>Left margin</value>
+  </data>
+  <data name="Job_Ui_MarginRight" xml:space="preserve">
+    <value>Right margin</value>
+  </data>
+  <data name="Job_Ui_MarginTop" xml:space="preserve">
+    <value>Top margin</value>
+  </data>
+  <data name="Job_Ui_MaxBadTags" xml:space="preserve">
+    <value>Labels to try</value>
+  </data>
+  <data name="Job_Ui_MaxLength" xml:space="preserve">
+    <value>Longest length</value>
+  </data>
+  <data name="Job_Ui_MergeGraphics" xml:space="preserve">
+    <value>Combine graphics into one</value>
+  </data>
+  <data name="Job_Ui_Merge_All" xml:space="preserve">
+    <value>All graphics</value>
+  </data>
+  <data name="Job_Ui_Merge_ExceptCounters" xml:space="preserve">
+    <value>All except those with counters</value>
+  </data>
+  <data name="Job_Ui_Merge_FixedOnly" xml:space="preserve">
+    <value>Only fixed graphics</value>
+  </data>
+  <data name="Job_Ui_Merge_None" xml:space="preserve">
+    <value>No</value>
+  </data>
+  <data name="Job_Ui_MinLength" xml:space="preserve">
+    <value>Shortest length</value>
+  </data>
+  <data name="Job_Ui_ModeCard" xml:space="preserve">
+    <value>Print mode and correction</value>
+  </data>
+  <data name="Job_Ui_Mode_Applicator" xml:space="preserve">
+    <value>Applicator</value>
+  </data>
+  <data name="Job_Ui_Mode_Cutter" xml:space="preserve">
+    <value>Cut</value>
+  </data>
+  <data name="Job_Ui_Mode_DelayedCut" xml:space="preserve">
+    <value>Delayed cut</value>
+  </data>
+  <data name="Job_Ui_Mode_Kiosk" xml:space="preserve">
+    <value>Kiosk</value>
+  </data>
+  <data name="Job_Ui_Mode_PeelOff" xml:space="preserve">
+    <value>Peel off</value>
+  </data>
+  <data name="Job_Ui_Mode_Rewind" xml:space="preserve">
+    <value>Rewind</value>
+  </data>
+  <data name="Job_Ui_Mode_TearOff" xml:space="preserve">
+    <value>Tear off</value>
+  </data>
+  <data name="Job_Ui_Never" xml:space="preserve">
+    <value>never</value>
+  </data>
+  <data name="Job_Ui_NoBinding" xml:space="preserve">
+    <value>(none)</value>
+  </data>
+  <data name="Job_Ui_NoVariable" xml:space="preserve">
+    <value>(choose)</value>
+  </data>
+  <data name="Job_Ui_None" xml:space="preserve">
+    <value>none</value>
+  </data>
+  <data name="Job_Ui_Op_Contains" xml:space="preserve">
+    <value>contains</value>
+  </data>
+  <data name="Job_Ui_Op_Empty" xml:space="preserve">
+    <value>is empty</value>
+  </data>
+  <data name="Job_Ui_Op_Equal" xml:space="preserve">
+    <value>equals</value>
+  </data>
+  <data name="Job_Ui_Op_NotContains" xml:space="preserve">
+    <value>does not contain</value>
+  </data>
+  <data name="Job_Ui_Op_NotEmpty" xml:space="preserve">
+    <value>is not empty</value>
+  </data>
+  <data name="Job_Ui_Op_NotEqual" xml:space="preserve">
+    <value>not equal</value>
+  </data>
+  <data name="Job_Ui_Order" xml:space="preserve">
+    <value>Fill order</value>
+  </data>
+  <data name="Job_Ui_Order_Horizontal" xml:space="preserve">
+    <value>Across first</value>
+  </data>
+  <data name="Job_Ui_Order_Vertical" xml:space="preserve">
+    <value>Down first</value>
+  </data>
+  <data name="Job_Ui_Orientation" xml:space="preserve">
+    <value>Orientation</value>
+  </data>
+  <data name="Job_Ui_PaperFormat" xml:space="preserve">
+    <value>Paper format</value>
+  </data>
+  <data name="Job_Ui_PaperHeight" xml:space="preserve">
+    <value>Sheet height</value>
+  </data>
+  <data name="Job_Ui_PaperKind" xml:space="preserve">
+    <value>Material</value>
+  </data>
+  <data name="Job_Ui_PaperWidth" xml:space="preserve">
+    <value>Sheet width</value>
+  </data>
+  <data name="Job_Ui_Paper_Roll" xml:space="preserve">
+    <value>Roll</value>
+  </data>
+  <data name="Job_Ui_Paper_Sheet" xml:space="preserve">
+    <value>Sheet</value>
+  </data>
+  <data name="Job_Ui_PauseEvery" xml:space="preserve">
+    <value>Pause after every … labels</value>
+  </data>
+  <data name="Job_Ui_PerPage" xml:space="preserve">
+    <value>{0} label(s) per page, page {1} × {2} mm</value>
+  </data>
+  <data name="Job_Ui_Portrait" xml:space="preserve">
+    <value>Portrait</value>
+  </data>
+  <data name="Job_Ui_PrintItemCard" xml:space="preserve">
+    <value>Printing</value>
+  </data>
+  <data name="Job_Ui_PrintMode" xml:space="preserve">
+    <value>Print mode</value>
+  </data>
+  <data name="Job_Ui_PrintOptimization" xml:space="preserve">
+    <value>Printing optimization</value>
+  </data>
+  <data name="Job_Ui_PrintOptimizationHint" xml:space="preserve">
+    <value>Printer elements are text with printer fonts, barcodes, lines, rectangles, ellipses and inverse areas; everything else goes as a graphic.</value>
+  </data>
+  <data name="Job_Ui_PrinterCard" xml:space="preserve">
+    <value>Printer</value>
+  </data>
+  <data name="Job_Ui_ProgramPosition" xml:space="preserve">
+    <value>Programming position</value>
+  </data>
+  <data name="Job_Ui_RadiusX" xml:space="preserve">
+    <value>Corner radius across</value>
+  </data>
+  <data name="Job_Ui_RadiusY" xml:space="preserve">
+    <value>Corner radius down</value>
+  </data>
+  <data name="Job_Ui_ReadAndPrint" xml:space="preserve">
+    <value>Read the content from the RFID tag (Read &amp; Print)</value>
+  </data>
+  <data name="Job_Ui_ReadCard" xml:space="preserve">
+    <value>RFID Read &amp; Print</value>
+  </data>
+  <data name="Job_Ui_ReadFormat" xml:space="preserve">
+    <value>Format</value>
+  </data>
+  <data name="Job_Ui_ReadHint" xml:space="preserve">
+    <value>The printer reads the tag and prints it with this field; the preview shows the preview value.</value>
+  </data>
+  <data name="Job_Ui_ReadLength" xml:space="preserve">
+    <value>Length (0 = all)</value>
+  </data>
+  <data name="Job_Ui_ReadPower" xml:space="preserve">
+    <value>Read power</value>
+  </data>
+  <data name="Job_Ui_ReadPreview" xml:space="preserve">
+    <value>Preview value</value>
+  </data>
+  <data name="Job_Ui_ReadSource" xml:space="preserve">
+    <value>Source</value>
+  </data>
+  <data name="Job_Ui_ReadStart" xml:space="preserve">
+    <value>Start</value>
+  </data>
+  <data name="Job_Ui_ReadUnit" xml:space="preserve">
+    <value>Start and length in</value>
+  </data>
+  <data name="Job_Ui_Read_Epc" xml:space="preserve">
+    <value>EPC</value>
+  </data>
+  <data name="Job_Ui_Read_TagId" xml:space="preserve">
+    <value>Tag ID (TID)</value>
+  </data>
+  <data name="Job_Ui_Read_User" xml:space="preserve">
+    <value>User memory</value>
+  </data>
+  <data name="Job_Ui_Recall" xml:space="preserve">
+    <value>Recall the label from the printer instead of sending it</value>
+  </data>
+  <data name="Job_Ui_RecallHint" xml:space="preserve">
+    <value>Store the label once on the page Print (Store); then printing sends only the values.</value>
+  </data>
+  <data name="Job_Ui_RecallStorage" xml:space="preserve">
+    <value>Memory for recall</value>
+  </data>
+  <data name="Job_Ui_Retries" xml:space="preserve">
+    <value>Write retries</value>
+  </data>
+  <data name="Job_Ui_ReverseOrder" xml:space="preserve">
+    <value>Print in reverse order</value>
+  </data>
+  <data name="Job_Ui_RfidCard" xml:space="preserve">
+    <value>RFID when printing</value>
+  </data>
+  <data name="Job_Ui_RfidDataType" xml:space="preserve">
+    <value>Data type (first field)</value>
+  </data>
+  <data name="Job_Ui_RfidEpcHeader" xml:space="preserve">
+    <value>Expected EPC header (hex)</value>
+  </data>
+  <data name="Job_Ui_RfidHint" xml:space="preserve">
+    <value>Written as ZPL (^RS, ^RFW, ^RLM) for UHF Gen 2 tags.</value>
+  </data>
+  <data name="Job_Ui_RfidLock" xml:space="preserve">
+    <value>After writing</value>
+  </data>
+  <data name="Job_Ui_RfidLockBlocks" xml:space="preserve">
+    <value>Locked blocks</value>
+  </data>
+  <data name="Job_Ui_RfidStartBlock" xml:space="preserve">
+    <value>Start block</value>
+  </data>
+  <data name="Job_Ui_Rfid_Ascii" xml:space="preserve">
+    <value>ASCII</value>
+  </data>
+  <data name="Job_Ui_Rfid_BinaryBe" xml:space="preserve">
+    <value>Binary, big endian</value>
+  </data>
+  <data name="Job_Ui_Rfid_BinaryLe" xml:space="preserve">
+    <value>Binary, little endian</value>
+  </data>
+  <data name="Job_Ui_Rfid_Block" xml:space="preserve">
+    <value>Memory block</value>
+  </data>
+  <data name="Job_Ui_Rfid_Epc" xml:space="preserve">
+    <value>EPC</value>
+  </data>
+  <data name="Job_Ui_Rfid_Hex" xml:space="preserve">
+    <value>Hexadecimal</value>
+  </data>
+  <data name="Job_Ui_Rfid_Numeric" xml:space="preserve">
+    <value>Numeric</value>
+  </data>
+  <data name="Job_Ui_Rfid_StringLeft" xml:space="preserve">
+    <value>String, left aligned</value>
+  </data>
+  <data name="Job_Ui_Rfid_StringRight" xml:space="preserve">
+    <value>String, right aligned</value>
+  </data>
+  <data name="Job_Ui_Rfid_WideLeft" xml:space="preserve">
+    <value>Wide string, left aligned</value>
+  </data>
+  <data name="Job_Ui_Rfid_WideRight" xml:space="preserve">
+    <value>Wide string, right aligned</value>
+  </data>
+  <data name="Job_Ui_RotateBack" xml:space="preserve">
+    <value>Rotate the back side by 180°</value>
+  </data>
+  <data name="Job_Ui_Rows" xml:space="preserve">
+    <value>Labels down per page</value>
+  </data>
+  <data name="Job_Ui_SameStorage" xml:space="preserve">
+    <value>same as for storing</value>
+  </data>
+  <data name="Job_Ui_StartCorner" xml:space="preserve">
+    <value>First label at</value>
+  </data>
+  <data name="Job_Ui_Storage" xml:space="preserve">
+    <value>Printer memory</value>
+  </data>
+  <data name="Job_Ui_Storage_Card" xml:space="preserve">
+    <value>Memory card (B:)</value>
+  </data>
+  <data name="Job_Ui_Storage_Flash" xml:space="preserve">
+    <value>Flash (E:)</value>
+  </data>
+  <data name="Job_Ui_Storage_Ram" xml:space="preserve">
+    <value>RAM (R:)</value>
+  </data>
+  <data name="Job_Ui_StoreCard" xml:space="preserve">
+    <value>Store in printer</value>
+  </data>
+  <data name="Job_Ui_StoreFonts" xml:space="preserve">
+    <value>Load the loaded fonts with it</value>
+  </data>
+  <data name="Job_Ui_StoreGraphics" xml:space="preserve">
+    <value>Store graphics as separate files</value>
+  </data>
+  <data name="Job_Ui_TailOffset" xml:space="preserve">
+    <value>Feed after</value>
+  </data>
+  <data name="Job_Ui_TopShift" xml:space="preserve">
+    <value>Print correction vertical</value>
+  </data>
+  <data name="Job_Ui_Unit_Blocks" xml:space="preserve">
+    <value>Blocks</value>
+  </data>
+  <data name="Job_Ui_Unit_Bytes" xml:space="preserve">
+    <value>Bytes</value>
+  </data>
+  <data name="Job_Ui_UnknownPrinter" xml:space="preserve">
+    <value>{0} (not set up here)</value>
+  </data>
+  <data name="Job_Ui_UseDefaultPrinter" xml:space="preserve">
+    <value>Always use the default printer</value>
+  </data>
+  <data name="Job_Ui_UseStoreForm" xml:space="preserve">
+    <value>Label is meant for storing in the printer</value>
+  </data>
+  <data name="Job_Ui_VariableLength" xml:space="preserve">
+    <value>Length follows the content</value>
+  </data>
+  <data name="Job_Ui_VariableLengthCard" xml:space="preserve">
+    <value>Variable length (receipt)</value>
+  </data>
+  <data name="Job_Ui_VariableLengthHint" xml:space="preserve">
+    <value>Header and footer pages are printed above and below; their height is the page height.</value>
+  </data>
+  <data name="Job_Ui_VariableZplAfter" xml:space="preserve">
+    <value>Own ZPL after each field with this variable</value>
+  </data>
+  <data name="Job_Ui_VariableZplBefore" xml:space="preserve">
+    <value>Own ZPL before each field with this variable</value>
+  </data>
+  <data name="Job_Ui_VariableZplHint" xml:space="preserve">
+    <value>Sent unchanged; files from others ask before printing.</value>
+  </data>
+  <data name="Job_Ui_VariablesRequireElements" xml:space="preserve">
+    <value>Variable content only in printer elements</value>
+  </data>
+  <data name="Job_Ui_VerticalGap" xml:space="preserve">
+    <value>Vertical gap</value>
+  </data>
+  <data name="Job_Ui_VoidLength" xml:space="preserve">
+    <value>VOID length</value>
+  </data>
+  <data name="Job_Ui_WholeBank" xml:space="preserve">
+    <value>whole bank</value>
+  </data>
+  <data name="Job_Ui_WritePower" xml:space="preserve">
+    <value>Write power</value>
+  </data>
+  <data name="Job_Ui_ZplAfter" xml:space="preserve">
+    <value>Own ZPL after the label (before ^PQ)</value>
+  </data>
+  <data name="Job_Ui_ZplBefore" xml:space="preserve">
+    <value>Own ZPL before the label (after the header)</value>
+  </data>
+  <data name="Job_Ui_ZplCard" xml:space="preserve">
+    <value>Own printer commands</value>
+  </data>
+  <data name="Job_Ui_ZplHint" xml:space="preserve">
+    <value>Sent unchanged to the printer; files from others ask before printing.</value>
+  </data>
+  <data name="Job_VariableLength_TooLong" xml:space="preserve">
+    <value>The label would be {0} mm long; at most {1} mm are allowed.</value>
+  </data>
+  <data name="Job_Status_Refused" xml:space="preserve">
+    <value>Connection refused (printer off, wrong address or port)</value>
+  </data>
+</root>

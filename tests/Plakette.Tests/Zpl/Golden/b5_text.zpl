@@ -1,0 +1,40 @@
+^XA
+^CI28
+^PW800
+^LL400
+^LH0,0
+^MNY
+^PON
+^FO8,8
+^AAN,18,10
+^FH\
+^FDFont A^FS
+^FO8,32
+^AEN,28,15
+^FH\
+^FDOCR-B 123^FS
+^FO320,8
+^AGN,60,40
+^FH\
+^FDG^FS
+^FO8,80
+^A0N,32,32
+^FPH,4
+^FH\
+^FDAbstand^FS
+^FO8,128
+^A0N,32,32
+^FB240,2,4,C,0
+^FH_
+^FDZeile eins und\&Zeile zwei^FS
+^FO400,128
+^A0N,39,39
+^FB240,2,0,L,0
+^FH_
+^FDTextfeld mit\&Auto-Fit^FS
+^FO8,240
+^A0N,32,32
+^FH\
+^FDA-D-C^FS
+^PQ1,0,1,Y
+^XZ
