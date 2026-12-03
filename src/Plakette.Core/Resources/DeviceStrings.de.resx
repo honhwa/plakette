@@ -321,7 +321,7 @@ Variablen mit serieller Eingabe („beim Druck lesen“) liest „drucken“ vom
     <value>Druckereigenschaften</value>
   </data>
   <data name="Device_Ui_DriverPropertiesTip" xml:space="preserve">
-    <value>Öffnet die Eigenschaften des Druckers im System (Treiberdialog unter Windows, CUPS-Webseite unter Linux und macOS).</value>
+    <value>Öffnet den Eigenschaften-Dialog des Druckertreibers.</value>
   </data>
   <data name="Device_Ui_DriverUnavailable" xml:space="preserve">
     <value>„{0}“ hat hier keine Treibereinstellungen.</value>
@@ -783,5 +783,53 @@ Vergleichen Sie ihn mit dem Fingerabdruck am Drucker. Ab jetzt gilt nur dieses Z
   </data>
   <data name="Device_Cli_NotConverted" xml:space="preserve">
     <value>Es wurden keine Druckdaten geschrieben:</value>
+  </data>
+  <data name="Device_Ui_SystemSettings" xml:space="preserve">
+    <value>Systemeinstellungen des Druckers</value>
+  </data>
+  <data name="Device_Ui_SystemSettingsTip" xml:space="preserve">
+    <value>Zeigt die Angaben der Warteschlange und führt zu den Druckereinstellungen des Systems (macOS: Drucker &amp; Scanner; Linux: die CUPS-Weboberfläche, wenn sie läuft). Etiketten in der Druckersprache gehen roh hinaus – der Treiber spielt für sie keine Rolle.</value>
+  </data>
+  <data name="Device_Sys_Title" xml:space="preserve">
+    <value>Systemeinstellungen des Druckers – {0}</value>
+  </data>
+  <data name="Device_Sys_Queue" xml:space="preserve">
+    <value>Warteschlange</value>
+  </data>
+  <data name="Device_Sys_Model" xml:space="preserve">
+    <value>Modell / Treiber</value>
+  </data>
+  <data name="Device_Sys_Connection" xml:space="preserve">
+    <value>Anschluss</value>
+  </data>
+  <data name="Device_Sys_Options" xml:space="preserve">
+    <value>Optionen des Treibers</value>
+  </data>
+  <data name="Device_Sys_NoOptions" xml:space="preserve">
+    <value>Der Treiber meldet keine Optionen.</value>
+  </data>
+  <data name="Device_Sys_Unknown" xml:space="preserve">
+    <value>unbekannt</value>
+  </data>
+  <data name="Device_Sys_RawHint" xml:space="preserve">
+    <value>Etiketten in der Druckersprache sendet Plakette roh an die Warteschlange; die Optionen des Treibers gelten nur, wenn ein Etikett als Raster über den Treiber gedruckt wird.</value>
+  </data>
+  <data name="Device_Sys_OpenMac" xml:space="preserve">
+    <value>Drucker &amp; Scanner öffnen</value>
+  </data>
+  <data name="Device_Sys_OpenWeb" xml:space="preserve">
+    <value>CUPS-Weboberfläche öffnen</value>
+  </data>
+  <data name="Device_Sys_Close" xml:space="preserve">
+    <value>Schließen</value>
+  </data>
+  <data name="Device_Sys_WebOff" xml:space="preserve">
+    <value>Die CUPS-Weboberfläche ist ausgeschaltet (Standard unter macOS). Ändern Sie die Einstellungen in den Druckereinstellungen des Systems. Wer die Weboberfläche dennoch nutzen möchte, schaltet sie als Administrator im Terminal mit „cupsctl WebInterface=yes“ ein – Plakette ändert diese Systemeinstellung nicht.</value>
+  </data>
+  <data name="Device_Sys_WebUnreachable" xml:space="preserve">
+    <value>Die CUPS-Weboberfläche antwortet auf diesem Rechner nicht (localhost:631). Ändern Sie die Einstellungen in den Druckereinstellungen des Systems.</value>
+  </data>
+  <data name="Device_Sys_MacFailed" xml:space="preserve">
+    <value>Die Systemeinstellungen ließen sich nicht öffnen: {0}</value>
   </data>
 </root>

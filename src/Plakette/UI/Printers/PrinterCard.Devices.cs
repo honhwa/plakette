@@ -57,6 +57,9 @@ public partial class PrinterCard
     /// <summary>Spezifikation 0.3 §4.4: die Hinweise des Profils (Tests).</summary>
     internal TextBlock NotesText => _notes;
 
+    /// <summary>Der Knopf „Druckereigenschaften“ bzw. „Systemeinstellungen des Druckers“ (Tests).</summary>
+    internal Button DriverButton => _driverButton;
+
     /// <summary>Der Knopf „Abfragen“ (Tests).</summary>
     internal Button QueryButton => _queryButton;
 
@@ -84,8 +87,10 @@ public partial class PrinterCard
         _queryButton = new Button { Content = DeviceStrings.Device_Ui_Query, Margin = new Thickness(0, 0, 8, 6) };
         ToolTip.SetTip(_queryButton, DeviceStrings.Device_Ui_QueryTip);
         _queryButton.Click += (_, _) => QueryRequested?.Invoke(this);
-        _driverButton = new Button { Content = DeviceStrings.Device_Ui_DriverProperties, Margin = new Thickness(0, 0, 8, 6) };
-        ToolTip.SetTip(_driverButton, DeviceStrings.Device_Ui_DriverPropertiesTip);
+        // Windows: Dialog des Treibers; macOS und Linux: Angaben der Warteschlange und Druckereinstellungen des Systems
+        var (driverText, driverTip) = SystemPrinterSettings.ButtonText(OperatingSystem.IsWindows());
+        _driverButton = new Button { Content = driverText, Margin = new Thickness(0, 0, 8, 6) };
+        ToolTip.SetTip(_driverButton, driverTip);
         _driverButton.Click += (_, _) => DriverRequested?.Invoke(this);
         _tlsButton = new Button { Margin = new Thickness(0, 0, 8, 6) };
         _tlsButton.Click += (_, _) => TlsRequested?.Invoke(this);

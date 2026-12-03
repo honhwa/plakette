@@ -136,18 +136,23 @@ public partial class PrintersPage
         }
     }
 
-    /// <summary>Druckereigenschaften des Systems (Windows: Dialog des Treibers; CUPS: Weboberfläche des Druckers).</summary>
+    /// <summary>
+    /// Druckereigenschaften des Systems: unter Windows der Dialog des Treibers; unter macOS und Linux (CUPS) die
+    /// Weboberfläche nur, wenn sie läuft, sonst die Angaben der Warteschlange mit dem Weg zu den Systemeinstellungen
+    /// (<see cref="SystemPrinterSettings"/>) – nie die Fehlerseite „Web Interface is Disabled“.
+    /// </summary>
     private void ShowDriver(PrinterCard card)
     {
         if (PrinterSetup.Find(_state.Settings, card.PrinterId) is not { Kind: PrinterKind.System } printer) return;
-        if (_state.Platform().Printers is IPrinterDriverSettings { HasDialog: true } driver)
+        var driver = _state.Platform().Printers as IPrinterDriverSettings;
+        if (driver is { HasDialog: true })
         {
             if (!driver.ShowPrinterProperties(printer.Address, DeviceUi.OwnerHandle(this)))
                 _state.Report(NoticeKind.Warning, DeviceUi.Format(DeviceStrings.Device_Ui_DriverUnavailable, printer.Name));
             return;
         }
-        var link = new Uri("http://localhost:631/printers/" + Uri.EscapeDataString(printer.Address));
-        if (Services.Shell.OpenLink(link) is { } problem) _state.Report(NoticeKind.Warning, problem);
+        Ui.Run(_state, () => SystemPrinterSettings.ShowAsync(this, _state, driver, printer.Name, printer.Address, OperatingSystem.IsMacOS()),
+            DeviceStrings.Device_Ui_SystemSettings);
     }
 
     /// <summary>TLS ein: Fingerabdruck holen, bestätigen lassen, pinnen. TLS aus: Pin entfernen.</summary>

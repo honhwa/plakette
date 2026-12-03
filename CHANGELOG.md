@@ -11,6 +11,7 @@ All notable changes to Plakette. The format follows [Keep a Changelog](https://k
 
 ### Fixed
 
+- **macOS: *Printer properties* no longer leads to “Web Interface is Disabled”.** On macOS and Linux the button is now *Printer system settings*: the CUPS web page opens only when the CUPS web interface is running (checked first); otherwise a window shows the queue, model, connection and driver options with *Open Printers & Scanners* on macOS and explains how the web interface could be switched on. Plakette never runs `cupsctl` itself.
 - Rows of buttons no longer run off the right edge in a narrow window or a long language: *Load values …*/*Save values …* on the page *Print*, *Add* for serial printers and printer groups, the ZPL import card on the page *Start*, the storage hint on the page *Settings*; long names in the object list, the tree of *Forms* and the buttons of *Forms* and the property cards are shortened with “…” (full text as tooltip).
 
 ## [1.1.0] – 2026-12-03

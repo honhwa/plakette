@@ -324,7 +324,7 @@
     <value>Propriétés de l’imprimante</value>
   </data>
   <data name="Device_Ui_DriverPropertiesTip" xml:space="preserve">
-    <value>Ouvre les propriétés de l’imprimante dans le système (dialogue du pilote sous Windows, page web CUPS sous Linux et macOS).</value>
+    <value>Ouvre la boîte de dialogue des propriétés du pilote de l’imprimante.</value>
   </data>
   <data name="Device_Ui_DriverUnavailable" xml:space="preserve">
     <value>« {0} » n’a pas de réglages de pilote ici.</value>
@@ -786,5 +786,53 @@ Comparez-la avec l’empreinte affichée sur l’imprimante. Désormais, seul ce
   </data>
   <data name="Device_Cli_NotConverted" xml:space="preserve">
     <value>Aucune donnée d’impression n’a été écrite :</value>
+  </data>
+  <data name="Device_Ui_SystemSettings" xml:space="preserve">
+    <value>Réglages système de l’imprimante</value>
+  </data>
+  <data name="Device_Ui_SystemSettingsTip" xml:space="preserve">
+    <value>Affiche les informations de la file d’impression et mène aux réglages d’impression du système (macOS : Imprimantes et scanners ; Linux : l’interface web de CUPS si elle est active). Les étiquettes dans le langage de l’imprimante sont envoyées en brut – le pilote n’a pas d’importance pour elles.</value>
+  </data>
+  <data name="Device_Sys_Title" xml:space="preserve">
+    <value>Réglages système de l’imprimante – {0}</value>
+  </data>
+  <data name="Device_Sys_Queue" xml:space="preserve">
+    <value>File d’impression</value>
+  </data>
+  <data name="Device_Sys_Model" xml:space="preserve">
+    <value>Modèle / pilote</value>
+  </data>
+  <data name="Device_Sys_Connection" xml:space="preserve">
+    <value>Connexion</value>
+  </data>
+  <data name="Device_Sys_Options" xml:space="preserve">
+    <value>Options du pilote</value>
+  </data>
+  <data name="Device_Sys_NoOptions" xml:space="preserve">
+    <value>Le pilote n’indique aucune option.</value>
+  </data>
+  <data name="Device_Sys_Unknown" xml:space="preserve">
+    <value>inconnu</value>
+  </data>
+  <data name="Device_Sys_RawHint" xml:space="preserve">
+    <value>Plakette envoie les étiquettes dans le langage de l’imprimante en brut à la file ; les options du pilote ne s’appliquent que lorsqu’une étiquette est imprimée en trame via le pilote.</value>
+  </data>
+  <data name="Device_Sys_OpenMac" xml:space="preserve">
+    <value>Ouvrir Imprimantes et scanners</value>
+  </data>
+  <data name="Device_Sys_OpenWeb" xml:space="preserve">
+    <value>Ouvrir l’interface web de CUPS</value>
+  </data>
+  <data name="Device_Sys_Close" xml:space="preserve">
+    <value>Fermer</value>
+  </data>
+  <data name="Device_Sys_WebOff" xml:space="preserve">
+    <value>L’interface web de CUPS est désactivée (par défaut sous macOS). Modifiez les réglages dans les réglages d’impression du système. Pour utiliser malgré tout l’interface web, un administrateur peut l’activer dans le Terminal avec « cupsctl WebInterface=yes » – Plakette ne modifie pas ce réglage du système.</value>
+  </data>
+  <data name="Device_Sys_WebUnreachable" xml:space="preserve">
+    <value>L’interface web de CUPS ne répond pas sur cet ordinateur (localhost:631). Modifiez les réglages dans les réglages d’impression du système.</value>
+  </data>
+  <data name="Device_Sys_MacFailed" xml:space="preserve">
+    <value>Impossible d’ouvrir les réglages du système : {0}</value>
   </data>
 </root>
