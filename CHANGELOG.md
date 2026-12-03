@@ -6,6 +6,7 @@ All notable changes to Plakette. The format follows [Keep a Changelog](https://k
 
 ### Changed
 
+- **Double-click edits the content, not the name**: on the work surface a double-click on a text, text field or text on arc edits it directly on the label with the cursor where you clicked (no <kbd>Ctrl</kbd> needed any more), formatted text opens its editor, and barcodes and other objects show their properties with the content field focused. In the object list a double-click does the same; renaming is <kbd>F2</kbd> or *Rename* in the context menu. A double-click on a group still enters it, on an empty area it still opens the label properties.
 - **Small screens**: *Print* in the Designer's command bar is pinned to the right end and never moves into the menu *More commands* (…); everything else that does not fit goes there, in all five languages and in the simple and full view. In a narrow window (for example 1024 × 768 at 125 % or 150 % scaling) the navigation shows only symbols with the names as tooltips, the Designer narrows its side panels and *Forms* its tree and properties. The window is never larger than the screen, and the smallest window is now 640 × 480 instead of 900 × 600.
 
 ### Fixed

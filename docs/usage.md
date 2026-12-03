@@ -96,8 +96,8 @@ On macOS <kbd>⌘</kbd> takes the place of <kbd>Ctrl</kbd>.
 | <kbd>Space</kbd>+drag, middle mouse button | work surface | Move the view (pan) |
 | <kbd>Shift</kbd>/<kbd>Ctrl</kbd>+click | work surface | Add an object to the selection or remove it |
 | <kbd>Alt</kbd>+click | work surface | Select a member of a group directly |
-| double-click | work surface | Properties of the object; on a group: edit its members |
-| <kbd>Ctrl</kbd>+double-click | work surface | Edit the text on the label |
+| double-click | work surface | Edit the content: text, text field and text on arc directly on the label with the cursor where you click, formatted text in its editor, barcodes and other objects in the properties with the content field; on a group: edit its members; on an empty area: label properties |
+| double-click | object tree | Edit the content of the object as on the work surface; on a group: edit its members; on a layer: its properties |
 | <kbd>Ctrl</kbd>+click on a handle | work surface | Make this point the anchor point |
 | <kbd>Shift</kbd> while dragging | work surface | Move only horizontally or vertically; keep the aspect ratio while resizing; rotate in 15° steps |
 | <kbd>Ctrl</kbd>+click on *Align* entries | command bar | Align or distribute relative to the label |
@@ -182,7 +182,7 @@ The strip on the left of the work surface holds every object type: *Text*, *Text
 
 ### Objects, layers and variables
 
-On the left, ***Objects*** is a tree: **layer › group › object**, the topmost first – the order in the tree is the order in the printout (ZPL), read from the bottom. Without own layers there is only the standard layer and no layer rows. Every row has an **eye** (visible; a hidden object is neither shown nor printed), a **printer** (printable; for a layer: printed – off means *design only*) and a **lock** (locked; objects on a locked layer cannot be selected). The arrows open and close groups and layers. A click selects (in both directions with the surface), a double-click or <kbd>F2</kbd> renames an object or a layer, dragging a row onto another moves the object above it, into a group or onto a layer – the position on the label stays.
+On the left, ***Objects*** is a tree: **layer › group › object**, the topmost first – the order in the tree is the order in the printout (ZPL), read from the bottom. Without own layers there is only the standard layer and no layer rows. Every row has an **eye** (visible; a hidden object is neither shown nor printed), a **printer** (printable; for a layer: printed – off means *design only*) and a **lock** (locked; objects on a locked layer cannot be selected). The arrows open and close groups and layers. A click selects (in both directions with the surface), a double-click edits the content of the object as on the work surface, <kbd>F2</kbd> or *Rename* in the context menu renames an object or a layer, dragging a row onto another moves the object above it, into a group or onto a layer – the position on the label stays.
 
 The layer button above the tree adds a **layer**. The context menu of a layer offers *New layer*, *Copy*, *Paste*, *Duplicate*, *Rename*, *Hide other layers*, *Show all layers*, *Lock other layers*, *Unlock all layers*, *Move up*, *Move down*, *Merge down*, *Merge visible unlocked layers*, *Delete layer* and *Properties*; deleting a layer moves its objects to the layer below. A selected layer shows its card: name, colour, *Visible in the designer*, *Locked*, *Design only (never printed or exported)* and a **print condition** (*Print only if …* a value compared with another, both may contain placeholders).
 
@@ -199,7 +199,7 @@ The label sits white on a dark background, with rulers in mm or inches and the g
 - **Tracing images** lie semi-transparent over the label so that you can redraw an old label on top of them; they are never printed or exported. **RFID and NFC tags** are invisible on the label; the designer shows them as a dashed marker labelled *RFID* or *NFC* that you can select and move.
 - **Anchor point**: the diamond marks the point that stays put when the content grows. <kbd>Ctrl</kbd>+click on a handle (or the centre) makes it the anchor point without moving the object.
 - **Guides**: drag from a ruler onto the label; drag a guide back onto the ruler to remove it. The guides of a saved label are kept and come back when it is opened again (*Settings › Designer › Guides* forgets them).
-- **Text on the label**: <kbd>F2</kbd> or <kbd>Ctrl</kbd>+double-click opens an editor over the text; <kbd>Enter</kbd> applies, <kbd>Shift</kbd>+<kbd>Enter</kbd> starts a new line, <kbd>Esc</kbd> ends.
+- **Text on the label**: a double-click opens an editor over the text with the cursor where you clicked, <kbd>F2</kbd> opens it with the whole text selected; <kbd>Enter</kbd> applies, <kbd>Shift</kbd>+<kbd>Enter</kbd> starts a new line, <kbd>Esc</kbd> ends.
 - **Clipboard**: copied objects keep their layers and embedded images and can be pasted into other labels, tabs and Plakette windows; text from other programs becomes a text object, a picture an embedded image object, HTML plain text.
 - **Errors** – invalid barcode content, a missing image, an object left of or above the label (or more than 32,000 dots away), a property that is not shown yet – are drawn as a red overlay with a red mark at the corner and explained in the property card and in the tooltip.
 - **Hover**: a translucent outline in the object's shape and a tooltip with the object name and its data source. Markers at the bottom right show *locked*, *data source*, *counter* and – if switched on in *View › Object markers* – printer element (*P*) or graphic (*G*); names can be shown above the objects.

@@ -246,10 +246,10 @@
     <value>未选择任何内容。单击对象或工具；键盘快捷键见用户指南。</value>
   </data>
   <data name="Canvas_Hint_Selected" xml:space="preserve">
-    <value>方向键移动，按住 Ctrl 小步移动；Shift+方向键调整大小。双击或按 Enter 显示属性。</value>
+    <value>方向键移动，按住 Ctrl 小步移动；Shift+方向键调整大小。双击编辑内容，按 Enter 显示属性。</value>
   </data>
   <data name="Canvas_Hint_Text" xml:space="preserve">
-    <value>按 F2 直接在标签上编辑文本，或按住 Ctrl 双击。</value>
+    <value>双击或按 F2 直接在标签上编辑文本；光标位于双击的位置。</value>
   </data>
   <data name="Canvas_Hint_Group" xml:space="preserve">
     <value>双击组以选择其成员；按 Esc 退出。</value>

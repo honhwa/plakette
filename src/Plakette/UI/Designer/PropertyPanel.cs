@@ -39,6 +39,9 @@ internal sealed partial class PropertyPanel : StackPanel
     /// <summary>Die Felder der angezeigten Karten (Tests).</summary>
     public IReadOnlyList<IPropertyField> Fields => _fields;
 
+    /// <summary>Das Inhaltsfeld des gewählten Objekts (Text, Barcode …); null, wenn es keins hat.</summary>
+    public TextBoxField? ContentField { get; private set; }
+
     /// <summary>Das Feld mit dieser Beschriftung (Tests).</summary>
     public T? Field<T>(string label) where T : class, IPropertyField =>
         _fields.OfType<T>().FirstOrDefault(f => Avalonia.Automation.AutomationProperties.GetName(Editor(f)) == label);
@@ -75,6 +78,7 @@ internal sealed partial class PropertyPanel : StackPanel
         _rebuildPending = false;
         Children.Clear();
         _fields.Clear();
+        ContentField = null;
         if (_session.SelectedVariable is { } variable) BuildVariable(variable);
         else if (_session.SelectedFunction is { } function) BuildFunction(function);
         else if (_session.SingleItem is { } item) BuildItem(item);
@@ -233,6 +237,7 @@ internal sealed partial class PropertyPanel : StackPanel
     {
         var content = Add(new TextField(_context, DesignerStrings.Designer_Props_Content, "content:" + item.Id, get,
             v => { set(v); return null; }, multiline: multiline, showLabel: false));
+        ContentField = content;
         var menu = new MenuFlyout();
         foreach (var variable in _session.Variables)
         {

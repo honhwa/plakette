@@ -37,7 +37,8 @@ internal sealed record TreeRow(object Tag, int Depth, string Name, string Captio
 /// <summary>
 /// Der Objektbaum links im Designer (B2): Ebene › Gruppe › Objekt, das oberste zuerst (Reihenfolge im Baum = Reihenfolge im
 /// ZPL, umgekehrt gelesen). Je Zeile Auge (sichtbar), Drucker (druckbar bzw. „nur Entwurf“) und Schloss (gesperrt); Gruppen und
-/// Ebenen lassen sich auf- und zuklappen. Auswahl in beide Richtungen, Umbenennen (F2, Doppelklick), Ziehen ändert Reihenfolge,
+/// Ebenen lassen sich auf- und zuklappen. Auswahl in beide Richtungen, Doppelklick bearbeitet den Inhalt, Umbenennen (F2,
+/// Kontextmenü), Ziehen ändert Reihenfolge,
 /// Gruppe und Ebene. Ohne eigene Ebenen gibt es keine Ebenenzeilen (die Standardebene).
 /// </summary>
 /// <remarks>
@@ -70,10 +71,13 @@ internal sealed class ObjectTree
         _list.ItemTemplate = new FuncDataTemplate<TreeRow>((row, _) => row is null ? null : BuildRow(row), supportsRecycling: false);
         _list.ItemsSource = _rows;
         _list.SelectionChanged += (_, _) => OnListSelection();
+        // Doppelklick bearbeitet den Inhalt (wie auf der Fläche), umbenennen mit F2 bzw. über das Kontextmenü
         _list.DoubleTapped += (_, e) =>
         {
-            if (e.Source is Visual v && v.FindAncestorOfType<Button>() is not null) return;
-            StartRename();
+            if (e.Source is Visual v && (v.FindAncestorOfType<Button>() is not null || v.FindAncestorOfType<TextBox>() is not null)) return;
+            if (_renaming is not null || (e.Source as Visual)?.FindAncestorOfType<ListBoxItem>(includeSelf: true)?.DataContext is not TreeRow row) return;
+            e.Handled = true;
+            Activated?.Invoke(row.Tag);
         };
         _list.KeyDown += OnKeyDown;
         _list.AddHandler(InputElement.PointerPressedEvent, OnPointerPressed, RoutingStrategies.Tunnel, handledEventsToo: true);
@@ -83,6 +87,12 @@ internal sealed class ObjectTree
 
     /// <summary>Die Liste (Tests).</summary>
     public ListBox List => _list;
+
+    /// <summary>
+    /// Doppelklick auf eine Zeile: Kennung des Objekts bzw. die Ebene. Die Seite bearbeitet den Inhalt (Objekt), betritt
+    /// die Gruppe bzw. zeigt die Eigenschaften (Ebene).
+    /// </summary>
+    public event Action<object>? Activated;
 
     /// <summary>Eine Zeile wurde zum Ziehen genommen und auf eine andere fallen gelassen (Tests).</summary>
     public event Action? Dropped;

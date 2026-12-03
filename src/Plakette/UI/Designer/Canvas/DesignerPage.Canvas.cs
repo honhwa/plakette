@@ -7,6 +7,7 @@ using Avalonia.Interactivity;
 using Avalonia.Layout;
 using Avalonia.Media;
 using Avalonia.Threading;
+using Avalonia.VisualTree;
 using Plakette.Core.Format;
 using Plakette.Core.Model;
 using Plakette.Core.Resources;
@@ -132,7 +133,7 @@ public partial class DesignerPage
             new(ArrangeStrings.Arrange_Command_ShowAll, "", () => _session.ShowAllLayers()),
             new(ArrangeStrings.Arrange_Command_UnlockAll, "", () => _session.UnlockAllLayers()),
             new(CanvasStrings.Canvas_Command_EditText, "F2", StartInlineEdit),
-            new(CanvasStrings.Canvas_Command_Properties, "F4", ShowProperties),
+            new(CanvasStrings.Canvas_Command_Properties, "F4", () => ShowProperties()),
             new(CanvasStrings.Canvas_Command_ZoomIn, P("+"), () => SetZoom(Canvas.Zoom * LabelCanvas.StepFactor, null)),
             new(CanvasStrings.Canvas_Command_ZoomOut, P("−"), () => SetZoom(Canvas.Zoom / LabelCanvas.StepFactor, null)),
             new(CanvasStrings.Canvas_Command_FitTip, P("0"), Fit),
@@ -171,6 +172,7 @@ public partial class DesignerPage
             case CanvasCommand.CopyFormat: _session.PickFormat(); UpdateHint(); break;
             case CanvasCommand.ApplyFormat: _session.ApplyFormat(); break;
             case CanvasCommand.InlineEdit: StartInlineEdit(); break;
+            case CanvasCommand.EditContent: EditContent(Canvas.EditPoint); break;
             case CanvasCommand.Properties: ShowProperties(); break;
             case CanvasCommand.ToggleProperties: ToggleProperties(); break;
             case CanvasCommand.ZoomIn: SetZoom(Canvas.Zoom * LabelCanvas.StepFactor, null); break;
@@ -268,10 +270,50 @@ public partial class DesignerPage
     internal TextBox? InlineEditor => _inline;
 
     /// <summary>
-    /// Text direkt auf der Fläche bearbeiten (F2, Strg+Doppelklick): ein Eingabefeld über dem Objekt; Eingabe übernimmt
-    /// (Umschalt+Eingabe: neue Zeile), Esc und Klick daneben beenden die Bearbeitung.
+    /// Den Inhalt des gewählten Objekts bearbeiten (Doppelklick auf der Fläche oder in der Objektliste): Text, Textfeld und
+    /// Bogentext direkt auf der Fläche (mit <paramref name="at"/> steht der Cursor an der Klickstelle, sonst am Ende),
+    /// formatierter Text im Editor, alles andere in den Eigenschaften mit dem Inhaltsfeld (bzw. dem ersten Feld).
     /// </summary>
-    internal void StartInlineEdit()
+    internal void EditContent(Point? at = null)
+    {
+        if (_session.SingleItem is not { } item) return;
+        bool locked = _session.IsLocked(item);
+        if (!locked && DesignerSession.CanEditInline(item)) BeginInlineEdit(at ?? new Point(double.NaN, double.NaN));
+        else if (!locked && item is RichTextItem rich && _panel.EditRichText is { } edit) edit(rich);
+        else ShowProperties(focusContent: true);
+    }
+
+    /// <summary>
+    /// Doppelklick in der Objektliste: ein Objekt bearbeitet den Inhalt wie auf der Fläche (Cursor am Ende), eine Gruppe
+    /// wird betreten, eine Ebene zeigt ihre Eigenschaften.
+    /// </summary>
+    private void OnTreeActivated(object tag)
+    {
+        if (tag is Layer layer)
+        {
+            _session.SelectLayer(layer);
+            ShowProperties();
+        }
+        else if (tag is string id && _session.Find(id)?.Item is { } item)
+        {
+            if (item is GroupItem group)
+            {
+                _session.EnterGroup(group);
+                return;
+            }
+            _session.Select([item.Id]);
+            EditContent();
+        }
+    }
+
+    /// <summary>
+    /// Text direkt auf der Fläche bearbeiten (F2, Doppelklick): ein Eingabefeld über dem Objekt; Eingabe übernimmt
+    /// (Umschalt+Eingabe: neue Zeile), Esc und Klick daneben beenden die Bearbeitung. Ohne <paramref name="caretAt"/>
+    /// (F2) ist der ganze Text gewählt; mit einem Punkt der Fläche steht der Cursor dort (NaN: am Ende).
+    /// </summary>
+    internal void StartInlineEdit() => BeginInlineEdit(null);
+
+    private void BeginInlineEdit(Point? caretAt)
     {
         if (_session.SingleItem is not TextItemBase text || _session.IsLocked(text) || _session.Analysis.For(text) is not { } info) return;
         CancelInlineEdit();
@@ -311,8 +353,24 @@ public partial class DesignerPage
         Dispatcher.UIThread.Post(() =>
         {
             box.Focus();
-            box.SelectAll();
+            if (caretAt is not { } point) box.SelectAll();
+            else
+            {
+                int caret = CaretAt(box, point) ?? box.Text?.Length ?? 0;
+                box.SelectionStart = box.SelectionEnd = box.CaretIndex = caret;
+            }
         });
+    }
+
+    /// <summary>Zeichenposition im Eingabefeld unter dem Punkt <paramref name="point"/> der Fläche; null, wenn keine.</summary>
+    private int? CaretAt(TextBox box, Point point)
+    {
+        if (double.IsNaN(point.X) || double.IsNaN(point.Y)) return null;
+        box.UpdateLayout();
+        if (box.GetVisualDescendants().OfType<Avalonia.Controls.Presenters.TextPresenter>().FirstOrDefault() is not { } presenter) return null;
+        if (Canvas.TranslatePoint(point, presenter) is not { } inside) return null;
+        var hit = presenter.TextLayout.HitTestPoint(inside);
+        return Math.Clamp(hit.TextPosition + (hit.IsTrailing ? 1 : 0), 0, box.Text?.Length ?? 0);
     }
 
     /// <summary>Beendet die Bearbeitung auf der Fläche; mit <paramref name="commit"/> wird der Text ein Schritt „Textinhalt setzen“.</summary>
@@ -338,15 +396,24 @@ public partial class DesignerPage
 
     // ================= Eigenschaften =================
 
-    /// <summary>Eigenschaften zeigen (Doppelklick, Eingabe, Kontextmenü): rechts einblenden und das erste Feld fokussieren.</summary>
-    internal void ShowProperties()
+    /// <summary>
+    /// Eigenschaften zeigen (Eingabe, Kontextmenü, Doppelklick auf Objekte ohne Bearbeitung auf der Fläche): rechts
+    /// einblenden und das erste Feld fokussieren – mit <paramref name="focusContent"/> das Inhaltsfeld, falls es eins gibt.
+    /// </summary>
+    internal void ShowProperties(bool focusContent = false)
     {
         if (!PropertyScroller.IsVisible) ToggleProperties();
         PropertyScroller.Offset = default;
         Dispatcher.UIThread.Post(() =>
         {
-            var first = _panel.Fields.OfType<TextBoxField>().FirstOrDefault()?.TextBox;
-            first?.Focus();
+            var box = (focusContent ? _panel.ContentField?.TextBox : null) ?? _panel.Fields.OfType<TextBoxField>().FirstOrDefault()?.TextBox;
+            if (box is null) return;
+            box.Focus();
+            if (focusContent && ReferenceEquals(box, _panel.ContentField?.TextBox))
+            {
+                box.BringIntoView();
+                box.SelectAll();
+            }
         });
     }
 

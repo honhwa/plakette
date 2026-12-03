@@ -246,10 +246,10 @@
     <value>No hay nada seleccionado. Haga clic en un objeto o una herramienta; los atajos de teclado están en la guía.</value>
   </data>
   <data name="Canvas_Hint_Selected" xml:space="preserve">
-    <value>Las flechas mueven, con Ctrl en pasos pequeños; Mayús+flechas cambian el tamaño. Doble clic o Intro muestra las propiedades.</value>
+    <value>Las flechas mueven, con Ctrl en pasos pequeños; Mayús+flechas cambian el tamaño. Doble clic edita el contenido, Intro muestra las propiedades.</value>
   </data>
   <data name="Canvas_Hint_Text" xml:space="preserve">
-    <value>Pulse F2 para editar el texto en la etiqueta o mantenga Ctrl al hacer doble clic.</value>
+    <value>Doble clic o F2 edita el texto en la etiqueta; el cursor se coloca donde hace doble clic.</value>
   </data>
   <data name="Canvas_Hint_Group" xml:space="preserve">
     <value>Haga doble clic en el grupo para seleccionar sus miembros; Esc sale de nuevo.</value>

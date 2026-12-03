@@ -72,6 +72,7 @@ public partial class DesignerPage : UserControl, IPage
         // Export und Austausch von B13 (UI/Export/DesignerPage.Export.cs)
         SetUpExport();
         _tree = new ObjectTree(_session, ObjectList);
+        _tree.Activated += OnTreeActivated;
         _toolbox = new Toolbox(_session, () => Canvas, Insert) { Create = NewItem };
         ToolboxHost.Content = _toolbox;
         _tabs = new DocumentTabs(state, (task, title) => Ui.Run(_state, task, title));

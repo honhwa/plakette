@@ -243,10 +243,10 @@
     <value>Nothing is selected. Click an object or a tool; the keyboard shortcuts are listed in the user guide.</value>
   </data>
   <data name="Canvas_Hint_Selected" xml:space="preserve">
-    <value>Arrow keys move, with Ctrl in small steps; Shift+arrow keys resize. Double-click or Enter opens the properties.</value>
+    <value>Arrow keys move, with Ctrl in small steps; Shift+arrow keys resize. Double-click edits the content, Enter opens the properties.</value>
   </data>
   <data name="Canvas_Hint_Text" xml:space="preserve">
-    <value>Press F2 to edit the text on the label, or hold Ctrl while double-clicking.</value>
+    <value>Double-click or press F2 to edit the text on the label; the cursor goes where you double-click.</value>
   </data>
   <data name="Canvas_Hint_Group" xml:space="preserve">
     <value>Double-click the group to select its members; Esc leaves it again.</value>
