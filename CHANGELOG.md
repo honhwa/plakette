@@ -4,6 +4,8 @@ All notable changes to Plakette. The format follows [Keep a Changelog](https://k
 
 ## [Unreleased]
 
+## [1.2.0] – 2026-12-03
+
 ### Added
 
 - **Search in the settings** with <kbd>Ctrl</kbd>+<kbd>F</kbd> (macOS <kbd>⌘</kbd>+<kbd>F</kbd>): the field at the top of *Settings* filters all sections while you type – by title, description, control texts, setting name (`OpenLastOnStart`), policy name (`ai.allowPrint`), synonyms and, in the other languages, the English texts. Hits get a coloured frame, sections without hits are hidden, *No settings match* says when nothing fits, <kbd>Esc</kbd> clears. <kbd>Ctrl</kbd>/<kbd>⌘</kbd>+<kbd>F</kbd> also goes to the search field of *Library* and of the help.
