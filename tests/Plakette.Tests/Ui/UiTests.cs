@@ -465,7 +465,7 @@ public sealed class UiTests
             using var state = AppState.OpenDemo(strict: false);
             var json = LabelFile.Serialize(state.Document);
             Assert.Equal(json, LabelFile.Serialize(LabelFile.Deserialize(json)));
-            Assert.Equal(6, state.Document.Items.Count);
+            Assert.Equal(10, state.Document.Items.Count);
             Assert.Equal(3, state.Document.Variables.Count);
             var printer = Assert.Single(state.Settings.Printers);
             Assert.Equal(Core.Printing.PrinterKind.File, printer.Kind);

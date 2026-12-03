@@ -24,10 +24,7 @@
     <value>Speichern unter</value>
   </data>
   <data name="App_Demo_Description" xml:space="preserve">
-    <value>Versandetikett (Demo)</value>
-  </data>
-  <data name="App_Demo_Heading" xml:space="preserve">
-    <value>Versandetikett</value>
+    <value>Beispieletikett (Demo)</value>
   </data>
   <data name="App_Demo_PromptCode" xml:space="preserve">
     <value>Artikelnummer</value>

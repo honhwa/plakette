@@ -210,8 +210,8 @@ public partial class PrintersPage : UserControl, IPage
         });
         try
         {
-            // Spezifikation 0.3 §7 C14: bei Brother P-touch das auf der Karte gewählte Band
-            var result = await CreatePrintService().PrintAsync(TestLabel.Job(printer, Clock.Now, card?.TestTapeMm), printer, cancel.Token);
+            // Spezifikation 0.3 §7 C14: bei Brother P-touch das auf der Karte gewählte Band, sonst das gewählte Format
+            var result = await CreatePrintService().PrintAsync(TestLabel.Job(printer, Clock.Now, card?.TestTapeMm, card?.TestFormatKey), printer, cancel.Token);
             _state.Report(result.Success ? NoticeKind.Success : NoticeKind.Error,
                 string.Format(CultureInfo.CurrentCulture, PrinterStrings.Printers_TestResult, result.Message));
         }

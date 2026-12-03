@@ -342,7 +342,8 @@ public sealed class DesignerUiTests
             using var owner = state;
             try
             {
-                // Das Demo-Etikett: Rahmen 1/1 98 × 48 mm (ungefüllt), darin Überschrift, Linie, Text, EAN-13, QR-Code
+                // Das Demo-Etikett: Rahmen 1/1 98 × 48 mm (ungefüllt), darin Logo, Überschrift, Werbetext, Text, EAN-13, QR-Code,
+                // Linie und Fußzeile; zwischen EAN-13 und QR-Code ist Platz
                 var border = Assert.IsType<RectangleItem>(state.Document.Items[0]);
                 var ean = state.Document.Items.OfType<BarcodeItem>().First(b => b.Symbology == Symbology.Ean13);
                 page.Session.Select([]);
@@ -354,8 +355,8 @@ public sealed class DesignerUiTests
                 Point At(double x, double y) => canvas.TranslatePoint(canvas.ToScreen(new RectMm(x, y, 0, 0)).TopLeft, window)!.Value;
 
                 // Klick ins Leere innerhalb des Rahmens wählt nichts
-                window.MouseDown(At(60, 44), MouseButton.Left);
-                window.MouseUp(At(60, 44), MouseButton.Left);
+                window.MouseDown(At(55, 36), MouseButton.Left);
+                window.MouseUp(At(55, 36), MouseButton.Left);
                 Assert.Empty(page.Session.Selection);
 
                 // Klick auf ein Objekt im Rahmen wählt das Objekt, Klick auf den Strich den Rahmen
@@ -368,10 +369,10 @@ public sealed class DesignerUiTests
                 Assert.Equal([border.Id], page.Session.Selection);
 
                 // Rahmenauswahl, die im Etikett beginnt: wählt die umschlossenen Objekte, der Rahmen bleibt stehen
-                window.MouseDown(At(3, 20), MouseButton.Left);
-                window.MouseMove(At(30, 35));
-                window.MouseMove(At(70, 46));
-                window.MouseUp(At(70, 46), MouseButton.Left);
+                window.MouseDown(At(3.2, 25.2), MouseButton.Left);
+                window.MouseMove(At(30, 32));
+                window.MouseMove(At(70, 39));
+                window.MouseUp(At(70, 39), MouseButton.Left);
                 Dispatcher.UIThread.RunJobs();
                 Assert.Equal([ean.Id], page.Session.Selection);
                 Assert.Equal((1.0, 1.0), (border.X, border.Y));
@@ -431,7 +432,8 @@ public sealed class DesignerUiTests
             {
                 // Eine stehende Zeit: auch ein langsamer Testrechner macht keine Pause von 1 s zwischen den Tasten
                 page.Session.Time = new StoppedTime();
-                var item = state.Document.Items[1];
+                // Ein Text ohne Box: Umschalt+Pfeil ändert bei ihm keine Größe, beide Pfeile verschieben
+                var item = state.Document.Items.OfType<TextItem>().First(t => t.BoxWidthMm is null);
                 page.Session.Select([item.Id]);
                 page.SetZoom(1, null);
                 window.UpdateLayout();

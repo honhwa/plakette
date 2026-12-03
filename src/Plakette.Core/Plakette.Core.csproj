@@ -159,6 +159,12 @@
     <EmbeddedResource Include="Rendering\Fonts\Inter-Regular.ttf" LogicalName="Plakette.Core.Rendering.Fonts.Inter-Regular.ttf" />
   </ItemGroup>
 
+  <!-- Testetikett: einfarbige Fassungen des Logos der ICT Baden GmbH (Marke, nicht MIT – README, Abschnitt Lizenz) -->
+  <ItemGroup>
+    <EmbeddedResource Include="Branding\ict-baden-logo-mono.svg" LogicalName="Plakette.Core.Branding.ict-baden-logo-mono.svg" />
+    <EmbeddedResource Include="Branding\ict-baden-zeichen-mono.svg" LogicalName="Plakette.Core.Branding.ict-baden-zeichen-mono.svg" />
+  </ItemGroup>
+
   <!-- B11: eingebauter Etikettenkatalog (E7), eigene generische Einträge -->
   <ItemGroup>
     <EmbeddedResource Include="Catalog\BuiltInStocks.json" LogicalName="Plakette.Core.Catalog.BuiltInStocks.json" />

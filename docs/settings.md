@@ -255,6 +255,8 @@ The ADMX templates have them in the category *AI assistants* (policies for compu
 
 **Windows installer.** `msiexec /i Plakette-<version>-x64.msi AIENABLED=0` switches AI assistants off for the computer: the MSI writes the policy `AiEnabled = 0` under `HKLM\SOFTWARE\Policies\ICT-Baden\Plakette` (like `UPDATECHECK=0`) and removes it again when Plakette is uninstalled. Without the property nothing is written; AI assistants are on by default, because a user who adds Plakette to Claude Code has asked for it.
 
+**Hand it to your AI.** Below the settings, *Hand it to your AI* shows a ready task for your AI (for example Claude Code) with *Copy*: it sets up the MCP server for this installation, checks the connection, helps to set up the printer and first shows the ICT test label in the preview; nothing is printed without your confirmation and Plakette changes no configuration itself.
+
 **More about AI assistants** – setting Plakette up in Claude Code, the tools, the live connection, printing, privacy, security and example permission rules: [AI assistants](ai.md).
 
 ## Remembered automatically

@@ -117,6 +117,8 @@ public partial class PrinterCard
         DeviceRow.Children.Add(_report);
         // Spezifikation 0.3 §7 C14: Band für das Testetikett (Brother P-touch)
         BuildTestTape();
+        // Format des Testetiketts (alle übrigen Sprachen)
+        BuildTestFormat();
     }
 
     private void ShowDevice(PrinterDefinition printer)
@@ -141,6 +143,7 @@ public partial class PrinterCard
             _capabilities.IsVisible = !neverPrints;
             TestButton.IsVisible = !neverPrints;
             ShowTestTape(printer, !neverPrints);
+            ShowTestFormat(printer, !neverPrints);
             _languageBox.PlaceholderText = printer.FromNewerVersion ? DeviceStrings.Device_Language_FromNewerVersion
                 : notPrinted ? Core.Printing.Languages.PrinterLanguages.DisplayName(printer.Language) : null;
             _notes.Text = printer.FromNewerVersion ? DeviceStrings.Device_Language_FromNewerVersion

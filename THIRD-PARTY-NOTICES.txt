@@ -8,6 +8,10 @@ Which files ship depends on the package: Windows (Plakette-x64.msi, Plakette.exe
 Linux (.deb, tar.gz) or macOS (Plakette.app). Plakette.exe and the Windows ZIP carry the .NET assemblies inside
 Plakette.exe.
 
+Not third-party software, but not under the MIT licence either: the logo of ICT Baden GmbH on the test label
+(embedded in Plakette.Core.dll; sources in src/Plakette.Core/Branding) is a trademark of ICT Baden GmbH and is not
+covered by the MIT licence.
+
 1. zxing-cpp 3.1.1 - creating and checking barcodes
    Files: ZXing.dll, libZXing.so, libZXing.dylib (native library), ZXingCpp.dll (.NET wrapper)
    Packages: NuGet package "ZXingCpp" 0.5.3 for the wrapper. The native library is built by Plakette's CI from the
@@ -106,7 +110,8 @@ Plakette.exe.
 
 10. Inter - user interface font on Linux and macOS (NuGet package "Avalonia.Fonts.Inter"), and the label font:
     Inter Regular and Inter Bold (Inter-Regular.ttf, Inter-Bold.ttf from Avalonia.Fonts.Inter 12.1.6, unchanged) are
-    embedded in Plakette.Core.dll for the label preview, graphic text and barcode human-readable lines.
+    embedded in Plakette.Core.dll for the label preview, graphic text and barcode human-readable lines. The lettering
+    of the one-colour ICT Baden logo on the test label is drawn as outlines of Inter Bold.
     Copyright (c) 2016 The Inter Project Authors (https://github.com/rsms/inter)
     Licence: SIL Open Font License 1.1 (section E)
 

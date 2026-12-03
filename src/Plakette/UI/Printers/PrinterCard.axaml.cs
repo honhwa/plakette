@@ -85,10 +85,8 @@ public partial class PrinterCard : UserControl
             DpiHint.IsVisible = hint is not null;
             DpiHintText.Text = hint ?? "";
             ToolTip.SetTip(DpiHint, hint is null ? null : PrinterStrings.Printers_DpiMismatchTip);
-            ToolTip.SetTip(TestButton, string.Format(CultureInfo.CurrentCulture, PrinterStrings.Printers_TestTip, printer.Dpi));
             ToolTip.SetTip(RemoveButton, string.Format(CultureInfo.CurrentCulture, PrinterStrings.Printers_RemoveTip, printer.Name));
             Avalonia.Automation.AutomationProperties.SetName(RemoveButton, string.Format(CultureInfo.CurrentCulture, PrinterStrings.Printers_RemoveTip, printer.Name));
-            Avalonia.Automation.AutomationProperties.SetName(TestButton, string.Format(CultureInfo.CurrentCulture, PrinterStrings.Printers_TestTip, printer.Dpi));
             ShowDevice(printer);
         }
         finally

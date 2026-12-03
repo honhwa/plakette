@@ -195,16 +195,16 @@
     <value>Labels of one print through an AI assistant: quantity × copies; for a label with a record, the labels of that record × copies.</value>
   </data>
   <data name="Live_Settings_Setup" xml:space="preserve">
-    <value>Set up in Claude Code</value>
+    <value>Hand it to your AI</value>
   </data>
   <data name="Live_Settings_SetupDesc" xml:space="preserve">
-    <value>Run the command once in a terminal, or put the snippet into the .mcp.json of a project. Plakette changes no configuration itself.</value>
+    <value>Copy the task and give it to your AI (e.g. Claude Code). It sets up Plakette, checks the connection, helps you set up your printer and first shows the ICT test label in the preview. Nothing is printed without your confirmation, and Plakette changes no configuration itself.</value>
   </data>
   <data name="Live_Settings_Copy" xml:space="preserve">
     <value>Copy</value>
   </data>
   <data name="Live_Settings_Copied" xml:space="preserve">
-    <value>The instructions are on the clipboard.</value>
+    <value>The task for your AI is on the clipboard.</value>
   </data>
   <data name="Live_Settings_Privacy" xml:space="preserve">
     <value>Privacy: Plakette itself sends nothing and has no key for AI services. What an AI assistant reads (labels, images of this window) goes through the assistant to its provider, for Claude Code to Anthropic.</value>

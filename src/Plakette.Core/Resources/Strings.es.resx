@@ -27,10 +27,7 @@
     <value>Guardar como</value>
   </data>
   <data name="App_Demo_Description" xml:space="preserve">
-    <value>Etiqueta de envío (demo)</value>
-  </data>
-  <data name="App_Demo_Heading" xml:space="preserve">
-    <value>Etiqueta de envío</value>
+    <value>Etiqueta de ejemplo (demo)</value>
   </data>
   <data name="App_Demo_PromptCode" xml:space="preserve">
     <value>Número de artículo</value>

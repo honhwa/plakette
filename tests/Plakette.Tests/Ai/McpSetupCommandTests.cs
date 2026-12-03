@@ -95,4 +95,19 @@ public sealed class McpSetupCommandTests
         else if (!OperatingSystem.IsMacOS()) Assert.Equal("plakette", McpSetupCommand.ExecutablePath("/usr/share/dotnet/dotnet"));
         Assert.Equal("stdio", (string?)McpSetupCommand.McpJson("x")["mcpServers"]!["plakette"]!["type"]);
     }
+
+    [Fact]
+    public void Auftrag_fuer_die_KI_nennt_Installation_Einrichtung_Pruefung_und_Testetikett()
+    {
+        var exe = OperatingSystem.IsWindows() ? @"C:\Program Files\Plakette\Plakette.exe" : "/usr/bin/plakette";
+        var text = McpSetupCommand.HandOffText(exe);
+        var command = McpSetupCommand.ExecutablePath(exe);
+        Assert.Contains(command, text, StringComparison.Ordinal);
+        Assert.Contains(McpSetupCommand.AddCommand(command), text, StringComparison.Ordinal);
+        Assert.Contains("\"mcpServers\"", text, StringComparison.Ordinal);
+        // Prüfen, Drucker einrichten (setup_guide, falls vorhanden), ICT-Testetikett in der Vorschau, Druck nur nach Bestätigung
+        foreach (var tool in new[] { "plakette_status", "setup_guide", "printer_list", "label_new", "testLabel", "label_preview" })
+            Assert.Contains(tool, text, StringComparison.Ordinal);
+        Assert.DoesNotContain("\r", text, StringComparison.Ordinal);
+    }
 }

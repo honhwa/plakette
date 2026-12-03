@@ -198,16 +198,16 @@
     <value>Étiquettes d’une impression par un assistant IA : quantité × copies ; pour une étiquette avec enregistrement, les étiquettes de cet enregistrement × copies.</value>
   </data>
   <data name="Live_Settings_Setup" xml:space="preserve">
-    <value>Configurer dans Claude Code</value>
+    <value>Confiez-le à votre IA</value>
   </data>
   <data name="Live_Settings_SetupDesc" xml:space="preserve">
-    <value>Exécutez la commande une fois dans un terminal, ou placez l’extrait dans le .mcp.json d’un projet. Plakette ne modifie lui-même aucune configuration.</value>
+    <value>Copiez la tâche et donnez-la à votre IA (p. ex. Claude Code). Elle configure Plakette, vérifie la connexion, vous aide à configurer votre imprimante et affiche d’abord l’étiquette de test ICT dans l’aperçu. Rien n’est imprimé sans votre confirmation, et Plakette ne modifie lui-même aucune configuration.</value>
   </data>
   <data name="Live_Settings_Copy" xml:space="preserve">
     <value>Copier</value>
   </data>
   <data name="Live_Settings_Copied" xml:space="preserve">
-    <value>Les instructions sont dans le presse-papiers.</value>
+    <value>La tâche pour votre IA est dans le presse-papiers.</value>
   </data>
   <data name="Live_Settings_Privacy" xml:space="preserve">
     <value>Confidentialité : Plakette lui-même n’envoie rien et ne possède aucune clé pour des services d’IA. Ce qu’un assistant IA lit (étiquettes, images de cette fenêtre) passe par l’assistant vers son fournisseur, pour Claude Code vers Anthropic.</value>

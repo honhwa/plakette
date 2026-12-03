@@ -55,7 +55,7 @@
     <td width="33%" align="center" valign="middle">
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="docs/assets/screenshots/designer-dark.png">
-        <img alt="Designer: command bar with file, export, undo, clipboard and zoom; on the left the object list, the variables Code, Serial and Date and the databases; in the middle the toolbox and the 100 × 50 mm demo shipping label with heading, counter, date, an EAN-13 and a QR code on a roll of labels; on the right the property cards of the selected barcode." src="docs/assets/screenshots/designer-light.png" width="290">
+        <img alt="Designer: command bar with file, export, undo, clipboard and zoom; on the left the object list, the variables Code, Serial and Date and the databases; in the middle the toolbox and the 100 × 50 mm demo label with the ICT Baden logo, headline, short text, counter, date, an EAN-13, a QR code and the footer “Built with Plakette by ICT Baden” on a roll of labels; on the right the property cards of the selected barcode." src="docs/assets/screenshots/designer-light.png" width="290">
       </picture>
     </td>
     <td width="33%" align="center" valign="middle">
@@ -77,7 +77,7 @@
     <td align="center" valign="middle">
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="docs/assets/screenshots/printers-dark.png">
-        <img alt="Printers page: the demo file printer marked Default and a network printer 192.168.1.50:9100 at 300 dpi with the hint “Label is set up for 203 dpi, printer has 300 dpi”; each card with resolution, printer language ZPL, printer family “ZPL label printer, 4 inch (104 mm)”, print heads, “Print test label”, “Query printer” and “Encrypt (TLS)”, and the capabilities of the family." src="docs/assets/screenshots/printers-light.png" width="290">
+        <img alt="Printers page: the demo file printer marked Default and a network printer 192.168.1.50:9100 at 300 dpi with the hint “Label is set up for 203 dpi, printer has 300 dpi”; each card with resolution, printer language ZPL, printer family “ZPL label printer, 4 inch (104 mm)”, print heads, “Test label size” 50 × 25 mm, “Print test label”, “Query printer” and “Encrypt (TLS)”, and the capabilities of the family." src="docs/assets/screenshots/printers-light.png" width="290">
       </picture>
     </td>
     <td align="center" valign="middle">
@@ -284,6 +284,7 @@ Invalid content – a wrong check digit, a letter in an EAN, a lowercase letter 
 - **Linux needs an X server** for the window (XWayland under Wayland); the command line works without a display.
 - **Spanish, French and Chinese** are machine translations, not yet reviewed.
 - **Licence: MIT.** Plakette is under the [MIT licence](LICENSE), like all software of ICT Baden GmbH – no editions, no licence check. The licences of the bundled third-party components (zxing-cpp, Avalonia, SkiaSharp, PDFium, Inter, .NET and more) are in [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt), which ships in every package and opens from *About › Included components › License texts*.
+- **The ICT Baden logo is a trademark, not MIT.** The logo of ICT Baden GmbH on the test label (`src/Plakette.Core/Branding/`, colour originals and the one-colour versions printed on labels) is a trademark of ICT Baden GmbH and is not covered by the MIT licence.
 
 Everything else: **[Limitations →](docs/limitations.md)**
 

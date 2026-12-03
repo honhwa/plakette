@@ -243,7 +243,7 @@ Brother QL raster is written from Brother's public *Raster Command Reference QL-
 - **Quantity.** Every label is a page of its own: there is no quantity command, and copies repeat the page. *Unlimited* quantity does not exist.
 - **Other models.** Only the QL-800, QL-810W and QL-820NWB are covered. Other QL models, the QL-1100 in particular (another head width, other media and pin counts), are not supported, even though the driver word *Brother QL* suggests the language for them too. Brother P-touch and TD printers use other command sets; TD printers with ZPL emulation are covered by the emulation profiles.
 - **Print to file** writes the raw printer data as `.bin`. The file can be sent to a printer later, but it does not contain any status handshake.
-- **Test label.** *Print test label* on the page *Printers* prints the test label (50 × 25 mm content) centred on a 62 × 31 mm piece of 62 mm continuous media at 300 dpi, because the usual 50 × 25 mm die-cut format does not exist for Brother QL. With another roll loaded the printer reports a media error itself.
+- **Test label.** *Print test label* on the page *Printers* prints on the medium chosen in *Test label size* on the card (62 mm continuous, a 50 mm piece, unless changed) at 300 dpi, inside the printable area of the medium; 12 mm continuous and round labels are not offered (too narrow for readable text). With another roll loaded the printer reports a media error itself.
 
 ### Brother P-touch raster
 
@@ -285,7 +285,7 @@ Brother P-touch raster is written from Brother's public *Software Developer's Ma
 - **Other models.** Only the PT-P710BT is covered. The manual treats the PT-E550W and PT-P750W differently (no `ESC i !`, but `ESC i A`); they and other P-touch models (for example the PT-P900 series with another head) are not supported. Only a driver name containing *Brother PT-P710BT* gets the language as a suggestion; other P-touch drivers keep their previous suggestion (printing through the driver).
 - **Label check.** The label check (designer, `check`, MCP `label_check`) checks the rules of the label as for all printer languages; the tape, the length and the margin are checked when printing, on the page *Print*, by print to file, `convert` and the MCP tool `label_printer_code`.
 - **Print to file** writes the raw printer data as `.bin`.
-- **Test label.** *Print test label* on the page *Printers* prints 64 mm of the tape chosen on the card in *Test label tape* (12 mm unless changed). The choice is not saved; after a restart of Plakette it is 12 mm again. Load the chosen tape first (see *Wrong tape* above).
+- **Test label.** *Print test label* on the page *Printers* prints 64 mm (on 18 and 24 mm tape 100 mm) of the tape chosen on the card in *Test label tape* (12 mm unless changed). The choice is not saved; after a restart of Plakette it is 12 mm again. Load the chosen tape first (see *Wrong tape* above).
 - **Resolution notes.** The printer card, the page *Print*, command-line printing (`print` with a printer from the settings) and the label check (`check.printer.dpi` in the designer, in `check` and in MCP `label_check`) do not show the note that the label and the printer have different resolutions for this language, because it always prints at 180 dpi. The *Resolution* on the card has no effect on the printout.
 
 ### Emulation profiles
@@ -412,7 +412,8 @@ The output for cab JScript and Brother QL raster is checked by two readers in th
 
 - The **target** (queue, network address or file path) and the **kind** of a set-up printer cannot be edited; remove the printer and add it again.
 - The **resolution** of a printer is entered by hand; *Query printer* (ZPL network printers) only warns when the printer reports another resolution. New printers start at 203 dpi.
-- The **test label** is a fixed 50 × 25 mm label; on narrower media it is cut off at the edge of the printhead. Long printer names are cut to one line without a hint, and the date uses the current regional format rather than the UI language.
+- The **test label** is laid out for the size chosen in *Test label size* on the card (50 × 25 mm unless changed); the choice is not saved. With other media loaded than chosen it is printed as it is, on narrower media cut off at the edge of the printhead. A part that does not fit (a long printer name, a line in a long translation, the QR code on very small labels) is left out instead of being cut; the date uses the current regional format rather than the UI language. On a sheet through the driver the frame lies 5 mm inside the paper edge, the usual margin of office printers; a driver with wider margins cuts it off.
+- The **test label always advertises ICT Baden** (logo, QR code to the Plakette page with the tag `utm_source=plakette-test`, footer); there is no neutral test label.
 - The list of **system queues** is read when the Printers page is shown or refreshed; queues added in the operating system meanwhile appear only after "Read the list again".
 - **Removing** a printer asks for confirmation but cannot be undone.
 - **File printers never write into a `.plakette` file:** a path ending in `.plakette` is refused when adding a File printer, and printing, the test label and "Save as ZPL …" refuse such a target with a message, so the open label cannot be overwritten. A File printer with such a path that is already in `einstellungen.json` (set up before this check or edited by hand) stays in the list and is only refused when it is used.

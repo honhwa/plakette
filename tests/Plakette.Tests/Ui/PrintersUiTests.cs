@@ -384,7 +384,7 @@ public sealed class PrintersUiTests
             var zpl = File.ReadAllText(temp.File("test.zpl"), Encoding.UTF8);
             Assert.Contains("^PW600\n^LL300\n", zpl, StringComparison.Ordinal);
             Assert.Contains("^BY3,", zpl, StringComparison.Ordinal);
-            Assert.Contains("TEST-300", zpl, StringComparison.Ordinal);
+            Assert.Contains("^FD>:TEST-", zpl, StringComparison.Ordinal);
             Assert.Equal(1, CountOf(zpl, "^XA"));
             Assert.Equal(NoticeKind.Success, notices[^1].Kind);
             Assert.Equal($"Testetikett: 1 Etikett(en) als ZPL in „{temp.File("test.zpl")}“ gespeichert.", notices[^1].Text);
@@ -392,6 +392,33 @@ public sealed class PrintersUiTests
             // Das Etikett im Designer bleibt unverändert
             Assert.Equal(203, state.Document.Setup.Dpi);
         });
+    }
+
+    [Fact]
+    public void Format_des_Testetiketts_waehlen_und_dafuer_gestaltet_drucken()
+    {
+        using var temp = new TempFolder();
+        var printers = new[] { new PrinterDefinition("f1", "Versand", PrinterKind.File, temp.File("versand.zpl"), 203) };
+        WithPage(async (state, window, page, notices) =>
+        {
+            var card = page.Cards[0];
+            // Vorgabe 50 × 25 mm; zur Wahl stehen die gängigen Größen bis zur Druckbreite des Profils
+            Assert.True(card.TestFormatRow.IsVisible);
+            Assert.Equal("50x25", card.TestFormatKey);
+            Assert.Contains(card.TestFormatBox.Items.OfType<ComboBoxItem>(), i => (string)i.Tag! == "100x150");
+            Assert.Contains("50 × 25 mm", ToolTip.GetTip(card.TestButton) as string, StringComparison.Ordinal);
+
+            card.TestFormatBox.SelectedItem = card.TestFormatBox.Items.OfType<ComboBoxItem>().Single(i => (string)i.Tag! == "100x150");
+            Assert.Contains("100 × 150 mm", ToolTip.GetTip(card.TestButton) as string, StringComparison.Ordinal);
+            await page.PrintTestAsync("f1");
+            var zpl = File.ReadAllText(temp.File("versand.zpl"), Encoding.UTF8);
+            Assert.Contains("^PW800" + (char)10 + "^LL1200" + (char)10, zpl, StringComparison.Ordinal);
+            Assert.Contains("^BQN,", zpl, StringComparison.Ordinal);
+            Assert.Equal(NoticeKind.Success, notices[^1].Kind);
+            // Die Wahl bleibt beim erneuten Anzeigen der Karte
+            state.UpdateSettings(s => s with { Printers = [s.Printers[0] with { Name = "Versand 2" }] });
+            Assert.Equal("100x150", page.Cards[0].TestFormatKey);
+        }, printers: printers);
     }
 
     [Fact]
@@ -420,7 +447,7 @@ public sealed class PrintersUiTests
                 Assert.StartsWith("^XA\n", zpl, StringComparison.Ordinal);
                 Assert.Contains("^PW1200\n^LL600\n", zpl, StringComparison.Ordinal);
                 Assert.Contains("^BY6,", zpl, StringComparison.Ordinal);
-                Assert.Contains("TEST-600", zpl, StringComparison.Ordinal);
+                Assert.Contains("^FD>:TEST-", zpl, StringComparison.Ordinal);
                 Assert.EndsWith("^XZ\n", zpl, StringComparison.Ordinal);
                 Assert.Equal((NoticeKind.Success, "Testetikett: 1 Etikett(en) an „Netz 600“ gesendet."), notices[^1]);
             }, printers: printers);

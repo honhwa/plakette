@@ -73,7 +73,7 @@ public partial class PrinterCard
     {
         if (TestTapeMm is not { } mm) return;
         var tip = string.Format(CultureInfo.CurrentCulture, PtRasterStrings.PtRaster_Ui_TestTip,
-            BrotherPtMedia.Mm(BrotherPtMedia.TestLabelLengthMm), BrotherPtMedia.TestLabelTape(mm).DisplayName, BrotherPtMedia.Dpi);
+            BrotherPtMedia.Mm(BrotherPtMedia.TestLabelLength(BrotherPtMedia.TestLabelTape(mm))), BrotherPtMedia.TestLabelTape(mm).DisplayName, BrotherPtMedia.Dpi);
         ToolTip.SetTip(TestButton, tip);
         Avalonia.Automation.AutomationProperties.SetName(TestButton, tip);
     }

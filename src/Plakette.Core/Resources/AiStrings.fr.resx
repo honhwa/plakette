@@ -159,4 +159,18 @@
   {0} mcp --setup|--anleitung [--json]
       Affiche la commande « claude mcp add » et un extrait .mcp.json pour cette installation ; ne modifie aucune configuration.</value>
   </data>
+  <data name="Ai_HandOff_Text" xml:space="preserve">
+    <value>Tâche : configurer Plakette – le logiciel d’étiquettes d’ICT Baden – et me montrer d’abord l’étiquette de test.
+
+1. Enregistrer Plakette comme serveur MCP (stdio). Programme de cette installation :
+   {0}
+   Dans Claude Code, exécuter dans un terminal :
+   {1}
+   Autre IA avec MCP : serveur « plakette », commande comme ci-dessus, argument « mcp », par exemple dans .mcp.json :
+{2}
+2. Vérifier : recharger les serveurs MCP ; « plakette » doit être connecté et l’outil « plakette_status » doit répondre. En cas d’échec, afficher le message d’erreur et ne rien modifier d’autre.
+3. Configurer les imprimantes avec les outils MCP de Plakette : si l’outil « setup_guide » existe, l’appeler d’abord et suivre ses étapes ; sinon, voir avec « printer_list » quelles imprimantes Plakette connaît.
+4. Premier résultat : créer l’étiquette de test ICT avec « label_new » et "testLabel": true (avec le "printerId" de mon imprimante, s’il y en a une) et l’afficher avec « label_preview ».
+5. N’imprimer qu’après ma confirmation explicite. Ne pas mettre de mots de passe dans les fichiers de configuration. Ce que l’IA peut faire se règle dans Plakette sous Paramètres › Assistants IA.</value>
+  </data>
 </root>

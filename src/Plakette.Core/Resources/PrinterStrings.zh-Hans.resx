@@ -168,7 +168,7 @@
     <value>打印测试标签</value>
   </data>
   <data name="Printers_TestTip" xml:space="preserve">
-    <value>向此打印机发送一张固定的小测试标签（50 × 25 mm，{0} dpi）</value>
+    <value>向此打印机发送测试标签（{0}，{1} dpi）</value>
   </data>
   <data name="Printers_TestBusy" xml:space="preserve">
     <value>正在打印…</value>
@@ -178,9 +178,6 @@
   </data>
   <data name="Printers_TestLabel_Title" xml:space="preserve">
     <value>Plakette 测试标签</value>
-  </data>
-  <data name="Printers_TestLabel_Details" xml:space="preserve">
-    <value>{0} dpi · {1}</value>
   </data>
   <data name="Printers_Remove" xml:space="preserve">
     <value>移除</value>
@@ -289,5 +286,41 @@
   </data>
   <data name="Printers_TestCancelled" xml:space="preserve">
     <value>测试标签已取消。其中一部分可能已发送到打印机。</value>
+  </data>
+  <data name="Printers_TestFormat" xml:space="preserve">
+    <value>测试标签尺寸</value>
+  </data>
+  <data name="Printers_TestFormatTip" xml:space="preserve">
+    <value>已装入的标签或纸张的尺寸；测试标签将按此尺寸排版。</value>
+  </data>
+  <data name="Printers_TestFormat_Size" xml:space="preserve">
+    <value>{0} × {1} mm</value>
+  </data>
+  <data name="Printers_TestLabel_Headline" xml:space="preserve">
+    <value>设计并打印标签</value>
+  </data>
+  <data name="Printers_TestLabel_Promo" xml:space="preserve">
+    <value>适用于标签打印机、标签机和办公打印机——免费且开源。</value>
+  </data>
+  <data name="Printers_TestLabel_Footer" xml:space="preserve">
+    <value>Built with Plakette · ICT Baden 出品</value>
+  </data>
+  <data name="Printers_TestLabel_Printer" xml:space="preserve">
+    <value>打印机：{0}</value>
+  </data>
+  <data name="Printers_TestLabel_Language" xml:space="preserve">
+    <value>语言：{0} · {1} dpi</value>
+  </data>
+  <data name="Printers_TestLabel_LanguageShort" xml:space="preserve">
+    <value>{0} · {1} dpi</value>
+  </data>
+  <data name="Printers_TestLabel_Printed" xml:space="preserve">
+    <value>打印时间：{0}</value>
+  </data>
+  <data name="Printers_TestLabel_Characters" xml:space="preserve">
+    <value>字符：{0}</value>
+  </data>
+  <data name="Printers_TestLabel_Frame" xml:space="preserve">
+    <value>边框标示可打印区域。</value>
   </data>
 </root>

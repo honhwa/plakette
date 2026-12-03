@@ -156,4 +156,18 @@
   {0} mcp --anleitung|--setup [--json]
       Gibt den Befehl „claude mcp add“ und einen .mcp.json-Ausschnitt für diese Installation aus; ändert keine Konfiguration.</value>
   </data>
+  <data name="Ai_HandOff_Text" xml:space="preserve">
+    <value>Auftrag: Plakette einrichten – das Etikettenprogramm von ICT Baden – und mir als Erstes das Testetikett zeigen.
+
+1. Plakette als MCP-Server (stdio) eintragen. Programm dieser Installation:
+   {0}
+   In Claude Code im Terminal ausführen:
+   {1}
+   Andere KI mit MCP: Server „plakette“, Befehl wie oben, Argument „mcp“, zum Beispiel in .mcp.json:
+{2}
+2. Prüfen: MCP-Server neu laden; „plakette“ muss verbunden sein und das Werkzeug „plakette_status“ antworten. Klappt das nicht, die Fehlermeldung zeigen und nichts weiter ändern.
+3. Drucker einrichten, mit den MCP-Werkzeugen von Plakette: Gibt es das Werkzeug „setup_guide“, zuerst dieses aufrufen und seinen Schritten folgen; sonst mit „printer_list“ nachsehen, welche Drucker Plakette kennt.
+4. Erstes Ergebnis: das ICT-Testetikett mit „label_new“ und "testLabel": true anlegen (mit "printerId" meines Druckers, wenn es einen gibt) und mit „label_preview“ in der Vorschau zeigen.
+5. Gedruckt wird nur nach meiner ausdrücklichen Bestätigung. Keine Passwörter in Konfigurationsdateien eintragen. Was die KI darf, steht in Plakette unter Einstellungen › KI-Assistenten.</value>
+  </data>
 </root>
