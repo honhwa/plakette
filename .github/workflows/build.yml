@@ -293,7 +293,7 @@ jobs:
     if: needs.gate.outputs.full == 'true'
     runs-on: windows-latest
     # Ein hängender Schritt soll nicht 6 Stunden blockieren
-    timeout-minutes: 60
+    timeout-minutes: 90
     permissions:
       contents: read
       id-token: write # für die Anmeldung bei Azure Artifact Signing (OIDC)
