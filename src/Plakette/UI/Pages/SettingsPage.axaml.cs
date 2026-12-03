@@ -16,7 +16,7 @@ public sealed record LanguageChoice(string Code, string Label);
 /// Einstellungen (Spezifikation §9.3): Sprache, Einheit, Raster (Größe, anzeigen, fangen), Standardordner, zuletzt
 /// geöffnetes Etikett beim Start laden. Jede Änderung gilt und speichert sofort.
 /// </summary>
-public partial class SettingsPage : UserControl, IPage
+public partial class SettingsPage : UserControl, IPage, ISearchPage
 {
     private readonly AppState _state = null!;
     private readonly Options.OptionsSections _options = null!;
@@ -48,7 +48,45 @@ public partial class SettingsPage : UserControl, IPage
         // C10: Abschnitt „KI-Assistenten“ (UI/Ai/SettingsPage.Ai.cs)
         BuildAiSection();
         LockByPolicy();
+        AttachSearch();
         Load();
+    }
+
+    // ================= Suche =================
+
+    private Options.SettingsSearch _search = null!;
+
+    /// <summary>Die Suche (Tests).</summary>
+    internal Options.SettingsSearch Search => _search;
+
+    private void AttachSearch()
+    {
+        SearchBox.PlaceholderText = string.Format(CultureInfo.CurrentCulture, OptionsStrings.Options_Search_Placeholder, Shortcuts.Display("F"));
+        var keys = PolicyControls().ToDictionary(p => p.Control, p => p.Property);
+        _search = new Options.SettingsSearch([SettingsRoot], keys, [SectionLinks, StoreRow], [ProblemNotice, SearchBox, NoMatchText]);
+        SearchBox.TextChanged += (_, _) => ApplySearch();
+        SearchBox.KeyDown += (_, e) =>
+        {
+            if (e.Key != Avalonia.Input.Key.Escape || string.IsNullOrEmpty(SearchBox.Text)) return;
+            SearchBox.Text = "";
+            e.Handled = true;
+        };
+    }
+
+    private void ApplySearch()
+    {
+        int hits = _search.Apply(SearchBox.Text);
+        NoMatchText.Text = string.Format(CultureInfo.CurrentCulture, OptionsStrings.Options_Search_NoMatch, SearchBox.Text?.Trim());
+        NoMatchText.IsVisible = hits == 0;
+        Scroller.Offset = default;
+    }
+
+    /// <inheritdoc/>
+    public bool FocusSearch()
+    {
+        SearchBox.Focus();
+        SearchBox.SelectAll();
+        return true;
     }
 
     /// <summary>Die Abschnitte (Optionen) zum Hinspringen.</summary>
@@ -71,15 +109,18 @@ public partial class SettingsPage : UserControl, IPage
         }
     }
 
+    /// <summary>Die Steuerelemente der festen Karten oben mit dem Namen ihrer Einstellung.</summary>
+    private (Control Control, string Property)[] PolicyControls() =>
+    [
+        (LanguageBox, nameof(PlaketteSettings.Language)), (UnitBox, nameof(PlaketteSettings.Unit)), (GridBox, nameof(PlaketteSettings.GridMm)),
+        (ShowGridToggle, nameof(PlaketteSettings.ShowGrid)), (SnapToggle, nameof(PlaketteSettings.SnapToGrid)),
+        (FolderButton, nameof(PlaketteSettings.LastFolder)), (OpenLastToggle, nameof(PlaketteSettings.OpenLastOnStart)),
+    ];
+
     /// <summary>Was eine Richtlinie festlegt, lässt sich hier nicht ändern (Kapitel 14 IC-346).</summary>
     private void LockByPolicy()
     {
-        foreach (var (control, property) in new (Control, string)[]
-        {
-            (LanguageBox, nameof(PlaketteSettings.Language)), (UnitBox, nameof(PlaketteSettings.Unit)), (GridBox, nameof(PlaketteSettings.GridMm)),
-            (ShowGridToggle, nameof(PlaketteSettings.ShowGrid)), (SnapToggle, nameof(PlaketteSettings.SnapToGrid)),
-            (FolderButton, nameof(PlaketteSettings.LastFolder)), (OpenLastToggle, nameof(PlaketteSettings.OpenLastOnStart)),
-        })
+        foreach (var (control, property) in PolicyControls())
         {
             if (!_state.IsLocked(property)) continue;
             control.IsEnabled = false;

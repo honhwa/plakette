@@ -583,16 +583,18 @@ Un cadenas signifie que votre organisation a fixé la valeur par stratégie. Les
     <value>Options et paramètres</value>
   </data>
   <data name="Options_Help_shortcuts_Body" xml:space="preserve">
-    <value>Sous macOS, Cmd remplace Ctrl.
+    <value>Sous macOS, Cmd (⌘) remplace Ctrl.
 
 • F1 – aide de la page ou de la zone actuelle
 • Ctrl+, – Paramètres
+• Ctrl+F – rechercher : sur les pages Paramètres et Bibliothèque et dans l’aide
 • Ctrl+N – nouvelle étiquette, Ctrl+O – ouvrir, Ctrl+S – enregistrer, Ctrl+Maj+S – enregistrer sous
 • Ctrl+P – page Imprimer
 • Ctrl+Z – annuler, Ctrl+Y ou Ctrl+Maj+Z – rétablir
 • Ctrl+A – tout sélectionner, Ctrl+D – dupliquer, Suppr – supprimer (surface)
-• Flèches – déplacer d’un pas de grille, Maj+flèche – de 0,1 mm
-• F2 – renommer l’objet (liste des objets)
+• Flèches – déplacer d’un pas de grille, Ctrl+flèche – de 0,1 mm, Maj+flèche – redimensionner
+• Double-clic – modifier le contenu (texte directement sur l’étiquette, codes-barres dans les propriétés)
+• F2 – modifier le texte sur l’étiquette (surface), renommer l’objet (liste des objets)
 • Ctrl+molette – zoom
 
 Dans un champ de texte, annuler et rétablir appartiennent au champ.</value>
@@ -1139,5 +1141,17 @@ La page À propos indique la version, les licences et les modules chargés. L’
   </data>
   <data name="Options_Desc_HideViewModePrompt" xml:space="preserve">
     <value>À chaque démarrage, demande si vous souhaitez l’affichage simple ou complet – jusqu’à ce que vous choisissiez « Ne plus afficher ».</value>
+  </data>
+  <data name="Options_Search_Name" xml:space="preserve">
+    <value>Rechercher dans les paramètres</value>
+  </data>
+  <data name="Options_Search_Placeholder" xml:space="preserve">
+    <value>Rechercher dans les paramètres ({0})</value>
+  </data>
+  <data name="Options_Search_NoMatch" xml:space="preserve">
+    <value>Aucun paramètre ne correspond à « {0} ».</value>
+  </data>
+  <data name="Options_Search_Synonyms" xml:space="preserve">
+    <value>grille, quadrillage, magnétisme; dossier, répertoire, chemin; langue, traduction; unité, millimètre, pouce; imprimante, file d’impression, appareil; IA, assistant, Claude, MCP; sombre, thème, apparence, couleur; démarrage, lancer, au démarrage; stratégie, verrouillé, organisation; base de données, source de données; mise à jour, version</value>
   </data>
 </root>

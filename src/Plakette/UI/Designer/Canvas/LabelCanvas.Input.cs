@@ -21,8 +21,13 @@ internal enum CanvasCommand
     CopyFormat,
     /// <summary>Format übertragen (Strg+Umschalt+V).</summary>
     ApplyFormat,
-    /// <summary>Text direkt bearbeiten (F2, Strg+Doppelklick).</summary>
+    /// <summary>Text direkt bearbeiten (F2).</summary>
     InlineEdit,
+    /// <summary>
+    /// Inhalt bearbeiten (Doppelklick auf ein Objekt): Text direkt auf der Fläche mit dem Cursor an der Klickstelle
+    /// (<see cref="LabelCanvas.EditPoint"/>), sonst die Eigenschaften mit dem Inhaltsfeld.
+    /// </summary>
+    EditContent,
     /// <summary>Eigenschaften zeigen (Doppelklick, Eingabe).</summary>
     Properties,
     /// <summary>Eigenschaften ein- und ausblenden (F4).</summary>
@@ -39,6 +44,9 @@ internal enum CanvasCommand
 internal sealed partial class LabelCanvas
 {
     private enum Mode { None, Pending, Move, Resize, Frame, Rotate, LineEnd, Pan, Guide, InsertFrame }
+
+    /// <summary>Wo der Doppelklick lag (Punkte der Fläche), solange <see cref="CanvasCommand.EditContent"/> läuft; sonst null.</summary>
+    internal Point? EditPoint { get; private set; }
 
     private Mode _mode;
     private Point _pressPoint, _currentPoint;
@@ -198,15 +206,11 @@ internal sealed partial class LabelCanvas
             return;
         }
 
-        // Doppelklick: Strg = Text direkt bearbeiten, Gruppe = betreten, sonst Eigenschaften
+        // Doppelklick: Gruppe = betreten, sonst den Inhalt bearbeiten (Text direkt an der Klickstelle, Barcode und Co. in
+        // den Eigenschaften mit dem Inhaltsfeld) – wie in Text- und Grafikprogrammen; umbenennen mit F2 in der Objektliste
         if (e.ClickCount >= 2 && item is not null)
         {
-            if (ctrl && DesignerSession.CanEditInline(item))
-            {
-                _session.Select([item.Id]);
-                Command?.Invoke(CanvasCommand.InlineEdit);
-            }
-            else if (item is GroupItem group)
+            if (item is GroupItem group)
             {
                 _session.EnterGroup(group);
                 if (ItemAt(point, deep: false) is { } child) _session.Select([child.Id]);
@@ -214,7 +218,9 @@ internal sealed partial class LabelCanvas
             else
             {
                 _session.Select([item.Id]);
-                Command?.Invoke(CanvasCommand.Properties);
+                EditPoint = point;
+                Command?.Invoke(CanvasCommand.EditContent);
+                EditPoint = null;
             }
             e.Handled = true;
             return;

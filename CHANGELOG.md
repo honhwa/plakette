@@ -4,6 +4,21 @@ All notable changes to Plakette. The format follows [Keep a Changelog](https://k
 
 ## [Unreleased]
 
+### Added
+
+- **Search in the settings** with <kbd>Ctrl</kbd>+<kbd>F</kbd> (macOS <kbd>⌘</kbd>+<kbd>F</kbd>): the field at the top of *Settings* filters all sections while you type – by title, description, control texts, setting name (`OpenLastOnStart`), policy name (`ai.allowPrint`), synonyms and, in the other languages, the English texts. Hits get a coloured frame, sections without hits are hidden, *No settings match* says when nothing fits, <kbd>Esc</kbd> clears. <kbd>Ctrl</kbd>/<kbd>⌘</kbd>+<kbd>F</kbd> also goes to the search field of *Library* and of the help.
+
+### Changed
+
+- **Double-click edits the content, not the name**: on the work surface a double-click on a text, text field or text on arc edits it directly on the label with the cursor where you clicked (no <kbd>Ctrl</kbd> needed any more), formatted text opens its editor, and barcodes and other objects show their properties with the content field focused. In the object list a double-click does the same; renaming is <kbd>F2</kbd> or *Rename* in the context menu. A double-click on a group still enters it, on an empty area it still opens the label properties.
+- **Small screens**: *Print* in the Designer's command bar is pinned to the right end and never moves into the menu *More commands* (…); everything else that does not fit goes there, in all five languages and in the simple and full view. In a narrow window (for example 1024 × 768 at 125 % or 150 % scaling) the navigation shows only symbols with the names as tooltips, the Designer narrows its side panels and *Forms* its tree and properties. The window is never larger than the screen, and the smallest window is now 640 × 480 instead of 900 × 600.
+
+### Fixed
+
+- macOS: menu shortcuts of the variable list (copy, cut, paste), *Export …* and *Close tab* show <kbd>⌘</kbd> instead of <kbd>Ctrl</kbd>; <kbd>⌘</kbd>+click adds to the selection on the form work surface; switching tabs works with <kbd>⌃ Control</kbd>+<kbd>Tab</kbd> on every system (<kbd>⌘</kbd>+<kbd>Tab</kbd> belongs to macOS). The list of keyboard shortcuts in the user guide shows Windows/Linux and macOS side by side.
+- **macOS: *Printer properties* no longer leads to “Web Interface is Disabled”.** On macOS and Linux the button is now *Printer system settings*: the CUPS web page opens only when the CUPS web interface is running (checked first); otherwise a window shows the queue, model, connection and driver options with *Open Printers & Scanners* on macOS and explains how the web interface could be switched on. Plakette never runs `cupsctl` itself.
+- Rows of buttons no longer run off the right edge in a narrow window or a long language: *Load values …*/*Save values …* on the page *Print*, *Add* for serial printers and printer groups, the ZPL import card on the page *Start*, the storage hint on the page *Settings*; long names in the object list, the tree of *Forms* and the buttons of *Forms* and the property cards are shortened with “…” (full text as tooltip).
+
 ## [1.1.0] – 2026-12-03
 
 ### Added

@@ -4,18 +4,19 @@
         xmlns:ui="clr-namespace:Plakette.UI"
         xmlns:l="clr-namespace:Plakette.Core.Resources;assembly=Plakette.Core"
         x:Class="Plakette.UI.MainWindow"
-        Title="Plakette" Width="1100" Height="740" MinWidth="900" MinHeight="600"
+        Title="Plakette" Width="1100" Height="740" MinWidth="640" MinHeight="480"
         WindowStartupLocation="CenterScreen" FontFamily="{DynamicResource UiFont}" Foreground="{DynamicResource TextFillColorPrimaryBrush}"
         Background="{DynamicResource ApplicationBackgroundBrush}" UseLayoutRounding="True"
         Icon="avares://Plakette/Assets/plakette.ico">
     <Grid x:Name="Root" ColumnDefinitions="250,*">
 
         <!-- ===================== Navigation ===================== -->
-        <DockPanel Margin="12,12,8,12">
+        <!-- Schmales Fenster: nur Symbole (MainWindow.Compact.cs) -->
+        <DockPanel x:Name="NavPanel" Margin="12,12,8,12">
             <!-- Grid statt waagerechtem StackPanel: Die Unterzeile bricht in längeren Sprachen um, statt in die Seite zu laufen -->
-            <Grid DockPanel.Dock="Top" ColumnDefinitions="Auto,*" Margin="12,8,0,20">
+            <Grid x:Name="AppHeader" DockPanel.Dock="Top" ColumnDefinitions="Auto,*" Margin="12,8,0,20">
                 <Image Source="avares://Plakette/Assets/plakette.png" Width="34" Height="34" RenderOptions.BitmapInterpolationMode="HighQuality" VerticalAlignment="Center"/>
-                <StackPanel Grid.Column="1" Margin="12,0,0,0" VerticalAlignment="Center">
+                <StackPanel x:Name="AppTitleBlock" Grid.Column="1" Margin="12,0,0,0" VerticalAlignment="Center">
                     <TextBlock x:Name="AppTitle" Text="Plakette" Classes="bodyStrong" FontSize="16"/>
                     <TextBlock Text="{x:Static l:Strings.App_Main_Tagline}" Classes="caption" TextWrapping="Wrap"/>
                 </StackPanel>
@@ -29,7 +30,7 @@
                         <TextBlock x:Name="StatusGlyph" Text="&#xE7F4;" Classes="icon" FontSize="16" HorizontalAlignment="Center"
                                    Foreground="{DynamicResource TextOnAccentFillColorPrimaryBrush}"/>
                     </Border>
-                    <StackPanel Grid.Column="1" Margin="10,0,0,0" VerticalAlignment="Center">
+                    <StackPanel x:Name="StatusTextBlock" Grid.Column="1" Margin="10,0,0,0" VerticalAlignment="Center">
                         <TextBlock x:Name="StatusTitle" Classes="bodyStrong" FontSize="13"
                                    TextTrimming="CharacterEllipsis" TextWrapping="NoWrap"/>
                         <TextBlock x:Name="StatusDetail" Classes="caption" TextWrapping="Wrap"/>
@@ -43,9 +44,9 @@
                               ToolTip.Tip="{x:Static l:OptionsStrings.Options_View_SwitchTip}"
                               AutomationProperties.Name="{x:Static l:OptionsStrings.Options_View_Switch}">
                     <StackPanel Orientation="Horizontal">
-                        <Path Data="M1.5,3.5 H14.5 V12.5 H1.5 Z M4,6.5 H12 M4,9.5 H9.5" Width="16" Height="16" Stretch="Uniform" StrokeThickness="1.5"
+                        <Path x:Name="ViewModeIcon" Data="M1.5,3.5 H14.5 V12.5 H1.5 Z M4,6.5 H12 M4,9.5 H9.5" Width="16" Height="16" Stretch="Uniform" StrokeThickness="1.5"
                               StrokeLineCap="Round" StrokeJoin="Round" Stroke="{DynamicResource TextFillColorPrimaryBrush}" Margin="0,0,14,0" VerticalAlignment="Center"/>
-                        <TextBlock Text="{x:Static l:OptionsStrings.Options_View_Switch}" VerticalAlignment="Center" TextTrimming="CharacterEllipsis"/>
+                        <TextBlock x:Name="ViewModeText" Text="{x:Static l:OptionsStrings.Options_View_Switch}" VerticalAlignment="Center" TextTrimming="CharacterEllipsis"/>
                     </StackPanel>
                 </ToggleButton>
                 <ui:NavButton x:Name="NavInfo" Glyph="&#xE946;" Content="{x:Static l:Strings.App_Nav_Info}"/>
@@ -67,7 +68,7 @@
 
         <!-- ===================== Inhalt ===================== -->
         <Grid Grid.Column="1" RowDefinitions="Auto,*,Auto">
-            <StackPanel Margin="36,26,36,14">
+            <StackPanel x:Name="PageHeader" Margin="36,26,36,14">
                 <TextBlock x:Name="PageTitle" Text="{x:Static l:Strings.App_Nav_Start}" Classes="title"/>
                 <TextBlock x:Name="PageSubtitle" Classes="caption" FontSize="13" Margin="1,2,0,0"/>
             </StackPanel>

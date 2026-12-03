@@ -246,10 +246,10 @@
     <value>Rien n’est sélectionné. Cliquez sur un objet ou un outil ; les raccourcis clavier sont dans le guide.</value>
   </data>
   <data name="Canvas_Hint_Selected" xml:space="preserve">
-    <value>Les flèches déplacent, avec Ctrl par petits pas ; Maj+flèches redimensionnent. Double-clic ou Entrée affiche les propriétés.</value>
+    <value>Les flèches déplacent, avec Ctrl par petits pas ; Maj+flèches redimensionnent. Double-clic modifie le contenu, Entrée affiche les propriétés.</value>
   </data>
   <data name="Canvas_Hint_Text" xml:space="preserve">
-    <value>Appuyez sur F2 pour modifier le texte sur l’étiquette, ou maintenez Ctrl en double-cliquant.</value>
+    <value>Double-cliquez ou appuyez sur F2 pour modifier le texte sur l’étiquette ; le curseur se place à l’endroit du double-clic.</value>
   </data>
   <data name="Canvas_Hint_Group" xml:space="preserve">
     <value>Double-cliquez sur le groupe pour sélectionner ses membres ; Échap le quitte.</value>

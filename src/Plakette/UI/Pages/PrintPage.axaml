@@ -171,12 +171,12 @@
                     <ContentControl x:Name="DatabaseHost" Focusable="False"/>
                     <TextBlock Text="{x:Static l:PrintStrings.Print_Page_Inputs}" Classes="section"/>
                     <!-- B13: Druckwerte aus einer Datei laden bzw. speichern -->
-                    <StackPanel x:Name="ValuesButtons" Orientation="Horizontal" Spacing="8" Margin="0,0,0,8">
+                    <WrapPanel x:Name="ValuesButtons" Orientation="Horizontal" ItemSpacing="8" LineSpacing="8" Margin="0,0,0,8">
                         <Button x:Name="LoadValuesButton" Classes="ghost" Click="LoadValues_Click" Content="{x:Static l:ExportStrings.Export_Print_LoadValues}"
                                 ToolTip.Tip="{x:Static l:ExportStrings.Export_Print_LoadValuesTip}" AutomationProperties.Name="{x:Static l:ExportStrings.Export_Print_LoadValues}"/>
                         <Button x:Name="SaveValuesButton" Classes="ghost" Click="SaveValues_Click" Content="{x:Static l:ExportStrings.Export_Print_SaveValues}"
                                 ToolTip.Tip="{x:Static l:ExportStrings.Export_Print_SaveValuesTip}" AutomationProperties.Name="{x:Static l:ExportStrings.Export_Print_SaveValues}"/>
-                    </StackPanel>
+                    </WrapPanel>
                     <TextBlock x:Name="NoInputsText" Text="{x:Static l:PrintStrings.Print_Page_NoInputs}" Classes="caption" FontSize="13" Margin="2,0,0,0"/>
                     <StackPanel x:Name="InputPanel"/>
                 </StackPanel>

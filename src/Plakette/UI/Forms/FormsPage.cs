@@ -5,6 +5,7 @@ using Avalonia.Automation;
 using Avalonia.Controls;
 using Avalonia.Input;
 using Avalonia.Layout;
+using Avalonia.Media;
 using Avalonia.Platform.Storage;
 using Plakette.Core.Data;
 using Plakette.Core.Format;
@@ -58,6 +59,8 @@ internal sealed partial class FormsPage : UserControl, IPage
         _center.Content = _canvasScroll;
         AutomationProperties.SetName(_tree, FormStrings.Form_Ui_Solution);
         _tree.SelectionChanged += (_, _) => OnTreeSelection();
+        // Kein waagerechter Bildlauf: lange Namen kürzen (TreeHeader) statt rechts aus der Spalte zu laufen
+        ScrollViewer.SetHorizontalScrollBarVisibility(_tree, Avalonia.Controls.Primitives.ScrollBarVisibility.Disabled);
         _issues.Classes.Add("table");
         _issues.DoubleTapped += (_, _) =>
         {
@@ -86,6 +89,8 @@ internal sealed partial class FormsPage : UserControl, IPage
         middle.Children.Add(_status);
         middle.Children.Add(_center);
         var grid = new Grid { ColumnDefinitions = new ColumnDefinitions("230,*,360"), Margin = new Thickness(24, 0, 24, 12) };
+        // Schmales Fenster: Baum und Eigenschaften geben Platz ab, damit die Mitte (Befehle, Fläche) nicht verschwindet
+        grid.SizeChanged += (_, e) => FitColumns(grid, e.NewSize.Width);
         grid.Children.Add(left);
         Grid.SetColumn(middle, 1);
         grid.Children.Add(middle);
@@ -109,6 +114,20 @@ internal sealed partial class FormsPage : UserControl, IPage
     }
 
     internal AppState State { get; }
+
+    /// <summary>Breite, ab der Baum (230) und Eigenschaften (360) ihre volle Breite haben und die Mitte genug Platz behält.</summary>
+    private const double FullColumnsFrom = 900;
+
+    /// <summary>Spaltenbreiten zur Breite der Seite: voll ab <see cref="FullColumnsFrom"/>, darunter anteilig mit Untergrenze.</summary>
+    internal static (double Left, double Right) ColumnWidths(double width) =>
+        width >= FullColumnsFrom ? (230, 360) : (Math.Max(150, Math.Round(width * 0.25)), Math.Max(220, Math.Round(width * 0.38)));
+
+    private static void FitColumns(Grid grid, double width)
+    {
+        var (left, right) = ColumnWidths(width);
+        if (grid.ColumnDefinitions[0].Width.Value != left) grid.ColumnDefinitions[0].Width = new GridLength(left);
+        if (grid.ColumnDefinitions[2].Width.Value != right) grid.ColumnDefinitions[2].Width = new GridLength(right);
+    }
 
     private LabelDocument Document => State.Document;
 
@@ -297,23 +316,31 @@ internal sealed partial class FormsPage : UserControl, IPage
     /// <summary>Das Etikett für neue Druck- und Store-Formulare: im Baum gewählt, sonst das erste.</summary>
     private LabelDefinition CurrentLabel => _treeSelection as LabelDefinition ?? Document.Labels[0];
 
+    /// <summary>Eintrag des Baums: kürzt in schmaler Spalte mit „…“, voller Text im Tooltip.</summary>
+    private static TextBlock TreeHeader(string text)
+    {
+        var block = new TextBlock { Text = text, TextTrimming = TextTrimming.CharacterEllipsis };
+        ToolTip.SetTip(block, text);
+        return block;
+    }
+
     /// <summary>Baut den Baum der Solution (UI-020).</summary>
     internal void RefreshTree()
     {
         if (State is null) return;
-        var labels = new TreeViewItem { Header = FormStrings.Form_Ui_Labels, IsExpanded = true };
+        var labels = new TreeViewItem { Header = TreeHeader(FormStrings.Form_Ui_Labels), IsExpanded = true };
         foreach (var label in Document.Labels)
-            labels.Items.Add(new TreeViewItem { Header = SolutionOps.LabelName(Document, label), Tag = label });
-        var forms = new TreeViewItem { Header = FormStrings.Form_Ui_Forms, IsExpanded = true };
+            labels.Items.Add(new TreeViewItem { Header = TreeHeader(SolutionOps.LabelName(Document, label)), Tag = label });
+        var forms = new TreeViewItem { Header = TreeHeader(FormStrings.Form_Ui_Forms), IsExpanded = true };
         foreach (var form in Document.Forms)
         {
             string name = form.Name.Length > 0 ? form.Name : form.Id;
             if (string.Equals(form.Id, Document.StartFormId, StringComparison.OrdinalIgnoreCase)) name = Format(FormStrings.Form_Ui_StartFormMarker, name);
-            forms.Items.Add(new TreeViewItem { Header = name, Tag = form });
+            forms.Items.Add(new TreeViewItem { Header = TreeHeader(name), Tag = form });
         }
-        var variables = new TreeViewItem { Header = FormStrings.Form_Ui_SolutionVariables, IsExpanded = true };
+        var variables = new TreeViewItem { Header = TreeHeader(FormStrings.Form_Ui_SolutionVariables), IsExpanded = true };
         foreach (var variable in Document.SolutionVariables)
-            variables.Items.Add(new TreeViewItem { Header = variable.OnChange.Count > 0 ? "⚡ " + variable.Name : variable.Name, Tag = variable });
+            variables.Items.Add(new TreeViewItem { Header = TreeHeader(variable.OnChange.Count > 0 ? "⚡ " + variable.Name : variable.Name), Tag = variable });
         _tree.ItemsSource = new[] { labels, forms, variables };
         var summary = SolutionOps.Summarize(Document, State.DocumentPath);
         // UX-020: ungespeichert „Unbenannt“ statt eines leeren Namens vor dem Doppelpunkt

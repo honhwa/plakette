@@ -583,16 +583,18 @@ Un candado significa que su organización ha fijado el valor por directiva. La c
     <value>Opciones y configuración</value>
   </data>
   <data name="Options_Help_shortcuts_Body" xml:space="preserve">
-    <value>En macOS, Cmd sustituye a Ctrl.
+    <value>En macOS, Cmd (⌘) sustituye a Ctrl.
 
 • F1: ayuda de la página o zona actual
 • Ctrl+,: Configuración
+• Ctrl+F: buscar en las páginas Configuración y Biblioteca y en la ayuda
 • Ctrl+N: etiqueta nueva, Ctrl+O: abrir, Ctrl+S: guardar, Ctrl+Mayús+S: guardar como
 • Ctrl+P: página Imprimir
 • Ctrl+Z: deshacer, Ctrl+Y o Ctrl+Mayús+Z: rehacer
 • Ctrl+A: seleccionar todo, Ctrl+D: duplicar, Supr: eliminar (superficie)
-• Flechas: mover un paso de cuadrícula, Mayús+flecha: 0,1 mm
-• F2: cambiar el nombre del objeto (lista de objetos)
+• Flechas: mover un paso de cuadrícula, Ctrl+flecha: 0,1 mm, Mayús+flecha: cambiar el tamaño
+• Doble clic: editar el contenido (texto directamente en la etiqueta, códigos de barras en las propiedades)
+• F2: editar el texto en la etiqueta (superficie), cambiar el nombre del objeto (lista de objetos)
 • Ctrl+rueda del ratón: zoom
 
 Dentro de un campo de texto, deshacer y rehacer pertenecen al campo.</value>
@@ -1139,5 +1141,17 @@ La página Acerca de muestra la versión, las licencias y los módulos cargados.
   </data>
   <data name="Options_Desc_HideViewModePrompt" xml:space="preserve">
     <value>En cada inicio pregunta si desea la vista sencilla o la completa, hasta que elija «No volver a mostrar».</value>
+  </data>
+  <data name="Options_Search_Name" xml:space="preserve">
+    <value>Buscar en la configuración</value>
+  </data>
+  <data name="Options_Search_Placeholder" xml:space="preserve">
+    <value>Buscar en la configuración ({0})</value>
+  </data>
+  <data name="Options_Search_NoMatch" xml:space="preserve">
+    <value>Ninguna configuración coincide con «{0}».</value>
+  </data>
+  <data name="Options_Search_Synonyms" xml:space="preserve">
+    <value>cuadrícula, rejilla, ajustar; carpeta, directorio, ruta; idioma, traducción; unidad, milímetro, pulgada; impresora, cola de impresión, dispositivo; IA, asistente, Claude, MCP; oscuro, tema, apariencia, color; inicio, iniciar, arranque; directiva, bloqueado, organización; base de datos, origen de datos; actualización, versión</value>
   </data>
 </root>

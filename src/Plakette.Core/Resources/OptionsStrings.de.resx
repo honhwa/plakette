@@ -580,16 +580,18 @@ Ein Schloss bedeutet: Ihre Organisation hat den Wert per Richtlinie festgelegt. 
     <value>Optionen und Einstellungen</value>
   </data>
   <data name="Options_Help_shortcuts_Body" xml:space="preserve">
-    <value>Unter macOS ersetzt Cmd die Strg-Taste.
+    <value>Unter macOS ersetzt Cmd (⌘) die Strg-Taste.
 
 • F1 – Hilfe zur aktuellen Seite bzw. zum Bereich
 • Strg+, – Einstellungen
+• Strg+F – suchen: auf den Seiten Einstellungen und Bibliothek und in der Hilfe
 • Strg+N – neues Etikett, Strg+O – öffnen, Strg+S – speichern, Strg+Umschalt+S – speichern unter
 • Strg+P – Seite Drucken
 • Strg+Z – rückgängig, Strg+Y oder Strg+Umschalt+Z – wiederholen
 • Strg+A – alles auswählen, Strg+D – duplizieren, Entf – löschen (Arbeitsfläche)
-• Pfeiltasten – um einen Rasterschritt verschieben, Umschalt+Pfeil – um 0,1 mm
-• F2 – Objekt umbenennen (Objektliste)
+• Pfeiltasten – um einen Rasterschritt verschieben, Strg+Pfeil – um 0,1 mm, Umschalt+Pfeil – Größe ändern
+• Doppelklick – Inhalt bearbeiten (Text direkt auf dem Etikett, Barcodes in den Eigenschaften)
+• F2 – Text auf dem Etikett bearbeiten (Arbeitsfläche), Objekt umbenennen (Objektliste)
 • Strg+Mausrad – zoomen
 
 In einem Textfeld gehören Rückgängig und Wiederholen dem Feld.</value>
@@ -1136,5 +1138,17 @@ Die Seite Info zeigt Version, Lizenzen und geladene Module. Technischer Support 
   </data>
   <data name="Options_Desc_HideViewModePrompt" xml:space="preserve">
     <value>Fragt bei jedem Start, ob Sie die einfache oder die vollständige Ansicht möchten – bis Sie „Nicht mehr anzeigen“ wählen.</value>
+  </data>
+  <data name="Options_Search_Name" xml:space="preserve">
+    <value>Einstellungen durchsuchen</value>
+  </data>
+  <data name="Options_Search_Placeholder" xml:space="preserve">
+    <value>Einstellungen durchsuchen ({0})</value>
+  </data>
+  <data name="Options_Search_NoMatch" xml:space="preserve">
+    <value>Keine Einstellung passt zu „{0}“.</value>
+  </data>
+  <data name="Options_Search_Synonyms" xml:space="preserve">
+    <value>Raster, Gitter, Fangen; Ordner, Verzeichnis, Pfad; Sprache, Übersetzung; Einheit, Millimeter, Zoll; Drucker, Warteschlange, Gerät; KI, Assistent, Claude, MCP; dunkel, Design, Darstellung, Farbe; Start, starten, beim Start; Richtlinie, gesperrt, Organisation; Datenbank, Datenquelle; Aktualisierung, Update, Version</value>
   </data>
 </root>

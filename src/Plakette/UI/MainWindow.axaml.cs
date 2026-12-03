@@ -123,6 +123,8 @@ public partial class MainWindow : Window
         AttachLibrary();
         // Einfache Ansicht: Navigation und Schalter unten links (MainWindow.ViewMode.cs)
         AttachViewMode();
+        // Schmales Fenster: Navigation nur mit Symbolen (MainWindow.Compact.cs)
+        AttachCompact();
         // C10: Live-Verbindung der KI (Anzeige in der Fußleiste, Server nach ai.live)
         Ai.AiIndicator.Attach(this, state, screenshotMode);
         if (state.IsDemo && !screenshotMode) AppTitle.Text = Strings.App_Main_DemoName;
@@ -184,9 +186,16 @@ public partial class MainWindow : Window
     private void OnPreviewKeyDown(object? sender, KeyEventArgs e)
     {
         // Primärtaste: Strg, unter macOS die Befehlstaste
-        var primary = OperatingSystem.IsMacOS() ? KeyModifiers.Meta : KeyModifiers.Control;
+        var primary = Shortcuts.Primary;
         // Rückgängig und Wiederholen in einem Eingabefeld gehören dem Feld
         bool inText = FocusManager?.GetFocusedElement() is TextBox;
+        // Reiter wechseln mit Ctrl+Tab auf jedem System: unter macOS gehört ⌘Tab dem System (Programmumschalter)
+        if (e.Key == Key.Tab && (e.KeyModifiers == KeyModifiers.Control || e.KeyModifiers == (KeyModifiers.Control | KeyModifiers.Shift)))
+        {
+            NextTab(e.KeyModifiers.HasFlag(KeyModifiers.Shift) ? -1 : 1);
+            e.Handled = true;
+            return;
+        }
         if (e.KeyModifiers == primary)
         {
             switch (e.Key)
@@ -206,6 +215,8 @@ public partial class MainWindow : Window
                 // UX-037: Strg+W schließt den Reiter wie Strg+F4
                 case Key.W: CloseTab(); break;
                 case Key.Tab: NextTab(); break;
+                // Suchen: das Suchfeld der Seite (Einstellungen, Bibliothek); Seiten ohne Suchfeld lassen die Taste durch
+                case Key.F when _current?.Page is ISearchPage search && search.FocusSearch(): break;
                 default: return;
             }
         }

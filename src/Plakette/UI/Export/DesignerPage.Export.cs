@@ -50,7 +50,7 @@ public partial class DesignerPage
             ExportMenu.Items.Add(ExportEntry(header, () => Ui.Run(_state, () => QuickExportAsync(exporter), header)));
         }
         ExportMenu.Items.Add(new Separator());
-        ExportMenu.Items.Add(ExportEntry(ExportStrings.Export_Ui_Dialog + " …", () => Ui.Run(_state, () => ExportWithDialogAsync(null), ExportStrings.Export_Ui_Title), "Ctrl+E"));
+        ExportMenu.Items.Add(ExportEntry(ExportStrings.Export_Ui_Dialog + " …", () => Ui.Run(_state, () => ExportWithDialogAsync(null), ExportStrings.Export_Ui_Title), Shortcuts.Gesture("E")));
         ExportMenu.Items.Add(ExportEntry(ExportStrings.Export_Ui_CopyImage, () => Ui.Run(_state, CopyLabelImageAsync, ExportStrings.Export_Ui_CopyImage)));
     }
 

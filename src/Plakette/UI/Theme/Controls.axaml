@@ -168,9 +168,9 @@
                     <Border Name="Bd" CornerRadius="6" Background="Transparent"/>
                     <Border Name="Pill" Width="3" Height="16" CornerRadius="1.5" HorizontalAlignment="Left"
                             Background="{DynamicResource AccentFillColorDefaultBrush}" IsVisible="False"/>
-                    <Grid Margin="14,0,10,0" VerticalAlignment="Center" ColumnDefinitions="Auto,*,Auto">
-                        <TextBlock Classes="icon" Text="{TemplateBinding Glyph}" Margin="0,0,14,0"/>
-                        <ContentPresenter Grid.Column="1" VerticalAlignment="Center" Content="{TemplateBinding Content}"/>
+                    <Grid Name="Row" Margin="14,0,10,0" VerticalAlignment="Center" ColumnDefinitions="Auto,*,Auto">
+                        <TextBlock Name="Glyph" Classes="icon" Text="{TemplateBinding Glyph}" Margin="0,0,14,0"/>
+                        <ContentPresenter Name="Text" Grid.Column="1" VerticalAlignment="Center" Content="{TemplateBinding Content}"/>
                         <Border Name="Badge" Grid.Column="2" CornerRadius="9" MinWidth="24" Height="18" Padding="6,0"
                                 Background="{DynamicResource SubtleFillColorSecondaryBrush}"
                                 IsVisible="{TemplateBinding Badge, Converter={x:Static StringConverters.IsNotNullOrEmpty}}">
@@ -182,6 +182,22 @@
                 </Panel>
             </ControlTemplate>
         </Setter>
+    </Style>
+    <!-- Schmales Fenster: nur das Symbol, mittig (Name im Tooltip) -->
+    <Style Selector="ui|NavButton.compact /template/ Grid#Row">
+        <Setter Property="Margin" Value="0"/>
+        <Setter Property="HorizontalAlignment" Value="Center"/>
+    </Style>
+    <Style Selector="ui|NavButton.compact /template/ TextBlock#Glyph">
+        <Setter Property="Margin" Value="0"/>
+    </Style>
+    <Style Selector="ui|NavButton.compact /template/ ContentPresenter#Text">
+        <Setter Property="IsVisible" Value="False"/>
+    </Style>
+    <Style Selector="ui|NavButton.compact /template/ Border#Badge">
+        <Setter Property="Margin" Value="4,0,0,0"/>
+        <Setter Property="MinWidth" Value="18"/>
+        <Setter Property="Padding" Value="4,0"/>
     </Style>
     <Style Selector="ui|NavButton:warning /template/ Border#Badge">
         <Setter Property="Background" Value="{DynamicResource SystemFillColorCautionBackgroundBrush}"/>
@@ -211,9 +227,9 @@
             <ControlTemplate>
                 <Panel Background="Transparent">
                     <Border Name="Bd" CornerRadius="6" Background="Transparent"/>
-                    <Grid Margin="14,0,10,0" VerticalAlignment="Center" ColumnDefinitions="*,Auto">
+                    <Grid Name="Row" Margin="14,0,10,0" VerticalAlignment="Center" ColumnDefinitions="*,Auto">
                         <ContentPresenter VerticalAlignment="Center" Content="{TemplateBinding Content}"/>
-                        <Panel Grid.Column="1" Width="32" Height="16" Margin="8,0,0,0" VerticalAlignment="Center">
+                        <Panel Name="Switch" Grid.Column="1" Width="32" Height="16" Margin="8,0,0,0" VerticalAlignment="Center">
                             <Border Name="Track" CornerRadius="8" Background="{DynamicResource ControlOff}"
                                     BorderBrush="{DynamicResource ControlOffStroke}" BorderThickness="1"/>
                             <Ellipse Name="Knob" Width="10" Height="10" Fill="{DynamicResource Knob}" HorizontalAlignment="Left" Margin="3,0,0,0"/>
@@ -224,6 +240,17 @@
         </Setter>
     </Style>
     <Style Selector="ToggleButton.navSwitch:pointerover /template/ Border#Bd">
+        <Setter Property="Background" Value="{DynamicResource CardBackgroundFillColorDefaultBrush}"/>
+    </Style>
+    <!-- Schmales Fenster: nur das Symbol; eingeschaltet mit Fläche statt Kippschalter -->
+    <Style Selector="ToggleButton.navSwitch.compact /template/ Grid#Row">
+        <Setter Property="Margin" Value="0"/>
+        <Setter Property="HorizontalAlignment" Value="Center"/>
+    </Style>
+    <Style Selector="ToggleButton.navSwitch.compact /template/ Panel#Switch">
+        <Setter Property="IsVisible" Value="False"/>
+    </Style>
+    <Style Selector="ToggleButton.navSwitch.compact:checked /template/ Border#Bd">
         <Setter Property="Background" Value="{DynamicResource CardBackgroundFillColorDefaultBrush}"/>
     </Style>
     <Style Selector="ToggleButton.navSwitch:checked /template/ Border#Track">
@@ -281,6 +308,14 @@
                 </Border>
             </ControlTemplate>
         </Setter>
+    </Style>
+
+    <!-- Treffer der Suche in den Einstellungen (UI/Options/SettingsSearch.cs): Rahmen in Akzentfarbe -->
+    <Style Selector="ui|SettingCard.searchHit /template/ Border">
+        <Setter Property="BorderBrush" Value="{DynamicResource AccentFillColorDefaultBrush}"/>
+    </Style>
+    <Style Selector="Border.card.searchHit">
+        <Setter Property="BorderBrush" Value="{DynamicResource AccentFillColorDefaultBrush}"/>
     </Style>
 
     <!-- Seitenrahmen der Einstellungen und Info: gleicher Rand wie die Kopfzeile -->

@@ -136,18 +136,23 @@ public partial class PrintersPage
         }
     }
 
-    /// <summary>Druckereigenschaften des Systems (Windows: Dialog des Treibers; CUPS: Weboberfläche des Druckers).</summary>
+    /// <summary>
+    /// Druckereigenschaften des Systems: unter Windows der Dialog des Treibers; unter macOS und Linux (CUPS) die
+    /// Weboberfläche nur, wenn sie läuft, sonst die Angaben der Warteschlange mit dem Weg zu den Systemeinstellungen
+    /// (<see cref="SystemPrinterSettings"/>) – nie die Fehlerseite „Web Interface is Disabled“.
+    /// </summary>
     private void ShowDriver(PrinterCard card)
     {
         if (PrinterSetup.Find(_state.Settings, card.PrinterId) is not { Kind: PrinterKind.System } printer) return;
-        if (_state.Platform().Printers is IPrinterDriverSettings { HasDialog: true } driver)
+        var driver = _state.Platform().Printers as IPrinterDriverSettings;
+        if (driver is { HasDialog: true })
         {
             if (!driver.ShowPrinterProperties(printer.Address, DeviceUi.OwnerHandle(this)))
                 _state.Report(NoticeKind.Warning, DeviceUi.Format(DeviceStrings.Device_Ui_DriverUnavailable, printer.Name));
             return;
         }
-        var link = new Uri("http://localhost:631/printers/" + Uri.EscapeDataString(printer.Address));
-        if (Services.Shell.OpenLink(link) is { } problem) _state.Report(NoticeKind.Warning, problem);
+        Ui.Run(_state, () => SystemPrinterSettings.ShowAsync(this, _state, driver, printer.Name, printer.Address, OperatingSystem.IsMacOS()),
+            DeviceStrings.Device_Ui_SystemSettings);
     }
 
     /// <summary>TLS ein: Fingerabdruck holen, bestätigen lassen, pinnen. TLS aus: Pin entfernen.</summary>
@@ -298,14 +303,15 @@ public partial class PrintersPage
         foreach (var name in SafeNames()) _serialPortBox.Items.Add(name);
         if (_serialPortBox.Items.Count > 0) _serialPortBox.SelectedIndex = 0;
         Avalonia.Automation.AutomationProperties.SetName(_serialPortBox, DeviceStrings.Device_Ui_SerialPort);
-        _serialBaudBox = new ComboBox { Width = 120, Margin = new Thickness(8, 0, 0, 0) };
+        _serialBaudBox = new ComboBox { Width = 120 };
         foreach (var baud in SerialPortSettings.CommonBaudRates) _serialBaudBox.Items.Add(baud);
         _serialBaudBox.SelectedItem = 9600;
         Avalonia.Automation.AutomationProperties.SetName(_serialBaudBox, DeviceStrings.Device_Ui_SerialBaud);
-        var add = new Button { Content = PrinterStrings.Printers_Add, Margin = new Thickness(8, 0, 0, 0) };
+        var add = new Button { Content = PrinterStrings.Printers_Add };
         add.Click += (_, _) => AddSerial();
+        // Umbrechend: bei schmalem Fenster rückt „Hinzufügen“ in die nächste Zeile statt über den Rand
         return Card("", DeviceStrings.Device_Ui_SerialTitle, DeviceStrings.Device_Ui_SerialText,
-            new StackPanel { Orientation = Orientation.Horizontal, Margin = new Thickness(0, 10, 0, 0), Children = { _serialPortBox, _serialBaudBox, add } });
+            new WrapPanel { ItemSpacing = 8, LineSpacing = 8, Margin = new Thickness(0, 10, 0, 0), Children = { _serialPortBox, _serialBaudBox, add } });
     }
 
     private IReadOnlyList<string> SafeNames()
@@ -338,12 +344,12 @@ public partial class PrintersPage
     {
         _groupNameBox = new TextBox { Width = 220, PlaceholderText = DeviceStrings.Device_Ui_GroupName };
         Avalonia.Automation.AutomationProperties.SetName(_groupNameBox, DeviceStrings.Device_Ui_GroupName);
-        _groupModeBox = new ComboBox { Width = 220, Margin = new Thickness(8, 0, 0, 0) };
+        _groupModeBox = new ComboBox { Width = 220 };
         _groupModeBox.Items.Add(new ComboBoxItem { Content = DeviceStrings.Device_Ui_GroupFailover, Tag = PrinterGroupMode.Failover });
         _groupModeBox.Items.Add(new ComboBoxItem { Content = DeviceStrings.Device_Ui_GroupRoundRobin, Tag = PrinterGroupMode.RoundRobin });
         _groupModeBox.SelectedIndex = 0;
         _groupMembers = new StackPanel { Margin = new Thickness(0, 8, 0, 0) };
-        var add = new Button { Content = PrinterStrings.Printers_Add, Margin = new Thickness(8, 0, 0, 0) };
+        var add = new Button { Content = PrinterStrings.Printers_Add };
         add.Click += (_, _) => AddGroup();
         if (_state is not null)
         {
@@ -354,7 +360,7 @@ public partial class PrintersPage
         {
             Children =
             {
-                new StackPanel { Orientation = Orientation.Horizontal, Margin = new Thickness(0, 10, 0, 0), Children = { _groupNameBox, _groupModeBox, add } },
+                new WrapPanel { ItemSpacing = 8, LineSpacing = 8, Margin = new Thickness(0, 10, 0, 0), Children = { _groupNameBox, _groupModeBox, add } },
                 _groupMembers,
             },
         });

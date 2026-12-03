@@ -580,16 +580,18 @@ A lock symbol means your organisation has set the value by policy. The settings 
     <value>Options and settings</value>
   </data>
   <data name="Options_Help_shortcuts_Body" xml:space="preserve">
-    <value>On macOS, Cmd takes the place of Ctrl.
+    <value>On macOS, Cmd (⌘) takes the place of Ctrl.
 
 • F1 – help for the current page or area
 • Ctrl+, – Settings
+• Ctrl+F – search: on the pages Settings and Library and in the help
 • Ctrl+N – new label, Ctrl+O – open, Ctrl+S – save, Ctrl+Shift+S – save as
 • Ctrl+P – page Print
 • Ctrl+Z – undo, Ctrl+Y or Ctrl+Shift+Z – redo
 • Ctrl+A – select all, Ctrl+D – duplicate, Delete – delete (work surface)
-• Arrow keys – move by one grid step, Shift+arrow – by 0.1 mm
-• F2 – rename the object (object list)
+• Arrow keys – move by one grid step, Ctrl+arrow – by 0.1 mm, Shift+arrow – resize
+• Double-click – edit the content (text directly on the label, barcodes in the properties)
+• F2 – edit the text on the label (work surface), rename the object (object list)
 • Ctrl+mouse wheel – zoom
 
 Inside a text field, undo and redo belong to the field.</value>
@@ -1139,5 +1141,17 @@ The page About shows version, licences and loaded modules. Technical support and
   </data>
   <data name="Options_Desc_HideViewModePrompt" xml:space="preserve">
     <value>At every start, asks whether you want the simple or the full view – until you choose “Don't show again”.</value>
+  </data>
+  <data name="Options_Search_Name" xml:space="preserve">
+    <value>Search settings</value>
+  </data>
+  <data name="Options_Search_Placeholder" xml:space="preserve">
+    <value>Search settings ({0})</value>
+  </data>
+  <data name="Options_Search_NoMatch" xml:space="preserve">
+    <value>No settings match “{0}”.</value>
+  </data>
+  <data name="Options_Search_Synonyms" xml:space="preserve">
+    <value>grid, raster, snap; folder, directory, path; language, translation; unit, millimetre, inch; printer, print queue, device; AI, assistant, Claude, MCP; dark, theme, appearance, colour; start, launch, startup; policy, locked, organisation; database, data source; update, version</value>
   </data>
 </root>

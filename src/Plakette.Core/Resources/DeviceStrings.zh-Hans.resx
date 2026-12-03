@@ -324,7 +324,7 @@
     <value>打印机属性</value>
   </data>
   <data name="Device_Ui_DriverPropertiesTip" xml:space="preserve">
-    <value>打开系统中的打印机属性（Windows 上为驱动程序对话框，Linux 和 macOS 上为 CUPS 网页）。</value>
+    <value>打开打印机驱动程序的属性对话框。</value>
   </data>
   <data name="Device_Ui_DriverUnavailable" xml:space="preserve">
     <value>“{0}”在此处没有驱动程序设置。</value>
@@ -786,5 +786,53 @@
   </data>
   <data name="Device_Cli_NotConverted" xml:space="preserve">
     <value>未写入任何打印数据：</value>
+  </data>
+  <data name="Device_Ui_SystemSettings" xml:space="preserve">
+    <value>打印机系统设置</value>
+  </data>
+  <data name="Device_Ui_SystemSettingsTip" xml:space="preserve">
+    <value>显示打印队列的信息，并转到系统的打印机设置（macOS：打印机与扫描仪；Linux：CUPS 网页界面（如已运行））。打印机语言的标签以原始方式发送——驱动程序对其无影响。</value>
+  </data>
+  <data name="Device_Sys_Title" xml:space="preserve">
+    <value>打印机系统设置 – {0}</value>
+  </data>
+  <data name="Device_Sys_Queue" xml:space="preserve">
+    <value>打印队列</value>
+  </data>
+  <data name="Device_Sys_Model" xml:space="preserve">
+    <value>型号/驱动程序</value>
+  </data>
+  <data name="Device_Sys_Connection" xml:space="preserve">
+    <value>连接</value>
+  </data>
+  <data name="Device_Sys_Options" xml:space="preserve">
+    <value>驱动程序选项</value>
+  </data>
+  <data name="Device_Sys_NoOptions" xml:space="preserve">
+    <value>驱动程序未报告任何选项。</value>
+  </data>
+  <data name="Device_Sys_Unknown" xml:space="preserve">
+    <value>未知</value>
+  </data>
+  <data name="Device_Sys_RawHint" xml:space="preserve">
+    <value>Plakette 以原始方式将打印机语言的标签发送到队列；驱动程序选项仅在通过驱动程序以光栅方式打印标签时生效。</value>
+  </data>
+  <data name="Device_Sys_OpenMac" xml:space="preserve">
+    <value>打开“打印机与扫描仪”</value>
+  </data>
+  <data name="Device_Sys_OpenWeb" xml:space="preserve">
+    <value>打开 CUPS 网页界面</value>
+  </data>
+  <data name="Device_Sys_Close" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="Device_Sys_WebOff" xml:space="preserve">
+    <value>CUPS 网页界面已关闭（macOS 的默认设置）。请在系统的打印机设置中更改设置。如仍要使用网页界面，管理员可以在终端中使用“cupsctl WebInterface=yes”将其打开——Plakette 不会更改此系统设置。</value>
+  </data>
+  <data name="Device_Sys_WebUnreachable" xml:space="preserve">
+    <value>CUPS 网页界面在此计算机上无响应（localhost:631）。请在系统的打印机设置中更改设置。</value>
+  </data>
+  <data name="Device_Sys_MacFailed" xml:space="preserve">
+    <value>无法打开系统设置：{0}</value>
   </data>
 </root>

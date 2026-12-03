@@ -18,7 +18,8 @@ Start Plakette from the Start menu, the app menu or by running `Plakette.exe` wi
 - **Messages** appear in a bar at the bottom of the window. Successes and hints disappear after 8 seconds; warnings and errors stay until you close them.
 - **Help** – <kbd>F1</kbd> opens the help for the page you are on (or the area of the page *Settings* you are in): topics on the left with a search, the text on the right, links to the user guide, technical support and the home page at the bottom. It works offline and in all five languages. The page *Start* and the page *About* open it too.
 - **Drag and drop** – drag a `.plakette` file (or a file an installed import module can read) onto the window to open it; Plakette asks about unsaved changes first.
-- **The window** opens where you closed it, with the same size; the separators in the *Designer* keep their position.
+- **The window** opens where you closed it, with the same size; the separators in the *Designer* keep their position. It is never larger than the screen: a size remembered on a larger screen shrinks to fit.
+- **Small screens** – in a narrow window (for example 1024 × 768 at 125 % or 150 % scaling) the navigation shows only the symbols, with the names as tooltips; the *Designer* narrows its side panels and *Forms* its tree and properties, and rows of buttons wrap instead of being cut off. The smallest window is 640 × 480.
 - **Closing** with unsaved changes asks *Save the changes to “…”?* – *Save*, *Don’t save* or *Cancel*. While a print job, *Save as ZPL …* or a test label is still running, Plakette first asks whether to cancel it.
 - **Simple view** – the switch *Simple view* at the bottom left of the navigation shows only what you need to design and print a label; see [Simple view](#simple-view).
 
@@ -46,67 +47,68 @@ If an open label uses features of the full view (variables, databases, forms, co
 
 ## Keyboard shortcuts
 
-On macOS <kbd>⌘</kbd> takes the place of <kbd>Ctrl</kbd>.
+On macOS the command key <kbd>⌘</kbd> takes the place of <kbd>Ctrl</kbd> for every shortcut (as in text fields, where copy, paste and undo follow the system), menus show <kbd>⌘</kbd> too. Only switching tabs uses <kbd>⌃ Control</kbd>+<kbd>Tab</kbd> on macOS as well, because <kbd>⌘</kbd>+<kbd>Tab</kbd> belongs to the system. Function keys may need <kbd>fn</kbd> on a Mac keyboard.
 
-| Shortcut | Where | Does |
-|---|---|---|
-| <kbd>Ctrl</kbd>+<kbd>N</kbd> | everywhere | New label in the current tab (asks first if there are unsaved changes), then the *Designer* |
-| <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>N</kbd> | everywhere | New label in a new tab (the current tab stays open) |
-| <kbd>Ctrl</kbd>+<kbd>L</kbd> | everywhere | New label with the wizard (printer, page size, label catalog, layout, dimensions, style); *Cancel* or <kbd>Esc</kbd> in the wizard leaves the open label as it was |
-| <kbd>Ctrl</kbd>+<kbd>O</kbd> | everywhere | Open a `.plakette` file in the current tab, then the *Designer* |
-| <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>O</kbd> | everywhere | Open a file in a new tab (a file that is already open switches to its tab) |
-| <kbd>Ctrl</kbd>+<kbd>S</kbd> | everywhere | Save (a new label asks for the file name) |
-| <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>S</kbd> | everywhere | Save as |
-| <kbd>Ctrl</kbd>+<kbd>P</kbd> | everywhere | Go to the page *Print* |
-| <kbd>Ctrl</kbd>+<kbd>K</kbd> | *Designer* | Command palette: type part of a command name, <kbd>Enter</kbd> runs it |
-| <kbd>Ctrl</kbd>+<kbd>W</kbd>, <kbd>Ctrl</kbd>+<kbd>F4</kbd> | everywhere | Close the current tab (asks first if there are unsaved changes) |
-| <kbd>Ctrl</kbd>+<kbd>Tab</kbd>, <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Tab</kbd> | everywhere | Next or previous tab |
-| <kbd>F1</kbd> | everywhere | Help for the current page or area |
-| <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>F12</kbd> | everywhere | Developer console for the open label (see [Operator modes and protection](#operator-modes-and-protection)) |
-| <kbd>Ctrl</kbd>+<kbd>,</kbd> | everywhere | Go to the page *Settings* |
-| <kbd>Ctrl</kbd>+<kbd>Z</kbd> | *Designer* | Undo |
-| <kbd>Ctrl</kbd>+<kbd>Y</kbd>, <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Z</kbd> | *Designer* | Redo |
-| <kbd>Ctrl</kbd>+<kbd>C</kbd>, <kbd>Ctrl</kbd>+<kbd>X</kbd>, <kbd>Ctrl</kbd>+<kbd>V</kbd> | work surface | Copy, cut, paste (paste at the mouse position when the mouse is over the surface) |
-| <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd>, <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>V</kbd> | work surface | Copy the format of the selected object, apply it to the selection |
-| <kbd>Ctrl</kbd>+<kbd>A</kbd> | work surface | Select all objects (not those on hidden or locked layers) |
-| <kbd>Ctrl</kbd>+<kbd>D</kbd> | work surface | Duplicate the selection |
-| <kbd>Ctrl</kbd>+<kbd>G</kbd>, <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>G</kbd> | work surface | Group, ungroup |
-| <kbd>Page Up</kbd>, <kbd>Page Down</kbd> | work surface | Bring forward, send backward (within the layer or group) |
-| <kbd>Ctrl</kbd>+<kbd>Page Up</kbd>, <kbd>Ctrl</kbd>+<kbd>Page Down</kbd> | work surface | Bring to front, send to back |
-| <kbd>Ctrl</kbd>+<kbd>R</kbd> | work surface | Rotate the selection by 90° clockwise |
-| <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>L</kbd> | work surface | Lock or unlock the selection |
-| <kbd>Delete</kbd>, <kbd>Backspace</kbd> | work surface | Delete the selection (<kbd>Delete</kbd> also in the object tree) |
-| <kbd>Esc</kbd> | work surface | Cancel a tool or the format painter, leave a group, end text editing, clear the selection |
-| arrow keys | work surface | Move the selection by one grid step |
-| <kbd>Ctrl</kbd>+arrow keys | work surface | Move the selection by 0.1 mm |
-| <kbd>Shift</kbd>+arrow keys | work surface | Resize the selection (right and bottom edge) by one grid step |
-| <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+arrow keys | work surface | Resize by 0.1 mm |
-| <kbd>Tab</kbd>, <kbd>Shift</kbd>+<kbd>Tab</kbd> | work surface | Select the next or previous object |
-| <kbd>F6</kbd>, <kbd>Shift</kbd>+<kbd>F6</kbd> | *Designer* | Move the focus to the next or previous area: object list, work surface, properties |
-| <kbd>Ctrl</kbd>+<kbd>B</kbd>, <kbd>Ctrl</kbd>+<kbd>I</kbd>, <kbd>Ctrl</kbd>+<kbd>U</kbd> | *Designer* | Bold, italic, underline for the selected texts and text fields (on for all, or off if all have it) |
-| <kbd>F2</kbd> | work surface | Edit the text of the selected text object on the label |
-| <kbd>F2</kbd> | object tree | Rename the object or layer |
-| <kbd>Enter</kbd> | work surface | Show the properties of the selection |
-| <kbd>F4</kbd> | work surface | Show or hide the property cards |
-| <kbd>Ctrl</kbd>+<kbd>Num +</kbd>, <kbd>Ctrl</kbd>+<kbd>Num −</kbd> | work surface | Zoom in or out by 10 % |
-| <kbd>Ctrl</kbd>+<kbd>0</kbd> | work surface | Fit the whole label |
-| <kbd>Ctrl</kbd>+mouse wheel | work surface | Zoom in or out around the mouse position (about 20 % per notch) |
-| mouse wheel, <kbd>Shift</kbd>+mouse wheel | work surface | Scroll vertically, horizontally |
-| <kbd>Space</kbd>+drag, middle mouse button | work surface | Move the view (pan) |
-| <kbd>Shift</kbd>/<kbd>Ctrl</kbd>+click | work surface | Add an object to the selection or remove it |
-| <kbd>Alt</kbd>+click | work surface | Select a member of a group directly |
-| double-click | work surface | Properties of the object; on a group: edit its members |
-| <kbd>Ctrl</kbd>+double-click | work surface | Edit the text on the label |
-| <kbd>Ctrl</kbd>+click on a handle | work surface | Make this point the anchor point |
-| <kbd>Shift</kbd> while dragging | work surface | Move only horizontally or vertically; keep the aspect ratio while resizing; rotate in 15° steps |
-| <kbd>Ctrl</kbd>+click on *Align* entries | command bar | Align or distribute relative to the label |
-| middle click | tab | Close the tab |
-| <kbd>Ctrl</kbd>+<kbd>R</kbd> | *Forms* | Run the form in its own window |
-| <kbd>Ctrl</kbd>+<kbd>F9</kbd> | *Forms* | Run the form with the debugger |
-| <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>R</kbd> | *Forms* | Show the start form |
-| <kbd>Ctrl</kbd>+<kbd>D</kbd>, <kbd>Ctrl</kbd>+<kbd>G</kbd>, <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>G</kbd> | form work surface | Duplicate, group, ungroup |
-| <kbd>Ctrl</kbd>+<kbd>C</kbd>, <kbd>Ctrl</kbd>+<kbd>X</kbd>, <kbd>Ctrl</kbd>+<kbd>V</kbd> | form work surface, action editor | Copy, cut, paste objects or actions |
-| arrow keys (with <kbd>Shift</kbd>: grid step) | form work surface | Move the selection by one pixel |
+| Windows, Linux | macOS | Where | Does |
+|---|---|---|---|
+| <kbd>Ctrl</kbd>+<kbd>N</kbd> | <kbd>⌘</kbd>+<kbd>N</kbd> | everywhere | New label in the current tab (asks first if there are unsaved changes), then the *Designer* |
+| <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>N</kbd> | <kbd>⌘</kbd>+<kbd>⇧</kbd>+<kbd>N</kbd> | everywhere | New label in a new tab (the current tab stays open) |
+| <kbd>Ctrl</kbd>+<kbd>L</kbd> | <kbd>⌘</kbd>+<kbd>L</kbd> | everywhere | New label with the wizard (printer, page size, label catalog, layout, dimensions, style); *Cancel* or <kbd>Esc</kbd> in the wizard leaves the open label as it was |
+| <kbd>Ctrl</kbd>+<kbd>O</kbd> | <kbd>⌘</kbd>+<kbd>O</kbd> | everywhere | Open a `.plakette` file in the current tab, then the *Designer* |
+| <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>O</kbd> | <kbd>⌘</kbd>+<kbd>⇧</kbd>+<kbd>O</kbd> | everywhere | Open a file in a new tab (a file that is already open switches to its tab) |
+| <kbd>Ctrl</kbd>+<kbd>S</kbd> | <kbd>⌘</kbd>+<kbd>S</kbd> | everywhere | Save (a new label asks for the file name) |
+| <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>S</kbd> | <kbd>⌘</kbd>+<kbd>⇧</kbd>+<kbd>S</kbd> | everywhere | Save as |
+| <kbd>Ctrl</kbd>+<kbd>P</kbd> | <kbd>⌘</kbd>+<kbd>P</kbd> | everywhere | Go to the page *Print* |
+| <kbd>Ctrl</kbd>+<kbd>K</kbd> | <kbd>⌘</kbd>+<kbd>K</kbd> | *Designer* | Command palette: type part of a command name, <kbd>Enter</kbd> runs it |
+| <kbd>Ctrl</kbd>+<kbd>W</kbd>, <kbd>Ctrl</kbd>+<kbd>F4</kbd> | <kbd>⌘</kbd>+<kbd>W</kbd>, <kbd>⌘</kbd>+<kbd>F4</kbd> | everywhere | Close the current tab (asks first if there are unsaved changes) |
+| <kbd>Ctrl</kbd>+<kbd>Tab</kbd>, <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Tab</kbd> | <kbd>⌃ Control</kbd>+<kbd>Tab</kbd>, <kbd>⌃ Control</kbd>+<kbd>⇧</kbd>+<kbd>Tab</kbd> | everywhere | Next or previous tab |
+| <kbd>F1</kbd> | <kbd>F1</kbd> | everywhere | Help for the current page or area |
+| <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>F12</kbd> | <kbd>⌘</kbd>+<kbd>⇧</kbd>+<kbd>F12</kbd> | everywhere | Developer console for the open label (see [Operator modes and protection](#operator-modes-and-protection)) |
+| <kbd>Ctrl</kbd>+<kbd>,</kbd> | <kbd>⌘</kbd>+<kbd>,</kbd> | everywhere | Go to the page *Settings* |
+| <kbd>Ctrl</kbd>+<kbd>F</kbd> | <kbd>⌘</kbd>+<kbd>F</kbd> | *Settings*, *Library*, help | Go to the search field of the page (pages without a search field ignore it); <kbd>Esc</kbd> in the field clears the search |
+| <kbd>Ctrl</kbd>+<kbd>Z</kbd> | <kbd>⌘</kbd>+<kbd>Z</kbd> | *Designer* | Undo |
+| <kbd>Ctrl</kbd>+<kbd>Y</kbd>, <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Z</kbd> | <kbd>⌘</kbd>+<kbd>Y</kbd>, <kbd>⌘</kbd>+<kbd>⇧</kbd>+<kbd>Z</kbd> | *Designer* | Redo |
+| <kbd>Ctrl</kbd>+<kbd>C</kbd>, <kbd>Ctrl</kbd>+<kbd>X</kbd>, <kbd>Ctrl</kbd>+<kbd>V</kbd> | <kbd>⌘</kbd>+<kbd>C</kbd>, <kbd>⌘</kbd>+<kbd>X</kbd>, <kbd>⌘</kbd>+<kbd>V</kbd> | work surface | Copy, cut, paste (paste at the mouse position when the mouse is over the surface) |
+| <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd>, <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>V</kbd> | <kbd>⌘</kbd>+<kbd>⇧</kbd>+<kbd>C</kbd>, <kbd>⌘</kbd>+<kbd>⇧</kbd>+<kbd>V</kbd> | work surface | Copy the format of the selected object, apply it to the selection |
+| <kbd>Ctrl</kbd>+<kbd>A</kbd> | <kbd>⌘</kbd>+<kbd>A</kbd> | work surface | Select all objects (not those on hidden or locked layers) |
+| <kbd>Ctrl</kbd>+<kbd>D</kbd> | <kbd>⌘</kbd>+<kbd>D</kbd> | work surface | Duplicate the selection |
+| <kbd>Ctrl</kbd>+<kbd>G</kbd>, <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>G</kbd> | <kbd>⌘</kbd>+<kbd>G</kbd>, <kbd>⌘</kbd>+<kbd>⇧</kbd>+<kbd>G</kbd> | work surface | Group, ungroup |
+| <kbd>Page Up</kbd>, <kbd>Page Down</kbd> | <kbd>fn</kbd>+<kbd>↑</kbd>, <kbd>fn</kbd>+<kbd>↓</kbd> | work surface | Bring forward, send backward (within the layer or group) |
+| <kbd>Ctrl</kbd>+<kbd>Page Up</kbd>, <kbd>Ctrl</kbd>+<kbd>Page Down</kbd> | <kbd>⌘</kbd>+<kbd>fn</kbd>+<kbd>↑</kbd>, <kbd>⌘</kbd>+<kbd>fn</kbd>+<kbd>↓</kbd> | work surface | Bring to front, send to back |
+| <kbd>Ctrl</kbd>+<kbd>R</kbd> | <kbd>⌘</kbd>+<kbd>R</kbd> | work surface | Rotate the selection by 90° clockwise |
+| <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>L</kbd> | <kbd>⌘</kbd>+<kbd>⇧</kbd>+<kbd>L</kbd> | work surface | Lock or unlock the selection |
+| <kbd>Delete</kbd>, <kbd>Backspace</kbd> | <kbd>⌫</kbd>, <kbd>⌦</kbd> | work surface | Delete the selection (<kbd>Delete</kbd> also in the object tree) |
+| <kbd>Esc</kbd> | <kbd>⎋ Esc</kbd> | work surface | Cancel a tool or the format painter, leave a group, end text editing, clear the selection |
+| arrow keys | arrow keys | work surface | Move the selection by one grid step |
+| <kbd>Ctrl</kbd>+arrow keys | <kbd>⌘</kbd>+arrow keys | work surface | Move the selection by 0.1 mm |
+| <kbd>Shift</kbd>+arrow keys | <kbd>⇧</kbd>+arrow keys | work surface | Resize the selection (right and bottom edge) by one grid step |
+| <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+arrow keys | <kbd>⌘</kbd>+<kbd>⇧</kbd>+arrow keys | work surface | Resize by 0.1 mm |
+| <kbd>Tab</kbd>, <kbd>Shift</kbd>+<kbd>Tab</kbd> | <kbd>Tab</kbd>, <kbd>⇧</kbd>+<kbd>Tab</kbd> | work surface | Select the next or previous object |
+| <kbd>F6</kbd>, <kbd>Shift</kbd>+<kbd>F6</kbd> | <kbd>F6</kbd>, <kbd>⇧</kbd>+<kbd>F6</kbd> | *Designer* | Move the focus to the next or previous area: object list, work surface, properties |
+| <kbd>Ctrl</kbd>+<kbd>B</kbd>, <kbd>Ctrl</kbd>+<kbd>I</kbd>, <kbd>Ctrl</kbd>+<kbd>U</kbd> | <kbd>⌘</kbd>+<kbd>B</kbd>, <kbd>⌘</kbd>+<kbd>I</kbd>, <kbd>⌘</kbd>+<kbd>U</kbd> | *Designer* | Bold, italic, underline for the selected texts and text fields (on for all, or off if all have it) |
+| <kbd>F2</kbd> | <kbd>F2</kbd> | work surface | Edit the text of the selected text object on the label |
+| <kbd>F2</kbd> | <kbd>F2</kbd> | object tree | Rename the object or layer |
+| <kbd>Enter</kbd> | <kbd>↩</kbd> | work surface | Show the properties of the selection |
+| <kbd>F4</kbd> | <kbd>F4</kbd> | work surface | Show or hide the property cards |
+| <kbd>Ctrl</kbd>+<kbd>Num +</kbd>, <kbd>Ctrl</kbd>+<kbd>Num −</kbd> | <kbd>⌘</kbd>+<kbd>Num +</kbd>, <kbd>⌘</kbd>+<kbd>Num −</kbd> | work surface | Zoom in or out by 10 % |
+| <kbd>Ctrl</kbd>+<kbd>0</kbd> | <kbd>⌘</kbd>+<kbd>0</kbd> | work surface | Fit the whole label |
+| <kbd>Ctrl</kbd>+mouse wheel | <kbd>⌘</kbd>+mouse wheel | work surface | Zoom in or out around the mouse position (about 20 % per notch) |
+| mouse wheel, <kbd>Shift</kbd>+mouse wheel | mouse wheel, <kbd>⇧</kbd>+mouse wheel | work surface | Scroll vertically, horizontally |
+| <kbd>Space</kbd>+drag, middle mouse button | <kbd>Space</kbd>+drag, middle mouse button | work surface | Move the view (pan) |
+| <kbd>Shift</kbd>/<kbd>Ctrl</kbd>+click | <kbd>⇧</kbd>/<kbd>⌘</kbd>+click | work surface | Add an object to the selection or remove it |
+| <kbd>Alt</kbd>+click | <kbd>⌥</kbd>+click | work surface | Select a member of a group directly |
+| double-click | double-click | work surface | Edit the content: text, text field and text on arc directly on the label with the cursor where you click, formatted text in its editor, barcodes and other objects in the properties with the content field; on a group: edit its members; on an empty area: label properties |
+| double-click | double-click | object tree | Edit the content of the object as on the work surface; on a group: edit its members; on a layer: its properties |
+| <kbd>Ctrl</kbd>+click on a handle | <kbd>⌘</kbd>+click on a handle | work surface | Make this point the anchor point |
+| <kbd>Shift</kbd> while dragging | <kbd>⇧</kbd> while dragging | work surface | Move only horizontally or vertically; keep the aspect ratio while resizing; rotate in 15° steps |
+| <kbd>Ctrl</kbd>+click on *Align* entries | <kbd>⌘</kbd>+click on *Align* entries | command bar | Align or distribute relative to the label |
+| middle click | middle click | tab | Close the tab |
+| <kbd>Ctrl</kbd>+<kbd>R</kbd> | <kbd>⌘</kbd>+<kbd>R</kbd> | *Forms* | Run the form in its own window |
+| <kbd>Ctrl</kbd>+<kbd>F9</kbd> | <kbd>⌘</kbd>+<kbd>F9</kbd> | *Forms* | Run the form with the debugger |
+| <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>R</kbd> | <kbd>⌘</kbd>+<kbd>⇧</kbd>+<kbd>R</kbd> | *Forms* | Show the start form |
+| <kbd>Ctrl</kbd>+<kbd>D</kbd>, <kbd>Ctrl</kbd>+<kbd>G</kbd>, <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>G</kbd> | <kbd>⌘</kbd>+<kbd>D</kbd>, <kbd>⌘</kbd>+<kbd>G</kbd>, <kbd>⌘</kbd>+<kbd>⇧</kbd>+<kbd>G</kbd> | form work surface | Duplicate, group, ungroup |
+| <kbd>Ctrl</kbd>+<kbd>C</kbd>, <kbd>Ctrl</kbd>+<kbd>X</kbd>, <kbd>Ctrl</kbd>+<kbd>V</kbd> | <kbd>⌘</kbd>+<kbd>C</kbd>, <kbd>⌘</kbd>+<kbd>X</kbd>, <kbd>⌘</kbd>+<kbd>V</kbd> | form work surface, action editor | Copy, cut, paste objects or actions |
+| arrow keys (with <kbd>Shift</kbd>: grid step) | arrow keys (with <kbd>⇧</kbd>: grid step) | form work surface | Move the selection by one pixel |
 
 Inside a text field, <kbd>Ctrl</kbd>+<kbd>Z</kbd> and <kbd>Ctrl</kbd>+<kbd>Y</kbd> belong to the field's own text. Before <kbd>Ctrl</kbd>+<kbd>N</kbd>, <kbd>O</kbd>, <kbd>S</kbd>, <kbd>Shift</kbd>+<kbd>S</kbd> and <kbd>P</kbd>, a value you are still typing in a property field is applied first, so it is saved or printed.
 
@@ -165,7 +167,7 @@ Below the work surface, the **page bar** switches between the pages of the label
 
 ### Command bar
 
-From left to right: *New label*, *Open label*, *Save label*, ***Export*** (*As PDF document …*, *As PNG image (print raster) …*, *As SVG graphic …*, *Export …* with all options, *Copy as picture* – see [Export and exchange](export.md)); *Undo* and *Redo*, each with a list of the steps (choosing the third entry undoes three steps); *Cut*, *Copy*, *Paste*, *Format painter*; ***Insert*** (*Text*, *Barcode*, *Line*, *Rectangle*, *Ellipse*, *Image …*, *Linked picture …*, *Picture from clipboard*, then *Text field*, *Formatted text*, *Formatted text from clipboard*, *Text on arc*, *Table*, *Polygon*, *Arrow*, *Inverse area*, *Symbol*, *Tracing image …*, *RFID tag*, *NFC tag*); ***Align*** (*Left*, *Centre horizontally*, *Right*, *Top*, *Centre vertically*, *Bottom*, *Distribute horizontally*, *Distribute vertically* and the same *Relative to the label*); *Group*, *Ungroup*, *Bring forward*, *Send backward*, ***Arrange*** (*Bring to front*, *Bring forward*, *Send backward*, *Send to back*, *Lock*/*Unlock*, *Move to layer*); *Rotate by 90°*; *Duplicate*; *Delete*; ***Print*** (goes to the page *Print*). On the right: ***View*** (snapping, grid, object markers, frame selection, print area, pixel view, toolbox labels, *All objects*, *Rotate view*, *Remove all guides*, *Copy the whole label*), *Zoom out*, the zoom field (10 % to 3,000 %, any value can be typed) and *Zoom in*, *Whole label*. In a narrow window the bar wraps to a second line.
+From left to right: *New label*, *Open label*, *Save label*, ***Export*** (*As PDF document …*, *As PNG image (print raster) …*, *As SVG graphic …*, *Export …* with all options, *Copy as picture* – see [Export and exchange](export.md)); *Undo* and *Redo*, each with a list of the steps (choosing the third entry undoes three steps); *Cut*, *Copy*, *Paste*, *Format painter*; ***Insert*** (*Text*, *Barcode*, *Line*, *Rectangle*, *Ellipse*, *Image …*, *Linked picture …*, *Picture from clipboard*, then *Text field*, *Formatted text*, *Formatted text from clipboard*, *Text on arc*, *Table*, *Polygon*, *Arrow*, *Inverse area*, *Symbol*, *Tracing image …*, *RFID tag*, *NFC tag*); ***Align*** (*Left*, *Centre horizontally*, *Right*, *Top*, *Centre vertically*, *Bottom*, *Distribute horizontally*, *Distribute vertically* and the same *Relative to the label*); *Group*, *Ungroup*, *Bring forward*, *Send backward*, ***Arrange*** (*Bring to front*, *Bring forward*, *Send backward*, *Send to back*, *Lock*/*Unlock*, *Move to layer*); *Rotate by 90°*; *Duplicate*; *Delete*; ***Print*** (goes to the page *Print*). On the right: ***View*** (snapping, grid, object markers, frame selection, print area, pixel view, toolbox labels, *All objects*, *Rotate view*, *Remove all guides*, *Copy the whole label*), *Zoom out*, the zoom field (10 % to 3,000 %, any value can be typed) and *Zoom in*, *Whole label*. The bar always stays one line: in a narrow window the commands that do not fit move into the menu *More commands* (**…**), and ***Print*** always stays visible at the right end of the bar.
 
 - **Insert** puts the new object in the middle of the label, on the grid, with a name such as *Text 3*. *Image …* asks for a picture file of up to 64 MB in any supported format (PNG, JPEG, BMP, GIF, TIFF, WebP, ICO, PCX, PSD, TGA, PNM, JPEG 2000, fax, SVG, PDF, EMF/WMF on Windows) and embeds it in its original size (reduced to 80 % of the label if it is larger); *Linked picture …* links the file instead (relative to the label file when it lies in its folder); *Picture from clipboard* embeds a copied picture. *Tracing image …* asks for a picture file in any supported format and gets the width of the label. A new line, rectangle, ellipse, polygon or arrow takes over the line thickness, styles, colours and corner radius of the last object of the same kind on the label. *Formatted text from clipboard* creates a formatted text object from RTF (e.g. copied from a word processor) or plain text in the clipboard.
 - **Align** aligns one object to the label. Several objects are aligned to the outermost edge of all of them; *centre* uses the centre of the object selected first. <kbd>Ctrl</kbd>+click on an entry (or *Relative to the label*) always aligns to the label.
@@ -181,7 +183,7 @@ The strip on the left of the work surface holds every object type: *Text*, *Text
 
 ### Objects, layers and variables
 
-On the left, ***Objects*** is a tree: **layer › group › object**, the topmost first – the order in the tree is the order in the printout (ZPL), read from the bottom. Without own layers there is only the standard layer and no layer rows. Every row has an **eye** (visible; a hidden object is neither shown nor printed), a **printer** (printable; for a layer: printed – off means *design only*) and a **lock** (locked; objects on a locked layer cannot be selected). The arrows open and close groups and layers. A click selects (in both directions with the surface), a double-click or <kbd>F2</kbd> renames an object or a layer, dragging a row onto another moves the object above it, into a group or onto a layer – the position on the label stays.
+On the left, ***Objects*** is a tree: **layer › group › object**, the topmost first – the order in the tree is the order in the printout (ZPL), read from the bottom. Without own layers there is only the standard layer and no layer rows. Every row has an **eye** (visible; a hidden object is neither shown nor printed), a **printer** (printable; for a layer: printed – off means *design only*) and a **lock** (locked; objects on a locked layer cannot be selected). The arrows open and close groups and layers. A click selects (in both directions with the surface), a double-click edits the content of the object as on the work surface, <kbd>F2</kbd> or *Rename* in the context menu renames an object or a layer, dragging a row onto another moves the object above it, into a group or onto a layer – the position on the label stays.
 
 The layer button above the tree adds a **layer**. The context menu of a layer offers *New layer*, *Copy*, *Paste*, *Duplicate*, *Rename*, *Hide other layers*, *Show all layers*, *Lock other layers*, *Unlock all layers*, *Move up*, *Move down*, *Merge down*, *Merge visible unlocked layers*, *Delete layer* and *Properties*; deleting a layer moves its objects to the layer below. A selected layer shows its card: name, colour, *Visible in the designer*, *Locked*, *Design only (never printed or exported)* and a **print condition** (*Print only if …* a value compared with another, both may contain placeholders).
 
@@ -198,7 +200,7 @@ The label sits white on a dark background, with rulers in mm or inches and the g
 - **Tracing images** lie semi-transparent over the label so that you can redraw an old label on top of them; they are never printed or exported. **RFID and NFC tags** are invisible on the label; the designer shows them as a dashed marker labelled *RFID* or *NFC* that you can select and move.
 - **Anchor point**: the diamond marks the point that stays put when the content grows. <kbd>Ctrl</kbd>+click on a handle (or the centre) makes it the anchor point without moving the object.
 - **Guides**: drag from a ruler onto the label; drag a guide back onto the ruler to remove it. The guides of a saved label are kept and come back when it is opened again (*Settings › Designer › Guides* forgets them).
-- **Text on the label**: <kbd>F2</kbd> or <kbd>Ctrl</kbd>+double-click opens an editor over the text; <kbd>Enter</kbd> applies, <kbd>Shift</kbd>+<kbd>Enter</kbd> starts a new line, <kbd>Esc</kbd> ends.
+- **Text on the label**: a double-click opens an editor over the text with the cursor where you clicked, <kbd>F2</kbd> opens it with the whole text selected; <kbd>Enter</kbd> applies, <kbd>Shift</kbd>+<kbd>Enter</kbd> starts a new line, <kbd>Esc</kbd> ends.
 - **Clipboard**: copied objects keep their layers and embedded images and can be pasted into other labels, tabs and Plakette windows; text from other programs becomes a text object, a picture an embedded image object, HTML plain text.
 - **Errors** – invalid barcode content, a missing image, an object left of or above the label (or more than 32,000 dots away), a property that is not shown yet – are drawn as a red overlay with a red mark at the corner and explained in the property card and in the tooltip.
 - **Hover**: a translucent outline in the object's shape and a tooltip with the object name and its data source. Markers at the bottom right show *locked*, *data source*, *counter* and – if switched on in *View › Object markers* – printer element (*P*) or graphic (*G*); names can be shown above the objects.
@@ -488,7 +490,7 @@ Each printer card also has:
 - ***Profile notes*** – some printer families carry a note under the card (for example how to switch an emulation to ZPL) and their public source. Settings that such a profile does not evaluate are printed anyway and reported as a warning (*… is not evaluated by this printer*): on the page *Print* already before printing (under the quantity) and after printing or saving to a file, on stderr of `print` (also with `--csv`) and in `warnings` of `print --json`, in the log of a form and in the print log. *Query printer* (below) asks printers of other languages with a status query only for the status – encrypted when the printer is set up for TLS – and keeps at least the minimum interval of the language between two queries, also right after printing.
 - ***Printer family*** – the capabilities of the family (resolutions, print width, maximum quantity, rotation step, colours, duplex, fonts) are listed under the card. ***Print heads*** – for multi-head printers; the designer draws dashed lines at the head boundaries.
 - ***Query printer*** (network printers) – for ZPL the identity, status and fonts loaded in the printer, and a different resolution is reported. A printer of another language with a status query (cab JScript) reports its status only, plus the flags of its extended status (*Details: …*, `ESC z`); a ready printer of another language is shown like a ready ZPL printer, not as an error. Printers whose language or profile has no query (EPL2, CPCL, TSPL, DPL, SBPL, Brother QL raster, most emulation families) get nothing, and the card says why. On the command line: `query-printer` (exit code 0 when the printer answered readably; an unreadable answer counts as no answer, as for ZPL).
-- ***Printer properties*** (system queues) – the driver dialog of the system (Windows) or the CUPS web page (Linux, macOS).
+- ***Printer properties*** (system queues on Windows) – the properties dialog of the printer driver. On macOS and Linux the button is called ***Printer system settings***: on Linux it opens the CUPS web page of the queue when the CUPS web interface is running; otherwise, and always on macOS, a window shows the queue, model and driver, connection and the driver options (from `lpoptions`), with *Open Printers & Scanners* on macOS and *Open CUPS web interface* when it is running. When the web interface is switched off (the default on macOS), the window says so instead of leading to the error page *Web Interface is Disabled*; Plakette never switches it on itself (`cupsctl` changes a system setting). Labels in the printer language are sent raw, so the driver does not matter for them.
 - ***Encrypt (TLS)*** (network printers) – reads the printer's certificate, shows its SHA-256 fingerprint to compare with the printer and from then on prints only over TLS to that certificate (port 9143 unless the address has a port).
 
 Below the add cards:
@@ -632,7 +634,7 @@ The same menu has *Check out*, *Check in…*, *Discard check-out* for a library 
   <img alt="Settings page: General – Language “System language”, Unit of measurement “Millimetres”; Grid – Grid size 1.0 mm, Show grid On, Snap to grid On; Files – Default folder “Not set yet” with “Choose …”, Open last label on start Off." src="assets/screenshots/settings-light.png" width="900">
 </picture>
 
-Changes apply and are saved immediately – there is no *Save* button. The buttons at the top jump to a section: *General*, *Grid*, *Files*, *Appearance* (theme, accent colour), *Folders* (labels, pictures, databases, forms and the file of the global variables; missing linked pictures and database files are also searched there), *New objects and labels* (font, line, fill and size of new objects, the last used style, names of variables), *Grid and snapping*, *Designer* (also system fonts in the font list, printer font of new texts, print area and guides), *Printing*, *Start*, *Confirmations*, *Privacy and updates* (the optional version check), *Secret values* and *Administration* (defaults and policies of the computer). *Language* takes effect at the next start, everything else at once. A lock means your organisation set the value. At the bottom, the location of the settings file with *Open folder*. Every setting with its default and the file behind it: **[Settings](settings.md)**.
+Changes apply and are saved immediately – there is no *Save* button. The **search field** at the top (<kbd>Ctrl</kbd>+<kbd>F</kbd>, on macOS <kbd>⌘</kbd>+<kbd>F</kbd>) filters all sections while you type: by title and description, by the texts of the controls, by the name of the setting (for example `OpenLastOnStart`) and of its policy (for example `ai.allowPrint`), by synonyms (*grid* also finds *snap*) and – in the other languages – by the English texts; upper and lower case and accents do not matter, several words must all match. Matching settings get a coloured frame, sections without a match are hidden, and *No settings match “…”* says when nothing fits. <kbd>Esc</kbd> clears the search. The buttons at the top jump to a section: *General*, *Grid*, *Files*, *Appearance* (theme, accent colour), *Folders* (labels, pictures, databases, forms and the file of the global variables; missing linked pictures and database files are also searched there), *New objects and labels* (font, line, fill and size of new objects, the last used style, names of variables), *Grid and snapping*, *Designer* (also system fonts in the font list, printer font of new texts, print area and guides), *Printing*, *Start*, *Confirmations*, *Privacy and updates* (the optional version check), *Secret values* and *Administration* (defaults and policies of the computer). *Language* takes effect at the next start, everything else at once. A lock means your organisation set the value. At the bottom, the location of the settings file with *Open folder*. Every setting with its default and the file behind it: **[Settings](settings.md)**.
 
 ## About
 

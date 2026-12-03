@@ -43,6 +43,14 @@ public partial class HelpWindow : Window
         ShowTopic(topic);
         KeyDown += (_, e) =>
         {
+            // Strg+F (macOS ⌘F): ins Suchfeld der Hilfe, wie auf den Seiten mit Suchfeld
+            if (Shortcuts.IsFind(e))
+            {
+                e.Handled = true;
+                SearchBox.Focus();
+                SearchBox.SelectAll();
+                return;
+            }
             if (e.Key != Key.Escape) return;
             e.Handled = true;
             Close();

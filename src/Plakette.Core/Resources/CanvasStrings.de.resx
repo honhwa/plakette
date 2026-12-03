@@ -243,10 +243,10 @@
     <value>Nichts gewählt. Ein Objekt oder ein Werkzeug anklicken; die Tastenkürzel stehen in der Anleitung.</value>
   </data>
   <data name="Canvas_Hint_Selected" xml:space="preserve">
-    <value>Pfeiltasten verschieben, mit Strg in kleinen Schritten; Umschalt+Pfeiltasten ändern die Größe. Doppelklick oder Eingabe zeigt die Eigenschaften.</value>
+    <value>Pfeiltasten verschieben, mit Strg in kleinen Schritten; Umschalt+Pfeiltasten ändern die Größe. Doppelklick bearbeitet den Inhalt, Eingabe zeigt die Eigenschaften.</value>
   </data>
   <data name="Canvas_Hint_Text" xml:space="preserve">
-    <value>F2 bearbeitet den Text direkt auf dem Etikett, ebenso Strg+Doppelklick.</value>
+    <value>Doppelklick oder F2 bearbeitet den Text direkt auf dem Etikett; der Cursor steht dort, wo Sie doppelklicken.</value>
   </data>
   <data name="Canvas_Hint_Group" xml:space="preserve">
     <value>Doppelklick auf die Gruppe wählt ihre Mitglieder; Esc verlässt sie wieder.</value>

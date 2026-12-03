@@ -321,7 +321,7 @@ Variables with serial input (“read when printing”) are read from the device 
     <value>Printer properties</value>
   </data>
   <data name="Device_Ui_DriverPropertiesTip" xml:space="preserve">
-    <value>Opens the properties of the printer in the system (driver dialog on Windows, CUPS web page on Linux and macOS).</value>
+    <value>Opens the properties dialog of the printer driver.</value>
   </data>
   <data name="Device_Ui_DriverUnavailable" xml:space="preserve">
     <value>“{0}” has no driver settings here.</value>
@@ -805,5 +805,53 @@ Compare it with the fingerprint on the printer. Only this certificate will be ac
   <data name="Device_Cli_NotConverted" xml:space="preserve">
     <value>No printer data was written:</value>
     <comment>heading of the error list of convert in a printer language other than ZPL</comment>
+  </data>
+  <data name="Device_Ui_SystemSettings" xml:space="preserve">
+    <value>Printer system settings</value>
+  </data>
+  <data name="Device_Ui_SystemSettingsTip" xml:space="preserve">
+    <value>Shows the details of the print queue and leads to the printer settings of the system (macOS: Printers &amp; Scanners; Linux: the CUPS web interface if it is running). Labels in the printer language are sent raw – the driver does not matter for them.</value>
+  </data>
+  <data name="Device_Sys_Title" xml:space="preserve">
+    <value>Printer system settings – {0}</value>
+  </data>
+  <data name="Device_Sys_Queue" xml:space="preserve">
+    <value>Print queue</value>
+  </data>
+  <data name="Device_Sys_Model" xml:space="preserve">
+    <value>Model / driver</value>
+  </data>
+  <data name="Device_Sys_Connection" xml:space="preserve">
+    <value>Connection</value>
+  </data>
+  <data name="Device_Sys_Options" xml:space="preserve">
+    <value>Driver options</value>
+  </data>
+  <data name="Device_Sys_NoOptions" xml:space="preserve">
+    <value>The driver reports no options.</value>
+  </data>
+  <data name="Device_Sys_Unknown" xml:space="preserve">
+    <value>unknown</value>
+  </data>
+  <data name="Device_Sys_RawHint" xml:space="preserve">
+    <value>Plakette sends labels in the printer language raw to the queue; the driver options only apply when a label is printed as raster through the driver.</value>
+  </data>
+  <data name="Device_Sys_OpenMac" xml:space="preserve">
+    <value>Open Printers &amp; Scanners</value>
+  </data>
+  <data name="Device_Sys_OpenWeb" xml:space="preserve">
+    <value>Open CUPS web interface</value>
+  </data>
+  <data name="Device_Sys_Close" xml:space="preserve">
+    <value>Close</value>
+  </data>
+  <data name="Device_Sys_WebOff" xml:space="preserve">
+    <value>The CUPS web interface is switched off (the default on macOS). Change the settings in the printer settings of the system. To use the web interface anyway, an administrator can switch it on in the terminal with “cupsctl WebInterface=yes” – Plakette does not change this system setting.</value>
+  </data>
+  <data name="Device_Sys_WebUnreachable" xml:space="preserve">
+    <value>The CUPS web interface does not answer on this computer (localhost:631). Change the settings in the printer settings of the system.</value>
+  </data>
+  <data name="Device_Sys_MacFailed" xml:space="preserve">
+    <value>The system settings could not be opened: {0}</value>
   </data>
 </root>

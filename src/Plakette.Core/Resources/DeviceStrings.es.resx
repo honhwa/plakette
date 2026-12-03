@@ -324,7 +324,7 @@
     <value>Propiedades de la impresora</value>
   </data>
   <data name="Device_Ui_DriverPropertiesTip" xml:space="preserve">
-    <value>Abre las propiedades de la impresora en el sistema (diálogo del controlador en Windows, página web de CUPS en Linux y macOS).</value>
+    <value>Abre el cuadro de diálogo de propiedades del controlador de la impresora.</value>
   </data>
   <data name="Device_Ui_DriverUnavailable" xml:space="preserve">
     <value>«{0}» no tiene ajustes de controlador aquí.</value>
@@ -786,5 +786,53 @@ Compárela con la huella de la impresora. A partir de ahora solo se aceptará es
   </data>
   <data name="Device_Cli_NotConverted" xml:space="preserve">
     <value>No se escribieron datos de impresora:</value>
+  </data>
+  <data name="Device_Ui_SystemSettings" xml:space="preserve">
+    <value>Configuración del sistema de la impresora</value>
+  </data>
+  <data name="Device_Ui_SystemSettingsTip" xml:space="preserve">
+    <value>Muestra los datos de la cola de impresión y lleva a la configuración de impresoras del sistema (macOS: Impresoras y escáneres; Linux: la interfaz web de CUPS si está activa). Las etiquetas en el lenguaje de la impresora se envían en bruto: el controlador no influye.</value>
+  </data>
+  <data name="Device_Sys_Title" xml:space="preserve">
+    <value>Configuración del sistema de la impresora – {0}</value>
+  </data>
+  <data name="Device_Sys_Queue" xml:space="preserve">
+    <value>Cola de impresión</value>
+  </data>
+  <data name="Device_Sys_Model" xml:space="preserve">
+    <value>Modelo / controlador</value>
+  </data>
+  <data name="Device_Sys_Connection" xml:space="preserve">
+    <value>Conexión</value>
+  </data>
+  <data name="Device_Sys_Options" xml:space="preserve">
+    <value>Opciones del controlador</value>
+  </data>
+  <data name="Device_Sys_NoOptions" xml:space="preserve">
+    <value>El controlador no indica ninguna opción.</value>
+  </data>
+  <data name="Device_Sys_Unknown" xml:space="preserve">
+    <value>desconocido</value>
+  </data>
+  <data name="Device_Sys_RawHint" xml:space="preserve">
+    <value>Plakette envía las etiquetas en el lenguaje de la impresora en bruto a la cola; las opciones del controlador solo se aplican cuando una etiqueta se imprime como trama a través del controlador.</value>
+  </data>
+  <data name="Device_Sys_OpenMac" xml:space="preserve">
+    <value>Abrir Impresoras y escáneres</value>
+  </data>
+  <data name="Device_Sys_OpenWeb" xml:space="preserve">
+    <value>Abrir la interfaz web de CUPS</value>
+  </data>
+  <data name="Device_Sys_Close" xml:space="preserve">
+    <value>Cerrar</value>
+  </data>
+  <data name="Device_Sys_WebOff" xml:space="preserve">
+    <value>La interfaz web de CUPS está desactivada (opción predeterminada en macOS). Cambie la configuración en la configuración de impresoras del sistema. Para usar la interfaz web de todos modos, un administrador puede activarla en el terminal con «cupsctl WebInterface=yes»; Plakette no cambia esta configuración del sistema.</value>
+  </data>
+  <data name="Device_Sys_WebUnreachable" xml:space="preserve">
+    <value>La interfaz web de CUPS no responde en este equipo (localhost:631). Cambie la configuración en la configuración de impresoras del sistema.</value>
+  </data>
+  <data name="Device_Sys_MacFailed" xml:space="preserve">
+    <value>No se pudo abrir la configuración del sistema: {0}</value>
   </data>
 </root>
