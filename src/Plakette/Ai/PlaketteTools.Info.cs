@@ -36,7 +36,7 @@ internal sealed partial class PlaketteTools
             null, readOnly: true, destructive: false, idempotent: true, openWorld: false), StockSearch));
 
         tools.Add(Define(Describe("printer_list", "List printers",
-            "Lists the printers set up in Plakette: ID, name, printer language, profile, dpi, kind, whether it is the default printer and whether a policy blocks it. Printer addresses are not shown. Use a printer ID with label_new or label_check. Long lists come in pages: pass nextCursor as cursor.",
+            "Lists the printers set up in Plakette: ID, name, printer language, profile, dpi, kind, whether it is the default printer, whether a policy blocks it and the loaded labels Plakette remembers (loadedMedia). Printer addresses are not shown. Use a printer ID with label_new or label_check. Long lists come in pages: pass nextCursor as cursor.",
             "{\"type\": \"object\", \"properties\": {" + CursorProperty + "}, \"additionalProperties\": false}",
             null, readOnly: true, destructive: false, idempotent: true, openWorld: false), PrinterList));
     }
@@ -192,6 +192,8 @@ internal sealed partial class PlaketteTools
             if (blocked is not null) node["blockedReason"] = blocked;
             if (PrinterLanguages.SendRefusal(printer) is { } refusal) node["notPrintable"] = refusal;
             if (printer.Kind == PrinterKind.Group) node["members"] = new JsonArray([.. printer.Members.Select(m => (JsonNode)m)]);
+            // Einrichtung durch die KI: die gemerkte geladene Rolle
+            if (printer.LoadedMedia is { } media) node["loadedMedia"] = MediaJson(media);
             printers.Add(node);
         }
         // §6.5: höchstens 40 000 Zeichen, sonst seitenweise

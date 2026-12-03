@@ -108,12 +108,12 @@ public sealed class AiPrintToolTests : IDisposable
         await using var host = await _print.StartAsync(_print.Settings());
         var tools = await host.Client.ListToolsAsync();
         var names = tools.Select(t => t.Name).ToList();
-        // Feste Reihenfolge von §6.4: nach library_open, vor den live_*-Werkzeugen
+        // Feste Reihenfolge von §6.4: nach library_open und den Werkzeugen der Einrichtung, vor den live_*-Werkzeugen
         var table = McpProtocolTests.Table.Select(t => t.Name).ToList();
         var live = table.Where(n => n.StartsWith("live_", StringComparison.Ordinal)).ToList();
         Assert.NotEmpty(live);
         Assert.Equal([.. table.Where(n => !n.StartsWith("live_", StringComparison.Ordinal)), "printer_status", "print", .. live], names);
-        Assert.Equal(names.IndexOf("library_open") + 1, names.IndexOf("printer_status"));
+        Assert.Equal(names.IndexOf("printer_media_set") + 1, names.IndexOf("printer_status"));
         Assert.Equal(names.IndexOf("printer_status") + 1, names.IndexOf("print"));
         Assert.Equal(names.IndexOf("print") + 1, names.IndexOf("live_status"));
 

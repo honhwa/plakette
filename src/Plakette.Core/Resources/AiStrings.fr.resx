@@ -173,4 +173,40 @@
 4. Premier résultat : créer l’étiquette de test ICT avec « label_new » et "testLabel": true (avec le "printerId" de mon imprimante, s’il y en a une) et l’afficher avec « label_preview ».
 5. N’imprimer qu’après ma confirmation explicite. Ne pas mettre de mots de passe dans les fichiers de configuration. Ce que l’IA peut faire se règle dans Plakette sous Paramètres › Assistants IA.</value>
   </data>
+  <data name="Ai_Setup_Locked" xml:space="preserve">
+    <value>Les imprimantes sont définies par une stratégie de votre organisation ; un assistant IA ne peut pas les modifier.</value>
+  </data>
+  <data name="Ai_Setup_SettingsUnreadable" xml:space="preserve">
+    <value>Les paramètres de Plakette ne peuvent pas être modifiés pour le moment : {0}</value>
+  </data>
+  <data name="Ai_Setup_UnknownCandidate" xml:space="preserve">
+    <value>« {0} » n’est pas une imprimante de la dernière recherche. Relancez la recherche avec printer_discover.</value>
+  </data>
+  <data name="Ai_Setup_NoQueue" xml:space="preserve">
+    <value>« {0} » est branchée en USB mais n’a pas de file d’impression du système. Installez d’abord le pilote du fabricant, puis relancez la recherche.</value>
+  </data>
+  <data name="Ai_Setup_AlreadySetUp" xml:space="preserve">
+    <value>« {0} » est déjà configurée sous le nom « {1} ».</value>
+  </data>
+  <data name="Ai_Setup_Added" xml:space="preserve">
+    <value>« {0} » est configurée : {1}, profil {2}, {3} ppp.</value>
+  </data>
+  <data name="Ai_Setup_NetworkOff" xml:space="preserve">
+    <value>Le réseau n’a pas été parcouru, car votre organisation a désactivé l’impression via le réseau.</value>
+  </data>
+  <data name="Ai_Setup_Group" xml:space="preserve">
+    <value>« {0} » est un groupe d’imprimantes ; enregistrez les étiquettes chargées pour chaque imprimante du groupe.</value>
+  </data>
+  <data name="Ai_Setup_MediaEmpty" xml:space="preserve">
+    <value>Rien à enregistrer : indiquez au moins la largeur, la longueur, le support, le procédé d’impression ou un nom – ou clear: true.</value>
+  </data>
+  <data name="Ai_Setup_MediaSaved" xml:space="preserve">
+    <value>Étiquettes chargées de « {0} » enregistrées : {1}</value>
+  </data>
+  <data name="Ai_Setup_MediaCleared" xml:space="preserve">
+    <value>Les étiquettes chargées de « {0} » ne sont plus enregistrées.</value>
+  </data>
+  <data name="Ai_Setup_NetworkPrinter" xml:space="preserve">
+    <value>Imprimante réseau {0}</value>
+  </data>
 </root>

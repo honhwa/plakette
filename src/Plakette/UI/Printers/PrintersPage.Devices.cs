@@ -78,6 +78,8 @@ public partial class PrintersPage
         card.QueryRequested += c => Ui.Run(_state, () => QueryAsync(c), DeviceStrings.Device_Ui_Query);
         card.DriverRequested += c => ShowDriver(c);
         card.TlsRequested += c => Ui.Run(_state, () => ToggleTlsAsync(c), DeviceStrings.Device_Ui_TlsOn);
+        // Einrichtung durch die KI: geladene Rolle merken
+        card.LoadedMediaChosen += (c, media) => Change(c.PrinterId, p => p with { LoadedMedia = media });
         // Spezifikation 0.3 §7 C17: Brother P-touch direkt über USB
         WirePtUsb(card);
     }

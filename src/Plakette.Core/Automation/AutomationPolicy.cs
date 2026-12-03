@@ -28,6 +28,11 @@ public enum AutomationAction
     ReadData,
     /// <summary>Die Live-Verbindung zur laufenden App benutzen.</summary>
     Live,
+    /// <summary>
+    /// Einrichtung durch die KI: einen Drucker in Plakette eintragen bzw. die geladene Rolle merken (<c>printer_add</c>,
+    /// <c>printer_media_set</c>) – schreibt die Einstellungen; nur in der Betriebsart „Voll“ und mit <c>ai.allowWrite</c>.
+    /// </summary>
+    SetupPrinters,
 }
 
 /// <summary>Eine Einstellung der KI mit geltendem Wert und Herkunft (für <c>plakette_status</c>).</summary>
@@ -147,13 +152,14 @@ public sealed class AutomationPolicy
             AutomationAction.Save => OperatorRules.CanSave(Mode),
             AutomationAction.Export => Mode == OperatorMode.Full || (Mode == OperatorMode.ReadOnly && IsReadOnlyExport(exportFormat)),
             AutomationAction.Print => Mode is not OperatorMode.ReadOnly,
+            AutomationAction.SetupPrinters => Mode == OperatorMode.Full,
             _ => true,
         };
         if (!modeAllows)
             return new AutomationDenial(AutomationCodes.Mode, string.Format(CultureInfo.CurrentCulture, AutomationStrings.Automation_Mode, ModeName(Mode)));
         return action switch
         {
-            AutomationAction.Save or AutomationAction.Export when !Settings.AiAllowWrite =>
+            AutomationAction.Save or AutomationAction.Export or AutomationAction.SetupPrinters when !Settings.AiAllowWrite =>
                 new AutomationDenial(AutomationCodes.WriteDisabled, AutomationStrings.Automation_Write_Disabled),
             AutomationAction.Print when !Settings.AiAllowPrint => new AutomationDenial(AutomationCodes.PrintDisabled, AutomationStrings.Automation_Print_Disabled),
             AutomationAction.ReadData when !Settings.AiReadData => new AutomationDenial(AutomationCodes.DataDisabled, AutomationStrings.Automation_Data_Disabled),

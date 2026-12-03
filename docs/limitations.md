@@ -546,6 +546,13 @@ The built-in importers read print files as a printer would, without executing or
 
 ## AI assistants (MCP)
 
+### Printer setup by the assistant
+
+- **What is searched.** `printer_discover` lists the printer queues of the system and – on Windows, through the direct USB access – printers on USB, and searches the local IPv4 networks like *Find printers in the network*. Bluetooth printers are not searched; add them on the page *Printers* (serial port). On Linux and macOS a USB printer appears only as its CUPS queue; a USB printer without a queue cannot be added.
+- **What printers report.** Only Brother P-touch over USB (the tape, `ESC i S`) and ZPL network printers (`~HS`, `^HH`: media type, label length, print method, print width) are asked for their loaded media. ZPL does not report the width of the labels – only the print width set in the printer – so the assistant asks the user for it. Brother QL, EPL2, CPCL, TSPL, DPL, SBPL, cab JScript, system queues and file printers are not asked; the user tells the assistant what is loaded.
+- **Loaded labels are a note.** `LoadedMedia` does not change printing: a label prints in the size it was designed for. The assistant uses it to create labels in the right size.
+- **Settings file.** `printer_add` and `printer_media_set` write `einstellungen.json` while the app may be running; the app takes the change over through its file watch within about a second. A change made in the app in that same moment can overwrite it – then the assistant reads `printer_list` again.
+
 ### Automation core
 
 The automation core (`Plakette.Core/Automation`) is what the MCP server and the live connection use to read and change labels; it has no user interface and no MCP library.

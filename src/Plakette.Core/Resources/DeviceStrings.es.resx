@@ -835,4 +835,76 @@ Compárela con la huella de la impresora. A partir de ahora solo se aceptará es
   <data name="Device_Sys_MacFailed" xml:space="preserve">
     <value>No se pudo abrir la configuración del sistema: {0}</value>
   </data>
+  <data name="Device_Media_ContinuousWidth" xml:space="preserve">
+    <value>{0} mm continuo</value>
+  </data>
+  <data name="Device_Media_Size" xml:space="preserve">
+    <value>{0} × {1} mm</value>
+  </data>
+  <data name="Device_Media_Width" xml:space="preserve">
+    <value>{0} mm de ancho</value>
+  </data>
+  <data name="Device_Media_Length" xml:space="preserve">
+    <value>{0} mm de largo</value>
+  </data>
+  <data name="Device_Media_None" xml:space="preserve">
+    <value>sin indicar</value>
+  </data>
+  <data name="Device_Media_DirectThermal" xml:space="preserve">
+    <value>Térmica directa</value>
+  </data>
+  <data name="Device_Media_ThermalTransfer" xml:space="preserve">
+    <value>Transferencia térmica</value>
+  </data>
+  <data name="Device_Media_PrintWidth" xml:space="preserve">
+    <value>Ancho de impresión {0} mm (la impresora no informa del ancho de las etiquetas)</value>
+  </data>
+  <data name="Device_Media_NoAnswer" xml:space="preserve">
+    <value>«{0}» no ha dado datos legibles sobre las etiquetas cargadas.</value>
+  </data>
+  <data name="Device_Media_NotReported" xml:space="preserve">
+    <value>«{0}» no puede informar de qué etiquetas están cargadas; no se envió nada.</value>
+  </data>
+  <data name="Device_Media_Title" xml:space="preserve">
+    <value>Etiquetas cargadas</value>
+  </data>
+  <data name="Device_Media_Tip" xml:space="preserve">
+    <value>Qué etiquetas o qué cinta hay ahora en la impresora. Muchas impresoras no lo informan por sí mismas; los asistentes de IA y las etiquetas nuevas lo usan.</value>
+  </data>
+  <data name="Device_Media_Edit" xml:space="preserve">
+    <value>Cambiar</value>
+  </data>
+  <data name="Device_Media_Apply" xml:space="preserve">
+    <value>Aplicar</value>
+  </data>
+  <data name="Device_Media_Remove" xml:space="preserve">
+    <value>Quitar</value>
+  </data>
+  <data name="Device_Media_Cancel" xml:space="preserve">
+    <value>Cancelar</value>
+  </data>
+  <data name="Device_Media_WidthLabel" xml:space="preserve">
+    <value>Ancho (mm)</value>
+  </data>
+  <data name="Device_Media_LengthLabel" xml:space="preserve">
+    <value>Largo (mm)</value>
+  </data>
+  <data name="Device_Media_KindLabel" xml:space="preserve">
+    <value>Material</value>
+  </data>
+  <data name="Device_Media_MethodLabel" xml:space="preserve">
+    <value>Método de impresión</value>
+  </data>
+  <data name="Device_Media_NameLabel" xml:space="preserve">
+    <value>Nombre</value>
+  </data>
+  <data name="Device_Media_Unknown" xml:space="preserve">
+    <value>desconocido</value>
+  </data>
+  <data name="Device_Media_FromPrinter" xml:space="preserve">
+    <value>informado por la impresora</value>
+  </data>
+  <data name="Device_Media_Invalid" xml:space="preserve">
+    <value>El ancho y el largo deben estar entre {0} y {1} mm.</value>
+  </data>
 </root>

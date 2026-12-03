@@ -173,4 +173,40 @@
 4. 第一个结果：用 "label_new" 和 "testLabel": true 创建 ICT 测试标签（如果有我的打印机，带上其 "printerId"），并用 "label_preview" 显示预览。
 5. 只有在我明确确认后才打印。不要在配置文件中写入密码。AI 可以执行的操作在 Plakette 的“设置 › AI 助手”中设定。</value>
   </data>
+  <data name="Ai_Setup_Locked" xml:space="preserve">
+    <value>打印机由贵组织的策略设定；AI 助手无法更改。</value>
+  </data>
+  <data name="Ai_Setup_SettingsUnreadable" xml:space="preserve">
+    <value>目前无法更改 Plakette 的设置：{0}</value>
+  </data>
+  <data name="Ai_Setup_UnknownCandidate" xml:space="preserve">
+    <value>“{0}”不是上次搜索找到的打印机。请用 printer_discover 重新搜索。</value>
+  </data>
+  <data name="Ai_Setup_NoQueue" xml:space="preserve">
+    <value>“{0}”通过 USB 连接，但没有系统打印队列。请先安装制造商的驱动程序，然后重新搜索。</value>
+  </data>
+  <data name="Ai_Setup_AlreadySetUp" xml:space="preserve">
+    <value>“{0}”已设置为“{1}”。</value>
+  </data>
+  <data name="Ai_Setup_Added" xml:space="preserve">
+    <value>“{0}”已设置：{1}，配置文件 {2}，{3} dpi。</value>
+  </data>
+  <data name="Ai_Setup_NetworkOff" xml:space="preserve">
+    <value>未搜索网络，因为贵组织已关闭网络打印。</value>
+  </data>
+  <data name="Ai_Setup_Group" xml:space="preserve">
+    <value>“{0}”是打印机组；请为组内每台打印机分别记录已装入的标签。</value>
+  </data>
+  <data name="Ai_Setup_MediaEmpty" xml:space="preserve">
+    <value>没有可记录的内容：请至少提供宽度、长度、介质、打印方式或名称，或使用 clear: true。</value>
+  </data>
+  <data name="Ai_Setup_MediaSaved" xml:space="preserve">
+    <value>已记录“{0}”中装入的标签：{1}</value>
+  </data>
+  <data name="Ai_Setup_MediaCleared" xml:space="preserve">
+    <value>不再记录“{0}”中装入的标签。</value>
+  </data>
+  <data name="Ai_Setup_NetworkPrinter" xml:space="preserve">
+    <value>网络打印机 {0}</value>
+  </data>
 </root>

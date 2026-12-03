@@ -70,6 +70,12 @@ public sealed record PrinterDefinition(string Id, string Name, PrinterKind Kind,
     public bool? DirectUsb { get; init; }
 
     /// <summary>
+    /// Einrichtung durch die KI: die Rolle bzw. das Band, das gerade im Drucker liegt (auf der Druckerkarte bzw. über die
+    /// MCP-Werkzeuge gemerkt); null = nicht angegeben.
+    /// </summary>
+    public LoadedMedia? LoadedMedia { get; init; }
+
+    /// <summary>
     /// Spezifikation 0.3 §5.3: Der Eintrag, wie er in den Einstellungen stand, wenn seine Sprache dieser Plakette unbekannt ist
     /// (eingerichtet mit einer neueren Version). Er wird beim Speichern unverändert zurückgeschrieben
     /// (<see cref="Settings.PrinterEntryConverter"/>); null = normaler Eintrag.
@@ -86,7 +92,7 @@ public sealed record PrinterDefinition(string Id, string Name, PrinterKind Kind,
         && Language == other.Language && ProfileId == other.ProfileId && CertificateSha256 == other.CertificateSha256
         && (Members ?? []).SequenceEqual(other.Members ?? []) && GroupMode == other.GroupMode && Heads == other.Heads
         && Nullable.Equals(HeadWidthMm, other.HeadWidthMm) && (Fonts ?? []).SequenceEqual(other.Fonts ?? [])
-        && DirectUsb == other.DirectUsb;
+        && DirectUsb == other.DirectUsb && Equals(LoadedMedia, other.LoadedMedia);
 
     /// <inheritdoc/>
     public override int GetHashCode() => HashCode.Combine(Id, Name, Kind, Address, Dpi, Language);

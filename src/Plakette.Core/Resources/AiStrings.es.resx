@@ -173,4 +173,40 @@
 4. Primer resultado: crear la etiqueta de prueba de ICT con "label_new" y "testLabel": true (con el "printerId" de mi impresora, si hay una) y mostrarla con "label_preview".
 5. Imprimir solo después de mi confirmación expresa. No poner contraseñas en archivos de configuración. Lo que puede hacer la IA se define en Plakette en Configuración › Asistentes de IA.</value>
   </data>
+  <data name="Ai_Setup_Locked" xml:space="preserve">
+    <value>Las impresoras las fija una directiva de su organización; un asistente de IA no puede cambiarlas.</value>
+  </data>
+  <data name="Ai_Setup_SettingsUnreadable" xml:space="preserve">
+    <value>La configuración de Plakette no se puede cambiar ahora: {0}</value>
+  </data>
+  <data name="Ai_Setup_UnknownCandidate" xml:space="preserve">
+    <value>«{0}» no es una impresora de la última búsqueda. Busque de nuevo con printer_discover.</value>
+  </data>
+  <data name="Ai_Setup_NoQueue" xml:space="preserve">
+    <value>«{0}» está conectada por USB, pero no tiene cola de impresión del sistema. Instale primero el controlador del fabricante y vuelva a buscar.</value>
+  </data>
+  <data name="Ai_Setup_AlreadySetUp" xml:space="preserve">
+    <value>«{0}» ya está configurada como «{1}».</value>
+  </data>
+  <data name="Ai_Setup_Added" xml:space="preserve">
+    <value>«{0}» está configurada: {1}, perfil {2}, {3} ppp.</value>
+  </data>
+  <data name="Ai_Setup_NetworkOff" xml:space="preserve">
+    <value>No se buscó en la red porque su organización desactivó la impresión por red.</value>
+  </data>
+  <data name="Ai_Setup_Group" xml:space="preserve">
+    <value>«{0}» es un grupo de impresoras; guarde las etiquetas cargadas en cada impresora del grupo.</value>
+  </data>
+  <data name="Ai_Setup_MediaEmpty" xml:space="preserve">
+    <value>Nada que guardar: indique al menos el ancho, el largo, el material, el método de impresión o un nombre, o clear: true.</value>
+  </data>
+  <data name="Ai_Setup_MediaSaved" xml:space="preserve">
+    <value>Etiquetas cargadas de «{0}» guardadas: {1}</value>
+  </data>
+  <data name="Ai_Setup_MediaCleared" xml:space="preserve">
+    <value>Las etiquetas cargadas de «{0}» ya no se guardan.</value>
+  </data>
+  <data name="Ai_Setup_NetworkPrinter" xml:space="preserve">
+    <value>Impresora de red {0}</value>
+  </data>
 </root>
