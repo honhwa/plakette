@@ -939,7 +939,8 @@ internal sealed partial class FormView
         root.Children.Add(list);
         try
         {
-            var records = DatabaseReader.Read(database, _services.Databases, Session?.Values.Snapshot() ?? new Dictionary<string, string>(), 5000, CancellationToken.None);
+            var (effective, effectiveContext, _) = _services.Databases.Effective(database);
+            var records = DatabaseReader.Read(effective, effectiveContext, Session?.Values.Snapshot() ?? new Dictionary<string, string>(), 5000, CancellationToken.None);
             list.ItemsSource = Enumerable.Range(0, records.Count).Select(r => string.Join(" | ", Enumerable.Range(0, records.Columns.Count).Select(c => records.Value(r, c) ?? ""))).ToList();
         }
         catch (DatabaseException ex)

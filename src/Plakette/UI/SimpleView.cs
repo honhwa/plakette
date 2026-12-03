@@ -18,7 +18,7 @@ namespace Plakette.UI;
 internal static class SimpleView
 {
     /// <summary>Seiten der Navigation, die die einfache Ansicht ausblendet (Kürzel aus <see cref="MainWindow.PageSlugs"/>).</summary>
-    public static readonly IReadOnlyList<string> HiddenPages = ["formulare", "bibliothek", "verlauf"];
+    public static readonly IReadOnlyList<string> HiddenPages = ["formulare", "bibliothek", "datenquellen", "verlauf"];
 
     /// <summary>Werkzeuge des Werkzeugkastens in der einfachen Ansicht (ein QR-Code ist ein Barcode).</summary>
     public static readonly IReadOnlyList<ItemKind> Tools =

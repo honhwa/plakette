@@ -37,6 +37,7 @@ public partial class DesignerPage : UserControl, IPage
     private bool _shown, _fitPending = true, _syncing;
     private string _variableSignature = "";
     private Window? _window;
+    private Core.Data.Databases.SavedDataSourceEntry? _pendingDataSource;
 
     static DesignerPage()
     {
@@ -109,6 +110,12 @@ public partial class DesignerPage : UserControl, IPage
             _session.Attach();
             OnTabsChanged();
             if (!ReferenceEquals(seen, state.Settings)) OnSettingsChanged(seen, state.Settings);
+            // Seite Datenquellen: „Im Designer verwenden“, während der Designer nicht zu sehen war
+            if (_pendingDataSource is { } pending)
+            {
+                _pendingDataSource = null;
+                DatabasePanel.AddSaved(pending);
+            }
         }, () =>
         {
             state.SettingsChanged -= OnSettingsChanged;
@@ -122,6 +129,12 @@ public partial class DesignerPage : UserControl, IPage
 
         // B9: Datenbanken links, Felder per Ziehen aufs Etikett
         DatabasePanel.Attach(_session, Canvas, point => Canvas.ToMm(point));
+        // Gespeicherte Datenquelle ins Etikett (Seite Datenquellen); ist der Designer nicht zu sehen, beim Anzeigen
+        state.UseDataSourceRequested += entry =>
+        {
+            if (this.IsAttachedToVisualTree()) DatabasePanel.AddSaved(entry);
+            else _pendingDataSource = entry;
+        };
         _session.DataRefreshed += () =>
         {
             Canvas.InvalidateLabel();

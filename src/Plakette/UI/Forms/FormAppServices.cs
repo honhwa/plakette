@@ -27,7 +27,7 @@ internal static class FormAppServices
             Settings = settings,
             CustomZplAllowed = FeatureSwitches.IsEnabled(settings, FeatureSwitches.PrintCustomZpl),
             PrintToFileAllowed = FeatureSwitches.IsEnabled(settings, FeatureSwitches.PrintToFile),
-            Databases = new DatabaseContext { LabelFolder = state.DocumentPath is { } path ? Path.GetDirectoryName(path) : null },
+            Databases = new DatabaseContext { LabelFolder = state.DocumentPath is { } path ? Path.GetDirectoryName(path) : null, DataSources = state.DataSources },
         };
     }
 

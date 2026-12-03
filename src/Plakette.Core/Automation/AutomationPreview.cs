@@ -170,7 +170,8 @@ public static class AutomationPreview
         if (record < 1)
             throw new AutomationException(AutomationCodes.DataError, Format(AutomationStrings.Automation_Preview_RecordInvalid, record));
         var context = Context(view, request.Databases, policy);
-        CheckTargets(sources, context);
+        // Verweise auf gespeicherte Datenquellen: geprüft wird das Ziel, das wirklich geöffnet wird
+        CheckTargets(sources.Select(s => context.DataSources.Resolve(s).Effective).ToList(), context);
         var selections = new Dictionary<string, DatabaseSelection>(StringComparer.OrdinalIgnoreCase) { [sources[0].Name] = new DatabaseSelection { Rows = [record - 1] } };
         var job = DatabaseJob.Load(view, context, values, new Dictionary<string, long>(), clock, selections, ct);
         if (job.Data.Databases.TryGetValue(sources[0].Name, out var loaded) && loaded.Records is { } records && record > records.Count)
@@ -201,6 +202,7 @@ public static class AutomationPreview
             AllowCustomQueries = false,
             AllowUnencrypted = policy.Settings.AllowUnencryptedDatabases,
             ConfirmedTargets = new HashSet<string>(),
+            DataSources = requested?.DataSources ?? defaults.DataSources,
         };
     }
 

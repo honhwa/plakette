@@ -31,6 +31,24 @@ public sealed class ExchangeSchemaTests
     }
 
     [Fact]
+    public void Schema_der_gespeicherten_Datenquellen_passt_zur_Datei()
+    {
+        var schema = Load("plakette-datasources-1.schema.json");
+        Assert.Equal(Core.Data.Databases.SavedDataSources.Marker, schema["required"]![0]!.GetValue<string>());
+        string target = schema["properties"]!["dataSources"]!["items"]!["properties"]!["definition"]!["$ref"]!.GetValue<string>();
+        Assert.Equal("plakette-3.schema.json#/$defs/DatabaseSource", target);
+        Assert.True(Load("plakette-3.schema.json")["$defs"]!.AsObject().ContainsKey("DatabaseSource"));
+        var file = JsonNode.Parse(Core.Data.Databases.SavedDataSources.Serialize([new Core.Data.Databases.SavedDataSource
+        {
+            Id = "ds-000000000001", Name = "Artikel-DB", Description = "x", Definition = new DatabaseSource { Name = "Artikel" },
+        }]))!.AsObject();
+        var allowed = schema["properties"]!.AsObject().Select(p => p.Key).ToHashSet();
+        Assert.All(file.Select(p => p.Key), k => Assert.Contains(k, allowed));
+        var entryKeys = schema["properties"]!["dataSources"]!["items"]!["properties"]!.AsObject().Select(p => p.Key).ToHashSet();
+        Assert.All(file["dataSources"]![0]!.AsObject().Select(p => p.Key), k => Assert.Contains(k, entryKeys));
+    }
+
+    [Fact]
     public void Werte_Schema_passt_zum_eigenen_Format()
     {
         var schema = Load("plakette-values-1.schema.json");

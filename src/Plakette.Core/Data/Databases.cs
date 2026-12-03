@@ -396,6 +396,27 @@ public sealed class DatabaseSource
     /// <summary>Hinweis für den Benutzer, warum neu verbunden werden muss (Sprache der Datei); null = keiner.</summary>
     public string? ReconnectHint { get; set; }
 
+    /// <summary>
+    /// Verweis auf eine gespeicherte Datenquelle (Seite <i>Datenquellen</i>); null = keiner. Mit Verweis gelten Art,
+    /// Verbindung und Textdatei der gespeicherten Datenquelle (<see cref="Databases.SavedDataSources.Resolve"/>); die
+    /// Angaben hier sind die mitgenommene Kopie für Rechner, auf denen es die Datenquelle nicht gibt.
+    /// </summary>
+    public DataSourceReference? SavedSource { get; set; }
+
+    /// <summary>Unbekannte Felder; bleiben beim Speichern erhalten.</summary>
+    [JsonExtensionData]
+    public Dictionary<string, JsonElement>? Extra { get; set; }
+}
+
+/// <summary>Verweis einer Datenbank des Etiketts auf eine gespeicherte Datenquelle: erst über die Kennung, sonst über den Namen.</summary>
+public sealed class DataSourceReference
+{
+    /// <summary>Kennung der gespeicherten Datenquelle (z. B. „ds-3f2a9c41b0e7“); leer = nur über den Namen.</summary>
+    public string Id { get; set; } = "";
+
+    /// <summary>Name der gespeicherten Datenquelle (z. B. „Artikel-DB“), ohne Groß-/Kleinschreibung.</summary>
+    public string Name { get; set; } = "";
+
     /// <summary>Unbekannte Felder; bleiben beim Speichern erhalten.</summary>
     [JsonExtensionData]
     public Dictionary<string, JsonElement>? Extra { get; set; }

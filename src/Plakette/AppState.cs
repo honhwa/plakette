@@ -246,6 +246,8 @@ internal sealed partial class AppState : IDisposable
         var productionBefore = ProductionBefore(full);
         try
         {
+            // Verweise auf gespeicherte Datenquellen: die mitgenommene Kopie (ohne Passwort) auf den aktuellen Stand
+            DataSources.RefreshEmbedded(Document);
             // B9: relative Datenbankpfade auf den neuen Ordner umrechnen bzw. Dateien neben dem Etikett relativ speichern
             Core.Data.Databases.DatabasePaths.PrepareSave(Document, DocumentPath is { } old ? Path.GetDirectoryName(old) : null, Path.GetDirectoryName(full) ?? "");
             LabelFile.Save(Document, full);
@@ -518,7 +520,7 @@ internal sealed partial class AppState : IDisposable
     public static AppState OpenDemo(bool strict)
     {
         string folder = strict ? Path.Combine(Path.GetTempPath(), "plakette-demo") : Demo.DemoData.CreateFolder();
-        var state = new AppState(Demo.DemoData.Settings(folder), null, isDemo: true, strict) { Document = Demo.DemoData.Document() };
+        var state = new AppState(Demo.DemoData.Settings(folder), null, isDemo: true, strict) { Document = Demo.DemoData.Document(), DemoFolder = folder };
         return state;
     }
 

@@ -411,7 +411,7 @@ internal sealed partial class FormRun
             LabelFolder = Path.GetDirectoryName(Path.GetFullPath(path)), Logins = context0.Logins, AllowRemote = context0.AllowRemote,
             AllowCustomQueries = context0.AllowCustomQueries, AllowUnencrypted = context0.AllowUnencrypted,
             ConfirmedTargets = context0.ConfirmedTargets, ConnectTimeout = context0.ConnectTimeout, CommandTimeout = context0.CommandTimeout,
-            MaxRecords = context0.MaxRecords, Culture = context0.Culture,
+            MaxRecords = context0.MaxRecords, Culture = context0.Culture, DataSources = context0.DataSources,
         };
     }
 

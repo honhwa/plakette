@@ -42,6 +42,7 @@ public sealed class ClaudeCodePluginTests
         ("setup_guide", "W12", true, false, true, false), ("printer_discover", "W12", true, false, false, true),
         ("printer_add", "W12", false, false, false, false), ("printer_media_query", "W12", true, false, true, true),
         ("printer_media_set", "W12", false, false, true, false),
+        ("datasource_list", "W12", true, false, true, false),
         ("printer_status", "C11", true, false, true, true), ("print", "C11", false, true, false, true),
         ("live_status", "C10", true, false, true, false), ("live_connect", "C10", false, false, true, false),
         ("live_show", "C10", false, false, true, false), ("live_select", "C10", false, false, true, false),

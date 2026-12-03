@@ -46,6 +46,8 @@ public partial class StartPage : UserControl, IPage
         state.SettingsChanged += OnSettingsChanged;
         Options.StartExtras.Attach(this, state, WelcomeHost, ExtrasHost);
         Import.ZplImportUi.AttachStart(this, state, ImportHost);
+        // Etikett aus Datenquelle drucken (in der einfachen Ansicht nur, wenn es gespeicherte Datenquellen gibt)
+        DataSourceCard = DataSources.DataSourceStartCard.Attach(this, state, DataSourceHost);
         // B14: aus der Bibliothek öffnen, alte Vorlagen umwandeln
         Library.StartCards.Attach(this, state, LibraryHost);
         // Einfache Ansicht: neues Etikett, Öffnen, zuletzt verwendet, Beispiele – ohne Import, Mitschnitt und Bibliothek
@@ -57,6 +59,9 @@ public partial class StartPage : UserControl, IPage
 
     /// <summary>Spezifikation 0.3 §7 C15: „Für welchen Drucker?“ (Tests, Screenshots).</summary>
     internal PrinterUx.NewLabelChooser Chooser { get; } = null!;
+
+    /// <summary>Karte „Etikett aus Datenquelle drucken“ (Tests).</summary>
+    internal Control DataSourceCard { get; } = null!;
 
     /// <summary>„Neues Etikett mit Assistent …“ (B11, Tests).</summary>
     internal Button WizardButton { get; } = null!;

@@ -133,6 +133,22 @@ internal sealed class RecordCard : UserControl
         _changed();
     }
 
+    /// <summary>Datensätze wählen (Datensatz-Browser mit Suche, Haken und Bereich); übernimmt die Auswahl mit „Übernehmen“.</summary>
+    internal async Task ChooseAsync()
+    {
+        if (_document is null) return;
+        var document = _document;
+        var browser = RecordBrowser.ForSelection(_state, document, _clock, _chosen);
+        LastBrowser = browser;
+        await browser.ShowAsync(this);
+        if (!browser.Accepted) return;
+        var chosen = browser.Chosen;
+        foreach (var root in DatabaseUi.Roots(document)) Choose(root.Name, chosen.GetValueOrDefault(root.Name));
+    }
+
+    /// <summary>Wird gleich (sobald die Daten geladen sind) die Auswahl der Datensätze gezeigt? (Tests)</summary>
+    internal Task ChoosePending { get; private set; } = Task.CompletedTask;
+
     private void Rebuild()
     {
         if (_document is not { } document || !IsVisible) return;
@@ -160,6 +176,21 @@ internal sealed class RecordCard : UserControl
             data?.Databases.TryGetValue(detail.Name, out loaded);
             var text = loaded?.Error ?? (loaded?.Records is { } r ? string.Format(CultureInfo.CurrentCulture, DatabaseStrings.Database_Card_Detail, detail.Name, r.Count) : DatabaseStrings.Database_Card_Loading);
             _rows.Children.Add(DatabaseUi.Text(text, "caption"));
+        }
+        // „Etikett aus Datenquelle drucken“: sobald die Datensätze geladen sind, gleich zur Auswahl (Suche, Filter, Haken)
+        if (_state.ChooseRecordsOnPrint && data is not null)
+        {
+            _state.ChooseRecordsOnPrint = false;
+            if (roots.Any(r => data.Databases.TryGetValue(r.Name, out var l) && l.Records is not null))
+            {
+                var pending = new TaskCompletionSource();
+                ChoosePending = pending.Task;
+                Avalonia.Threading.Dispatcher.UIThread.Post(async () =>
+                {
+                    try { await ChooseAsync(); }
+                    finally { pending.TrySetResult(); }
+                });
+            }
         }
     }
 
@@ -199,16 +230,7 @@ internal sealed class RecordCard : UserControl
         var choose = DatabaseUi.Button(DatabaseStrings.Database_Card_Choose, "");
         choose.Margin = new Thickness(0, 0, 8, 4);
         choose.IsEnabled = loaded?.Records is not null;
-        choose.Click += async (_, _) =>
-        {
-            if (_document is null) return;
-            var browser = RecordBrowser.ForSelection(_state, _document, _clock, _chosen);
-            LastBrowser = browser;
-            await browser.ShowAsync(this);
-            if (!browser.Accepted) return;
-            var chosen = browser.Chosen;
-            foreach (var root in DatabaseUi.Roots(_document)) Choose(root.Name, chosen.GetValueOrDefault(root.Name));
-        };
+        choose.Click += async (_, _) => await ChooseAsync();
         buttons.Children.Add(choose);
         if (_chosen.ContainsKey(source.Name) || _search.ContainsKey(source.Name))
         {

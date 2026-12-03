@@ -649,6 +649,8 @@ internal sealed partial class PlaketteTools
         call.LoggedPath = target;
         var full = policy.PrepareWrite(target, overwrite, [LabelFile.Extension]);
         call.LoggedPath = full;
+        // Verweise auf gespeicherte Datenquellen: die mitgenommene Kopie (ohne Passwort) auf den aktuellen Stand
+        Core.Data.Databases.SavedDataSources.Current.RefreshEmbedded(entry.Document);
         var bytes = LabelFile.SerializeToUtf8(entry.Document);
         LabelFile.Save(entry.Document, full);
         entry.MarkSaved(full);

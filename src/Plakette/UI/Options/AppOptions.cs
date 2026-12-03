@@ -59,6 +59,24 @@ internal static class AppOptions
     public static void UseSecretStore(StartOptions options) =>
         PlaketteSecrets.Use(new LazySecretStore(() => SecretStores.Create(StartSettings(options).AllowUnprotectedSecrets)));
 
+    /// <summary>
+    /// Gespeicherte Datenquellen für Befehlszeile und MCP (<see cref="Core.Data.Databases.SavedDataSources.Current"/>): eigene
+    /// Datei neben den Einstellungen, Firmenvorgabe und Bibliotheken. Im Bereich der KI (<paramref name="ai"/>) nur
+    /// gemeinsame Dateien auf diesem Rechner bzw. auf Rechnern aus <c>files.trustedHosts</c>.
+    /// </summary>
+    public static void UseDataSources(StartOptions options, bool ai)
+    {
+        var settings = StartSettings(options);
+        var shared = Core.Data.Databases.SavedDataSources.SharedFiles(settings);
+        if (ai)
+        {
+            PathGuard.Configure(settings.RemoteFiles, settings.TrustedFileHosts);
+            using (PathGuard.TrustedHostsOnly()) shared = shared.Where(f => PathGuard.Denial(f.Path) is null).ToList();
+        }
+        var folder = Path.GetDirectoryName(Path.GetFullPath(options.SettingsPath ?? SettingsStore.DefaultPath)) ?? AppPaths.ConfigDirectory;
+        Core.Data.Databases.SavedDataSources.Use(new Core.Data.Databases.SavedDataSources(Path.Combine(folder, Core.Data.Databases.SavedDataSources.FileName), shared));
+    }
+
     /// <summary>Vor dem Hauptfenster: Theme, Ablage der geheimen Werte, das Etikett zum Start.</summary>
     public static void Start(AppState state, StartOptions options)
     {
@@ -77,6 +95,8 @@ internal static class AppOptions
             FolderFallback.Active = state.Settings;
             state.SettingsChanged += (_, now) => FolderFallback.Active = now;
         }
+        // Gespeicherte Datenquellen der App gelten auch für Formulare, Druck-API und Hintergrunddruck
+        if (!state.IsDemo) state.PublishDataSources();
         // SEC-001: Dateien auf anderen Rechnern aus Dokumenten nur nach Einstellung bzw. Rückfrage
         PathGuard.Configure(state.Settings.RemoteFiles, state.Settings.TrustedFileHosts);
         state.SettingsChanged += (_, now) => PathGuard.Configure(now.RemoteFiles, now.TrustedFileHosts);

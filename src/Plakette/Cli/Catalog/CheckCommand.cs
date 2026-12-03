@@ -61,6 +61,7 @@ internal static class CatalogCommands
             {
                 LabelFolder = Path.GetDirectoryName(fullPath), AllowRemote = allowRemote, AllowCustomQueries = allowSql,
                 AllowUnencrypted = settings.AllowUnencryptedDatabases, Logins = DatabaseLogins.Current,
+                DataSources = Batch.DataSourcesCommand.Catalog(context),
             };
             databases = DatabaseJob.Load(document, databaseContext, empty, new Dictionary<string, long>(), context.Clock, null, context.CancellationToken);
             foreach (var error in databases.Errors) context.Error.WriteLine(Format(CliStrings.Cli_Note, error.Message));

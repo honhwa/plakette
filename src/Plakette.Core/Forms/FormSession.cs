@@ -397,9 +397,11 @@ public sealed partial class FormSession : IDisposable
                     Logins = context.Logins, AllowRemote = context.AllowRemote, ConfirmedTargets = context.ConfirmedTargets,
                     AllowCustomQueries = context.AllowCustomQueries, AllowUnencrypted = context.AllowUnencrypted,
                     ConnectTimeout = context.ConnectTimeout, CommandTimeout = context.CommandTimeout, MaxRecords = context.MaxRecords,
-                    Culture = context.Culture,
+                    Culture = context.Culture, DataSources = context.DataSources,
                 };
-            state.Records = DatabaseReader.Read(state.Source, context, Values.Snapshot(), null, ct);
+            // Verweis auf eine gespeicherte Datenquelle: deren Verbindung gilt
+            var (effective, effectiveContext, _) = context.Effective(state.Source);
+            state.Records = DatabaseReader.Read(effective, effectiveContext, Values.Snapshot(), null, ct);
             state.Error = null;
         }
         catch (DatabaseException ex)

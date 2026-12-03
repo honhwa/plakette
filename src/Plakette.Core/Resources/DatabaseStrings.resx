@@ -1065,4 +1065,315 @@ Plakette only reads (in a transaction that is rolled back), but the query runs w
   <data name="Database_Cli_UsageTrust" xml:space="preserve">
     <value>[--allow-remote] [--allow-sql]</value>
   </data>
+  <data name="Database_Saved_Nav" xml:space="preserve">
+    <value>Data sources</value>
+  </data>
+  <data name="Database_Saved_Subtitle" xml:space="preserve">
+    <value>Set up connections once, test them and use them in many labels</value>
+  </data>
+  <data name="Database_Saved_New" xml:space="preserve">
+    <value>New data source</value>
+  </data>
+  <data name="Database_Saved_Edit" xml:space="preserve">
+    <value>Edit</value>
+  </data>
+  <data name="Database_Saved_Test" xml:space="preserve">
+    <value>Test connection</value>
+  </data>
+  <data name="Database_Saved_Records" xml:space="preserve">
+    <value>View records</value>
+  </data>
+  <data name="Database_Saved_Duplicate" xml:space="preserve">
+    <value>Copy</value>
+  </data>
+  <data name="Database_Saved_Delete" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="Database_Saved_UseInDesigner" xml:space="preserve">
+    <value>Use in designer</value>
+  </data>
+  <data name="Database_Saved_PrintLabel" xml:space="preserve">
+    <value>Print label…</value>
+  </data>
+  <data name="Database_Saved_Search" xml:space="preserve">
+    <value>Search data sources</value>
+  </data>
+  <data name="Database_Saved_SearchHint" xml:space="preserve">
+    <value>Search…</value>
+  </data>
+  <data name="Database_Saved_Kind" xml:space="preserve">
+    <value>Kind</value>
+  </data>
+  <data name="Database_Saved_Target" xml:space="preserve">
+    <value>Connection</value>
+  </data>
+  <data name="Database_Saved_Tables" xml:space="preserve">
+    <value>Tables</value>
+  </data>
+  <data name="Database_Saved_Query" xml:space="preserve">
+    <value>Own SQL query</value>
+  </data>
+  <data name="Database_Saved_Fields" xml:space="preserve">
+    <value>Fields</value>
+  </data>
+  <data name="Database_Saved_Filter" xml:space="preserve">
+    <value>Filter</value>
+  </data>
+  <data name="Database_Saved_FilterOn" xml:space="preserve">
+    <value>Yes – only matching records</value>
+  </data>
+  <data name="Database_Saved_Sort" xml:space="preserve">
+    <value>Sort</value>
+  </data>
+  <data name="Database_Saved_SearchField" xml:space="preserve">
+    <value>Search field (scan lookup)</value>
+  </data>
+  <data name="Database_Saved_Origin" xml:space="preserve">
+    <value>Origin</value>
+  </data>
+  <data name="Database_Saved_OriginUser" xml:space="preserve">
+    <value>Own</value>
+  </data>
+  <data name="Database_Saved_OriginCompany" xml:space="preserve">
+    <value>Company default</value>
+  </data>
+  <data name="Database_Saved_OriginLibrary" xml:space="preserve">
+    <value>Library {0}</value>
+  </data>
+  <data name="Database_Saved_PasswordStored" xml:space="preserve">
+    <value>Password from the credential store (stored)</value>
+  </data>
+  <data name="Database_Saved_PasswordMissing" xml:space="preserve">
+    <value>Password from the credential store (not stored on this computer yet – edit the data source and enter it)</value>
+  </data>
+  <data name="Database_Saved_UseHint" xml:space="preserve">
+    <value>Labels refer to this data source: a change here (server, path, login) applies to all of them. In the designer: Databases › + › Saved data source.</value>
+  </data>
+  <data name="Database_Saved_ReadOnlyHint" xml:space="preserve">
+    <value>This data source is set by your company or a library and cannot be changed here. Copy makes your own, changeable copy.</value>
+  </data>
+  <data name="Database_Saved_EmptyTitle" xml:space="preserve">
+    <value>No saved data source yet</value>
+  </data>
+  <data name="Database_Saved_EmptyText" xml:space="preserve">
+    <value>Set up a database or list once (for example the article database or Customers.xlsx), test it and give it a name. Then every label can use it, and Print label from data source on the Start page prints from it without the designer. Passwords are only kept in the protected credential store of the system.</value>
+  </data>
+  <data name="Database_Saved_EmptyButton" xml:space="preserve">
+    <value>Set up data source</value>
+  </data>
+  <data name="Database_Saved_CompanyFile" xml:space="preserve">
+    <value>Company data sources:</value>
+  </data>
+  <data name="Database_Saved_CompanyNone" xml:space="preserve">
+    <value>none</value>
+  </data>
+  <data name="Database_Saved_CompanyPick" xml:space="preserve">
+    <value>Choose file…</value>
+  </data>
+  <data name="Database_Saved_CompanyClear" xml:space="preserve">
+    <value>Remove</value>
+  </data>
+  <data name="Database_Saved_CompanyTip" xml:space="preserve">
+    <value>A file datenquellen.json (for example on a network drive) whose data sources appear here read only. Template libraries can also contain such a file.</value>
+  </data>
+  <data name="Database_Saved_CompanyLocked" xml:space="preserve">
+    <value>Set by a policy.</value>
+  </data>
+  <data name="Database_Saved_FileType" xml:space="preserve">
+    <value>Data sources (JSON)</value>
+  </data>
+  <data name="Database_Saved_Saved" xml:space="preserve">
+    <value>Data source “{0}” saved.</value>
+  </data>
+  <data name="Database_Saved_Deleted" xml:space="preserve">
+    <value>Data source “{0}” deleted.</value>
+  </data>
+  <data name="Database_Saved_DeleteConfirm" xml:space="preserve">
+    <value>Delete the data source “{0}”? Labels that refer to it keep working with the copy they carry, but no longer follow changes.</value>
+  </data>
+  <data name="Database_Saved_CopyName" xml:space="preserve">
+    <value>{0} (copy)</value>
+  </data>
+  <data name="Database_Saved_CopyNameN" xml:space="preserve">
+    <value>{0} (copy {1})</value>
+  </data>
+  <data name="Database_Saved_TestOk" xml:space="preserve">
+    <value>Connection to “{0}” is fine – {1} records.</value>
+  </data>
+  <data name="Database_Saved_TestOkMany" xml:space="preserve">
+    <value>Connection to “{0}” is fine – more than {1} records.</value>
+  </data>
+  <data name="Database_Saved_NewTitle" xml:space="preserve">
+    <value>New data source</value>
+  </data>
+  <data name="Database_Saved_EditTitle" xml:space="preserve">
+    <value>Edit data source “{0}”</value>
+  </data>
+  <data name="Database_Step_Saved" xml:space="preserve">
+    <value>Name and save</value>
+  </data>
+  <data name="Database_Saved_PageIntro" xml:space="preserve">
+    <value>Give the data source a name under which you find it on the Data sources page and in the designer. Labels refer to it by this name; a later change of the connection applies to all of them.</value>
+  </data>
+  <data name="Database_Saved_Name" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <data name="Database_Saved_NameHint" xml:space="preserve">
+    <value>For example Article database or Customers.xlsx.</value>
+  </data>
+  <data name="Database_Saved_Description" xml:space="preserve">
+    <value>Description</value>
+  </data>
+  <data name="Database_Saved_FieldName" xml:space="preserve">
+    <value>Name of the fields in labels</value>
+  </data>
+  <data name="Database_Saved_FieldNameHint" xml:space="preserve">
+    <value>In a label the fields are called {0}.</value>
+  </data>
+  <data name="Database_Saved_ExampleField" xml:space="preserve">
+    <value>Field</value>
+  </data>
+  <data name="Database_Saved_SecretsHint" xml:space="preserve">
+    <value>The data source is saved without a password. With “Password from the credential store” the password stays in the protected store of the system on this computer only.</value>
+  </data>
+  <data name="Database_Saved_LinkedHint" xml:space="preserve">
+    <value>This database uses the saved data source “{0}”. If you change the connection here, it applies only to this label and the reference is removed. Change the data source itself on the Data sources page.</value>
+  </data>
+  <data name="Database_Saved_ReadOnly" xml:space="preserve">
+    <value>The data source “{0}” is set by your company or a library and cannot be changed here.</value>
+  </data>
+  <data name="Database_Saved_NameMissing" xml:space="preserve">
+    <value>Please enter a name for the data source.</value>
+  </data>
+  <data name="Database_Saved_NameTooLong" xml:space="preserve">
+    <value>The name is too long (at most {0} characters).</value>
+  </data>
+  <data name="Database_Saved_NameInvalid" xml:space="preserve">
+    <value>“{0}” contains control characters and cannot be the name of a data source.</value>
+  </data>
+  <data name="Database_Saved_NameTaken" xml:space="preserve">
+    <value>There already is a data source “{0}”.</value>
+  </data>
+  <data name="Database_Saved_FileBroken" xml:space="preserve">
+    <value>The data sources file “{0}” cannot be read: {1}</value>
+  </data>
+  <data name="Database_Saved_FileVersion" xml:space="preserve">
+    <value>“{0}” is not a Plakette data sources file (the key {1} with version 1 is missing).</value>
+  </data>
+  <data name="Database_Saved_SaveFailed" xml:space="preserve">
+    <value>The data sources could not be saved: {0}</value>
+  </data>
+  <data name="Database_Saved_DemoName" xml:space="preserve">
+    <value>Item list.csv</value>
+  </data>
+  <data name="Database_Saved_DemoDescription" xml:space="preserve">
+    <value>Example: a CSV list in the demo folder.</value>
+  </data>
+  <data name="Database_Panel_AddSaved" xml:space="preserve">
+    <value>Saved data source</value>
+  </data>
+  <data name="Database_Panel_ManageSaved" xml:space="preserve">
+    <value>Manage data sources…</value>
+  </data>
+  <data name="Database_Panel_NoSaved" xml:space="preserve">
+    <value>No saved data source</value>
+  </data>
+  <data name="Database_Panel_EmptySaved" xml:space="preserve">
+    <value>No database yet. Add one with + – for example a saved data source that other labels use too.</value>
+  </data>
+  <data name="Database_Panel_SaveAsSource" xml:space="preserve">
+    <value>Save as data source</value>
+  </data>
+  <data name="Database_Panel_Unlink" xml:space="preserve">
+    <value>Remove reference to data source</value>
+  </data>
+  <data name="Database_Panel_SavedAdded" xml:space="preserve">
+    <value>Data source “{0}” is now in the label as “{1}” – drag its fields onto the label.</value>
+  </data>
+  <data name="Database_Panel_SavedAsSource" xml:space="preserve">
+    <value>Saved as data source “{0}” – other labels can use it now.</value>
+  </data>
+  <data name="Database_Panel_Linked" xml:space="preserve">
+    <value>Data source “{0}”</value>
+  </data>
+  <data name="Database_Panel_LinkedMissing" xml:space="preserve">
+    <value>Data source “{0}” not found here – the copy in the label applies</value>
+  </data>
+  <data name="Database_Print_Title" xml:space="preserve">
+    <value>Print label from data source</value>
+  </data>
+  <data name="Database_Print_Intro" xml:space="preserve">
+    <value>Choose the data source and the label. On the Print page you then search and choose the records and print – without the designer.</value>
+  </data>
+  <data name="Database_Print_Source" xml:space="preserve">
+    <value>Data source</value>
+  </data>
+  <data name="Database_Print_Template" xml:space="preserve">
+    <value>Label</value>
+  </data>
+  <data name="Database_Print_Bind" xml:space="preserve">
+    <value>Database of the label</value>
+  </data>
+  <data name="Database_Print_BindHint" xml:space="preserve">
+    <value>This label does not use “{0}” yet: the chosen database is connected to it for printing (save the label to keep it).</value>
+  </data>
+  <data name="Database_Print_Bound" xml:space="preserve">
+    <value>Database “{0}” now uses the data source “{1}”.</value>
+  </data>
+  <data name="Database_Print_Continue" xml:space="preserve">
+    <value>Choose records</value>
+  </data>
+  <data name="Database_Print_OtherFile" xml:space="preserve">
+    <value>Other label…</value>
+  </data>
+  <data name="Database_Print_NewLabel" xml:space="preserve">
+    <value>New label with this data source</value>
+  </data>
+  <data name="Database_Print_NoSources" xml:space="preserve">
+    <value>No saved data source yet – set one up on the Data sources page.</value>
+  </data>
+  <data name="Database_Print_NoTemplates" xml:space="preserve">
+    <value>No recently used label with a database. Choose another label or create a new one.</value>
+  </data>
+  <data name="Database_Print_Uses" xml:space="preserve">
+    <value>Uses this data source (database “{0}”)</value>
+  </data>
+  <data name="Database_Print_NotLinked" xml:space="preserve">
+    <value>Not connected yet – is connected for printing</value>
+  </data>
+  <data name="Database_Print_NoDatabase" xml:space="preserve">
+    <value>“{0}” has no database that could use the data source.</value>
+  </data>
+  <data name="Database_Start_Title" xml:space="preserve">
+    <value>Print label from data source</value>
+  </data>
+  <data name="Database_Start_Text" xml:space="preserve">
+    <value>Choose a saved data source and a label, search the records and print – without the designer.</value>
+  </data>
+  <data name="Database_Start_Button" xml:space="preserve">
+    <value>Print from data source…</value>
+  </data>
+  <data name="Database_Cli_UsageList" xml:space="preserve">
+    <value>Usage: {0} data-sources [&lt;name&gt;] [--json]</value>
+  </data>
+  <data name="Database_Cli_ListLine" xml:space="preserve">
+    <value>{0} – {1} · {2} ({3})</value>
+  </data>
+  <data name="Database_Cli_ListEmpty" xml:space="preserve">
+    <value>No saved data sources.</value>
+  </data>
+  <data name="Database_Cli_UnknownSource" xml:space="preserve">
+    <value>There is no saved data source “{0}” (data sources: {1}).</value>
+  </data>
+  <data name="Database_Cli_SourceWhich" xml:space="preserve">
+    <value>--data-source {0}: the label has several databases ({1}); name one with &lt;database&gt;=.</value>
+  </data>
+  <data name="Database_Cli_UsageSaved" xml:space="preserve">
+    <value>[--data-source [&lt;database&gt;=]&lt;name&gt;]…</value>
+  </data>
+  <data name="Database_Cli_HelpSaved" xml:space="preserve">
+    <value>Saved data sources (page Data sources): labels that refer to one use its connection.
+  --data-source [&lt;database&gt;=]&lt;name&gt;   use the saved data source for this database of the label, for this run only
+  {0} data-sources [&lt;name&gt;] [--json]   list the saved data sources (without passwords). German: --datenquelle, datenquellen.</value>
+  </data>
 </root>

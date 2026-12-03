@@ -1055,4 +1055,315 @@ Plakette 只读取（在会回滚的事务中），但查询以您在数据库�
   <data name="Database_Cli_UsageTrust" xml:space="preserve">
     <value>[--allow-remote] [--allow-sql]</value>
   </data>
+  <data name="Database_Saved_Nav" xml:space="preserve">
+    <value>数据源</value>
+  </data>
+  <data name="Database_Saved_Subtitle" xml:space="preserve">
+    <value>一次设置连接，测试后可在多个标签中使用</value>
+  </data>
+  <data name="Database_Saved_New" xml:space="preserve">
+    <value>新建数据源</value>
+  </data>
+  <data name="Database_Saved_Edit" xml:space="preserve">
+    <value>编辑</value>
+  </data>
+  <data name="Database_Saved_Test" xml:space="preserve">
+    <value>测试连接</value>
+  </data>
+  <data name="Database_Saved_Records" xml:space="preserve">
+    <value>查看记录</value>
+  </data>
+  <data name="Database_Saved_Duplicate" xml:space="preserve">
+    <value>复制</value>
+  </data>
+  <data name="Database_Saved_Delete" xml:space="preserve">
+    <value>删除</value>
+  </data>
+  <data name="Database_Saved_UseInDesigner" xml:space="preserve">
+    <value>在设计器中使用</value>
+  </data>
+  <data name="Database_Saved_PrintLabel" xml:space="preserve">
+    <value>打印标签…</value>
+  </data>
+  <data name="Database_Saved_Search" xml:space="preserve">
+    <value>搜索数据源</value>
+  </data>
+  <data name="Database_Saved_SearchHint" xml:space="preserve">
+    <value>搜索…</value>
+  </data>
+  <data name="Database_Saved_Kind" xml:space="preserve">
+    <value>类型</value>
+  </data>
+  <data name="Database_Saved_Target" xml:space="preserve">
+    <value>连接</value>
+  </data>
+  <data name="Database_Saved_Tables" xml:space="preserve">
+    <value>表</value>
+  </data>
+  <data name="Database_Saved_Query" xml:space="preserve">
+    <value>自定义 SQL 查询</value>
+  </data>
+  <data name="Database_Saved_Fields" xml:space="preserve">
+    <value>字段</value>
+  </data>
+  <data name="Database_Saved_Filter" xml:space="preserve">
+    <value>筛选</value>
+  </data>
+  <data name="Database_Saved_FilterOn" xml:space="preserve">
+    <value>是 – 仅匹配的记录</value>
+  </data>
+  <data name="Database_Saved_Sort" xml:space="preserve">
+    <value>排序</value>
+  </data>
+  <data name="Database_Saved_SearchField" xml:space="preserve">
+    <value>搜索字段（扫描查找）</value>
+  </data>
+  <data name="Database_Saved_Origin" xml:space="preserve">
+    <value>来源</value>
+  </data>
+  <data name="Database_Saved_OriginUser" xml:space="preserve">
+    <value>自己的</value>
+  </data>
+  <data name="Database_Saved_OriginCompany" xml:space="preserve">
+    <value>公司预设</value>
+  </data>
+  <data name="Database_Saved_OriginLibrary" xml:space="preserve">
+    <value>库 {0}</value>
+  </data>
+  <data name="Database_Saved_PasswordStored" xml:space="preserve">
+    <value>凭据存储中的密码（已保存）</value>
+  </data>
+  <data name="Database_Saved_PasswordMissing" xml:space="preserve">
+    <value>凭据存储中的密码（此计算机上尚未保存 – 请编辑数据源并输入）</value>
+  </data>
+  <data name="Database_Saved_UseHint" xml:space="preserve">
+    <value>标签引用此数据源：此处的更改（服务器、路径、登录）适用于所有标签。在设计器中：数据库 › + › 已保存的数据源。</value>
+  </data>
+  <data name="Database_Saved_ReadOnlyHint" xml:space="preserve">
+    <value>此数据源由您的公司或库预设，无法在此更改。“复制”会创建一个可更改的自有副本。</value>
+  </data>
+  <data name="Database_Saved_EmptyTitle" xml:space="preserve">
+    <value>尚无已保存的数据源</value>
+  </data>
+  <data name="Database_Saved_EmptyText" xml:space="preserve">
+    <value>只需设置一次数据库或列表（例如物料数据库或客户列表.xlsx），测试并命名。之后每个标签都可以使用它，“开始”页面上的“从数据源打印标签”无需设计器即可直接打印。密码仅保存在系统受保护的凭据存储中。</value>
+  </data>
+  <data name="Database_Saved_EmptyButton" xml:space="preserve">
+    <value>设置数据源</value>
+  </data>
+  <data name="Database_Saved_CompanyFile" xml:space="preserve">
+    <value>公司数据源：</value>
+  </data>
+  <data name="Database_Saved_CompanyNone" xml:space="preserve">
+    <value>无</value>
+  </data>
+  <data name="Database_Saved_CompanyPick" xml:space="preserve">
+    <value>选择文件…</value>
+  </data>
+  <data name="Database_Saved_CompanyClear" xml:space="preserve">
+    <value>移除</value>
+  </data>
+  <data name="Database_Saved_CompanyTip" xml:space="preserve">
+    <value>一个 datenquellen.json 文件（例如位于网络驱动器上），其中的数据源在此以只读方式显示。模板库中也可以包含这样的文件。</value>
+  </data>
+  <data name="Database_Saved_CompanyLocked" xml:space="preserve">
+    <value>由策略设定。</value>
+  </data>
+  <data name="Database_Saved_FileType" xml:space="preserve">
+    <value>数据源 (JSON)</value>
+  </data>
+  <data name="Database_Saved_Saved" xml:space="preserve">
+    <value>数据源“{0}”已保存。</value>
+  </data>
+  <data name="Database_Saved_Deleted" xml:space="preserve">
+    <value>数据源“{0}”已删除。</value>
+  </data>
+  <data name="Database_Saved_DeleteConfirm" xml:space="preserve">
+    <value>删除数据源“{0}”？引用它的标签将继续使用其自带的副本，但不再跟随更改。</value>
+  </data>
+  <data name="Database_Saved_CopyName" xml:space="preserve">
+    <value>{0}（副本）</value>
+  </data>
+  <data name="Database_Saved_CopyNameN" xml:space="preserve">
+    <value>{0}（副本 {1}）</value>
+  </data>
+  <data name="Database_Saved_TestOk" xml:space="preserve">
+    <value>与“{0}”的连接正常 – {1} 条记录。</value>
+  </data>
+  <data name="Database_Saved_TestOkMany" xml:space="preserve">
+    <value>与“{0}”的连接正常 – 超过 {1} 条记录。</value>
+  </data>
+  <data name="Database_Saved_NewTitle" xml:space="preserve">
+    <value>新建数据源</value>
+  </data>
+  <data name="Database_Saved_EditTitle" xml:space="preserve">
+    <value>编辑数据源“{0}”</value>
+  </data>
+  <data name="Database_Step_Saved" xml:space="preserve">
+    <value>名称和保存</value>
+  </data>
+  <data name="Database_Saved_PageIntro" xml:space="preserve">
+    <value>为数据源命名，以便在“数据源”页面和设计器中找到它。标签通过此名称引用它；以后对连接的更改适用于所有标签。</value>
+  </data>
+  <data name="Database_Saved_Name" xml:space="preserve">
+    <value>名称</value>
+  </data>
+  <data name="Database_Saved_NameHint" xml:space="preserve">
+    <value>例如 物料数据库 或 客户列表.xlsx。</value>
+  </data>
+  <data name="Database_Saved_Description" xml:space="preserve">
+    <value>说明</value>
+  </data>
+  <data name="Database_Saved_FieldName" xml:space="preserve">
+    <value>标签中字段的名称</value>
+  </data>
+  <data name="Database_Saved_FieldNameHint" xml:space="preserve">
+    <value>在标签中，字段名称为 {0}。</value>
+  </data>
+  <data name="Database_Saved_ExampleField" xml:space="preserve">
+    <value>字段</value>
+  </data>
+  <data name="Database_Saved_SecretsHint" xml:space="preserve">
+    <value>数据源保存时不含密码。选择“使用凭据存储中的密码”时，密码仅保留在此计算机系统受保护的存储中。</value>
+  </data>
+  <data name="Database_Saved_LinkedHint" xml:space="preserve">
+    <value>此数据库使用已保存的数据源“{0}”。如果在此更改连接，则仅适用于此标签，并且引用将被移除。请在“数据源”页面上更改数据源本身。</value>
+  </data>
+  <data name="Database_Saved_ReadOnly" xml:space="preserve">
+    <value>数据源“{0}”由您的公司或库预设，无法在此更改。</value>
+  </data>
+  <data name="Database_Saved_NameMissing" xml:space="preserve">
+    <value>请输入数据源名称。</value>
+  </data>
+  <data name="Database_Saved_NameTooLong" xml:space="preserve">
+    <value>名称过长（最多 {0} 个字符）。</value>
+  </data>
+  <data name="Database_Saved_NameInvalid" xml:space="preserve">
+    <value>“{0}”包含控制字符，不能用作数据源名称。</value>
+  </data>
+  <data name="Database_Saved_NameTaken" xml:space="preserve">
+    <value>已存在数据源“{0}”。</value>
+  </data>
+  <data name="Database_Saved_FileBroken" xml:space="preserve">
+    <value>无法读取数据源文件“{0}”：{1}</value>
+  </data>
+  <data name="Database_Saved_FileVersion" xml:space="preserve">
+    <value>“{0}”不是 Plakette 数据源文件（缺少版本为 1 的键 {1}）。</value>
+  </data>
+  <data name="Database_Saved_SaveFailed" xml:space="preserve">
+    <value>无法保存数据源：{0}</value>
+  </data>
+  <data name="Database_Saved_DemoName" xml:space="preserve">
+    <value>物料清单.csv</value>
+  </data>
+  <data name="Database_Saved_DemoDescription" xml:space="preserve">
+    <value>示例：演示文件夹中的 CSV 列表。</value>
+  </data>
+  <data name="Database_Panel_AddSaved" xml:space="preserve">
+    <value>已保存的数据源</value>
+  </data>
+  <data name="Database_Panel_ManageSaved" xml:space="preserve">
+    <value>管理数据源…</value>
+  </data>
+  <data name="Database_Panel_NoSaved" xml:space="preserve">
+    <value>没有已保存的数据源</value>
+  </data>
+  <data name="Database_Panel_EmptySaved" xml:space="preserve">
+    <value>尚无数据库。请用 + 添加 – 例如其他标签也在使用的已保存数据源。</value>
+  </data>
+  <data name="Database_Panel_SaveAsSource" xml:space="preserve">
+    <value>另存为数据源</value>
+  </data>
+  <data name="Database_Panel_Unlink" xml:space="preserve">
+    <value>移除对数据源的引用</value>
+  </data>
+  <data name="Database_Panel_SavedAdded" xml:space="preserve">
+    <value>数据源“{0}”现已作为“{1}”加入标签 – 将其字段拖到标签上。</value>
+  </data>
+  <data name="Database_Panel_SavedAsSource" xml:space="preserve">
+    <value>已另存为数据源“{0}” – 现在其他标签也可以使用它。</value>
+  </data>
+  <data name="Database_Panel_Linked" xml:space="preserve">
+    <value>数据源“{0}”</value>
+  </data>
+  <data name="Database_Panel_LinkedMissing" xml:space="preserve">
+    <value>此处找不到数据源“{0}” – 使用标签中的副本</value>
+  </data>
+  <data name="Database_Print_Title" xml:space="preserve">
+    <value>从数据源打印标签</value>
+  </data>
+  <data name="Database_Print_Intro" xml:space="preserve">
+    <value>选择数据源和标签。然后在“打印”页面上搜索并选择记录并打印 – 无需设计器。</value>
+  </data>
+  <data name="Database_Print_Source" xml:space="preserve">
+    <value>数据源</value>
+  </data>
+  <data name="Database_Print_Template" xml:space="preserve">
+    <value>标签</value>
+  </data>
+  <data name="Database_Print_Bind" xml:space="preserve">
+    <value>标签的数据库</value>
+  </data>
+  <data name="Database_Print_BindHint" xml:space="preserve">
+    <value>此标签尚未使用“{0}”：所选数据库将为打印与其连接（保存标签即可保留）。</value>
+  </data>
+  <data name="Database_Print_Bound" xml:space="preserve">
+    <value>数据库“{0}”现在使用数据源“{1}”。</value>
+  </data>
+  <data name="Database_Print_Continue" xml:space="preserve">
+    <value>选择记录</value>
+  </data>
+  <data name="Database_Print_OtherFile" xml:space="preserve">
+    <value>其他标签…</value>
+  </data>
+  <data name="Database_Print_NewLabel" xml:space="preserve">
+    <value>使用此数据源新建标签</value>
+  </data>
+  <data name="Database_Print_NoSources" xml:space="preserve">
+    <value>尚无已保存的数据源 – 请在“数据源”页面上设置一个。</value>
+  </data>
+  <data name="Database_Print_NoTemplates" xml:space="preserve">
+    <value>没有最近使用的含数据库的标签。请选择其他标签或新建一个。</value>
+  </data>
+  <data name="Database_Print_Uses" xml:space="preserve">
+    <value>使用此数据源（数据库“{0}”）</value>
+  </data>
+  <data name="Database_Print_NotLinked" xml:space="preserve">
+    <value>尚未连接 – 将为打印进行连接</value>
+  </data>
+  <data name="Database_Print_NoDatabase" xml:space="preserve">
+    <value>“{0}”没有可使用该数据源的数据库。</value>
+  </data>
+  <data name="Database_Start_Title" xml:space="preserve">
+    <value>从数据源打印标签</value>
+  </data>
+  <data name="Database_Start_Text" xml:space="preserve">
+    <value>选择已保存的数据源和标签，搜索记录并打印 – 无需设计器。</value>
+  </data>
+  <data name="Database_Start_Button" xml:space="preserve">
+    <value>从数据源打印…</value>
+  </data>
+  <data name="Database_Cli_UsageList" xml:space="preserve">
+    <value>用法：{0} data-sources [&lt;名称&gt;] [--json]</value>
+  </data>
+  <data name="Database_Cli_ListLine" xml:space="preserve">
+    <value>{0} – {1} · {2}（{3}）</value>
+  </data>
+  <data name="Database_Cli_ListEmpty" xml:space="preserve">
+    <value>没有已保存的数据源。</value>
+  </data>
+  <data name="Database_Cli_UnknownSource" xml:space="preserve">
+    <value>不存在已保存的数据源“{0}”（数据源：{1}）。</value>
+  </data>
+  <data name="Database_Cli_SourceWhich" xml:space="preserve">
+    <value>--data-source {0}：标签有多个数据库（{1}）；请用 &lt;数据库&gt;= 指定一个。</value>
+  </data>
+  <data name="Database_Cli_UsageSaved" xml:space="preserve">
+    <value>[--data-source [&lt;数据库&gt;=]&lt;名称&gt;]…</value>
+  </data>
+  <data name="Database_Cli_HelpSaved" xml:space="preserve">
+    <value>已保存的数据源（“数据源”页面）：引用它的标签使用其连接。
+  --data-source [&lt;数据库&gt;=]&lt;名称&gt;   仅在本次运行中为标签的此数据库使用已保存的数据源
+  {0} data-sources [&lt;名称&gt;] [--json]   列出已保存的数据源（不含密码）。德语：--datenquelle、datenquellen。</value>
+  </data>
 </root>

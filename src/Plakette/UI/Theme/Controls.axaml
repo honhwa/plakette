@@ -169,7 +169,13 @@
                     <Border Name="Pill" Width="3" Height="16" CornerRadius="1.5" HorizontalAlignment="Left"
                             Background="{DynamicResource AccentFillColorDefaultBrush}" IsVisible="False"/>
                     <Grid Name="Row" Margin="14,0,10,0" VerticalAlignment="Center" ColumnDefinitions="Auto,*,Auto">
-                        <TextBlock Name="Glyph" Classes="icon" Text="{TemplateBinding Glyph}" Margin="0,0,14,0"/>
+                        <Panel Name="Glyph" Margin="0,0,14,0" VerticalAlignment="Center">
+                            <TextBlock Classes="icon" Text="{TemplateBinding Glyph}"/>
+                            <!-- Eigene Geometrie (z. B. Datenquellen), wenn die Symbolschrift kein passendes Zeichen hat -->
+                            <Path Data="{TemplateBinding Shape}" Width="16" Height="16" Stretch="Uniform" StrokeThickness="1.4"
+                                  StrokeLineCap="Round" StrokeJoin="Round" Stroke="{TemplateBinding Foreground}"
+                                  IsVisible="{TemplateBinding Shape, Converter={x:Static ObjectConverters.IsNotNull}}"/>
+                        </Panel>
                         <ContentPresenter Name="Text" Grid.Column="1" VerticalAlignment="Center" Content="{TemplateBinding Content}"/>
                         <Border Name="Badge" Grid.Column="2" CornerRadius="9" MinWidth="24" Height="18" Padding="6,0"
                                 Background="{DynamicResource SubtleFillColorSecondaryBrush}"
@@ -188,7 +194,7 @@
         <Setter Property="Margin" Value="0"/>
         <Setter Property="HorizontalAlignment" Value="Center"/>
     </Style>
-    <Style Selector="ui|NavButton.compact /template/ TextBlock#Glyph">
+    <Style Selector="ui|NavButton.compact /template/ Panel#Glyph">
         <Setter Property="Margin" Value="0"/>
     </Style>
     <Style Selector="ui|NavButton.compact /template/ ContentPresenter#Text">

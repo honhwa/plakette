@@ -282,7 +282,7 @@ internal sealed partial class DatabaseWizard
         panel.Children.Add(Separator());
         panel.Children.Add(DatabaseUi.Text(DatabaseStrings.Database_Link_Title, "bodyStrong"));
         panel.Children.Add(Hint(DatabaseStrings.Database_Link_Hint));
-        var others = (_session.CurrentLabel.Databases ?? []).Where(d => d is not null && !string.Equals(d.Name, _originalName, StringComparison.OrdinalIgnoreCase)).ToList();
+        var others = (CurrentLabel.Databases ?? []).Where(d => d is not null && !string.Equals(d.Name, _originalName, StringComparison.OrdinalIgnoreCase)).ToList();
         var master = new ComboBox { ItemsSource = others.Select(o => o.Name).Prepend(none).ToList(), MinWidth = 220, SelectedItem = others.FirstOrDefault(o => string.Equals(o.Name, _link?.Master, StringComparison.OrdinalIgnoreCase))?.Name ?? none };
         var masterField = new ComboBox { MinWidth = 220 };
         var detailField = new ComboBox { MinWidth = 220, ItemsSource = names, SelectedItem = names.FirstOrDefault(n => string.Equals(n, _link?.DetailField, StringComparison.OrdinalIgnoreCase)) };
@@ -405,8 +405,8 @@ internal sealed partial class DatabaseWizard
     {
         if (!string.IsNullOrWhiteSpace(Source.Name)) return Source.Name;
         var taken = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
-        foreach (var v in _session.Variables) if (v is not null) taken.Add(v.Name);
-        foreach (var d in _session.CurrentLabel.Databases ?? []) if (d is not null) taken.Add(d.Name);
+        foreach (var v in SessionVariables) if (v is not null) taken.Add(v.Name);
+        foreach (var d in CurrentLabel.Databases ?? []) if (d is not null) taken.Add(d.Name);
         Source.Name = DatabaseSchema.DatabaseNameFor(Source.Tables.FirstOrDefault(t => !string.IsNullOrWhiteSpace(t.Name))?.Name ?? Source.Connection.FilePath ?? Source.Connection.Dsn ?? Source.Connection.Database, taken);
         return Source.Name;
     }
@@ -450,14 +450,14 @@ internal sealed partial class DatabaseWizard
         var name = new TextBox { Text = Source.Name };
         DatabaseUi.OnEdited(name, _ => Source.Name = (name.Text ?? "").Trim());
         panel.Children.Add(DatabaseUi.Labeled(DatabaseStrings.Database_Objects_Name, name, DatabaseStrings.Database_Usage_RenameHint));
-        var usages = Usages(_session.View)
+        var usages = Usages(ViewDocument)
             .Where(u => u.Reference.IndexOf('.', StringComparison.Ordinal) is var dot and > 0 && string.Equals(u.Reference[..dot], _originalName, StringComparison.OrdinalIgnoreCase))
             .ToList();
         panel.Children.Add(DatabaseUi.Text(DatabaseStrings.Database_Usage_Title, "bodyStrong"));
         if (usages.Count == 0) panel.Children.Add(Hint(DatabaseStrings.Database_Usage_None));
         foreach (var (reference, where) in usages.Distinct())
             panel.Children.Add(DatabaseUi.Text(string.Format(CultureInfo.CurrentCulture, DatabaseStrings.Database_Usage_Item, Template.Placeholder(reference), where)));
-        foreach (var link in (_session.CurrentLabel.DatabaseLinks ?? []).Where(l => l is not null && (string.Equals(l.Master, _originalName, StringComparison.OrdinalIgnoreCase) || string.Equals(l.Detail, _originalName, StringComparison.OrdinalIgnoreCase))))
+        foreach (var link in (CurrentLabel.DatabaseLinks ?? []).Where(l => l is not null && (string.Equals(l.Master, _originalName, StringComparison.OrdinalIgnoreCase) || string.Equals(l.Detail, _originalName, StringComparison.OrdinalIgnoreCase))))
             panel.Children.Add(DatabaseUi.Text(string.Format(CultureInfo.CurrentCulture, DatabaseStrings.Database_Usage_Link, link.Master, link.MasterField, link.Detail, link.DetailField)));
         return panel;
     }

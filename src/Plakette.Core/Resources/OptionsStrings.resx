@@ -495,7 +495,10 @@ Every option also has a German name (--neu, --seite, --sprache, --einstellungen,
 • Counter – start, step, digits; it counts per label and can ask for its start value.
 • Date/time – format and offset in days, one timestamp per print job.
 
-The name prefix for new variables is set in Settings › New objects and labels. An unknown placeholder is an error on the object and is never printed silently.</value>
+The name prefix for new variables is set in Settings › New objects and labels. An unknown placeholder is an error on the object and is never printed silently.
+
+## Saved data sources
+Databases and lists you need often (the article database, Customers.xlsx) are set up once on the page Data sources (full view): test, name, save. In the designer, Databases › + › Saved data source adds one to the label; the label refers to it, so a new server or path applies to every label. Print label from data source on the page Start prints from it without the designer. Passwords stay in the protected credential store.</value>
   </data>
   <data name="Options_Help_data_Title" xml:space="preserve">
     <value>Variables and placeholders</value>

@@ -1603,6 +1603,18 @@
         }
       ]
     },
+    "DataSourceReference": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string",
+          "default": ""
+        }
+      }
+    },
     "DatabaseConnection": {
       "type": "object",
       "properties": {
@@ -1848,6 +1860,16 @@
           "type": [
             "string",
             "null"
+          ]
+        },
+        "savedSource": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/DataSourceReference"
+            },
+            {
+              "type": "null"
+            }
           ]
         }
       }

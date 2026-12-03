@@ -46,6 +46,8 @@ internal static class Program
         Core.Export.LabelExport.Register(Core.Extensibility.PlaketteModules.Current);
         // Geheime Werte (Import-Module, Datenquellen) auch für die Befehlszeile aus der geschützten Ablage – erst beim ersten Zugriff
         if (options.Mode is AppMode.CommandLine or AppMode.Normal or AppMode.Mcp) UI.Options.AppOptions.UseSecretStore(options);
+        // Gespeicherte Datenquellen (Seite Datenquellen) auch für Befehlszeile und MCP: Etiketten mit Verweis lösen ihn auf
+        if (options.Mode is AppMode.CommandLine or AppMode.Mcp) UI.Options.AppOptions.UseDataSources(options, ai: options.Mode == AppMode.Mcp);
         // C9: MCP-Server über stdio (Pfad-Wächter und Druckweg-Einstellungen setzt er bei jedem Aufruf aus den Einstellungen)
         if (options.Mode == AppMode.Mcp) return Ai.McpEntry.Run();
         // C9: „mcp --anleitung“ gibt nur den Befehl für Claude Code aus (mit der Konsole wie die übrige Befehlszeile)

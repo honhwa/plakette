@@ -22,6 +22,8 @@ internal static class B14Commands
         "schuetzen", "schützen", "protect",
         // Zusammenführung B10/B14: Format im Drucker ablegen (IC-563/564)
         "ablegen", "store",
+        // Gespeicherte Datenquellen auflisten
+        "datenquellen", "data-sources", "datasources",
     ];
 
     /// <summary>Optionen, mit denen <c>umwandeln</c> zur Stapel-Umwandlung wird.</summary>
@@ -58,6 +60,7 @@ internal static class B14Commands
                 "vergleichen" or "compare" => CompareCommand.Run(args, context),
                 "verknuepfung" or "verknüpfung" or "shortcut" => ShortcutCommand.Run(args, context),
                 "ablegen" or "store" => StoreCommand.Run(args, context),
+                "datenquellen" or "data-sources" or "datasources" => DataSourcesCommand.Run(args, context),
                 _ => ProtectCommand.Run(args, context),
             };
         }

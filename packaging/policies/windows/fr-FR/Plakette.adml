@@ -104,6 +104,8 @@
       <string id="TrustedFileHosts_Help">Noms d’ordinateurs séparés par des virgules (p. ex. fileserver, fileserver.example.local) dont les fichiers s’ouvrent sans demander (files.trustedHosts).</string>
       <string id="AllowUnencryptedDatabases">Serveurs de bases de données sans TLS vérifié</string>
       <string id="AllowUnencryptedDatabases_Help">Activé : les connexions aux serveurs de bases de données sur d’autres ordinateurs peuvent aussi fonctionner sans TLS avec vérification du certificat et du nom (database.allowUnencrypted). Désactivé ou non configuré : TLS avec vérification. Un fichier d’étiquette ne peut jamais le modifier.</string>
+      <string id="DataSourcesFile">Sources de données de l’entreprise</string>
+      <string id="DataSourcesFile_Help">Fichier datenquellen.json (local ou UNC) contenant des sources de données que Plakette propose en lecture seule sur la page Sources de données et auxquelles les étiquettes peuvent faire référence, p. ex. la base d’articles de l’entreprise (dataSources.file). Les mots de passe ne sont jamais enregistrés dans le fichier.</string>
       <string id="ApproverKeys">Clés de validation (ancres de confiance)</string>
       <string id="ApproverKeys_Help">Clés publiques des valideurs séparées par des virgules (Base64, ECDSA P-256), créées avec « approval-key create ». Avec des clés, seules les validations signées avec l’une d’elles comptent pour le verrou de validation (production.approverKeys). Uniquement en stratégie ordinateur ; une valeur dans les paramètres de l’utilisateur n’est jamais utilisée.</string>
       <string id="Supported03">Plakette 1.0 ou ultérieur</string>
@@ -144,6 +146,7 @@
       <presentation id="CompanyStockCatalog"><textBox refId="CompanyStockCatalog"><label>Chemin</label></textBox></presentation>
       <presentation id="OperatorMode"><dropdownList refId="OperatorMode" defaultItem="0">Mode opérateur</dropdownList></presentation>
       <presentation id="LibraryFolders"><textBox refId="LibraryFolders"><label>Valeur</label></textBox></presentation>
+      <presentation id="DataSourcesFile"><textBox refId="DataSourcesFile"><label>Valeur</label></textBox></presentation>
       <presentation id="FormActionsStartPrograms"><dropdownList refId="FormActionsStartPrograms" defaultItem="0">Formulaires : lancer des programmes</dropdownList></presentation>
       <presentation id="FormActionsWriteFiles"><dropdownList refId="FormActionsWriteFiles" defaultItem="0">Formulaires : écrire des fichiers</dropdownList></presentation>
       <presentation id="FormActionsNetwork"><dropdownList refId="FormActionsNetwork" defaultItem="0">Formulaires : accès au réseau</dropdownList></presentation>

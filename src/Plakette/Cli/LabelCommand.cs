@@ -39,7 +39,7 @@ internal sealed class UsageException(string message, string? usage = null) : Exc
 /// </summary>
 internal sealed partial class LabelCommandOptions
 {
-    private enum Option { Printer, Network, File, Quantity, Copies, Var, Start, Records, Search, Values, Set, Csv }
+    private enum Option { Printer, Network, File, Quantity, Copies, Var, Start, Records, Search, Values, Set, Csv, DataSource }
 
     /// <summary>Optionen deutsch und englisch; die Ziele gibt es nur bei <c>drucken</c>.</summary>
     private static readonly (string Name, Option Option, bool PrintOnly)[] Options =
@@ -54,6 +54,8 @@ internal sealed partial class LabelCommandOptions
         // B9: Datensätze der Datenbanken
         ("--datensaetze", Option.Records, false), ("--datensätze", Option.Records, false), ("--records", Option.Records, false),
         ("--suche", Option.Search, false), ("--search", Option.Search, false),
+        // Gespeicherte Datenquelle (Seite Datenquellen) für eine Datenbank des Etiketts, nur für diesen Lauf
+        ("--datenquelle", Option.DataSource, false), ("--data-source", Option.DataSource, false),
         // B13: Druckwerte aus einer Datei (.values, .defaults, .plakette-values)
         ("--werte", Option.Values, false), ("--values", Option.Values, false),
         // B14: Inhalte nur für diesen Lauf (IC-601), CSV-Datei (IC-496), Kurznamen --ip und --anzahl (IC-573)
@@ -120,6 +122,9 @@ internal sealed partial class LabelCommandOptions
     /// <summary><c>--suche</c>: Datenbank (null = alle mit Suchfeld) → Schlüssel.</summary>
     public IReadOnlyList<KeyValuePair<string?, string>> Searches { get; private init; } = [];
 
+    /// <summary><c>--datenquelle</c>: Datenbank des Etiketts (null = die einzige führende) → Name der gespeicherten Datenquelle.</summary>
+    public IReadOnlyList<KeyValuePair<string?, string>> DataSources { get; private init; } = [];
+
     /// <summary>B13: <c>--werte</c>: Datei mit Druckwerten (voller Pfad); null = keine.</summary>
     public string? ValuesPath { get; private init; }
 
@@ -167,7 +172,7 @@ internal sealed partial class LabelCommandOptions
             _ => CliStrings.Cli_UsageConvert,
         }, CommandLine.CommandName)
         + (kind == LabelCommandKind.Convert ? " " + DeviceStrings.Device_Cli_UsageLanguage : "")
-        + " " + DatabaseStrings.Database_Cli_Usage + " " + DatabaseStrings.Database_Cli_UsageTrust;
+        + " " + DatabaseStrings.Database_Cli_Usage + " " + DatabaseStrings.Database_Cli_UsageSaved + " " + DatabaseStrings.Database_Cli_UsageTrust;
 
     /// <summary>Liest die Argumente nach dem Befehlswort.</summary>
     /// <param name="kind">Der Befehl.</param>
@@ -188,6 +193,7 @@ internal sealed partial class LabelCommandOptions
         var starts = new List<KeyValuePair<string, long>>();
         var records = new List<KeyValuePair<string?, IReadOnlyList<int>>>();
         var searches = new List<KeyValuePair<string?, string>>();
+        var dataSources = new List<KeyValuePair<string?, string>>();
         var job = new JobArguments();
         var seenJob = new HashSet<string>(StringComparer.Ordinal);
         string? values = null;
@@ -296,7 +302,7 @@ internal sealed partial class LabelCommandOptions
                 continue;
             }
 
-            bool repeatable = match.Option is Option.Var or Option.Start or Option.Records or Option.Search or Option.Set;
+            bool repeatable = match.Option is Option.Var or Option.Start or Option.Records or Option.Search or Option.Set or Option.DataSource;
             if (!repeatable && !seen.Add(match.Option)) throw new UsageException(Format(CliStrings.Cli_DuplicateOption, name), usage);
             switch (match.Option)
             {
@@ -329,6 +335,12 @@ internal sealed partial class LabelCommandOptions
                 {
                     var (database, key) = DatabaseTarget(value);
                     searches.Add(new(database, key));
+                    break;
+                }
+                case Option.DataSource:
+                {
+                    var (database, source) = DatabaseTarget(value);
+                    dataSources.Add(new(database, source.Trim()));
                     break;
                 }
                 case Option.Values: values = FullPath(value.Trim(), usage); break;
@@ -378,6 +390,7 @@ internal sealed partial class LabelCommandOptions
             PasswordFile = passwordFile,
             Records = records,
             Searches = searches,
+            DataSources = dataSources,
             Kind = kind,
             LabelPath = labelPath,
             OutputPath = outputPath,

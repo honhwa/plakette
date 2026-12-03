@@ -237,13 +237,33 @@ The counter value of label *i* (counted from 0 in the job) is `start + step × (
 
 ## Data sources
 
-Variables, functions and databases share one set of names (unique regardless of case). **Functions** (`concatenate`, `substring`, `linear`, `dateOffset`, `gs1`, `hibc`, `mh10`, `transferSyntax`, `nfc`, `formula`, `fileLink`, `objectLink`, `maxiCode`, `intelligentMail`, `epc`) take their inputs as text with placeholders. **Databases** describe the connection without secrets: files relative to the label, server, DSN and user name may be stored, passwords never (`authentication`: `none`, `integrated`, `prompt`, `credentialStore`); a connection parameter that looks like a password is reported as an error. `needsReconnect` marks a database whose connection has to be set up again, for example after an import; it is not opened until the connection is chosen again. Functions and databases are evaluated (see [Using › Databases](usage.md#databases)).
+Variables, functions and databases share one set of names (unique regardless of case). **Functions** (`concatenate`, `substring`, `linear`, `dateOffset`, `gs1`, `hibc`, `mh10`, `transferSyntax`, `nfc`, `formula`, `fileLink`, `objectLink`, `maxiCode`, `intelligentMail`, `epc`) take their inputs as text with placeholders. **Databases** describe the connection without secrets: files relative to the label, server, DSN and user name may be stored, passwords never (`authentication`: `none`, `integrated`, `prompt`, `credentialStore`); a connection parameter that looks like a password is reported as an error. `needsReconnect` marks a database whose connection has to be set up again, for example after an import; it is not opened until the connection is chosen again. `savedSource` (`{ "id": "ds-…", "name": "Article database" }`) refers to a [saved data source](#saved-data-sources): if it exists on the computer (by `id`, otherwise by `name`, regardless of case), its `kind`, `connection` and `textFile` are used and the ones in the label are only the copy for other computers; without it the copy applies. Files without `savedSource` work exactly as before; older Plakette versions keep the reference as an unknown field and use the copy, so the format version stays 2. Functions and databases are evaluated (see [Using › Databases](usage.md#databases)).
 
 A database reads one table (or its own `query`); `tables[0].fields` are its fields, `column` names the column in the source (`#1`, `#2` … for text files without header row), `offset`/`width` cut fixed-width text. `textFile.codePage` (e.g. `850`) overrides `encoding`, `connection.timeoutSeconds` (1–600) overrides the time limits, `field.nativeType` only records the type the driver reported, and `filter.logic` may be `and`, `or` or `xor` (with `negate`: NAND, NOR, XNOR). Filter values and query parameters are passed as parameters, never inserted into the SQL text.
 
 Data sources can be exchanged between labels as `.plakette-data` (variables and functions in the same form as here, schema `docs/schema/plakette-data-1.schema.json`); print values as `.plakette-values` (schema `docs/schema/plakette-values-1.schema.json`) – see [Export and exchange](export.md).
 
 ## Placeholders
+
+### Saved data sources
+
+The page *Data sources* stores the data sources of a user in `datenquellen.json` next to the settings file (Windows `%LocalAppData%\Plakette`, Linux `~/.config/plakette`, macOS `~/Library/Application Support/Plakette`; on Linux and macOS readable only by the user). A template library may contain a file of the same name, and the setting `DataSourcesFile` (policy `dataSources.file`) names a company file; both are only read. Schema: [`schema/plakette-datasources-1.schema.json`](schema/plakette-datasources-1.schema.json).
+
+```text
+{
+  "plaketteDataSources": 1,
+  "dataSources": [
+    {
+      "id": "ds-3f2a9c41b0e7",          stays the same when the data source is renamed
+      "name": "Article database",        unique regardless of case, at most 80 characters
+      "description": "…",
+      "definition": { … }                a database as in a label (no password; relative file paths count from the folder of the file)
+    }
+  ]
+}
+```
+
+`definition.name` is the name of the fields in labels (`{Articles.Number}`). Unknown fields are kept. A shared file written by hand may leave out `id`; the data source then gets one derived from the file and the name.
 
 `{Name}` in the `content` of a `text` or `barcode` stands for the value of the data source *Name* (not case-sensitive); `{Database.Field}` stands for a database field. `{{` and `}}` are literal braces. An unknown name, an empty `{}`, an unclosed `{` or a single `}` is an error on the object; such a label is not printed.
 

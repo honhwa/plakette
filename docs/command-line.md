@@ -21,6 +21,7 @@ Plakette.exe capture [--port 9100] [--network] [--output <file.zpl>] [--forward 
 Plakette.exe check <file.plakette>… [--var …] [--start …] [--set …] [--records …] [--search …] [--quantity <n>] [--no-records] [--strict]
 Plakette.exe status [<host[:port]> | --network <host[:port]> | --printer <name>] [--timeout <seconds>]
 Plakette.exe catalog list [words] | export <file.json> [--all] | import <file.json> [--replace]
+Plakette.exe data-sources [<name>] [--json]       list the saved data sources (without passwords)
 Plakette.exe convert --batch <source folder> <target folder> [--password-file <file>]   convert old labels (ZPL, EPL2, CPCL, TSPL, ZebraDesigner 3/NiceLabel .nlbl/.lbl …) to .plakette
 Plakette.exe migrate | render | compare | library | shortcut | protect | fonts | load-font …
 Plakette.exe log | approve | revoke | approvals | changes | run | watch | serve | api-token …
@@ -30,7 +31,7 @@ Plakette.exe --demo                             window with a demo label and a d
 Plakette.exe --screenshots <folder> [--theme light|dark|both]
 ```
 
-These commands, options and values have a German and an English name, and both work in every language: `drucken`/`print`, `umwandeln`/`convert`, `exportieren`/`export`, `ablegen`/`store`, `nachdrucken`/`reprint`, `importieren`/`import`, `mitschneiden`/`capture`, `pruefen`/`check` (also `validate`), `zustand`/`status`, `katalog`/`catalog`, `--werte`/`--values`, `--drucker`/`--printer`, `--netzwerk`/`--network`, `--datei`/`--file`, `--menge`/`--quantity`, `--kopien`/`--copies`, `--hilfe`/`--help`, `hell|dunkel|beide`/`light|dark|both`. `--var`, `--start`, `--version`, `--demo`, `--screenshots` and `--theme` have one name only. Commands and options are not case-sensitive. A value can follow its option as the next argument or after `=`: `--quantity 10` and `--quantity=10` are the same.
+These commands, options and values have a German and an English name, and both work in every language: `drucken`/`print`, `umwandeln`/`convert`, `exportieren`/`export`, `ablegen`/`store`, `nachdrucken`/`reprint`, `importieren`/`import`, `mitschneiden`/`capture`, `pruefen`/`check` (also `validate`), `zustand`/`status`, `katalog`/`catalog`, `datenquellen`/`data-sources`, `--datenquelle`/`--data-source`, `--werte`/`--values`, `--drucker`/`--printer`, `--netzwerk`/`--network`, `--datei`/`--file`, `--menge`/`--quantity`, `--kopien`/`--copies`, `--hilfe`/`--help`, `hell|dunkel|beide`/`light|dark|both`. `--var`, `--start`, `--version`, `--demo`, `--screenshots` and `--theme` have one name only. Commands and options are not case-sensitive. A value can follow its option as the next argument or after `=`: `--quantity 10` and `--quantity=10` are the same.
 `migrate`, `render`, `compare`, `library`, `shortcut`, `protect` and `convert --batch` are described in [Library and operation](#library-and-operation), the production commands (`log`, `approve` …) in [Production and automation](#production-and-automation). `print`, `convert`, `store`, `import`, `check`, `status` and the commands of [Library and operation](#library-and-operation) answer with `--json` as JSON.
 
 An unknown command or option, a missing value or a superfluous argument ends with an error, the usage line of the command and exit code 3:
@@ -201,6 +202,7 @@ With `--json` a command writes exactly one JSON object to stdout and nothing to 
 | `--printer`, `--network`, `--file` | target, see [print](#print) | default printer | `print`, `store` |
 | `--records [<database>=]<list>` (`--datensaetze`) | records to print, e.g. `1-10,15` (numbered after filter and sort); repeatable | as set in the label | `print`, `convert`, `check`, `render` |
 | `--search [<database>=]<key>` (`--suche`) | look up the record whose search field has the key; repeatable | – | `print`, `convert`, `check`, `render` |
+| `--data-source [<database>=]<name>` (`--datenquelle`) | use the [saved data source](usage.md#saved-data-sources) *name* (or its id) for the database of the label – without `<database>=` for its only leading database – for this run only; the file is not changed. Labels that refer to a data source use it anyway | – | `print`, `convert` |
 | `--allow-remote` (`--netz-erlauben`) | open files on other computers (images, linked files, database files) and database servers that are not this computer without asking | off: they are blocked | `print`, `convert`, `check`, `render` |
 | `--allow-sql` (`--sql-erlauben`) | run the label's own SQL query (always read-only) | off: the database reports an error | `print`, `convert`, `check`, `render` |
 | `--values <file>` (`--werte`) | print values from a file: `.values`/`.defaults` (XML or `name=value` lines) or `.plakette-values`; `--var` and `--start` override them; names without a prompt or counter are a note | – | `print`, `convert`, `export` |
@@ -292,6 +294,14 @@ A label with databases reads them before checking: relative paths count from the
 ```
 Plakette print shipping.plakette --file out.zpl --search 4711
 Plakette convert stock.plakette - --records Articles=1-20
+```
+
+**Saved data sources** ([page *Data sources*](usage.md#saved-data-sources)): a label that refers to one opens it with the connection of the data source, from the same `datenquellen.json` next to the settings (and the company and library files) as the app. A server or file on another computer of an own data source or a company default counts as confirmed, as in the app; `--allow-remote` is not needed for it. `--data-source [<database>=]<name>` connects a database of the label to a data source for this run (by name or id; the file is not changed), so one label can print from different lists. `data-sources` lists them – name, origin (`user`, `company`, `library`), type, target, sign-in and fields; with `--json` as `result.dataSources`.
+
+```
+Plakette data-sources --json
+Plakette print shelf.plakette --file out.zpl --data-source "Article database" --search 4711
+Plakette print shelf.plakette --data-source Articles=Customers.xlsx
 ```
 
 ## Checks and messages
@@ -462,7 +472,7 @@ claude mcp add --scope user --transport stdio plakette -- "C:\Program Files\Plak
 | `--version` | Prints e.g. *Plakette 0.1.0 · build 75d0c68 · .NET 10.0.10* – for bug reports. Stands alone. |
 | `--new` (`--neu`) | Begins with a new, empty label in the *Designer* (size from *Settings › New objects and labels*). Not together with a file. |
 | `--sample <name>` (`--beispiel`) | Begins with a sample label as a new, untitled label: `shipping-label-100x150`, `product-label-57x32`, `shelf-label-100x50`, `serial-number-50x25`, `asset-tag-50x25`. |
-| `--page <name>` (`--seite`) | Begins on a page: `start`, `designer`, `forms`, `library`, `print`, `printers`, `history`, `settings`, `about` (German names `formulare`, `bibliothek`, `drucken`, `drucker`, `verlauf`, `einstellungen`, `info` too). `Plakette.exe label.plakette --page print` is what a *shortcut for printing* starts. |
+| `--page <name>` (`--seite`) | Begins on a page: `start`, `designer`, `forms`, `library`, `datasources`, `print`, `printers`, `history`, `settings`, `about` (German names `formulare`, `bibliothek`, `datenquellen`, `drucken`, `drucker`, `verlauf`, `einstellungen`, `info` too). `Plakette.exe label.plakette --page print` is what a *shortcut for printing* starts. |
 | `--read-only` (`--nur-lesen`) | Read-only mode for this run, the same as the operator mode *Read only*: the *Designer* and saving are locked and nothing is sent to a printer; the preview and saving as ZPL or PDF still work. |
 | `--language <code>` (`--sprache`) | The language for this run (`en`, `de`, `es`, `fr`, `zh-Hans`); the setting stays as it is. |
 | `--settings <file.json>` (`--einstellungen`) | Uses another settings file for this run, e.g. for a second configuration or a test; created at the first change. |

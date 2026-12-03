@@ -495,7 +495,10 @@ Jede Option gibt es auch englisch (--new, --page, --language, --settings, --samp
 • Zähler – Start, Schritt, Stellen; er zählt je Etikett und kann nach seinem Startwert fragen.
 • Datum/Uhrzeit – Format und Versatz in Tagen, ein Zeitpunkt je Druckauftrag.
 
-Das Namenspräfix neuer Variablen steht in Einstellungen › Neue Objekte und Etiketten. Ein unbekannter Platzhalter ist ein Fehler am Objekt und wird nie still gedruckt.</value>
+Das Namenspräfix neuer Variablen steht in Einstellungen › Neue Objekte und Etiketten. Ein unbekannter Platzhalter ist ein Fehler am Objekt und wird nie still gedruckt.
+
+## Gespeicherte Datenquellen
+Datenbanken und Listen, die Sie oft brauchen (Artikel-DB, Kundenliste.xlsx), legen Sie einmal auf der Seite Datenquellen an (vollständige Ansicht): testen, benennen, speichern. Im Designer nimmt Datenbanken › + › Gespeicherte Datenquelle eine ins Etikett; das Etikett verweist darauf, ein neuer Server oder Pfad gilt also für alle Etiketten. Etikett aus Datenquelle drucken auf der Seite Start druckt daraus ohne Designer. Passwörter bleiben im geschützten Anmeldespeicher.</value>
   </data>
   <data name="Options_Help_data_Title" xml:space="preserve">
     <value>Variablen und Platzhalter</value>

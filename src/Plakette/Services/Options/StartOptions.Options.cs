@@ -61,6 +61,8 @@ internal sealed partial record StartOptions
         ["optionen"] = "einstellungen", ["options"] = "einstellungen", ["info"] = "info", ["about"] = "info",
         // B14
         ["bibliothek"] = "bibliothek", ["library"] = "bibliothek",
+        // Gespeicherte Datenquellen
+        ["datenquellen"] = "datenquellen", ["datasources"] = "datenquellen", ["data-sources"] = "datenquellen",
         // B19: Seite Verlauf
         ["verlauf"] = "verlauf", ["history"] = "verlauf",
         ["formulare"] = "formulare", ["forms"] = "formulare",

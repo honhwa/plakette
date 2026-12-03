@@ -53,6 +53,8 @@ public sealed partial class McpProtocolTests
         ("printer_add", false, false, false, false),
         ("printer_media_query", true, false, true, true),
         ("printer_media_set", false, false, true, false),
+        // Gespeicherte Datenquellen (nur lesen)
+        ("datasource_list", true, false, true, false),
         // C10: die Werkzeuge der Live-Verbindung (immer gelistet, am Ende)
         ("live_status", true, false, true, false),
         ("live_connect", false, false, true, false),

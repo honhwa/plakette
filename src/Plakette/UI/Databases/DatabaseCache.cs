@@ -56,6 +56,7 @@ internal sealed class DatabaseCache
         Logins = DatabaseLogins.Current,
         ConfirmedTargets = new HashSet<string>(_confirmed, StringComparer.OrdinalIgnoreCase),
         AllowUnencrypted = _state.Settings.AllowUnencryptedDatabases,
+        DataSources = _state.DataSources,
     };
 
     /// <summary>Ein Ziel auf einem anderen Rechner ist bestätigt; danach wird neu geladen.</summary>

@@ -498,7 +498,10 @@ Chaque option a aussi un nom allemand (--neu, --seite, --sprache, --einstellunge
 • Compteur – départ, pas, chiffres ; il compte par étiquette et peut demander sa valeur de départ.
 • Date/heure – format et décalage en jours, un horodatage par travail.
 
-Le préfixe de nom des nouvelles variables se règle dans Paramètres › Nouveaux objets et étiquettes. Un espace réservé inconnu est une erreur sur l’objet et n’est jamais imprimé en silence.</value>
+Le préfixe de nom des nouvelles variables se règle dans Paramètres › Nouveaux objets et étiquettes. Un espace réservé inconnu est une erreur sur l’objet et n’est jamais imprimé en silence.
+
+## Sources de données enregistrées
+Les bases de données et listes dont vous avez souvent besoin (la base d’articles, Clients.xlsx) se configurent une seule fois sur la page Sources de données (vue complète) : tester, nommer, enregistrer. Dans le concepteur, Bases de données › + › Source de données enregistrée en ajoute une à l’étiquette ; l’étiquette y fait référence, un nouveau serveur ou chemin s’applique donc à toutes les étiquettes. Imprimer une étiquette depuis une source de données sur la page Accueil imprime à partir d’elle sans le concepteur. Les mots de passe restent dans le magasin d’identifiants protégé.</value>
   </data>
   <data name="Options_Help_data_Title" xml:space="preserve">
     <value>Variables et espaces réservés</value>
