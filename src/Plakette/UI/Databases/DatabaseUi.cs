@@ -16,7 +16,10 @@ namespace Plakette.UI.Databases;
 /// <summary>Bausteine der Datenbank-Oberfläche im Stil der übrigen Fenster (Lupe): Fenster, Knöpfe, Beschriftungen, Fehler.</summary>
 internal static class DatabaseUi
 {
-    /// <summary>Ein Fenster mit den Farben und der Schrift der App.</summary>
+    /// <summary>
+    /// Ein Fenster mit den Farben und der Schrift der App; beim Öffnen auf den Arbeitsbereich des Bildschirms verkleinert
+    /// (kleiner Bildschirm, hohe Skalierung), damit die Knöpfe unten erreichbar bleiben.
+    /// </summary>
     public static Window NewWindow(string title, double width, double height)
     {
         var window = new Window
@@ -37,6 +40,7 @@ internal static class DatabaseUi
         {
             if (e.Key == Key.Escape && !e.Handled) window.Close();
         };
+        window.Opened += (_, _) => Options.WindowOptions.FitToScreen(window);
         return window;
     }
 

@@ -1,0 +1,153 @@
+{
+  "formatVersion": 2,
+  "labels": [
+    {
+      "setup": {
+        "widthMm": 29,
+        "heightMm": 90,
+        "dpi": 300
+      },
+      "pages": [
+        {
+          "items": [
+            {
+              "type": "rectangle",
+              "id": "18c4c0d7",
+              "name": "Frame",
+              "x": 2.52,
+              "y": 3.96,
+              "widthMm": 23.91,
+              "heightMm": 81.9,
+              "thicknessMm": 0.3,
+              "rounding": 1
+            },
+            {
+              "type": "image",
+              "id": "4dfa6325",
+              "name": "ICT Baden",
+              "x": 4.89,
+              "y": 9.95,
+              "imageBase64": "PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNjAiIGhlaWdodD0iMjAwIiB2aWV3Qm94PSIwIDAgMzYwIDIwMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJJQ1QtQmFkZW4iPg0KICA8IS0tIE1hcmtlIGRlciBJQ1QgQmFkZW4gR21iSCwgbmljaHQgdW50ZXIgZGVyIE1JVC1MaXplbnogKHNpZWhlIFJFQURNRSwgQWJzY2huaXR0IExpemVueikuIEVpbmZhcmJpZ2UgRmFzc3VuZyB2b24NCiAgICAgICBpY3QtYmFkZW4tbG9nby5zdmcgZsO8ciBkZW4gMS1CaXQtRXRpa2V0dGVuZHJ1Y2s6IEZlbGQgd2Vpw58gbWl0IHNjaHdhcnplbSBSYW5kIHN0YXR0IEJhZGVuLUdlbGIsIFNjaHLDpGdiYWxrZW4gc2Nod2Fyeg0KICAgICAgIHN0YXR0IEJhZGVuLVJvdCwgV29ydG1hcmtlIHNjaHdhcnouIEZvcm0sIExhZ2UgdW5kIE1hw59lIHdpZSBpbSBPcmlnaW5hbDsgZGllIFdvcnRtYXJrZSBpc3QgaW4gVW1yaXNzZSB1bWdld2FuZGVsdA0KICAgICAgIChTY2hyaWZ0IEludGVyIEJvbGQsIFNJTCBPRkwgMS4xKSwgZGFtaXQgc2llIGF1ZiBqZWRlbSBTeXN0ZW0gZ2xlaWNoIGF1c3NpZWh0LiAtLT4NCiAgPGRlZnM+DQogICAgPGNsaXBQYXRoIGlkPSJmZWxkIj48cmVjdCB3aWR0aD0iMzYwIiBoZWlnaHQ9IjIwMCIgcng9IjIwIi8+PC9jbGlwUGF0aD4NCiAgPC9kZWZzPg0KICA8ZyBjbGlwLXBhdGg9InVybCgjZmVsZCkiPg0KICAgIDxyZWN0IHdpZHRoPSIzNjAiIGhlaWdodD0iMjAwIiBmaWxsPSIjRkZGRkZGIi8+DQogICAgPHBhdGggZD0iTTI0NCAwIEgyOTIgTDM5MiAyMDAgSDM0NCBaIiBmaWxsPSIjMDAwMDAwIi8+DQogIDwvZz4NCiAgPHJlY3QgeD0iNSIgeT0iNSIgd2lkdGg9IjM1MCIgaGVpZ2h0PSIxOTAiIHJ4PSIxNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwMDAwIiBzdHJva2Utd2lkdGg9IjEwIi8+DQogIDxwYXRoIGZpbGw9IiMwMDAwMDAiIGQ9Ik02MC4zMDExIDQyLjU0NTVMNjAuMzAxMSAxMjRMNDMuMDc5NSAxMjRMNDMuMDc5NSA0Mi41NDU1TDYwLjMwMTEgNDIuNTQ1NVpNMTQyLjM2OSA3MS4wNjI1TDEyNC45NDkgNzEuMDYyNVExMjQuNDcyIDY3LjY4MTggMTIzIDY1LjAzNjlRMTIxLjUyOCA2Mi4zOTIgMTE5LjIyMiA2MC41MjI3UTExNi45MTUgNTguNjUzNCAxMTMuOTEyIDU3LjY1OTFRMTEwLjkwOSA1Ni42NjQ4IDEwNy40MDkgNTYuNjY0OFExMDEuMDg1IDU2LjY2NDggOTYuMzkyIDU5Ljc4NjlROTEuNjk4OSA2Mi45MDkxIDg5LjExMzYgNjguODU1MVE4Ni41Mjg0IDc0LjgwMTEgODYuNTI4NCA4My4yNzI3UTg2LjUyODQgOTEuOTgzIDg5LjEzMzUgOTcuOTA5MVE5MS43Mzg2IDEwMy44MzUgOTYuNDMxOCAxMDYuODU4UTEwMS4xMjUgMTA5Ljg4MSAxMDcuMjkgMTA5Ljg4MVExMTAuNzUgMTA5Ljg4MSAxMTMuNzEzIDEwOC45NjZRMTE2LjY3NiAxMDguMDUxIDExOC45ODMgMTA2LjI4MVExMjEuMjkgMTA0LjUxMSAxMjIuODIxIDEwMS45NjZRMTI0LjM1MiA5OS40MjA1IDEyNC45NDkgOTYuMTU5MUwxNDIuMzY5IDk2LjIzODZRMTQxLjY5MyAxMDEuODQ3IDEzOS4wMDkgMTA3LjAzN1ExMzYuMzI0IDExMi4yMjcgMTMxLjgxIDExNi4zMDRRMTI3LjI5NSAxMjAuMzgxIDEyMS4wNzEgMTIyLjc0N1ExMTQuODQ3IDEyNS4xMTQgMTA3LjAxMSAxMjUuMTE0UTk2LjExMzYgMTI1LjExNCA4Ny41NDI2IDEyMC4xODJRNzguOTcxNiAxMTUuMjUgNzQuMDE5OSAxMDUuOTAzUTY5LjA2ODIgOTYuNTU2OCA2OS4wNjgyIDgzLjI3MjdRNjkuMDY4MiA2OS45NDg5IDc0LjA3OTUgNjAuNjAyM1E3OS4wOTA5IDUxLjI1NTcgODcuNjgxOCA0Ni4zNDM4UTk2LjI3MjcgNDEuNDMxOCAxMDcuMDExIDQxLjQzMThRMTE0LjA5MSA0MS40MzE4IDEyMC4xNTYgNDMuNDIwNVExMjYuMjIyIDQ1LjQwOTEgMTMwLjkxNSA0OS4yMDc0UTEzNS42MDggNTMuMDA1NyAxMzguNTcxIDU4LjQ5NDNRMTQxLjUzNCA2My45ODMgMTQyLjM2OSA3MS4wNjI1Wk0xNDcuNjM2IDU2Ljc0NDNMMTQ3LjYzNiA0Mi41NDU1TDIxNC41MzQgNDIuNTQ1NUwyMTQuNTM0IDU2Ljc0NDNMMTg5LjU5NyA1Ni43NDQzTDE4OS41OTcgMTI0TDE3Mi41NzQgMTI0TDE3Mi41NzQgNTYuNzQ0M0wxNDcuNjM2IDU2Ljc0NDNaIi8+DQogIDxwYXRoIGZpbGw9IiMwMDAwMDAiIGQ9Ik00Mi4yNzU2IDE3MEw0Mi4yNzU2IDE0My44MThMNDcuNzIxNiAxNDMuODE4TDQ3LjcyMTYgMTUzLjY2Mkw0Ny44ODc4IDE1My42NjJRNDguMjQ1NyAxNTIuODY5IDQ4LjkyOTcgMTUyLjA0NVE0OS42MTM2IDE1MS4yMiA1MC43MTk1IDE1MC42NjRRNTEuODI1MyAxNTAuMTA4IDUzLjQ3NDQgMTUwLjEwOFE1NS42MjIyIDE1MC4xMDggNTcuNDM3NSAxNTEuMjI3UTU5LjI1MjggMTUyLjM0NSA2MC4zMzk1IDE1NC41ODlRNjEuNDI2MSAxNTYuODMyIDYxLjQyNjEgMTYwLjIwN1E2MS40MjYxIDE2My40OTMgNjAuMzcxNSAxNjUuNzQ5UTU5LjMxNjggMTY4LjAwNiA1Ny41MDc4IDE2OS4xNjNRNTUuNjk4OSAxNzAuMzIgNTMuNDYxNiAxNzAuMzJRNTEuODc2NCAxNzAuMzIgNTAuNzcwNiAxNjkuNzk1UTQ5LjY2NDggMTY5LjI3MSA0OC45NjE2IDE2OC40NzJRNDguMjU4NSAxNjcuNjczIDQ3Ljg4NzggMTY2Ljg1NUw0Ny42NDQ5IDE2Ni44NTVMNDcuNjQ0OSAxNzBMNDIuMjc1NiAxNzBaTTQ3LjYwNjUgMTYwLjE4MlE0Ny42MDY1IDE2MS45MzMgNDguMDkyMyAxNjMuMjM3UTQ4LjU3ODEgMTY0LjU0MSA0OS40OTg2IDE2NS4yNjNRNTAuNDE5IDE2NS45ODYgNTEuNzM1OCAxNjUuOTg2UTUzLjA2NTMgMTY1Ljk4NiA1My45ODU4IDE2NS4yNTFRNTQuOTA2MyAxNjQuNTE2IDU1LjM4NTcgMTYzLjIwNVE1NS44NjUxIDE2MS44OTUgNTUuODY1MSAxNjAuMTgyUTU1Ljg2NTEgMTU4LjQ4MiA1NS4zOTIgMTU3LjE5UTU0LjkxOSAxNTUuODk5IDUzLjk5ODYgMTU1LjE3UTUzLjA3ODEgMTU0LjQ0MiA1MS43MzU4IDE1NC40NDJRNTAuNDA2MyAxNTQuNDQyIDQ5LjQ5MjIgMTU1LjE0NVE0OC41NzgxIDE1NS44NDggNDguMDkyMyAxNTcuMTM5UTQ3LjYwNjUgMTU4LjQzIDQ3LjYwNjUgMTYwLjE4MlpNNzYuNjQzNSAxNzAuMzcxUTc0Ljc2NDIgMTcwLjM3MSA3My4yOTQgMTY5LjcxMlE3MS44MjM5IDE2OS4wNTQgNzAuOTczNyAxNjcuNzU2UTcwLjEyMzYgMTY2LjQ1OSA3MC4xMjM2IDE2NC41MTZRNzAuMTIzNiAxNjIuODc5IDcwLjcyNDQgMTYxLjc2N1E3MS4zMjUzIDE2MC42NTUgNzIuMzYwOCAxNTkuOTc3UTczLjM5NjMgMTU5LjMgNzQuNzE5NSAxNTguOTU1UTc2LjA0MjYgMTU4LjYwOSA3Ny41IDE1OC40NjlRNzkuMjEzMSAxNTguMjkgODAuMjYxNCAxNTguMTNRODEuMzA5NyAxNTcuOTcgODEuNzgyNyAxNTcuNjUxUTgyLjI1NTcgMTU3LjMzMSA4Mi4yNTU3IDE1Ni43MDVMODIuMjU1NyAxNTYuNjI4UTgyLjI1NTcgMTU1LjQxMyA4MS40OTUgMTU0Ljc0OVE4MC43MzQ0IDE1NC4wODQgNzkuMzQwOSAxNTQuMDg0UTc3Ljg3MDcgMTU0LjA4NCA3Ny4wMDE0IDE1NC43MjlRNzYuMTMyMSAxNTUuMzc1IDc1Ljg1MDkgMTU2LjM0N0w3MC44MTM5IDE1NS45MzhRNzEuMTk3NCAxNTQuMTQ4IDcyLjMyMjQgMTUyLjgzN1E3My40NDc0IDE1MS41MjcgNzUuMjMwOCAxNTAuODE3UTc3LjAxNDIgMTUwLjEwOCA3OS4zNjY1IDE1MC4xMDhRODEuMDAyOCAxNTAuMTA4IDgyLjUwNSAxNTAuNDkxUTg0LjAwNzEgMTUwLjg3NSA4NS4xNzY4IDE1MS42OFE4Ni4zNDY2IDE1Mi40ODYgODcuMDI0MiAxNTMuNzQ1UTg3LjcwMTcgMTU1LjAwNCA4Ny43MDE3IDE1Ni43NTZMODcuNzAxNyAxNzBMODIuNTM2OSAxNzBMODIuNTM2OSAxNjcuMjc3TDgyLjM4MzUgMTY3LjI3N1E4MS45MTA1IDE2OC4xOTcgODEuMTE3OSAxNjguODk0UTgwLjMyNTMgMTY5LjU5MSA3OS4yMTMxIDE2OS45ODFRNzguMTAwOSAxNzAuMzcxIDc2LjY0MzUgMTcwLjM3MVpNNzguMjAzMSAxNjYuNjEyUTc5LjQwNDggMTY2LjYxMiA4MC4zMjUzIDE2Ni4xMzNRODEuMjQ1NyAxNjUuNjUzIDgxLjc2OTkgMTY0LjgzNVE4Mi4yOTQgMTY0LjAxNyA4Mi4yOTQgMTYyLjk4Mkw4Mi4yOTQgMTYwLjg5OFE4Mi4wMzg0IDE2MS4wNjQgODEuNTk3MyAxNjEuMTk4UTgxLjE1NjMgMTYxLjMzMiA4MC42MDY1IDE2MS40NDFRODAuMDU2OCAxNjEuNTUgNzkuNTA3MSAxNjEuNjMzUTc4Ljk1NzQgMTYxLjcxNiA3OC41MDk5IDE2MS43OFE3Ny41NTExIDE2MS45MiA3Ni44MzUyIDE2Mi4yMjdRNzYuMTE5MyAxNjIuNTM0IDc1LjcyMyAxNjMuMDUyUTc1LjMyNjcgMTYzLjU3IDc1LjMyNjcgMTY0LjMzN1E3NS4zMjY3IDE2NS40NDkgNzYuMTM4NSAxNjYuMDMxUTc2Ljk1MDMgMTY2LjYxMiA3OC4yMDMxIDE2Ni42MTJaTTEwNS4xNjkgMTcwLjMyUTEwMi45MzIgMTcwLjMyIDEwMS4xMjMgMTY5LjE2M1E5OS4zMTM5IDE2OC4wMDYgOTguMjU5MiAxNjUuNzQ5UTk3LjIwNDYgMTYzLjQ5MyA5Ny4yMDQ2IDE2MC4yMDdROTcuMjA0NiAxNTYuODMyIDk4LjI5MTIgMTU0LjU4OVE5OS4zNzc4IDE1Mi4zNDUgMTAxLjE4NyAxNTEuMjI3UTEwMi45OTYgMTUwLjEwOCAxMDUuMTU2IDE1MC4xMDhRMTA2LjgwNSAxNTAuMTA4IDEwNy45MTEgMTUwLjY2NFExMDkuMDE3IDE1MS4yMiAxMDkuNzAxIDE1Mi4wNDVRMTEwLjM4NSAxNTIuODY5IDExMC43NDMgMTUzLjY2MkwxMTAuOTA5IDE1My42NjJMMTEwLjkwOSAxNDMuODE4TDExNi4zNDIgMTQzLjgxOEwxMTYuMzQyIDE3MEwxMTAuOTczIDE3MEwxMTAuOTczIDE2Ni44NTVMMTEwLjc0MyAxNjYuODU1UTExMC4zNTkgMTY3LjY3MyAxMDkuNjYzIDE2OC40NzJRMTA4Ljk2NiAxNjkuMjcxIDEwNy44NiAxNjkuNzk1UTEwNi43NTQgMTcwLjMyIDEwNS4xNjkgMTcwLjMyWk0xMDYuODk1IDE2NS45ODZRMTA4LjIxMiAxNjUuOTg2IDEwOS4xMjYgMTY1LjI2M1ExMTAuMDQgMTY0LjU0MSAxMTAuNTMyIDE2My4yMzdRMTExLjAyNCAxNjEuOTMzIDExMS4wMjQgMTYwLjE4MlExMTEuMDI0IDE1OC40MyAxMTAuNTM4IDE1Ny4xMzlRMTEwLjA1MyAxNTUuODQ4IDEwOS4xMzIgMTU1LjE0NVExMDguMjEyIDE1NC40NDIgMTA2Ljg5NSAxNTQuNDQyUTEwNS41NTMgMTU0LjQ0MiAxMDQuNjMyIDE1NS4xN1ExMDMuNzEyIDE1NS44OTkgMTAzLjIzOSAxNTcuMTlRMTAyLjc2NiAxNTguNDgyIDEwMi43NjYgMTYwLjE4MlExMDIuNzY2IDE2MS44OTUgMTAzLjI0NSAxNjMuMjA1UTEwMy43MjQgMTY0LjUxNiAxMDQuNjM5IDE2NS4yNTFRMTA1LjU1MyAxNjUuOTg2IDEwNi44OTUgMTY1Ljk4NlpNMTM1Ljc1MyAxNzAuMzg0UTEzMi43MjMgMTcwLjM4NCAxMzAuNTQzIDE2OS4xNVExMjguMzY0IDE2Ny45MTYgMTI3LjE4OCAxNjUuNjQ3UTEyNi4wMTEgMTYzLjM3OCAxMjYuMDExIDE2MC4yNzFRMTI2LjAxMSAxNTcuMjQxIDEyNy4xODggMTU0Ljk1M1ExMjguMzY0IDE1Mi42NjUgMTMwLjUwNSAxNTEuMzg2UTEzMi42NDYgMTUwLjEwOCAxMzUuNTM2IDE1MC4xMDhRMTM3LjQ3OSAxNTAuMTA4IDEzOS4xNiAxNTAuNzI4UTE0MC44NDEgMTUxLjM0OCAxNDIuMSAxNTIuNTg4UTE0My4zNTkgMTUzLjgyOCAxNDQuMDYzIDE1NS43MDFRMTQ0Ljc2NiAxNTcuNTc0IDE0NC43NjYgMTYwLjA4TDE0NC43NjYgMTYxLjU3NUwxMjguMTg1IDE2MS41NzVMMTI4LjE4NSAxNTguMkwxMzkuNjM5IDE1OC4yUTEzOS42MzkgMTU3LjAyNCAxMzkuMTI4IDE1Ni4xMTZRMTM4LjYxNiAxNTUuMjA5IDEzNy43MTUgMTU0LjY5MVExMzYuODE0IDE1NC4xNzMgMTM1LjYyNSAxNTQuMTczUTEzNC4zODUgMTU0LjE3MyAxMzMuNDMzIDE1NC43NDJRMTMyLjQ4IDE1NS4zMTEgMTMxLjk0MyAxNTYuMjYzUTEzMS40MDYgMTU3LjIxNiAxMzEuMzkzIDE1OC4zNzlMMTMxLjM5MyAxNjEuNTg4UTEzMS4zOTMgMTYzLjA0NSAxMzEuOTM3IDE2NC4xMDdRMTMyLjQ4IDE2NS4xNjggMTMzLjQ3NyAxNjUuNzQzUTEzNC40NzQgMTY2LjMxOCAxMzUuODQyIDE2Ni4zMThRMTM2Ljc1IDE2Ni4zMTggMTM3LjUwNCAxNjYuMDYzUTEzOC4yNTkgMTY1LjgwNyAxMzguNzk1IDE2NS4yOTVRMTM5LjMzMiAxNjQuNzg0IDEzOS42MTQgMTY0LjA0M0wxNDQuNjUxIDE2NC4zNzVRMTQ0LjI2NyAxNjYuMTkgMTQzLjA4NSAxNjcuNTM5UTE0MS45MDIgMTY4Ljg4OCAxNDAuMDQyIDE2OS42MzZRMTM4LjE4MiAxNzAuMzg0IDEzNS43NTMgMTcwLjM4NFpNMTU5Ljc2NiAxNTguNjQ4TDE1OS43NjYgMTcwTDE1NC4zMiAxNzBMMTU0LjMyIDE1MC4zNjRMMTU5LjUxIDE1MC4zNjRMMTU5LjUxIDE1My44MjhMMTU5Ljc0IDE1My44MjhRMTYwLjM5MiAxNTIuMTE1IDE2MS45MjYgMTUxLjExMlExNjMuNDYgMTUwLjEwOCAxNjUuNjQ2IDE1MC4xMDhRMTY3LjY5MiAxNTAuMTA4IDE2OS4yMTMgMTUxLjAwM1ExNzAuNzM0IDE1MS44OTggMTcxLjU3OCAxNTMuNTUzUTE3Mi40MjIgMTU1LjIwOSAxNzIuNDIyIDE1Ny40OTdMMTcyLjQyMiAxNzBMMTY2Ljk3NiAxNzBMMTY2Ljk3NiAxNTguNDY5UTE2Ni45ODkgMTU2LjY2NiAxNjYuMDU1IDE1NS42NVExNjUuMTIyIDE1NC42MzQgMTYzLjQ4NiAxNTQuNjM0UTE2Mi4zODYgMTU0LjYzNCAxNjEuNTQ5IDE1NS4xMDdRMTYwLjcxMiAxNTUuNTggMTYwLjI0NSAxNTYuNDgxUTE1OS43NzggMTU3LjM4MiAxNTkuNzY2IDE1OC42NDhaIi8+DQo8L3N2Zz4NCg==",
+              "originalFileName": "ict-baden-logo.svg",
+              "widthMm": 19.18,
+              "heightMm": 10.65,
+              "fit": "proportional",
+              "ditherMode": "threshold"
+            },
+            {
+              "type": "text",
+              "id": "fd503b5c",
+              "x": 3.82,
+              "y": 23.89,
+              "content": "Plakette · ICT Baden",
+              "font": "graphic",
+              "fontHeightMm": 1.88,
+              "bold": true,
+              "alignment": "center",
+              "boxWidthMm": 21.31
+            },
+            {
+              "type": "text",
+              "id": "6fdbb3f1",
+              "name": "Headline",
+              "x": 3.82,
+              "y": 29.45,
+              "content": "Design and print labels",
+              "font": "graphic",
+              "fontHeightMm": 1.6,
+              "bold": true,
+              "alignment": "center",
+              "boxWidthMm": 21.31
+            },
+            {
+              "type": "barcode",
+              "id": "040d42f0",
+              "name": "QR",
+              "x": 6.1,
+              "y": 36.79,
+              "symbology": "qrCode",
+              "content": "https://ict-baden.de/produkte/plakette/?utm_source=plakette-test",
+              "moduleWidthDots": 6,
+              "humanReadable": "none",
+              "qrErrorCorrection": "l"
+            },
+            {
+              "type": "text",
+              "id": "da6ce435",
+              "x": 3.82,
+              "y": 55.59,
+              "content": "ict-baden.de",
+              "font": "graphic",
+              "fontHeightMm": 1.6,
+              "bold": true,
+              "alignment": "center",
+              "boxWidthMm": 21.31
+            },
+            {
+              "type": "text",
+              "id": "1175e311",
+              "x": 3.82,
+              "y": 60.9,
+              "content": "Demo printer (file)",
+              "font": "graphic",
+              "fontHeightMm": 1.6,
+              "bold": true,
+              "alignment": "center",
+              "boxWidthMm": 21.31
+            },
+            {
+              "type": "text",
+              "id": "86687850",
+              "x": 3.82,
+              "y": 63.42,
+              "content": "Brother QL raster · 300 dpi",
+              "font": "graphic",
+              "fontHeightMm": 1.6,
+              "bold": true,
+              "alignment": "center",
+              "boxWidthMm": 21.31,
+              "maxLines": 2
+            },
+            {
+              "type": "text",
+              "id": "ac4af70c",
+              "x": 3.82,
+              "y": 67.98,
+              "content": "ÄÖÜ äöü ß",
+              "font": "graphic",
+              "fontHeightMm": 1.6,
+              "bold": true,
+              "alignment": "center",
+              "boxWidthMm": 21.31
+            },
+            {
+              "type": "text",
+              "id": "792bfb04",
+              "x": 3.82,
+              "y": 70.5,
+              "content": "12/03/2026 09:30",
+              "font": "graphic",
+              "fontHeightMm": 1.6,
+              "bold": true,
+              "alignment": "center",
+              "boxWidthMm": 21.31
+            },
+            {
+              "type": "text",
+              "id": "ac031388",
+              "x": 3.82,
+              "y": 75.81,
+              "content": "Built with Plakette by ICT Baden",
+              "font": "graphic",
+              "fontHeightMm": 1.6,
+              "bold": true,
+              "alignment": "center",
+              "boxWidthMm": 21.31,
+              "maxLines": 2
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

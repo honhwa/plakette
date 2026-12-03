@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: MIT
 using System.Globalization;
+using Plakette.Core.Catalog;
 using Plakette.Core.Data;
 using Plakette.Core.Model;
 using Plakette.Core.Rendering;
@@ -206,15 +207,24 @@ internal sealed class TestLabelComposer(DotPitch pitch)
 
     // ================= Code 128 =================
 
+    /// <summary>Kleinste Modulbreite des Code 128 in mm: die Grenze der Etikett-Prüfung, die Scanner zuverlässig lesen.</summary>
+    public const double MinCodeModuleMm = LabelCheck.MinModuleMm;
+
+    /// <summary>Kleinste Modulbreite des Code 128 in Punkten des Druckrasters (mindestens <see cref="MinCodeModuleMm"/>).</summary>
+    public int MinCodeModuleDots => Math.Max(BarcodeItem.MinModuleDots, (int)Math.Ceiling(MinCodeModuleMm * DotsPerMm - 1e-6));
+
     /// <summary>
-    /// Ein Code 128 mit <paramref name="content"/>, Balkenhöhe <paramref name="barHeight"/>, Modul etwa 0,25 mm (mindestens
-    /// 0,165 mm), so dass er samt Ruhezone von 10 Modulen in <paramref name="maxWidth"/> passt; mit Klarschrift darunter,
-    /// wenn <paramref name="humanReadable"/>. null = zu breit.
+    /// Ein Code 128 mit <paramref name="content"/>, Balkenhöhe <paramref name="barHeight"/>, Modul etwa 0,25 mm (nie unter
+    /// <see cref="MinCodeModuleMm"/>), so dass er samt Ruhezone von 10 Modulen in <paramref name="maxWidth"/> passt; mit
+    /// Klarschrift darunter, wenn <paramref name="humanReadable"/>. null = zu breit (dann lieber kein Code als ein Code, den
+    /// viele Scanner nicht lesen).
     /// </summary>
     public (BarcodeItem Item, double Width, double Height)? Code128(string content, double maxWidth, double barHeight, bool humanReadable)
     {
-        int preferred = Math.Clamp((int)Math.Round(DotsPerMm * 0.25, MidpointRounding.AwayFromZero), BarcodeItem.MinModuleDots, BarcodeItem.MaxModuleDots);
-        for (int module = preferred; module >= BarcodeItem.MinModuleDots && module / DotsPerMm >= 0.165; module--)
+        int min = MinCodeModuleDots;
+        if (min > BarcodeItem.MaxModuleDots) return null;
+        int preferred = Math.Clamp((int)Math.Round(DotsPerMm * 0.25, MidpointRounding.AwayFromZero), min, BarcodeItem.MaxModuleDots);
+        for (int module = preferred; module >= min; module--)
         {
             var item = new BarcodeItem
             {

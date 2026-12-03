@@ -11,6 +11,7 @@
     <definitions>
       <definition name="SUPPORTED_Plakette02" displayName="$(string.Supported)" />
       <definition name="SUPPORTED_Plakette03" displayName="$(string.Supported03)" />
+      <definition name="SUPPORTED_Plakette12" displayName="$(string.Supported12)" />
     </definitions>
   </supportedOn>
   <categories>
@@ -399,6 +400,12 @@
     <policy name="AiLive" class="Both" displayName="$(string.AiLive)" explainText="$(string.AiLive_Help)" key="Software\Policies\ICT-Baden\Plakette" valueName="AiLive">
       <parentCategory ref="Cat_Ai" />
       <supportedOn ref="SUPPORTED_Plakette03" />
+      <enabledValue><decimal value="1" /></enabledValue>
+      <disabledValue><decimal value="0" /></disabledValue>
+    </policy>
+    <policy name="TestLabelBranding" class="Both" displayName="$(string.TestLabelBranding)" explainText="$(string.TestLabelBranding_Help)" key="Software\Policies\ICT-Baden\Plakette" valueName="TestLabelBranding">
+      <parentCategory ref="Cat_Printing" />
+      <supportedOn ref="SUPPORTED_Plakette12" />
       <enabledValue><decimal value="1" /></enabledValue>
       <disabledValue><decimal value="0" /></disabledValue>
     </policy>

@@ -1157,4 +1157,10 @@ The page About shows version, licences and loaded modules. Technical support and
   <data name="Options_Search_Synonyms" xml:space="preserve">
     <value>grid, raster, snap; folder, directory, path; language, translation; unit, millimetre, inch; printer, print queue, device; AI, assistant, Claude, MCP; dark, theme, appearance, colour; start, launch, startup; policy, locked, organisation; database, data source; update, version</value>
   </data>
+  <data name="Options_Field_TestLabelBranding" xml:space="preserve">
+    <value>Promotion on the test label</value>
+  </data>
+  <data name="Options_Desc_TestLabelBranding" xml:space="preserve">
+    <value>The test label of the printer card and of the AI assistant shows the ICT Baden logo, a short text, a QR code and the footer. Off: a neutral test label with only the frame and the check parts.</value>
+  </data>
 </root>

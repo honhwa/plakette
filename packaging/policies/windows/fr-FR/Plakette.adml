@@ -109,6 +109,7 @@
       <string id="ApproverKeys">Clés de validation (ancres de confiance)</string>
       <string id="ApproverKeys_Help">Clés publiques des valideurs séparées par des virgules (Base64, ECDSA P-256), créées avec « approval-key create ». Avec des clés, seules les validations signées avec l’une d’elles comptent pour le verrou de validation (production.approverKeys). Uniquement en stratégie ordinateur ; une valeur dans les paramètres de l’utilisateur n’est jamais utilisée.</string>
       <string id="Supported03">Plakette 1.0 ou ultérieur</string>
+      <string id="Supported12">Plakette 1.2 ou ultérieur</string>
       <string id="Cat_Ai">Assistants IA</string>
       <string id="AiEnabled">Assistants IA (MCP)</string>
       <string id="AiEnabled_Help">Activée ou non configurée : les assistants IA comme Claude Code peuvent piloter Plakette par son serveur MCP (Plakette.exe mcp), dans le cadre des autres stratégies IA (ai.enabled, activée par défaut). Désactivée : chaque outil IA répond « désactivé par l’organisation » et l’application n’accepte aucune connexion en direct. Ces commutateurs sont des garde-fous, pas une frontière de sécurité : un assistant qui peut lancer des programmes peut aussi appeler la ligne de commande.</string>
@@ -124,6 +125,8 @@
       <string id="AiMaxQuantity_Help">Nombre maximal d’étiquettes (quantité × copies ; pour une étiquette avec enregistrement, les étiquettes de cet enregistrement × copies) qu’une impression par un assistant IA peut produire, de 1 à 1 000 000 (ai.maxQuantity, 10 par défaut). Les travaux plus grands sont refusés ; imprimer davantage n’est possible que dans l’application.</string>
       <string id="AiLive">Assistants IA : connexion en direct à l’application</string>
       <string id="AiLive_Help">Activée : l’application en cours accepte les connexions des assistants IA du même utilisateur après un consentement par session (ai.live). Désactivée ou non configurée : pas de connexion en direct.</string>
+      <string id="TestLabelBranding">Publicité ICT Baden sur l’étiquette de test</string>
+      <string id="TestLabelBranding_Help">Activée ou non configurée : l’étiquette de test (carte de l’imprimante, assistant IA) affiche le logo, le texte publicitaire, le code QR et le pied de page d’ICT Baden. Désactivée : version neutre avec uniquement le cadre et les éléments de contrôle (testLabel.branding).</string>
     </stringTable>
     <presentationTable>
       <presentation id="UpdateFeedUrl"><textBox refId="UpdateFeedUrl"><label>Valeur</label></textBox></presentation>

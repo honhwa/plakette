@@ -49,6 +49,39 @@ public sealed class SavedDataSourcesTests : IDisposable
     private SavedDataSources Catalog(params SharedDataSourceFile[] shared) => new(_temp.File("einstellungen", SavedDataSources.FileName), shared);
 
     [Fact]
+    public async Task Mit_Pruefung_der_Dateien_sieht_der_MCP_Server_Aenderungen_der_App_ohne_Neustart()
+    {
+        // Der MCP-Server liest einmal beim Start; die App legt danach eine Datenquelle an und ändert sie
+        var csv = Csv("artikel.csv", "Nr;Name\n1;Schraube\n");
+        var app = Catalog();
+        var mcp = new SavedDataSources(app.UserFile, []) { RefreshOnChange = true };
+        var plain = new SavedDataSources(app.UserFile, []);
+        Assert.Empty(mcp.Entries);
+        Assert.Empty(plain.Entries);
+
+        var saved = app.Save(Articles(csv));
+        await Eventually(() => mcp.Entries.Count == 1);
+        Assert.Equal(saved.Source.Id, Assert.Single(mcp.Entries).Source.Id);
+        // Ohne Prüfung bleibt der gelesene Stand (die App liest nach dem eigenen Speichern selbst neu)
+        Assert.Empty(plain.Entries);
+
+        var changed = SavedDataSources.Clone(saved.Source);
+        changed.Definition.Connection.FilePath = Csv("neu.csv", "Nr;Name\n2;Mutter\n");
+        app.Save(changed);
+        await Eventually(() => mcp.Find(saved.Source.Id)?.Source.Definition.Connection.FilePath == changed.Definition.Connection.FilePath);
+    }
+
+    private static async Task Eventually(Func<bool> condition)
+    {
+        var until = DateTime.UtcNow + SavedDataSources.RefreshInterval * 5;
+        while (!condition())
+        {
+            Assert.True(DateTime.UtcNow < until, "Änderung nicht gesehen");
+            await Task.Delay(100);
+        }
+    }
+
+    [Fact]
     public void Speichern_und_Lesen_hin_und_zurueck_ohne_Passwort_mit_unbekannten_Feldern()
     {
         var csv = Csv("artikel.csv", "Nr;Name\n1;Schraube\n");

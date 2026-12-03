@@ -62,19 +62,39 @@ internal static class AppOptions
     /// <summary>
     /// Gespeicherte Datenquellen für Befehlszeile und MCP (<see cref="Core.Data.Databases.SavedDataSources.Current"/>): eigene
     /// Datei neben den Einstellungen, Firmenvorgabe und Bibliotheken. Im Bereich der KI (<paramref name="ai"/>) nur
-    /// gemeinsame Dateien auf diesem Rechner bzw. auf Rechnern aus <c>files.trustedHosts</c>.
+    /// gemeinsame Dateien auf diesem Rechner bzw. auf Rechnern aus <c>files.trustedHosts</c>; der MCP-Server prüft die Dateien
+    /// beim Zugriff auf Änderungen (die App kann sie ändern, während er läuft) und gleicht die gemeinsamen Dateien bei jedem
+    /// Werkzeugaufruf mit den Einstellungen ab (<see cref="SyncDataSources"/>).
     /// </summary>
     public static void UseDataSources(StartOptions options, bool ai)
     {
         var settings = StartSettings(options);
-        var shared = Core.Data.Databases.SavedDataSources.SharedFiles(settings);
-        if (ai)
-        {
-            PathGuard.Configure(settings.RemoteFiles, settings.TrustedFileHosts);
-            using (PathGuard.TrustedHostsOnly()) shared = shared.Where(f => PathGuard.Denial(f.Path) is null).ToList();
-        }
         var folder = Path.GetDirectoryName(Path.GetFullPath(options.SettingsPath ?? SettingsStore.DefaultPath)) ?? AppPaths.ConfigDirectory;
-        Core.Data.Databases.SavedDataSources.Use(new Core.Data.Databases.SavedDataSources(Path.Combine(folder, Core.Data.Databases.SavedDataSources.FileName), shared));
+        Core.Data.Databases.SavedDataSources.Use(new Core.Data.Databases.SavedDataSources(Path.Combine(folder, Core.Data.Databases.SavedDataSources.FileName),
+            SharedDataSources(settings, ai)) { RefreshOnChange = ai });
+    }
+
+    /// <summary>
+    /// MCP: die gemeinsamen Dateien der Datenquellen nach den Einstellungen dieses Aufrufs (neue Bibliotheken, andere
+    /// Firmendatei gelten ohne Neustart); ändern sie sich, gilt ab jetzt eine neue Liste mit derselben eigenen Datei. Ohne
+    /// eigene Datei (nur im Speicher, Tests) bleibt alles, wie es ist.
+    /// </summary>
+    internal static void SyncDataSources(PlaketteSettings settings)
+    {
+        var current = Core.Data.Databases.SavedDataSources.Current;
+        if (current.UserFile is null) return;
+        var shared = SharedDataSources(settings, ai: true);
+        if (shared.SequenceEqual(current.Shared)) return;
+        Core.Data.Databases.SavedDataSources.Use(new Core.Data.Databases.SavedDataSources(current.UserFile, shared) { RefreshOnChange = current.RefreshOnChange });
+    }
+
+    /// <summary>Die gemeinsamen Dateien der Datenquellen; im Bereich der KI (<paramref name="ai"/>) nur von vertrauenswürdigen Rechnern.</summary>
+    private static List<Core.Data.Databases.SharedDataSourceFile> SharedDataSources(PlaketteSettings settings, bool ai)
+    {
+        var shared = Core.Data.Databases.SavedDataSources.SharedFiles(settings).ToList();
+        if (!ai) return shared;
+        PathGuard.Configure(settings.RemoteFiles, settings.TrustedFileHosts);
+        using (PathGuard.TrustedHostsOnly()) return shared.Where(f => PathGuard.Denial(f.Path) is null).ToList();
     }
 
     /// <summary>Vor dem Hauptfenster: Theme, Ablage der geheimen Werte, das Etikett zum Start.</summary>

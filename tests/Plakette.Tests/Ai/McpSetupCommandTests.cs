@@ -106,7 +106,7 @@ public sealed class McpSetupCommandTests
         Assert.Contains(McpSetupCommand.AddCommand(command), text, StringComparison.Ordinal);
         Assert.Contains("\"mcpServers\"", text, StringComparison.Ordinal);
         // Prüfen, Drucker einrichten (setup_guide), ICT-Testetikett in der Vorschau, Druck nur nach Bestätigung
-        foreach (var tool in new[] { "plakette_status", "setup_guide", "printer_list", "label_new", "testLabel", "label_preview" })
+        foreach (var tool in new[] { "plakette_status", "setup_guide", "printer_list", "label_new", "testLabel", "label_preview", "label_save" })
             Assert.Contains(tool, text, StringComparison.Ordinal);
         Assert.DoesNotContain("\r", text, StringComparison.Ordinal);
     }

@@ -1157,4 +1157,10 @@ La página Acerca de muestra la versión, las licencias y los módulos cargados.
   <data name="Options_Search_Synonyms" xml:space="preserve">
     <value>cuadrícula, rejilla, ajustar; carpeta, directorio, ruta; idioma, traducción; unidad, milímetro, pulgada; impresora, cola de impresión, dispositivo; IA, asistente, Claude, MCP; oscuro, tema, apariencia, color; inicio, iniciar, arranque; directiva, bloqueado, organización; base de datos, origen de datos; actualización, versión</value>
   </data>
+  <data name="Options_Field_TestLabelBranding" xml:space="preserve">
+    <value>Publicidad en la etiqueta de prueba</value>
+  </data>
+  <data name="Options_Desc_TestLabelBranding" xml:space="preserve">
+    <value>La etiqueta de prueba de la tarjeta de la impresora y del asistente de IA muestra el logotipo de ICT Baden, un texto breve, un código QR y el pie. Desactivado: etiqueta de prueba neutra solo con el marco y los elementos de comprobación.</value>
+  </data>
 </root>

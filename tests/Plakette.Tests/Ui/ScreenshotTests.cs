@@ -49,9 +49,14 @@ public sealed class ScreenshotTests
         Assert.Equal((1650, 1110), PngSize(temp.File("einfach-designer-hell.png")));
         // Das Testetikett je Gestaltung, einmal ohne Farbschema
         foreach (var (name, _, _) in Plakette.UI.Printers.TestLabelScreenshots.Shots)
+        {
             Assert.True(File.Exists(temp.File($"testetikett-{name}.png")), $"testetikett-{name}.png fehlt");
+            // Je Format auch die Vorlage, die sich wieder öffnen lässt
+            Assert.NotEmpty(Core.Format.LabelFile.Load(temp.File($"testetikett-{name}.plakette")).Labels);
+        }
+        Assert.True(File.Exists(temp.File("testetikett-100x50-neutral.png")));
         Assert.True(PngSize(temp.File("testetikett-50x25.png")).Width >= 700);
-        Assert.Equal(2 * Count + Plakette.UI.Printers.TestLabelScreenshots.Shots.Count, Directory.GetFiles(temp.Path, "*.png").Length);
+        Assert.Equal(2 * Count + Plakette.UI.Printers.TestLabelScreenshots.Shots.Count + 1, Directory.GetFiles(temp.Path, "*.png").Length);
     }
 
     [Fact]
@@ -64,10 +69,10 @@ public sealed class ScreenshotTests
         Assert.Empty(Directory.GetFiles(temp.Path, "*-hell.png"));
     }
 
-    /// <summary>Zahl der Bilder je Theme: Seiten, Oberflächen von C15, C16b, C19 und der einfachen Ansicht.</summary>
+    /// <summary>Zahl der Bilder je Theme: Seiten, Oberflächen von C15, C16b, C19, der einfachen Ansicht und der Einstellungen.</summary>
     private static int Count => MainWindow.PageSlugs.Length + Plakette.UI.PrinterUx.PrinterUxScreenshots.Names.Length
         + Plakette.UI.Designer.SymbolScreenshots.Names.Length + Plakette.UI.Forms.FormOnlyScreenshots.Names.Length
-        + Plakette.UI.Options.ViewModeScreenshots.Names.Length;
+        + Plakette.UI.Options.ViewModeScreenshots.Names.Length + Plakette.UI.Options.SettingsScreenshots.Names.Length;
 
     /// <summary>Breite und Höhe aus dem IHDR-Block einer PNG-Datei.</summary>
     private static (int Width, int Height) PngSize(string file)

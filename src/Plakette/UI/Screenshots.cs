@@ -63,6 +63,9 @@ internal static class Screenshots
                     (shot, name) => Save(shot, Path.Combine(folder, $"{name}-{suffix}.png"), shot is MainWindow ? Width : shot.Width,
                         shot is MainWindow ? Height : shot.Height, Scale),
                     (shot, width, height) => Open(shot, width, height));
+                // Einstellungen: die Suche und der Auftrag „An Ihre KI auslagern“
+                written += await Options.SettingsScreenshots.RunAsync(window,
+                    (shot, name) => Save(shot, Path.Combine(folder, $"{name}-{suffix}.png"), Width, Height, Scale));
                 // Spezifikation §7 C19: „Verknüpfung erstellen“ und die Meldung von „Nur das Formular“
                 written += await Forms.FormOnlyScreenshots.RunAsync(state,
                     (shot, name) => Save(shot, Path.Combine(folder, $"{name}-{suffix}.png"), shot.Width, shot.Height, Scale),

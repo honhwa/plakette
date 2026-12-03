@@ -134,6 +134,10 @@ public sealed class BrotherPtUiTests
             state.UpdateSettings(s => s with { DefaultPrinterId = "pt" });
             Dispatcher.UIThread.RunJobs();
             Assert.Equal(24.0, page.Cards[0].TestTapeMm);
+            // Ein gemerktes Band (Einrichtung durch die KI, Karte) wird vorgewählt – dasselbe Band wie beim KI-Assistenten
+            state.UpdateSettings(s => s with { Printers = [s.Printers[0] with { LoadedMedia = new LoadedMedia { WidthMm = 18 } }, s.Printers[1]] });
+            Dispatcher.UIThread.RunJobs();
+            Assert.Equal(18.0, page.Cards[0].TestTapeMm);
         }, platform, [pt, zpl]);
     }
 

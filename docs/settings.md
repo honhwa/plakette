@@ -42,6 +42,7 @@ Changes apply and are saved **immediately**; there is no *Save* or *OK* button. 
 | | *Printer settings of new labels* | saved in the label | `PrinterSettingsSource` |
 | | *Pages in the print preview* | 10 000 | `PreviewMaxPages` |
 | | *Storing in the printer* | allowed | `AllowStoreInPrinter` |
+| | *Promotion on the test label* | on | `TestLabelBranding` |
 | *Start* | *Begin with the start page* | on | `ShowStartPage` |
 | | *Thumbnails of recent labels* | on | `ShowThumbnails` |
 | | *Each label in its own window* | off | `OpenInNewWindow` |
@@ -138,6 +139,7 @@ Markers, toolbox labels and the font choice are drawn by the work surface and th
 - ***Check before printing*** (`CheckBeforePrint`, on) – the page *Print* runs the label check before printing and asks when it finds something.
 - ***Pages in the print preview*** – the most labels the preview of a job shows (1 to 10 000).
 - ***Storing in the printer*** – whether labels, graphics and fonts may be stored in the printer's memory. The policy `devices.allowStore` sets it for all users.
+- ***Promotion on the test label*** (on; `TestLabelBranding`, policy `testLabel.branding`) – the test label of the printer card and of the AI assistant (`label_new` with `testLabel: true`) shows the ICT Baden logo, a short text, a QR code to the Plakette page and the footer *Built with Plakette by ICT Baden*. Off, it is neutral: the frame at the printable area and the check parts (printer, language and dpi, time, umlauts, Code 128) only.
 
 ## Forms
 
@@ -349,7 +351,7 @@ Administrators can preset (**defaults**) or enforce (**policies**) any setting f
 | the user's `einstellungen.json` | | | | the user's own values take precedence over every default |
 | policies | `HKLM\SOFTWARE\Policies\ICT-Baden\Plakette` before `HKCU\SOFTWARE\Policies\ICT-Baden\Plakette` (group policies, ADMX templates), then `%ProgramData%\Plakette\policies.json` | `/etc/plakette/policies.json` | `/Library/Application Support/Plakette/policies.json` | fix the value; the page shows it locked, and the user's own value stays in the file for the time after the policy |
 
-Short names for policies: `devices.allowStore` (= `AllowStoreInPrinter`), `updates.check` (= `CheckForUpdates`), `updates.feed` (= `UpdateFeedUrl`), `secrets.allowUnprotected` (= `AllowUnprotectedSecrets`), `features.disabled` (= `DisabledFeatures`), `catalog.company` (= `CompanyStockCatalog`), `catalog.user` (= `UserStockCatalog`), `operator.mode` (= `OperatorMode`), `library.folders` (= `LibraryFolders`), `library.requireCheckOut` (= `LibraryRequireCheckOut`). `files.remote` (= `RemoteFiles`), `files.trustedHosts` (= `TrustedFileHosts`), `database.allowUnencrypted` (= `AllowUnencryptedDatabases`), `dataSources.file` (= `DataSourcesFile`), `production.approverKeys` (= `ApproverKeys`, only effective as a policy), `ui.viewMode` (= `ViewMode`), `ui.hideViewModePrompt` (= `HideViewModePrompt`). Keys starting with `$` (such as `$comment`) are ignored.
+Short names for policies: `devices.allowStore` (= `AllowStoreInPrinter`), `updates.check` (= `CheckForUpdates`), `updates.feed` (= `UpdateFeedUrl`), `secrets.allowUnprotected` (= `AllowUnprotectedSecrets`), `features.disabled` (= `DisabledFeatures`), `catalog.company` (= `CompanyStockCatalog`), `catalog.user` (= `UserStockCatalog`), `operator.mode` (= `OperatorMode`), `library.folders` (= `LibraryFolders`), `library.requireCheckOut` (= `LibraryRequireCheckOut`). `files.remote` (= `RemoteFiles`), `files.trustedHosts` (= `TrustedFileHosts`), `database.allowUnencrypted` (= `AllowUnencryptedDatabases`), `dataSources.file` (= `DataSourcesFile`), `production.approverKeys` (= `ApproverKeys`, only effective as a policy), `ui.viewMode` (= `ViewMode`), `ui.hideViewModePrompt` (= `HideViewModePrompt`), `testLabel.branding` (= `TestLabelBranding`). Keys starting with `$` (such as `$comment`) are ignored.
 
 **Security settings.** `RemoteFiles` (`Ask`, `Allow` or `Deny`; default `Ask`) decides whether files on other computers that a document names (images, *Link to file*, data files, form actions) are opened: after a confirmation per computer and session, always, or never; thumbnails never open them. `TrustedFileHosts` lists computers (`fileserver` or `\\fileserver`) that need no confirmation. `AllowUnencryptedDatabases` (default `false`) allows database servers on other computers without verified TLS; a label file cannot change it. `ApproverKeys` holds the public keys (Base64, ECDSA P-256) of the people who approve templates; only a policy sets it, a value in the user's file is ignored. The print API has the settings `Production.Api.CertificateFile`, `CertificateKeyFile`, `CertificateThumbprint`, `AllowUnencryptedLan` and `AllowedClients` (see [production](production.md)).
 

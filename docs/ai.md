@@ -34,13 +34,16 @@ other AI with a terminal and MCP); *Copy* puts it on the clipboard. The task nam
 `claude mcp add` command and the `.mcp.json` snippet for other clients, what to check afterwards (the server is connected
 and `plakette_status` answers), to set up the printer with Plakette's MCP tools (starting with `setup_guide`, see
 [Printer setup](#printer-setup)) and, as the first result – which is also the test print of `setup_guide` –, to create
-the ICT test label with `label_new` and `"testLabel": true` and show it with `label_preview`. Printing needs the user's explicit confirmation, as always. Nobody has to type a command themselves.
+the ICT test label with `label_new` and `"testLabel": true`, show it with `label_preview` and, after asking, save it
+with `label_save` (with the live connection also open it in the app with `live_open`), so the label ends up in Plakette.
+Printing needs the user's explicit confirmation, as always. Nobody has to type a command themselves.
 
 **The test label** (`label_new` with `testLabel: true`) is the same label as *Print test label* on the page *Printers*: the
 ICT Baden logo, a short line about Plakette, a QR code to the Plakette page of ICT Baden, the footer *Built with Plakette
 by ICT Baden* and the check parts (frame at the printable area, printer name, language, dpi, time, umlauts, Code 128),
-laid out for the size. Without a size it uses the loaded labels remembered for the printer ([Printer setup](#printer-setup);
-not for continuous media), otherwise the printer's default test format (50 × 25 mm on label printers, 62 mm
+laid out for the size. Without a size it uses – like the printer card – the loaded labels remembered for the printer
+([Printer setup](#printer-setup); with their media type, continuous media in its width with a fixed test length),
+otherwise the printer's default test format (50 × 25 mm on label printers, 62 mm
 continuous on Brother QL, 12 mm tape on Brother P-touch – `heightMm` is the tape width there –, A4 or Letter through the
 driver); any other size gets the nearest layout.
 
@@ -260,8 +263,9 @@ three steps with you. You do not have to open the settings of Plakette for this.
    *Printers* shows it under *Loaded labels* and lets you change or remove it; `printer_list` returns it as `loadedMedia`.
 4. **Test label and test print.** The assistant creates the ICT Baden test label with `label_new` and `testLabel: true`
    for the printer and, where known, the size of the loaded labels – the same label as *Print test label* on the printer
-   card – and shows it to you in the preview. On request it makes a personal label instead from details you give it,
-   with a QR code to ict-baden.de and the line *Built with Plakette · ICT Baden*. It prints only after you said yes –
+   card – and shows it to you in the preview. On request it makes a personal label instead from details you give it:
+   the same test label with the ICT Baden logo, the QR code to ict-baden.de and the footer, where only the text items
+   `Headline` and `Promo` carry your details. It prints only after you said yes –
    printing through the assistant needs `ai.allowPrint` ([Printing](#printing)).
 
 `printer_add` and `printer_media_set` change the settings file of the user (never the policies): they need the operator

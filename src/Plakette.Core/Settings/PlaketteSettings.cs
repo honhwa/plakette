@@ -440,6 +440,14 @@ public sealed record PlaketteSettings
 
     /// <summary>Beim Start nicht mehr nach der Ansicht fragen (Richtlinie <c>ui.hideViewModePrompt</c>).</summary>
     public bool HideViewModePrompt { get; init; }
+
+    // ===== Testetikett (hinten angefügt; ohne Eintrag gilt die Werbefassung wie bisher) =====
+
+    /// <summary>
+    /// Das Testetikett (Druckerkarte, KI-Assistent) wirbt für ICT Baden – Logo, Werbetext, QR-Code, Fußzeile (Richtlinie
+    /// <c>testLabel.branding</c>, Standard an); aus = neutrale Fassung nur mit den Prüfteilen.
+    /// </summary>
+    public bool TestLabelBranding { get; init; } = true;
 }
 
 /// <summary>Ansicht der Oberfläche: alle Funktionen oder nur das Wichtigste.</summary>

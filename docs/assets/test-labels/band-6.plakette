@@ -1,0 +1,40 @@
+{
+  "formatVersion": 2,
+  "labels": [
+    {
+      "setup": {
+        "widthMm": 64,
+        "heightMm": 6,
+        "media": "continuous"
+      },
+      "pages": [
+        {
+          "items": [
+            {
+              "type": "rectangle",
+              "id": "6a42f4e7",
+              "name": "Frame",
+              "x": 2.38,
+              "y": 1.11,
+              "widthMm": 59.31,
+              "heightMm": 3.72,
+              "thicknessMm": 0.3,
+              "rounding": 1
+            },
+            {
+              "type": "text",
+              "id": "90bd4077",
+              "x": 3.08,
+              "y": 1.83,
+              "content": "Plakette · ICT Baden",
+              "font": "graphic",
+              "fontHeightMm": 1.9,
+              "bold": true,
+              "boxWidthMm": 57.91
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

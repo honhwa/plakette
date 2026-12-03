@@ -33,7 +33,14 @@ public enum TestLabelDesign
 /// <param name="Language">Druckersprache.</param>
 /// <param name="Dpi">Auflösung, mit der gedruckt wird.</param>
 /// <param name="Time">Zeitpunkt des Drucks.</param>
-public sealed record TestLabelInfo(string PrinterName, PrinterLanguage Language, int Dpi, DateTimeOffset Time);
+public sealed record TestLabelInfo(string PrinterName, PrinterLanguage Language, int Dpi, DateTimeOffset Time)
+{
+    /// <summary>
+    /// Mit der Werbung für ICT Baden (Logo, Werbetext, QR-Code, Fußzeile; Einstellung bzw. Richtlinie
+    /// <c>testLabel.branding</c>, Standard an); false = die neutrale Fassung nur mit den Prüfteilen.
+    /// </summary>
+    public bool Branded { get; init; } = true;
+}
 
 /// <summary>
 /// Das Testetikett von Plakette (Spezifikation §9.3, erweitert um die Werbung für ICT Baden): je Größe ein eigenes Layout
@@ -41,7 +48,8 @@ public sealed record TestLabelInfo(string PrinterName, PrinterLanguage Language,
 /// Fußzeile „Built with Plakette …“, dazu die Prüfteile zur Fehlersuche: Rahmen am Druckbereich, Druckername, Sprache, dpi,
 /// Zeitpunkt, Umlaute und ein Code 128. Kleine Formate zeigen mindestens „Plakette · ICT Baden“. Der QR-Code wird im
 /// Druckraster gerendert und mit zxing-cpp gegengelesen; liest er sich nicht (oder passt er nicht mit 0,25 mm je Modul),
-/// entfällt er und das Layout wird ohne ihn gesetzt.
+/// entfällt er und das Layout wird ohne ihn gesetzt. QR-Code und Code 128 halten ihre Ruhezone ganz im Inhaltsbereich frei.
+/// Ist die Werbung abgeschaltet (<see cref="TestLabelInfo.Branded"/>), trägt das Etikett nur Rahmen und Prüfteile.
 /// </summary>
 public static class TestLabelDesigner
 {
@@ -50,6 +58,15 @@ public static class TestLabelDesigner
 
     /// <summary>Inhalt des Code 128: „TEST“ und dpi (ASCII, für jeden Leser), auf sehr schmalen Etiketten kürzer.</summary>
     public static string BarcodeContent(int dpi) => string.Create(CultureInfo.InvariantCulture, $"TEST-{dpi}");
+
+    /// <summary>
+    /// Name der Überschrift auf dem Etikett: der KI-Assistent ersetzt sie (und <see cref="PromoName"/>) für ein persönliches
+    /// Etikett durch die Angaben des Benutzers (<c>label_new</c> mit <c>testLabel</c>, dann <c>label_edit</c>).
+    /// </summary>
+    public const string HeadlineName = "Headline";
+
+    /// <summary>Name des Werbetexts auf dem Etikett (siehe <see cref="HeadlineName"/>).</summary>
+    public const string PromoName = "Promo";
 
     /// <summary>Der kurze Inhalt des Code 128 für schmale Etiketten, z. B. „T300“.</summary>
     public static string ShortBarcodeContent(int dpi) => string.Create(CultureInfo.InvariantCulture, $"T{dpi}");
@@ -139,6 +156,11 @@ public static class TestLabelDesigner
         };
         var content = area.Inset(inset + frame.ThicknessMm + pad);
         var items = new List<LabelItem> { frame };
+        if (!info.Branded)
+        {
+            items.AddRange(Neutral(design, c, content, t));
+            return items;
+        }
         items.AddRange(design switch
         {
             TestLabelDesign.Tape => Tape(c, content, t),
@@ -151,6 +173,27 @@ public static class TestLabelDesigner
             _ => Medium(c, content, t, withQr),
         });
         return items;
+    }
+
+    // ================= Ohne Werbung =================
+
+    /// <summary>
+    /// Die neutrale Fassung (Werbung abgeschaltet): nur die Prüfteile – Überschrift „Plakette-Testetikett“, Drucker, Sprache
+    /// und dpi, Zeitpunkt, Umlaute und Code 128, so viele wie passen; auf schmalem Band als Zeilen quer.
+    /// </summary>
+    private static List<LabelItem> Neutral(TestLabelDesign design, TestLabelComposer c, TestLabelArea area, Texts t)
+    {
+        if (design == TestLabelDesign.Tape)
+        {
+            List<(string Text, bool Bold)> lines = [(t.LanguageDpi + " · " + Umlauts, true), (t.Name, false), (PrinterStrings.Printers_TestLabel_Title, false)];
+            for (int count = lines.Count; count >= 1; count--)
+                if (Lines(c, lines.Take(count).ToList(), area.X, area.Y, area.Width, area.Height, 3.4, 1.5) is { } placed)
+                    return placed;
+            return [];
+        }
+        double font = design == TestLabelDesign.Sheet ? 5.6 : Math.Clamp(Math.Min(area.Height / 9, area.Width / 16), 1.6, 5);
+        // Schmale Formate: Zeilen dürfen umbrechen, damit Drucker, Sprache und dpi auch dort stehen
+        return Tech(c, area.X, area.Y, area.Width, area.Height, t, font, title: true, maxLines: area.Width < 40 ? 2 : 1);
     }
 
     // ================= Schmales Band =================
@@ -217,10 +260,11 @@ public static class TestLabelDesigner
         double left = area.X + logoWidth + 2, right = area.Right;
         if (withQr && c.Qr(area.Height) is { } qr)
         {
-            qr.Item.X = Math.Round(area.Right - qr.Side, 2);
+            // Die Ruhezone liegt ganz im Inhaltsbereich: Rahmen und Zeilen bleiben draußen
+            qr.Item.X = Math.Round(area.Right - qr.Side - qr.Quiet, 2);
             qr.Item.Y = Math.Round(area.Y + (area.Height - qr.Side) / 2, 2);
             items.Add(qr.Item);
-            right = area.Right - qr.Side - qr.Quiet;
+            right = area.Right - qr.Side - 2 * qr.Quiet - 0.3;
         }
         double width = right - left;
         // Unten der Code 128, darüber die Zeilen
@@ -243,6 +287,14 @@ public static class TestLabelDesigner
                     return [.. items, .. placed];
         }
         return items;
+    }
+
+    /// <summary>Gibt dem Text des Bausteins den Namen <paramref name="name"/> (für den KI-Assistenten); null bleibt null.</summary>
+    private static TestLabelBlock? Named(TestLabelBlock? block, string name)
+    {
+        if (block is not null)
+            foreach (var item in block.Items) item.Name = name;
+        return block;
     }
 
     private static double CodeQuiet(TestLabelComposer c, BarcodeItem item) => TestLabelComposer.CodeQuietModules * item.ModuleWidthDots / c.DotsPerMm;
@@ -286,7 +338,7 @@ public static class TestLabelDesigner
         {
             TestLabelComposer.LogoBlock(1, x, w, Math.Min(Math.Min(w * 0.9, 45), area.Height * 0.2 * TestLabelBrand.LogoAspect)),
             c.TextBlockAt(2, TestLabelBrand.ShortName, x, w, unit * 1.15, 1.2, bold: true, TextAlign.Center, maxLines: 3),
-            c.TextBlockAt(7, PrinterStrings.Printers_TestLabel_Headline, x, w, small, 1.3, bold: false, TextAlign.Center, maxLines: 2),
+            Named(c.TextBlockAt(7, PrinterStrings.Printers_TestLabel_Headline, x, w, small, 1.3, bold: false, TextAlign.Center, maxLines: 2), HeadlineName),
         };
         if (withQr && c.Qr(Math.Min(w, Math.Max(area.Height * 0.33, Math.Min(area.Height * 0.4, 12)))) is { } qr)
         {
@@ -325,10 +377,11 @@ public static class TestLabelDesigner
         double columnWidth = area.Width;
         if (withQr && c.Qr(Math.Min(top, area.Width * 0.42)) is { } qr)
         {
-            qr.Item.X = Math.Round(area.Right - qr.Side, 2);
-            qr.Item.Y = Math.Round(area.Y + Math.Max(0, (top - qr.Side) / 2), 2);
+            // Die Ruhezone liegt ganz im Inhaltsbereich (Qr lässt sie oben und unten frei): Rahmen und Texte bleiben draußen
+            qr.Item.X = Math.Round(area.Right - qr.Side - qr.Quiet, 2);
+            qr.Item.Y = Math.Round(area.Y + Math.Max(qr.Quiet, (top - qr.Side) / 2), 2);
             items.Add(qr.Item);
-            columnWidth = area.Width - qr.Side - qr.Quiet;
+            columnWidth = area.Width - qr.Side - 2 * qr.Quiet - 0.3;
         }
         double unit = Math.Clamp(top / 8, 1.6, 2.8);
         double x = area.X;
@@ -364,19 +417,23 @@ public static class TestLabelDesigner
         double columnWidth = area.Width;
         if (withQr && c.Qr(Math.Min(main * 0.8, area.Width * 0.3)) is { } qr)
         {
-            var caption = c.Text(TestLabelBrand.Domain, area.Right - qr.Side, 0, qr.Side, unit * 0.9, 1.4, bold: false, TextAlign.Center);
+            // Die Ruhezone liegt ganz im Inhaltsbereich: Rahmen, Adresse, Linie und Texte bleiben draußen
+            double qrX = area.Right - qr.Side - qr.Quiet;
+            var caption = c.Text(TestLabelBrand.Domain, qrX, 0, qr.Side, unit * 0.9, 1.4, bold: false, TextAlign.Center);
             double captionHeight = caption is null ? 0 : c.Measure(caption, TestLabelBrand.Domain).Height;
-            double block = qr.Side + (caption is null ? 0 : 0.6 + captionHeight);
-            double y = area.Y + Math.Max(0, (main - block) / 2);
-            qr.Item.X = Math.Round(area.Right - qr.Side, 2);
+            // Ohne Platz für die Adresse unter der Ruhezone nur der QR-Code
+            if (caption is not null && qr.Side + 2 * qr.Quiet + captionHeight > main + 1e-6) caption = null;
+            double block = qr.Side + (caption is null ? qr.Quiet : qr.Quiet + captionHeight);
+            double y = area.Y + Math.Max(qr.Quiet, (main - block + qr.Quiet) / 2);
+            qr.Item.X = Math.Round(qrX, 2);
             qr.Item.Y = Math.Round(y, 2);
             items.Add(qr.Item);
             if (caption is not null)
             {
-                caption.Y = Math.Round(y + qr.Side + 0.6, 2);
+                caption.Y = Math.Round(y + qr.Side + qr.Quiet, 2);
                 items.Add(caption);
             }
-            columnWidth = area.Width - qr.Side - qr.Quiet - 1;
+            columnWidth = area.Width - qr.Side - 2 * qr.Quiet - 0.5;
         }
         // Kopf: Logo und daneben Überschrift und Werbetext
         double logoHeight = Math.Min(main * 0.32, columnWidth * 0.4 / TestLabelBrand.LogoAspect);
@@ -422,6 +479,8 @@ public static class TestLabelDesigner
             double ha = c.Measure(a, head).Height, hb = c.Measure(b, promo).Height, gap = body * scale * 0.35;
             if (ha + gap + hb > room + 1e-6) continue;
             double top = y + Math.Max(0, (logoHeight - (ha + gap + hb)) / 2);
+            a.Name = HeadlineName;
+            b.Name = PromoName;
             a.Y = Math.Round(top, 2);
             b.Y = Math.Round(top + ha + gap, 2);
             items.Add(a);
@@ -430,19 +489,23 @@ public static class TestLabelDesigner
         }
         // Nur die Überschrift, wenn für beide kein Platz ist
         var only = c.Text(head, textX, y, textWidth, headline, 1.4, bold: true, maxLines: 2);
-        if (only is not null) items.Add(only);
+        if (only is not null)
+        {
+            only.Name = HeadlineName;
+            items.Add(only);
+        }
         return logoHeight;
     }
 
     /// <summary>Die Prüfteile untereinander (Drucker, Sprache und dpi, Umlaute, Zeitpunkt, Code 128), so viele wie passen.</summary>
     private static List<LabelItem> Tech(TestLabelComposer c, double x, double y, double width, double height, Texts t, double font, bool title,
-        bool compact = false)
+        bool compact = false, int maxLines = 1)
     {
         // So groß wie möglich (bis 130 %), solange alle Teile passen; sonst entfallen die unwichtigsten
         for (double scale = 1.3; ; scale -= 0.05)
         {
             bool last = scale < 0.75;
-            var blocks = TechBlocks(c, x, width, t, font * scale, title, compact);
+            var blocks = TechBlocks(c, x, width, t, font * scale, title, compact, maxLines);
             double gap = font * scale * 0.3;
             var present = blocks.OfType<TestLabelBlock>().ToList();
             double needed = present.Sum(b => b.Height) + gap * Math.Max(0, present.Count - 1);
@@ -458,22 +521,27 @@ public static class TestLabelDesigner
         }
     }
 
-    /// <summary>Die Bausteine der Prüfteile in der Schrifthöhe <paramref name="font"/>.</summary>
-    private static List<TestLabelBlock?> TechBlocks(TestLabelComposer c, double x, double width, Texts t, double font, bool title, bool compact)
+    /// <summary>
+    /// Die Bausteine der Prüfteile in der Schrifthöhe <paramref name="font"/>; mit <paramref name="maxLines"/> über 1 dürfen
+    /// die Zeilen umbrechen, und statt der zu langen Zeile mit Sprache und dpi steht die kurze.
+    /// </summary>
+    private static List<TestLabelBlock?> TechBlocks(TestLabelComposer c, double x, double width, Texts t, double font, bool title, bool compact, int maxLines = 1)
     {
         double min = Math.Min(font, 1.4);
         // Knapp: Zeitpunkt und Umlaute in einer Zeile (passt sie nicht, nur die Umlaute)
         var printedAndChars = t.PrintedLine + " · " + Umlauts;
         return
         [
-            title ? c.TextBlockAt(7, PrinterStrings.Printers_TestLabel_Title, x, width, font * 1.15, min, bold: true) : null,
-            c.TextBlockAt(2, t.PrinterLine, x, width, font, min, bold: false),
-            c.TextBlockAt(1, t.LanguageLine, x, width, font, min, bold: false),
-            compact ? null : c.TextBlockAt(6, t.PrintedLine, x, width, font, min, bold: false),
+            title ? c.TextBlockAt(7, PrinterStrings.Printers_TestLabel_Title, x, width, font * 1.15, min, bold: true, maxLines: maxLines) : null,
+            c.TextBlockAt(2, t.PrinterLine, x, width, font, min, bold: false, maxLines: maxLines),
+            c.TextBlockAt(1, t.LanguageLine, x, width, font, min, bold: false, maxLines: maxLines)
+                ?? (maxLines > 1 ? c.TextBlockAt(1, t.LanguageDpi, x, width, font, min, bold: false, maxLines: maxLines) : null),
+            compact ? null : c.TextBlockAt(6, t.PrintedLine, x, width, font, min, bold: false, maxLines: maxLines),
             compact
                 ? c.TextBlockAt(4, printedAndChars, x, width, font, min, bold: false) ?? c.TextBlockAt(4, t.CharactersLine, x, width, font, min, bold: false)
                 : c.TextBlockAt(4, t.CharactersLine, x, width, font, min, bold: false),
-            c.CodeBlock(3, BarcodeContent(t.Dpi), x, width, Math.Clamp(font * 2.6, 4, 15), humanReadable: font >= 2.4, center: false),
+            c.CodeBlock(3, BarcodeContent(t.Dpi), x, width, Math.Clamp(font * 2.6, 4, 15), humanReadable: font >= 2.4, center: false)
+                ?? c.CodeBlock(3, ShortBarcodeContent(t.Dpi), x, width, Math.Clamp(font * 2.6, 4, 15), humanReadable: font >= 2.4, center: false),
         ];
     }
 
@@ -493,8 +561,8 @@ public static class TestLabelDesigner
         {
             double font = unit * 0.95, tight = unit * 0.35;
             TestLabelBlock? Promo(bool body) => TestLabelComposer.Group(4, unit * 0.6,
-                c.TextBlockAt(0, PrinterStrings.Printers_TestLabel_Headline, x, w, unit * 1.9, 2, bold: true, TextAlign.Center, maxLines: 2),
-                body ? c.TextBlockAt(0, PrinterStrings.Printers_TestLabel_Promo, x + w * 0.05, w * 0.9, unit * 1.1, 1.6, bold: false, TextAlign.Center, maxLines: 3) : null);
+                Named(c.TextBlockAt(0, PrinterStrings.Printers_TestLabel_Headline, x, w, unit * 1.9, 2, bold: true, TextAlign.Center, maxLines: 2), HeadlineName),
+                body ? Named(c.TextBlockAt(0, PrinterStrings.Printers_TestLabel_Promo, x + w * 0.05, w * 0.9, unit * 1.1, 1.6, bold: false, TextAlign.Center, maxLines: 3), PromoName) : null);
             TestLabelBlock? Tech(int level) => TestLabelComposer.Group(5, tight,
                 level >= 2 ? c.TextBlockAt(0, PrinterStrings.Printers_TestLabel_Title, x, w, font * 1.1, 1.6, bold: true, TextAlign.Center) : null,
                 level >= 1 ? c.TextBlockAt(0, t.PrinterLine, x, w, font, 1.4, bold: false, TextAlign.Center, maxLines: 2) : null,
@@ -511,7 +579,8 @@ public static class TestLabelDesigner
                     c.TextBlockAt(0, TestLabelBrand.Domain, x, w, unit, 1.6, bold: false, TextAlign.Center)));
             }
             blocks.Add(Tech(2) is { } tech ? new TestLabelBlock(tech.Priority, tech.Height, tech.Items) { Fallback = Tech(1) is { } less ? new TestLabelBlock(less.Priority, less.Height, less.Items) { Fallback = Tech(0) } : null } : null);
-            blocks.Add(c.CodeBlock(3, BarcodeContent(t.Dpi), x, w, Math.Clamp(unit * 2.4, 6, 12), humanReadable: true));
+            blocks.Add(c.CodeBlock(3, BarcodeContent(t.Dpi), x, w, Math.Clamp(unit * 2.4, 6, 12), humanReadable: true)
+                ?? c.CodeBlock(3, ShortBarcodeContent(t.Dpi), x, w, Math.Clamp(unit * 2.4, 6, 12), humanReadable: true));
             items.AddRange(TestLabelComposer.Stack(blocks, area.Y, main, unit * 0.8, unit * 2.5));
             return items;
         }
@@ -521,18 +590,22 @@ public static class TestLabelDesigner
         double techX = x;
         if (withQr && c.Qr(Math.Min(rowHeight, w * 0.45)) is { } square)
         {
-            var caption = c.Text(TestLabelBrand.Domain, x, 0, square.Side, unit * 0.9, 1.4, bold: false, TextAlign.Center);
-            double captionHeight = caption is null ? 0 : c.Measure(caption, TestLabelBrand.Domain).Height + 0.6;
-            double qrTop = rowTop + Math.Max(0, (rowHeight - square.Side - captionHeight) / 2);
-            square.Item.X = Math.Round(x, 2);
+            // Die Ruhezone liegt ganz im Inhaltsbereich: Rahmen, Kopf, Adresse und Prüfteile bleiben draußen
+            double qrX = x + square.Quiet;
+            var caption = c.Text(TestLabelBrand.Domain, qrX, 0, square.Side, unit * 0.9, 1.4, bold: false, TextAlign.Center);
+            double captionHeight = caption is null ? 0 : c.Measure(caption, TestLabelBrand.Domain).Height;
+            if (caption is not null && square.Side + 2 * square.Quiet + captionHeight > rowHeight + 1e-6) caption = null;
+            double block = square.Side + square.Quiet + captionHeight;
+            double qrTop = rowTop + Math.Max(square.Quiet, (rowHeight - block + square.Quiet) / 2);
+            square.Item.X = Math.Round(qrX, 2);
             square.Item.Y = Math.Round(qrTop, 2);
             items.Add(square.Item);
             if (caption is not null)
             {
-                caption.Y = Math.Round(qrTop + square.Side + 0.6, 2);
+                caption.Y = Math.Round(qrTop + square.Side + square.Quiet, 2);
                 items.Add(caption);
             }
-            techX = x + square.Side + square.Quiet + unit;
+            techX = x + square.Side + 2 * square.Quiet + unit;
         }
         items.AddRange(Tech(c, techX, rowTop, x + w - techX, rowHeight, t, unit * 0.95, title: true));
         return items;
@@ -559,16 +632,17 @@ public static class TestLabelDesigner
         double techX = x, qrHeight = 0;
         if (withQr && c.Qr(Math.Min(80, w * 0.4)) is { } qr)
         {
-            qr.Item.X = Math.Round(x, 2);
-            qr.Item.Y = 0;
+            // Die Ruhezone bleibt frei: Adresse darunter, Prüfteile rechts daneben
+            qr.Item.X = Math.Round(x + qr.Quiet, 2);
+            qr.Item.Y = Math.Round(qr.Quiet, 2);
             row.Add(qr.Item);
-            qrHeight = qr.Side;
-            if (c.Text(TestLabelBrand.Domain, x, qr.Side + 3, qr.Side, 5.5, 3, bold: false, TextAlign.Center) is { } caption)
+            qrHeight = qr.Side + 2 * qr.Quiet;
+            if (c.Text(TestLabelBrand.Domain, x + qr.Quiet, qr.Side + 2 * qr.Quiet, qr.Side, 5.5, 3, bold: false, TextAlign.Center) is { } caption)
             {
                 row.Add(caption);
                 qrHeight = c.Measure(caption, TestLabelBrand.Domain).Bottom;
             }
-            techX = x + qr.Side + qr.Quiet + 12;
+            techX = x + qr.Side + 2 * qr.Quiet + 12;
         }
         double techWidth = x + w - techX;
         var tech = TestLabelComposer.Group(1, 4.5,

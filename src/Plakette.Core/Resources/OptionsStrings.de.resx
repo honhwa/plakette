@@ -1154,4 +1154,10 @@ Die Seite Info zeigt Version, Lizenzen und geladene Module. Technischer Support 
   <data name="Options_Search_Synonyms" xml:space="preserve">
     <value>Raster, Gitter, Fangen; Ordner, Verzeichnis, Pfad; Sprache, Übersetzung; Einheit, Millimeter, Zoll; Drucker, Warteschlange, Gerät; KI, Assistent, Claude, MCP; dunkel, Design, Darstellung, Farbe; Start, starten, beim Start; Richtlinie, gesperrt, Organisation; Datenbank, Datenquelle; Aktualisierung, Update, Version</value>
   </data>
+  <data name="Options_Field_TestLabelBranding" xml:space="preserve">
+    <value>Werbung auf dem Testetikett</value>
+  </data>
+  <data name="Options_Desc_TestLabelBranding" xml:space="preserve">
+    <value>Das Testetikett der Druckerkarte und des KI-Assistenten zeigt Logo, kurzen Text, QR-Code und Fußzeile von ICT Baden. Aus: neutrales Testetikett nur mit Rahmen und Prüfteilen.</value>
+  </data>
 </root>

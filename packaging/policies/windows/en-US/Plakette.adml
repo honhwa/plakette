@@ -108,6 +108,7 @@
       <string id="ApproverKeys">Approval keys (trust anchors)</string>
       <string id="ApproverKeys_Help">Comma-separated public keys (Base64, ECDSA P-256) of the approvers, created with “approval-key create”. With keys set, only approvals signed with one of them count for the approval lock (production.approverKeys). Computer policy only; a value in the user’s settings is never used.</string>
       <string id="Supported03">Plakette 1.0 or later</string>
+      <string id="Supported12">Plakette 1.2 or later</string>
       <string id="Cat_Ai">AI assistants</string>
       <string id="AiEnabled">AI assistants (MCP)</string>
       <string id="AiEnabled_Help">Enabled or not configured: AI assistants such as Claude Code may operate Plakette through its MCP server (Plakette.exe mcp), within the other AI policies (ai.enabled, on by default). Disabled: every AI tool answers “switched off by the organisation”, and the app accepts no live connection. These switches are guard rails, not a security boundary: an assistant that can run programs can also call the command line.</string>
@@ -123,6 +124,8 @@
       <string id="AiMaxQuantity_Help">Highest number of labels (quantity × copies; for a label with a record, the labels of that record × copies) one print through an AI assistant may produce, 1 to 1,000,000 (ai.maxQuantity, default 10). Larger jobs are refused; printing more is only possible in the app.</string>
       <string id="AiLive">AI assistants: live connection to the app</string>
       <string id="AiLive_Help">Enabled: the running app accepts connections of AI assistants of the same user after a consent per session (ai.live). Disabled or not configured: no live connection.</string>
+      <string id="TestLabelBranding">ICT Baden promotion on the test label</string>
+      <string id="TestLabelBranding_Help">Enabled or not configured: the test label (printer card, AI assistant) shows the ICT Baden logo, promotional text, QR code and footer. Disabled: a neutral version with only the frame and the check parts (testLabel.branding).</string>
     </stringTable>
     <presentationTable>
       <presentation id="UpdateFeedUrl"><textBox refId="UpdateFeedUrl"><label>Value</label></textBox></presentation>

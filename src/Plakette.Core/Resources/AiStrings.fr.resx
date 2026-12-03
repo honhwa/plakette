@@ -171,7 +171,8 @@
 2. Vérifier : recharger les serveurs MCP ; « plakette » doit être connecté et l’outil « plakette_status » doit répondre. En cas d’échec, afficher le message d’erreur et ne rien modifier d’autre.
 3. Configurer les imprimantes avec les outils MCP de Plakette : appeler d’abord « setup_guide » et suivre ses étapes – rechercher et ajouter les imprimantes, déterminer les étiquettes chargées ; « printer_list » indique les imprimantes que Plakette connaît.
 4. Premier résultat – c’est aussi l’impression de test de « setup_guide » : créer l’étiquette de test ICT avec « label_new » et "testLabel": true (avec le "printerId" de mon imprimante, s’il y en a une) et l’afficher avec « label_preview ».
-5. N’imprimer qu’après ma confirmation explicite. Ne pas mettre de mots de passe dans les fichiers de configuration. Ce que l’IA peut faire se règle dans Plakette sous Paramètres › Assistants IA.</value>
+5. Me demander si je veux garder l’étiquette ; après mon oui, l’enregistrer avec « label_save » (dans un dossier où Plakette peut écrire, par exemple mon dossier d’étiquettes) et, avec la connexion en direct, l’ouvrir dans Plakette avec « live_open » – ainsi l’étiquette ICT se trouve à la fin dans Plakette.
+6. N’imprimer qu’après ma confirmation explicite. Ne pas mettre de mots de passe dans les fichiers de configuration. Ce que l’IA peut faire se règle dans Plakette sous Paramètres › Assistants IA.</value>
   </data>
   <data name="Ai_Setup_Locked" xml:space="preserve">
     <value>Les imprimantes sont définies par une stratégie de votre organisation ; un assistant IA ne peut pas les modifier.</value>

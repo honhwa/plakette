@@ -43,8 +43,9 @@ public sealed class AutomationSettingsTests : IDisposable
         var names = typeof(PlaketteSettings).GetProperties().Select(p => p.Name).ToList();
         int start = names.IndexOf(Properties[0]);
         Assert.Equal(Properties, names.Skip(start).Take(Properties.Length));
-        // Dahinter nur, was später hinten angefügt wurde (einfache Ansicht)
-        Assert.Equal([nameof(PlaketteSettings.ViewMode), nameof(PlaketteSettings.HideViewModePrompt)], names.Skip(start + Properties.Length));
+        // Dahinter nur, was später hinten angefügt wurde (einfache Ansicht, Werbung auf dem Testetikett)
+        Assert.Equal([nameof(PlaketteSettings.ViewMode), nameof(PlaketteSettings.HideViewModePrompt), nameof(PlaketteSettings.TestLabelBranding)],
+            names.Skip(start + Properties.Length));
     }
 
     [Theory]

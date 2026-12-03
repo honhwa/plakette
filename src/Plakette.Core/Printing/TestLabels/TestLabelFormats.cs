@@ -47,7 +47,7 @@ public static class TestLabelFormats
             case PrinterLanguage.BrotherQl:
                 // Runde Etiketten und das 12-mm-Band nicht: zu schmal für einen lesbaren Kurznamen
                 return [.. BrotherQlMedia.All.Where(m => !m.Round && m.NominalWidthMm >= 15).Select(m => new TestLabelFormat(QlKey(m), m.DisplayName, m.NominalWidthMm,
-                    m.DieCut ? m.NominalLengthMm : QlContinuousLength(m.NominalWidthMm), m.DieCut ? MediaType.Gap : MediaType.Continuous))];
+                    m.DieCut ? m.NominalLengthMm : ContinuousLength(m.NominalWidthMm), m.DieCut ? MediaType.Gap : MediaType.Continuous))];
         }
         var list = new List<TestLabelFormat>();
         if (printer.Language == PrinterLanguage.Raster)
@@ -89,9 +89,66 @@ public static class TestLabelFormats
         return all.FirstOrDefault(f => f.Key == key) ?? all[0];
     }
 
-    /// <summary>Das Format mit der Kennung <paramref name="key"/> für <paramref name="printer"/>; ohne passendes das <see cref="Default"/>.</summary>
-    public static TestLabelFormat Resolve(PrinterDefinition printer, string? key) =>
-        For(printer).FirstOrDefault(f => f.Key.Equals(key, StringComparison.OrdinalIgnoreCase)) ?? Default(printer);
+    /// <summary>
+    /// Das Format mit der Kennung <paramref name="key"/> für <paramref name="printer"/> (<see cref="LoadedKey"/> = die gemerkte
+    /// geladene Rolle, <see cref="Loaded"/>); ohne passendes das <see cref="Default"/>.
+    /// </summary>
+    public static TestLabelFormat Resolve(PrinterDefinition printer, string? key)
+    {
+        if (string.Equals(key, LoadedKey, StringComparison.OrdinalIgnoreCase) && Loaded(printer) is { } loaded) return loaded;
+        return For(printer).FirstOrDefault(f => f.Key.Equals(key, StringComparison.OrdinalIgnoreCase)) ?? Default(printer);
+    }
+
+    /// <summary>Kennung für das Format der gemerkten geladenen Rolle des Druckers (<see cref="Loaded"/>).</summary>
+    public const string LoadedKey = "loaded";
+
+    /// <summary>
+    /// Das Format, mit dem das Testetikett ohne andere Wahl gedruckt wird: die gemerkte geladene Rolle (<see cref="Loaded"/>),
+    /// sonst das <see cref="Default"/>. Die Druckerkarte und der KI-Assistent nehmen beide dieses Format.
+    /// </summary>
+    public static TestLabelFormat Preferred(PrinterDefinition printer) => Loaded(printer) ?? Default(printer);
+
+    /// <summary>
+    /// Das Format der gemerkten geladenen Rolle von <paramref name="printer"/> (<see cref="PrinterDefinition.LoadedMedia"/>,
+    /// siehe <see cref="ForSize"/>): bei Brother P-touch das Band dieser Breite, bei Endlosmaterial das Endlosformat dieser
+    /// Breite, sonst Breite × Länge mit der Materialart der Rolle. null, wenn keine Rolle gemerkt ist oder ihre Maße nicht
+    /// reichen (ohne Breite; Einzeletiketten ohne Länge).
+    /// </summary>
+    public static TestLabelFormat? Loaded(PrinterDefinition printer)
+    {
+        ArgumentNullException.ThrowIfNull(printer);
+        if (printer.LoadedMedia is not { WidthMm: { } width } loaded) return null;
+        if (printer.Language == PrinterLanguage.BrotherPt) return ForSize(printer, width, width);
+        if (loaded.Media == MediaType.Continuous) return ForSize(printer, width, null, MediaType.Continuous);
+        return loaded.LengthMm is { } length ? ForSize(printer, width, length, loaded.Media ?? MediaType.Gap) : null;
+    }
+
+    /// <summary>
+    /// Das Format für Material von <paramref name="widthMm"/> × <paramref name="heightMm"/> mm der Art
+    /// <paramref name="media"/>: das passende aus der Liste (<see cref="For"/>) mit dieser Materialart (bei Brother QL das
+    /// Medium der Tabelle), sonst ein eigenes (<see cref="Custom"/>). Endlosmaterial ohne Länge (<paramref name="heightMm"/>
+    /// null): das Endlosformat dieser Breite aus der Liste (Brother-QL-Endlosband, Belegrolle), sonst Endlos dieser Breite mit
+    /// fester Länge für das Testetikett. Brother P-touch: das Band der Breite <paramref name="heightMm"/> (ohne Höhe
+    /// <paramref name="widthMm"/>).
+    /// </summary>
+    public static TestLabelFormat ForSize(PrinterDefinition printer, double widthMm, double? heightMm, MediaType media = MediaType.Gap)
+    {
+        ArgumentNullException.ThrowIfNull(printer);
+        if (printer.Language == PrinterLanguage.BrotherPt) return Resolve(printer, TapeKey(heightMm ?? widthMm));
+        var all = For(printer);
+        bool continuous = media == MediaType.Continuous || heightMm is null;
+        if (heightMm is null)
+            return all.FirstOrDefault(f => f.Media == MediaType.Continuous && Math.Abs(f.WidthMm - widthMm) < 0.5)
+                ?? ContinuousFormat(widthMm, ContinuousLength(widthMm));
+        if (all.FirstOrDefault(f => (f.Media == MediaType.Continuous) == continuous && Math.Abs(f.WidthMm - widthMm) < 0.5 && Math.Abs(f.HeightMm - heightMm.Value) < 0.5) is { } match)
+            return printer.Language == PrinterLanguage.BrotherQl ? match : match with { Media = media };
+        return continuous ? ContinuousFormat(widthMm, heightMm.Value) : Custom(widthMm, heightMm.Value, media);
+    }
+
+    /// <summary>Ein eigenes Endlosformat der Breite <paramref name="widthMm"/> mit der Länge <paramref name="lengthMm"/> für das Testetikett.</summary>
+    private static TestLabelFormat ContinuousFormat(double widthMm, double lengthMm) =>
+        new("custom", string.Format(CultureInfo.CurrentCulture, PrinterUxStrings.PrinterUx_Format_Continuous, TestLabelComposer.Mm(widthMm) + " mm"),
+            widthMm, lengthMm, MediaType.Continuous);
 
     /// <summary>Das Format für ein Band von <paramref name="tapeMm"/> mm (Brother P-touch; ohne passendes das 12-mm-Band).</summary>
     public static string TapeKey(double tapeMm) => "tape-" + BrotherPtMedia.TestLabelTape(tapeMm).NominalMm.ToString(CultureInfo.InvariantCulture);
@@ -110,9 +167,10 @@ public static class TestLabelFormats
     /// <summary>
     /// Das Testetikett für <paramref name="printer"/> zum Zeitpunkt <paramref name="now"/> im Format
     /// <paramref name="format"/> (null = <see cref="Default"/>). Bei Brother P-touch und QL liegt der Inhalt im Druckbereich
-    /// des Mediums und wird im Raster des Kopfs (180 bzw. 300 dpi) gemessen.
+    /// des Mediums und wird im Raster des Kopfs (180 bzw. 300 dpi) gemessen. <paramref name="branded"/> = false (Einstellung
+    /// <c>TestLabelBranding</c> aus) setzt die neutrale Fassung ohne Logo, Werbetext und QR-Code.
     /// </summary>
-    public static LabelDocument Create(PrinterDefinition printer, DateTimeOffset now, TestLabelFormat? format = null)
+    public static LabelDocument Create(PrinterDefinition printer, DateTimeOffset now, TestLabelFormat? format = null, bool branded = true)
     {
         ArgumentNullException.ThrowIfNull(printer);
         format ??= Default(printer);
@@ -128,7 +186,7 @@ public static class TestLabelFormats
                 var pitch = BrotherPtLanguage.Info.Pitch(dpi);
                 var (left, top, right, bottom) = tape.DesignWindow(LabelLayout.Dots(setup.WidthMm, pitch), LabelLayout.Dots(setup.HeightMm, pitch), 0, 0, false);
                 var area = Clip(new TestLabelArea(left / pitch.DotsPerMm, top / pitch.DotsPerMm, (right - left) / pitch.DotsPerMm, (bottom - top) / pitch.DotsPerMm), setup);
-                return TestLabelDesigner.Create(setup, area, pitch, new TestLabelInfo(printer.Name, language, BrotherPtMedia.Dpi, now));
+                return TestLabelDesigner.Create(setup, area, pitch, new TestLabelInfo(printer.Name, language, BrotherPtMedia.Dpi, now) { Branded = branded });
             }
             case PrinterLanguage.BrotherQl:
             {
@@ -141,7 +199,7 @@ public static class TestLabelFormats
                     var (left, top, right, bottom) = medium.DesignWindow(LabelLayout.Dots(setup.WidthMm, pitch), LabelLayout.Dots(setup.HeightMm, pitch), 0, 0, false);
                     area = Clip(new TestLabelArea(left / pitch.DotsPerMm, top / pitch.DotsPerMm, (right - left) / pitch.DotsPerMm, (bottom - top) / pitch.DotsPerMm), setup);
                 }
-                return TestLabelDesigner.Create(setup, area, pitch, new TestLabelInfo(printer.Name, language, BrotherQlMedia.Dpi, now));
+                return TestLabelDesigner.Create(setup, area, pitch, new TestLabelInfo(printer.Name, language, BrotherQlMedia.Dpi, now) { Branded = branded });
             }
             default:
             {
@@ -151,7 +209,7 @@ public static class TestLabelFormats
                 // Bogen über den Treiber: der Rand, den Bürodrucker gewöhnlich nicht bedrucken
                 if (TestLabelDesigner.Choose(area.Width, area.Height) == TestLabelDesign.Sheet) area = area.Inset(SheetMarginMm);
                 var pitch = PrinterLanguageCatalog.Pitch(language, dpi);
-                return TestLabelDesigner.Create(setup, area, pitch, new TestLabelInfo(printer.Name, language, dpi, now));
+                return TestLabelDesigner.Create(setup, area, pitch, new TestLabelInfo(printer.Name, language, dpi, now) { Branded = branded });
             }
         }
     }
@@ -159,8 +217,8 @@ public static class TestLabelFormats
     /// <summary>Rand eines Bogens in mm, den der Rahmen des Testetiketts frei lässt (übliche Druckränder von Bürodruckern).</summary>
     public const double SheetMarginMm = 5;
 
-    /// <summary>Länge eines Testetiketts auf Brother-QL-Endlosband dieser Breite in mm.</summary>
-    private static double QlContinuousLength(double width) => width >= 50 ? 50 : width >= 25 ? 90 : 40;
+    /// <summary>Länge eines Testetiketts auf Endlosmaterial dieser Breite in mm (Brother QL und eigene Endlosrollen).</summary>
+    private static double ContinuousLength(double width) => width >= 50 ? 50 : width >= 25 ? 90 : 40;
 
     private static string QlKey(QlMedium medium) => medium.DieCut
         ? string.Create(CultureInfo.InvariantCulture, $"ql-{medium.NominalWidthMm}x{medium.NominalLengthMm}")

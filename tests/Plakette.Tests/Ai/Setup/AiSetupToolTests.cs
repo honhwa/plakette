@@ -230,10 +230,17 @@ public sealed class AiSetupToolTests
             var sized = await host.OkAsync("label_new", new { testLabel = true, printerId = "datei", widthMm = 50, heightMm = 25 });
             Assert.Equal(50.0, (double)sized["outline"]!["labels"]![0]!["widthMm"]!);
 
-            // Endlosmaterial (ohne Länge): das Vorgabeformat des Druckers
+            // Endlosmaterial (ohne Länge gemerkt): in der Breite der Rolle mit fester Länge, wie auf der Druckerkarte
             host.WriteSettings(new PlaketteSettings { Printers = [printer with { LoadedMedia = new LoadedMedia { WidthMm = 100, Media = MediaType.Continuous } }] });
             var continuous = await host.OkAsync("label_new", new { testLabel = true, printerId = "datei" });
-            Assert.Equal((50.0, 25.0), ((double)continuous["outline"]!["labels"]![0]!["widthMm"]!, (double)continuous["outline"]!["labels"]![0]!["heightMm"]!));
+            Assert.Equal((100.0, 50.0), ((double)continuous["outline"]!["labels"]![0]!["widthMm"]!, (double)continuous["outline"]!["labels"]![0]!["heightMm"]!));
+
+            // Werbung abgeschaltet: neutrales Testetikett ohne Logo und QR-Code
+            host.WriteSettings(new PlaketteSettings { Printers = [printer], TestLabelBranding = false });
+            var neutral = await host.OkAsync("label_new", new { testLabel = true, printerId = "datei" });
+            var items = neutral["outline"]!["labels"]![0]!["pages"]![0]!["items"]!.AsArray();
+            Assert.DoesNotContain(items, i => (string?)i!["type"] == "image");
+            Assert.DoesNotContain(items, i => (string?)i!["name"] == "QR");
         }
     }
 

@@ -136,6 +136,8 @@ public sealed class SettingsLayers
         // Einfache Ansicht der Oberfläche
         ["ui.viewMode"] = nameof(PlaketteSettings.ViewMode),
         ["ui.hideViewModePrompt"] = nameof(PlaketteSettings.HideViewModePrompt),
+        // Werbung für ICT Baden auf dem Testetikett
+        ["testLabel.branding"] = nameof(PlaketteSettings.TestLabelBranding),
     };
 
     private readonly JsonObject _policies;

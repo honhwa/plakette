@@ -10,16 +10,20 @@ using SkiaSharp;
 namespace Plakette.UI.Printers;
 
 /// <summary>
-/// Teil von <c>--screenshots</c>: das Testetikett je Gestaltung und gängigem Format als PNG (<c>testetikett-&lt;format&gt;.png</c>),
+/// Teil von <c>--screenshots</c>: das Testetikett für jedes Format der Auswahl als PNG (<c>testetikett-&lt;format&gt;.png</c>),
 /// gerendert wie gedruckt – im Punktraster der Druckersprache, 1 Bit mit fester Schwelle –, vergrößert in ganzen Pixeln und mit
-/// grauem Rand, damit die Kante des Etiketts zu sehen ist. Nur Demo-Drucker, nichts wird gesendet.
+/// grauem Rand, damit die Kante des Etiketts zu sehen ist, dazu als Vorlage (<c>testetikett-&lt;format&gt;.plakette</c>) und
+/// einmal die neutrale Fassung ohne Werbung (<c>-neutral</c>). Nur Demo-Drucker, nichts wird gesendet.
 /// </summary>
 internal static class TestLabelScreenshots
 {
     /// <summary>Fester Zeitpunkt, damit die Bilder auf jedem Rechner gleich sind.</summary>
     private static readonly DateTimeOffset s_time = new(2026, 12, 3, 9, 30, 0, TimeSpan.FromHours(1));
 
-    /// <summary>Die gezeigten Drucker und Formate: Etiketten (ZPL, 203 dpi), Bänder (P-touch), Rollen (QL), Bogen (Raster).</summary>
+    /// <summary>
+    /// Die gezeigten Drucker und Formate: alle Etiketten (ZPL, 203 dpi), Bänder (P-touch), die gängigen Rollen (QL), Belegrollen
+    /// (CPCL) und Bogen (Raster).
+    /// </summary>
     internal static IReadOnlyList<(string Name, PrinterDefinition Printer, string Format)> Shots
     {
         get
@@ -29,22 +33,17 @@ internal static class TestLabelScreenshots
             var pt = new PrinterDefinition("shot-pt", name, PrinterKind.File, "demo.bin") { Language = PrinterLanguage.BrotherPt };
             var ql = new PrinterDefinition("shot-ql", name, PrinterKind.File, "demo.bin", 300) { Language = PrinterLanguage.BrotherQl };
             var sheet = new PrinterDefinition("shot-sheet", name, PrinterKind.File, "demo.pdf", 300) { Language = PrinterLanguage.Raster };
-            return
-            [
-                ("band-12", pt, TestLabelFormats.TapeKey(12)),
-                ("band-24", pt, TestLabelFormats.TapeKey(24)),
-                ("ql-29x90", ql, "ql-29x90"),
-                ("ql-62", ql, "ql-62"),
-                ("25x25", zpl, "25x25"),
-                ("38x25", zpl, "38x25"),
-                ("50x25", zpl, "50x25"),
-                ("57x32", zpl, "57x32"),
-                ("76x51", zpl, "76x51"),
-                ("100x50", zpl, "100x50"),
-                ("100x100", zpl, "100x100"),
-                ("100x150", zpl, "100x150"),
-                ("a4", sheet, "a4"),
-            ];
+            var mobile = new PrinterDefinition("shot-cpcl", name, PrinterKind.File, "demo.cpcl", 203) { Language = PrinterLanguage.Cpcl };
+            var list = new List<(string, PrinterDefinition, string)>();
+            // Alle Bänder, die gängigen Rollen des QL, alle Etikettengrößen, die Belegrollen und die Bogen
+            foreach (var format in TestLabelFormats.For(pt)) list.Add(("band-" + format.Key["tape-".Length..], pt, format.Key));
+            foreach (var key in new[] { "ql-17x54", "ql-29x90", "ql-62", "ql-62x29", "ql-62x100" })
+                if (TestLabelFormats.For(ql).Any(f => f.Key == key)) list.Add((key, ql, key));
+            foreach (var format in TestLabelFormats.For(zpl)) list.Add((format.Key == "105x148" ? "a6" : format.Key, zpl, format.Key));
+            foreach (var format in TestLabelFormats.For(mobile).Where(f => f.Media == MediaType.Continuous)) list.Add((format.Key, mobile, format.Key));
+            list.Add(("a4", sheet, "a4"));
+            list.Add(("letter", sheet, "letter"));
+            return list;
         }
     }
 
@@ -58,9 +57,15 @@ internal static class TestLabelScreenshots
             var document = TestLabelFormats.Create(printer, s_time, TestLabelFormats.Resolve(printer, format));
             using var png = Render(document, printer.Language);
             File.WriteAllBytes(Path.Combine(folder, $"testetikett-{name}.png"), png.ToArray());
+            Core.Format.LabelFile.Save(document, Path.Combine(folder, $"testetikett-{name}.plakette"));
             written++;
         }
-        return written;
+        // Die neutrale Fassung (Einstellung TestLabelBranding aus) an einem Beispiel
+        var neutralPrinter = Shots.First(s => s.Name == "100x50").Printer;
+        var neutral = TestLabelFormats.Create(neutralPrinter, s_time, TestLabelFormats.Resolve(neutralPrinter, "100x50"), branded: false);
+        using (var png = Render(neutral, neutralPrinter.Language))
+            File.WriteAllBytes(Path.Combine(folder, "testetikett-100x50-neutral.png"), png.ToArray());
+        return written + 1;
     }
 
     /// <summary>Das Etikett als PNG: wie gedruckt gerastert, auf mindestens 700 Pixel vergrößert, mit grauem Rand.</summary>

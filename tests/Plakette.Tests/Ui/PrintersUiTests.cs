@@ -6,8 +6,10 @@ using Avalonia.Controls;
 using Avalonia.Interactivity;
 using Avalonia.Threading;
 using Plakette.Core.Data;
+using Plakette.Core.Model;
 using Plakette.Core.Platform;
 using Plakette.Core.Printing;
+using Plakette.Core.Printing.TestLabels;
 using Plakette.Core.Resources;
 using Plakette.Tests.TestSupport;
 using Plakette.UI;
@@ -418,6 +420,50 @@ public sealed class PrintersUiTests
             // Die Wahl bleibt beim erneuten Anzeigen der Karte
             state.UpdateSettings(s => s with { Printers = [s.Printers[0] with { Name = "Versand 2" }] });
             Assert.Equal("100x150", page.Cards[0].TestFormatKey);
+        }, printers: printers);
+    }
+
+    [Fact]
+    public void Gemerkte_Rolle_ist_auf_der_Karte_vorgewaehlt_wie_beim_KI_Assistenten()
+    {
+        using var temp = new TempFolder();
+        var printers = new[]
+        {
+            new PrinterDefinition("f1", "Versand", PrinterKind.File, temp.File("versand.zpl"), 203)
+            {
+                LoadedMedia = new LoadedMedia { WidthMm = 100, LengthMm = 150, Media = MediaType.BlackMark },
+            },
+        };
+        WithPage(async (state, window, page, notices) =>
+        {
+            var card = page.Cards[0];
+            // Die gemerkte Rolle steht als erstes Format zur Wahl und ist vorgewählt
+            Assert.Equal(TestLabelFormats.LoadedKey, card.TestFormatKey);
+            Assert.Equal(TestLabelFormats.LoadedKey, (string)((ComboBoxItem)card.TestFormatBox.Items[0]!).Tag!);
+            Assert.Contains("100 × 150 mm", ToolTip.GetTip(card.TestButton) as string, StringComparison.Ordinal);
+            await page.PrintTestAsync("f1");
+            var zpl = File.ReadAllText(temp.File("versand.zpl"), Encoding.UTF8);
+            Assert.Contains("^PW800" + (char)10 + "^LL1200" + (char)10, zpl, StringComparison.Ordinal);
+            Assert.Contains("^MNM", zpl, StringComparison.Ordinal);
+
+            // Eine andere Wahl bleibt, solange die Rolle gleich bleibt; eine neue Rolle wird wieder vorgewählt
+            card.TestFormatBox.SelectedItem = card.TestFormatBox.Items.OfType<ComboBoxItem>().Single(i => (string)i.Tag! == "50x25");
+            state.UpdateSettings(s => s with { Printers = [s.Printers[0] with { Name = "Versand 2" }] });
+            Assert.Equal("50x25", page.Cards[0].TestFormatKey);
+            state.UpdateSettings(s => s with { Printers = [s.Printers[0] with { LoadedMedia = new LoadedMedia { WidthMm = 76, LengthMm = 51 } }] });
+            Assert.Equal(TestLabelFormats.LoadedKey, page.Cards[0].TestFormatKey);
+            Assert.Contains("76 × 51 mm", ToolTip.GetTip(page.Cards[0].TestButton) as string, StringComparison.Ordinal);
+            // Ohne Rolle: die Vorgabe
+            state.UpdateSettings(s => s with { Printers = [s.Printers[0] with { LoadedMedia = null }] });
+            Assert.Equal("50x25", page.Cards[0].TestFormatKey);
+            Assert.DoesNotContain(page.Cards[0].TestFormatBox.Items.OfType<ComboBoxItem>(), i => (string)i.Tag! == TestLabelFormats.LoadedKey);
+
+            // Werbung abgeschaltet (Einstellung bzw. Richtlinie testLabel.branding): neutrales Testetikett ohne QR-Code
+            state.UpdateSettings(s => s with { TestLabelBranding = false });
+            await page.PrintTestAsync("f1");
+            zpl = File.ReadAllText(temp.File("versand.zpl"), Encoding.UTF8);
+            Assert.DoesNotContain("^BQN,", zpl, StringComparison.Ordinal);
+            Assert.Contains("^BC", zpl, StringComparison.Ordinal);
         }, printers: printers);
     }
 

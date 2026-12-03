@@ -81,6 +81,9 @@ public partial class SettingsPage : UserControl, IPage, ISearchPage
         Scroller.Offset = default;
     }
 
+    /// <summary>Setzt den Suchtext (Bilder von <c>--screenshots</c>, Tests); leer = alles zeigen.</summary>
+    internal void SetSearchText(string text) => SearchBox.Text = text;
+
     /// <inheritdoc/>
     public bool FocusSearch()
     {

@@ -365,6 +365,9 @@ internal sealed partial class OptionsSections
         _b.Card("", OptionsStrings.Options_Field_AllowStoreInPrinter, OptionsStrings.Options_Desc_AllowStoreInPrinter,
             _b.Toggle(nameof(PlaketteSettings.AllowStoreInPrinter), s => s.AllowStoreInPrinter, (s, v) => s with { AllowStoreInPrinter = v }),
             nameof(PlaketteSettings.AllowStoreInPrinter));
+        _b.Card("", OptionsStrings.Options_Field_TestLabelBranding, OptionsStrings.Options_Desc_TestLabelBranding,
+            _b.Toggle(nameof(PlaketteSettings.TestLabelBranding), s => s.TestLabelBranding, (s, v) => s with { TestLabelBranding = v }),
+            nameof(PlaketteSettings.TestLabelBranding));
     }
 
     // ================= Start =================

@@ -13,14 +13,17 @@ namespace Plakette.UI.Printers;
 /// <summary>
 /// Format des Testetiketts eines Druckers (alle Sprachen außer Brother P-touch, das sein Band in
 /// <c>PrinterCard.BrotherPt.cs</c> wählt): die Formate aus <see cref="TestLabelFormats.For"/>, Vorgabe
-/// <see cref="TestLabelFormats.Default"/>. Das Testetikett wird für das gewählte Format gestaltet. Die Wahl gilt für die
-/// Karte und wird nicht gespeichert; sie bleibt, solange Sprache und Profil des Druckers gleich bleiben.
+/// <see cref="TestLabelFormats.Default"/>. Ist für den Drucker eine geladene Rolle gemerkt, steht sie als erstes Format in der
+/// Auswahl (<see cref="TestLabelFormats.LoadedKey"/>) und ist vorgewählt – dasselbe Format, das der KI-Assistent nimmt
+/// (<see cref="TestLabelFormats.Preferred"/>). Das Testetikett wird für das gewählte Format gestaltet. Die Wahl gilt für die
+/// Karte und wird nicht gespeichert; sie bleibt, solange Sprache, Profil und gemerkte Rolle des Druckers gleich bleiben.
 /// </summary>
 public partial class PrinterCard
 {
     private ComboBox _formatBox = null!;
     private StackPanel _formatRow = null!;
     private string? _formatFor;
+    private string? _formatLoaded;
     private PrinterDefinition? _formatPrinter;
 
     /// <summary>Die Auswahl des Formats für das Testetikett (Tests).</summary>
@@ -66,15 +69,25 @@ public partial class PrinterCard
         _formatPrinter = printer;
         _formatRow.IsVisible = prints && printer.Language != PrinterLanguage.BrotherPt;
         if (!_formatRow.IsVisible) return;
+        var loaded = TestLabelFormats.Loaded(printer);
         string signature = printer.Language + "|" + Core.Devices.Profiles.PrinterProfiles.For(printer).Id;
-        if (signature != _formatFor)
+        string loadedSignature = loaded is null ? "" : string.Create(CultureInfo.InvariantCulture, $"{loaded.Key}|{loaded.WidthMm}|{loaded.HeightMm}|{loaded.Media}");
+        if (signature != _formatFor || loadedSignature != _formatLoaded)
         {
+            // Eine neu gemerkte Rolle wird vorgewählt; sonst bleibt die Wahl, solange es das Format noch gibt
+            bool loadedChanged = loadedSignature != _formatLoaded;
             _formatFor = signature;
+            _formatLoaded = loadedSignature;
             string? previous = TestFormatKey;
             _formatBox.Items.Clear();
+            if (loaded is not null)
+                _formatBox.Items.Add(new ComboBoxItem { Content = DeviceStrings.Device_Media_Title + " (" + loaded.Name + ")", Tag = TestLabelFormats.LoadedKey });
             foreach (var format in TestLabelFormats.For(printer)) _formatBox.Items.Add(new ComboBoxItem { Content = format.Name, Tag = format.Key });
-            string key = TestLabelFormats.Resolve(printer, previous).Key;
-            _formatBox.SelectedItem = _formatBox.Items.OfType<ComboBoxItem>().FirstOrDefault(i => (string)i.Tag! == key);
+            string key = loadedChanged || previous is null ? (loaded is not null ? TestLabelFormats.LoadedKey : TestLabelFormats.Default(printer).Key)
+                : previous == TestLabelFormats.LoadedKey ? previous
+                : TestLabelFormats.Resolve(printer, previous).Key;
+            _formatBox.SelectedItem = _formatBox.Items.OfType<ComboBoxItem>().FirstOrDefault(i => (string)i.Tag! == key)
+                ?? _formatBox.Items.OfType<ComboBoxItem>().FirstOrDefault();
         }
         ShowFormatTip();
     }

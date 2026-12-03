@@ -42,6 +42,8 @@ internal static class CatalogUi
             if (onEscape is not null) onEscape();
             else window.Close();
         };
+        // Kleiner Bildschirm, hohe Skalierung: auf den Arbeitsbereich verkleinern, damit die Knöpfe unten erreichbar bleiben
+        window.Opened += (_, _) => Options.WindowOptions.FitToScreen(window);
         return window;
     }
 

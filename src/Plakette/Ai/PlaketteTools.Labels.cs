@@ -29,7 +29,7 @@ internal sealed partial class PlaketteTools
     private void AddLabelTools(List<ToolDefinition> tools)
     {
         tools.Add(Define(Describe("label_new", "New label",
-            "Creates a new label in memory and returns its document ID, revision and outline. Give a stock ID from stock_search, or widthMm and heightMm (and dpi). printerId binds the label to a printer from printer_list. testLabel: true creates the Plakette test label instead of an empty label: the ICT Baden test label with logo, short promotional text, QR code to the Plakette page, footer and the check parts (frame at the printable area, printer name, language, dpi, time, umlauts, Code 128), laid out for the size (without a size: the loaded labels remembered for the printer, except continuous media, otherwise the printer's default test format; Brother P-touch: heightMm is the tape width). Show it with label_preview; print only after the user confirms. Nothing is written to disk until label_save. If the result would be longer than 40 000 characters, outline is null and outlineTooLarge is true: read the outline with label_get (view outline, in pages with cursor).",
+            "Creates a new label in memory and returns its document ID, revision and outline. Give a stock ID from stock_search, or widthMm and heightMm (and dpi). printerId binds the label to a printer from printer_list. testLabel: true creates the Plakette test label instead of an empty label: the ICT Baden test label with logo, short promotional text, QR code to the Plakette page, footer and the check parts (frame at the printable area, printer name, language, dpi, time, umlauts, Code 128), laid out for the size (without a size: as Print test label on the printer card – the loaded labels remembered for the printer, continuous media in its width, otherwise the printer's default test format; Brother P-touch: heightMm is the tape width). Show it with label_preview; print only after the user confirms. Nothing is written to disk until label_save. If the result would be longer than 40 000 characters, outline is null and outlineTooLarge is true: read the outline with label_get (view outline, in pages with cursor).",
             """{"type": "object", "properties": {"stockId": {"type": "string", "description": "Label stock ID from stock_search."}, "widthMm": {"type": "number", "minimum": 0.1, "maximum": 2000, "description": "Width in mm."}, "heightMm": {"type": "number", "minimum": 0.1, "maximum": 2000, "description": "Height in mm."}, "dpi": {"type": "integer", "enum": [203, 300, 600], "description": "Resolution."}, "printerId": {"type": "string", "description": "Printer ID from printer_list."}, "description": {"type": "string", "description": "Description of the label."}, "testLabel": {"type": "boolean", "description": "Create the Plakette test label (ICT Baden) instead of an empty label (default false)."}}, "additionalProperties": false}""",
             null, readOnly: false, destructive: false, idempotent: false, openWorld: false), LabelNew));
 
@@ -288,28 +288,22 @@ internal sealed partial class PlaketteTools
 
     /// <summary>
     /// <c>label_new</c> mit <c>testLabel</c>: das ICT-Baden-Testetikett (<see cref="TestLabelFormats"/>) für den Drucker
-    /// (ohne Drucker: ZPL mit <paramref name="dpi"/>, sonst 203 dpi) in der angegebenen Größe, sonst in der Größe der gemerkten
-    /// geladenen Rolle (<see cref="PrinterDefinition.LoadedMedia"/>, Endlosmaterial ausgenommen) oder im Vorgabeformat des Druckers.
+    /// (ohne Drucker: ZPL mit <paramref name="dpi"/>, sonst 203 dpi) in der angegebenen Größe (<see cref="TestLabelFormats.ForSize"/>),
+    /// sonst wie auf der Druckerkarte (<see cref="TestLabelFormats.Preferred"/>): in der gemerkten geladenen Rolle
+    /// (<see cref="PrinterDefinition.LoadedMedia"/>, mit ihrer Materialart, Endlosmaterial in seiner Breite) oder im
+    /// Vorgabeformat des Druckers.
     /// </summary>
     private ToolOutcome TestLabelNew(ToolCall call, LabelStock? stock, double? width, double? height, int? dpi, PrinterDefinition? printer)
     {
-        var target = printer ?? new PrinterDefinition("test", TestLabelBrand.ShortName, PrinterKind.File, "", dpi ?? 203);
+        bool branded = call.Policy.Settings.TestLabelBranding;
+        var target = printer ?? new PrinterDefinition("test", branded ? TestLabelBrand.ShortName : "Plakette", PrinterKind.File, "", dpi ?? 203);
         if (printer is not null && dpi is { } given) target = target with { Dpi = given };
         double? w = stock?.WidthMm ?? width, h = stock?.HeightMm ?? height;
-        var media = stock?.Media ?? MediaType.Gap;
-        // Ohne Größe: die gemerkte geladene Rolle des Druckers (Einrichtung durch die KI), sonst das Vorgabeformat
-        if (w is null && h is null && printer?.LoadedMedia is { WidthMm: { } loadedWidth } loaded)
-        {
-            if (printer.Language == PrinterLanguage.BrotherPt) (w, h) = (loadedWidth, loadedWidth);
-            else if (loaded.LengthMm is { } loadedLength) (w, h, media) = (loadedWidth, loadedLength, loaded.Media ?? MediaType.Gap);
-        }
-        TestLabelFormat? format = null;
-        if (w is { } fw && h is { } fh)
-            format = target.Language == PrinterLanguage.BrotherPt
-                ? TestLabelFormats.Resolve(target, TestLabelFormats.TapeKey(fh))
-                : TestLabelFormats.For(target).FirstOrDefault(f => Math.Abs(f.WidthMm - fw) < 0.5 && Math.Abs(f.HeightMm - fh) < 0.5)
-                    ?? TestLabelFormats.Custom(fw, fh, media);
-        var document = TestLabelFormats.Create(target, _env.Clock.Now, format);
+        // Ohne Größe wie auf der Druckerkarte: die gemerkte geladene Rolle des Druckers (Einrichtung durch die KI), sonst das Vorgabeformat
+        var format = w is { } fw && h is { } fh
+            ? TestLabelFormats.ForSize(target, fw, fh, stock?.Media ?? MediaType.Gap)
+            : TestLabelFormats.Preferred(target);
+        var document = TestLabelFormats.Create(target, _env.Clock.Now, format, branded);
         if (printer is not null) document.Setup.Printer = new PrinterBinding { PrinterId = printer.Id, PrinterName = printer.Name };
         document.PrimaryLabel.Description = call.Arguments.Text("description") is { Length: > 0 } description ? description : PrinterStrings.Printers_TestLabel_Title;
         LabelValidator.Normalize(document);

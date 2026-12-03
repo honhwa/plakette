@@ -1157,4 +1157,10 @@ La page À propos indique la version, les licences et les modules chargés. L’
   <data name="Options_Search_Synonyms" xml:space="preserve">
     <value>grille, quadrillage, magnétisme; dossier, répertoire, chemin; langue, traduction; unité, millimètre, pouce; imprimante, file d’impression, appareil; IA, assistant, Claude, MCP; sombre, thème, apparence, couleur; démarrage, lancer, au démarrage; stratégie, verrouillé, organisation; base de données, source de données; mise à jour, version</value>
   </data>
+  <data name="Options_Field_TestLabelBranding" xml:space="preserve">
+    <value>Publicité sur l’étiquette de test</value>
+  </data>
+  <data name="Options_Desc_TestLabelBranding" xml:space="preserve">
+    <value>L’étiquette de test de la carte de l’imprimante et de l’assistant IA affiche le logo d’ICT Baden, un court texte, un code QR et le pied de page. Désactivé : étiquette de test neutre avec uniquement le cadre et les éléments de contrôle.</value>
+  </data>
 </root>

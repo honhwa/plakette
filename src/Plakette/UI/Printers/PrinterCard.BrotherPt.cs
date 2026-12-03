@@ -14,12 +14,14 @@ namespace Plakette.UI.Printers;
 /// Spezifikation 0.3 §7 C14: Auswahl des Bandes für das Testetikett eines Druckers mit Brother P-touch-Raster. Die Sprache
 /// meldet keinen Status zurück (<c>Query = false</c>), und ob der Drucker ein anderes als das im Auftrag genannte Band
 /// ablehnt, ist an Hardware noch nicht geprüft; deshalb wählt der Benutzer das eingelegte Band, und das Testetikett wird
-/// dafür angelegt. Die Wahl gilt für die Karte (Vorgabe 12 mm) und wird nicht gespeichert.
+/// dafür angelegt. Vorgewählt ist das Band der gemerkten geladenen Rolle (<see cref="PrinterDefinition.LoadedMedia"/>, wie beim
+/// KI-Assistenten), ohne gemerkte Rolle 12 mm. Die Wahl gilt für die Karte und wird nicht gespeichert.
 /// </summary>
 public partial class PrinterCard
 {
     private ComboBox _tapeBox = null!;
     private StackPanel _tapeRow = null!;
+    private double? _tapeLoaded;
 
     /// <summary>Die Auswahl des Bandes für das Testetikett (Tests).</summary>
     internal ComboBox TestTapeBox => _tapeBox;
@@ -65,6 +67,14 @@ public partial class PrinterCard
     private void ShowTestTape(PrinterDefinition printer, bool prints)
     {
         _tapeRow.IsVisible = prints && PrinterLanguages.Fixed(printer) == PrinterLanguage.BrotherPt;
+        // Eine neu gemerkte Rolle wählt ihr Band vor (dasselbe Band wie beim KI-Assistenten)
+        double? loaded = _tapeRow.IsVisible && printer.LoadedMedia?.WidthMm is { } width ? BrotherPtMedia.TestLabelTape(width).NominalMm : null;
+        if (loaded != _tapeLoaded)
+        {
+            _tapeLoaded = loaded;
+            double tape = loaded ?? BrotherPtMedia.TestLabelTapeMm;
+            _tapeBox.SelectedItem = _tapeBox.Items.OfType<ComboBoxItem>().FirstOrDefault(i => (double)i.Tag! == tape) ?? _tapeBox.SelectedItem;
+        }
         ShowTestTip();
     }
 

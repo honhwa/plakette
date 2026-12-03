@@ -162,6 +162,8 @@ public sealed class SettingsStoreTests : IDisposable
         // Einfache Ansicht
         ViewMode = ViewMode.Simple,
         HideViewModePrompt = true,
+        // Testetikett
+        TestLabelBranding = false,
     };
 
     private static void AssertSame(PlaketteSettings expected, PlaketteSettings actual) => Assert.Equivalent(expected, actual, strict: true);

@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: MIT
 using System.Globalization;
 using System.Text;
+using Plakette.Core.Catalog;
 using Plakette.Core.Data;
 using Plakette.Core.Format;
 using Plakette.Core.Model;
@@ -230,6 +231,126 @@ public sealed class TestLabelTests
         Assert.Contains("^GFA,", zpl, StringComparison.Ordinal);
         Assert.Contains("^PQ1,0,1,Y", zpl, StringComparison.Ordinal);
         Assert.EndsWith("^XZ\n", zpl, StringComparison.Ordinal);
+    }
+
+    public static TheoryData<string, string> AllPrinterFormats()
+    {
+        var data = new TheoryData<string, string>();
+        foreach (var (id, printer) in CheckPrinters())
+            foreach (var format in TestLabelFormats.For(printer))
+                data.Add(id, format.Key);
+        return data;
+    }
+
+    private static IEnumerable<(string Id, PrinterDefinition Printer)> CheckPrinters()
+    {
+        yield return ("zpl-203", Zpl(203));
+        yield return ("zpl-300", Zpl(300));
+        yield return ("zpl-600", Zpl(600));
+        yield return ("cpcl-203", Zpl(203) with { Language = PrinterLanguage.Cpcl });
+        yield return ("raster-300", new PrinterDefinition("r", "Büro", PrinterKind.System, "Q", 300) { Language = PrinterLanguage.Raster });
+        yield return ("ql", new PrinterDefinition("q", "QL-820NWB", PrinterKind.File, "x.bin") { Language = PrinterLanguage.BrotherQl });
+        yield return ("pt", new PrinterDefinition("p", "PT-P710BT", PrinterKind.File, "x.bin", 180) { Language = PrinterLanguage.BrotherPt });
+    }
+
+    [Theory]
+    [MemberData(nameof(AllPrinterFormats))]
+    public void Eigene_Etikettpruefung_findet_keine_Ruhezone_und_kein_zu_kleines_Modul(string printerId, string key)
+    {
+        var printer = CheckPrinters().Single(p => p.Id == printerId).Printer;
+        var doc = TestLabelFormats.Create(printer, Now, TestLabelFormats.Resolve(printer, key));
+        var issues = LabelCheck.Run(doc, new LabelCheckOptions { Clock = new Clock(), CheckRecords = false });
+        var barcode = issues.Where(i => i.Code is "check.barcode.quietZone" or "check.barcode.module").Select(i => i.Message).ToList();
+        Assert.True(barcode.Count == 0, $"{printerId} {key}: " + string.Join(" | ", barcode));
+        Assert.All(doc.Items.OfType<BarcodeItem>(), b => Assert.True(b.ModuleWidthDots / Units.DotsPerMm(doc.Setup.Dpi) >= LabelCheck.MinModuleMm - 1e-9));
+    }
+
+    [Fact]
+    public void Gemerkte_Rolle_bestimmt_Format_Materialart_und_Band()
+    {
+        // Schwarzmarke 100 × 50: Format aus der Liste, aber mit der Materialart der Rolle
+        var mark = Zpl(203) with { LoadedMedia = new LoadedMedia { WidthMm = 100, LengthMm = 50, Media = MediaType.BlackMark } };
+        var loaded = Assert.IsType<TestLabelFormat>(TestLabelFormats.Loaded(mark));
+        Assert.Equal((100.0, 50.0, MediaType.BlackMark), (loaded.WidthMm, loaded.HeightMm, loaded.Media));
+        Assert.Equal(loaded, TestLabelFormats.Resolve(mark, TestLabelFormats.LoadedKey));
+        Assert.Equal(loaded, TestLabelFormats.Preferred(mark));
+        Assert.Equal(MediaType.BlackMark, TestLabelFormats.Create(mark, Now, loaded).Setup.Media);
+        Assert.Contains("^MNM", ZplWriter.WriteJob(new PrintJob(TestLabelFormats.Create(mark, Now, loaded), 1, 1, new Dictionary<string, string>(), new Dictionary<string, long>()), new Clock()), StringComparison.Ordinal);
+
+        // Eine Größe, die nicht in der Liste steht
+        var odd = TestLabelFormats.Loaded(Zpl(203) with { LoadedMedia = new LoadedMedia { WidthMm = 70, LengthMm = 40 } })!;
+        Assert.Equal((70.0, 40.0, MediaType.Gap), (odd.WidthMm, odd.HeightMm, odd.Media));
+
+        // Endlosmaterial (ohne Länge gemerkt): in seiner Breite, mit fester Länge, endlos
+        var roll = TestLabelFormats.Loaded(Zpl(203) with { LoadedMedia = new LoadedMedia { WidthMm = 104, Media = MediaType.Continuous } })!;
+        Assert.Equal((104.0, MediaType.Continuous), (roll.WidthMm, roll.Media));
+        Assert.True(roll.HeightMm > 0);
+        var ql = new PrinterDefinition("q", "QL", PrinterKind.File, "x.bin") { Language = PrinterLanguage.BrotherQl };
+        foreach (var width in new[] { 29.0, 38, 50, 62 })
+        {
+            var qlRoll = TestLabelFormats.Loaded(ql with { LoadedMedia = new LoadedMedia { WidthMm = width, Media = MediaType.Continuous } })!;
+            Assert.Equal(string.Create(CultureInfo.InvariantCulture, $"ql-{width}"), qlRoll.Key);
+            Assert.Empty(BrotherQlMedia.Problems(TestLabelFormats.Create(ql, Now, qlRoll).Setup));
+        }
+
+        // P-touch: das Band der gemerkten Breite
+        var pt = new PrinterDefinition("p", "PT", PrinterKind.File, "x.bin", 180) { Language = PrinterLanguage.BrotherPt, LoadedMedia = new LoadedMedia { WidthMm = 24 } };
+        Assert.Equal("tape-24", TestLabelFormats.Preferred(pt).Key);
+
+        // Ohne Rolle oder ohne Länge bei Einzeletiketten: das Vorgabeformat
+        Assert.Null(TestLabelFormats.Loaded(Zpl(203)));
+        Assert.Null(TestLabelFormats.Loaded(Zpl(203) with { LoadedMedia = new LoadedMedia { WidthMm = 100, Media = MediaType.Gap } }));
+        Assert.Equal("50x25", TestLabelFormats.Preferred(Zpl(203)).Key);
+        Assert.Equal("50x25", TestLabelFormats.Resolve(Zpl(203), TestLabelFormats.LoadedKey).Key);
+    }
+
+    public static TheoryData<string, string> NeutralFormats()
+    {
+        var data = new TheoryData<string, string>();
+        foreach (var (id, key) in new[] { ("zpl-203", "25x25"), ("zpl-203", "50x25"), ("zpl-300", "38x25"), ("zpl-203", "100x50"), ("zpl-203", "100x150"),
+                     ("zpl-203", "100x100"), ("raster-300", "a4"), ("ql", "ql-29x90"), ("ql", "ql-62"), ("pt", "tape-6"), ("pt", "tape-24") })
+            data.Add(id, key);
+        return data;
+    }
+
+    [Theory]
+    [MemberData(nameof(NeutralFormats))]
+    public void Ohne_Werbung_nur_Rahmen_und_Pruefteile(string printerId, string key)
+    {
+        var printer = CheckPrinters().Single(p => p.Id == printerId).Printer;
+        var format = TestLabelFormats.Resolve(printer, key);
+        var doc = TestLabelFormats.Create(printer, Now, format, branded: false);
+
+        Assert.DoesNotContain(doc.Items, i => i is ImageItem);
+        Assert.DoesNotContain(doc.Items, i => i is BarcodeItem { Symbology: Symbology.QrCode });
+        var all = string.Join("\n", Texts(doc));
+        foreach (var promo in new[] { "ICT", TestLabelBrand.Domain, PrinterStrings.Printers_TestLabel_Promo, PrinterStrings.Printers_TestLabel_Headline, PrinterStrings.Printers_TestLabel_Footer })
+            Assert.DoesNotContain(promo, all, StringComparison.Ordinal);
+        Assert.Contains("dpi", all, StringComparison.Ordinal);
+        Assert.IsType<RectangleItem>(doc.Items[0]);
+        var pitch = printer.Language switch
+        {
+            PrinterLanguage.BrotherQl => PrinterLanguageCatalog.Pitch(PrinterLanguage.BrotherQl, BrotherQlMedia.Dpi),
+            PrinterLanguage.BrotherPt => BrotherPtLanguage.Info.Pitch(doc.Setup.Dpi),
+            _ => DotPitch.Zebra(doc.Setup.Dpi),
+        };
+        var area = new TestLabelArea(0, 0, doc.Setup.WidthMm, doc.Setup.HeightMm);
+        AssertLaidOut(doc, pitch, printer.Language == PrinterLanguage.Raster ? area.Inset(TestLabelFormats.SheetMarginMm) : area);
+        AssertCodesRead(doc, pitch);
+        Assert.DoesNotContain(LabelCheck.Run(doc, new LabelCheckOptions { Clock = new Clock(), CheckRecords = false }),
+            i => i.Code is "check.barcode.quietZone" or "check.barcode.module");
+        if (format.WidthMm >= 50 && format.HeightMm >= 25 && printer.Language != PrinterLanguage.BrotherPt)
+            Assert.Contains(doc.Items, i => i is BarcodeItem { Symbology: Symbology.Code128 });
+    }
+
+    [Fact]
+    public void Ueberschrift_und_Werbetext_tragen_Namen_fuer_den_KI_Assistenten()
+    {
+        var doc = TestLabelFormats.Create(Zpl(203), Now, TestLabelFormats.Resolve(Zpl(203), "100x50"));
+        Assert.Equal(PrinterStrings.Printers_TestLabel_Headline, LabelRenderer.ResolveContent(
+            Assert.Single(doc.Items.OfType<TextItem>(), t => t.Name == TestLabelDesigner.HeadlineName), ResolvedLabel.Empty, out _));
+        Assert.Equal(PrinterStrings.Printers_TestLabel_Promo, LabelRenderer.ResolveContent(
+            Assert.Single(doc.Items.OfType<TextItem>(), t => t.Name == TestLabelDesigner.PromoName), ResolvedLabel.Empty, out _));
     }
 
     // ================= Prüfungen =================

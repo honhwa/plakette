@@ -156,6 +156,8 @@ internal sealed partial class PlaketteTools
             var policy = AutomationPolicy.Load(_env.Layers(), _env.SettingsPath, _env.Environment);
             PathGuard.Configure(policy.Settings.RemoteFiles, policy.Settings.TrustedFileHosts);
             if (policy.Check(AutomationAction.Read) is { Code: AutomationCodes.Disabled } disabled) throw disabled.ToException();
+            // Gespeicherte Datenquellen: Bibliotheken und Firmendatei aus den Einstellungen dieses Aufrufs
+            UI.Options.AppOptions.SyncDataSources(policy.Settings);
             call = new ToolCall(new ToolArguments(arguments, definition.Arguments), policy, client, cancellationToken);
             var outcome = await RunAsync(definition, call).ConfigureAwait(false);
             revision = outcome.Revision;

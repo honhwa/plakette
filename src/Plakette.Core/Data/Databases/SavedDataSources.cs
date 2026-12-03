@@ -164,6 +164,16 @@ public sealed class SavedDataSources
     /// <summary>Die gemeinsamen Dateien (nur lesen).</summary>
     public IReadOnlyList<SharedDataSourceFile> Shared { get; }
 
+    /// <summary>
+    /// Die Dateien beim Zugriff auf Änderungen prüfen (höchstens einmal je <see cref="RefreshInterval"/>; Zeitpunkt und Größe
+    /// der Datei) und dann neu lesen – für den MCP-Server, der neben der App läuft und deren Änderungen sonst erst nach einem
+    /// Neustart sähe. Die App selbst liest nach dem eigenen Speichern neu (<see cref="Reload"/>).
+    /// </summary>
+    public bool RefreshOnChange { get; init; }
+
+    /// <summary>Kürzester Abstand zwischen zwei Prüfungen der Dateien (<see cref="RefreshOnChange"/>).</summary>
+    public static readonly TimeSpan RefreshInterval = TimeSpan.FromSeconds(1);
+
     /// <summary>Alle Datenquellen: Firmenvorgaben, eigene, Bibliotheken (je nach Namen sortiert).</summary>
     public IReadOnlyList<SavedDataSourceEntry> Entries => Load().Entries;
 
@@ -410,10 +420,12 @@ public sealed class SavedDataSources
     private Snapshot Load()
     {
         var current = Volatile.Read(ref _snapshot);
-        if (current is not null) return current;
+        if (current is not null && !Stale(current)) return current;
         lock (_lock)
         {
-            if (_snapshot is not null) return _snapshot;
+            // Inzwischen von einem anderen Aufruf neu gelesen (oder nicht veraltet): diesen Stand nehmen
+            if (_snapshot is not null && (!ReferenceEquals(_snapshot, current) || current is null)) return _snapshot;
+            var stamps = RefreshOnChange ? Stamps() : [];
             var entries = new List<SavedDataSourceEntry>();
             var problems = new List<string>();
             var user = new List<SavedDataSourceEntry>();
@@ -475,7 +487,7 @@ public sealed class SavedDataSources
                 entries.Add(entry);
             }
             entries.Sort((a, b) => string.Compare(a.Source.Name, b.Source.Name, StringComparison.CurrentCultureIgnoreCase));
-            var snapshot = new Snapshot(entries, problems);
+            var snapshot = new Snapshot(entries, problems) { FileStamps = stamps, CheckedAt = Environment.TickCount64 };
             Volatile.Write(ref _snapshot, snapshot);
             return snapshot;
         }
@@ -539,5 +551,43 @@ public sealed class SavedDataSources
         return "ds-" + Convert.ToHexStringLower(hash, 0, 6);
     }
 
-    private sealed record Snapshot(IReadOnlyList<SavedDataSourceEntry> Entries, IReadOnlyList<string> Problems);
+    private sealed record Snapshot(IReadOnlyList<SavedDataSourceEntry> Entries, IReadOnlyList<string> Problems)
+    {
+        /// <summary>Zeitpunkt und Größe der gelesenen Dateien (nur mit <see cref="RefreshOnChange"/>).</summary>
+        public IReadOnlyList<(long Ticks, long Length)> FileStamps { get; init; } = [];
+
+        /// <summary>Wann die Dateien zuletzt geprüft wurden (<see cref="Environment.TickCount64"/>).</summary>
+        public long CheckedAt;
+    }
+
+    /// <summary>Hat sich eine der Dateien seit dem Lesen von <paramref name="snapshot"/> geändert? Nur mit <see cref="RefreshOnChange"/>.</summary>
+    private bool Stale(Snapshot snapshot)
+    {
+        if (!RefreshOnChange) return false;
+        long now = Environment.TickCount64;
+        if (now - Interlocked.Read(ref snapshot.CheckedAt) < (long)RefreshInterval.TotalMilliseconds) return false;
+        if (!Stamps().SequenceEqual(snapshot.FileStamps)) return true;
+        Interlocked.Exchange(ref snapshot.CheckedAt, now);
+        return false;
+    }
+
+    /// <summary>Zeitpunkt und Größe der eigenen und der gemeinsamen Dateien (fehlt eine oder ist sie nicht lesbar: eigene Werte).</summary>
+    private List<(long Ticks, long Length)> Stamps()
+    {
+        var list = new List<(long, long)>();
+        foreach (var path in Shared.Select(f => f.Path).Prepend(UserFile))
+        {
+            if (path is null) continue;
+            try
+            {
+                var info = new FileInfo(path);
+                list.Add(info.Exists ? (info.LastWriteTimeUtc.Ticks, info.Length) : (0L, -1L));
+            }
+            catch (Exception ex) when (FileProblems.IsExpected(ex) || ex is ArgumentException)
+            {
+                list.Add((0L, -2L));
+            }
+        }
+        return list;
+    }
 }

@@ -168,7 +168,8 @@
 2. Check: reload the MCP servers; "plakette" must be connected and the tool "plakette_status" must answer. If that fails, show the error message and change nothing else.
 3. Set up printers with Plakette's MCP tools: call "setup_guide" first and follow its steps – find and add printers, find out which labels are loaded; "printer_list" shows which printers Plakette knows.
 4. First result – it is also the test print of "setup_guide": create the ICT test label with "label_new" and "testLabel": true (with the "printerId" of my printer, if there is one) and show it with "label_preview".
-5. Print only after I confirm it explicitly. Do not put passwords into configuration files. What the AI may do is set in Plakette under Settings › AI assistants.</value>
+5. Ask me whether to keep the label; after my yes save it with "label_save" (into a folder Plakette may write to, for example my labels folder) and, with the live connection, open it in Plakette with "live_open" – so the ICT label ends up in Plakette.
+6. Print only after I confirm it explicitly. Do not put passwords into configuration files. What the AI may do is set in Plakette under Settings › AI assistants.</value>
   </data>
   <data name="Ai_Setup_Locked" xml:space="preserve">
     <value>The printers are set by a policy of your organisation; an AI assistant cannot change them.</value>

@@ -108,6 +108,7 @@
       <string id="ApproverKeys">Freigabeschlüssel (Vertrauensanker)</string>
       <string id="ApproverKeys_Help">Öffentliche Schlüssel der Freigebenden, mit Komma getrennt (Base64, ECDSA P-256), angelegt mit „freigabe-schluessel anlegen“. Sind Schlüssel gesetzt, zählen für die Freigabesperre nur Freigaben, die mit einem davon signiert sind (production.approverKeys). Nur als Computerrichtlinie; ein Wert in den Einstellungen des Benutzers gilt nie.</string>
       <string id="Supported03">Plakette 1.0 oder neuer</string>
+      <string id="Supported12">Plakette 1.2 oder neuer</string>
       <string id="Cat_Ai">KI-Assistenten</string>
       <string id="AiEnabled">KI-Assistenten (MCP)</string>
       <string id="AiEnabled_Help">Aktiviert oder nicht konfiguriert: KI-Assistenten wie Claude Code dürfen Plakette über den MCP-Server (Plakette.exe mcp) bedienen, im Rahmen der übrigen KI-Richtlinien (ai.enabled, standardmäßig ein). Deaktiviert: Jedes KI-Werkzeug antwortet „von der Organisation abgeschaltet“, und die App nimmt keine Live-Verbindung an. Die Schalter sind Leitplanken, keine Sicherheitsgrenze: Ein Assistent, der Programme starten darf, kann auch die Befehlszeile aufrufen.</string>
@@ -123,6 +124,8 @@
       <string id="AiMaxQuantity_Help">Höchstzahl der Etiketten (Menge × Kopien; bei einem Etikett mit Datensatz die Etiketten dieses Datensatzes × Kopien), die ein Druck über einen KI-Assistenten erzeugen darf, 1 bis 1 000 000 (ai.maxQuantity, Standard 10). Größere Aufträge werden abgelehnt; mehr geht nur in der App.</string>
       <string id="AiLive">KI-Assistenten: Live-Verbindung zur App</string>
       <string id="AiLive_Help">Aktiviert: Die laufende App nimmt Verbindungen von KI-Assistenten desselben Benutzers nach einer Zustimmung je Sitzung an (ai.live). Deaktiviert oder nicht konfiguriert: keine Live-Verbindung.</string>
+      <string id="TestLabelBranding">Werbung für ICT Baden auf dem Testetikett</string>
+      <string id="TestLabelBranding_Help">Aktiviert oder nicht konfiguriert: Das Testetikett (Druckerkarte, KI-Assistent) zeigt Logo, Werbetext, QR-Code und Fußzeile von ICT Baden. Deaktiviert: neutrale Fassung nur mit Rahmen und Prüfteilen (testLabel.branding).</string>
     </stringTable>
     <presentationTable>
       <presentation id="UpdateFeedUrl"><textBox refId="UpdateFeedUrl"><label>Wert</label></textBox></presentation>

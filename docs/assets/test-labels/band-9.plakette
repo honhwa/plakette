@@ -1,0 +1,64 @@
+{
+  "formatVersion": 2,
+  "labels": [
+    {
+      "setup": {
+        "widthMm": 64,
+        "heightMm": 9,
+        "media": "continuous"
+      },
+      "pages": [
+        {
+          "items": [
+            {
+              "type": "rectangle",
+              "id": "00ae9e24",
+              "name": "Frame",
+              "x": 2.38,
+              "y": 1.39,
+              "widthMm": 59.31,
+              "heightMm": 6.26,
+              "thicknessMm": 0.3,
+              "rounding": 1
+            },
+            {
+              "type": "image",
+              "id": "19a08ad0",
+              "name": "ICT Baden",
+              "x": 3.08,
+              "y": 2.09,
+              "imageBase64": "PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiB2aWV3Qm94PSIxIDEgMzAgMzAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iSUNULUJhZGVuIj4NCiAgPCEtLSBNYXJrZSBkZXIgSUNUIEJhZGVuIEdtYkgsIG5pY2h0IHVudGVyIGRlciBNSVQtTGl6ZW56IChzaWVoZSBSRUFETUUsIEFic2Nobml0dCBMaXplbnopLiBFaW5mYXJiaWdlIEZhc3N1bmcgdm9uDQogICAgICAgaWN0LWJhZGVuLXplaWNoZW4uc3ZnIGbDvHIgZGVuIDEtQml0LUV0aWtldHRlbmRydWNrOiBGZWxkIHdlacOfIG1pdCBzY2h3YXJ6ZW0gUmFuZCwgU2NocsOkZ2JhbGtlbiB1bmQg4oCeSUNU4oCcIHNjaHdhcnouDQogICAgICAgRGllIEFuc2ljaHQgaXN0IGF1ZiBkYXMgRmVsZCAoMSDigKYgMzEpIGJlc2Nobml0dGVuLCBkYW1pdCBlcyBhdWYgZGVtIEV0aWtldHQgZ2VuYXUgc2VpbmUgRmzDpGNoZSBmw7xsbHQ7IOKAnklDVOKAnCBpc3QgaW4NCiAgICAgICBVbXJpc3NlIHVtZ2V3YW5kZWx0IChTY2hyaWZ0IEludGVyIEJvbGQsIFNJTCBPRkwgMS4xKS4gLS0+DQogIDxkZWZzPg0KICAgIDxjbGlwUGF0aCBpZD0iZmVsZCI+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjMwIiBoZWlnaHQ9IjMwIiByeD0iNyIvPjwvY2xpcFBhdGg+DQogIDwvZGVmcz4NCiAgPGcgY2xpcC1wYXRoPSJ1cmwoI2ZlbGQpIj4NCiAgICA8cmVjdCB3aWR0aD0iMzIiIGhlaWdodD0iMzIiIGZpbGw9IiNGRkZGRkYiLz4NCiAgICA8cGF0aCBkPSJNMjAgLTIgSDI1IEwzNCAxMSBWMTggWiIgZmlsbD0iIzAwMDAwMCIvPg0KICA8L2c+DQogIDxyZWN0IHg9IjEuNzUiIHk9IjEuNzUiIHdpZHRoPSIyOC41IiBoZWlnaHQ9IjI4LjUiIHJ4PSI2LjI1IiBmaWxsPSJub25lIiBzdHJva2U9IiMwMDAwMDAiIHN0cm9rZS13aWR0aD0iMS41Ii8+DQogIDxwYXRoIGZpbGw9IiMwMDAwMDAiIGQ9Ik02LjcxMjE4IDE0LjkwOTFMNi43MTIxOCAyNEw0Ljc5MDEzIDI0TDQuNzkwMTMgMTQuOTA5MUw2LjcxMjE4IDE0LjkwOTFaTTE1LjcxOCAxOC4wOTE4TDEzLjc3MzggMTguMDkxOFExMy43MjA1IDE3LjcxNDUgMTMuNTU2MyAxNy40MTkzUTEzLjM5MiAxNy4xMjQxIDEzLjEzNDYgMTYuOTE1NVExMi44NzcxIDE2LjcwNjkgMTIuNTQyIDE2LjU5NTlRMTIuMjA2OCAxNi40ODQ5IDExLjgxNjIgMTYuNDg0OVExMS4xMTA0IDE2LjQ4NDkgMTAuNTg2NiAxNi44MzM0UTEwLjA2MjggMTcuMTgxOCA5Ljc3NDI5IDE3Ljg0NTRROS40ODU3NiAxOC41MDkxIDkuNDg1NzYgMTkuNDU0NVE5LjQ4NTc2IDIwLjQyNjcgOS43NzY1MSAyMS4wODgxUTEwLjA2NzMgMjEuNzQ5NSAxMC41OTExIDIyLjA4NjhRMTEuMTE0OCAyMi40MjQyIDExLjgwMjkgMjIuNDI0MlExMi4xODkxIDIyLjQyNDIgMTIuNTE5OCAyMi4zMjIxUTEyLjg1MDUgMjIuMjIgMTMuMTA3OSAyMi4wMjI1UTEzLjM2NTQgMjEuODI0OSAxMy41MzYzIDIxLjU0MDhRMTMuNzA3MiAyMS4yNTY3IDEzLjc3MzggMjAuODkyOEwxNS43MTggMjAuOTAxNlExNS42NDI1IDIxLjUyNzUgMTUuMzQyOSAyMi4xMDY4UTE1LjA0MzMgMjIuNjg2MSAxNC41Mzk1IDIzLjE0MTFRMTQuMDM1NyAyMy41OTYxIDEzLjM0MSAyMy44NjAyUTEyLjY0NjMgMjQuMTI0MyAxMS43NzE4IDI0LjEyNDNRMTAuNTU1NSAyNC4xMjQzIDkuNTk4OTUgMjMuNTczOVE4LjY0MjM3IDIzLjAyMzQgOC4wODk3MiAyMS45ODAzUTcuNTM3MDcgMjAuOTM3MSA3LjUzNzA3IDE5LjQ1NDVRNy41MzcwNyAxNy45Njc1IDguMDk2MzggMTYuOTI0NFE4LjY1NTY4IDE1Ljg4MTIgOS42MTQ0OSAxNS4zMzNRMTAuNTczMyAxNC43ODQ4IDExLjc3MTggMTQuNzg0OFExMi41NjE5IDE0Ljc4NDggMTMuMjM4OSAxNS4wMDY3UTEzLjkxNTggMTUuMjI4NyAxNC40Mzk2IDE1LjY1MjZRMTQuOTYzNCAxNi4wNzY1IDE1LjI5NDEgMTYuNjg5MVExNS42MjQ4IDE3LjMwMTcgMTUuNzE4IDE4LjA5MThaTTE2LjE1MjMgMTYuNDkzOEwxNi4xNTIzIDE0LjkwOTFMMjMuNjE4NSAxNC45MDkxTDIzLjYxODUgMTYuNDkzOEwyMC44MzUzIDE2LjQ5MzhMMjAuODM1MyAyNEwxOC45MzU1IDI0TDE4LjkzNTUgMTYuNDkzOEwxNi4xNTIzIDE2LjQ5MzhaIi8+DQo8L3N2Zz4NCg==",
+              "originalFileName": "ict-baden-zeichen.svg",
+              "widthMm": 4.86,
+              "heightMm": 4.86,
+              "fit": "proportional",
+              "ditherMode": "threshold"
+            },
+            {
+              "type": "text",
+              "id": "b0993494",
+              "x": 9.13,
+              "y": 2.12,
+              "content": "Plakette · ICT Baden",
+              "font": "graphic",
+              "fontHeightMm": 1.9,
+              "bold": true,
+              "boxWidthMm": 51.86
+            },
+            {
+              "type": "text",
+              "id": "a0490f67",
+              "x": 9.13,
+              "y": 4.72,
+              "content": "Brother P-touch raster · 180 dpi · ÄÖÜ äöü ß",
+              "font": "graphic",
+              "fontHeightMm": 1.83,
+              "bold": true,
+              "boxWidthMm": 51.86
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

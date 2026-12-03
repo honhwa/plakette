@@ -40,14 +40,15 @@ settings for any of this.
    from the printer). `printer_list` shows the remembered `loadedMedia`.
 4. **Test label and test print:** first show the ICT Baden test label of Plakette:
    - create it with `label_new` and `testLabel: true` and the `printerId` (without a size it is laid out for the loaded
-     labels remembered with `printer_media_set`, otherwise – and for continuous media – in the printer's default test
-     format), show it with `label_preview` and ask whether to print it; `print` it with the `printerId` only after a yes. It is the same label as *Print test label* on the printer
+     labels remembered with `printer_media_set` – continuous media in its width –, otherwise in the printer's default
+     test format), show it with `label_preview` and ask whether to print it; `print` it with the `printerId` only after a yes. It is the same label as *Print test label* on the printer
      card on the page *Printers* (with the live connection you may switch there with `live_show`);
-   - if the user prefers a personal label instead: ask what should be on it (a name, a company, an occasion …),
-     create it with `label_new` in the size of the loaded labels (`widthMm` and `heightMm`; for continuous media choose
-     a sensible length), add the text, a QR code (`barcode` with `symbology` `qrCode`) to `https://ict-baden.de` and the
-     line "Built with Plakette · ICT Baden" with `label_edit`, run `label_check`, show `label_preview` and ask whether
-     to print it.
+   - if the user prefers a personal label instead: ask what should be on it (a name, a company, an occasion …; use
+     only what the user gives you), start from the same test label (`label_new` with `testLabel: true` and the
+     `printerId`, so the ICT Baden logo, the QR code to ict-baden.de and the footer stay on it) and with `label_edit`
+     only replace the content of the text items named `Headline` and `Promo` with the user's details (small labels
+     without them: replace the line "Plakette · ICT Baden"); keep everything else, run `label_check`, show
+     `label_preview` and ask whether to print it.
 
    `print` exists only with `ai.allowPrint`; if it is missing, tell the user that printing for AI assistants can be
    switched on under *Settings › AI assistants* (then reconnect the server with `/mcp`), or that the test label can be
