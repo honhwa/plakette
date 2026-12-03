@@ -104,6 +104,8 @@
       <string id="TrustedFileHosts_Help">以逗号分隔的计算机名称（例如 fileserver, fileserver.example.local），其文件无需询问即可打开（files.trustedHosts）。</string>
       <string id="AllowUnencryptedDatabases">未经验证 TLS 的数据库服务器</string>
       <string id="AllowUnencryptedDatabases_Help">启用：与其他计算机上的数据库服务器的连接也可以不使用带证书和名称检查的 TLS（database.allowUnencrypted）。禁用或未配置：使用经验证的 TLS。标签文件永远无法更改此设置。</string>
+      <string id="DataSourcesFile">公司数据源</string>
+      <string id="DataSourcesFile_Help">包含数据源的 datenquellen.json 文件（本地或 UNC），Plakette 在“数据源”页面上以只读方式提供这些数据源，标签可以引用它们，例如公司的物料数据库（dataSources.file）。密码从不保存在文件中。</string>
       <string id="ApproverKeys">审批密钥（信任锚）</string>
       <string id="ApproverKeys_Help">以逗号分隔的审批人公钥（Base64，ECDSA P-256），使用“approval-key create”创建。设置密钥后，只有用其中之一签名的审批才对审批锁定有效（production.approverKeys）。仅作为计算机策略；用户设置中的值永远不会使用。</string>
       <string id="Supported03">Plakette 1.0 或更高版本</string>
@@ -144,6 +146,7 @@
       <presentation id="CompanyStockCatalog"><textBox refId="CompanyStockCatalog"><label>路径</label></textBox></presentation>
       <presentation id="OperatorMode"><dropdownList refId="OperatorMode" defaultItem="0">操作员模式</dropdownList></presentation>
       <presentation id="LibraryFolders"><textBox refId="LibraryFolders"><label>值</label></textBox></presentation>
+      <presentation id="DataSourcesFile"><textBox refId="DataSourcesFile"><label>值</label></textBox></presentation>
       <presentation id="FormActionsStartPrograms"><dropdownList refId="FormActionsStartPrograms" defaultItem="0">表单：启动程序</dropdownList></presentation>
       <presentation id="FormActionsWriteFiles"><dropdownList refId="FormActionsWriteFiles" defaultItem="0">表单：写入文件</dropdownList></presentation>
       <presentation id="FormActionsNetwork"><dropdownList refId="FormActionsNetwork" defaultItem="0">表单：网络访问</dropdownList></presentation>

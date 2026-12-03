@@ -18,7 +18,7 @@ public partial class MainWindow : Window
     private sealed record PageEntry(NavButton Nav, string Slug, string Title, string Subtitle, UserControl Page);
 
     /// <summary>Seiten in der Reihenfolge, in der <c>--screenshots</c> sie aufnimmt (Dateiname = Kürzel).</summary>
-    internal static readonly string[] PageSlugs = ["start", "designer", "formulare", "bibliothek", "drucken", "drucker", "verlauf", "einstellungen", "info"];
+    internal static readonly string[] PageSlugs = ["start", "designer", "formulare", "bibliothek", "datenquellen", "drucken", "drucker", "verlauf", "einstellungen", "info"];
 
     private readonly AppState _state = null!;
     private readonly bool _screenshot;
@@ -47,6 +47,8 @@ public partial class MainWindow : Window
             new(NavForms, "formulare", FormStrings.Form_Ui_NavPage, FormStrings.Form_Ui_NavSubtitle, new Forms.FormsPage(state)),
             // B14: Vorlagenbibliothek
             new(NavLibrary, "bibliothek", Core.Resources.LibraryStrings.Library_Nav, Core.Resources.LibraryStrings.Library_Page_Subtitle, new Library.LibraryPage(state)),
+            // Gespeicherte Datenquellen: anlegen, testen, in Etiketten verwenden
+            new(NavDataSources, "datenquellen", DatabaseStrings.Database_Saved_Nav, DatabaseStrings.Database_Saved_Subtitle, new DataSources.DataSourcesPage(state)),
             new(NavPrint, "drucken", Strings.App_Nav_Print, Strings.App_Page_PrintSubtitle, new PrintPage(state)),
             new(NavPrinters, "drucker", Strings.App_Nav_Printers, Strings.App_Page_PrintersSubtitle, new PrintersPage(state)),
             // B19: Verlauf

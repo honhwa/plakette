@@ -1056,4 +1056,315 @@ Plakette solo lee (en una transacción que se revierte), pero la consulta se eje
   <data name="Database_Cli_UsageTrust" xml:space="preserve">
     <value>[--allow-remote] [--allow-sql]</value>
   </data>
+  <data name="Database_Saved_Nav" xml:space="preserve">
+    <value>Orígenes de datos</value>
+  </data>
+  <data name="Database_Saved_Subtitle" xml:space="preserve">
+    <value>Configure las conexiones una vez, pruébelas y úselas en muchas etiquetas</value>
+  </data>
+  <data name="Database_Saved_New" xml:space="preserve">
+    <value>Nuevo origen de datos</value>
+  </data>
+  <data name="Database_Saved_Edit" xml:space="preserve">
+    <value>Editar</value>
+  </data>
+  <data name="Database_Saved_Test" xml:space="preserve">
+    <value>Probar conexión</value>
+  </data>
+  <data name="Database_Saved_Records" xml:space="preserve">
+    <value>Ver registros</value>
+  </data>
+  <data name="Database_Saved_Duplicate" xml:space="preserve">
+    <value>Copiar</value>
+  </data>
+  <data name="Database_Saved_Delete" xml:space="preserve">
+    <value>Eliminar</value>
+  </data>
+  <data name="Database_Saved_UseInDesigner" xml:space="preserve">
+    <value>Usar en el diseñador</value>
+  </data>
+  <data name="Database_Saved_PrintLabel" xml:space="preserve">
+    <value>Imprimir etiqueta…</value>
+  </data>
+  <data name="Database_Saved_Search" xml:space="preserve">
+    <value>Buscar orígenes de datos</value>
+  </data>
+  <data name="Database_Saved_SearchHint" xml:space="preserve">
+    <value>Buscar…</value>
+  </data>
+  <data name="Database_Saved_Kind" xml:space="preserve">
+    <value>Tipo</value>
+  </data>
+  <data name="Database_Saved_Target" xml:space="preserve">
+    <value>Conexión</value>
+  </data>
+  <data name="Database_Saved_Tables" xml:space="preserve">
+    <value>Tablas</value>
+  </data>
+  <data name="Database_Saved_Query" xml:space="preserve">
+    <value>Consulta SQL propia</value>
+  </data>
+  <data name="Database_Saved_Fields" xml:space="preserve">
+    <value>Campos</value>
+  </data>
+  <data name="Database_Saved_Filter" xml:space="preserve">
+    <value>Filtro</value>
+  </data>
+  <data name="Database_Saved_FilterOn" xml:space="preserve">
+    <value>Sí – solo los registros que coinciden</value>
+  </data>
+  <data name="Database_Saved_Sort" xml:space="preserve">
+    <value>Orden</value>
+  </data>
+  <data name="Database_Saved_SearchField" xml:space="preserve">
+    <value>Campo de búsqueda (búsqueda por escaneo)</value>
+  </data>
+  <data name="Database_Saved_Origin" xml:space="preserve">
+    <value>Origen</value>
+  </data>
+  <data name="Database_Saved_OriginUser" xml:space="preserve">
+    <value>Propio</value>
+  </data>
+  <data name="Database_Saved_OriginCompany" xml:space="preserve">
+    <value>Predeterminado de la empresa</value>
+  </data>
+  <data name="Database_Saved_OriginLibrary" xml:space="preserve">
+    <value>Biblioteca {0}</value>
+  </data>
+  <data name="Database_Saved_PasswordStored" xml:space="preserve">
+    <value>Contraseña del almacén de credenciales (guardada)</value>
+  </data>
+  <data name="Database_Saved_PasswordMissing" xml:space="preserve">
+    <value>Contraseña del almacén de credenciales (aún no guardada en este equipo: edite el origen de datos e introdúzcala)</value>
+  </data>
+  <data name="Database_Saved_UseHint" xml:space="preserve">
+    <value>Las etiquetas remiten a este origen de datos: un cambio aquí (servidor, ruta, inicio de sesión) se aplica a todas. En el diseñador: Bases de datos › + › Origen de datos guardado.</value>
+  </data>
+  <data name="Database_Saved_ReadOnlyHint" xml:space="preserve">
+    <value>Este origen de datos lo define su empresa o una biblioteca y no se puede cambiar aquí. «Copiar» crea una copia propia modificable.</value>
+  </data>
+  <data name="Database_Saved_EmptyTitle" xml:space="preserve">
+    <value>Aún no hay ningún origen de datos guardado</value>
+  </data>
+  <data name="Database_Saved_EmptyText" xml:space="preserve">
+    <value>Configure una base de datos o lista una sola vez (por ejemplo, la base de datos de artículos o Clientes.xlsx), pruébela y dele un nombre. Después, cualquier etiqueta puede usarla, e «Imprimir etiqueta desde un origen de datos» en la página Inicio imprime a partir de ella sin el diseñador. Las contraseñas solo se guardan en el almacén de credenciales protegido del sistema.</value>
+  </data>
+  <data name="Database_Saved_EmptyButton" xml:space="preserve">
+    <value>Configurar origen de datos</value>
+  </data>
+  <data name="Database_Saved_CompanyFile" xml:space="preserve">
+    <value>Orígenes de datos de la empresa:</value>
+  </data>
+  <data name="Database_Saved_CompanyNone" xml:space="preserve">
+    <value>ninguno</value>
+  </data>
+  <data name="Database_Saved_CompanyPick" xml:space="preserve">
+    <value>Elegir archivo…</value>
+  </data>
+  <data name="Database_Saved_CompanyClear" xml:space="preserve">
+    <value>Quitar</value>
+  </data>
+  <data name="Database_Saved_CompanyTip" xml:space="preserve">
+    <value>Un archivo datenquellen.json (por ejemplo, en una unidad de red) cuyos orígenes de datos aparecen aquí solo para lectura. Las bibliotecas de plantillas también pueden contener un archivo así.</value>
+  </data>
+  <data name="Database_Saved_CompanyLocked" xml:space="preserve">
+    <value>Definido por una directiva.</value>
+  </data>
+  <data name="Database_Saved_FileType" xml:space="preserve">
+    <value>Orígenes de datos (JSON)</value>
+  </data>
+  <data name="Database_Saved_Saved" xml:space="preserve">
+    <value>Origen de datos «{0}» guardado.</value>
+  </data>
+  <data name="Database_Saved_Deleted" xml:space="preserve">
+    <value>Origen de datos «{0}» eliminado.</value>
+  </data>
+  <data name="Database_Saved_DeleteConfirm" xml:space="preserve">
+    <value>¿Eliminar el origen de datos «{0}»? Las etiquetas que remiten a él siguen funcionando con la copia que llevan, pero ya no siguen los cambios.</value>
+  </data>
+  <data name="Database_Saved_CopyName" xml:space="preserve">
+    <value>{0} (copia)</value>
+  </data>
+  <data name="Database_Saved_CopyNameN" xml:space="preserve">
+    <value>{0} (copia {1})</value>
+  </data>
+  <data name="Database_Saved_TestOk" xml:space="preserve">
+    <value>La conexión con «{0}» funciona: {1} registros.</value>
+  </data>
+  <data name="Database_Saved_TestOkMany" xml:space="preserve">
+    <value>La conexión con «{0}» funciona: más de {1} registros.</value>
+  </data>
+  <data name="Database_Saved_NewTitle" xml:space="preserve">
+    <value>Nuevo origen de datos</value>
+  </data>
+  <data name="Database_Saved_EditTitle" xml:space="preserve">
+    <value>Editar origen de datos «{0}»</value>
+  </data>
+  <data name="Database_Step_Saved" xml:space="preserve">
+    <value>Nombre y guardar</value>
+  </data>
+  <data name="Database_Saved_PageIntro" xml:space="preserve">
+    <value>Dé al origen de datos un nombre con el que lo encontrará en la página Orígenes de datos y en el diseñador. Las etiquetas remiten a él con este nombre; un cambio posterior de la conexión se aplica a todas.</value>
+  </data>
+  <data name="Database_Saved_Name" xml:space="preserve">
+    <value>Nombre</value>
+  </data>
+  <data name="Database_Saved_NameHint" xml:space="preserve">
+    <value>Por ejemplo, Base de artículos o Clientes.xlsx.</value>
+  </data>
+  <data name="Database_Saved_Description" xml:space="preserve">
+    <value>Descripción</value>
+  </data>
+  <data name="Database_Saved_FieldName" xml:space="preserve">
+    <value>Nombre de los campos en las etiquetas</value>
+  </data>
+  <data name="Database_Saved_FieldNameHint" xml:space="preserve">
+    <value>En una etiqueta, los campos se llaman {0}.</value>
+  </data>
+  <data name="Database_Saved_ExampleField" xml:space="preserve">
+    <value>Campo</value>
+  </data>
+  <data name="Database_Saved_SecretsHint" xml:space="preserve">
+    <value>El origen de datos se guarda sin contraseña. Con «Contraseña del almacén de credenciales», la contraseña permanece solo en el almacén protegido del sistema de este equipo.</value>
+  </data>
+  <data name="Database_Saved_LinkedHint" xml:space="preserve">
+    <value>Esta base de datos usa el origen de datos guardado «{0}». Si cambia la conexión aquí, solo se aplica a esta etiqueta y se elimina la referencia. Cambie el propio origen de datos en la página Orígenes de datos.</value>
+  </data>
+  <data name="Database_Saved_ReadOnly" xml:space="preserve">
+    <value>El origen de datos «{0}» lo define su empresa o una biblioteca y no se puede cambiar aquí.</value>
+  </data>
+  <data name="Database_Saved_NameMissing" xml:space="preserve">
+    <value>Introduzca un nombre para el origen de datos.</value>
+  </data>
+  <data name="Database_Saved_NameTooLong" xml:space="preserve">
+    <value>El nombre es demasiado largo (como máximo {0} caracteres).</value>
+  </data>
+  <data name="Database_Saved_NameInvalid" xml:space="preserve">
+    <value>«{0}» contiene caracteres de control y no puede ser el nombre de un origen de datos.</value>
+  </data>
+  <data name="Database_Saved_NameTaken" xml:space="preserve">
+    <value>Ya existe un origen de datos «{0}».</value>
+  </data>
+  <data name="Database_Saved_FileBroken" xml:space="preserve">
+    <value>No se puede leer el archivo de orígenes de datos «{0}»: {1}</value>
+  </data>
+  <data name="Database_Saved_FileVersion" xml:space="preserve">
+    <value>«{0}» no es un archivo de orígenes de datos de Plakette (falta la clave {1} con la versión 1).</value>
+  </data>
+  <data name="Database_Saved_SaveFailed" xml:space="preserve">
+    <value>No se pudieron guardar los orígenes de datos: {0}</value>
+  </data>
+  <data name="Database_Saved_DemoName" xml:space="preserve">
+    <value>Lista de artículos.csv</value>
+  </data>
+  <data name="Database_Saved_DemoDescription" xml:space="preserve">
+    <value>Ejemplo: una lista CSV en la carpeta de la demo.</value>
+  </data>
+  <data name="Database_Panel_AddSaved" xml:space="preserve">
+    <value>Origen de datos guardado</value>
+  </data>
+  <data name="Database_Panel_ManageSaved" xml:space="preserve">
+    <value>Administrar orígenes de datos…</value>
+  </data>
+  <data name="Database_Panel_NoSaved" xml:space="preserve">
+    <value>Ningún origen de datos guardado</value>
+  </data>
+  <data name="Database_Panel_EmptySaved" xml:space="preserve">
+    <value>Aún no hay base de datos. Añada una con + (por ejemplo, un origen de datos guardado que también usan otras etiquetas).</value>
+  </data>
+  <data name="Database_Panel_SaveAsSource" xml:space="preserve">
+    <value>Guardar como origen de datos</value>
+  </data>
+  <data name="Database_Panel_Unlink" xml:space="preserve">
+    <value>Quitar la referencia al origen de datos</value>
+  </data>
+  <data name="Database_Panel_SavedAdded" xml:space="preserve">
+    <value>El origen de datos «{0}» está ahora en la etiqueta como «{1}»: arrastre sus campos a la etiqueta.</value>
+  </data>
+  <data name="Database_Panel_SavedAsSource" xml:space="preserve">
+    <value>Guardado como origen de datos «{0}»: ahora otras etiquetas pueden usarlo.</value>
+  </data>
+  <data name="Database_Panel_Linked" xml:space="preserve">
+    <value>Origen de datos «{0}»</value>
+  </data>
+  <data name="Database_Panel_LinkedMissing" xml:space="preserve">
+    <value>El origen de datos «{0}» no existe aquí: se aplica la copia de la etiqueta</value>
+  </data>
+  <data name="Database_Print_Title" xml:space="preserve">
+    <value>Imprimir etiqueta desde un origen de datos</value>
+  </data>
+  <data name="Database_Print_Intro" xml:space="preserve">
+    <value>Elija el origen de datos y la etiqueta. Después, en la página Imprimir, busque y elija los registros e imprima, sin el diseñador.</value>
+  </data>
+  <data name="Database_Print_Source" xml:space="preserve">
+    <value>Origen de datos</value>
+  </data>
+  <data name="Database_Print_Template" xml:space="preserve">
+    <value>Etiqueta</value>
+  </data>
+  <data name="Database_Print_Bind" xml:space="preserve">
+    <value>Base de datos de la etiqueta</value>
+  </data>
+  <data name="Database_Print_BindHint" xml:space="preserve">
+    <value>Esta etiqueta aún no usa «{0}»: la base de datos elegida se conecta a él para imprimir (guarde la etiqueta para conservarlo).</value>
+  </data>
+  <data name="Database_Print_Bound" xml:space="preserve">
+    <value>La base de datos «{0}» usa ahora el origen de datos «{1}».</value>
+  </data>
+  <data name="Database_Print_Continue" xml:space="preserve">
+    <value>Elegir registros</value>
+  </data>
+  <data name="Database_Print_OtherFile" xml:space="preserve">
+    <value>Otra etiqueta…</value>
+  </data>
+  <data name="Database_Print_NewLabel" xml:space="preserve">
+    <value>Nueva etiqueta con este origen de datos</value>
+  </data>
+  <data name="Database_Print_NoSources" xml:space="preserve">
+    <value>Aún no hay ningún origen de datos guardado: configure uno en la página Orígenes de datos.</value>
+  </data>
+  <data name="Database_Print_NoTemplates" xml:space="preserve">
+    <value>No hay ninguna etiqueta usada recientemente con base de datos. Elija otra etiqueta o cree una nueva.</value>
+  </data>
+  <data name="Database_Print_Uses" xml:space="preserve">
+    <value>Usa este origen de datos (base de datos «{0}»)</value>
+  </data>
+  <data name="Database_Print_NotLinked" xml:space="preserve">
+    <value>Aún no conectada: se conecta para imprimir</value>
+  </data>
+  <data name="Database_Print_NoDatabase" xml:space="preserve">
+    <value>«{0}» no tiene ninguna base de datos que pueda usar el origen de datos.</value>
+  </data>
+  <data name="Database_Start_Title" xml:space="preserve">
+    <value>Imprimir etiqueta desde un origen de datos</value>
+  </data>
+  <data name="Database_Start_Text" xml:space="preserve">
+    <value>Elija un origen de datos guardado y una etiqueta, busque los registros e imprima, sin el diseñador.</value>
+  </data>
+  <data name="Database_Start_Button" xml:space="preserve">
+    <value>Imprimir desde origen de datos…</value>
+  </data>
+  <data name="Database_Cli_UsageList" xml:space="preserve">
+    <value>Uso: {0} data-sources [&lt;nombre&gt;] [--json]</value>
+  </data>
+  <data name="Database_Cli_ListLine" xml:space="preserve">
+    <value>{0} – {1} · {2} ({3})</value>
+  </data>
+  <data name="Database_Cli_ListEmpty" xml:space="preserve">
+    <value>No hay orígenes de datos guardados.</value>
+  </data>
+  <data name="Database_Cli_UnknownSource" xml:space="preserve">
+    <value>No existe ningún origen de datos guardado «{0}» (orígenes de datos: {1}).</value>
+  </data>
+  <data name="Database_Cli_SourceWhich" xml:space="preserve">
+    <value>--data-source {0}: la etiqueta tiene varias bases de datos ({1}); indique una con &lt;base&gt;=.</value>
+  </data>
+  <data name="Database_Cli_UsageSaved" xml:space="preserve">
+    <value>[--data-source [&lt;base&gt;=]&lt;nombre&gt;]…</value>
+  </data>
+  <data name="Database_Cli_HelpSaved" xml:space="preserve">
+    <value>Orígenes de datos guardados (página Orígenes de datos): las etiquetas que remiten a uno usan su conexión.
+  --data-source [&lt;base&gt;=]&lt;nombre&gt;   usar el origen de datos guardado para esta base de datos de la etiqueta, solo en esta ejecución
+  {0} data-sources [&lt;nombre&gt;] [--json]   listar los orígenes de datos guardados (sin contraseñas). En alemán: --datenquelle, datenquellen.</value>
+  </data>
 </root>

@@ -47,6 +47,8 @@ public sealed partial class McpProtocolTests
         ("library_list", true, false, true, false),
         ("library_history", true, false, true, false),
         ("library_open", true, false, false, false),
+        // Gespeicherte Datenquellen (nur lesen)
+        ("datasource_list", true, false, true, false),
         // C10: die Werkzeuge der Live-Verbindung (immer gelistet, am Ende)
         ("live_status", true, false, true, false),
         ("live_connect", false, false, true, false),

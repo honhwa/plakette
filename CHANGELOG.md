@@ -4,6 +4,13 @@ All notable changes to Plakette. The format follows [Keep a Changelog](https://k
 
 ## [Unreleased]
 
+### Added
+
+- **Saved data sources**: the new page *Data sources* (full view) sets up a database or list once – the database wizard with the new last step *Name and save* –, tests it (*Test connection* counts the records), shows its connection, sign-in, tables, fields, filter, sorting and search field, opens its records, copies and deletes it. Labels **refer** to a data source (`databases[].savedSource`) instead of copying it: a new server, path or user applies to every label at once; tables, fields, filter and selection stay those of the label. The label keeps a copy of the definition without a password, updated on every save, so it still works on other computers and when it is passed on. In the designer: *Databases › + › Saved data source*, *Save as data source* and *Remove reference to data source*; an empty database list points to the data sources. Passwords stay in the protected credential store only. Own data sources are kept in `datenquellen.json` next to the settings ([schema](docs/schema/plakette-datasources-1.schema.json)).
+- **Print label from data source** on the page *Start* (and on the page *Data sources*): choose a data source and a label – recently used labels that use it first, others are connected to it for the print – and the page *Print* opens with the record browser to search, filter and choose the records. *New label with this data source* creates a label with a text object per field.
+- **Shared data sources**: a `datenquellen.json` in a template library and the company file of the new setting `DataSourcesFile` (policy `dataSources.file`, also in the ADMX templates) offer data sources read only; servers and files on other computers of own data sources and company defaults count as confirmed.
+- Command line: `data-sources` (`datenquellen`) lists the saved data sources, `--data-source [<database>=]<name>` (`--datenquelle`) connects a database of the label to one for a run; labels with a reference resolve it in `print`, `convert` and `check`. MCP: the read-only tool `datasource_list` with a ready database object for `label_edit`.
+
 ## [1.1.0] – 2026-12-03
 
 ### Added

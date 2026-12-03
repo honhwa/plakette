@@ -39,6 +39,7 @@ public sealed class ClaudeCodePluginTests
         ("label_save", "C9", false, true, false, false), ("label_export", "C9", false, true, false, false),
         ("label_close", "C9", false, true, true, false), ("library_list", "C9", true, false, true, false),
         ("library_history", "C9", true, false, true, false), ("library_open", "C9", true, false, false, false),
+        ("datasource_list", "W12", true, false, true, false),
         ("printer_status", "C11", true, false, true, true), ("print", "C11", false, true, false, true),
         ("live_status", "C10", true, false, true, false), ("live_connect", "C10", false, false, true, false),
         ("live_show", "C10", false, false, true, false), ("live_select", "C10", false, false, true, false),

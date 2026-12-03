@@ -103,6 +103,8 @@
       <string id="TrustedFileHosts_Help">Rechnernamen, mit Komma getrennt (z. B. fileserver, fileserver.example.local), deren Dateien ohne Rückfrage geöffnet werden (files.trustedHosts).</string>
       <string id="AllowUnencryptedDatabases">Datenbankserver ohne geprüftes TLS</string>
       <string id="AllowUnencryptedDatabases_Help">Aktiviert: Verbindungen zu Datenbankservern auf anderen Rechnern dürfen auch ohne TLS mit Prüfung von Zertifikat und Name laufen (database.allowUnencrypted). Deaktiviert oder nicht konfiguriert: TLS mit Prüfung. Eine Etikettdatei kann das nie ändern.</string>
+      <string id="DataSourcesFile">Gespeicherte Datenquellen der Firma</string>
+      <string id="DataSourcesFile_Help">Datei datenquellen.json (lokal oder UNC) mit Datenquellen, die Plakette auf der Seite Datenquellen nur lesend anbietet und auf die Etiketten verweisen können, z. B. die Artikeldatenbank der Firma (dataSources.file). Passwörter stehen nie in der Datei.</string>
       <string id="ApproverKeys">Freigabeschlüssel (Vertrauensanker)</string>
       <string id="ApproverKeys_Help">Öffentliche Schlüssel der Freigebenden, mit Komma getrennt (Base64, ECDSA P-256), angelegt mit „freigabe-schluessel anlegen“. Sind Schlüssel gesetzt, zählen für die Freigabesperre nur Freigaben, die mit einem davon signiert sind (production.approverKeys). Nur als Computerrichtlinie; ein Wert in den Einstellungen des Benutzers gilt nie.</string>
       <string id="Supported03">Plakette 1.0 oder neuer</string>
@@ -143,6 +145,7 @@
       <presentation id="CompanyStockCatalog"><textBox refId="CompanyStockCatalog"><label>Pfad</label></textBox></presentation>
       <presentation id="OperatorMode"><dropdownList refId="OperatorMode" defaultItem="0">Betriebsart</dropdownList></presentation>
       <presentation id="LibraryFolders"><textBox refId="LibraryFolders"><label>Wert</label></textBox></presentation>
+      <presentation id="DataSourcesFile"><textBox refId="DataSourcesFile"><label>Wert</label></textBox></presentation>
       <presentation id="FormActionsStartPrograms"><dropdownList refId="FormActionsStartPrograms" defaultItem="0">Formulare: Programme starten</dropdownList></presentation>
       <presentation id="FormActionsWriteFiles"><dropdownList refId="FormActionsWriteFiles" defaultItem="0">Formulare: Dateien schreiben</dropdownList></presentation>
       <presentation id="FormActionsNetwork"><dropdownList refId="FormActionsNetwork" defaultItem="0">Formulare: Zugriff aufs Netz</dropdownList></presentation>

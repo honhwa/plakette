@@ -108,6 +108,8 @@ internal sealed partial class DatabaseWizard
         var panel = new StackPanel();
         panel.Children.Add(DatabaseUi.Text(string.Format(CultureInfo.CurrentCulture, DatabaseStrings.Database_Connection_Intro, DatabaseUi.KindName(Source.Kind)), "bodyStrong"));
         panel.Children.Add(Separator());
+        // Verweis auf eine gespeicherte Datenquelle: Änderungen hier gelten nur für dieses Etikett
+        if (_linked is not null) panel.Children.Add(Hint(string.Format(CultureInfo.CurrentCulture, DatabaseStrings.Database_Saved_LinkedHint, _linked.Source.Name)));
         if (DatabaseConnector.Unavailable(Source) is { } unavailable && Source.Kind != DatabaseKind.Oracle) panel.Children.Add(Hint(unavailable));
 
         bool file = Source.Kind is DatabaseKind.Csv or DatabaseKind.Excel or DatabaseKind.Access or DatabaseKind.Sqlite or DatabaseKind.Dbase;
@@ -211,7 +213,9 @@ internal sealed partial class DatabaseWizard
             passwordBlock.IsVisible = userBlock.IsVisible;
             keyBlock.IsVisible = mode == DatabaseAuthentication.CredentialStore;
             if (mode != DatabaseAuthentication.CredentialStore) c.CredentialKey = null;
-            else if (string.IsNullOrWhiteSpace(key.Text)) key.Text = "plakette/" + (string.IsNullOrWhiteSpace(Source.Name) ? DatabaseUi.KindName(Source.Kind) : Source.Name).ToLowerInvariant().Replace(' ', '-');
+            else if (string.IsNullOrWhiteSpace(key.Text))
+                key.Text = _saved is not null ? SavedDataSources.CredentialKeyFor(_saved)
+                    : "plakette/" + (string.IsNullOrWhiteSpace(Source.Name) ? DatabaseUi.KindName(Source.Kind) : Source.Name).ToLowerInvariant().Replace(' ', '-');
         }
         auth.SelectionChanged += (_, _) => Sync();
         DatabaseUi.OnEdited(user, _ => c.UserName = string.IsNullOrWhiteSpace(user.Text) ? null : user.Text.Trim());
@@ -314,7 +318,8 @@ internal sealed partial class DatabaseWizard
             ],
         });
         if (files.Count == 0 || files[0].TryGetLocalPath() is not { } path) return null;
-        return DatabasePaths.ForSaving(path, _state.Databases.Context().LabelFolder);
+        // Gespeicherte Datenquelle: immer der volle Pfad (gilt für alle Etiketten)
+        return SavedMode ? path : DatabasePaths.ForSaving(path, _state.Databases.Context().LabelFolder);
     }
 
     /// <summary>Windows: ODBC-Datenquellen-Administrator; Linux/macOS: Hinweis auf die Dateien von unixODBC/iODBC.</summary>
@@ -547,7 +552,7 @@ internal sealed partial class DatabaseWizard
 
         if (hasTables)
         {
-            _tableList = new ListBox { Height = 140, SelectionMode = Editing ? SelectionMode.Single : SelectionMode.Multiple };
+            _tableList = new ListBox { Height = 140, SelectionMode = Editing || SavedMode ? SelectionMode.Single : SelectionMode.Multiple };
             _tableList.Classes.Add("table");
             Avalonia.Automation.AutomationProperties.SetName(_tableList, DatabaseStrings.Database_Tables_Available);
             var status = DatabaseUi.Text(DatabaseStrings.Database_Tables_Loading, "caption");
@@ -790,12 +795,12 @@ internal sealed partial class DatabaseWizard
         var used = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
         var name = _originalName ?? Source.Name;
         if (string.IsNullOrEmpty(name)) return used;
-        foreach (var reference in References(_session.View))
+        foreach (var reference in References(ViewDocument))
         {
             int dot = reference.IndexOf('.', StringComparison.Ordinal);
             if (dot > 0 && string.Equals(reference[..dot], name, StringComparison.OrdinalIgnoreCase)) used.Add(reference[(dot + 1)..]);
         }
-        foreach (var link in _session.CurrentLabel.DatabaseLinks ?? [])
+        foreach (var link in CurrentLabel.DatabaseLinks ?? [])
         {
             if (link is null) continue;
             if (string.Equals(link.Master, name, StringComparison.OrdinalIgnoreCase)) used.Add(link.MasterField);

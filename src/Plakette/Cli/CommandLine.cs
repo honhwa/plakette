@@ -161,6 +161,7 @@ internal static class CommandLine
         // B9: Optionen für Datenbanken
         + Environment.NewLine + Environment.NewLine + Format(DatabaseStrings.Database_Cli_Help, CommandName)
         + Environment.NewLine + "  " + DatabaseStrings.Database_Cli_HelpTrust
+        + Environment.NewLine + Format(DatabaseStrings.Database_Cli_HelpSaved, CommandName)
         // B11: Prüfung und Katalog
         + Environment.NewLine + Environment.NewLine + CatalogCommands.Help()
         // B18: Startangaben der Oberfläche

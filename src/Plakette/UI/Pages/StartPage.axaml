@@ -68,6 +68,8 @@
 
             <!-- B12: ZPL-Datei übernehmen und Mitschnitt (UI/Import/ZplImportUi.cs) -->
             <StackPanel x:Name="ImportHost"/>
+            <!-- Etikett aus Datenquelle drucken (UI/DataSources/DataSourceStartCard.cs) -->
+            <StackPanel x:Name="DataSourceHost"/>
             <!-- B14: Bibliothek und Umwandlung alter Vorlagen (UI/Library/StartCards.cs) -->
             <StackPanel x:Name="LibraryHost"/>
 

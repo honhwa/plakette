@@ -1056,4 +1056,315 @@ Plakette ne fait que lire (dans une transaction annulée), mais la requête s’
   <data name="Database_Cli_UsageTrust" xml:space="preserve">
     <value>[--allow-remote] [--allow-sql]</value>
   </data>
+  <data name="Database_Saved_Nav" xml:space="preserve">
+    <value>Sources de données</value>
+  </data>
+  <data name="Database_Saved_Subtitle" xml:space="preserve">
+    <value>Configurez les connexions une fois, testez-les et utilisez-les dans de nombreuses étiquettes</value>
+  </data>
+  <data name="Database_Saved_New" xml:space="preserve">
+    <value>Nouvelle source de données</value>
+  </data>
+  <data name="Database_Saved_Edit" xml:space="preserve">
+    <value>Modifier</value>
+  </data>
+  <data name="Database_Saved_Test" xml:space="preserve">
+    <value>Tester la connexion</value>
+  </data>
+  <data name="Database_Saved_Records" xml:space="preserve">
+    <value>Voir les enregistrements</value>
+  </data>
+  <data name="Database_Saved_Duplicate" xml:space="preserve">
+    <value>Copier</value>
+  </data>
+  <data name="Database_Saved_Delete" xml:space="preserve">
+    <value>Supprimer</value>
+  </data>
+  <data name="Database_Saved_UseInDesigner" xml:space="preserve">
+    <value>Utiliser dans le concepteur</value>
+  </data>
+  <data name="Database_Saved_PrintLabel" xml:space="preserve">
+    <value>Imprimer une étiquette…</value>
+  </data>
+  <data name="Database_Saved_Search" xml:space="preserve">
+    <value>Rechercher des sources de données</value>
+  </data>
+  <data name="Database_Saved_SearchHint" xml:space="preserve">
+    <value>Rechercher…</value>
+  </data>
+  <data name="Database_Saved_Kind" xml:space="preserve">
+    <value>Type</value>
+  </data>
+  <data name="Database_Saved_Target" xml:space="preserve">
+    <value>Connexion</value>
+  </data>
+  <data name="Database_Saved_Tables" xml:space="preserve">
+    <value>Tables</value>
+  </data>
+  <data name="Database_Saved_Query" xml:space="preserve">
+    <value>Requête SQL personnalisée</value>
+  </data>
+  <data name="Database_Saved_Fields" xml:space="preserve">
+    <value>Champs</value>
+  </data>
+  <data name="Database_Saved_Filter" xml:space="preserve">
+    <value>Filtre</value>
+  </data>
+  <data name="Database_Saved_FilterOn" xml:space="preserve">
+    <value>Oui – uniquement les enregistrements correspondants</value>
+  </data>
+  <data name="Database_Saved_Sort" xml:space="preserve">
+    <value>Tri</value>
+  </data>
+  <data name="Database_Saved_SearchField" xml:space="preserve">
+    <value>Champ de recherche (recherche par scan)</value>
+  </data>
+  <data name="Database_Saved_Origin" xml:space="preserve">
+    <value>Origine</value>
+  </data>
+  <data name="Database_Saved_OriginUser" xml:space="preserve">
+    <value>Personnelle</value>
+  </data>
+  <data name="Database_Saved_OriginCompany" xml:space="preserve">
+    <value>Paramètre de l’entreprise</value>
+  </data>
+  <data name="Database_Saved_OriginLibrary" xml:space="preserve">
+    <value>Bibliothèque {0}</value>
+  </data>
+  <data name="Database_Saved_PasswordStored" xml:space="preserve">
+    <value>Mot de passe du magasin d’identifiants (enregistré)</value>
+  </data>
+  <data name="Database_Saved_PasswordMissing" xml:space="preserve">
+    <value>Mot de passe du magasin d’identifiants (pas encore enregistré sur cet ordinateur – modifiez la source de données et saisissez-le)</value>
+  </data>
+  <data name="Database_Saved_UseHint" xml:space="preserve">
+    <value>Les étiquettes font référence à cette source de données : une modification ici (serveur, chemin, connexion) s’applique à toutes. Dans le concepteur : Bases de données › + › Source de données enregistrée.</value>
+  </data>
+  <data name="Database_Saved_ReadOnlyHint" xml:space="preserve">
+    <value>Cette source de données est définie par votre entreprise ou une bibliothèque et ne peut pas être modifiée ici. « Copier » crée votre propre copie modifiable.</value>
+  </data>
+  <data name="Database_Saved_EmptyTitle" xml:space="preserve">
+    <value>Aucune source de données enregistrée pour l’instant</value>
+  </data>
+  <data name="Database_Saved_EmptyText" xml:space="preserve">
+    <value>Configurez une base de données ou une liste une seule fois (par exemple la base d’articles ou Clients.xlsx), testez-la et donnez-lui un nom. Ensuite, chaque étiquette peut l’utiliser, et « Imprimer une étiquette depuis une source de données » sur la page Accueil imprime à partir d’elle sans le concepteur. Les mots de passe sont uniquement conservés dans le magasin d’identifiants protégé du système.</value>
+  </data>
+  <data name="Database_Saved_EmptyButton" xml:space="preserve">
+    <value>Configurer une source de données</value>
+  </data>
+  <data name="Database_Saved_CompanyFile" xml:space="preserve">
+    <value>Sources de données de l’entreprise :</value>
+  </data>
+  <data name="Database_Saved_CompanyNone" xml:space="preserve">
+    <value>aucune</value>
+  </data>
+  <data name="Database_Saved_CompanyPick" xml:space="preserve">
+    <value>Choisir un fichier…</value>
+  </data>
+  <data name="Database_Saved_CompanyClear" xml:space="preserve">
+    <value>Retirer</value>
+  </data>
+  <data name="Database_Saved_CompanyTip" xml:space="preserve">
+    <value>Un fichier datenquellen.json (par exemple sur un lecteur réseau) dont les sources de données apparaissent ici en lecture seule. Les bibliothèques de modèles peuvent aussi contenir un tel fichier.</value>
+  </data>
+  <data name="Database_Saved_CompanyLocked" xml:space="preserve">
+    <value>Défini par une stratégie.</value>
+  </data>
+  <data name="Database_Saved_FileType" xml:space="preserve">
+    <value>Sources de données (JSON)</value>
+  </data>
+  <data name="Database_Saved_Saved" xml:space="preserve">
+    <value>Source de données « {0} » enregistrée.</value>
+  </data>
+  <data name="Database_Saved_Deleted" xml:space="preserve">
+    <value>Source de données « {0} » supprimée.</value>
+  </data>
+  <data name="Database_Saved_DeleteConfirm" xml:space="preserve">
+    <value>Supprimer la source de données « {0} » ? Les étiquettes qui y font référence continuent de fonctionner avec la copie qu’elles contiennent, mais ne suivent plus les modifications.</value>
+  </data>
+  <data name="Database_Saved_CopyName" xml:space="preserve">
+    <value>{0} (copie)</value>
+  </data>
+  <data name="Database_Saved_CopyNameN" xml:space="preserve">
+    <value>{0} (copie {1})</value>
+  </data>
+  <data name="Database_Saved_TestOk" xml:space="preserve">
+    <value>La connexion à « {0} » fonctionne – {1} enregistrements.</value>
+  </data>
+  <data name="Database_Saved_TestOkMany" xml:space="preserve">
+    <value>La connexion à « {0} » fonctionne – plus de {1} enregistrements.</value>
+  </data>
+  <data name="Database_Saved_NewTitle" xml:space="preserve">
+    <value>Nouvelle source de données</value>
+  </data>
+  <data name="Database_Saved_EditTitle" xml:space="preserve">
+    <value>Modifier la source de données « {0} »</value>
+  </data>
+  <data name="Database_Step_Saved" xml:space="preserve">
+    <value>Nom et enregistrement</value>
+  </data>
+  <data name="Database_Saved_PageIntro" xml:space="preserve">
+    <value>Donnez à la source de données un nom sous lequel vous la retrouverez sur la page Sources de données et dans le concepteur. Les étiquettes y font référence sous ce nom ; une modification ultérieure de la connexion s’applique à toutes.</value>
+  </data>
+  <data name="Database_Saved_Name" xml:space="preserve">
+    <value>Nom</value>
+  </data>
+  <data name="Database_Saved_NameHint" xml:space="preserve">
+    <value>Par exemple Base d’articles ou Clients.xlsx.</value>
+  </data>
+  <data name="Database_Saved_Description" xml:space="preserve">
+    <value>Description</value>
+  </data>
+  <data name="Database_Saved_FieldName" xml:space="preserve">
+    <value>Nom des champs dans les étiquettes</value>
+  </data>
+  <data name="Database_Saved_FieldNameHint" xml:space="preserve">
+    <value>Dans une étiquette, les champs s’appellent {0}.</value>
+  </data>
+  <data name="Database_Saved_ExampleField" xml:space="preserve">
+    <value>Champ</value>
+  </data>
+  <data name="Database_Saved_SecretsHint" xml:space="preserve">
+    <value>La source de données est enregistrée sans mot de passe. Avec « Mot de passe du magasin d’identifiants », le mot de passe reste uniquement dans le magasin protégé du système de cet ordinateur.</value>
+  </data>
+  <data name="Database_Saved_LinkedHint" xml:space="preserve">
+    <value>Cette base de données utilise la source de données enregistrée « {0} ». Si vous modifiez la connexion ici, elle ne s’applique qu’à cette étiquette et la référence est supprimée. Modifiez la source de données elle-même sur la page Sources de données.</value>
+  </data>
+  <data name="Database_Saved_ReadOnly" xml:space="preserve">
+    <value>La source de données « {0} » est définie par votre entreprise ou une bibliothèque et ne peut pas être modifiée ici.</value>
+  </data>
+  <data name="Database_Saved_NameMissing" xml:space="preserve">
+    <value>Veuillez saisir un nom pour la source de données.</value>
+  </data>
+  <data name="Database_Saved_NameTooLong" xml:space="preserve">
+    <value>Le nom est trop long ({0} caractères au maximum).</value>
+  </data>
+  <data name="Database_Saved_NameInvalid" xml:space="preserve">
+    <value>« {0} » contient des caractères de contrôle et ne peut pas être le nom d’une source de données.</value>
+  </data>
+  <data name="Database_Saved_NameTaken" xml:space="preserve">
+    <value>Il existe déjà une source de données « {0} ».</value>
+  </data>
+  <data name="Database_Saved_FileBroken" xml:space="preserve">
+    <value>Le fichier de sources de données « {0} » est illisible : {1}</value>
+  </data>
+  <data name="Database_Saved_FileVersion" xml:space="preserve">
+    <value>« {0} » n’est pas un fichier de sources de données Plakette (la clé {1} avec la version 1 manque).</value>
+  </data>
+  <data name="Database_Saved_SaveFailed" xml:space="preserve">
+    <value>Les sources de données n’ont pas pu être enregistrées : {0}</value>
+  </data>
+  <data name="Database_Saved_DemoName" xml:space="preserve">
+    <value>Liste d’articles.csv</value>
+  </data>
+  <data name="Database_Saved_DemoDescription" xml:space="preserve">
+    <value>Exemple : une liste CSV dans le dossier de la démo.</value>
+  </data>
+  <data name="Database_Panel_AddSaved" xml:space="preserve">
+    <value>Source de données enregistrée</value>
+  </data>
+  <data name="Database_Panel_ManageSaved" xml:space="preserve">
+    <value>Gérer les sources de données…</value>
+  </data>
+  <data name="Database_Panel_NoSaved" xml:space="preserve">
+    <value>Aucune source de données enregistrée</value>
+  </data>
+  <data name="Database_Panel_EmptySaved" xml:space="preserve">
+    <value>Pas encore de base de données. Ajoutez-en une avec + – par exemple une source de données enregistrée que d’autres étiquettes utilisent aussi.</value>
+  </data>
+  <data name="Database_Panel_SaveAsSource" xml:space="preserve">
+    <value>Enregistrer comme source de données</value>
+  </data>
+  <data name="Database_Panel_Unlink" xml:space="preserve">
+    <value>Supprimer la référence à la source de données</value>
+  </data>
+  <data name="Database_Panel_SavedAdded" xml:space="preserve">
+    <value>La source de données « {0} » est maintenant dans l’étiquette sous le nom « {1} » – faites glisser ses champs sur l’étiquette.</value>
+  </data>
+  <data name="Database_Panel_SavedAsSource" xml:space="preserve">
+    <value>Enregistrée comme source de données « {0} » – d’autres étiquettes peuvent maintenant l’utiliser.</value>
+  </data>
+  <data name="Database_Panel_Linked" xml:space="preserve">
+    <value>Source de données « {0} »</value>
+  </data>
+  <data name="Database_Panel_LinkedMissing" xml:space="preserve">
+    <value>Source de données « {0} » introuvable ici – la copie de l’étiquette s’applique</value>
+  </data>
+  <data name="Database_Print_Title" xml:space="preserve">
+    <value>Imprimer une étiquette depuis une source de données</value>
+  </data>
+  <data name="Database_Print_Intro" xml:space="preserve">
+    <value>Choisissez la source de données et l’étiquette. Sur la page Imprimer, recherchez et choisissez ensuite les enregistrements, puis imprimez – sans le concepteur.</value>
+  </data>
+  <data name="Database_Print_Source" xml:space="preserve">
+    <value>Source de données</value>
+  </data>
+  <data name="Database_Print_Template" xml:space="preserve">
+    <value>Étiquette</value>
+  </data>
+  <data name="Database_Print_Bind" xml:space="preserve">
+    <value>Base de données de l’étiquette</value>
+  </data>
+  <data name="Database_Print_BindHint" xml:space="preserve">
+    <value>Cette étiquette n’utilise pas encore « {0} » : la base de données choisie y est reliée pour l’impression (enregistrez l’étiquette pour le conserver).</value>
+  </data>
+  <data name="Database_Print_Bound" xml:space="preserve">
+    <value>La base de données « {0} » utilise maintenant la source de données « {1} ».</value>
+  </data>
+  <data name="Database_Print_Continue" xml:space="preserve">
+    <value>Choisir les enregistrements</value>
+  </data>
+  <data name="Database_Print_OtherFile" xml:space="preserve">
+    <value>Autre étiquette…</value>
+  </data>
+  <data name="Database_Print_NewLabel" xml:space="preserve">
+    <value>Nouvelle étiquette avec cette source de données</value>
+  </data>
+  <data name="Database_Print_NoSources" xml:space="preserve">
+    <value>Aucune source de données enregistrée – configurez-en une sur la page Sources de données.</value>
+  </data>
+  <data name="Database_Print_NoTemplates" xml:space="preserve">
+    <value>Aucune étiquette récente avec une base de données. Choisissez une autre étiquette ou créez-en une nouvelle.</value>
+  </data>
+  <data name="Database_Print_Uses" xml:space="preserve">
+    <value>Utilise cette source de données (base de données « {0} »)</value>
+  </data>
+  <data name="Database_Print_NotLinked" xml:space="preserve">
+    <value>Pas encore reliée – sera reliée pour l’impression</value>
+  </data>
+  <data name="Database_Print_NoDatabase" xml:space="preserve">
+    <value>« {0} » n’a aucune base de données pouvant utiliser la source de données.</value>
+  </data>
+  <data name="Database_Start_Title" xml:space="preserve">
+    <value>Imprimer une étiquette depuis une source de données</value>
+  </data>
+  <data name="Database_Start_Text" xml:space="preserve">
+    <value>Choisissez une source de données enregistrée et une étiquette, recherchez les enregistrements et imprimez – sans le concepteur.</value>
+  </data>
+  <data name="Database_Start_Button" xml:space="preserve">
+    <value>Imprimer depuis une source de données…</value>
+  </data>
+  <data name="Database_Cli_UsageList" xml:space="preserve">
+    <value>Utilisation : {0} data-sources [&lt;nom&gt;] [--json]</value>
+  </data>
+  <data name="Database_Cli_ListLine" xml:space="preserve">
+    <value>{0} – {1} · {2} ({3})</value>
+  </data>
+  <data name="Database_Cli_ListEmpty" xml:space="preserve">
+    <value>Aucune source de données enregistrée.</value>
+  </data>
+  <data name="Database_Cli_UnknownSource" xml:space="preserve">
+    <value>Il n’existe aucune source de données enregistrée « {0} » (sources de données : {1}).</value>
+  </data>
+  <data name="Database_Cli_SourceWhich" xml:space="preserve">
+    <value>--data-source {0} : l’étiquette a plusieurs bases de données ({1}) ; indiquez-en une avec &lt;base&gt;=.</value>
+  </data>
+  <data name="Database_Cli_UsageSaved" xml:space="preserve">
+    <value>[--data-source [&lt;base&gt;=]&lt;nom&gt;]…</value>
+  </data>
+  <data name="Database_Cli_HelpSaved" xml:space="preserve">
+    <value>Sources de données enregistrées (page Sources de données) : les étiquettes qui y font référence utilisent sa connexion.
+  --data-source [&lt;base&gt;=]&lt;nom&gt;   utiliser la source de données enregistrée pour cette base de données de l’étiquette, pour cette exécution uniquement
+  {0} data-sources [&lt;nom&gt;] [--json]   lister les sources de données enregistrées (sans mots de passe). En allemand : --datenquelle, datenquellen.</value>
+  </data>
 </root>

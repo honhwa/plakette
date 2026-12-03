@@ -115,7 +115,8 @@ internal sealed partial class PlaketteTools
         }
         // Wie die Vorschau (AutomationPreview): nur Ordner, Zeitlimits und Grenzen; nie AllowRemote, eigenes SQL oder Bestätigungen
         var context = AutomationPreview.Context(view, null, call.Policy);
-        foreach (var source in sources)
+        // Verweise auf gespeicherte Datenquellen: geprüft wird das Ziel, das wirklich geöffnet wird
+        foreach (var source in sources.Select(s => context.DataSources.Resolve(s).Effective))
         {
             // Ohne Zugriff entschieden: eine Datei auf einem anderen Rechner nur aus files.trustedHosts, ein Server dort nie
             if (DatabaseConnector.RemoteTarget(source, context) is { } target)

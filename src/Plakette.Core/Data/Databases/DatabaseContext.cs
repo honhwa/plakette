@@ -74,6 +74,57 @@ public sealed class DatabaseContext
     /// <summary>Kultur für Zahlen und Datum in Textform.</summary>
     public CultureInfo Culture { get; init; } = CultureInfo.CurrentCulture;
 
+    /// <summary>
+    /// Gespeicherte Datenquellen, auf die Datenbanken des Etiketts verweisen (<see cref="DatabaseSource.SavedSource"/>);
+    /// Standard: die des Programms (<see cref="SavedDataSources.Current"/>).
+    /// </summary>
+    public SavedDataSources DataSources { get; init; } = SavedDataSources.Current;
+
+    /// <summary>Derselbe Rahmen mit weiteren bestätigten Zielen.</summary>
+    public DatabaseContext WithConfirmed(IEnumerable<string> targets)
+    {
+        ArgumentNullException.ThrowIfNull(targets);
+        var confirmed = new HashSet<string>(ConfirmedTargets, StringComparer.OrdinalIgnoreCase);
+        confirmed.UnionWith(targets);
+        return new DatabaseContext
+        {
+            LabelFolder = LabelFolder,
+            Logins = Logins,
+            AllowRemote = AllowRemote,
+            AllowCustomQueries = AllowCustomQueries,
+            AllowUnencrypted = AllowUnencrypted,
+            ConfirmedTargets = confirmed,
+            ConnectTimeout = ConnectTimeout,
+            CommandTimeout = CommandTimeout,
+            MaxFileBytes = MaxFileBytes,
+            MaxUnpackedBytes = MaxUnpackedBytes,
+            MaxRecords = MaxRecords,
+            Culture = Culture,
+            DataSources = DataSources,
+        };
+    }
+
+    /// <summary>
+    /// Die Datenbank, wie sie geöffnet wird (Verweis auf eine gespeicherte Datenquelle aufgelöst), und der Rahmen dazu:
+    /// Verweist sie auf eine eigene Datenquelle oder eine Firmenvorgabe (<see cref="SavedDataSourceEntry.Trusted"/>),
+    /// gelten deren Ziel und – wenn das Etikett dieselbe eigene Abfrage nennt – diese Abfrage als bestätigt (nicht im Bereich
+    /// der KI).
+    /// </summary>
+    public (DatabaseSource Source, DatabaseContext Context, DataSourceResolution Resolution) Effective(DatabaseSource source)
+    {
+        ArgumentNullException.ThrowIfNull(source);
+        var resolution = DataSources.Resolve(source);
+        // Im Bereich der KI gibt es keine Bestätigungen (§6.8): Ziele und eigenes SQL prüft der Leser wie sonst auch
+        if (resolution.Entry is not { Trusted: true } entry || Security.PathGuard.IsTrustedHostsOnly) return (resolution.Effective, this, resolution);
+        var effective = resolution.Effective;
+        var trusted = new List<string>();
+        if (DatabaseConnector.RemoteTarget(effective, this) is { } target) trusted.Add(target);
+        if (DatabaseConnector.QueryKey(effective) is { } key
+            && string.Equals(effective.Query?.Trim(), entry.Source.Definition?.Query?.Trim(), StringComparison.Ordinal))
+            trusted.Add(key);
+        return (effective, trusted.Count == 0 ? this : WithConfirmed(trusted), resolution);
+    }
+
     /// <summary>Der volle Pfad einer Datei der Datenbank (relativ ab <see cref="LabelFolder"/>).</summary>
     public string ResolvePath(string path)
     {

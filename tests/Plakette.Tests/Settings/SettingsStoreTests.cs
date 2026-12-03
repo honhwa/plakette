@@ -149,6 +149,7 @@ public sealed class SettingsStoreTests : IDisposable
         RemoteFiles = Plakette.Core.Security.RemoteFileAccess.Deny,
         TrustedFileHosts = ["fileserver"],
         AllowUnencryptedDatabases = true,
+        DataSourcesFile = Path.Combine(Path.GetTempPath(), "firma", "datenquellen.json"),
         ApproverKeys = ["MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE"],
         // C8: KI-Assistenten
         AiEnabled = false,

@@ -33,11 +33,15 @@ public class NavButton : RadioButton
     public static readonly StyledProperty<string?> GlyphProperty = AvaloniaProperty.Register<NavButton, string?>(nameof(Glyph));
     /// <summary>Abzeichen rechts (z. B. „!“).</summary>
     public static readonly StyledProperty<string?> BadgeProperty = AvaloniaProperty.Register<NavButton, string?>(nameof(Badge));
+    /// <summary>Eigene Geometrie statt eines Zeichens der Symbolschrift (16 × 16, als Linie gezeichnet).</summary>
+    public static readonly StyledProperty<Avalonia.Media.Geometry?> ShapeProperty = AvaloniaProperty.Register<NavButton, Avalonia.Media.Geometry?>(nameof(Shape));
 
     /// <summary>Zeichen der Symbolschrift.</summary>
     public string? Glyph { get => GetValue(GlyphProperty); set => SetValue(GlyphProperty, value); }
     /// <summary>Abzeichen rechts.</summary>
     public string? Badge { get => GetValue(BadgeProperty); set => SetValue(BadgeProperty, value); }
+    /// <summary>Eigene Geometrie statt <see cref="Glyph"/> (für Symbole, die die Symbolschrift nicht hat).</summary>
+    public Avalonia.Media.Geometry? Shape { get => GetValue(ShapeProperty); set => SetValue(ShapeProperty, value); }
 
     private bool _warning;
 

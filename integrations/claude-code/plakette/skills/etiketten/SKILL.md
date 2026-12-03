@@ -81,7 +81,8 @@ are not sure about.
 
 Other tools: `data_resolve` (values of every data source and the resolved content of each item),
 `label_printer_code` (the bytes Plakette would send, as text; `language` to see another printer language),
-`library_history` (versions of a template). IDs live only in this server process and expire after 2 hours without use;
+`library_history` (versions of a template), `datasource_list` (saved data sources of the user; add an entry's `database`
+object to a label's `databases` with `label_edit` to use it). IDs live only in this server process and expire after 2 hours without use;
 `ai.document.unknown` means: open the file again.
 
 ## label_edit operations

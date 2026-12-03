@@ -104,6 +104,8 @@
       <string id="TrustedFileHosts_Help">Nombres de equipos separados por comas (p. ej. fileserver, fileserver.example.local) cuyos archivos se abren sin preguntar (files.trustedHosts).</string>
       <string id="AllowUnencryptedDatabases">Servidores de bases de datos sin TLS verificado</string>
       <string id="AllowUnencryptedDatabases_Help">Habilitado: las conexiones a servidores de bases de datos en otros equipos también pueden funcionar sin TLS con comprobación de certificado y nombre (database.allowUnencrypted). Deshabilitado o no configurado: TLS con verificación. Un archivo de etiqueta nunca puede cambiarlo.</string>
+      <string id="DataSourcesFile">Orígenes de datos de la empresa</string>
+      <string id="DataSourcesFile_Help">Archivo datenquellen.json (local o UNC) con orígenes de datos que Plakette ofrece solo para lectura en la página Orígenes de datos y a los que pueden remitir las etiquetas, p. ej. la base de datos de artículos de la empresa (dataSources.file). Las contraseñas nunca se guardan en el archivo.</string>
       <string id="ApproverKeys">Claves de aprobación (anclas de confianza)</string>
       <string id="ApproverKeys_Help">Claves públicas de los aprobadores separadas por comas (Base64, ECDSA P-256), creadas con “approval-key create”. Con claves, para el bloqueo de aprobación solo cuentan las aprobaciones firmadas con una de ellas (production.approverKeys). Solo como directiva de equipo; un valor en la configuración del usuario nunca se usa.</string>
       <string id="Supported03">Plakette 1.0 o posterior</string>
@@ -144,6 +146,7 @@
       <presentation id="CompanyStockCatalog"><textBox refId="CompanyStockCatalog"><label>Ruta</label></textBox></presentation>
       <presentation id="OperatorMode"><dropdownList refId="OperatorMode" defaultItem="0">Modo de operador</dropdownList></presentation>
       <presentation id="LibraryFolders"><textBox refId="LibraryFolders"><label>Valor</label></textBox></presentation>
+      <presentation id="DataSourcesFile"><textBox refId="DataSourcesFile"><label>Valor</label></textBox></presentation>
       <presentation id="FormActionsStartPrograms"><dropdownList refId="FormActionsStartPrograms" defaultItem="0">Formularios: iniciar programas</dropdownList></presentation>
       <presentation id="FormActionsWriteFiles"><dropdownList refId="FormActionsWriteFiles" defaultItem="0">Formularios: escribir archivos</dropdownList></presentation>
       <presentation id="FormActionsNetwork"><dropdownList refId="FormActionsNetwork" defaultItem="0">Formularios: acceso a la red</dropdownList></presentation>

@@ -344,6 +344,13 @@
       <enabledValue><decimal value="1" /></enabledValue>
       <disabledValue><decimal value="0" /></disabledValue>
     </policy>
+    <policy name="DataSourcesFile" class="Both" displayName="$(string.DataSourcesFile)" explainText="$(string.DataSourcesFile_Help)" key="Software\Policies\ICT-Baden\Plakette" presentation="$(presentation.DataSourcesFile)">
+      <parentCategory ref="Cat_Library" />
+      <supportedOn ref="SUPPORTED_Plakette02" />
+      <elements>
+        <text id="DataSourcesFile" valueName="DataSourcesFile" />
+      </elements>
+    </policy>
     <policy name="ApproverKeys" class="Machine" displayName="$(string.ApproverKeys)" explainText="$(string.ApproverKeys_Help)" key="Software\Policies\ICT-Baden\Plakette" presentation="$(presentation.ApproverKeys)">
       <parentCategory ref="Cat_Security" />
       <supportedOn ref="SUPPORTED_Plakette02" />

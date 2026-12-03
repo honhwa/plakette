@@ -58,14 +58,16 @@ public sealed class DatabaseData
         {
             if (source is null || string.IsNullOrEmpty(source.Name) || result.ContainsKey(source.Name)) continue;
             ct.ThrowIfCancellationRequested();
+            // Verweis auf eine gespeicherte Datenquelle: deren Verbindung gilt (die geladene Datenbank nennt sie)
+            var (effective, effectiveContext, _) = context.Effective(source);
             try
             {
-                var records = DatabaseReader.Read(source, context, values, limit, ct);
-                result[source.Name] = new LoadedDatabase(source, records, null, null);
+                var records = DatabaseReader.Read(effective, effectiveContext, values, limit, ct);
+                result[source.Name] = new LoadedDatabase(effective, records, null, null);
             }
             catch (DatabaseException ex)
             {
-                result[source.Name] = new LoadedDatabase(source, null, ex.Message, ex.Kind);
+                result[source.Name] = new LoadedDatabase(effective, null, ex.Message, ex.Kind);
             }
         }
         return new DatabaseData(result);

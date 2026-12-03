@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/ict-baden/plakette/raw/main/docs/schema/plakette-datasources-1.schema.json",
+  "title": "Plakette saved data sources (datenquellen.json), version 1",
+  "description": "Data sources of the page Data sources: the user's own file next to the settings, a company file (setting DataSourcesFile, policy dataSources.file) or the file in a template library. Labels refer to them with databases[].savedSource. Never contains a password.",
+  "type": "object",
+  "required": [
+    "plaketteDataSources"
+  ],
+  "properties": {
+    "plaketteDataSources": {
+      "type": "integer",
+      "const": 1
+    },
+    "dataSources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "definition"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "Stays the same when the data source is renamed (\"ds-\" and 12 hex digits). May be missing in a shared file written by hand."
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 80,
+            "description": "Unique regardless of case."
+          },
+          "description": {
+            "type": "string",
+            "default": ""
+          },
+          "definition": {
+            "$ref": "plakette-3.schema.json#/$defs/DatabaseSource",
+            "description": "A database as in a label; definition.name is the name of the fields in labels. Relative file paths count from the folder of the file."
+          }
+        }
+      }
+    }
+  }
+}

@@ -27,7 +27,7 @@ internal sealed class DatabasePanel : UserControl
     internal static readonly DataFormat<string> FieldFormat = DataFormat.CreateInProcessFormat<string>("plakette-database-field");
 
     private readonly ListBox _list = new();
-    private readonly TextBlock _empty = DatabaseUi.Text(DatabaseStrings.Database_Panel_Empty, "caption");
+    private readonly StackPanel _empty = new() { Spacing = 6 };
     private readonly Button _edit = DatabaseUi.Tool("", DatabaseStrings.Database_Panel_Edit);
     private readonly Button _delete = DatabaseUi.Tool("", DatabaseStrings.Database_Panel_Delete);
     private readonly Button _browse = DatabaseUi.Tool("", DatabaseStrings.Database_Panel_Records);
@@ -67,7 +67,16 @@ internal sealed class DatabasePanel : UserControl
         var all = new MenuItem { Header = DatabaseStrings.Database_Panel_AddAll };
         all.Click += (_, _) => _ = NewAsync(null);
         menu.Items.Add(all);
+        // Gespeicherte Datenquellen (Seite Datenquellen): als Datenbank mit Verweis ins Etikett
+        menu.Items.Add(new Separator());
+        var saved = new MenuItem { Header = DatabaseStrings.Database_Panel_AddSaved };
+        menu.Items.Add(saved);
+        var manage = new MenuItem { Header = DatabaseStrings.Database_Panel_ManageSaved };
+        manage.Click += (_, _) => _session?.State.RequestPage("datenquellen");
+        menu.Items.Add(manage);
+        menu.Opening += (_, _) => FillSavedMenu(saved);
         add.Flyout = menu;
+        _addButton = add;
         _edit.Click += (_, _) => _ = EditAsync();
         _delete.Click += (_, _) => _ = DeleteAsync();
         _browse.Click += (_, _) => _ = BrowseAsync();
@@ -92,6 +101,13 @@ internal sealed class DatabasePanel : UserControl
         commands.Children.Add(_browse);
         commands.Children.Add(_delete);
         _empty.Margin = new Thickness(12, 0, 12, 8);
+        // Auffindbar: ohne Datenbank ein deutlicher Hinweis auf „+“ und die gespeicherten Datenquellen
+        _empty.Children.Add(DatabaseUi.Text(DatabaseStrings.Database_Panel_EmptySaved, "caption"));
+        var link = new Button { Content = DatabaseStrings.Database_Panel_ManageSaved, Padding = new Thickness(0), HorizontalAlignment = HorizontalAlignment.Left };
+        link.Classes.Add("link");
+        link.Click += (_, _) => _session?.State.RequestPage("datenquellen");
+        Avalonia.Automation.AutomationProperties.SetName(link, DatabaseStrings.Database_Panel_ManageSaved);
+        _empty.Children.Add(link);
         _open.Margin = new Thickness(12, 0, 12, 6);
         var footer = new StackPanel();
         footer.Children.Add(commands);
@@ -118,6 +134,18 @@ internal sealed class DatabasePanel : UserControl
             item.Click += (_, _) => action();
             context.Items.Add(item);
         }
+        context.Items.Add(new Separator());
+        var saveAs = new MenuItem { Header = DatabaseStrings.Database_Panel_SaveAsSource };
+        saveAs.Click += (_, _) => SaveAsSource();
+        context.Items.Add(saveAs);
+        var unlink = new MenuItem { Header = DatabaseStrings.Database_Panel_Unlink };
+        unlink.Click += (_, _) => Unlink();
+        context.Items.Add(unlink);
+        context.Opening += (_, _) =>
+        {
+            saveAs.IsEnabled = SelectedDatabase is { SavedSource: null };
+            unlink.IsEnabled = SelectedDatabase is { SavedSource: not null };
+        };
         _list.ContextMenu = context;
         var card = new Border { Child = dock, Padding = new Thickness(0) };
         card.Classes.Add("card");
@@ -125,8 +153,16 @@ internal sealed class DatabasePanel : UserControl
         UpdateCommands();
     }
 
+    private Button? _addButton;
+
     /// <summary>Die Liste (Tests).</summary>
     internal ListBox List => _list;
+
+    /// <summary>Der Hinweis bei leerer Liste (Tests).</summary>
+    internal Control EmptyHint => _empty;
+
+    /// <summary>Der Knopf „Hinzufügen“ mit dem Menü (Tests).</summary>
+    internal Button? AddButton => _addButton;
 
     /// <summary>Der Laufzeitschalter „Datenbanken öffnen“ (Tests).</summary>
     internal CheckBox OpenSwitch => _open;
@@ -172,7 +208,7 @@ internal sealed class DatabasePanel : UserControl
         var document = _session.View;
         var data = _session.State.Databases.OpenInDesigner ? _session.State.Databases.Data(document, DatabaseUi.DefaultValues(document, _session.Clock)) : null;
         var databases = (document.PrimaryLabel.Databases ?? []).Where(d => d is not null).ToList();
-        var signature = string.Join("\n", databases.Select(d => d.Name + "\t" + d.Kind + "\t" + d.NeedsReconnect + "\t" + string.Join(",", SqlQueryBuilder.AllFields(d).Select(f => f.Name + f.Include))))
+        var signature = string.Join("\n", databases.Select(d => d.Name + "\t" + d.Kind + "\t" + d.NeedsReconnect + "\t" + d.SavedSource?.Name + "\t" + string.Join(",", SqlQueryBuilder.AllFields(d).Select(f => f.Name + f.Include))))
             + "\n" + (data is null ? "-" : string.Join(",", data.Databases.Values.Select(l => l.Source.Name + ":" + (l.Records?.Count.ToString(CultureInfo.InvariantCulture) ?? l.Error))));
         if (!force && signature == _signature) return;
         _signature = signature;
@@ -223,6 +259,18 @@ internal sealed class DatabasePanel : UserControl
         else line.SetResource(TextBlock.ForegroundProperty, "TextFillColorSecondaryBrush");
         ToolTip.SetTip(line, state);
         panel.Children.Add(line);
+        // Verweis auf eine gespeicherte Datenquelle (fehlt sie hier, gilt die Kopie im Etikett)
+        if (database.SavedSource is { } reference && _session is not null)
+        {
+            var entry = _session.State.DataSources.Find(reference);
+            var linked = DatabaseUi.Text(entry is null
+                ? string.Format(CultureInfo.CurrentCulture, DatabaseStrings.Database_Panel_LinkedMissing, reference.Name)
+                : string.Format(CultureInfo.CurrentCulture, DatabaseStrings.Database_Panel_Linked, entry.Source.Name), "listCaption", wrap: false);
+            linked.FontSize = 11;
+            linked.SetResource(TextBlock.ForegroundProperty, entry is null ? "SystemFillColorCautionBrush" : "AccentTextFillColorPrimaryBrush");
+            ToolTip.SetTip(linked, linked.Text);
+            panel.Children.Add(linked);
+        }
         return new ListBoxItem { Content = panel, Tag = database };
     }
 
@@ -373,6 +421,100 @@ internal sealed class DatabasePanel : UserControl
         var browser = RecordBrowser.ForDesigner(_session.State, _session.View, _session.Clock, SelectedDatabase?.Name);
         LastBrowser = browser;
         await browser.ShowAsync(this);
+    }
+
+    // ================= Gespeicherte Datenquellen =================
+
+    private void FillSavedMenu(MenuItem parent)
+    {
+        parent.Items.Clear();
+        var entries = _session?.State.DataSources.Entries ?? [];
+        if (entries.Count == 0)
+        {
+            parent.Items.Add(new MenuItem { Header = DatabaseStrings.Database_Panel_NoSaved, IsEnabled = false });
+            return;
+        }
+        foreach (var entry in entries)
+        {
+            var item = new MenuItem { Header = entry.Source.Name };
+            ToolTip.SetTip(item, DataSources.DataSourcesPage.Target(entry.Source.Definition));
+            item.Click += (_, _) => AddSaved(entry);
+            parent.Items.Add(item);
+        }
+    }
+
+    /// <summary>
+    /// Nimmt eine gespeicherte Datenquelle als Datenbank mit Verweis ins Etikett (ein Schritt für Rückgängig): Kopie der
+    /// Definition unter einem freien Namen; Art, Verbindung und Textdatei kommen beim Öffnen aus der Datenquelle.
+    /// </summary>
+    internal DatabaseSource? AddSaved(SavedDataSourceEntry entry)
+    {
+        if (_session is null) return null;
+        var label = _session.CurrentLabel;
+        var taken = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+        foreach (var v in _session.Variables) if (v is not null) taken.Add(v.Name);
+        foreach (var f in label.Functions ?? []) if (f is not null) taken.Add(f.Name);
+        foreach (var d in label.Databases ?? []) if (d is not null) taken.Add(d.Name);
+        var database = SavedDataSources.ForLabel(entry, taken);
+        // Eigene Datenquellen und Firmenvorgaben: Ziel und Abfrage hat der Benutzer bzw. Administrator festgelegt
+        var context = _session.State.Databases.Context();
+        if (entry.Trusted && context.Effective(database).Context is { } trusted)
+            foreach (var target in trusted.ConfirmedTargets.Where(t => !_session.State.Databases.IsConfirmed(t)).ToList()) _session.State.Databases.Confirm(target);
+        _session.Edit(document => (document.PrimaryLabel.Databases ??= []).Add(database));
+        Refresh(force: true);
+        _list.SelectedItem = _list.Items.OfType<ListBoxItem>().FirstOrDefault(i => i.Tag is DatabaseSource s && s.Name == database.Name);
+        _session.State.Report(NoticeKind.Success, string.Format(CultureInfo.CurrentCulture, DatabaseStrings.Database_Panel_SavedAdded, entry.Source.Name, database.Name));
+        return database;
+    }
+
+    /// <summary>
+    /// Gewählte Datenbank als gespeicherte Datenquelle ablegen (Pfade voll) und im Etikett darauf verweisen – so nutzen
+    /// andere Etiketten dieselbe Verbindung.
+    /// </summary>
+    internal SavedDataSourceEntry? SaveAsSource()
+    {
+        if (_session is null || SelectedDatabase is not { SavedSource: null } database) return null;
+        var state = _session.State;
+        var definition = SavedDataSources.Clone(database);
+        if (definition.Connection?.FilePath is { Length: > 0 } path) definition.Connection.FilePath = state.Databases.Context().ResolvePath(path);
+        definition.SavedSource = null;
+        var names = new HashSet<string>(state.DataSources.Entries.Select(e => e.Source.Name), StringComparer.OrdinalIgnoreCase);
+        string name = database.Name;
+        for (int i = 2; names.Contains(name); i++) name = database.Name + " " + i.ToString(CultureInfo.CurrentCulture);
+        SavedDataSourceEntry saved;
+        try
+        {
+            saved = state.DataSources.Save(new SavedDataSource { Id = SavedDataSources.NewId(), Name = name, Description = database.Description, Definition = definition });
+        }
+        catch (SavedDataSourceException ex)
+        {
+            state.Report(NoticeKind.Error, ex.Message);
+            return null;
+        }
+        var databaseName = database.Name;
+        _session.Edit(document =>
+        {
+            if (document.PrimaryLabel.Databases.FirstOrDefault(d => d is not null && string.Equals(d.Name, databaseName, StringComparison.OrdinalIgnoreCase)) is { } target)
+                target.SavedSource = new DataSourceReference { Id = saved.Source.Id, Name = saved.Source.Name };
+        });
+        Refresh(force: true);
+        state.Report(NoticeKind.Success, string.Format(CultureInfo.CurrentCulture, DatabaseStrings.Database_Panel_SavedAsSource, saved.Source.Name));
+        return saved;
+    }
+
+    /// <summary>Verweis lösen: die Datenbank behält die Kopie (aktueller Stand der Datenquelle) und gilt nur noch für dieses Etikett.</summary>
+    internal void Unlink()
+    {
+        if (_session is null || SelectedDatabase is not { SavedSource: not null } database) return;
+        var databaseName = database.Name;
+        var state = _session.State;
+        _session.Edit(document =>
+        {
+            state.DataSources.RefreshEmbedded(document);
+            if (document.PrimaryLabel.Databases.FirstOrDefault(d => d is not null && string.Equals(d.Name, databaseName, StringComparison.OrdinalIgnoreCase)) is { } target)
+                target.SavedSource = null;
+        });
+        Refresh(force: true);
     }
 
     /// <summary>Ein Feld in der Liste.</summary>

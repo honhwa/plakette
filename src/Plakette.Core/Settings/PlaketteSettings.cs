@@ -390,6 +390,12 @@ public sealed record PlaketteSettings
     public bool AllowUnencryptedDatabases { get; init; }
 
     /// <summary>
+    /// Gespeicherte Datenquellen der Firma (Richtlinie <c>dataSources.file</c>): eine Datei <c>datenquellen.json</c>, lokal
+    /// oder auf einem Netzlaufwerk, deren Datenquellen auf der Seite <i>Datenquellen</i> nur lesend erscheinen; "" = keine.
+    /// </summary>
+    public string DataSourcesFile { get; init; } = "";
+
+    /// <summary>
     /// Sicherheit (SEC-008): öffentliche Schlüssel der Freigebenden (Base64, ECDSA P-256), Richtlinie
     /// <c>production.approverKeys</c>. Gilt nur als Richtlinie – ein Wert in der Datei des Benutzers wird nie als Anker genommen.
     /// </summary>

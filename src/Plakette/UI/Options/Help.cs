@@ -50,6 +50,8 @@ internal static class Help
         "designer" or "formulare" => "designer",
         // B14: die Bibliothek gehört zu den Dateien
         "bibliothek" => "files",
+        // Gespeicherte Datenquellen gehören zu den Daten
+        "datenquellen" => "data",
         "drucken" => "print",
         "drucker" => "printers",
         // B19: der Verlauf gehört zum Drucken

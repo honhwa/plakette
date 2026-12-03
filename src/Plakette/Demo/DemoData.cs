@@ -36,6 +36,43 @@ internal static class DemoData
         DefaultPrinterId = PrinterId,
     });
 
+    /// <summary>
+    /// Beispiel einer gespeicherten Datenquelle (Seite Datenquellen): eine CSV-Liste im Ordner der Demo. Mit
+    /// <paramref name="write"/> wird die Datei angelegt (Demo), sonst nur genannt (Screenshots schreiben nichts).
+    /// </summary>
+    public static Core.Data.Databases.SavedDataSource DataSource(string folder, bool write)
+    {
+        var path = Path.Combine(folder, "items.csv");
+        if (write)
+        {
+            try
+            {
+                File.WriteAllText(path, string.Join('\n', "Sku;Ean;Size;Stock", "A-1001;4006381333931;S;12", "A-1002;4006381333948;M;4",
+                    "A-1003;4006381333955;L;0", "B-2001;4006381333962;XL;31") + "\n");
+            }
+            catch (Exception ex) when (ex is IOException or UnauthorizedAccessException)
+            {
+                System.Diagnostics.Trace.TraceWarning($"Plakette: Beispiel-Datenquelle nicht angelegt: {ex.Message}");
+            }
+        }
+        return new Core.Data.Databases.SavedDataSource
+        {
+            Id = "ds-demo00000001",
+            Name = DatabaseStrings.Database_Saved_DemoName,
+            Description = DatabaseStrings.Database_Saved_DemoDescription,
+            Definition = new DatabaseSource
+            {
+                Name = "Items",
+                Kind = DatabaseKind.Csv,
+                // Screenshots nennen nur den Dateinamen (kein Benutzerordner im Bild)
+                Connection = new DatabaseConnection { FilePath = write ? path : Path.GetFileName(path) },
+                TextFile = new TextFileSettings { Delimiter = ";" },
+                Tables = [new DatabaseTable { Fields = [new DatabaseField { Name = "Sku" }, new DatabaseField { Name = "Ean" }, new DatabaseField { Name = "Size" }, new DatabaseField { Name = "Stock" }] }],
+                SearchField = "Ean",
+            },
+        };
+    }
+
     /// <summary>Ein Versandetikett 100 × 50 mm mit Eingabe, Zähler und Datum.</summary>
     public static LabelDocument Document()
     {

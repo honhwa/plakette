@@ -136,6 +136,7 @@ OW = `openWorldHint`; all four and a title are set on every tool.
 | `library_list` | `library`, `search`, `folder`, `cursor` | templates with version, approval, checked out by | yes | no | yes | no | |
 | `library_history` | `template`, `library`, `cursor` | versions and approvals | yes | no | yes | no | |
 | `library_open` | `template`, `version`, `library` | document ID (read only) | yes | no | no | no | |
+| `datasource_list` | `name`, `cursor` | saved data sources: id, name, origin, kind, target, fields, search field and a ready `database` object for `label_edit` (never a password) | yes | no | yes | no | records only through `data_resolve`/`label_preview` with `ai.readData` |
 | `printer_status` | `printerId` | state of the printer (`queried: false` if it cannot be asked) | yes | no | yes | **yes** | only listed with `ai.allowPrint` at start |
 | `print` | `document`/`path`, `printerId`, `quantity`, `copies`, `label`, `values`, `record`, `reason` | `{sent, labels, bytes, logId, warnings, printer, language, message, confirmed}` | no | yes | no | yes | only listed with `ai.allowPrint` at start; at most `ai.maxQuantity` labels; confirmation on every call |
 | `live_status` | – | running apps with tab, page, operator mode, connected | yes | no | yes | no | `ai.live`, otherwise `ai.live.disabled` (all `live_*`) |
@@ -145,6 +146,8 @@ OW = `openWorldHint`; all four and a title are set on every tool.
 | `live_screenshot` | `target` (`window`, `canvas`), `maxPx` | PNG of the Plakette window only | yes | no | yes | no | |
 | `live_open` | `path` | new tab | no | no | no | no | path rules |
 | `live_disconnect` | – | – | no | no | yes | no | |
+
+**Saved data sources.** `datasource_list` lists the data sources of the page *Data sources* (own, company defaults, libraries; libraries and company files on other computers only from `files.trustedHosts`). Each entry carries a ready `database` object with `savedSource`; adding it to a label's `databases` with `label_edit` makes the label use the data source and follow its changes. The assistant cannot create or change data sources, never sees a password, and reads records only with `ai.readData` (`data_resolve`, `label_preview`); a server on another computer stays closed to it, also for a data source.
 
 **Operations of `label_edit`.** At most 200 per call, **all or nothing**: they run on a copy, then the label is
 normalised and validated, and the result is taken over only if no new error of the kind `operation.*` appears.

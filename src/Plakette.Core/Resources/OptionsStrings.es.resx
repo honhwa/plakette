@@ -498,7 +498,10 @@ Cada opción tiene también un nombre alemán (--neu, --seite, --sprache, --eins
 • Contador: inicio, paso, dígitos; cuenta por etiqueta y puede preguntar su valor inicial.
 • Fecha/hora: formato y desplazamiento en días, una marca de tiempo por trabajo.
 
-El prefijo de nombre de las variables nuevas se define en Configuración › Objetos y etiquetas nuevos. Un marcador desconocido es un error en el objeto y nunca se imprime en silencio.</value>
+El prefijo de nombre de las variables nuevas se define en Configuración › Objetos y etiquetas nuevos. Un marcador desconocido es un error en el objeto y nunca se imprime en silencio.
+
+## Orígenes de datos guardados
+Las bases de datos y listas que necesita a menudo (la base de artículos, Clientes.xlsx) se configuran una vez en la página Orígenes de datos (vista completa): probar, nombrar, guardar. En el diseñador, Bases de datos › + › Origen de datos guardado añade uno a la etiqueta; la etiqueta remite a él, de modo que un nuevo servidor o ruta se aplica a todas las etiquetas. Imprimir etiqueta desde un origen de datos en la página Inicio imprime a partir de él sin el diseñador. Las contraseñas permanecen en el almacén de credenciales protegido.</value>
   </data>
   <data name="Options_Help_data_Title" xml:space="preserve">
     <value>Variables y marcadores</value>

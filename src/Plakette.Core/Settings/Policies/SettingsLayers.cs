@@ -121,6 +121,8 @@ public sealed class SettingsLayers
         ["files.trustedHosts"] = nameof(PlaketteSettings.TrustedFileHosts),
         // Sicherheit: TLS zu Datenbankservern (SEC-019)
         ["database.allowUnencrypted"] = nameof(PlaketteSettings.AllowUnencryptedDatabases),
+        // Gespeicherte Datenquellen der Firma
+        ["dataSources.file"] = nameof(PlaketteSettings.DataSourcesFile),
         // Sicherheit: Vertrauensanker der Freigaben (SEC-008)
         ["production.approverKeys"] = nameof(PlaketteSettings.ApproverKeys),
         // C8: KI-Assistenten (Spezifikation 0.3 §6.6)

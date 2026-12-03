@@ -57,6 +57,9 @@
                 <ui:NavButton x:Name="NavForms" Glyph="&#xE8FD;" Content="{x:Static l:FormStrings.Form_Ui_NavPage}"/>
                 <!-- B14: Vorlagenbibliothek (UI/Library/LibraryPage.cs) -->
                 <ui:NavButton x:Name="NavLibrary" Glyph="&#xE838;" Content="{x:Static l:LibraryStrings.Library_Nav}"/>
+                <!-- Gespeicherte Datenquellen (UI/DataSources/DataSourcesPage.cs); Symbol als eigene Geometrie -->
+                <ui:NavButton x:Name="NavDataSources" Content="{x:Static l:DatabaseStrings.Database_Saved_Nav}"
+                              Shape="M2.5,4 A5.5,1.8 0 0 1 13.5,4 A5.5,1.8 0 0 1 2.5,4 Z M2.5,4 V12 A5.5,1.8 0 0 0 13.5,12 V4 M2.5,8 A5.5,1.8 0 0 0 13.5,8"/>
                 <ui:NavButton x:Name="NavPrint" Glyph="&#xE768;" Content="{x:Static l:Strings.App_Nav_Print}"/>
                 <ui:NavButton x:Name="NavPrinters" Glyph="&#xE7F4;" Content="{x:Static l:Strings.App_Nav_Printers}"/>
                 <!-- B19: Verlauf (Druckprotokoll, Nachdruck, Freigaben, Automatisierung) -->

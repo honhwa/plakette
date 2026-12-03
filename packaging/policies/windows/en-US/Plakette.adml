@@ -103,6 +103,8 @@
       <string id="TrustedFileHosts_Help">Comma-separated computer names (e.g. fileserver, fileserver.example.local) whose files open without asking (files.trustedHosts).</string>
       <string id="AllowUnencryptedDatabases">Database servers without verified TLS</string>
       <string id="AllowUnencryptedDatabases_Help">Enabled: connections to database servers on other computers may also run without TLS with certificate and name check (database.allowUnencrypted). Disabled or not configured: TLS with verification. A label file can never change this.</string>
+      <string id="DataSourcesFile">Company data sources</string>
+      <string id="DataSourcesFile_Help">File datenquellen.json (local or UNC) with data sources that Plakette offers read only on the Data sources page and that labels can refer to, e.g. the company article database (dataSources.file). Passwords are never stored in the file.</string>
       <string id="ApproverKeys">Approval keys (trust anchors)</string>
       <string id="ApproverKeys_Help">Comma-separated public keys (Base64, ECDSA P-256) of the approvers, created with “approval-key create”. With keys set, only approvals signed with one of them count for the approval lock (production.approverKeys). Computer policy only; a value in the user’s settings is never used.</string>
       <string id="Supported03">Plakette 1.0 or later</string>
@@ -143,6 +145,7 @@
       <presentation id="CompanyStockCatalog"><textBox refId="CompanyStockCatalog"><label>Path</label></textBox></presentation>
       <presentation id="OperatorMode"><dropdownList refId="OperatorMode" defaultItem="0">Operator mode</dropdownList></presentation>
       <presentation id="LibraryFolders"><textBox refId="LibraryFolders"><label>Value</label></textBox></presentation>
+      <presentation id="DataSourcesFile"><textBox refId="DataSourcesFile"><label>Value</label></textBox></presentation>
       <presentation id="FormActionsStartPrograms"><dropdownList refId="FormActionsStartPrograms" defaultItem="0">Forms: start programs</dropdownList></presentation>
       <presentation id="FormActionsWriteFiles"><dropdownList refId="FormActionsWriteFiles" defaultItem="0">Forms: write files</dropdownList></presentation>
       <presentation id="FormActionsNetwork"><dropdownList refId="FormActionsNetwork" defaultItem="0">Forms: network access</dropdownList></presentation>
