@@ -156,4 +156,40 @@
   {0} mcp --anleitung|--setup [--json]
       Gibt den Befehl „claude mcp add“ und einen .mcp.json-Ausschnitt für diese Installation aus; ändert keine Konfiguration.</value>
   </data>
+  <data name="Ai_Setup_Locked" xml:space="preserve">
+    <value>Die Drucker legt eine Richtlinie Ihrer Organisation fest; ein KI-Assistent kann sie nicht ändern.</value>
+  </data>
+  <data name="Ai_Setup_SettingsUnreadable" xml:space="preserve">
+    <value>Die Einstellungen von Plakette lassen sich gerade nicht ändern: {0}</value>
+  </data>
+  <data name="Ai_Setup_UnknownCandidate" xml:space="preserve">
+    <value>„{0}“ ist kein Drucker der letzten Suche. Suchen Sie erneut mit printer_discover.</value>
+  </data>
+  <data name="Ai_Setup_NoQueue" xml:space="preserve">
+    <value>„{0}“ hängt am USB, hat aber keine Warteschlange des Systems. Installieren Sie zuerst den Treiber des Herstellers und suchen Sie dann erneut.</value>
+  </data>
+  <data name="Ai_Setup_AlreadySetUp" xml:space="preserve">
+    <value>„{0}“ ist schon als „{1}“ eingerichtet.</value>
+  </data>
+  <data name="Ai_Setup_Added" xml:space="preserve">
+    <value>„{0}“ ist eingerichtet: {1}, Profil {2}, {3} dpi.</value>
+  </data>
+  <data name="Ai_Setup_NetworkOff" xml:space="preserve">
+    <value>Im Netz wurde nicht gesucht, weil Ihre Organisation den Druck über das Netz abgeschaltet hat.</value>
+  </data>
+  <data name="Ai_Setup_Group" xml:space="preserve">
+    <value>„{0}“ ist eine Druckergruppe; merken Sie die geladenen Etiketten bei jedem Drucker der Gruppe.</value>
+  </data>
+  <data name="Ai_Setup_MediaEmpty" xml:space="preserve">
+    <value>Nichts zu merken: Geben Sie mindestens Breite, Länge, Material, Druckverfahren oder eine Bezeichnung an – oder clear: true.</value>
+  </data>
+  <data name="Ai_Setup_MediaSaved" xml:space="preserve">
+    <value>Geladene Rolle für „{0}“ gemerkt: {1}</value>
+  </data>
+  <data name="Ai_Setup_MediaCleared" xml:space="preserve">
+    <value>Die geladene Rolle von „{0}“ ist nicht mehr gemerkt.</value>
+  </data>
+  <data name="Ai_Setup_NetworkPrinter" xml:space="preserve">
+    <value>Netzwerkdrucker {0}</value>
+  </data>
 </root>

@@ -108,6 +108,8 @@ internal sealed partial class PlaketteTools
         AddInfoTools(tools);
         AddLabelTools(tools);
         AddLibraryTools(tools);
+        // Einrichtung durch die KI: setup_guide, printer_discover, printer_add, printer_media_query, printer_media_set
+        AddSetupTools(tools);
         // C11: printer_status, print (nur, wenn ai.allowPrint beim Start galt)
         AddPrintTools(tools);
         // C10: live_status … live_disconnect (immer gelistet)

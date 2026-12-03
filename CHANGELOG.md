@@ -4,6 +4,11 @@ All notable changes to Plakette. The format follows [Keep a Changelog](https://k
 
 ## [Unreleased]
 
+### Added
+
+- **Setup by the AI assistant**: ask your assistant to *set up Plakette* (prompt `plakette_einrichten`, skill `einrichten` in the Claude Code plugin). New MCP tools: `setup_guide` (the steps: find printers and ask whether to add them, find out which labels are loaded, offer a test print – the built-in test label or a personal label from details the user gives, printed only after a yes), `printer_discover` (printers on USB, the printer queues of the computer and the local network – port 9100, mDNS/SNMP when switched on – with manufacturer, model, suggested printer language and whether they are set up; no Bluetooth; addresses are never given to the assistant), `printer_add` (adds a found printer with the suggested language and profile; operator mode *Full* and `ai.allowWrite`, the user confirms every call), `printer_media_query` (asks Brother P-touch over USB for the tape and ZPL network printers for media type, label length and print method) and `printer_media_set` (remembers the loaded labels). New code `ai.setup.locked` when a policy sets the printers.
+- **Loaded labels** per printer: the printer card on the page *Printers* shows which labels or tape are loaded (width, length, media, print method, name) and lets you change or remove it; stored as `LoadedMedia` in the printer entry and listed by `printer_list` as `loadedMedia`.
+
 ## [1.1.0] – 2026-12-03
 
 ### Added

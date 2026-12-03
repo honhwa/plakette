@@ -806,4 +806,76 @@ Compare it with the fingerprint on the printer. Only this certificate will be ac
     <value>No printer data was written:</value>
     <comment>heading of the error list of convert in a printer language other than ZPL</comment>
   </data>
+  <data name="Device_Media_ContinuousWidth" xml:space="preserve">
+    <value>{0} mm continuous</value>
+  </data>
+  <data name="Device_Media_Size" xml:space="preserve">
+    <value>{0} × {1} mm</value>
+  </data>
+  <data name="Device_Media_Width" xml:space="preserve">
+    <value>{0} mm wide</value>
+  </data>
+  <data name="Device_Media_Length" xml:space="preserve">
+    <value>{0} mm long</value>
+  </data>
+  <data name="Device_Media_None" xml:space="preserve">
+    <value>not specified</value>
+  </data>
+  <data name="Device_Media_DirectThermal" xml:space="preserve">
+    <value>Direct thermal</value>
+  </data>
+  <data name="Device_Media_ThermalTransfer" xml:space="preserve">
+    <value>Thermal transfer</value>
+  </data>
+  <data name="Device_Media_PrintWidth" xml:space="preserve">
+    <value>Print width {0} mm (the printer does not report the width of the labels)</value>
+  </data>
+  <data name="Device_Media_NoAnswer" xml:space="preserve">
+    <value>“{0}” gave no readable details about the loaded labels.</value>
+  </data>
+  <data name="Device_Media_NotReported" xml:space="preserve">
+    <value>“{0}” cannot report which labels are loaded; nothing was sent.</value>
+  </data>
+  <data name="Device_Media_Title" xml:space="preserve">
+    <value>Loaded labels</value>
+  </data>
+  <data name="Device_Media_Tip" xml:space="preserve">
+    <value>Which labels or which tape are in the printer right now. Many printers do not report this themselves; AI assistants and new labels use it.</value>
+  </data>
+  <data name="Device_Media_Edit" xml:space="preserve">
+    <value>Change</value>
+  </data>
+  <data name="Device_Media_Apply" xml:space="preserve">
+    <value>Apply</value>
+  </data>
+  <data name="Device_Media_Remove" xml:space="preserve">
+    <value>Remove</value>
+  </data>
+  <data name="Device_Media_Cancel" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="Device_Media_WidthLabel" xml:space="preserve">
+    <value>Width (mm)</value>
+  </data>
+  <data name="Device_Media_LengthLabel" xml:space="preserve">
+    <value>Length (mm)</value>
+  </data>
+  <data name="Device_Media_KindLabel" xml:space="preserve">
+    <value>Media</value>
+  </data>
+  <data name="Device_Media_MethodLabel" xml:space="preserve">
+    <value>Print method</value>
+  </data>
+  <data name="Device_Media_NameLabel" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <data name="Device_Media_Unknown" xml:space="preserve">
+    <value>unknown</value>
+  </data>
+  <data name="Device_Media_FromPrinter" xml:space="preserve">
+    <value>reported by the printer</value>
+  </data>
+  <data name="Device_Media_Invalid" xml:space="preserve">
+    <value>Width and length must be between {0} and {1} mm.</value>
+  </data>
 </root>

@@ -110,6 +110,8 @@ public partial class PrinterCard
                 _queryButton, _driverButton, _tlsButton,
             },
         });
+        // Einrichtung durch die KI: geladene Rolle
+        BuildLoadedMedia();
         // Spezifikation 0.3 §7 C17: Brother P-touch direkt über USB
         BuildDirectUsb();
         DeviceRow.Children.Add(_capabilities);
@@ -153,6 +155,7 @@ public partial class PrinterCard
             // C17: Brother P-touch an einer Warteschlange wird direkt über USB abgefragt
             _queryButton.IsVisible = (printer.Kind == PrinterKind.Network && profile.Query || UsbQuery(printer)) && !neverPrints;
             ShowDirectUsb(printer, !neverPrints);
+            ShowLoadedMedia(printer);
             _driverButton.IsVisible = printer.Kind == PrinterKind.System;
             _tlsButton.IsVisible = printer.Kind == PrinterKind.Network;
             _tlsButton.Content = printer.CertificateSha256 is null ? DeviceStrings.Device_Ui_TlsOn : DeviceStrings.Device_Ui_TlsOff;

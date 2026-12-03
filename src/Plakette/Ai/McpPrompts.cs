@@ -8,7 +8,7 @@ namespace Plakette.Ai;
 
 /// <summary>
 /// Die Prompts des MCP-Servers (Spezifikation 0.3 §6.4): <c>etikett_entwerfen</c>, <c>etikett_pruefen</c>,
-/// <c>nicelabel_umstellen</c>, <c>zpl_uebernehmen</c>. Die Namen sind deutsch wie die Befehlszeile, die Texte englisch und
+/// <c>nicelabel_umstellen</c>, <c>zpl_uebernehmen</c> und – Einrichtung durch die KI – <c>plakette_einrichten</c>. Die Namen sind deutsch wie die Befehlszeile, die Texte englisch und
 /// fest (E3). Werte aus den Argumenten stehen als Daten in Anführungszeichen, nie als Anweisung.
 /// </summary>
 internal static class McpPrompts
@@ -68,6 +68,18 @@ internal static class McpPrompts
         }, a =>
             "Turn the printer code file " + Quote(a, "datei") + " (ZPL, EPL2, CPCL, TSPL, DPL, SBPL or cab JScript) into an editable Plakette label: import it with label_import, check the import report, "
             + "compare label_preview with label_printer_code, fix what was approximated with label_edit, run label_check and save it with label_save."),
+
+        // Einrichtung durch die KI: der Ablauf aus setup_guide (ohne Argumente; Angaben des Benutzers kommen im Gespräch)
+        new(new Prompt
+        {
+            Name = "plakette_einrichten",
+            Title = "Set up Plakette",
+            Description = "Find the label printers, add them to Plakette, find out which labels are loaded and offer a test print.",
+            Arguments = [],
+        }, _ =>
+            "Set up Plakette for me. Call setup_guide and follow its steps in order: find the printers with printer_discover and ask me which ones to add, "
+            + "find out which labels are loaded (printer_media_query, otherwise ask me) and remember them with printer_media_set, then offer a test print. "
+            + "Ask me before every change and before every print, and use only details I give you."),
     ];
 
     /// <summary>Die Prompts für <c>prompts/list</c>.</summary>

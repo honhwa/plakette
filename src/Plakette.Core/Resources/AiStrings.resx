@@ -156,4 +156,40 @@
   {0} mcp --setup|--anleitung [--json]
       Prints the “claude mcp add” command and a .mcp.json snippet for this installation; changes no configuration.</value>
   </data>
+  <data name="Ai_Setup_Locked" xml:space="preserve">
+    <value>The printers are set by a policy of your organisation; an AI assistant cannot change them.</value>
+  </data>
+  <data name="Ai_Setup_SettingsUnreadable" xml:space="preserve">
+    <value>The settings of Plakette cannot be changed right now: {0}</value>
+  </data>
+  <data name="Ai_Setup_UnknownCandidate" xml:space="preserve">
+    <value>“{0}” is not a printer of the last search. Search again with printer_discover.</value>
+  </data>
+  <data name="Ai_Setup_NoQueue" xml:space="preserve">
+    <value>“{0}” is connected over USB but has no printer queue of the system. Install the manufacturer’s driver first, then search again.</value>
+  </data>
+  <data name="Ai_Setup_AlreadySetUp" xml:space="preserve">
+    <value>“{0}” is already set up as “{1}”.</value>
+  </data>
+  <data name="Ai_Setup_Added" xml:space="preserve">
+    <value>“{0}” is set up: {1}, profile {2}, {3} dpi.</value>
+  </data>
+  <data name="Ai_Setup_NetworkOff" xml:space="preserve">
+    <value>The network was not searched because your organisation switched off printing over the network.</value>
+  </data>
+  <data name="Ai_Setup_Group" xml:space="preserve">
+    <value>“{0}” is a printer group; remember the loaded labels for each printer of the group.</value>
+  </data>
+  <data name="Ai_Setup_MediaEmpty" xml:space="preserve">
+    <value>Nothing to remember: give at least the width, the length, the media, the print method or a name – or clear: true.</value>
+  </data>
+  <data name="Ai_Setup_MediaSaved" xml:space="preserve">
+    <value>Loaded labels for “{0}” remembered: {1}</value>
+  </data>
+  <data name="Ai_Setup_MediaCleared" xml:space="preserve">
+    <value>The loaded labels of “{0}” are no longer remembered.</value>
+  </data>
+  <data name="Ai_Setup_NetworkPrinter" xml:space="preserve">
+    <value>Network printer {0}</value>
+  </data>
 </root>

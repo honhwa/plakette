@@ -58,8 +58,10 @@ public sealed class AutomationPolicyTests : IDisposable
                 case AutomationAction.Export when mode is OperatorMode.NoSave or OperatorMode.PrintOnly:
                 case AutomationAction.Export when mode == OperatorMode.ReadOnly && format is not ("zpl" or "pdf" or ".PDF"):
                 case AutomationAction.Print when mode == OperatorMode.ReadOnly:
+                // Einrichtung durch die KI: Drucker eintragen und geladene Rolle merken nur in der Betriebsart „Voll“
+                case AutomationAction.SetupPrinters when mode != OperatorMode.Full:
                     return AutomationCodes.Mode;
-                case AutomationAction.Save or AutomationAction.Export when !allowWrite:
+                case AutomationAction.Save or AutomationAction.Export or AutomationAction.SetupPrinters when !allowWrite:
                     return AutomationCodes.WriteDisabled;
                 case AutomationAction.Print when !allowPrint:
                     return AutomationCodes.PrintDisabled;

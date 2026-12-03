@@ -411,6 +411,8 @@ public static partial class SettingsStore
                 Heads = Math.Clamp(printer.Heads, 1, 8),
                 HeadWidthMm = printer.HeadWidthMm is { } head && double.IsFinite(head) && head >= 10 && head <= 400 ? head : null,
                 Fonts = (printer.Fonts ?? []).Where(f => Rendering.PrinterFonts.IsLoadedName(f)).Select(Rendering.PrinterFonts.Normalize).Distinct(StringComparer.Ordinal).ToArray(),
+                // Einrichtung durch die KI: geladene Rolle nur mit gültigen Werten
+                LoadedMedia = LoadedMedia.Normalize(printer.LoadedMedia),
             });
         }
         return result.ToArray();

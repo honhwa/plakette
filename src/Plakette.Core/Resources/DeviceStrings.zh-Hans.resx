@@ -787,4 +787,76 @@
   <data name="Device_Cli_NotConverted" xml:space="preserve">
     <value>未写入任何打印数据：</value>
   </data>
+  <data name="Device_Media_ContinuousWidth" xml:space="preserve">
+    <value>{0} 毫米连续</value>
+  </data>
+  <data name="Device_Media_Size" xml:space="preserve">
+    <value>{0} × {1} 毫米</value>
+  </data>
+  <data name="Device_Media_Width" xml:space="preserve">
+    <value>宽 {0} 毫米</value>
+  </data>
+  <data name="Device_Media_Length" xml:space="preserve">
+    <value>长 {0} 毫米</value>
+  </data>
+  <data name="Device_Media_None" xml:space="preserve">
+    <value>未指定</value>
+  </data>
+  <data name="Device_Media_DirectThermal" xml:space="preserve">
+    <value>热敏</value>
+  </data>
+  <data name="Device_Media_ThermalTransfer" xml:space="preserve">
+    <value>热转印</value>
+  </data>
+  <data name="Device_Media_PrintWidth" xml:space="preserve">
+    <value>打印宽度 {0} 毫米（打印机不报告标签宽度）</value>
+  </data>
+  <data name="Device_Media_NoAnswer" xml:space="preserve">
+    <value>“{0}”未提供有关已装入标签的可读信息。</value>
+  </data>
+  <data name="Device_Media_NotReported" xml:space="preserve">
+    <value>“{0}”无法报告装入了哪些标签；未发送任何内容。</value>
+  </data>
+  <data name="Device_Media_Title" xml:space="preserve">
+    <value>已装入的标签</value>
+  </data>
+  <data name="Device_Media_Tip" xml:space="preserve">
+    <value>打印机中当前装入的标签或色带。许多打印机不会自行报告；AI 助手和新标签会据此调整。</value>
+  </data>
+  <data name="Device_Media_Edit" xml:space="preserve">
+    <value>更改</value>
+  </data>
+  <data name="Device_Media_Apply" xml:space="preserve">
+    <value>应用</value>
+  </data>
+  <data name="Device_Media_Remove" xml:space="preserve">
+    <value>移除</value>
+  </data>
+  <data name="Device_Media_Cancel" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="Device_Media_WidthLabel" xml:space="preserve">
+    <value>宽度（毫米）</value>
+  </data>
+  <data name="Device_Media_LengthLabel" xml:space="preserve">
+    <value>长度（毫米）</value>
+  </data>
+  <data name="Device_Media_KindLabel" xml:space="preserve">
+    <value>介质</value>
+  </data>
+  <data name="Device_Media_MethodLabel" xml:space="preserve">
+    <value>打印方式</value>
+  </data>
+  <data name="Device_Media_NameLabel" xml:space="preserve">
+    <value>名称</value>
+  </data>
+  <data name="Device_Media_Unknown" xml:space="preserve">
+    <value>未知</value>
+  </data>
+  <data name="Device_Media_FromPrinter" xml:space="preserve">
+    <value>由打印机报告</value>
+  </data>
+  <data name="Device_Media_Invalid" xml:space="preserve">
+    <value>宽度和长度必须介于 {0} 和 {1} 毫米之间。</value>
+  </data>
 </root>

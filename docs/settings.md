@@ -203,6 +203,7 @@ The page *Printers* keeps its printers in the same file. Every printer has an ID
 | `Kind` | `System` (queue of the operating system), `Network` (TCP) or `File` |
 | `Address` | `System`: the name of the queue. `Network`: `host` or `host:port`, IPv6 in brackets (`[fe80::1]:9100`); without port 9100. `File`: the full path of the `.zpl` file. |
 | `Dpi` | `203`, `300` or `600` – the printer's resolution, used for the hint when it differs from the label; the label always prints at its own resolution |
+| `LoadedMedia` | optional – the labels or tape loaded in the printer (*Loaded labels* on the printer card, or remembered by an AI assistant): `WidthMm`, `LengthMm` (per label; none for continuous media), `Media` (`Gap`, `BlackMark`, `Continuous`), `Method` (`DirectThermal`, `ThermalTransfer`), `Name` (at most 80 characters) and `Source` (`User`, `Printer`); sizes from 3 to 2,000 mm. Plakette does not print differently because of it – it is a note for people and assistants. See [AI assistants › Printer setup](ai.md#printer-setup) |
 
 `DefaultPrinterId` is the `Id` of the default printer; empty or unknown means the first printer.
 

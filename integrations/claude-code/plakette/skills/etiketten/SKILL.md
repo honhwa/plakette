@@ -29,6 +29,8 @@ as `mcp__plakette__<tool>` (set up with `claude mcp add`) or `mcp__plugin_plaket
    or `ai.print.risk` is a decision of the user or the organisation. Explain it; do **not** work around it with the
    command line, another folder, another file type or by editing settings files.
 5. **Never change Plakette's settings files, policies or secret store yourself**, and never remove a password protection.
+   Printers are added and loaded labels remembered only through `printer_add` and `printer_media_set`, after the user
+   agreed (see the skill `einrichten`).
 6. Save only where the user wants it, and never overwrite a file without asking (`overwrite: true` only after the user
    agreed).
 
@@ -146,6 +148,13 @@ exceed `ai.maxQuantity` (10 by default). A label that reads databases prints onl
 database, needs `ai.readData`); when the database decides the number of labels, `quantity` must be 1 and more labels come
 from `copies`. Claude Code asks the user before every print. Report `sent`, `labels`, `printer` and `warnings` of the
 result. `printer_status` answers `queried: false` for printers it cannot ask.
+
+## Setting up printers
+
+To set up Plakette or a printer, follow the skill `einrichten` (or `setup_guide`): `printer_discover` finds printers on
+USB, in the printer queues and in the network, `printer_add` adds one after the user agreed, `printer_media_query` asks
+the printer which labels are loaded and `printer_media_set` remembers them. When you design a label for a printer, use
+its `loadedMedia` from `printer_list` for the size.
 
 ## Live: the running Plakette app
 

@@ -126,7 +126,11 @@ internal static class DemoData
             Printers =
             [
                 new PrinterDefinition(PrinterId, PrinterStrings.Printers_Demo_Name, PrinterKind.File, Path.Combine(root, "Plakette", "demo.zpl")),
-                new PrinterDefinition("demo-net", PrinterStrings.Printers_Demo_NetworkName, PrinterKind.Network, ScreenshotNetworkAddress, Dpi: 300),
+                // Einrichtung durch die KI: eine gemerkte geladene Rolle, damit das Bild die Zeile „Geladene Rolle“ gefüllt zeigt
+                new PrinterDefinition("demo-net", PrinterStrings.Printers_Demo_NetworkName, PrinterKind.Network, ScreenshotNetworkAddress, Dpi: 300)
+                {
+                    LoadedMedia = new LoadedMedia { WidthMm = 100, LengthMm = 50, Media = MediaType.Gap, Method = PrintMethod.ThermalTransfer },
+                },
                 new PrinterDefinition("demo-queue", PrinterStrings.Printers_Demo_QueueShipping, PrinterKind.System, PrinterStrings.Printers_Demo_QueueShipping),
             ],
             DefaultPrinterId = PrinterId,

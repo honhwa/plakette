@@ -453,7 +453,7 @@ On the page *Print*, a note says when the read-only mode is on or the open templ
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/screenshots/printers-dark.png">
-  <img alt="Printers page: “Set-up printers” with “Demo printer (file)” (File · C:\Plakette\demo.zpl, 203 dpi, marked Default), “Label printer office” (Network · 192.168.1.50:9100, 300 dpi, hint “Label is set up for 203 dpi, printer has 300 dpi”) and “Label printer shipping” (System queue), each with Resolution, Set as default, Print test label and Remove; below “Add printer” with the system queue “Label printer warehouse”, a refresh button and Add." src="assets/screenshots/printers-light.png" width="900">
+  <img alt="Printers page: “Set-up printers” with “Demo printer (file)” (File · C:\Plakette\demo.zpl, 203 dpi, marked Default), “Label printer office” (Network · 192.168.1.50:9100, 300 dpi, hint “Label is set up for 203 dpi, printer has 300 dpi”) and “Label printer shipping” (System queue), each with Resolution, Set as default, Print test label and Remove, printer language, family and “Loaded labels” with Change; below “Add printer” with the system queue “Label printer warehouse”, a refresh button and Add." src="assets/screenshots/printers-light.png" width="900">
 </picture>
 
 ***Set-up printers*** lists every printer with its kind and target. Per printer:
@@ -463,6 +463,7 @@ On the page *Print*, a note says when the read-only mode is on or the open templ
 - ***Default*** / ***Set as default*** – the printer that the page *Print*, the status card and the command line use unless another one is chosen.
 - ***Print test label*** – sends a fixed 50 × 25 mm label at the printer's resolution: a frame, the printer name, resolution, date and time, and a Code 128 `TEST-<dpi>`.
 - ***Remove*** – after a confirmation; labels and the printer itself are not affected.
+- ***Loaded labels*** – which labels or which tape are in the printer right now: width, length per label (none for continuous media), media (gap, black mark, continuous), print method (direct thermal or thermal transfer) and a name such as the part number. ***Change*** opens the fields, ***Apply*** saves them, ***Remove*** forgets them. Many printers cannot report this themselves; an AI assistant asks the printer where it can and you otherwise, and remembers it here ([AI assistants › Printer setup](ai.md#printer-setup)). Values the printer reported are marked *reported by the printer*. It is a note – printing does not change because of it.
 
 ***Add printer*** has three cards:
 

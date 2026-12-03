@@ -65,6 +65,12 @@ public static class AutomationCodes
     /// <summary>Eine Größengrenze ist überschritten (<see cref="AutomationLimits"/>).</summary>
     public const string Size = "ai.size";
 
+    /// <summary>
+    /// Einrichtung durch die KI: Die Drucker legt eine Richtlinie fest (<c>Printers</c>) – <c>printer_add</c> und
+    /// <c>printer_media_set</c> ändern sie nicht.
+    /// </summary>
+    public const string SetupLocked = "ai.setup.locked";
+
     // ===== Operationen (label_edit, Spezifikation 0.3 §6.3) =====
 
     /// <summary>Unbekannte Eigenschaft, falscher Typ oder unveränderliche Eigenschaft (mit JSON-Pfad und Schema-Ausschnitt).</summary>
