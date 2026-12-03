@@ -1,6 +1,8 @@
 // SPDX-License-Identifier: MIT
 using Avalonia;
 using Avalonia.Controls;
+using Avalonia.Controls.Presenters;
+using Avalonia.Controls.Primitives;
 using Avalonia.Data.Converters;
 
 namespace Plakette.UI;
@@ -22,8 +24,35 @@ public class SettingCard : ContentControl
     /// <summary>Zeichen der Symbolschrift links.</summary>
     public string? Glyph { get => GetValue(GlyphProperty); set => SetValue(GlyphProperty, value); }
 
+    // Rand, Innenabstand, Symbol und Abstand zum Steuerelement, dazu so viel Platz, wie Titel und Beschreibung mindestens behalten
+    private const double ReservedForText = 260;
+    // Schmaler wird das Steuerelement nie
+    private const double MinContentWidth = 120;
+
+    private ContentPresenter? _presenter;
+
     /// <inheritdoc/>
     protected override Type StyleKeyOverride => typeof(SettingCard);
+
+    /// <inheritdoc/>
+    protected override void OnApplyTemplate(TemplateAppliedEventArgs e)
+    {
+        base.OnApplyTemplate(e);
+        _presenter = e.NameScope.Find<ContentPresenter>("CP");
+    }
+
+    /// <inheritdoc/>
+    protected override Size MeasureOverride(Size availableSize)
+    {
+        // Schmales Fenster: Eine umbrechende Knopfreihe rechts bekommt eine Höchstbreite, damit sie umbricht, statt über den
+        // Rand der Karte hinaus abgeschnitten zu werden (Steuerelemente fester Breite behalten ihre Breite)
+        if (_presenter is not null && Content is WrapPanel)
+        {
+            double limit = double.IsFinite(availableSize.Width) ? Math.Max(MinContentWidth, availableSize.Width - ReservedForText) : double.PositiveInfinity;
+            if (_presenter.MaxWidth != limit) _presenter.MaxWidth = limit;
+        }
+        return base.MeasureOverride(availableSize);
+    }
 }
 
 /// <summary>Eintrag der Navigation links: Symbol, Text, Abzeichen (leer = keins).</summary>

@@ -30,6 +30,8 @@ internal static class PanelMemory
         body.ColumnDefinitions[4].MinWidth = MinRight;
         body.ColumnDefinitions[4].MaxWidth = MaxRight;
         Restore(state, body, side);
+        // Schmales Fenster: Die Spalten geben Platz an die Arbeitsfläche ab (nur Höchstbreite, die gemerkte Breite bleibt)
+        body.SizeChanged += (_, e) => FitToWidth(body, e.NewSize.Width);
         foreach (var splitter in splitters)
             splitter.AddHandler(InputElement.PointerReleasedEvent, (_, _) => Save(state, body, side), handledEventsToo: true);
         void OnSettingsChanged(Core.Settings.PlaketteSettings old, Core.Settings.PlaketteSettings now)
@@ -38,6 +40,20 @@ internal static class PanelMemory
         }
         // Nur solange die Seite im Baum hängt (der Zustand lebt länger als die Seite)
         page.WhileAttached(() => state.SettingsChanged += OnSettingsChanged, () => state.SettingsChanged -= OnSettingsChanged);
+    }
+
+    /// <summary>Unter dieser Breite des Designers (Bildpunkte) werden linke und rechte Spalte schmaler.</summary>
+    internal const double NarrowBelow = 600;
+
+    /// <summary>Höchstbreiten der Spalten zur Breite des Designers: darunter anteilig, nie unter den Mindestbreiten.</summary>
+    internal static (double Left, double Right) MaxWidths(double width) =>
+        width >= NarrowBelow ? (MaxLeft, MaxRight) : (Math.Max(MinLeft, Math.Round(width * 0.24)), Math.Max(MinRight, Math.Round(width * 0.4)));
+
+    private static void FitToWidth(Grid body, double width)
+    {
+        var (left, right) = MaxWidths(width);
+        if (body.ColumnDefinitions[0].MaxWidth != left) body.ColumnDefinitions[0].MaxWidth = left;
+        if (body.ColumnDefinitions[4].MaxWidth != right) body.ColumnDefinitions[4].MaxWidth = right;
     }
 
     /// <summary>Die gemerkte Lage aus den Einstellungen (fehlt ein Wert, bleibt die Vorgabe 160 / 256 / 3:2).</summary>

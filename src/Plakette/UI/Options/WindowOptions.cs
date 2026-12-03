@@ -38,6 +38,8 @@ internal static class WindowOptions
         });
 
         if (!state.IsDemo) RestorePlacement(window, state.Settings.MainWindow);
+        // Kleine Bildschirme (z. B. 1024 × 768 bei 150 %): nie größer als der Arbeitsbereich, sonst fehlt rechts die Hälfte
+        window.Opened += (_, _) => FitToScreen(window);
         window.Closing += (_, e) =>
         {
             if (!e.Cancel && !state.IsDemo) state.UpdateSettings(s => s with { MainWindow = CurrentPlacement(window, s.MainWindow) });
@@ -123,6 +125,30 @@ internal static class WindowOptions
         if (placement.Maximized) window.WindowState = WindowState.Maximized;
         window.SetValue(NormalProperty, placement with { Maximized = false });
     }
+
+    /// <summary>
+    /// Verkleinert ein Fenster, das größer als der Arbeitsbereich seines Bildschirms ist (gemerkte Größe von einem
+    /// größeren Bildschirm, Vorgabegröße bei hoher Skalierung), und schiebt es ganz auf den Bildschirm.
+    /// </summary>
+    internal static void FitToScreen(Window window)
+    {
+        if (window.WindowState != WindowState.Normal) return;
+        var screen = window.Screens?.ScreenFromWindow(window) ?? window.Screens?.Primary;
+        if (screen is null || screen.Scaling <= 0) return;
+        var area = screen.WorkingArea;
+        var size = FitSize(window.Width, window.Height, area.Width / screen.Scaling, area.Height / screen.Scaling, window.MinWidth, window.MinHeight);
+        if (size.Width < window.Width) window.Width = size.Width;
+        if (size.Height < window.Height) window.Height = size.Height;
+        // Ganz auf den Bildschirm (Position in Bildschirmpunkten)
+        int width = (int)Math.Ceiling(window.Width * screen.Scaling), height = (int)Math.Ceiling(window.Height * screen.Scaling);
+        int x = Math.Clamp(window.Position.X, area.X, Math.Max(area.X, area.Right - width));
+        int y = Math.Clamp(window.Position.Y, area.Y, Math.Max(area.Y, area.Bottom - height));
+        if (x != window.Position.X || y != window.Position.Y) window.Position = new PixelPoint(x, y);
+    }
+
+    /// <summary>Größe, die in den Arbeitsbereich passt (nie kleiner als die Mindestgröße des Fensters).</summary>
+    internal static Size FitSize(double width, double height, double areaWidth, double areaHeight, double minWidth, double minHeight) =>
+        new(Math.Max(minWidth, Math.Min(width, areaWidth)), Math.Max(minHeight, Math.Min(height, areaHeight)));
 
     private static void RememberNormal(Window window)
     {

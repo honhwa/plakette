@@ -40,11 +40,14 @@ internal sealed partial class PropertyPanel
     private Button ActionButton(string label, string glyph, Action click)
     {
         var button = new Button { Margin = new Thickness(0, 0, 0, 8), HorizontalAlignment = HorizontalAlignment.Stretch };
-        var content = new StackPanel { Orientation = Orientation.Horizontal };
+        // Raster statt waagerechtem StackPanel: nur so kürzt der Text in einer schmalen Spalte mit „…“ (voller Text im Tooltip)
+        var content = new Grid { ColumnDefinitions = new ColumnDefinitions("Auto,*") };
         var icon = new TextBlock { Text = glyph };
         icon.Classes.Add("glyph");
         content.Children.Add(icon);
-        content.Children.Add(new TextBlock { Text = label, VerticalAlignment = VerticalAlignment.Center, TextTrimming = Avalonia.Media.TextTrimming.CharacterEllipsis });
+        var text = new TextBlock { Text = label, VerticalAlignment = VerticalAlignment.Center, TextTrimming = Avalonia.Media.TextTrimming.CharacterEllipsis };
+        Grid.SetColumn(text, 1);
+        content.Children.Add(text);
         button.Content = content;
         ToolTip.SetTip(button, label);
         Avalonia.Automation.AutomationProperties.SetName(button, label);

@@ -123,6 +123,8 @@ public partial class MainWindow : Window
         AttachLibrary();
         // Einfache Ansicht: Navigation und Schalter unten links (MainWindow.ViewMode.cs)
         AttachViewMode();
+        // Schmales Fenster: Navigation nur mit Symbolen (MainWindow.Compact.cs)
+        AttachCompact();
         // C10: Live-Verbindung der KI (Anzeige in der Fußleiste, Server nach ai.live)
         Ai.AiIndicator.Attach(this, state, screenshotMode);
         if (state.IsDemo && !screenshotMode) AppTitle.Text = Strings.App_Main_DemoName;

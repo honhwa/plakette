@@ -69,7 +69,7 @@ public partial class PrinterCard
             if (!_deviceLoading && _languageBox.SelectedItem is ComboBoxItem { Tag: PrinterLanguage language }) LanguageChosen?.Invoke(this, language);
         };
         Avalonia.Automation.AutomationProperties.SetName(_languageBox, DeviceStrings.Device_Ui_Language);
-        _profileBox = new ComboBox { Width = 300 };
+        _profileBox = new ComboBox { Width = 290 };
         _profileBox.SelectionChanged += (_, _) =>
         {
             if (!_deviceLoading && _profileBox.SelectedItem is ComboBoxItem { Tag: string id }) ProfileChosen?.Invoke(this, id);

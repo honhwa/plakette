@@ -206,10 +206,11 @@ internal sealed class ObjectTree
     private Control BuildRow(TreeRow row)
     {
         var text = new StackPanel { VerticalAlignment = VerticalAlignment.Center };
-        var head = new StackPanel { Orientation = Orientation.Horizontal, Spacing = 6 };
+        // DockPanel statt waagerechtem StackPanel: nur so kürzt ein langer Name in schmaler Spalte mit „…“
+        var head = new DockPanel();
         if (row.Color is { } argb)
             head.Children.Add(new Border { Width = 10, Height = 10, CornerRadius = new CornerRadius(2), VerticalAlignment = VerticalAlignment.Center,
-                Background = new SolidColorBrush(Color.FromUInt32(argb)) });
+                Margin = new Thickness(0, 0, 6, 0), Background = new SolidColorBrush(Color.FromUInt32(argb)) });
         head.Children.Add(new TextBlock { Text = row.Name, FontSize = 13, FontWeight = row.IsLayer ? FontWeight.SemiBold : FontWeight.Normal,
             TextTrimming = TextTrimming.CharacterEllipsis, TextWrapping = TextWrapping.NoWrap });
         text.Children.Add(head);

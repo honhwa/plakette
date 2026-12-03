@@ -189,9 +189,8 @@
                             AutomationProperties.Name="{x:Static l:DesignerStrings.Designer_Command_Delete}">
                         <TextBlock Text="&#xE74D;" Classes="icon" FontSize="14"/>
                     </Button>
-                    <Border Classes="toolSeparator"/>
-                    <!-- Drucken als Akzentknopf (IC-363): zur Seite Drucken -->
-                    <Button x:Name="PrintButton" Classes="accent" Margin="2,0" VerticalAlignment="Center" Click="Print_Click"
+                    <!-- Drucken als Akzentknopf (IC-363): zur Seite Drucken; rechts angeheftet, rückt nie ins Menü „…“ -->
+                    <Button x:Name="PrintButton" Classes="accent" Margin="2,0" VerticalAlignment="Center" Click="Print_Click" ui:OverflowStrip.Pinned="True"
                             ToolTip.Tip="{x:Static l:CanvasStrings.Canvas_Command_PrintTip}" AutomationProperties.Name="{x:Static l:CanvasStrings.Canvas_Command_Print}">
                         <StackPanel Orientation="Horizontal" Spacing="6">
                             <TextBlock Text="&#xE768;" Classes="icon" FontSize="13" VerticalAlignment="Center"/>

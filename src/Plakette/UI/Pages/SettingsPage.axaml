@@ -80,10 +80,11 @@
             <!-- ========== B18: weitere Abschnitte (UI/Options/OptionsSections.cs) ========== -->
             <StackPanel x:Name="OptionsHost"/>
 
-            <StackPanel Orientation="Horizontal" Margin="2,18,0,0">
-                <TextBlock x:Name="StoreText" Classes="caption" FontSize="13" VerticalAlignment="Center"/>
-                <Button x:Name="StoreFolderLink" Classes="link" Content="{x:Static l:PageStrings.Page_Shared_OpenFolder}" Margin="10,0,0,0" VerticalAlignment="Center" Click="OpenFolder_Click"/>
-            </StackPanel>
+            <!-- Umbrechend: Der Ablageort (bzw. der Hinweis der Demo) ist lang, der Link rückt bei schmalem Fenster in die nächste Zeile -->
+            <WrapPanel Orientation="Horizontal" ItemSpacing="10" Margin="2,18,0,0">
+                <TextBlock x:Name="StoreText" Classes="caption" FontSize="13" VerticalAlignment="Center" TextWrapping="Wrap"/>
+                <Button x:Name="StoreFolderLink" Classes="link" Content="{x:Static l:PageStrings.Page_Shared_OpenFolder}" VerticalAlignment="Center" Click="OpenFolder_Click"/>
+            </WrapPanel>
         </StackPanel>
     </ScrollViewer>
 </UserControl>

@@ -14,6 +14,8 @@ namespace Plakette.UI;
 /// Befehlsleiste in einer Zeile (UX-005): Was nicht mehr hineinpasst, rückt in das Menü „Weitere Befehle“ (…) am Ende –
 /// statt dass die Leiste in mehrere Zeilen umbricht und der Arbeitsfläche Höhe nimmt. Knöpfe erscheinen dort mit ihrem
 /// zugänglichen Namen bzw. Tooltip, Klappknöpfe öffnen ihr Menü am „…“-Knopf, Trenner werden zu Trennlinien.
+/// Angeheftete Befehle (<see cref="PinnedProperty"/>, z. B. „Drucken“) stehen immer rechts am Ende der Leiste und
+/// rücken nie ins Menü – auch nicht bei schmalem Fenster, langer Sprache oder großer Skalierung.
 /// </summary>
 internal sealed class OverflowStrip : Panel
 {
@@ -24,6 +26,24 @@ internal sealed class OverflowStrip : Panel
     private List<Control> _shown = [];
     // Befehle, die die Leiste außerhalb anordnet und deshalb aus der Tab-Reihenfolge nimmt (nur die, die vorher Tab-Stopp waren)
     private readonly HashSet<Control> _untabbed = [];
+
+    /// <summary>Befehl, der immer sichtbar rechts am Ende der Leiste steht und nie ins Menü „Weitere Befehle“ rückt.</summary>
+    public static readonly AttachedProperty<bool> PinnedProperty =
+        AvaloniaProperty.RegisterAttached<OverflowStrip, Control, bool>("Pinned");
+
+    /// <summary>Ob <paramref name="control"/> angeheftet ist.</summary>
+    public static bool GetPinned(Control control) => control.GetValue(PinnedProperty);
+
+    /// <summary>Heftet <paramref name="control"/> rechts an (oder löst es).</summary>
+    public static void SetPinned(Control control, bool value) => control.SetValue(PinnedProperty, value);
+
+    // Abstand zwischen den übrigen Befehlen und den angehefteten
+    private const double PinnedGap = 4;
+
+    // Die angehefteten Befehle der letzten Messung
+    private List<Control> _pinned = [];
+
+    static OverflowStrip() => AffectsParentMeasure<OverflowStrip>(PinnedProperty);
 
     /// <summary>Leere Leiste mit dem Knopf „Weitere Befehle“.</summary>
     public OverflowStrip()
@@ -48,20 +68,27 @@ internal sealed class OverflowStrip : Panel
     /// </summary>
     internal Func<Control, bool>? Include { get; set; }
 
-    /// <summary>Die Befehle, die die Leiste zeigt (sichtbar und nicht ausgelassen), ohne doppelte Trenner und ohne Trenner am Rand.</summary>
+    /// <summary>
+    /// Die Befehle, die die Leiste von links her zeigt (sichtbar, nicht ausgelassen, nicht angeheftet), ohne doppelte
+    /// Trenner und ohne Trenner am Rand.
+    /// </summary>
     private List<Control> Shown()
     {
         var shown = new List<Control>();
         foreach (var child in Children)
         {
-            if (ReferenceEquals(child, _more) || !child.IsVisible) continue;
+            if (ReferenceEquals(child, _more) || !child.IsVisible || GetPinned(child)) continue;
             if (Include is { } include && !include(child)) continue;
-            if (Include is not null && child is Border && (shown.Count == 0 || shown[^1] is Border)) continue;
+            if (child is Border && (shown.Count == 0 || shown[^1] is Border)) continue;
             shown.Add(child);
         }
-        if (Include is not null && shown.Count > 0 && shown[^1] is Border) shown.RemoveAt(shown.Count - 1);
+        if (shown.Count > 0 && shown[^1] is Border) shown.RemoveAt(shown.Count - 1);
         return shown;
     }
+
+    /// <summary>Die angehefteten Befehle, die die Leiste zeigt (sichtbar und nicht ausgelassen).</summary>
+    private List<Control> Pinned() =>
+        Children.Where(c => !ReferenceEquals(c, _more) && c.IsVisible && GetPinned(c) && (Include is not { } include || include(c))).ToList();
 
     /// <summary>Der Knopf „Weitere Befehle“ (Tests).</summary>
     internal DropDownButton MoreButton => _more;
@@ -69,22 +96,34 @@ internal sealed class OverflowStrip : Panel
     /// <summary>Die Befehle, die gerade im Menü „Weitere Befehle“ stehen (Tests).</summary>
     internal IReadOnlyList<Control> Hidden => _hidden;
 
+    /// <summary>Die angehefteten Befehle, die die Leiste gerade rechts zeigt (Tests).</summary>
+    internal IReadOnlyList<Control> PinnedShown => _pinned;
+
     /// <inheritdoc/>
     protected override Size MeasureOverride(Size availableSize)
     {
-        double total = 0, height = 0;
+        double total = 0, height = 0, pinned = 0;
         foreach (var child in Children) child.Measure(Size.Infinity);
         _shown = Shown();
+        _pinned = Pinned();
         foreach (var child in _shown)
         {
             total += child.DesiredSize.Width;
             height = Math.Max(height, child.DesiredSize.Height);
         }
+        foreach (var child in _pinned)
+        {
+            pinned += child.DesiredSize.Width;
+            height = Math.Max(height, child.DesiredSize.Height);
+        }
+        // Lücke vor den angehefteten Befehlen nur, wenn links überhaupt etwas steht
+        if (_pinned.Count > 0 && _shown.Count > 0) pinned += PinnedGap;
         height = Math.Max(height, _more.DesiredSize.Height);
         _hidden.Clear();
-        if (double.IsFinite(availableSize.Width) && total > availableSize.Width)
+        if (double.IsFinite(availableSize.Width) && total + pinned > availableSize.Width)
         {
-            double limit = availableSize.Width - _more.DesiredSize.Width, x = 0;
+            // Die angehefteten Befehle bekommen ihren Platz zuerst, dann „…“, dann die übrigen von links
+            double limit = availableSize.Width - pinned - _more.DesiredSize.Width, x = 0;
             bool full = false;
             foreach (var child in _shown)
             {
@@ -100,7 +139,7 @@ internal sealed class OverflowStrip : Panel
             if (visible.Count > 0 && visible[^1] is Border) _hidden.Insert(0, visible[^1]);
             return new Size(availableSize.Width, height);
         }
-        return new Size(total, height);
+        return new Size(total + pinned, height);
     }
 
     /// <inheritdoc/>
@@ -109,7 +148,7 @@ internal sealed class OverflowStrip : Panel
         double x = 0;
         foreach (var child in Children)
         {
-            if (ReferenceEquals(child, _more)) continue;
+            if (ReferenceEquals(child, _more) || _pinned.Contains(child)) continue;
             var size = child.DesiredSize;
             if (_hidden.Contains(child) || !_shown.Contains(child))
             {
@@ -126,6 +165,15 @@ internal sealed class OverflowStrip : Panel
         var more = _more.DesiredSize;
         _more.Arrange(_hidden.Count > 0 ? new Rect(x, (finalSize.Height - more.Height) / 2, more.Width, more.Height) : new Rect(-100_000, 0, more.Width, more.Height));
         SetTabStop(_more, _hidden.Count > 0);
+        // Angeheftete Befehle rechtsbündig am Ende der Leiste
+        double right = finalSize.Width - _pinned.Sum(c => c.DesiredSize.Width);
+        foreach (var child in _pinned)
+        {
+            var size = child.DesiredSize;
+            SetTabStop(child, true);
+            child.Arrange(new Rect(right, (finalSize.Height - size.Height) / 2, size.Width, size.Height));
+            right += size.Width;
+        }
         return finalSize;
     }
 

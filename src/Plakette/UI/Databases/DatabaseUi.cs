@@ -60,12 +60,17 @@ internal static class DatabaseUi
         object content = text;
         if (glyph is not null)
         {
-            var row = new StackPanel { Orientation = Orientation.Horizontal };
+            // Raster statt waagerechtem StackPanel: Wird es eng (schmales Fenster, lange Sprache), kürzt der Text mit „…“
+            // (voller Text im Tooltip), statt am Rand des Knopfs abgeschnitten zu werden
+            var row = new Grid { ColumnDefinitions = new ColumnDefinitions("Auto,*") };
             var icon = new TextBlock { Text = glyph };
             icon.Classes.Add("glyph");
             row.Children.Add(icon);
-            row.Children.Add(new TextBlock { Text = text, VerticalAlignment = VerticalAlignment.Center });
+            var label = new TextBlock { Text = text, VerticalAlignment = VerticalAlignment.Center, TextTrimming = TextTrimming.CharacterEllipsis };
+            Grid.SetColumn(label, 1);
+            row.Children.Add(label);
             content = row;
+            tip ??= text;
         }
         var button = new Button { Content = content, MinHeight = 32 };
         if (accent) button.Classes.Add("accent");
