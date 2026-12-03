@@ -310,6 +310,14 @@
         </Setter>
     </Style>
 
+    <!-- Treffer der Suche in den Einstellungen (UI/Options/SettingsSearch.cs): Rahmen in Akzentfarbe -->
+    <Style Selector="ui|SettingCard.searchHit /template/ Border">
+        <Setter Property="BorderBrush" Value="{DynamicResource AccentFillColorDefaultBrush}"/>
+    </Style>
+    <Style Selector="Border.card.searchHit">
+        <Setter Property="BorderBrush" Value="{DynamicResource AccentFillColorDefaultBrush}"/>
+    </Style>
+
     <!-- Seitenrahmen der Einstellungen und Info: gleicher Rand wie die Kopfzeile -->
     <Style Selector="ScrollViewer.page">
         <Setter Property="VerticalScrollBarVisibility" Value="Auto"/>

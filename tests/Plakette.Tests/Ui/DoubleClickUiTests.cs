@@ -41,6 +41,10 @@ public sealed class DoubleClickUiTests
         finally { window.CloseDiscarding(); }
     });
 
+    /// <summary>
+    /// Doppelklick. Das Objekt vorher wählen (<see cref="Prepare"/>): Sonst baut der erste Klick Liste und Eigenschaften
+    /// neu auf, und unter Last liegen die Klicks weiter auseinander als die Doppelklickzeit.
+    /// </summary>
     private static void DoubleClick(MainWindow window, Point at)
     {
         window.MouseDown(at, MouseButton.Left);
@@ -48,6 +52,13 @@ public sealed class DoubleClickUiTests
         window.MouseDown(at, MouseButton.Left);
         window.MouseUp(at, MouseButton.Left);
         Dispatcher.UIThread.RunJobs();
+    }
+
+    private static void Prepare(DesignerPage page, LabelItem item)
+    {
+        page.Session.Select([item.Id]);
+        Dispatcher.UIThread.RunJobs();
+        page.UpdateLayout();
     }
 
     /// <summary>Punkt im Fenster an der relativen Stelle (0 … 1) des Objekts.</summary>
@@ -75,6 +86,7 @@ public sealed class DoubleClickUiTests
     public void Doppelklick_auf_Text_bearbeitet_den_Inhalt_mit_Cursor_an_der_Klickstelle() => Run((state, window, page) =>
     {
         var text = Text(page, "ABCDEFGHIJ");
+        Prepare(page, text);
         DoubleClick(window, On(window, page, text, 0.1, 0.5));
         var editor = Assert.IsType<TextBox>(page.InlineEditor);
         Assert.Equal("ABCDEFGHIJ", editor.Text);
@@ -86,6 +98,7 @@ public sealed class DoubleClickUiTests
         Dispatcher.UIThread.RunJobs();
         Assert.Null(page.InlineEditor);
 
+        Prepare(page, text);
         DoubleClick(window, On(window, page, text, 0.9, 0.5));
         editor = Assert.IsType<TextBox>(page.InlineEditor);
         Assert.True(editor.CaretIndex >= 7, $"Cursor hinten erwartet, steht bei {editor.CaretIndex}");
@@ -104,7 +117,7 @@ public sealed class DoubleClickUiTests
     {
         var barcode = (BarcodeItem)page.Session.Insert(DesignerSession.Create(ItemKind.Barcode));
         page.Session.Edit(_ => { barcode.X = 10; barcode.Y = 10; });
-        Dispatcher.UIThread.RunJobs();
+        Prepare(page, barcode);
         DoubleClick(window, On(window, page, barcode, 0.5, 0.4));
         Dispatcher.UIThread.RunJobs();
         Assert.Null(page.InlineEditor);
@@ -125,6 +138,7 @@ public sealed class DoubleClickUiTests
         window.UpdateLayout();
 
         // Text: Bearbeitung auf der Fläche, Cursor am Ende
+        Prepare(page, text);
         var row = page.Tree.ContainerOf(text.Id)!;
         DoubleClick(window, row.TranslatePoint(new Point(40, row.Bounds.Height / 2), window)!.Value);
         var editor = Assert.IsType<TextBox>(page.InlineEditor);
@@ -134,6 +148,7 @@ public sealed class DoubleClickUiTests
         Dispatcher.UIThread.RunJobs();
 
         // Barcode: Eigenschaften mit dem Inhaltsfeld
+        Prepare(page, barcode);
         row = page.Tree.ContainerOf(barcode.Id)!;
         DoubleClick(window, row.TranslatePoint(new Point(40, row.Bounds.Height / 2), window)!.Value);
         Dispatcher.UIThread.RunJobs();
@@ -166,7 +181,7 @@ public sealed class DoubleClickUiTests
         page.Session.Edit(_ => { a.X = 10; a.Y = 10; b.X = 40; b.Y = 10; });
         page.Session.Select([a.Id, b.Id]);
         var group = page.Session.GroupSelection()!;
-        Dispatcher.UIThread.RunJobs();
+        Prepare(page, group);
         DoubleClick(window, On(window, page, a, 0.5, 0.5));
         Assert.Same(group, page.Session.EnteredGroup);
         Assert.Equal([a.Id], page.Session.Selection);

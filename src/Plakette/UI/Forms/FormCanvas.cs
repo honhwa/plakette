@@ -152,7 +152,7 @@ internal sealed class FormCanvas : Canvas
         {
             var hit = HitTest(point);
             if (hit is null) Select([]);
-            else if (e.KeyModifiers.HasFlag(KeyModifiers.Shift) || e.KeyModifiers.HasFlag(KeyModifiers.Control))
+            else if (e.KeyModifiers.HasFlag(KeyModifiers.Shift) || e.KeyModifiers.HasFlag(Shortcuts.Primary))
                 Select(_selection.Contains(hit) ? _selection.Where(o => o != hit).ToList() : [.. _selection, hit]);
             else if (!_selection.Contains(hit)) Select([hit]);
         }

@@ -583,19 +583,21 @@ Plakette 以打印机的语言（默认 ZPL）直接发送打印数据：发送�
     <value>选项和设置</value>
   </data>
   <data name="Options_Help_shortcuts_Body" xml:space="preserve">
-    <value>在 macOS 上，用 Cmd 代替 Ctrl。
+    <value>在 macOS 上，Cmd（⌘）代替 Ctrl。
 
-• F1——当前页面或区域的帮助
-• Ctrl+,——设置
-• Ctrl+N——新建标签，Ctrl+O——打开，Ctrl+S——保存，Ctrl+Shift+S——另存为
-• Ctrl+P——“打印”页面
-• Ctrl+Z——撤销，Ctrl+Y 或 Ctrl+Shift+Z——重做
-• Ctrl+A——全选，Ctrl+D——复制，Delete——删除（工作区）
-• 方向键——移动一个网格步长，Shift+方向键——移动 0.1 毫米
-• F2——重命名对象（对象列表）
-• Ctrl+鼠标滚轮——缩放
+• F1 – 当前页面或区域的帮助
+• Ctrl+, – 设置
+• Ctrl+F – 搜索：在“设置”和“库”页面以及帮助中
+• Ctrl+N – 新建标签，Ctrl+O – 打开，Ctrl+S – 保存，Ctrl+Shift+S – 另存为
+• Ctrl+P – “打印”页面
+• Ctrl+Z – 撤消，Ctrl+Y 或 Ctrl+Shift+Z – 重做
+• Ctrl+A – 全选，Ctrl+D – 复制，Delete – 删除（工作区）
+• 方向键 – 移动一个网格步长，Ctrl+方向键 – 移动 0.1 毫米，Shift+方向键 – 调整大小
+• 双击 – 编辑内容（直接在标签上编辑文本，在属性中编辑条码）
+• F2 – 在标签上编辑文本（工作区），重命名对象（对象列表）
+• Ctrl+鼠标滚轮 – 缩放
 
-在文本字段中，撤销和重做由该字段处理。</value>
+在文本框中，撤消和重做属于该文本框。</value>
   </data>
   <data name="Options_Help_shortcuts_Title" xml:space="preserve">
     <value>键盘快捷键</value>
@@ -1139,5 +1141,17 @@ Plakette 以打印机的语言（默认 ZPL）直接发送打印数据：发送�
   </data>
   <data name="Options_Desc_HideViewModePrompt" xml:space="preserve">
     <value>每次启动时询问您要使用简单视图还是完整视图，直到您选择“不再显示”。</value>
+  </data>
+  <data name="Options_Search_Name" xml:space="preserve">
+    <value>搜索设置</value>
+  </data>
+  <data name="Options_Search_Placeholder" xml:space="preserve">
+    <value>搜索设置（{0}）</value>
+  </data>
+  <data name="Options_Search_NoMatch" xml:space="preserve">
+    <value>没有与“{0}”匹配的设置。</value>
+  </data>
+  <data name="Options_Search_Synonyms" xml:space="preserve">
+    <value>网格, 栅格, 对齐; 文件夹, 目录, 路径; 语言, 翻译; 单位, 毫米, 英寸; 打印机, 打印队列, 设备; AI, 人工智能, 助手, Claude, MCP; 深色, 主题, 外观, 颜色; 启动, 开始; 策略, 锁定, 组织; 数据库, 数据源; 更新, 版本</value>
   </data>
 </root>

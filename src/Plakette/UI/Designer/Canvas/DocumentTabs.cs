@@ -97,7 +97,7 @@ internal sealed class DocumentTabs : DockPanel
             e.Handled = true;
         };
         var menu = new ContextMenu();
-        var closeItem = new MenuItem { Header = CanvasStrings.Canvas_Tabs_CloseShort, InputGesture = new KeyGesture(Key.F4, KeyModifiers.Control) };
+        var closeItem = new MenuItem { Header = CanvasStrings.Canvas_Tabs_CloseShort, InputGesture = new KeyGesture(Key.F4, Shortcuts.Primary) };
         closeItem.Click += (_, _) => Run(() => _state.CloseTabAsync(tab), Strings.App_Command_Close);
         var newItem = new MenuItem { Header = CanvasStrings.Canvas_Tabs_New };
         newItem.Click += (_, _) => _state.NewTab();

@@ -7,7 +7,7 @@
              xmlns:opt="clr-namespace:Plakette.UI.Options"
              x:Class="Plakette.UI.Pages.SettingsPage" opt:Help.Topic="settings">
     <ScrollViewer x:Name="Scroller" Classes="page">
-        <StackPanel MaxWidth="1000">
+        <StackPanel x:Name="SettingsRoot" MaxWidth="1000">
 
             <!-- Einstellungsdatei kaputt, gesperrt oder Änderung nicht gespeichert -->
             <Border x:Name="ProblemNotice" Classes="card caution" IsVisible="False" Margin="0,0,0,12">
@@ -19,6 +19,16 @@
                     </StackPanel>
                 </Grid>
             </Border>
+
+            <!-- Suche über alle Einstellungen (Strg+F, macOS ⌘F; Esc leert) – UI/Options/SettingsSearch.cs -->
+            <TextBox x:Name="SearchBox" Margin="0,0,0,10" MaxWidth="480" HorizontalAlignment="Left" MinWidth="260"
+                     AutomationProperties.Name="{x:Static l:OptionsStrings.Options_Search_Name}">
+                <TextBox.InnerLeftContent>
+                    <TextBlock Text="&#xE721;" Classes="icon" FontSize="13" Margin="10,0,2,0" VerticalAlignment="Center"
+                               Foreground="{DynamicResource TextFillColorSecondaryBrush}"/>
+                </TextBox.InnerLeftContent>
+            </TextBox>
+            <TextBlock x:Name="NoMatchText" Classes="caption" FontSize="13" Margin="2,0,0,12" IsVisible="False" TextWrapping="Wrap"/>
 
             <!-- Sprungmarken zu den Abschnitten (B18: Seitenliste der Optionen) -->
             <WrapPanel x:Name="SectionLinks" Orientation="Horizontal" ItemSpacing="6" LineSpacing="6" Margin="0,0,0,12"/>
@@ -81,7 +91,7 @@
             <StackPanel x:Name="OptionsHost"/>
 
             <!-- Umbrechend: Der Ablageort (bzw. der Hinweis der Demo) ist lang, der Link rückt bei schmalem Fenster in die nächste Zeile -->
-            <WrapPanel Orientation="Horizontal" ItemSpacing="10" Margin="2,18,0,0">
+            <WrapPanel x:Name="StoreRow" Orientation="Horizontal" ItemSpacing="10" Margin="2,18,0,0">
                 <TextBlock x:Name="StoreText" Classes="caption" FontSize="13" VerticalAlignment="Center" TextWrapping="Wrap"/>
                 <Button x:Name="StoreFolderLink" Classes="link" Content="{x:Static l:PageStrings.Page_Shared_OpenFolder}" VerticalAlignment="Center" Click="OpenFolder_Click"/>
             </WrapPanel>

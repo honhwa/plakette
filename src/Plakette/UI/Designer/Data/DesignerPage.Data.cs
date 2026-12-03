@@ -48,9 +48,9 @@ public partial class DesignerPage
         }
         menu.Items.Add(functions);
         menu.Items.Add(new Separator());
-        Item(menu.Items, DataStrings.Data_Ui_Copy, () => Ui.Run(_state, CopySourceAsync, DataStrings.Data_Ui_Copy), "Ctrl+C");
-        Item(menu.Items, DataStrings.Data_Ui_Paste, () => Ui.Run(_state, PasteSourceAsync, DataStrings.Data_Ui_Paste), "Ctrl+V");
-        Item(menu.Items, DataStrings.Data_Ui_Cut, () => Ui.Run(_state, CutSourceAsync, DataStrings.Data_Ui_Cut), "Ctrl+X");
+        Item(menu.Items, DataStrings.Data_Ui_Copy, () => Ui.Run(_state, CopySourceAsync, DataStrings.Data_Ui_Copy), Shortcuts.Gesture("C"));
+        Item(menu.Items, DataStrings.Data_Ui_Paste, () => Ui.Run(_state, PasteSourceAsync, DataStrings.Data_Ui_Paste), Shortcuts.Gesture("V"));
+        Item(menu.Items, DataStrings.Data_Ui_Cut, () => Ui.Run(_state, CutSourceAsync, DataStrings.Data_Ui_Cut), Shortcuts.Gesture("X"));
         menu.Items.Add(new Separator());
         Item(menu.Items, DataStrings.Data_Ui_PromptOrder + " …", () => Ui.Run(_state, PromptOrderAsync, DataStrings.Data_Ui_PromptOrder));
         Item(menu.Items, DataStrings.Data_Ui_GlobalVariables + " …", () => Ui.Run(_state, GlobalVariablesAsync, DataStrings.Data_Ui_GlobalVariables));

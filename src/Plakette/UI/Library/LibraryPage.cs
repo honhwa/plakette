@@ -19,7 +19,7 @@ namespace Plakette.UI.Library;
 /// Zurückrollen) und Papierkorb. Oben die Wahl der Bibliothek (mehrere möglich, lokal oder Netzlaufwerk) und die
 /// Verbindungsprüfung.
 /// </summary>
-internal sealed class LibraryPage : UserControl, IPage
+internal sealed class LibraryPage : UserControl, IPage, ISearchPage
 {
     private readonly AppState _state;
     private readonly ComboBox _libraries = new() { MinWidth = 240, Tag = "libraries" };
@@ -35,6 +35,15 @@ internal sealed class LibraryPage : UserControl, IPage
     private readonly Grid _body;
     private bool _loading;
     private bool _shown;
+
+    /// <inheritdoc/>
+    public bool FocusSearch()
+    {
+        if (!_search.IsEffectivelyVisible || !_search.IsEffectivelyEnabled) return false;
+        _search.Focus();
+        _search.SelectAll();
+        return true;
+    }
 
     internal LibraryPage(AppState state)
     {
