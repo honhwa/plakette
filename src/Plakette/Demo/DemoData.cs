@@ -3,6 +3,7 @@ using Plakette.Core.Data;
 using Plakette.Core.Format;
 using Plakette.Core.Model;
 using Plakette.Core.Printing;
+using Plakette.Core.Printing.TestLabels;
 using Plakette.Core.Resources;
 using Plakette.Core.Settings;
 
@@ -36,7 +37,12 @@ internal static class DemoData
         DefaultPrinterId = PrinterId,
     });
 
-    /// <summary>Ein Versandetikett 100 × 50 mm mit Eingabe, Zähler und Datum.</summary>
+    /// <summary>
+    /// Das Beispieletikett 100 × 50 mm im Stil des ICT-Baden-Testetiketts (<see cref="TestLabelDesigner"/>, Gestaltung
+    /// „mittel“): Logo, Überschrift und Werbetext, QR-Code auf die Plakette-Seite, Fußzeile – dazu Eingabe, Zähler und Datum
+    /// mit EAN-13, damit die Demo Variablen und Druckabfrage zeigt. Die ersten sechs Objekte (Rahmen, Überschrift, Linie,
+    /// Zähler und Datum, EAN-13, QR-Code) bleiben in dieser Reihenfolge.
+    /// </summary>
     public static LabelDocument Document()
     {
         var document = new LabelDocument
@@ -56,11 +62,35 @@ internal static class DemoData
             Items =
             [
                 new RectangleItem { X = 1, Y = 1, WidthMm = 98, HeightMm = 48, ThicknessMm = 0.4, Rounding = 2 },
-                new TextItem { X = 5, Y = 4, Content = Template.Escape(Strings.App_Demo_Heading), Font = TextFont.Graphic, Bold = true, FontHeightMm = 6 },
-                new LineItem { X = 5, Y = 12, LengthMm = 90, ThicknessMm = 0.3 },
-                new TextItem { X = 5, Y = 15, Content = "{Serial} · {Date}", FontHeightMm = 3.5 },
-                new BarcodeItem { X = 5, Y = 22, Symbology = Symbology.Ean13, Content = "{Code}", HeightMm = 15 },
-                new BarcodeItem { X = 72, Y = 20, Symbology = Symbology.QrCode, Content = Template.Escape(AppInfo.RepositoryUrl), ModuleWidthDots = 4 },
+                new TextItem
+                {
+                    X = 31, Y = 4, Content = Template.Escape(PrinterStrings.Printers_TestLabel_Headline), Font = TextFont.Graphic, Bold = true,
+                    FontHeightMm = 3.4, BoxWidthMm = 42, MaxLines = 2,
+                },
+                new LineItem { X = 4, Y = 40.5, LengthMm = 92, ThicknessMm = 0.3 },
+                new TextItem { X = 4, Y = 20, Content = "{Serial} · {Date}", FontHeightMm = 3 },
+                new BarcodeItem { X = 5, Y = 25.5, Symbology = Symbology.Ean13, Content = "{Code}", HeightMm = 8 },
+                new BarcodeItem
+                {
+                    X = 77, Y = 4, Symbology = Symbology.QrCode, Content = Template.Escape(TestLabelBrand.Url), ModuleWidthDots = 4,
+                    HumanReadable = HumanReadablePosition.None,
+                },
+                TestLabelBrand.Logo(4, 4, 24),
+                new TextItem
+                {
+                    X = 31, Y = 13, Content = Template.Escape(PrinterStrings.Printers_TestLabel_Promo), Font = TextFont.Graphic,
+                    FontHeightMm = 2.1, BoxWidthMm = 42, MaxLines = 2,
+                },
+                new TextItem
+                {
+                    X = 4, Y = 42.5, Content = Template.Escape(PrinterStrings.Printers_TestLabel_Footer), Font = TextFont.Graphic,
+                    FontHeightMm = 2.6, BoxWidthMm = 92, Alignment = TextAlign.Center,
+                },
+                new TextItem
+                {
+                    X = 75, Y = 25, Content = Template.Escape(TestLabelBrand.Domain), Font = TextFont.Graphic,
+                    FontHeightMm = 2.4, BoxWidthMm = 22.5, Alignment = TextAlign.Center,
+                },
             ],
         };
         return LabelValidator.Normalize(document);

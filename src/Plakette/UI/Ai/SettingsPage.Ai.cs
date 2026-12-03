@@ -12,14 +12,14 @@ using Plakette.UI.Options;
 namespace Plakette.UI.Pages;
 
 // Spezifikation 0.3 §7 C10 Nr. 8: Abschnitt „KI-Assistenten“ der Seite Einstellungen – alle sieben ai.*-Werte (gesperrt mit
-// Hinweis, wenn eine Richtlinie sie festlegt), die Anleitung aus „mcp --anleitung“ mit „Kopieren“ und der Hinweis zum
+// Hinweis, wenn eine Richtlinie sie festlegt), der Auftrag „An Ihre KI auslagern“ mit „Kopieren“ und der Hinweis zum
 // Datenschutz. Jede Änderung wirkt sofort (auch auf die Live-Verbindung und den laufenden MCP-Server).
 public partial class SettingsPage
 {
     private OptionsBuilder? _ai;
     private TextBox? _aiSetup;
 
-    /// <summary>Die Anleitung zum Einrichten in Claude Code (Tests).</summary>
+    /// <summary>Der Auftrag „An Ihre KI auslagern“ (Tests).</summary>
     internal string AiSetupText => _aiSetup?.Text ?? "";
 
     /// <summary>Baut den Abschnitt „KI-Assistenten“ unter die übrigen Abschnitte und hängt ihn an die Sprungmarken.</summary>
@@ -94,12 +94,13 @@ public partial class SettingsPage
         });
     }
 
-    /// <summary>Die Anleitung aus <c>Plakette.exe mcp --anleitung</c> (Befehl und <c>.mcp.json</c>) mit „Kopieren“.</summary>
+    /// <summary>
+    /// „An Ihre KI auslagern“: der fertige Auftrag für die KI (<see cref="McpSetupCommand.HandOffText"/> – Pfad dieser
+    /// Installation, Einrichtungsbefehl, Prüfung, Drucker einrichten, ICT-Testetikett in der Vorschau) mit „Kopieren“.
+    /// </summary>
     private void BuildAiSetup(OptionsBuilder b)
     {
-        var writer = new StringWriter();
-        McpSetupCommand.Run(["mcp", "--anleitung"], writer, TextWriter.Null, Environment.ProcessPath);
-        var text = writer.ToString().TrimEnd();
+        var text = McpSetupCommand.HandOffText(Environment.ProcessPath);
         _aiSetup = new TextBox
         {
             Text = text,

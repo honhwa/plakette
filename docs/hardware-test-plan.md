@@ -371,6 +371,19 @@ Only Plakette's own raster output and data built from the manuals were tested (s
 
 **Pass:** 19.1 with one QL and one P-touch driver.
 
+## 20 · Test label in every layout
+
+The test label has its own layout for each size ([pictures](assets/test-labels)). On the page *Printers*, choose the loaded size in *Test label size* (or the tape in *Test label tape*) and press *Print test label*.
+
+| # | Step | Expected | Fallback if it fails |
+|---|---|---|---|
+| 20.1 | **Label sizes** 25 × 25, 38 × 25, 50 × 25, 57 × 32, 76 × 51, 100 × 50, 100 × 150 mm on a ZPL printer at 203 dpi and at 300 dpi. | Nothing is cut off; the frame lies just inside the label edge; the logo has clean black edges without grey dots; the QR code opens the Plakette page of ICT Baden with a phone camera; a hand scanner reads the Code 128 `TEST-<dpi>`; the umlauts print. | Write down size and resolution; enlarge the margins or the QR module in `TestLabelDesigner` and update the pictures. |
+| 20.2 | **Other languages** (EPL2, CPCL, TSPL, DPL, SBPL, cab JScript) with 50 × 25 mm. | As 20.1. | As 20.1, for the language. |
+| 20.3 | **Brother QL** 62 mm continuous and 29 × 90 mm; **Brother P-touch** 12 mm and 24 mm tape. | Everything inside the printable area; on 24 mm tape the QR code scans. | Correct the printable area of the medium in `TestLabelFormats`. |
+| 20.4 | **A4 or Letter** through the driver of an office printer. | The frame is printed completely (5 mm inside the paper edge). | Enlarge `SheetMarginMm` and update `limitations.md`. |
+
+**Pass:** 20.1 … 20.4 on at least one printer each.
+
 <p align="center"><sub>
 <a href="installation.md">Installation</a> · <a href="usage.md">Using the app</a> · <a href="command-line.md">Command line</a> · <a href="settings.md">Settings</a> · <a href="file-format.md">File format</a> · <a href="zpl-output.md">ZPL output</a> · <a href="how-it-works.md">How it works</a> · <a href="data-and-privacy.md">Data &amp; privacy</a> · <a href="limitations.md">Limitations</a> · <a href="development.md">Development</a><br>
 </sub></p>

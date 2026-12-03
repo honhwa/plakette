@@ -7,7 +7,8 @@
     1. Baut Plakette (Release) und rendert mit "Plakette.exe --screenshots" jede Seite hell und dunkel auf Englisch
        (Demo-Etikett und Demo-Drucker, ohne sichtbaren Desktop, nichts wird gedruckt oder gespeichert). Die Dateien der
        App heißen nach den deutschen Seiten (designer-hell.png); hier werden sie auf die Namen der Doku abgebildet
-       (designer-light.png) und nach docs/assets/screenshots kopiert.
+       (designer-light.png) und nach docs/assets/screenshots kopiert; die Testetiketten je Format kommen nach
+       docs/assets/test-labels.
     2. Rendert banner.html mit Chrome über playwright-core (npm install in diesem Ordner) nach docs/assets/banner.png.
     Das Logo docs/assets/logo.svg kommt aus tools/make-icon.py.
 
@@ -45,6 +46,12 @@ try {
             Copy-Item $file (Join-Path $shots "$($names[$page])-$($theme[1]).png") -Force
         }
     }
+    # Das Testetikett je Format (ohne Farbschema): testetikett-50x25.png -> docs/assets/test-labels/50x25.png
+    $labels = Join-Path $repo 'docs/assets/test-labels'
+    New-Item -ItemType Directory -Force $labels | Out-Null
+    $found = Get-ChildItem $tmp -Filter 'testetikett-*.png'
+    if ($found.Count -eq 0) { throw 'Testetiketten fehlen' }
+    foreach ($file in $found) { Copy-Item $file.FullName (Join-Path $labels ($file.Name -replace '^testetikett-', '')) -Force }
 
     # 2. Banner (nutzt designer-light.png aus Schritt 1)
     node (Join-Path $PSScriptRoot 'banner.js')

@@ -47,7 +47,11 @@ public sealed class ScreenshotTests
             foreach (var theme in new[] { "hell", "dunkel" })
                 Assert.True(File.Exists(temp.File($"{name}-{theme}.png")), $"{name}-{theme}.png fehlt");
         Assert.Equal((1650, 1110), PngSize(temp.File("einfach-designer-hell.png")));
-        Assert.Equal(2 * Count, Directory.GetFiles(temp.Path, "*.png").Length);
+        // Das Testetikett je Gestaltung, einmal ohne Farbschema
+        foreach (var (name, _, _) in Plakette.UI.Printers.TestLabelScreenshots.Shots)
+            Assert.True(File.Exists(temp.File($"testetikett-{name}.png")), $"testetikett-{name}.png fehlt");
+        Assert.True(PngSize(temp.File("testetikett-50x25.png")).Width >= 700);
+        Assert.Equal(2 * Count + Plakette.UI.Printers.TestLabelScreenshots.Shots.Count, Directory.GetFiles(temp.Path, "*.png").Length);
     }
 
     [Fact]

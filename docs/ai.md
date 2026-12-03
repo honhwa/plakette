@@ -26,6 +26,22 @@ The program is `Plakette.exe` on Windows (usually `C:\Program Files\Plakette\Pla
 Linux (`/usr/bin/plakette` from the `.deb`, `~/.local/bin/plakette` after `install.sh`) and
 `/Applications/Plakette.app/Contents/MacOS/Plakette` on macOS.
 
+### 0. Easiest: hand it to your AI
+
+In the app, *Settings › AI assistants › Hand it to your AI* shows a ready task for your AI (for example Claude Code, or any
+other AI with a terminal and MCP); *Copy* puts it on the clipboard. The task names the program of this installation, the
+`claude mcp add` command and the `.mcp.json` snippet for other clients, what to check afterwards (the server is connected
+and `plakette_status` answers), to set up the printer with Plakette's MCP tools (starting with the setup guide tool where
+this version has one) and, as the first result, to create the ICT test label with `label_new` and `"testLabel": true` and show it with
+`label_preview`. Printing needs the user's explicit confirmation, as always. Nobody has to type a command themselves.
+
+**The test label** (`label_new` with `testLabel: true`) is the same label as *Print test label* on the page *Printers*: the
+ICT Baden logo, a short line about Plakette, a QR code to the Plakette page of ICT Baden, the footer *Built with Plakette
+by ICT Baden* and the check parts (frame at the printable area, printer name, language, dpi, time, umlauts, Code 128),
+laid out for the size. Without a size it uses the printer's default test format (50 × 25 mm on label printers, 62 mm
+continuous on Brother QL, 12 mm tape on Brother P-touch – `heightMm` is the tape width there –, A4 or Letter through the
+driver); any other size gets the nearest layout.
+
 ### 1. Simplest: `claude mcp add` and the skill
 
 Run the command that `Plakette.exe mcp --setup` prints, for example:
@@ -120,7 +136,7 @@ OW = `openWorldHint`; all four and a title are set on every tool.
 | `schema_get` | `section` (`overview`, `setup`, `item:<type>`, `variable:<type>`, `function:<type>`, `database`), `cursor` | schema section with a short explanation | yes | no | yes | no | |
 | `stock_search` | `text`, `source` (`builtIn`, `company`, `user`), `limit` ≤ 50 | label stock: ID, size, columns, rows, dpi | yes | no | yes | no | |
 | `printer_list` | `cursor` | ID, name, language, profile, dpi, kind, default, blocked by policy (no addresses) | yes | no | yes | no | |
-| `label_new` | `stockId` or `widthMm`, `heightMm`, `dpi`; `printerId`, `description` | `{document, revision, outline}` | no | no | no | no | an operator mode that allows editing |
+| `label_new` | `stockId` or `widthMm`, `heightMm`, `dpi`; `printerId`, `description`, `testLabel` | `{document, revision, outline}` | no | no | no | no | an operator mode that allows editing |
 | `label_open` | `path`, `label` | `{document, protected, readOnly, outline, issues}` | yes | no | no | no | path rules |
 | `label_import` | `path`, `format` (`auto`, `zpl`, `epl2`, `cpcl`, `tspl`, `dpl`, `sbpl`, `jscript`, `brotherRaster`, `image`, `nicelabel`) | `{document, report, outline}` | yes | no | no | no | password only from the secret store or the environment |
 | `label_get` | `document`/`path`, `view` (`outline`, `full`, `items`, `setup`, `data`, `assets`), `itemIds`, `label`, `page`, `cursor` | the file format, redacted, plus `nextCursor` | yes | no | yes | no | up to 200,000 characters per page |

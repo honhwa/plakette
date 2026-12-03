@@ -165,7 +165,7 @@
     <value>Testetikett drucken</value>
   </data>
   <data name="Printers_TestTip" xml:space="preserve">
-    <value>Sendet ein kleines, festes Testetikett (50 × 25 mm, {0} dpi) an diesen Drucker</value>
+    <value>Sendet das Testetikett ({0}, {1} dpi) an diesen Drucker</value>
   </data>
   <data name="Printers_TestBusy" xml:space="preserve">
     <value>Wird gedruckt …</value>
@@ -175,9 +175,6 @@
   </data>
   <data name="Printers_TestLabel_Title" xml:space="preserve">
     <value>Plakette-Testetikett</value>
-  </data>
-  <data name="Printers_TestLabel_Details" xml:space="preserve">
-    <value>{0} dpi · {1}</value>
   </data>
   <data name="Printers_Remove" xml:space="preserve">
     <value>Entfernen</value>
@@ -286,5 +283,41 @@
   </data>
   <data name="Printers_TestCancelled" xml:space="preserve">
     <value>Das Testetikett wurde abgebrochen. Ein Teil davon kann den Drucker schon erreicht haben.</value>
+  </data>
+  <data name="Printers_TestFormat" xml:space="preserve">
+    <value>Format des Testetiketts</value>
+  </data>
+  <data name="Printers_TestFormatTip" xml:space="preserve">
+    <value>Größe der eingelegten Etiketten bzw. des Papiers; das Testetikett wird dafür gestaltet.</value>
+  </data>
+  <data name="Printers_TestFormat_Size" xml:space="preserve">
+    <value>{0} × {1} mm</value>
+  </data>
+  <data name="Printers_TestLabel_Headline" xml:space="preserve">
+    <value>Etiketten gestalten und drucken</value>
+  </data>
+  <data name="Printers_TestLabel_Promo" xml:space="preserve">
+    <value>Für Etikettendrucker, Beschriftungsgeräte und Bürodrucker – kostenlos und quelloffen.</value>
+  </data>
+  <data name="Printers_TestLabel_Footer" xml:space="preserve">
+    <value>Built with Plakette von ICT Baden</value>
+  </data>
+  <data name="Printers_TestLabel_Printer" xml:space="preserve">
+    <value>Drucker: {0}</value>
+  </data>
+  <data name="Printers_TestLabel_Language" xml:space="preserve">
+    <value>Sprache: {0} · {1} dpi</value>
+  </data>
+  <data name="Printers_TestLabel_LanguageShort" xml:space="preserve">
+    <value>{0} · {1} dpi</value>
+  </data>
+  <data name="Printers_TestLabel_Printed" xml:space="preserve">
+    <value>Gedruckt: {0}</value>
+  </data>
+  <data name="Printers_TestLabel_Characters" xml:space="preserve">
+    <value>Zeichen: {0}</value>
+  </data>
+  <data name="Printers_TestLabel_Frame" xml:space="preserve">
+    <value>Der Rahmen zeigt den Druckbereich.</value>
   </data>
 </root>

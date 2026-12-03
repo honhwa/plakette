@@ -7,11 +7,18 @@ All notable changes to Plakette. The format follows [Keep a Changelog](https://k
 ### Added
 
 - **Search in the settings** with <kbd>Ctrl</kbd>+<kbd>F</kbd> (macOS <kbd>⌘</kbd>+<kbd>F</kbd>): the field at the top of *Settings* filters all sections while you type – by title, description, control texts, setting name (`OpenLastOnStart`), policy name (`ai.allowPrint`), synonyms and, in the other languages, the English texts. Hits get a coloured frame, sections without hits are hidden, *No settings match* says when nothing fits, <kbd>Esc</kbd> clears. <kbd>Ctrl</kbd>/<kbd>⌘</kbd>+<kbd>F</kbd> also goes to the search field of *Library* and of the help.
+- **Test label size** on the printer card (page *Printers*): the test label is laid out for the chosen size – every size has its own layout, from P-touch tape and small 25 × 25 mm labels through 50 × 25, 57 × 32 and 100 × 50 mm up to 100 × 150 mm shipping labels and A4/Letter sheets through the driver; any other size gets the nearest layout. Brother QL offers its media (62 mm continuous unless changed), office printers A4 or Letter.
+- **`label_new` with `testLabel: true`** (MCP): creates the test label for a printer and size, the first result of an AI after setting Plakette up.
+- **Hand it to your AI** (*Settings › AI assistants*): *Copy* puts a ready task for your AI (for example Claude Code) on the clipboard – the program of this installation, the setup command and the `.mcp.json` snippet, what to check afterwards, setting up the printer with Plakette's MCP tools and, as the first result, the ICT test label in the preview; printing only after confirmation.
 
 ### Changed
 
 - **Double-click edits the content, not the name**: on the work surface a double-click on a text, text field or text on arc edits it directly on the label with the cursor where you clicked (no <kbd>Ctrl</kbd> needed any more), formatted text opens its editor, and barcodes and other objects show their properties with the content field focused. In the object list a double-click does the same; renaming is <kbd>F2</kbd> or *Rename* in the context menu. A double-click on a group still enters it, on an empty area it still opens the label properties.
 - **Small screens**: *Print* in the Designer's command bar is pinned to the right end and never moves into the menu *More commands* (…); everything else that does not fit goes there, in all five languages and in the simple and full view. In a narrow window (for example 1024 × 768 at 125 % or 150 % scaling) the navigation shows only symbols with the names as tooltips, the Designer narrows its side panels and *Forms* its tree and properties. The window is never larger than the screen, and the smallest window is now 640 × 480 instead of 900 × 600.
+- **The test label advertises ICT Baden:** the ICT Baden logo (one colour, clean edges without dithering), a short line about Plakette, a QR code to the Plakette page of ICT Baden and the footer *Built with Plakette by ICT Baden* (on small labels at least *Plakette · ICT Baden*), together with the parts for finding faults – a frame at the printable area, printer name, printer language, resolution, time, umlauts and a Code 128. The QR code is read back with zxing-cpp before printing and left out where it would not scan. On Brother P-touch tape of 18 and 24 mm the test label is 100 mm long.
+- **The demo label** (`--demo`) is a 100 × 50 mm sample label in the same style, still with a prompt, a counter, a date and an EAN-13.
+- *Set up in Claude Code* in the settings is now *Hand it to your AI* and names AI assistants in general, with Claude Code as an example.
+- The README and THIRD-PARTY-NOTICES.txt note that the ICT Baden logo is a trademark of ICT Baden GmbH and not covered by the MIT licence.
 
 ### Fixed
 

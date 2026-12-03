@@ -198,16 +198,16 @@
     <value>通过 AI 助手进行一次打印的标签数：数量 × 份数；对于带记录的标签，为该记录的标签数 × 份数。</value>
   </data>
   <data name="Live_Settings_Setup" xml:space="preserve">
-    <value>在 Claude Code 中设置</value>
+    <value>交给您的 AI</value>
   </data>
   <data name="Live_Settings_SetupDesc" xml:space="preserve">
-    <value>在终端中运行一次该命令，或将该片段放入项目的 .mcp.json 中。Plakette 本身不会更改任何配置。</value>
+    <value>复制该任务并交给您的 AI（例如 Claude Code）。它会设置 Plakette、检查连接、帮助您设置打印机，并首先在预览中显示 ICT 测试标签。未经您确认不会打印任何内容，Plakette 本身也不会更改任何配置。</value>
   </data>
   <data name="Live_Settings_Copy" xml:space="preserve">
     <value>复制</value>
   </data>
   <data name="Live_Settings_Copied" xml:space="preserve">
-    <value>说明已复制到剪贴板。</value>
+    <value>给 AI 的任务已复制到剪贴板。</value>
   </data>
   <data name="Live_Settings_Privacy" xml:space="preserve">
     <value>隐私：Plakette 本身不发送任何内容，也没有 AI 服务的密钥。AI 助手读取的内容（标签、此窗口的图像）会通过助手发送给其提供商，对于 Claude Code 即发送给 Anthropic。</value>

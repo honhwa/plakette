@@ -239,20 +239,6 @@ internal static class BrotherQlMedia
         return widthKnown ? sameWidth : kind;
     }
 
-    /// <summary>
-    /// Einrichtung des Testetiketts der Seite Drucker für Brother QL (Spezifikation §9.3, Spezifikation 0.3 §7 C4): 62-mm-Endlosband
-    /// (das Medium des 62-mm-Kopfs aus dem Profil <c>brotherql-62mm</c>), 300 dpi, so lang, dass das Testetikett (50 × 25 mm)
-    /// mit <see cref="TestLabelShiftX"/>/<see cref="TestLabelShiftY"/> ganz im Druckbereich liegt (seitlich 1,5 mm, am Anfang
-    /// und Ende je 3 mm Rand, §2.3.2 (a), §2.3.3).
-    /// </summary>
-    public static LabelSetup TestLabelSetup() => new() { WidthMm = 62, HeightMm = 31, Dpi = Dpi, Media = MediaType.Continuous };
-
-    /// <summary>Verschiebung des Testetiketts nach rechts in mm: mittig auf dem 62-mm-Band.</summary>
-    public const double TestLabelShiftX = 6;
-
-    /// <summary>Verschiebung des Testetiketts nach unten in mm: mittig zwischen den Rändern am Anfang und Ende.</summary>
-    public const double TestLabelShiftY = 3;
-
     /// <summary>Passt <paramref name="value"/> zur Bezeichnung oder zur Tabellengröße (je ±0,3 mm)?</summary>
     private static bool Fits(double value, double nominal, double table) =>
         double.IsFinite(value) && (Math.Abs(value - nominal) <= ToleranceMm + 1e-9 || Math.Abs(value - table) <= ToleranceMm + 1e-9);

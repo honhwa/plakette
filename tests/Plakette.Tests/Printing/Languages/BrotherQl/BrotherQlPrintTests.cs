@@ -106,13 +106,13 @@ public sealed class BrotherQlPrintTests
     [Fact]
     public async Task Testetikett_der_Seite_Drucker_geht_auf_einem_QL_Drucker()
     {
-        // Spezifikation §9.3, §7 C4: 50 × 25 mm gibt es für Brother QL nicht – dasselbe Etikett mittig auf 62-mm-Endlosband
+        // Spezifikation §9.3, §7 C4: 50 × 25 mm gibt es für Brother QL nicht – Vorgabe ist das 62-mm-Endlosband (50 mm lang)
         var now = new DateTimeOffset(2026, 12, 1, 9, 0, 0, TimeSpan.FromHours(1));
         using var temp = new TempFolder();
         var printer = new PrinterDefinition("f", "QL-820NWB", PrinterKind.File, temp.File("test.bin")) { Language = PrinterLanguage.BrotherQl, Dpi = 203 };
         var job = Plakette.UI.Printers.TestLabel.Job(printer, now);
         var setup = job.Document.Setup;
-        Assert.Equal((62.0, 31.0, 300, MediaType.Continuous), (setup.WidthMm, setup.HeightMm, setup.Dpi, setup.Media));
+        Assert.Equal((62.0, 50.0, 300, MediaType.Continuous), (setup.WidthMm, setup.HeightMm, setup.Dpi, setup.Media));
         Assert.Empty(BrotherQlMedia.Problems(setup));
         Assert.Empty(PrintSupport.Unsupported(job.Document, PrinterLanguage.BrotherQl));
         // Rahmen und Inhalt liegen ganz im Druckbereich: der Erzeuger lehnt nichts ab, eine Seite

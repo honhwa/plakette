@@ -27,10 +27,7 @@
     <value>Enregistrer sous</value>
   </data>
   <data name="App_Demo_Description" xml:space="preserve">
-    <value>Étiquette d’expédition (démo)</value>
-  </data>
-  <data name="App_Demo_Heading" xml:space="preserve">
-    <value>Étiquette d’expédition</value>
+    <value>Étiquette d’exemple (démo)</value>
   </data>
   <data name="App_Demo_PromptCode" xml:space="preserve">
     <value>Numéro d’article</value>

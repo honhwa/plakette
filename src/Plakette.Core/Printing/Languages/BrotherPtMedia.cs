@@ -176,8 +176,18 @@ internal static class BrotherPtMedia
     /// </summary>
     public const double TestLabelTapeMm = 12;
 
-    /// <summary>Länge des Testetiketts entlang des Bandes in mm.</summary>
+    /// <summary>Länge des Testetiketts entlang des Bandes in mm (schmale Bänder bis 12 mm).</summary>
     public const double TestLabelLengthMm = 64;
+
+    /// <summary>Länge des Testetiketts auf breitem Band (ab 18 mm: Logo, Zeilen, Code 128 und QR-Code nebeneinander) in mm.</summary>
+    public const double WideTestLabelLengthMm = 100;
+
+    /// <summary>Länge des Testetiketts entlang des Bandes <paramref name="tape"/> in mm.</summary>
+    public static double TestLabelLength(PtTape tape)
+    {
+        ArgumentNullException.ThrowIfNull(tape);
+        return tape.NominalMm >= 18 ? WideTestLabelLengthMm : TestLabelLengthMm;
+    }
 
     /// <summary>
     /// Das Band für das Testetikett der Seite Drucker: das wählbare Band (<see cref="Offered"/>) mit der Bezeichnung
@@ -188,13 +198,13 @@ internal static class BrotherPtMedia
 
     /// <summary>
     /// Einrichtung des Testetiketts der Seite Drucker für Brother P-touch (Spezifikation §9.3, Spezifikation 0.3 §7 C14): ein
-    /// 64 mm langes Stück von <paramref name="tape"/> (Etikettenhöhe = Bandbreite, §2.3.2 (a)) bei <paramref name="dpi"/>
+    /// <see cref="TestLabelLength"/> langes Stück von <paramref name="tape"/> (Etikettenhöhe = Bandbreite, §2.3.2 (a)) bei <paramref name="dpi"/>
     /// (Auflösung des Etiketts).
     /// </summary>
     public static LabelSetup TestLabelSetup(int dpi, PtTape tape)
     {
         ArgumentNullException.ThrowIfNull(tape);
-        return new() { WidthMm = TestLabelLengthMm, HeightMm = tape.NominalMm, Dpi = dpi, Media = MediaType.Continuous };
+        return new() { WidthMm = TestLabelLength(tape), HeightMm = tape.NominalMm, Dpi = dpi, Media = MediaType.Continuous };
     }
 
     /// <summary>Passt <paramref name="value"/> zu <paramref name="size"/> (±0,3 mm)?</summary>

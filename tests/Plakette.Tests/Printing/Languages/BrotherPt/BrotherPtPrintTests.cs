@@ -98,12 +98,12 @@ public sealed class BrotherPtPrintTests
     }
 
     [Theory]
-    [InlineData(6.0, 1)]
-    [InlineData(9.0, 2)]
-    [InlineData(12.0, 3)]
-    [InlineData(18.0, 3)]
-    [InlineData(24.0, 3)]
-    public void Testetikett_passt_auf_jedes_waehlbare_Band(double tape, int lines)
+    [InlineData(6.0, 64.0)]
+    [InlineData(9.0, 64.0)]
+    [InlineData(12.0, 64.0)]
+    [InlineData(18.0, 100.0)]
+    [InlineData(24.0, 100.0)]
+    public void Testetikett_passt_auf_jedes_waehlbare_Band(double tape, double length)
     {
         // Prüfbefund C14 Runde 1: das Band des Testetiketts ist auf der Druckerkarte wählbar; Rahmen und Texte liegen auf
         // jedem Band ganz im Druckbereich (der Erzeuger lehnt nichts ab, der unabhängige Leser findet nichts)
@@ -111,9 +111,12 @@ public sealed class BrotherPtPrintTests
         var printer = Queue() with { Dpi = 300 };
         var job = Plakette.UI.Printers.TestLabel.Job(printer, now, tape);
         var setup = job.Document.Setup;
-        Assert.Equal((64.0, tape, 300, MediaType.Continuous), (setup.WidthMm, setup.HeightMm, setup.Dpi, setup.Media));
+        Assert.Equal((length, tape, 300, MediaType.Continuous), (setup.WidthMm, setup.HeightMm, setup.Dpi, setup.Media));
         Assert.Empty(BrotherPtMedia.Problems(setup));
-        Assert.Equal(lines, job.Document.Items.OfType<TextItem>().Count());
+        // Auf jedem Band mindestens „Plakette · ICT Baden“ (breite Bänder: Fußzeile, Logo, QR-Code und Code 128)
+        Assert.Contains(job.Document.Items.OfType<TextItem>(), t => t.Content.Contains(Plakette.Core.Printing.TestLabels.TestLabelBrand.ShortName, StringComparison.Ordinal)
+            || t.Content == Plakette.Core.Resources.PrinterStrings.Printers_TestLabel_Footer);
+        if (tape >= 18) Assert.Contains(job.Document.Items, i => i is BarcodeItem { Symbology: Symbology.QrCode });
         var read = BrotherPtReferenceReader.Read(PrinterLanguages.WriteJob(job, Clock, PrinterLanguage.BrotherPt));
         Assert.Empty(read.Problems);
         var page = Assert.Single(read.Pages);
@@ -141,7 +144,8 @@ public sealed class BrotherPtPrintTests
                 {
                     var document = Plakette.UI.Printers.TestLabel.Create(printer, now, tape);
                     var texts = document.Items.OfType<TextItem>().ToList();
-                    Assert.Equal(Plakette.Core.Resources.PrinterStrings.Printers_TestLabel_Title, texts[0].Content);
+                    Assert.Contains(texts, t => t.Content.Contains(Plakette.Core.Printing.TestLabels.TestLabelBrand.ShortName, StringComparison.Ordinal)
+                        || t.Content == Plakette.Core.Resources.PrinterStrings.Printers_TestLabel_Footer);
                     foreach (var text in texts)
                     {
                         var block = TextBlock.Create(text, text.Content, pitch);

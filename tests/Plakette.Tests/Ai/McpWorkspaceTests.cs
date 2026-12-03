@@ -9,6 +9,7 @@ using Plakette.Core.Format;
 using Plakette.Core.Library;
 using Plakette.Core.Model;
 using Plakette.Core.Printing;
+using Plakette.Core.Printing.TestLabels;
 using Plakette.Core.Resources;
 using Plakette.Core.Settings;
 using Plakette.Tests.Security;
@@ -102,6 +103,32 @@ public sealed class McpWorkspaceTests
         Assert.Equal(2, (int)undo["revision"]!);
         Assert.Equal("erster Text", (string?)undo["undone"]![0]!["description"]);
         Assert.Empty((await host.OkAsync("label_undo", new { document }))["undone"]!.AsArray());
+    }
+
+    [Fact]
+    public async Task Testetikett_der_KI_ist_das_ICT_Testetikett_fuer_Drucker_und_Groesse()
+    {
+        await using var host = await McpTestHost.StartAsync();
+        var printer = new PrinterDefinition("c9druck1", "Versand", PrinterKind.File, Path.Combine(host.Output, "druck.zpl"), 300);
+        host.WriteSettings(host.Default() with { Printers = [printer] });
+        // Ohne Größe: das Vorgabeformat des Druckers (50 × 25 mm), in seiner Auflösung und an ihn gebunden
+        var created = await host.OkAsync("label_new", new { testLabel = true, printerId = "c9druck1" });
+        var label = created["outline"]!["labels"]![0]!;
+        Assert.Equal((50.0, 25.0, 300), ((double)label["widthMm"]!, (double)label["heightMm"]!, (int)label["dpi"]!));
+        Assert.Equal("c9druck1", (string?)label["printer"]!["printerId"]);
+        var full = await host.OkAsync("label_get", new { document = (string)created["document"]!, view = "full" });
+        var json = full.ToJsonString();
+        Assert.Contains(TestLabelBrand.Url, json, StringComparison.Ordinal);
+        Assert.Contains("Versand", json, StringComparison.Ordinal);
+        // Mit Größe: dafür gestaltet (Versandetikett mit Werbetext und Fußzeile)
+        var large = await host.OkAsync("label_new", new { testLabel = true, widthMm = 100, heightMm = 150 });
+        var largeLabel = large["outline"]!["labels"]![0]!;
+        Assert.Equal((100.0, 150.0, 203), ((double)largeLabel["widthMm"]!, (double)largeLabel["heightMm"]!, (int)largeLabel["dpi"]!));
+        var largeJson = (await host.OkAsync("label_get", new { document = (string)large["document"]!, view = "full" })).ToJsonString();
+        Assert.Contains(System.Text.Json.JsonSerializer.Serialize(PrinterStrings.Printers_TestLabel_Footer)[1..^1], largeJson, StringComparison.Ordinal);
+        // Eine Größe, die keine Vorlage hat, bekommt die nächstpassende Gestaltung
+        var odd = await host.OkAsync("label_new", new { testLabel = true, widthMm = 70, heightMm = 35 });
+        Assert.Equal(70.0, (double)odd["outline"]!["labels"]![0]!["widthMm"]!);
     }
 
     [Fact]

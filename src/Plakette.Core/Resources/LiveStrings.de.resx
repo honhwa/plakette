@@ -195,16 +195,16 @@
     <value>Etiketten eines Drucks über einen KI-Assistenten: Menge × Kopien; bei einem Etikett mit Datensatz die Etiketten dieses Datensatzes × Kopien.</value>
   </data>
   <data name="Live_Settings_Setup" xml:space="preserve">
-    <value>In Claude Code einrichten</value>
+    <value>An Ihre KI auslagern</value>
   </data>
   <data name="Live_Settings_SetupDesc" xml:space="preserve">
-    <value>Führen Sie den Befehl einmal in einem Terminal aus oder tragen Sie den Ausschnitt in die .mcp.json eines Projekts ein. Plakette ändert selbst keine Konfiguration.</value>
+    <value>Kopieren Sie den Auftrag und geben Sie ihn Ihrer KI (z. B. Claude Code). Sie richtet Plakette ein, prüft die Verbindung, hilft beim Einrichten Ihres Druckers und zeigt als Erstes das ICT-Testetikett in der Vorschau. Gedruckt wird nur nach Ihrer Bestätigung; Plakette selbst ändert keine Konfiguration.</value>
   </data>
   <data name="Live_Settings_Copy" xml:space="preserve">
     <value>Kopieren</value>
   </data>
   <data name="Live_Settings_Copied" xml:space="preserve">
-    <value>Die Anleitung ist in der Zwischenablage.</value>
+    <value>Der Auftrag für Ihre KI ist in der Zwischenablage.</value>
   </data>
   <data name="Live_Settings_Privacy" xml:space="preserve">
     <value>Datenschutz: Plakette selbst sendet nichts und hat keinen Schlüssel für KI-Dienste. Was ein KI-Assistent liest (Etiketten, Bilder dieses Fensters), geht über den Assistenten an seinen Anbieter, bei Claude Code an Anthropic.</value>

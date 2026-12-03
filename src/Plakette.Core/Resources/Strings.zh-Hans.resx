@@ -27,10 +27,7 @@
     <value>另存为</value>
   </data>
   <data name="App_Demo_Description" xml:space="preserve">
-    <value>运输标签（演示）</value>
-  </data>
-  <data name="App_Demo_Heading" xml:space="preserve">
-    <value>运输标签</value>
+    <value>示例标签（演示）</value>
   </data>
   <data name="App_Demo_PromptCode" xml:space="preserve">
     <value>商品编号</value>

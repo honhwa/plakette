@@ -156,4 +156,18 @@
   {0} mcp --setup|--anleitung [--json]
       Prints the “claude mcp add” command and a .mcp.json snippet for this installation; changes no configuration.</value>
   </data>
+  <data name="Ai_HandOff_Text" xml:space="preserve">
+    <value>Task: set up Plakette – the label program by ICT Baden – and show me the test label first.
+
+1. Register Plakette as an MCP server (stdio). Program of this installation:
+   {0}
+   In Claude Code, run in a terminal:
+   {1}
+   Other AI with MCP: server "plakette", command as above, argument "mcp", for example in .mcp.json:
+{2}
+2. Check: reload the MCP servers; "plakette" must be connected and the tool "plakette_status" must answer. If that fails, show the error message and change nothing else.
+3. Set up printers with Plakette's MCP tools: if the tool "setup_guide" exists, call it first and follow its steps; otherwise use "printer_list" to see which printers Plakette knows.
+4. First result: create the ICT test label with "label_new" and "testLabel": true (with the "printerId" of my printer, if there is one) and show it with "label_preview".
+5. Print only after I confirm it explicitly. Do not put passwords into configuration files. What the AI may do is set in Plakette under Settings › AI assistants.</value>
+  </data>
 </root>

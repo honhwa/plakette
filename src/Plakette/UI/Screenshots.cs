@@ -73,6 +73,8 @@ internal static class Screenshots
                 window.Close();
             }
         }
+        // Das Testetikett je Gestaltung (ohne Farbschema: ein Etikett ist schwarz auf weiß)
+        written += Printers.TestLabelScreenshots.Write(folder);
         Console.WriteLine(string.Format(Strings.App_Screenshots_Written, written));
         return 0;
     }

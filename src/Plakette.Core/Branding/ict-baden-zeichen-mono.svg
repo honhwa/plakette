@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="1 1 30 30" role="img" aria-label="ICT-Baden">
+  <!-- Marke der ICT Baden GmbH, nicht unter der MIT-Lizenz (siehe README, Abschnitt Lizenz). Einfarbige Fassung von
+       ict-baden-zeichen.svg für den 1-Bit-Etikettendruck: Feld weiß mit schwarzem Rand, Schrägbalken und „ICT“ schwarz.
+       Die Ansicht ist auf das Feld (1 … 31) beschnitten, damit es auf dem Etikett genau seine Fläche füllt; „ICT“ ist in
+       Umrisse umgewandelt (Schrift Inter Bold, SIL OFL 1.1). -->
+  <defs>
+    <clipPath id="feld"><rect x="1" y="1" width="30" height="30" rx="7"/></clipPath>
+  </defs>
+  <g clip-path="url(#feld)">
+    <rect width="32" height="32" fill="#FFFFFF"/>
+    <path d="M20 -2 H25 L34 11 V18 Z" fill="#000000"/>
+  </g>
+  <rect x="1.75" y="1.75" width="28.5" height="28.5" rx="6.25" fill="none" stroke="#000000" stroke-width="1.5"/>
+  <path fill="#000000" d="M6.71218 14.9091L6.71218 24L4.79013 24L4.79013 14.9091L6.71218 14.9091ZM15.718 18.0918L13.7738 18.0918Q13.7205 17.7145 13.5563 17.4193Q13.392 17.1241 13.1346 16.9155Q12.8771 16.7069 12.542 16.5959Q12.2068 16.4849 11.8162 16.4849Q11.1104 16.4849 10.5866 16.8334Q10.0628 17.1818 9.77429 17.8454Q9.48576 18.5091 9.48576 19.4545Q9.48576 20.4267 9.77651 21.0881Q10.0673 21.7495 10.5911 22.0868Q11.1148 22.4242 11.8029 22.4242Q12.1891 22.4242 12.5198 22.3221Q12.8505 22.22 13.1079 22.0225Q13.3654 21.8249 13.5363 21.5408Q13.7072 21.2567 13.7738 20.8928L15.718 20.9016Q15.6425 21.5275 15.3429 22.1068Q15.0433 22.6861 14.5395 23.1411Q14.0357 23.5961 13.341 23.8602Q12.6463 24.1243 11.7718 24.1243Q10.5555 24.1243 9.59895 23.5739Q8.64237 23.0234 8.08972 21.9803Q7.53707 20.9371 7.53707 19.4545Q7.53707 17.9675 8.09638 16.9244Q8.65568 15.8812 9.61449 15.333Q10.5733 14.7848 11.7718 14.7848Q12.5619 14.7848 13.2389 15.0067Q13.9158 15.2287 14.4396 15.6526Q14.9634 16.0765 15.2941 16.6891Q15.6248 17.3017 15.718 18.0918ZM16.1523 16.4938L16.1523 14.9091L23.6185 14.9091L23.6185 16.4938L20.8353 16.4938L20.8353 24L18.9355 24L18.9355 16.4938L16.1523 16.4938Z"/>
+</svg>

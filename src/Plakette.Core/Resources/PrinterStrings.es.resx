@@ -168,7 +168,7 @@
     <value>Imprimir etiqueta de prueba</value>
   </data>
   <data name="Printers_TestTip" xml:space="preserve">
-    <value>Envía una pequeña etiqueta de prueba fija (50 × 25 mm, {0} ppp) a esta impresora</value>
+    <value>Envía la etiqueta de prueba ({0}, {1} ppp) a esta impresora</value>
   </data>
   <data name="Printers_TestBusy" xml:space="preserve">
     <value>Imprimiendo …</value>
@@ -178,9 +178,6 @@
   </data>
   <data name="Printers_TestLabel_Title" xml:space="preserve">
     <value>Etiqueta de prueba de Plakette</value>
-  </data>
-  <data name="Printers_TestLabel_Details" xml:space="preserve">
-    <value>{0} ppp · {1}</value>
   </data>
   <data name="Printers_Remove" xml:space="preserve">
     <value>Quitar</value>
@@ -289,5 +286,41 @@
   </data>
   <data name="Printers_TestCancelled" xml:space="preserve">
     <value>Se canceló la etiqueta de prueba. Es posible que una parte ya haya llegado a la impresora.</value>
+  </data>
+  <data name="Printers_TestFormat" xml:space="preserve">
+    <value>Formato de la etiqueta de prueba</value>
+  </data>
+  <data name="Printers_TestFormatTip" xml:space="preserve">
+    <value>Tamaño de las etiquetas o del papel cargados; la etiqueta de prueba se diseña para él.</value>
+  </data>
+  <data name="Printers_TestFormat_Size" xml:space="preserve">
+    <value>{0} × {1} mm</value>
+  </data>
+  <data name="Printers_TestLabel_Headline" xml:space="preserve">
+    <value>Diseñe e imprima etiquetas</value>
+  </data>
+  <data name="Printers_TestLabel_Promo" xml:space="preserve">
+    <value>Para impresoras de etiquetas, rotuladoras e impresoras de oficina: gratuito y de código abierto.</value>
+  </data>
+  <data name="Printers_TestLabel_Footer" xml:space="preserve">
+    <value>Built with Plakette de ICT Baden</value>
+  </data>
+  <data name="Printers_TestLabel_Printer" xml:space="preserve">
+    <value>Impresora: {0}</value>
+  </data>
+  <data name="Printers_TestLabel_Language" xml:space="preserve">
+    <value>Lenguaje: {0} · {1} ppp</value>
+  </data>
+  <data name="Printers_TestLabel_LanguageShort" xml:space="preserve">
+    <value>{0} · {1} ppp</value>
+  </data>
+  <data name="Printers_TestLabel_Printed" xml:space="preserve">
+    <value>Impreso: {0}</value>
+  </data>
+  <data name="Printers_TestLabel_Characters" xml:space="preserve">
+    <value>Caracteres: {0}</value>
+  </data>
+  <data name="Printers_TestLabel_Frame" xml:space="preserve">
+    <value>El marco indica el área de impresión.</value>
   </data>
 </root>

@@ -79,6 +79,19 @@ internal static class McpSetupCommand
     }
 
     /// <summary>
+    /// Der Auftrag „An Ihre KI auslagern“ (Einstellungen › KI-Assistenten): ein fertiger Text für eine KI mit Terminal (z. B.
+    /// Claude Code) mit dem Pfad dieser Installation, dem Befehl <c>claude mcp add</c>, dem Ausschnitt für <c>.mcp.json</c>, was
+    /// sie danach prüfen soll, dem Einrichten des Druckers (über das Werkzeug <c>setup_guide</c>, falls vorhanden) und dem
+    /// ICT-Testetikett in der Vorschau als erstem Ergebnis; gedruckt wird nur nach Bestätigung. In der Sprache der Oberfläche.
+    /// </summary>
+    internal static string HandOffText(string? processPath)
+    {
+        var command = ExecutablePath(processPath);
+        var snippet = McpJson(command).ToJsonString(new JsonSerializerOptions { WriteIndented = true, Encoder = System.Text.Encodings.Web.JavaScriptEncoder.UnsafeRelaxedJsonEscaping });
+        return string.Format(CultureInfo.CurrentCulture, AiStrings.Ai_HandOff_Text, command, AddCommand(command), snippet).ReplaceLineEndings("\n");
+    }
+
+    /// <summary>
     /// Der Befehl, mit dem Claude Code den Server startet: Windows der Pfad dieses Programms (sonst „Plakette.exe“), macOS
     /// das Programm im Bündel, Linux <c>plakette</c>.
     /// </summary>
