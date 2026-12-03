@@ -166,8 +166,8 @@
    Andere KI mit MCP: Server „plakette“, Befehl wie oben, Argument „mcp“, zum Beispiel in .mcp.json:
 {2}
 2. Prüfen: MCP-Server neu laden; „plakette“ muss verbunden sein und das Werkzeug „plakette_status“ antworten. Klappt das nicht, die Fehlermeldung zeigen und nichts weiter ändern.
-3. Drucker einrichten, mit den MCP-Werkzeugen von Plakette: Gibt es das Werkzeug „setup_guide“, zuerst dieses aufrufen und seinen Schritten folgen; sonst mit „printer_list“ nachsehen, welche Drucker Plakette kennt.
-4. Erstes Ergebnis: das ICT-Testetikett mit „label_new“ und "testLabel": true anlegen (mit "printerId" meines Druckers, wenn es einen gibt) und mit „label_preview“ in der Vorschau zeigen.
+3. Drucker einrichten, mit den MCP-Werkzeugen von Plakette: zuerst „setup_guide“ aufrufen und seinen Schritten folgen – Drucker suchen und hinzufügen, die geladenen Etiketten feststellen; „printer_list“ zeigt, welche Drucker Plakette kennt.
+4. Erstes Ergebnis – zugleich der Testdruck aus „setup_guide“: das ICT-Testetikett mit „label_new“ und "testLabel": true anlegen (mit "printerId" meines Druckers, wenn es einen gibt) und mit „label_preview“ in der Vorschau zeigen.
 5. Gedruckt wird nur nach meiner ausdrücklichen Bestätigung. Keine Passwörter in Konfigurationsdateien eintragen. Was die KI darf, steht in Plakette unter Einstellungen › KI-Assistenten.</value>
   </data>
   <data name="Ai_Setup_Locked" xml:space="preserve">

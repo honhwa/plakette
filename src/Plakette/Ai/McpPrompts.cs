@@ -74,11 +74,11 @@ internal static class McpPrompts
         {
             Name = "plakette_einrichten",
             Title = "Set up Plakette",
-            Description = "Find the label printers, add them to Plakette, find out which labels are loaded and offer a test print.",
+            Description = "Find the label printers, add them to Plakette, find out which labels are loaded and show the test label.",
             Arguments = [],
         }, _ =>
             "Set up Plakette for me. Call setup_guide and follow its steps in order: find the printers with printer_discover and ask me which ones to add, "
-            + "find out which labels are loaded (printer_media_query, otherwise ask me) and remember them with printer_media_set, then offer a test print. "
+            + "find out which labels are loaded (printer_media_query, otherwise ask me) and remember them with printer_media_set, then show the ICT test label (label_new with testLabel: true) in the preview and offer to print it. "
             + "Ask me before every change and before every print, and use only details I give you."),
     ];
 

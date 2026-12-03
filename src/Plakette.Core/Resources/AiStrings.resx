@@ -166,8 +166,8 @@
    Other AI with MCP: server "plakette", command as above, argument "mcp", for example in .mcp.json:
 {2}
 2. Check: reload the MCP servers; "plakette" must be connected and the tool "plakette_status" must answer. If that fails, show the error message and change nothing else.
-3. Set up printers with Plakette's MCP tools: if the tool "setup_guide" exists, call it first and follow its steps; otherwise use "printer_list" to see which printers Plakette knows.
-4. First result: create the ICT test label with "label_new" and "testLabel": true (with the "printerId" of my printer, if there is one) and show it with "label_preview".
+3. Set up printers with Plakette's MCP tools: call "setup_guide" first and follow its steps – find and add printers, find out which labels are loaded; "printer_list" shows which printers Plakette knows.
+4. First result – it is also the test print of "setup_guide": create the ICT test label with "label_new" and "testLabel": true (with the "printerId" of my printer, if there is one) and show it with "label_preview".
 5. Print only after I confirm it explicitly. Do not put passwords into configuration files. What the AI may do is set in Plakette under Settings › AI assistants.</value>
   </data>
   <data name="Ai_Setup_Locked" xml:space="preserve">

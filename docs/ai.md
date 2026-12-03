@@ -32,9 +32,9 @@ Linux (`/usr/bin/plakette` from the `.deb`, `~/.local/bin/plakette` after `insta
 In the app, *Settings › AI assistants › Hand it to your AI* shows a ready task for your AI (for example Claude Code, or any
 other AI with a terminal and MCP); *Copy* puts it on the clipboard. The task names the program of this installation, the
 `claude mcp add` command and the `.mcp.json` snippet for other clients, what to check afterwards (the server is connected
-and `plakette_status` answers), to set up the printer with Plakette's MCP tools (starting with the setup guide tool where
-this version has one) and, as the first result, to create the ICT test label with `label_new` and `"testLabel": true` and show it with
-`label_preview`. Printing needs the user's explicit confirmation, as always. Nobody has to type a command themselves.
+and `plakette_status` answers), to set up the printer with Plakette's MCP tools (starting with `setup_guide`, see
+[Printer setup](#printer-setup)) and, as the first result – which is also the test print of `setup_guide` –, to create
+the ICT test label with `label_new` and `"testLabel": true` and show it with `label_preview`. Printing needs the user's explicit confirmation, as always. Nobody has to type a command themselves.
 
 **The test label** (`label_new` with `testLabel: true`) is the same label as *Print test label* on the page *Printers*: the
 ICT Baden logo, a short line about Plakette, a QR code to the Plakette page of ICT Baden, the footer *Built with Plakette
@@ -257,10 +257,11 @@ three steps with you. You do not have to open the settings of Plakette for this.
    missing and remembers it with `printer_media_set` – per printer as **Loaded labels** (`LoadedMedia` in the printer
    entry of `einstellungen.json`: `WidthMm`, `LengthMm`, `Media`, `Method`, `Name`, `Source`). The printer card on the page
    *Printers* shows it under *Loaded labels* and lets you change or remove it; `printer_list` returns it as `loadedMedia`.
-4. **Test print.** The assistant offers either the built-in test label (*Test label* on the printer card) or a personal
-   label from details you give it, with a QR code to ict-baden.de and the line *Built with Plakette · ICT Baden*. It shows
-   you the preview first and prints only after you said yes – printing through the assistant needs `ai.allowPrint`
-   ([Printing](#printing)).
+4. **Test label and test print.** The assistant creates the ICT Baden test label with `label_new` and `testLabel: true`
+   for the printer and, where known, the size of the loaded labels – the same label as *Print test label* on the printer
+   card – and shows it to you in the preview. On request it makes a personal label instead from details you give it,
+   with a QR code to ict-baden.de and the line *Built with Plakette · ICT Baden*. It prints only after you said yes –
+   printing through the assistant needs `ai.allowPrint` ([Printing](#printing)).
 
 `printer_add` and `printer_media_set` change the settings file of the user (never the policies): they need the operator
 mode *Full* and `ai.allowWrite`, and give `ai.setup.locked` when a policy sets the printers. A running Plakette app takes

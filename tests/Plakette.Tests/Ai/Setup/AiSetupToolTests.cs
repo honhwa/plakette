@@ -62,7 +62,8 @@ public sealed class AiSetupToolTests
             Assert.Equal([1, 2, 3], steps.Select(s => (int)s!["step"]!));
             Assert.Contains("printer_discover", steps[0]!["tools"]!.AsArray().Select(t => (string?)t));
             Assert.Contains("printer_media_set", steps[1]!["tools"]!.AsArray().Select(t => (string?)t));
-            Assert.Contains("Test label", (string)steps[2]!["do"]!, StringComparison.Ordinal);
+            Assert.Contains("testLabel: true", (string)steps[2]!["do"]!, StringComparison.Ordinal);
+            Assert.Contains("label_preview", (string)steps[2]!["do"]!, StringComparison.Ordinal);
             Assert.True((bool)guide["canAddPrinters"]!);
             Assert.False((bool)guide["allowPrint"]!);
             Assert.Empty(guide["printers"]!.AsArray());

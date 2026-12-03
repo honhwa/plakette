@@ -1,6 +1,6 @@
 ---
 name: einrichten
-description: "Set up Plakette for the user through its MCP tools: find label printers on USB, in the printer queues and in the local network, add the ones the user wants, find out which labels or tapes are loaded (ask the printer where it can tell, otherwise the user) and remember them, then offer a test print - the built-in test label or a personal label from details the user gives."
+description: "Set up Plakette for the user through its MCP tools: find label printers on USB, in the printer queues and in the local network, add the ones the user wants, find out which labels or tapes are loaded (ask the printer where it can tell, otherwise the user) and remember them, then show the ICT Baden test label in the preview and offer to print it - or a personal label from details the user gives."
 when_to_use: "Use when the user asks to set up Plakette, to find or add a label printer, which labels are loaded in a printer, or wants a first test print after installing Plakette."
 ---
 <!-- SPDX-License-Identifier: MIT -->
@@ -38,15 +38,20 @@ settings for any of this.
    mm, gap/black mark/continuous, direct thermal or thermal transfer, a part number if known; `stock_search` helps with
    part numbers). Repeat what you will store, then call `printer_media_set` (`fromPrinter: true` when the values came
    from the printer). `printer_list` shows the remembered `loadedMedia`.
-4. **Test print:** offer either
-   - the built-in test label: the user clicks *Test label* on the printer card on the page *Printers* (with the live
-     connection you may switch there with `live_show`), or
-   - a personal label: ask what should be on it (a name, a company, an occasion …), create it with `label_new` in the
-     size of the loaded labels (`widthMm` and `lengthMm`; for continuous media choose a sensible length), add the text,
-     a QR code (`barcode` with `symbology` `qrCode`) to `https://ict-baden.de` and the line "Built with Plakette · ICT Baden"
-     with `label_edit`, run `label_check`, show `label_preview` and ask whether to print it. `print` exists only with
-     `ai.allowPrint`; if it is missing, tell the user that printing for AI assistants can be switched on under
-     *Settings › AI assistants* (then reconnect the server with `/mcp`), or save the label with `label_save` so the user
-     can print it in Plakette.
+4. **Test label and test print:** first show the ICT Baden test label of Plakette:
+   - create it with `label_new` and `testLabel: true` and the `printerId` (with remembered loaded labels also `widthMm`
+     and `heightMm` of one label – leave the size out for continuous media; for Brother P-touch `heightMm` is the tape
+     width; without a size the printer's default test format is used), show it with `label_preview` and ask whether to
+     print it; `print` it with the `printerId` only after a yes. It is the same label as *Print test label* on the printer
+     card on the page *Printers* (with the live connection you may switch there with `live_show`);
+   - if the user prefers a personal label instead: ask what should be on it (a name, a company, an occasion …),
+     create it with `label_new` in the size of the loaded labels (`widthMm` and `heightMm`; for continuous media choose
+     a sensible length), add the text, a QR code (`barcode` with `symbology` `qrCode`) to `https://ict-baden.de` and the
+     line "Built with Plakette · ICT Baden" with `label_edit`, run `label_check`, show `label_preview` and ask whether
+     to print it.
+
+   `print` exists only with `ai.allowPrint`; if it is missing, tell the user that printing for AI assistants can be
+   switched on under *Settings › AI assistants* (then reconnect the server with `/mcp`), or that the test label can be
+   printed with *Print test label* on the page *Printers* (a personal label after `label_save` in Plakette).
 
 For everything about designing labels see the skill `etiketten`.

@@ -81,7 +81,7 @@ internal static class McpSetupCommand
     /// <summary>
     /// Der Auftrag „An Ihre KI auslagern“ (Einstellungen › KI-Assistenten): ein fertiger Text für eine KI mit Terminal (z. B.
     /// Claude Code) mit dem Pfad dieser Installation, dem Befehl <c>claude mcp add</c>, dem Ausschnitt für <c>.mcp.json</c>, was
-    /// sie danach prüfen soll, dem Einrichten des Druckers (über das Werkzeug <c>setup_guide</c>, falls vorhanden) und dem
+    /// sie danach prüfen soll, dem Einrichten des Druckers (über das Werkzeug <c>setup_guide</c>, dessen Testdruck dasselbe Testetikett ist) und dem
     /// ICT-Testetikett in der Vorschau als erstem Ergebnis; gedruckt wird nur nach Bestätigung. In der Sprache der Oberfläche.
     /// </summary>
     internal static string HandOffText(string? processPath)

@@ -169,8 +169,8 @@
    Otra IA con MCP: servidor "plakette", comando como arriba, argumento "mcp", por ejemplo en .mcp.json:
 {2}
 2. Comprobar: recargar los servidores MCP; "plakette" debe estar conectado y la herramienta "plakette_status" debe responder. Si falla, mostrar el mensaje de error y no cambiar nada más.
-3. Configurar impresoras con las herramientas MCP de Plakette: si existe la herramienta "setup_guide", llamarla primero y seguir sus pasos; si no, ver con "printer_list" qué impresoras conoce Plakette.
-4. Primer resultado: crear la etiqueta de prueba de ICT con "label_new" y "testLabel": true (con el "printerId" de mi impresora, si hay una) y mostrarla con "label_preview".
+3. Configurar impresoras con las herramientas MCP de Plakette: llamar primero a "setup_guide" y seguir sus pasos – buscar y añadir impresoras, averiguar qué etiquetas están cargadas; "printer_list" muestra qué impresoras conoce Plakette.
+4. Primer resultado – es también la impresión de prueba de "setup_guide": crear la etiqueta de prueba de ICT con "label_new" y "testLabel": true (con el "printerId" de mi impresora, si hay una) y mostrarla con "label_preview".
 5. Imprimir solo después de mi confirmación expresa. No poner contraseñas en archivos de configuración. Lo que puede hacer la IA se define en Plakette en Configuración › Asistentes de IA.</value>
   </data>
   <data name="Ai_Setup_Locked" xml:space="preserve">

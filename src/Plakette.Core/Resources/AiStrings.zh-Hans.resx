@@ -169,8 +169,8 @@
    其他支持 MCP 的 AI：服务器 "plakette"，命令同上，参数 "mcp"，例如写入 .mcp.json：
 {2}
 2. 检查：重新加载 MCP 服务器；"plakette" 必须已连接，且工具 "plakette_status" 必须有响应。如果失败，显示错误信息，不要再做其他更改。
-3. 使用 Plakette 的 MCP 工具设置打印机：如果有工具 "setup_guide"，先调用它并按其步骤操作；否则用 "printer_list" 查看 Plakette 已知的打印机。
-4. 第一个结果：用 "label_new" 和 "testLabel": true 创建 ICT 测试标签（如果有我的打印机，带上其 "printerId"），并用 "label_preview" 显示预览。
+3. 使用 Plakette 的 MCP 工具设置打印机：先调用 "setup_guide" 并按其步骤操作——查找并添加打印机，确定已装入的标签；"printer_list" 显示 Plakette 已知的打印机。
+4. 第一个结果（也是 "setup_guide" 中的测试打印）：用 "label_new" 和 "testLabel": true 创建 ICT 测试标签（如果有我的打印机，带上其 "printerId"），并用 "label_preview" 显示预览。
 5. 只有在我明确确认后才打印。不要在配置文件中写入密码。AI 可以执行的操作在 Plakette 的“设置 › AI 助手”中设定。</value>
   </data>
   <data name="Ai_Setup_Locked" xml:space="preserve">
