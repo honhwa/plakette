@@ -219,8 +219,9 @@ public sealed class R1UiTests
         Assert.NotNull(contours);
         Assert.Equal(2, contours.Count);
         Assert.Null(panel.ParseContours("0; 0\n10; 0"));
-        var frame = page.GetLogicalDescendants().OfType<Button>().First(b => b.Content is StackPanel s && s.Children.OfType<TextBlock>().Any(t => t.Text == ImageStrings.Image_Props_ClipFrame)
-            || b.Content as string == ImageStrings.Image_Props_ClipFrame);
+        // Der Knopf trägt seinen Text in einem Raster (kürzt mit „…“); gefunden wird er über den Namen für die Barrierefreiheit
+        var frame = page.GetLogicalDescendants().OfType<Button>().First(b =>
+            Avalonia.Automation.AutomationProperties.GetName(b) == ImageStrings.Image_Props_ClipFrame || b.Content as string == ImageStrings.Image_Props_ClipFrame);
         Click(frame);
         Assert.NotNull(image.ClipContours);
         Assert.Equal(4, Assert.Single(image.ClipContours).Count);

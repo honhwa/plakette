@@ -58,7 +58,7 @@ public static partial class MediaQuery
             });
             return new MediaReport(true, media, media is not null, null, report.Text.Split(Environment.NewLine), null);
         }
-        if (printer.Kind == PrinterKind.Network && printer.Language == PrinterLanguage.Zpl && PrinterQuery.StatusRefusal(printer) is null)
+        if (AsksZplHost(printer))
         {
             var status = PrinterQuery.ParseStatus(await PrinterQuery.ExchangeAsync(printer, "~HS", text => text.Count(c => c == '\u0003') >= 3, ct).ConfigureAwait(false));
             var configuration = await PrinterQuery.ExchangeAsync(printer, "^XA^HH^XZ", text => text.Contains('\u0003', StringComparison.Ordinal), ct).ConfigureAwait(false);
@@ -87,8 +87,16 @@ public static partial class MediaQuery
         ArgumentNullException.ThrowIfNull(printer);
         ArgumentNullException.ThrowIfNull(platform);
         return BrotherPtUsb.Enabled(printer) && platform.Printers is Usb.IUsbPrinterAccess
-            || printer.Kind == PrinterKind.Network && printer.Language == PrinterLanguage.Zpl && PrinterQuery.StatusRefusal(printer) is null;
+            || AsksZplHost(printer);
     }
+
+    /// <summary>
+    /// Ein Netzwerkdrucker, dessen Sprache laut Katalog den Hoststatus von ZPL spricht (<c>~HS</c>, <c>^HH</c>) und der
+    /// abgefragt werden darf (Profil, TLS, Sprache; <see cref="PrinterQuery.StatusRefusal"/>).
+    /// </summary>
+    private static bool AsksZplHost(PrinterDefinition printer) =>
+        printer.Kind == PrinterKind.Network && PrinterLanguageCatalog.Find(printer.Language)?.Status is Status.ZplStatusProtocol
+        && PrinterQuery.StatusRefusal(printer) is null;
 
     /// <summary>Die Angaben aus <c>^HH</c>, ergänzt um <c>~HS</c> (Länge und Verfahren, wo <c>^HH</c> sie nicht nennt); null = nichts.</summary>
     internal static ZplMediaInfo? Merge(ZplMediaInfo? configuration, ZplStatus? status)

@@ -39,10 +39,9 @@ settings for any of this.
    part numbers). Repeat what you will store, then call `printer_media_set` (`fromPrinter: true` when the values came
    from the printer). `printer_list` shows the remembered `loadedMedia`.
 4. **Test label and test print:** first show the ICT Baden test label of Plakette:
-   - create it with `label_new` and `testLabel: true` and the `printerId` (with remembered loaded labels also `widthMm`
-     and `heightMm` of one label – leave the size out for continuous media; for Brother P-touch `heightMm` is the tape
-     width; without a size the printer's default test format is used), show it with `label_preview` and ask whether to
-     print it; `print` it with the `printerId` only after a yes. It is the same label as *Print test label* on the printer
+   - create it with `label_new` and `testLabel: true` and the `printerId` (without a size it is laid out for the loaded
+     labels remembered with `printer_media_set`, otherwise – and for continuous media – in the printer's default test
+     format), show it with `label_preview` and ask whether to print it; `print` it with the `printerId` only after a yes. It is the same label as *Print test label* on the printer
      card on the page *Printers* (with the live connection you may switch there with `live_show`);
    - if the user prefers a personal label instead: ask what should be on it (a name, a company, an occasion …),
      create it with `label_new` in the size of the loaded labels (`widthMm` and `heightMm`; for continuous media choose

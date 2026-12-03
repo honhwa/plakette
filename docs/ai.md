@@ -39,7 +39,8 @@ the ICT test label with `label_new` and `"testLabel": true` and show it with `la
 **The test label** (`label_new` with `testLabel: true`) is the same label as *Print test label* on the page *Printers*: the
 ICT Baden logo, a short line about Plakette, a QR code to the Plakette page of ICT Baden, the footer *Built with Plakette
 by ICT Baden* and the check parts (frame at the printable area, printer name, language, dpi, time, umlauts, Code 128),
-laid out for the size. Without a size it uses the printer's default test format (50 × 25 mm on label printers, 62 mm
+laid out for the size. Without a size it uses the loaded labels remembered for the printer ([Printer setup](#printer-setup);
+not for continuous media), otherwise the printer's default test format (50 × 25 mm on label printers, 62 mm
 continuous on Brother QL, 12 mm tape on Brother P-touch – `heightMm` is the tape width there –, A4 or Letter through the
 driver); any other size gets the nearest layout.
 

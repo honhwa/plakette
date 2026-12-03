@@ -211,6 +211,33 @@ public sealed class AiSetupToolTests
     }
 
     [Fact]
+    public async Task Testetikett_der_Einrichtung_nimmt_die_gemerkte_Rolle_als_Groesse()
+    {
+        // Schritt 3 von setup_guide: label_new mit testLabel ohne Größe nimmt die geladene Rolle des Druckers
+        var printer = new PrinterDefinition("datei", "Datei", PrinterKind.File, Path.Combine(Path.GetTempPath(), "plakette-test-nie.zpl"))
+        {
+            LoadedMedia = new LoadedMedia { WidthMm = 100, LengthMm = 50, Media = MediaType.Gap },
+        };
+        var (host, _) = await StartAsync(new PlaketteSettings { Printers = [printer] });
+        await using (host)
+        {
+            var created = await host.OkAsync("label_new", new { testLabel = true, printerId = "datei" });
+            var label = created["outline"]!["labels"]![0]!;
+            Assert.Equal((100.0, 50.0), ((double)label["widthMm"]!, (double)label["heightMm"]!));
+            Assert.Equal("datei", (string?)label["printer"]!["printerId"]);
+
+            // Eine genannte Größe geht vor
+            var sized = await host.OkAsync("label_new", new { testLabel = true, printerId = "datei", widthMm = 50, heightMm = 25 });
+            Assert.Equal(50.0, (double)sized["outline"]!["labels"]![0]!["widthMm"]!);
+
+            // Endlosmaterial (ohne Länge): das Vorgabeformat des Druckers
+            host.WriteSettings(new PlaketteSettings { Printers = [printer with { LoadedMedia = new LoadedMedia { WidthMm = 100, Media = MediaType.Continuous } }] });
+            var continuous = await host.OkAsync("label_new", new { testLabel = true, printerId = "datei" });
+            Assert.Equal((50.0, 25.0), ((double)continuous["outline"]!["labels"]![0]!["widthMm"]!, (double)continuous["outline"]!["labels"]![0]!["heightMm"]!));
+        }
+    }
+
+    [Fact]
     public async Task Zpl_Netzwerkdrucker_meldet_Material_Laenge_und_Verfahren_aber_nicht_die_Breite()
     {
         var listener = new TcpListener(IPAddress.Loopback, 0);
