@@ -168,6 +168,8 @@ internal sealed partial class AppState : IDisposable
         Document = NewDefaultDocument(UI.Options.NewObjectDefaults.Setup(Settings, setup));
         // B10: Druckervorauswahl – ein neues Etikett ohne Vorgabe druckt mit der Auflösung des aktiven Druckers
         if (setup is null && ActivePrinter is { } printer && Core.Model.Units.SupportedDpi.Contains(printer.Dpi)) Document.Setup.Dpi = printer.Dpi;
+        // Ohne Vorgabe bekommt das Etikett das Format der eingelegten Rolle seines Druckers (ohne gemerkte Rolle wie bisher)
+        if (setup is null) ApplyLoadedFormat(Document.PrimaryLabel);
         DocumentPath = null;
         IsDirty = false;
         LabelGeneration++;

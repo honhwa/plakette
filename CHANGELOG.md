@@ -7,6 +7,7 @@ All notable changes to Plakette. The format follows [Keep a Changelog](https://k
 ### Added
 
 - **Import PDF or image**: a button on the page *Start* (next to *Open*, in the simple and the full view) and *Import PDF* in the Designer's command bar (also in the simple view and the command palette) turn a PDF or an image (PNG, JPEG, BMP, GIF, TIFF, WebP) into a new label of its size and open it in the Designer – the same way as *Open* (asks about unsaved changes, every PDF page becomes a label, import report when something was approximated); the file dialog offers PDF and images, PDF first.
+- **Loaded labels right when adding a printer**: after adding a printer on the page *Printers*, Plakette asks *Which labels are loaded?* – printers that can tell (Brother P-touch over USB, ZPL network printers) are asked automatically with a time limit and their answer is shown for confirmation, otherwise (or additionally) the matching formats of the printer can be chosen; the step can be skipped. A new label for this printer (*New label* on the start page, the wizard, <kbd>Ctrl</kbd>+<kbd>N</kbd>) starts with the format of the loaded labels preselected, shown on top as *Loaded in …*; all other matching formats stay available. `printer_add` (MCP) returns `nextStep` with how to find out and remember the loaded labels.
 
 ## [1.2.0] – 2026-12-03
 
