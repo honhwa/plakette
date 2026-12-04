@@ -4,6 +4,10 @@ All notable changes to Plakette. The format follows [Keep a Changelog](https://k
 
 ## [Unreleased]
 
+### Changed
+
+- **Simpler start page in the simple view**: instead of the gallery of printer kinds, *Start* shows a few large steps – *Set up a printer* while no real printer is set up, *New label* for the current printer with one click (in the size of its loaded labels when known, otherwise a small choice of formats for this printer; *Other printer or format* opens the full choice), *Open label* and the last five labels; the welcome note is shorter. The full view is unchanged.
+
 ## [1.2.0] – 2026-12-03
 
 ### Added
