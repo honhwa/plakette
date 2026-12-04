@@ -443,6 +443,9 @@
   <data name="PrinterUx_Loaded_UseReported" xml:space="preserve">
     <value>Übernehmen</value>
   </data>
+  <data name="PrinterUx_Loaded_UseMatch" xml:space="preserve">
+    <value>„{0}“ übernehmen</value>
+  </data>
   <data name="PrinterUx_Loaded_NoWidth" xml:space="preserve">
     <value>Die Breite der Etiketten meldet der Drucker nicht – bitte das Format unten wählen.</value>
   </data>

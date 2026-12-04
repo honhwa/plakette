@@ -446,6 +446,9 @@
   <data name="PrinterUx_Loaded_UseReported" xml:space="preserve">
     <value>应用</value>
   </data>
+  <data name="PrinterUx_Loaded_UseMatch" xml:space="preserve">
+    <value>使用“{0}”</value>
+  </data>
   <data name="PrinterUx_Loaded_NoWidth" xml:space="preserve">
     <value>打印机不报告标签宽度——请在下方选择格式。</value>
   </data>

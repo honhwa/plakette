@@ -97,8 +97,13 @@ public partial class StartPage : UserControl, IPage
         _expanded = expanded && _simple;
         if (_expanded)
         {
-            // Mit Drucker gleich dessen Formate (dort „Anderer Drucker“), sonst „Für welchen Drucker?“
-            if (Simple.Printer is { } printer) Chooser.ChoosePrinter(printer);
+            // Mit Drucker gleich dessen Formate (dort „Anderer Drucker“) mit dem in der einfachen Ansicht gewählten Format,
+            // sonst „Für welchen Drucker?“
+            if (Simple.Printer is { } printer)
+            {
+                Chooser.ChoosePrinter(printer);
+                if (Simple.Format is { } format) Chooser.SelectFormatKey(format.Key);
+            }
             else Chooser.Show(PrinterUx.ChooserStep.Printer);
         }
         ApplyView();

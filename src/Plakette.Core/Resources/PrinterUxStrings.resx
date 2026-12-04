@@ -443,6 +443,9 @@
   <data name="PrinterUx_Loaded_UseReported" xml:space="preserve">
     <value>Use this</value>
   </data>
+  <data name="PrinterUx_Loaded_UseMatch" xml:space="preserve">
+    <value>Use “{0}”</value>
+  </data>
   <data name="PrinterUx_Loaded_NoWidth" xml:space="preserve">
     <value>The printer does not report the width of the labels – please choose the format below.</value>
   </data>

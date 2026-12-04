@@ -272,7 +272,11 @@ internal sealed class NewLabelChooser
     /// <summary>Öffnet die Übersicht „Unterstützte Drucker“ (Tests ersetzen das Fenster).</summary>
     internal Func<Task>? ShowOverview { get; set; }
 
-    /// <summary>Die eingerichteten Drucker neu aufbauen (nach Änderungen der Einstellungen).</summary>
+    /// <summary>
+    /// Die eingerichteten Drucker neu aufbauen (nach Änderungen der Einstellungen). Steht schon der Formatschritt eines
+    /// Druckers da, der sich inzwischen geändert hat (z. B. eben gemerkte eingelegte Etiketten), wird er mit dem aktuellen
+    /// Eintrag neu aufgebaut; ist der Drucker weg, geht es zurück zu „Für welchen Drucker?“.
+    /// </summary>
     public void RefreshPrinters()
     {
         _myPrinters.Children.Clear();
@@ -283,6 +287,34 @@ internal sealed class NewLabelChooser
         }
         _myPrintersHeading.IsVisible = _myPrinters.Children.Count > 0;
         _myPrinters.IsVisible = _myPrinters.Children.Count > 0;
+        if (Step == ChooserStep.Format && Printer is { } shown) RefreshFormatStep(shown);
+    }
+
+    /// <summary>Baut den Formatschritt für den aktuellen Eintrag von <paramref name="shown"/> neu, falls er sich geändert hat.</summary>
+    private void RefreshFormatStep(PrinterDefinition shown)
+    {
+        var current = _state.Settings.Printers.FirstOrDefault(p => string.Equals(p.Id, shown.Id, StringComparison.OrdinalIgnoreCase));
+        if (ReferenceEquals(current, shown)) return;
+        if (current is null || current.Kind == PrinterKind.Group || PrinterFamilies.ForPrinter(current) is not { } family)
+        {
+            Show(ChooserStep.Printer);
+            return;
+        }
+        // Eine eigene Wahl bleibt, solange die eingelegte Rolle dieselbe ist; eine neue Rolle ist wieder vorgewählt
+        var keep = Equals(current.LoadedMedia, shown.LoadedMedia) ? Format?.Key : null;
+        Printer = current;
+        Family = family;
+        BuildFormatStep();
+        if (keep is not null) SelectFormatKey(keep);
+    }
+
+    /// <summary>Wählt das Format mit dem Schlüssel <paramref name="key"/> aus den gezeigten; false = keins mit diesem Schlüssel.</summary>
+    internal bool SelectFormatKey(string key)
+    {
+        ArgumentNullException.ThrowIfNull(key);
+        if (_formats.FirstOrDefault(f => f.Key == key) is not { } format) return false;
+        SelectFormat(format);
+        return true;
     }
 
     private Button PrinterButton(PrinterDefinition printer, PrinterFamily family)

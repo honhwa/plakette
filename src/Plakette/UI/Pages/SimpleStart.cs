@@ -15,11 +15,11 @@ using Plakette.UI.PrinterUx;
 namespace Plakette.UI.Pages;
 
 /// <summary>
-/// Die Seite Start in der einfachen Ansicht: „Drucker einrichten“, solange kein echter Drucker eingerichtet ist, und
-/// „Neues Etikett“ für den aktuellen Drucker mit einem Klick – im Format der geladenen Rolle des Druckers, wenn sie
-/// bekannt ist, sonst mit einer kleinen Formatauswahl nur für diesen Drucker. „Anderer Drucker oder anderes Format“ führt
-/// zur vollständigen Auswahl „Für welchen Drucker?“ (<see cref="OtherRequested"/>). Öffnen, Import und „Zuletzt verwendet“
-/// stellt die Seite selbst.
+/// Die Seite Start in der einfachen Ansicht: „Drucker einrichten“, solange kein echter Drucker eingerichtet ist (dann ein
+/// allgemeines Etikett), und sonst „Neues Etikett“ für den aktuellen Drucker mit einem Klick – mit einer kleinen
+/// Formatauswahl nur für diesen Drucker, in der das Format der geladenen Rolle vorn steht und vorgewählt ist. „Anderer
+/// Drucker oder anderes Format“ führt zur vollständigen Auswahl „Für welchen Drucker?“ (<see cref="OtherRequested"/>).
+/// Öffnen, Import und „Zuletzt verwendet“ stellt die Seite selbst.
 /// </summary>
 internal sealed class SimpleStart
 {
@@ -109,10 +109,13 @@ internal sealed class SimpleStart
     /// <summary>Das gewählte Format; null = Größe wie zuletzt angelegt.</summary>
     public FamilyFormat? Format { get; private set; }
 
-    /// <summary>Ist <see cref="Format"/> die geladene Rolle des Druckers (dann gibt es keine Formatauswahl)?</summary>
-    public bool FromLoadedMedia { get; private set; }
+    /// <summary>Das Format der geladenen Rolle des Druckers (vorn in der Auswahl und vorgewählt); null = keine gemerkt.</summary>
+    public FamilyFormat? LoadedFormat { get; private set; }
 
-    /// <summary>Die Knöpfe der Formate nach Schlüssel (leer bei geladener Rolle oder ohne Drucker).</summary>
+    /// <summary>Ist <see cref="Format"/> das der geladenen Rolle des Druckers?</summary>
+    public bool FromLoadedMedia => LoadedFormat is { } loaded && Format?.Key == loaded.Key;
+
+    /// <summary>Die Knöpfe der Formate nach Schlüssel (leer ohne Drucker oder ohne passende Formate).</summary>
     internal IReadOnlyDictionary<string, ToggleButton> FormatChips => _chips;
 
     /// <summary>Die Zeile mit Format bzw. Größe unter dem Druckernamen.</summary>
@@ -129,11 +132,14 @@ internal sealed class SimpleStart
 
     /// <summary>
     /// Der Drucker für ein neues Etikett: der unter „Neue Etiketten“ eingestellte, sonst der Standarddrucker, sonst der erste
-    /// eingerichtete – jeweils nur einer mit bekannter Familie (keine Gruppe); null = keiner.
+    /// eingerichtete – jeweils nur einer mit bekannter Familie (keine Gruppe); null = keiner. Solange kein echter Drucker
+    /// eingerichtet ist (<see cref="HasRealPrinter"/>), gilt auch ein Datei-Drucker (z. B. der Demo-Drucker) nicht: dann steht
+    /// über „Drucker einrichten“ kein „Für …“, sondern ein allgemeines Etikett.
     /// </summary>
     internal static PrinterDefinition? CurrentPrinter(PlaketteSettings settings)
     {
         ArgumentNullException.ThrowIfNull(settings);
+        if (!HasRealPrinter(settings)) return null;
         var usable = settings.Printers.Where(p => PrinterFamilies.ForPrinter(p) is not null).ToList();
         PrinterDefinition? ById(string? id) => id is null ? null : usable.FirstOrDefault(p => string.Equals(p.Id, id, StringComparison.OrdinalIgnoreCase));
         return ById(settings.NewLabelPrinterId) ?? ById(settings.DefaultPrinterId) ?? usable.FirstOrDefault();
@@ -143,16 +149,20 @@ internal sealed class SimpleStart
 
     // ================= Aufbau =================
 
-    /// <summary>Baut beide Karten nach den Einstellungen neu (eingerichtete Drucker, geladene Rolle).</summary>
+    /// <summary>
+    /// Baut beide Karten nach den Einstellungen neu (eingerichtete Drucker, geladene Rolle). Eine eigene Formatwahl bleibt,
+    /// solange Drucker und eingelegte Rolle dieselben sind.
+    /// </summary>
     public void Refresh()
     {
         var settings = _state.Settings;
+        var (previousPrinter, previousKey, previousLoaded) = (Printer?.Id, Format?.Key, LoadedFormat?.Key);
         SetupCard.IsVisible = !HasRealPrinter(settings);
         Printer = CurrentPrinter(settings);
         Family = Printer is null ? null : PrinterFamilies.ForPrinter(Printer);
         _chips.Clear();
         Format = null;
-        FromLoadedMedia = false;
+        LoadedFormat = null;
 
         var stack = new StackPanel();
         stack.Children.Add(PrinterUxUi.Text(PageStrings.Page_Start_NewTitle, "subtitle"));
@@ -174,29 +184,40 @@ internal sealed class SimpleStart
         {
             var formats = NewLabelChooser.FormatsFor(family, _state.Stocks.Entries);
             // Vorgewählt: das Format der eingelegten Rolle – dieselbe Vorwahl je Drucker wie in der vollständigen Auswahl,
-            // im Assistenten und bei Strg+N (AppState.LoadedFormat)
-            if (_state.LoadedFormat(printer) is { } loaded)
+            // im Assistenten und bei Strg+N (AppState.LoadedFormat); es steht vorn, die anderen Formate bleiben wählbar
+            LoadedFormat = _state.LoadedFormat(printer);
+            List<FamilyFormat> shown;
+            FamilyFormat? preferred;
+            if (LoadedFormat is { } loaded)
             {
-                Format = loaded;
-                FromLoadedMedia = true;
+                preferred = loaded;
+                shown = [loaded, .. formats.Where(f => f.Key != loaded.Key).Take(MaxFormatChips - 1)];
             }
-            else if (formats.Count > 0)
+            else
             {
-                var preferred = NewLabelChooser.DefaultFormat(family, formats);
-                var shown = formats.Take(MaxFormatChips).ToList();
+                preferred = NewLabelChooser.DefaultFormat(family, formats);
+                shown = [.. formats.Take(MaxFormatChips)];
                 if (preferred is not null && !shown.Contains(preferred)) shown = [preferred, .. formats.Where(f => f != preferred).Take(MaxFormatChips - 1)];
+            }
+            if (shown.Count > 0)
+            {
                 stack.Children.Add(PrinterUxUi.Heading(PageStrings.Page_Start_Simple_Format));
                 var chips = new WrapPanel();
                 foreach (var format in shown)
                 {
-                    var chip = PrinterUxUi.Chip(format.Name, format.Name);
+                    bool isLoaded = format.Key == LoadedFormat?.Key;
+                    var text = isLoaded ? string.Format(CultureInfo.CurrentCulture, PrinterUxStrings.PrinterUx_Start_LoadedName, format.Name) : format.Name;
+                    var chip = PrinterUxUi.Chip(text, text);
                     chip.Click += (_, _) => Select(format);
                     _chips[format.Key] = chip;
                     chips.Children.Add(chip);
                 }
                 stack.Children.Add(chips);
-                Format = preferred;
             }
+            Format = preferred;
+            if (previousKey is not null && previousPrinter == printer.Id && previousLoaded == LoadedFormat?.Key
+                && shown.FirstOrDefault(f => f.Key == previousKey) is { } kept)
+                Format = kept;
         }
 
         foreach (var reused in new Control[] { CreateButton, OtherLink })

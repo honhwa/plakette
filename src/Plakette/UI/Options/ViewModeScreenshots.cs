@@ -7,12 +7,13 @@ namespace Plakette.UI.Options;
 
 /// <summary>
 /// Die Bilder der einfachen Ansicht für <c>--screenshots</c>: die Abfrage beim Start (wie beim ersten Start) sowie Start,
-/// Designer und Drucken in der einfachen Ansicht. Danach gilt wieder die Ansicht von vorher.
+/// Designer und Drucken in der einfachen Ansicht, dazu Start für einen Drucker mit gemerkter eingelegter Rolle (vorgewählt,
+/// die anderen Formate daneben). Danach gelten wieder Ansicht und Drucker von vorher.
 /// </summary>
 internal static class ViewModeScreenshots
 {
     /// <summary>Die Namen der Bilder (ohne Theme und Endung), in der Reihenfolge der Aufnahme.</summary>
-    internal static readonly string[] Names = ["ansicht-abfrage", "einfach-start", "einfach-designer", "einfach-drucken"];
+    internal static readonly string[] Names = ["ansicht-abfrage", "einfach-start", "einfach-designer", "einfach-drucken", "einfach-start-rolle"];
 
     /// <summary>Nimmt die Bilder auf; Rückgabe = Zahl der geschriebenen Dateien.</summary>
     /// <param name="window">Das Hauptfenster der Aufnahme.</param>
@@ -35,6 +36,20 @@ internal static class ViewModeScreenshots
                 await Task.Delay(300);
                 await Ui.IdleAsync();
                 written += save(window, name);
+            }
+            // Netzwerkdrucker mit gemerkter Rolle 100 × 50 mm (nur ein Eintrag, es wird nichts gesendet)
+            var printers = state.Settings;
+            state.UpdateSettings(s => Plakette.Demo.DemoData.ScreenshotPrinters(s) with { NewLabelPrinterId = "demo-net" });
+            try
+            {
+                await window.PrepareScreenshotAsync("start");
+                await Task.Delay(300);
+                await Ui.IdleAsync();
+                written += save(window, "einfach-start-rolle");
+            }
+            finally
+            {
+                state.UpdateSettings(s => s with { Printers = printers.Printers, DefaultPrinterId = printers.DefaultPrinterId, NewLabelPrinterId = printers.NewLabelPrinterId });
             }
         }
         finally

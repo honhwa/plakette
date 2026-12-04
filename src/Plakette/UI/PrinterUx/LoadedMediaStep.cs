@@ -48,7 +48,9 @@ internal sealed class LoadedMediaStep : Border
     private readonly Button _useReported;
     private readonly Button _skip;
     private MediaReport? _report;
+    private FamilyFormat? _matched;
     private bool _closed;
+    private bool _syncing;
 
     /// <summary>Baut den Schritt für <paramref name="printer"/> mit den Formaten aus <paramref name="stocks"/>.</summary>
     public LoadedMediaStep(PrinterDefinition printer, IEnumerable<LabelStock> stocks)
@@ -124,8 +126,14 @@ internal sealed class LoadedMediaStep : Border
     /// <summary>Die Formate zur Wahl, in der gezeigten Reihenfolge (Tests).</summary>
     internal IReadOnlyList<FamilyFormat> Formats => _formats;
 
-    /// <summary>„Übernehmen“ für die Meldung des Druckers (Tests).</summary>
+    /// <summary>„Übernehmen“ für die Meldung des Druckers bzw. für das dazu passende, markierte Format (Tests).</summary>
     internal Button UseReportedButton => _useReported;
+
+    /// <summary>Das zur Meldung des Druckers passende Format, das markiert ist und mit „Übernehmen“ gemerkt wird; null = keins.</summary>
+    internal FamilyFormat? MatchedFormat => _matched;
+
+    /// <summary>„Weitere Formate“ (Tests).</summary>
+    internal ComboBox MoreBox => _more;
 
     /// <summary>„Überspringen“ (Tests).</summary>
     internal Button SkipButton => _skip;
@@ -151,7 +159,7 @@ internal sealed class LoadedMediaStep : Border
         AutomationProperties.SetName(_more, PrinterUxStrings.PrinterUx_Start_More);
         _more.SelectionChanged += (_, _) =>
         {
-            if (_more.SelectedItem is ComboBoxItem { Tag: FamilyFormat format }) Choose(format);
+            if (!_syncing && _more.SelectedItem is ComboBoxItem { Tag: FamilyFormat format }) Choose(format);
         };
         stack.Children.Add(_more);
     }
@@ -192,15 +200,28 @@ internal sealed class LoadedMediaStep : Border
         _report = report;
         QueryState = LoadedMediaQueryState.Reported;
         _status.Text = string.Format(CultureInfo.CurrentCulture, PrinterUxStrings.PrinterUx_Loaded_Reported, media.Describe());
+        // Das passende Format ist markiert – als Knopf oder in „Weitere Formate“ –, gemerkt wird es aber erst mit dem
+        // Bestätigungsknopf daneben (oder der Wahl eines Formats): nichts sieht gewählt aus, ohne gespeichert zu sein
+        _matched = _family is not null ? LoadedFormats.Match(_family, _formats, media) : null;
+        if (_matched is not null && !_formats.Any(f => f.Key == _matched.Key)) _matched = null;
         // Ohne gemeldete Breite (ZPL) wählt man das Format; die Meldung ergänzt dann das Druckverfahren
-        _useReported.IsVisible = report.WidthReported || _formats.Count == 0;
-        _noWidth.IsVisible = !report.WidthReported && _formats.Count > 0;
+        bool confirmMatch = !report.WidthReported && _matched is not null;
+        _useReported.Content = confirmMatch
+            ? string.Format(CultureInfo.CurrentCulture, PrinterUxStrings.PrinterUx_Loaded_UseMatch, _matched!.Name)
+            : PrinterUxStrings.PrinterUx_Loaded_UseReported;
+        AutomationProperties.SetName(_useReported, _useReported.Content as string);
+        _useReported.IsVisible = report.WidthReported || _formats.Count == 0 || confirmMatch;
+        _noWidth.IsVisible = !report.WidthReported && _formats.Count > 0 && _matched is null;
         _queryPanel.IsVisible = true;
-        if (_family is not null && LoadedFormats.Match(_family, _formats, media) is { } match && _chips.TryGetValue(match.Key, out var chip))
+        if (_matched is null) return;
+        if (_chips.TryGetValue(_matched.Key, out var chip)) chip.IsChecked = true;
+        else if (_more.Items.OfType<ComboBoxItem>().FirstOrDefault(i => i.Tag is FamilyFormat f && f.Key == _matched.Key) is { } item)
         {
-            chip.IsChecked = true;
-            chip.Focus();
+            _syncing = true;
+            _more.SelectedItem = item;
+            _syncing = false;
         }
+        _useReported.Focus();
     }
 
     /// <summary>Wählt ein Format als eingelegte Rolle (ein gemeldetes Druckverfahren kommt dazu).</summary>
@@ -210,11 +231,15 @@ internal sealed class LoadedMediaStep : Border
         Finish(LoadedFormats.ToMedia(format, _report?.Media?.Method));
     }
 
-    /// <summary>„Übernehmen“: die Meldung des Druckers als eingelegte Rolle.</summary>
+    /// <summary>
+    /// „Übernehmen“: die Meldung des Druckers als eingelegte Rolle; ohne gemeldete Breite das dazu passende, markierte Format
+    /// (mit dem gemeldeten Druckverfahren).
+    /// </summary>
     internal void UseReported()
     {
         if (_closed || _report?.Media is not { } media) return;
-        Finish(media);
+        if (!_report.WidthReported && _matched is { } matched) Choose(matched);
+        else Finish(media);
     }
 
     private void Finish(LoadedMedia media)

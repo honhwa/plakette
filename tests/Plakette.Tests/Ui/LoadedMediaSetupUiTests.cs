@@ -182,6 +182,48 @@ public sealed class LoadedMediaSetupUiTests
     }
 
     [Fact]
+    public void Gemeldetes_Format_ist_markiert_und_wird_erst_mit_der_Bestaetigung_gemerkt()
+    {
+        WithWindow((state, window, _) =>
+        {
+            var page = Printers(window);
+            page.CanQueryMedia = _ => false;
+
+            // Ein Format jenseits der Knöpfe („Weitere Formate“); der Drucker meldet Bezeichnung, Länge und Verfahren, keine Breite
+            var printer = AddNetwork(state, page, 9206);
+            var step = page.MediaStep!;
+            Assert.True(step.Formats.Count > NewLabelChooser.MaxFormatChips);
+            var far = step.Formats.Skip(NewLabelChooser.MaxFormatChips).First(f => step.Formats.Count(g => g.Name == f.Name) == 1);
+            step.ShowReport(new MediaReport(true, new LoadedMedia { Name = far.Name, LengthMm = far.HeightMm, Media = far.Media, Method = PrintMethod.DirectThermal, Source = LoadedMediaSource.Printer }, false, null, [], null));
+            Assert.Equal(LoadedMediaQueryState.Reported, step.QueryState);
+            Assert.Equal(far.Key, step.MatchedFormat?.Key);
+            Assert.Same(far, (step.MoreBox.SelectedItem as ComboBoxItem)?.Tag);
+            // Nur markiert, noch nicht gemerkt: der Schritt bleibt offen, ein Knopf mit dem Formatnamen bestätigt
+            Assert.Null(Stored(state, printer.Id).LoadedMedia);
+            Assert.Same(step, page.MediaStep);
+            Assert.True(step.UseReportedButton.IsVisible);
+            Assert.Contains(far.Name, step.UseReportedButton.Content as string, StringComparison.Ordinal);
+            Click(step.UseReportedButton);
+            var media = Stored(state, printer.Id).LoadedMedia!;
+            Assert.Equal(far.CrossMm, media.WidthMm!.Value, 1);
+            Assert.Equal(PrintMethod.DirectThermal, media.Method);
+            Assert.Null(page.MediaStep);
+
+            // Als Knopf: ebenso markiert und erst mit der Bestätigung gemerkt
+            var second = AddNetwork(state, page, 9207);
+            step = page.MediaStep!;
+            var near = step.Formats.Take(NewLabelChooser.MaxFormatChips).First(f => step.Formats.Count(g => g.Name == f.Name) == 1);
+            step.ShowReport(new MediaReport(true, new LoadedMedia { Name = near.Name, Source = LoadedMediaSource.Printer }, false, null, [], null));
+            Assert.True(step.FormatChips[near.Key].IsChecked);
+            Assert.Null(step.MoreBox.SelectedItem);
+            Assert.Null(Stored(state, second.Id).LoadedMedia);
+            Click(step.UseReportedButton);
+            Assert.Equal(near.CrossMm, Stored(state, second.Id).LoadedMedia!.WidthMm!.Value, 1);
+            return Task.CompletedTask;
+        });
+    }
+
+    [Fact]
     public void Gruppe_bekommt_keinen_Schritt()
     {
         WithWindow((state, window, _) =>
@@ -250,6 +292,44 @@ public sealed class LoadedMediaSetupUiTests
     }
 
     [Fact]
+    public void Offener_Formatschritt_zeigt_eine_eben_gemerkte_Rolle()
+    {
+        WithWindow((state, window, _) =>
+        {
+            var printer = new PrinterDefinition("zpl-later", "Später", PrinterKind.Network, "127.0.0.1:9210");
+            state.UpdateSettings(s => s with { Printers = [.. s.Printers, printer] });
+            var chooser = Chooser(window);
+            chooser.ChoosePrinter(Stored(state, printer.Id));
+            Assert.Equal(ChooserStep.Format, chooser.Step);
+            Assert.Null(chooser.LoadedFormat);
+
+            // Auf der Seite Drucker die eingelegten Etiketten merken (wie die Druckerkarte), zurück zu Start
+            Printers(window);
+            state.UpdateSettings(s => s with { Printers = [.. s.Printers.Select(p => p.Id == printer.Id ? p with { LoadedMedia = new LoadedMedia { WidthMm = 57, LengthMm = 32, Media = MediaType.Gap } } : p)] });
+            chooser = Chooser(window);
+            Assert.Equal(ChooserStep.Format, chooser.Step);
+            Assert.Same(Stored(state, printer.Id), chooser.Printer);
+            Assert.NotNull(chooser.LoadedChip);
+            Assert.Equal((57.0, 32.0), (chooser.LoadedFormat!.WidthMm, chooser.LoadedFormat.HeightMm));
+            Assert.Same(chooser.LoadedFormat, chooser.Format);
+
+            // Eine eigene Wahl bleibt bei anderen Änderungen des Druckers (gleiche Rolle) stehen
+            Click(chooser.FormatChips["plakette.roll.100x50"]);
+            state.UpdateSettings(s => s with { Printers = [.. s.Printers.Select(p => p.Id == printer.Id ? p with { Name = "Umbenannt" } : p)] });
+            Dispatcher.UIThread.RunJobs();
+            Assert.Equal("Umbenannt", chooser.Printer!.Name);
+            Assert.Equal("plakette.roll.100x50", chooser.Format?.Key);
+
+            // Der Drucker ist weg: zurück zu „Für welchen Drucker?“
+            state.UpdateSettings(s => s with { Printers = [.. s.Printers.Where(p => p.Id != printer.Id)] });
+            Dispatcher.UIThread.RunJobs();
+            Assert.Equal(ChooserStep.Printer, chooser.Step);
+            Assert.DoesNotContain(chooser.PrinterButtons, b => b.Tag is PrinterDefinition p && p.Id == printer.Id);
+            return Task.CompletedTask;
+        });
+    }
+
+    [Fact]
     public void Neues_Etikett_ohne_Auswahl_nimmt_die_Rolle_des_aktiven_Druckers()
     {
         WithWindow(async (state, window, _) =>
@@ -267,14 +347,32 @@ public sealed class LoadedMediaSetupUiTests
             Assert.True(await state.NewForPrinterAsync(loaded));
             Assert.Equal((57.0, 32.0, loaded.Id), (state.Document.Setup.WidthMm, state.Document.Setup.HeightMm, state.Document.Setup.Printer!.PrinterId));
 
-            // Assistent: die Wahl des Druckers bringt das Format seiner Rolle mit (Größe und Material später änderbar)
+            // Assistent: schon beim Öffnen für den Standarddrucker das Format seiner Rolle (nicht die zuletzt angelegte Größe)
             state.UpdateSettings(s => s with { NewLabelWidthMm = 100, NewLabelHeightMm = 50, NewLabelPrinterId = null });
             var wizard = new Plakette.UI.Catalog.NewLabelWizard(state, state.Stocks);
-            Assert.Equal((100.0, 50.0), (wizard.Model.Setup.WidthMm, wizard.Model.Setup.HeightMm));
+            Assert.Equal(loaded.Id, wizard.Model.Printer?.Id);
+            Assert.Equal((57.0, 32.0, MediaType.BlackMark), (wizard.Model.Setup.WidthMm, wizard.Model.Setup.HeightMm, wizard.Model.Setup.Media));
             wizard.Window.Show();
+            // Ein anderer Drucker ohne Rolle lässt die Größe stehen (änderbar), die erneute Wahl bringt die Rolle wieder
+            wizard.Page<Plakette.UI.Catalog.PrinterPage>().Choose((string?)null);
+            Assert.Null(wizard.Model.Printer);
+            wizard.Model.Change(l => (l.Setup.WidthMm, l.Setup.HeightMm) = (100, 50));
             wizard.Page<Plakette.UI.Catalog.PrinterPage>().Choose(loaded.Id);
             Assert.Equal((57.0, 32.0, MediaType.BlackMark), (wizard.Model.Setup.WidthMm, wizard.Model.Setup.HeightMm, wizard.Model.Setup.Media));
             wizard.Cancel();
+
+            // Assistent für den unter „Neue Etiketten“ gemerkten Drucker: ebenfalls dessen Rolle
+            var other = new PrinterDefinition("zpl-other", "Versand", PrinterKind.Network, "127.0.0.1:9209")
+            {
+                LoadedMedia = new LoadedMedia { WidthMm = 100, LengthMm = 150, Media = MediaType.Gap },
+            };
+            state.UpdateSettings(s => s with { Printers = [.. s.Printers, other], NewLabelPrinterId = other.Id });
+            wizard = new Plakette.UI.Catalog.NewLabelWizard(state, state.Stocks);
+            wizard.Window.Show();
+            Assert.Equal(other.Id, wizard.Model.Printer?.Id);
+            Assert.Equal((100.0, 150.0, MediaType.Gap), (wizard.Model.Setup.WidthMm, wizard.Model.Setup.HeightMm, wizard.Model.Setup.Media));
+            wizard.Cancel();
+            state.UpdateSettings(s => s with { NewLabelPrinterId = null });
 
             // Ohne Rolle wie bisher: die gemerkte Größe für neue Etiketten
             state.UpdateSettings(s => s with { Printers = [.. s.Printers.Select(p => p.Id == loaded.Id ? p with { LoadedMedia = null } : p)] });

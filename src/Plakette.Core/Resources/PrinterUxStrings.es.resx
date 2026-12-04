@@ -446,6 +446,9 @@
   <data name="PrinterUx_Loaded_UseReported" xml:space="preserve">
     <value>Aplicar</value>
   </data>
+  <data name="PrinterUx_Loaded_UseMatch" xml:space="preserve">
+    <value>Usar «{0}»</value>
+  </data>
   <data name="PrinterUx_Loaded_NoWidth" xml:space="preserve">
     <value>La impresora no informa del ancho de las etiquetas; elija el formato a continuación.</value>
   </data>

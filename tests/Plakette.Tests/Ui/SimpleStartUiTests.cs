@@ -79,10 +79,15 @@ public sealed class SimpleStartUiTests
             Assert.False(page.LibraryHost.IsVisible);
             Assert.False(page.ExtrasHost.IsVisible);
 
-            // Der Demo-Drucker schreibt in eine Datei: „Drucker einrichten“ steht oben und führt zur Seite Drucker
+            // Der Demo-Drucker schreibt in eine Datei: „Drucker einrichten“ steht oben und führt zur Seite Drucker; darunter
+            // kein „Für Demo-Drucker“, sondern ein allgemeines Etikett (kein Widerspruch zu „Noch kein Drucker eingerichtet“)
             var simple = page.Simple;
             Assert.True(simple.SetupCard.IsEffectivelyVisible);
-            Assert.Equal(DemoData.PrinterId, simple.Printer?.Id);
+            Assert.Null(simple.Printer);
+            Assert.Empty(simple.FormatChips);
+            var texts = simple.NewCard.GetLogicalDescendants().OfType<TextBlock>().Select(t => t.Text).ToList();
+            Assert.Contains(PageStrings.Page_Start_Simple_General, texts);
+            Assert.DoesNotContain(texts, t => t is not null && t.Contains(PrinterStrings.Printers_Demo_Name, StringComparison.Ordinal));
             Assert.True(simple.CreateButton.IsEffectivelyVisible);
             Assert.True(simple.OtherLink.IsEffectivelyVisible);
             Assert.True(OpenButton(page).IsEffectivelyVisible);
@@ -141,7 +146,12 @@ public sealed class SimpleStartUiTests
             Assert.False(simple.SetupCard.IsVisible);
             Assert.Equal("demo-net", simple.Printer?.Id);
             Assert.True(simple.FromLoadedMedia);
-            Assert.Empty(simple.FormatChips);
+            // Die Rolle steht vorn und ist gewählt, die anderen Formate daneben
+            var first = Assert.IsAssignableFrom<ToggleButton>(simple.FormatChips.Values.First());
+            Assert.Same(simple.FormatChips[simple.LoadedFormat!.Key], first);
+            Assert.True(first.IsChecked);
+            Assert.InRange(simple.FormatChips.Count, 2, SimpleStart.MaxFormatChips);
+            Assert.Single(simple.FormatChips.Values, c => c.IsChecked == true);
             Assert.Equal(100, simple.Format!.WidthMm, 2);
             Assert.Equal(50, simple.Format.HeightMm, 2);
             Assert.Contains("100 × 50", simple.FormatText, StringComparison.Ordinal);
@@ -162,7 +172,8 @@ public sealed class SimpleStartUiTests
     {
         WithStart((state, window, page) =>
         {
-            var tape = new PrinterDefinition("pt", "P-touch", PrinterKind.File, Path.Combine(Path.GetTempPath(), "pt.bin"), 180) { Language = PrinterLanguage.BrotherPt };
+            // Ein Netzwerkeintrag auf 127.0.0.1 (es wird nichts gesendet): ein Datei-Drucker allein gilt nicht als eingerichtet
+            var tape = new PrinterDefinition("pt", "P-touch", PrinterKind.Network, "127.0.0.1:9311", 180) { Language = PrinterLanguage.BrotherPt };
             state.UpdateSettings(s => s with { Printers = [.. s.Printers, tape], NewLabelPrinterId = "pt" });
             SetMode(state, ViewMode.Simple);
             var simple = page.Simple;
@@ -183,13 +194,19 @@ public sealed class SimpleStartUiTests
             // Gebunden an den Drucker (dessen Sprache gilt beim Drucken), wie in der vollständigen Auswahl
             Assert.Equal("pt", state.Document.Setup.Printer?.PrinterId);
 
-            // Mit gemerktem 18-mm-Band ist das Band vorgewählt, ohne Auswahl
+            // Mit gemerktem 18-mm-Band ist das Band vorn und vorgewählt, die anderen Bänder bleiben wählbar
             state.UpdateSettings(s => s with { Printers = [.. s.Printers.Select(p => p.Id == "pt" ? p with { LoadedMedia = new LoadedMedia { WidthMm = 18 } } : p)] });
             window.ShowPage("start");
             Dispatcher.UIThread.RunJobs();
             Assert.True(simple.FromLoadedMedia);
             Assert.Equal("tape-18", simple.Format?.Key);
-            Assert.Empty(simple.FormatChips);
+            Assert.Equal("tape-18", simple.FormatChips.Keys.First());
+            Assert.True(simple.FormatChips["tape-18"].IsChecked);
+            Assert.Contains(simple.Format!.Name, simple.FormatText, StringComparison.Ordinal);
+            Click(simple.FormatChips["tape-12"]);
+            Assert.False(simple.FromLoadedMedia);
+            Assert.False(simple.FormatChips["tape-18"].IsChecked);
+            Assert.Equal(simple.Format!.Name, simple.FormatText);
         });
     }
 
@@ -198,7 +215,17 @@ public sealed class SimpleStartUiTests
     {
         WithStart((state, _, page) =>
         {
+            // Nur der Demo-Drucker (Datei): „Für welchen Drucker?“
             SetMode(state, ViewMode.Simple);
+            Click(page.Simple.OtherLink);
+            Dispatcher.UIThread.RunJobs();
+            Assert.Equal(ChooserStep.Printer, page.Chooser.Step);
+            Click(page.SimpleBackLink);
+            Dispatcher.UIThread.RunJobs();
+
+            // Mit eingerichtetem Drucker gleich dessen Formate
+            state.UpdateSettings(s => DemoData.ScreenshotPrinters(s) with { NewLabelPrinterId = "demo-net" });
+            Dispatcher.UIThread.RunJobs();
             Click(page.Simple.OtherLink);
             Dispatcher.UIThread.RunJobs();
 
@@ -206,7 +233,7 @@ public sealed class SimpleStartUiTests
             Assert.False(page.SimpleNewHost.IsVisible);
             Assert.True(page.SimpleBackLink.IsEffectivelyVisible);
             Assert.Equal(ChooserStep.Format, page.Chooser.Step);
-            Assert.Equal(DemoData.PrinterId, page.Chooser.Printer?.Id);
+            Assert.Equal("demo-net", page.Chooser.Printer?.Id);
             Click(page.Chooser.BackButton);
             Assert.Equal(ChooserStep.Printer, page.Chooser.Step);
             Assert.True(page.Chooser.TypeTiles[DeviceType.TapeLabeler].IsEffectivelyVisible);
@@ -295,13 +322,14 @@ public sealed class SimpleStartUiTests
     {
         WithStart((state, window, page) =>
         {
-            // Eigene Maße ohne Katalogeintrag (Schwarzmarke 73 × 41 mm) und Brother QL mit 62-mm-Endlosband; nur Dateidrucker
-            var zpl = new PrinterDefinition("zpl", "ZPL", PrinterKind.File, Path.Combine(Path.GetTempPath(), "zpl.zpl"), 203)
+            // Eigene Maße ohne Katalogeintrag (Schwarzmarke 73 × 41 mm) und Brother QL mit 62-mm-Endlosband; Einträge auf
+            // 127.0.0.1, es wird nichts gesendet
+            var zpl = new PrinterDefinition("zpl", "ZPL", PrinterKind.Network, "127.0.0.1:9312", 203)
             {
                 Language = PrinterLanguage.Zpl,
                 LoadedMedia = new LoadedMedia { WidthMm = 73, LengthMm = 41, Media = MediaType.BlackMark },
             };
-            var ql = new PrinterDefinition("ql", "QL", PrinterKind.File, Path.Combine(Path.GetTempPath(), "ql.bin"), 300)
+            var ql = new PrinterDefinition("ql", "QL", PrinterKind.Network, "127.0.0.1:9313", 300)
             {
                 Language = PrinterLanguage.BrotherQl,
                 LoadedMedia = new LoadedMedia { WidthMm = 62, Media = MediaType.Continuous },
@@ -340,6 +368,47 @@ public sealed class SimpleStartUiTests
                 window.ShowPage("start");
                 Dispatcher.UIThread.RunJobs();
             }
+        });
+    }
+
+    [Fact]
+    public void Andere_Formate_neben_der_Rolle_und_die_Wahl_bleibt_beim_Aufklappen()
+    {
+        WithStart((state, window, page) =>
+        {
+            state.UpdateSettings(s => DemoData.ScreenshotPrinters(s) with { NewLabelPrinterId = "demo-net" });
+            SetMode(state, ViewMode.Simple);
+            var simple = page.Simple;
+            Assert.True(simple.FromLoadedMedia);
+            var other = simple.FormatChips.First(c => c.Key != simple.LoadedFormat!.Key);
+
+            // Ein anderes Format mit einem Klick: nicht mehr die Rolle, der Text zeigt das gewählte Format
+            Click(other.Value);
+            Assert.False(simple.FromLoadedMedia);
+            Assert.Equal(other.Key, simple.Format?.Key);
+            Assert.True(other.Value.IsChecked);
+            Assert.False(simple.FormatChips[simple.LoadedFormat!.Key].IsChecked);
+            Assert.Equal(simple.Format!.Name, simple.FormatText);
+
+            // „Anderer Drucker oder anderes Format“: die volle Auswahl übernimmt die Wahl (die Rolle steht dort als „Eingelegt“)
+            Click(simple.OtherLink);
+            Dispatcher.UIThread.RunJobs();
+            Assert.Equal(ChooserStep.Format, page.Chooser.Step);
+            Assert.Equal(other.Key, page.Chooser.Format?.Key);
+            Assert.Equal(simple.LoadedFormat.Key, page.Chooser.LoadedFormat?.Key);
+            Click(page.SimpleBackLink);
+            Dispatcher.UIThread.RunJobs();
+            // Zurück in der einfachen Auswahl bleibt die eigene Wahl
+            Assert.Equal(other.Key, simple.Format?.Key);
+            Assert.True(simple.FormatChips[other.Key].IsChecked);
+
+            // Wieder die Rolle gewählt und angelegt
+            Click(simple.FormatChips[simple.LoadedFormat.Key]);
+            Assert.True(simple.FromLoadedMedia);
+            Click(simple.CreateButton);
+            Dispatcher.UIThread.RunJobs();
+            Assert.Equal("designer", window.CurrentSlug);
+            Assert.Equal((100.0, 50.0, "demo-net"), (state.Document.Setup.WidthMm, state.Document.Setup.HeightMm, state.Document.Setup.Printer?.PrinterId));
         });
     }
 }
