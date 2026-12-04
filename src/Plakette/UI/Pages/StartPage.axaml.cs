@@ -46,11 +46,15 @@ public partial class StartPage : UserControl, IPage
         state.SettingsChanged += OnSettingsChanged;
         Options.StartExtras.Attach(this, state, WelcomeHost, ExtrasHost);
         Import.ZplImportUi.AttachStart(this, state, ImportHost);
+        // PDF oder Bild als neues Etikett – gleich unter „Öffnen“, auch in der einfachen Ansicht
+        PictureImportCard = Import.PictureImportUi.Card(this, state);
+        PictureImportHost.Children.Add(PictureImportCard);
         // Etikett aus Datenquelle drucken (in der einfachen Ansicht nur, wenn es gespeicherte Datenquellen gibt)
         DataSourceCard = DataSources.DataSourceStartCard.Attach(this, state, DataSourceHost);
         // B14: aus der Bibliothek öffnen, alte Vorlagen umwandeln
         Library.StartCards.Attach(this, state, LibraryHost);
-        // Einfache Ansicht: neues Etikett, Öffnen, zuletzt verwendet, Beispiele – ohne Import, Mitschnitt und Bibliothek
+        // Einfache Ansicht: neues Etikett, Öffnen, PDF oder Bild importieren, zuletzt verwendet, Beispiele – ohne Import von
+        // Druckdaten, Mitschnitt und Bibliothek
         SimpleView.HideInSimple(state, ImportHost, LibraryHost);
         // Spezifikation 0.3 §7 C15: Neues Etikett – Drucker zuerst; „Überspringen“ zeigt den bisherigen Bereich
         Chooser = new PrinterUx.NewLabelChooser(state, ChooserHost, ClassicPanel, NewText, ChooserSwitchHost);
@@ -59,6 +63,9 @@ public partial class StartPage : UserControl, IPage
 
     /// <summary>Spezifikation 0.3 §7 C15: „Für welchen Drucker?“ (Tests, Screenshots).</summary>
     internal PrinterUx.NewLabelChooser Chooser { get; } = null!;
+
+    /// <summary>Karte „PDF oder Bild als Etikett“ (Tests).</summary>
+    internal Control PictureImportCard { get; } = null!;
 
     /// <summary>Karte „Etikett aus Datenquelle drucken“ (Tests).</summary>
     internal Control DataSourceCard { get; } = null!;
