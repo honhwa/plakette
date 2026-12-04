@@ -370,25 +370,17 @@ internal sealed class NewLabelChooser
         _summary.Margin = new Thickness(0, 6, 0, 0);
         _formatStep.Children.Add(_summary);
 
-        SelectFormat(_loaded ?? DefaultFormat(family));
-    }
-
-    /// <summary>
-    /// Die passenden Formate einer Familie in der Reihenfolge der Auswahl: Bänder und Medien der Tabelle wie dort, Formate
-    /// des Katalogs mit den gängigen Größen der Startseite zuerst.
-    /// </summary>
-    internal static IReadOnlyList<FamilyFormat> FormatsFor(PrinterFamily family, IEnumerable<LabelStock> stocks)
-    {
-        var formats = PrinterFamilies.Formats(family, stocks);
-        return family.Type is DeviceType.TapeLabeler or DeviceType.LabelRoll ? formats : Ordered(formats);
+        SelectFormat(_loaded ?? DefaultFormat(family, _formats));
     }
 
     /// <summary>
     /// Das vorgewählte Format: 12-mm-Band, 62-mm-Endlosband, beim Bürodrucker ein typischer Bogen mit mehreren Etiketten
     /// (A4 3 × 8, sonst der erste mit mehreren), sonst das erste.
     /// </summary>
-    private FamilyFormat? DefaultFormat(PrinterFamily family)
+    internal static FamilyFormat? DefaultFormat(PrinterFamily family, IReadOnlyList<FamilyFormat> formats)
     {
+        ArgumentNullException.ThrowIfNull(family);
+        ArgumentNullException.ThrowIfNull(formats);
         string? key = family.Type switch
         {
             DeviceType.TapeLabeler => "tape-12",
@@ -396,8 +388,8 @@ internal sealed class NewLabelChooser
             DeviceType.Office => "plakette.a4.3x8",
             _ => null,
         };
-        var several = family.Type == DeviceType.Office ? _formats.FirstOrDefault(f => f.Stock is { } s && Math.Max(1, s.Columns) * Math.Max(1, s.Rows) > 1) : null;
-        return _formats.FirstOrDefault(f => f.Key == key) ?? several ?? _formats.FirstOrDefault();
+        var several = family.Type == DeviceType.Office ? formats.FirstOrDefault(f => f.Stock is { } s && Math.Max(1, s.Columns) * Math.Max(1, s.Rows) > 1) : null;
+        return formats.FirstOrDefault(f => f.Key == key) ?? several ?? formats.FirstOrDefault();
     }
 
     /// <summary>Die Formate nach Gruppen: Bänder, Endlosband und gestanzte Etiketten, Bögen bzw. Katalog.</summary>
@@ -503,6 +495,18 @@ internal sealed class NewLabelChooser
         return new StackPanel { Orientation = Orientation.Horizontal, Children = { box, name } };
     }
 
+    /// <summary>
+    /// Die Formate einer Familie in der Reihenfolge der Auswahl (Bänder und Medien wie in ihrer Tabelle, Katalogformate
+    /// mit den gängigen Größen zuerst).
+    /// </summary>
+    internal static IReadOnlyList<FamilyFormat> FormatsFor(PrinterFamily family, IEnumerable<LabelStock> stocks)
+    {
+        ArgumentNullException.ThrowIfNull(family);
+        ArgumentNullException.ThrowIfNull(stocks);
+        var formats = PrinterFamilies.Formats(family, stocks);
+        return family.Type is DeviceType.TapeLabeler or DeviceType.LabelRoll ? formats : Ordered(formats);
+    }
+
     /// <summary>Katalogformate: die gängigen Größen der Startseite zuerst, dann in der Reihenfolge des Katalogs.</summary>
     private static IReadOnlyList<FamilyFormat> Ordered(IReadOnlyList<FamilyFormat> formats)
     {
@@ -581,9 +585,21 @@ internal sealed class NewLabelChooser
         if (choices.Count == 0) choices = [.. Units.SupportedDpi];
         foreach (var dpi in choices)
             _dpi.Items.Add(new ComboBoxItem { Content = string.Format(CultureInfo.CurrentCulture, PageStrings.Page_Start_Dpi, dpi), Tag = dpi });
-        int preferred = Printer is { } printer && choices.Contains(printer.Dpi) ? printer.Dpi : PrinterFamilies.LabelDpi(family);
+        int preferred = PreferredDpi(family, Printer);
         _dpi.SelectedItem = _dpi.Items.OfType<ComboBoxItem>().FirstOrDefault(i => (int)i.Tag! == preferred) ?? _dpi.Items[0];
         _syncing = false;
+    }
+
+    /// <summary>
+    /// Die vorgewählte Auflösung: die des Druckers, wenn die Familie und das Etikettmodell sie kennen, sonst
+    /// <see cref="PrinterFamilies.LabelDpi"/>.
+    /// </summary>
+    internal static int PreferredDpi(PrinterFamily family, PrinterDefinition? printer)
+    {
+        ArgumentNullException.ThrowIfNull(family);
+        var choices = family.Resolutions.Where(Units.SupportedDpi.Contains).ToList();
+        if (choices.Count == 0) choices = [.. Units.SupportedDpi];
+        return printer is not null && choices.Contains(printer.Dpi) ? printer.Dpi : PrinterFamilies.LabelDpi(family);
     }
 
     /// <summary>„Druckt immer mit 180 dpi“ bei P-touch und QL (eine Auflösung, keine Wahl); null = Wahl.</summary>
@@ -632,37 +648,43 @@ internal sealed class NewLabelChooser
     internal LabelProperties BuildProperties()
     {
         var (width, height) = SizeMm();
-        bool ownSize = Family?.Type is not (DeviceType.TapeLabeler or DeviceType.LabelRoll);
-        return Create(_state, Printer, Printer is null ? Family : null, Format, width, height, Dpi, ownSize);
+        return Properties(_state, Printer, Family, Format, width, height, Dpi);
     }
 
     /// <summary>
-    /// Die Eigenschaften eines neuen Etiketts für <paramref name="printer"/> ohne die Auswahl (z. B. aus der einfachen
-    /// Ansicht): im Format <paramref name="format"/> (null = die gemerkte Größe für neue Etiketten) mit der Auflösung des
-    /// Druckers, gebunden an ihn.
+    /// Die Eigenschaften eines neuen Etiketts für <paramref name="printer"/> ohne die Auswahl (einfache Startseite,
+    /// <see cref="AppState.NewForPrinterAsync(PrinterDefinition, FamilyFormat?)"/>): im Format <paramref name="format"/>
+    /// (null = die gemerkte Größe für neue Etiketten) mit der vorgewählten Auflösung der Auswahl
+    /// (<see cref="PreferredDpi"/>), gebunden an den Drucker – dasselbe wie „Etikett anlegen“ der vollständigen Auswahl.
     /// </summary>
     internal static LabelProperties PropertiesFor(AppState state, PrinterDefinition printer, FamilyFormat? format)
     {
         ArgumentNullException.ThrowIfNull(state);
         ArgumentNullException.ThrowIfNull(printer);
+        var settings = state.Settings;
         var family = PrinterFamilies.ForPrinter(printer);
-        int dpi = Units.SupportedDpi.Contains(printer.Dpi) ? printer.Dpi : family is null ? state.Settings.NewLabelDpi : PrinterFamilies.LabelDpi(family);
-        double width = format?.WidthMm ?? state.Settings.NewLabelWidthMm, height = format?.HeightMm ?? state.Settings.NewLabelHeightMm;
-        return Create(state, printer, null, format, width, height, dpi, ownSize: true);
+        int dpi = family is not null ? PreferredDpi(family, printer) : Units.SupportedDpi.Contains(printer.Dpi) ? printer.Dpi : settings.NewLabelDpi;
+        double width = Math.Clamp(format?.WidthMm ?? settings.NewLabelWidthMm, LabelSetup.MinWidthMm, LabelSetup.MaxWidthMm);
+        double height = Math.Clamp(format?.HeightMm ?? settings.NewLabelHeightMm, LabelSetup.MinHeightMm, LabelSetup.MaxHeightMm);
+        return Properties(state, printer, family, format, width, height, dpi);
     }
 
     /// <summary>
-    /// Baut die Eigenschaften: Einrichtung mit Größe und Auflösung, Bindung an <paramref name="printer"/> (bzw. die Sprache von
-    /// <paramref name="family"/>), Format mit freier Länge; <paramref name="ownSize"/> = ohne Format gelten Breite und Höhe.
+    /// Die Eigenschaften eines neuen Etiketts für einen Drucker bzw. eine Familie, ein Format (null = eigene Maße), die Größe
+    /// in mm (bei Band und Endlosband mit der freien Länge) und die Auflösung – wie „Etikett anlegen“ der Auswahl (auch für
+    /// die einfache Startseite).
     /// </summary>
-    private static LabelProperties Create(AppState state, PrinterDefinition? printer, PrinterFamily? family, FamilyFormat? format,
-        double width, double height, int dpi, bool ownSize)
+    internal static LabelProperties Properties(AppState state, PrinterDefinition? printer, PrinterFamily? chosenFamily, FamilyFormat? format,
+        double width, double height, int dpi)
     {
+        ArgumentNullException.ThrowIfNull(state);
         var settings = state.Settings;
         var setup = Options.NewObjectDefaults.Setup(settings, new LabelSetup { WidthMm = width, HeightMm = height, Dpi = dpi });
         var model = new LabelProperties(new LabelDefinition { Setup = setup }, settings, state.Stocks);
         // Gebunden wird nur der gewählte Drucker – nie der zuletzt verwendete, dessen Sprache nicht zur Familie passen muss
         model.SetPrinter(printer, fallbackToRoll: false);
+        var family = printer is null ? chosenFamily : null;
+        bool ownSize = chosenFamily?.Type is not (DeviceType.TapeLabeler or DeviceType.LabelRoll);
         model.Change(label =>
         {
             PrinterFamilies.Apply(label, family, format, format is { Length: not LengthAxis.None } ? (format.Length == LengthAxis.Width ? width : height) : null, dpi);
