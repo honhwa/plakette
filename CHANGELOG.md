@@ -4,6 +4,8 @@ All notable changes to Plakette. The format follows [Keep a Changelog](https://k
 
 ## [Unreleased]
 
+## [1.3.0] – 2026-12-04
+
 ### Added
 
 - **Import PDF or image**: a button on the page *Start* (next to *Open*, in the simple and the full view) and *Import PDF* in the Designer's command bar (also in the simple view and the command palette) turn a PDF or an image (PNG, JPEG, BMP, GIF, TIFF, WebP) into a new label of its size and open it in the Designer – the same way as *Open* (asks about unsaved changes, every PDF page becomes a label, import report when something was approximated); the file dialog offers PDF and images, PDF first.
