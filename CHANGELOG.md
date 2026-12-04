@@ -4,6 +4,10 @@ All notable changes to Plakette. The format follows [Keep a Changelog](https://k
 
 ## [Unreleased]
 
+### Added
+
+- **Loaded labels right when adding a printer**: after adding a printer on the page *Printers*, Plakette asks *Which labels are loaded?* – printers that can tell (Brother P-touch over USB, ZPL network printers) are asked automatically with a time limit and their answer is shown for confirmation, otherwise (or additionally) the matching formats of the printer can be chosen; the step can be skipped. A new label for this printer (*New label* on the start page, the wizard, <kbd>Ctrl</kbd>+<kbd>N</kbd>) starts with the format of the loaded labels preselected, shown on top as *Loaded in …*; all other matching formats stay available. `printer_add` (MCP) returns `nextStep` with how to find out and remember the loaded labels.
+
 ## [1.2.0] – 2026-12-03
 
 ### Added

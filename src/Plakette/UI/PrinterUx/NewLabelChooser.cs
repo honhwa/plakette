@@ -64,6 +64,8 @@ internal sealed class NewLabelChooser
     private readonly ComboBox _more = new() { MinWidth = 220, HorizontalAlignment = HorizontalAlignment.Left };
     private readonly TextBlock _summary = PrinterUxUi.Text("", "caption");
     private IReadOnlyList<FamilyFormat> _formats = [];
+    private FamilyFormat? _loaded;
+    private ToggleButton? _loadedChip;
     private bool _syncing;
 
     /// <summary>Hängt die Auswahl in <paramref name="host"/> ein; <paramref name="classic"/> ist der bisherige Bereich.</summary>
@@ -124,6 +126,15 @@ internal sealed class NewLabelChooser
 
     /// <summary>Die Formate der gewählten Familie.</summary>
     public IReadOnlyList<FamilyFormat> Formats => _formats;
+
+    /// <summary>
+    /// Das Format der eingelegten Rolle des gewählten Druckers (<see cref="LoadedFormats.Match"/>); es steht oben als
+    /// „Eingelegt“ und ist vorausgewählt. null = kein Drucker, keine gemerkte Rolle oder kein passendes Format.
+    /// </summary>
+    public FamilyFormat? LoadedFormat => _loaded;
+
+    /// <summary>Der Knopf des Formats der eingelegten Rolle; null = keiner (Tests).</summary>
+    internal ToggleButton? LoadedChip => _loadedChip;
 
     /// <summary>„Überspringen“ (Tests).</summary>
     internal Button SkipButton => _skip;
@@ -209,6 +220,8 @@ internal sealed class NewLabelChooser
         Family = family;
         BuildFormatStep();
         Show(ChooserStep.Format);
+        // Die eingelegte Rolle ist vorausgewählt: der Fokus steht auf ihr, die anderen Formate erreicht man mit Tab
+        _loadedChip?.Focus();
     }
 
     /// <summary>„Weiß ich nicht“: allgemeines Etikett – der bisherige Bereich mit Größe und Auflösung.</summary>
@@ -331,8 +344,12 @@ internal sealed class NewLabelChooser
             _formatStep.Children.Add(row);
         }
 
-        _formats = PrinterFamilies.Formats(family, _state.Stocks.Entries);
-        if (family.Type != DeviceType.TapeLabeler && family.Type != DeviceType.LabelRoll) _formats = Ordered(_formats);
+        _formats = FormatsFor(family, _state.Stocks.Entries);
+        // Die eingelegte Rolle des gewählten Druckers (Druckerkarte bzw. Abfrage beim Anlegen); ein Format nur aus ihren
+        // Maßen kommt vorne dazu
+        _loaded = Printer is { LoadedMedia: { } media } ? LoadedFormats.Match(family, _formats, media) : null;
+        if (_loaded is not null && !_formats.Contains(_loaded)) _formats = [_loaded, .. _formats];
+        _loadedChip = null;
         AddFormatGroups(family);
 
         // Maße, Auflösung, Zusammenfassung und „Etikett anlegen“
@@ -353,7 +370,17 @@ internal sealed class NewLabelChooser
         _summary.Margin = new Thickness(0, 6, 0, 0);
         _formatStep.Children.Add(_summary);
 
-        SelectFormat(DefaultFormat(family));
+        SelectFormat(_loaded ?? DefaultFormat(family));
+    }
+
+    /// <summary>
+    /// Die passenden Formate einer Familie in der Reihenfolge der Auswahl: Bänder und Medien der Tabelle wie dort, Formate
+    /// des Katalogs mit den gängigen Größen der Startseite zuerst.
+    /// </summary>
+    internal static IReadOnlyList<FamilyFormat> FormatsFor(PrinterFamily family, IEnumerable<LabelStock> stocks)
+    {
+        var formats = PrinterFamilies.Formats(family, stocks);
+        return family.Type is DeviceType.TapeLabeler or DeviceType.LabelRoll ? formats : Ordered(formats);
     }
 
     /// <summary>
@@ -376,21 +403,24 @@ internal sealed class NewLabelChooser
     /// <summary>Die Formate nach Gruppen: Bänder, Endlosband und gestanzte Etiketten, Bögen bzw. Katalog.</summary>
     private void AddFormatGroups(PrinterFamily family)
     {
+        // Oben die eingelegte Rolle, darunter alle anderen passenden Formate (ohne sie noch einmal)
+        if (_loaded is not null) AddLoaded(_loaded);
+        var others = _formats.Where(f => !ReferenceEquals(f, _loaded)).ToList();
         switch (family.Type)
         {
             case DeviceType.TapeLabeler:
-                AddChips(PrinterUxStrings.PrinterUx_Start_Tapes, _formats);
+                AddChips(PrinterUxStrings.PrinterUx_Start_Tapes, others);
                 return;
             case DeviceType.LabelRoll:
-                AddChips(PrinterUxStrings.PrinterUx_Start_Continuous, [.. _formats.Where(f => f.Length != LengthAxis.None)]);
-                AddChips(PrinterUxStrings.PrinterUx_Start_DieCut, [.. _formats.Where(f => f.Length == LengthAxis.None)]);
+                AddChips(PrinterUxStrings.PrinterUx_Start_Continuous, [.. others.Where(f => f.Length != LengthAxis.None)]);
+                AddChips(PrinterUxStrings.PrinterUx_Start_DieCut, [.. others.Where(f => f.Length == LengthAxis.None)]);
                 return;
         }
         string heading = family.Type == DeviceType.Office ? PrinterUxStrings.PrinterUx_Start_Sheets : PrinterUxStrings.PrinterUx_Start_Formats;
-        AddChips(heading, [.. _formats.Take(MaxFormatChips)]);
+        AddChips(heading, [.. others.Take(MaxFormatChips)]);
         _syncing = true;
         _more.Items.Clear();
-        foreach (var format in _formats.Skip(MaxFormatChips)) _more.Items.Add(new ComboBoxItem { Content = format.Name, Tag = format });
+        foreach (var format in others.Skip(MaxFormatChips)) _more.Items.Add(new ComboBoxItem { Content = format.Name, Tag = format });
         _more.SelectedItem = null;
         _more.PlaceholderText = string.Format(CultureInfo.CurrentCulture, PrinterUxStrings.PrinterUx_Start_MoreCount, _more.Items.Count);
         _syncing = false;
@@ -399,6 +429,26 @@ internal sealed class NewLabelChooser
             _more.Margin = new Thickness(0, 0, 0, 4);
             _formatStep.Children.Add(_more);
         }
+    }
+
+    /// <summary>„Eingelegt in …“: das Format der eingelegten Rolle als eigener Knopf mit ihrer Beschreibung daneben.</summary>
+    private void AddLoaded(FamilyFormat format)
+    {
+        var printer = Printer!;
+        var heading = PrinterUxUi.Heading(string.Format(CultureInfo.CurrentCulture, PrinterUxStrings.PrinterUx_Start_Loaded, printer.Name));
+        _formatStep.Children.Add(heading);
+        var chip = PrinterUxUi.Chip(ChipContent(format), string.Format(CultureInfo.CurrentCulture, PrinterUxStrings.PrinterUx_Start_LoadedName, format.Name));
+        ToolTip.SetTip(chip, PrinterUxStrings.PrinterUx_Start_LoadedTip);
+        chip.Click += (_, _) => SelectFormat(format);
+        _formatChips[format.Key] = chip;
+        _loadedChip = chip;
+        var media = printer.LoadedMedia!;
+        var text = media.Describe();
+        if (media.Source == LoadedMediaSource.Printer) text += " (" + DeviceStrings.Device_Media_FromPrinter + ")";
+        var detail = PrinterUxUi.Text(text, "caption");
+        detail.VerticalAlignment = VerticalAlignment.Center;
+        detail.Margin = new Thickness(4, 0, 0, 8);
+        _formatStep.Children.Add(new WrapPanel { Children = { chip, detail } });
     }
 
     private void AddChips(string heading, IReadOnlyList<FamilyFormat> formats)
@@ -581,18 +631,41 @@ internal sealed class NewLabelChooser
     /// <summary>Die Eigenschaften des neuen Etiketts aus der Auswahl (Bindung, Format, Länge, Auflösung).</summary>
     internal LabelProperties BuildProperties()
     {
-        var settings = _state.Settings;
         var (width, height) = SizeMm();
-        var setup = Options.NewObjectDefaults.Setup(settings, new LabelSetup { WidthMm = width, HeightMm = height, Dpi = Dpi });
-        var model = new LabelProperties(new LabelDefinition { Setup = setup }, settings, _state.Stocks);
-        // Gebunden wird nur der gewählte Drucker – nie der zuletzt verwendete, dessen Sprache nicht zur Familie passen muss
-        model.SetPrinter(Printer, fallbackToRoll: false);
-        var family = Printer is null ? Family : null;
-        var format = Format;
         bool ownSize = Family?.Type is not (DeviceType.TapeLabeler or DeviceType.LabelRoll);
+        return Create(_state, Printer, Printer is null ? Family : null, Format, width, height, Dpi, ownSize);
+    }
+
+    /// <summary>
+    /// Die Eigenschaften eines neuen Etiketts für <paramref name="printer"/> ohne die Auswahl (z. B. aus der einfachen
+    /// Ansicht): im Format <paramref name="format"/> (null = die gemerkte Größe für neue Etiketten) mit der Auflösung des
+    /// Druckers, gebunden an ihn.
+    /// </summary>
+    internal static LabelProperties PropertiesFor(AppState state, PrinterDefinition printer, FamilyFormat? format)
+    {
+        ArgumentNullException.ThrowIfNull(state);
+        ArgumentNullException.ThrowIfNull(printer);
+        var family = PrinterFamilies.ForPrinter(printer);
+        int dpi = Units.SupportedDpi.Contains(printer.Dpi) ? printer.Dpi : family is null ? state.Settings.NewLabelDpi : PrinterFamilies.LabelDpi(family);
+        double width = format?.WidthMm ?? state.Settings.NewLabelWidthMm, height = format?.HeightMm ?? state.Settings.NewLabelHeightMm;
+        return Create(state, printer, null, format, width, height, dpi, ownSize: true);
+    }
+
+    /// <summary>
+    /// Baut die Eigenschaften: Einrichtung mit Größe und Auflösung, Bindung an <paramref name="printer"/> (bzw. die Sprache von
+    /// <paramref name="family"/>), Format mit freier Länge; <paramref name="ownSize"/> = ohne Format gelten Breite und Höhe.
+    /// </summary>
+    private static LabelProperties Create(AppState state, PrinterDefinition? printer, PrinterFamily? family, FamilyFormat? format,
+        double width, double height, int dpi, bool ownSize)
+    {
+        var settings = state.Settings;
+        var setup = Options.NewObjectDefaults.Setup(settings, new LabelSetup { WidthMm = width, HeightMm = height, Dpi = dpi });
+        var model = new LabelProperties(new LabelDefinition { Setup = setup }, settings, state.Stocks);
+        // Gebunden wird nur der gewählte Drucker – nie der zuletzt verwendete, dessen Sprache nicht zur Familie passen muss
+        model.SetPrinter(printer, fallbackToRoll: false);
         model.Change(label =>
         {
-            PrinterFamilies.Apply(label, family, format, format is { Length: not LengthAxis.None } ? (format.Length == LengthAxis.Width ? width : height) : null, Dpi);
+            PrinterFamilies.Apply(label, family, format, format is { Length: not LengthAxis.None } ? (format.Length == LengthAxis.Width ? width : height) : null, dpi);
             if (ownSize && format is null)
             {
                 label.Setup.WidthMm = width;
