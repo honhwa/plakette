@@ -65,6 +65,8 @@
                     </StackPanel>
                 </Button>
             </ui:SettingCard>
+            <!-- PDF oder Bild als neues Etikett, in beiden Ansichten (UI/Import/PictureImportUi.cs) -->
+            <StackPanel x:Name="PictureImportHost"/>
 
             <!-- B12: ZPL-Datei übernehmen und Mitschnitt (UI/Import/ZplImportUi.cs) -->
             <StackPanel x:Name="ImportHost"/>
