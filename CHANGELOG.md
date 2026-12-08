@@ -4,6 +4,21 @@ All notable changes to Plakette. The format follows [Keep a Changelog](https://k
 
 ## [Unreleased]
 
+## [1.5.0] – 2026-12-08
+
+### Added
+
+- **Save as with several file types** (designer: *Export › Save as …*, <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>S</kbd>, command palette): *Plakette – open JSON format (\*.plakette)* as before, and as exports *ZPL template with fields (\*.zpl)*, *Print data* in the printer language of the label (*Print data ZPL (\*.zpl)*, EPL2 `.epl` …), *PDF document (\*.pdf)*, *SVG graphic (\*.svg)* and *PNG image (\*.png)* – with the values of the preview and the default options of the exporters. An export leaves the file name, the tab title and the *changed* mark of the open label as they are; the message bar then says what the file does not contain and that the label is saved only as `.plakette`. The type follows a clear extension; nothing but a label is ever written into a `.plakette` file. See [Save as](docs/usage.md#save-as).
+- **ZPL template with fields:** the label as a stored ZPL format (`^DF` … `^XZ`) with a field `^FN` for every object that shows data – the same format, memory, name and field numbers as *Store in printer* –, for ERP systems that recall templates with `^XF` and send the values for `^FN`. Comments at the top (`^FX`) name the variable of every field (`FN1 = Code`) and show a recall with the preview values. Before saving, Plakette lists what does not become a plain field (text mixed with values, data in printer form, objects sent as a graphic, counters, dates, functions and database fields the sending system has to supply, further labels and forms of the file). Offered only for labels in ZPL. See [ZPL template with fields](docs/export.md#zpl-template-with-fields).
+- `convert --template` (`--vorlage`) writes the ZPL template on the command line, with `--store`/`--storage` for the name and memory of the format; the notes go to stderr. A label in another printer language ends with exit code 3.
+- The ZPL import recognises the comments of a Plakette template: the variables get their names back instead of `FN1`, `FN11` …, several fields of the same variable become one variable, and the import report says so. Other stored formats keep the names `FN1` ….
+- Page *About*: *File format* – the open JSON format `.plakette` with a link to its description and JSON schema.
+
+### Changed
+
+- File dialogs name the file type *Plakette – open JSON format (\*.plakette)* instead of *Plakette label*; the help topic *Files, formats and samples* points to the description of the format and its JSON schema and mentions the file types of *Save as*.
+- *Save label* (<kbd>Ctrl</kbd>+<kbd>S</kbd>) of a new label still asks only for a `.plakette` file, so leaving with *Save* never ends in an export.
+
 ## [1.4.0] – 2026-12-08
 
 ### Removed
