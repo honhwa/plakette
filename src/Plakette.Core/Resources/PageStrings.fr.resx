@@ -209,4 +209,13 @@
   <data name="Page_Start_Simple_Loaded" xml:space="preserve">
     <value>{0} – les étiquettes chargées</value>
   </data>
+  <data name="Page_Info_FileFormat" xml:space="preserve">
+    <value>Format de fichier</value>
+  </data>
+  <data name="Page_Info_FileFormatText" xml:space="preserve">
+    <value>Format JSON ouvert (.plakette) – description et schéma JSON</value>
+  </data>
+  <data name="Page_Info_FileFormatOpenName" xml:space="preserve">
+    <value>Ouvrir la description du format de fichier dans le navigateur</value>
+  </data>
 </root>

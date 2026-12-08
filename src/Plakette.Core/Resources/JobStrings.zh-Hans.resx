@@ -48,6 +48,7 @@
   --store 名称         将标签存储到打印机（^DF）而不是打印
   --recall 名称        调用已存储的格式（^XF），仅发送值
   --storage R|E|B      --store/--recall 使用的打印机存储（RAM、闪存、存储卡）
+  --template           仅 convert：带字段的 ZPL 模板（^DF 和 ^FN，字段名称写在 ^FX 注释中）；名称和存储用 --store/--storage
   --darkness N, --speed N, --print-mode tear-off|peel-off|cutter|delayed-cut|rewind|applicator|kiosk
                        仅用于此作业的打印机设置
   --label N|all        打印文件中的第 N 个标签（从 1 开始）或全部标签

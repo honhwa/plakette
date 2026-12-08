@@ -179,6 +179,9 @@ sheet,Bogen,hoja,feuille,纸张,Blattpapier mit mehreren Etiketten (z. B. A4)
 printer dots,Druckerpunkte,puntos de impresora,points d’imprimante,打印机点,Anzeigeeinheit; hängt von der Auflösung ab
 capture,Mitschnitt,captura,capture,捕获,Plakette nimmt Druckdaten wie ein Netzwerkdrucker entgegen (B12)
 stored format,gespeichertes Format,formato almacenado,format enregistré,已存储格式,ZPL ^DF; Abruf mit ^XF (B12)
+ZPL template with fields,ZPL-Vorlage mit Feldern,plantilla ZPL con campos,modèle ZPL avec champs,带字段的 ZPL 模板,"Speichern unter: gespeichertes Format (^DF) mit ^FN, Zuordnung Feld → Variable als ^FX-Kommentar (1.5)"
+print data,Druckdaten,datos de impresión,données d’impression,打印数据,"Bytes in der Druckersprache (ZPL, EPL2 …), z. B. Speichern unter › Druckdaten"
+open JSON format,offenes JSON-Format,formato JSON abierto,format JSON ouvert,开放 JSON 格式,Dateityp .plakette in den Dateidialogen (1.5)
 take over,übernehmen,adoptar,reprendre,导入,Import: übernommen / angenähert / nicht übernommen
 export,exportieren,exportar,exporter,导出,PDF/PNG/SVG (B13)
 print raster,Druckraster,trama de impresión,trame d’impression,打印栅格,1 Bit je Druckerpunkt wie gedruckt

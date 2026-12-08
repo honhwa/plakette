@@ -66,7 +66,7 @@
     <value>Unbenannt</value>
   </data>
   <data name="App_FileType_Label" xml:space="preserve">
-    <value>Plakette-Etikett</value>
+    <value>Plakette – offenes JSON-Format (*.plakette)</value>
   </data>
   <data name="App_Main_CloseNotice" xml:space="preserve">
     <value>Meldung schließen</value>

@@ -521,9 +521,10 @@ MSI 可通过 msiexec /i Plakette.msi /qn 静默安装。属性：INSTALLFOLDER�
     <value>设计标签</value>
   </data>
   <data name="Options_Help_files_Body" xml:space="preserve">
-    <value>标签保存为 .plakette 文件：以毫米为单位的开放 JSON，易读且适合版本管理。旧文件在打开时会被转换。
+    <value>标签以开放 JSON 格式保存为 .plakette 文件：以毫米为单位，易读且适合版本管理。文档 (docs/file-format.md) 介绍了该格式及其 JSON 架构。旧文件在打开时会被转换。
 
 • 双击 .plakette 文件、使用“打开方式”，或将其拖到 Plakette 窗口上。
+• “另存为”还可写入带字段的 ZPL 模板、打印数据、PDF、SVG 或 PNG——这些都是导出；如需继续编辑，请另存为 .plakette。
 • 程序文件夹中的模块可以导入其他格式；没有模块时不会提供这些格式。
 • 最近使用的标签和文件夹列在“开始”页面上；预览图仅保存在本机。
 

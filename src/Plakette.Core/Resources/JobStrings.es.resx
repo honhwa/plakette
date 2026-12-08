@@ -48,6 +48,7 @@
   --store NOMBRE       guardar la etiqueta en la impresora (^DF) en lugar de imprimir
   --recall NOMBRE      recuperar el formato guardado (^XF) y enviar solo los valores
   --storage R|E|B      memoria de la impresora para --store/--recall (RAM, flash, tarjeta)
+  --template           solo convert: plantilla ZPL con campos (^DF con ^FN, los nombres de los campos en comentarios ^FX); nombre y memoria con --store/--storage
   --darkness N, --speed N, --print-mode tear-off|peel-off|cutter|delayed-cut|rewind|applicator|kiosk
                        ajustes de impresora solo para este trabajo
   --label N|all        imprimir la etiqueta N del archivo (desde 1) o todas

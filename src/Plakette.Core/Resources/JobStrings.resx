@@ -45,6 +45,7 @@
   --store NAME         store the label in the printer (^DF) instead of printing
   --recall NAME        recall the stored format (^XF) and send only the values
   --storage R|E|B      printer memory for --store/--recall (RAM, flash, card)
+  --template           convert only: a ZPL template with fields (^DF with ^FN, the names of the fields in ^FX comments); name and memory with --store/--storage
   --darkness N, --speed N, --print-mode tear-off|peel-off|cutter|delayed-cut|rewind|applicator|kiosk
                        printer settings for this job only
   --label N|all        print label N of the file (from 1) or all labels

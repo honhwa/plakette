@@ -208,4 +208,13 @@
   <data name="Page_Start_Simple_Loaded" xml:space="preserve">
     <value>{0} – the loaded labels</value>
   </data>
+  <data name="Page_Info_FileFormat" xml:space="preserve">
+    <value>File format</value>
+  </data>
+  <data name="Page_Info_FileFormatText" xml:space="preserve">
+    <value>Open JSON format (.plakette) – description and JSON schema</value>
+  </data>
+  <data name="Page_Info_FileFormatOpenName" xml:space="preserve">
+    <value>Open the description of the file format in the browser</value>
+  </data>
 </root>

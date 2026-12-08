@@ -157,7 +157,7 @@ public sealed class ZplImporter : ILabelImporter, IImportMessages
     [
         "label", "storedFormat", "recall", "recall.formatMissing", "recall.second", "recall.field", "settingsBlock", "setup", "setup.dpi",
         "setup.size", "setup.clamped", "setup.media", "setup.printMode", "setup.mirror", "setup.relativeDarkness", "setup.units", "encoding",
-        "quantity", "comment", "format.unterminated", "outsideFormat", "printer", "action", "unknown", "stray", "report.truncated",
+        "quantity", "comment", "template", "format.unterminated", "outsideFormat", "printer", "action", "unknown", "stray", "report.truncated",
         "limit.labels", "limit.items", "limit.graphics", "field.truncated", "variable", "serial", "serial.mask", "clock", "text",
         "text.font", "text.loadedFont", "text.typeset", "text.lines", "text.indent", "text.hexBlock", "text.reverse", "text.fontSize", "font.alias",
         "font.download", "barcode", "barcode.unsupported", "barcode.approximated", "barcode.addOn", "barcode.addOnAlone",

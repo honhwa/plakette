@@ -390,4 +390,7 @@
   <data name="ZplImport_Error_Resources" xml:space="preserve">
     <value>„{0}“ braucht mehr Speicher, als ein Import verwenden darf (Grafiken zu groß); nichts wurde übernommen.</value>
   </data>
+  <data name="ZplImport_Report_template" xml:space="preserve">
+    <value>ZPL-Vorlage von Plakette: Die Namen der Variablen stammen aus ihren Kommentaren (^FX)</value>
+  </data>
 </root>

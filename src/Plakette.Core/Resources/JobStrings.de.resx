@@ -45,6 +45,7 @@
   --speichern NAME     das Etikett im Drucker speichern (^DF) statt drucken
   --abrufen NAME       das gespeicherte Format abrufen (^XF) und nur die Werte senden
   --speicherort R|E|B  Speicher des Druckers für --speichern/--abrufen (RAM, Flash, Karte)
+  --vorlage            nur umwandeln: ZPL-Vorlage mit Feldern (^DF mit ^FN, die Namen der Felder in ^FX-Kommentaren); Name und Speicher mit --speichern/--speicherort
   --schwaerzung N, --geschwindigkeit N, --druckmodus abreissen|abziehen|schneiden|verzoegert|aufwickeln|applikator|kiosk
                        Druckereinstellungen nur für diesen Auftrag
   --etikett N|alle     Etikett N der Datei (ab 1) oder alle Etiketten drucken

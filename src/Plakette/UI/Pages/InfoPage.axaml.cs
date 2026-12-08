@@ -41,6 +41,8 @@ public partial class InfoPage : UserControl, IPage
 
     private void OpenRepository_Click(object? sender, RoutedEventArgs e) => Open(AppInfo.RepositoryUrl);
 
+    private void OpenFileFormat_Click(object? sender, RoutedEventArgs e) => Open(AppInfo.FileFormatUrl);
+
     /// <summary>Die eigene Lizenz (LICENSE.txt neben dem Programm, sonst eingebettet) – ohne Browser und Netz.</summary>
     private void OpenLicense_Click(object? sender, RoutedEventArgs e)
     {

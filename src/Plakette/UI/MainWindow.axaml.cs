@@ -285,7 +285,16 @@ public partial class MainWindow : Window
         _state.SwitchTab(tabs[(index + step + tabs.Count) % tabs.Count]);
     }
 
-    internal void SaveDocumentAs() => Ui.Run(_state, () => _state.SaveAsAsync(), Strings.App_Command_SaveAs);
+    /// <summary>
+    /// „Speichern unter“ (Strg+Umschalt+S): mit allen Dateitypen über den Designer (1.5: ZPL-Vorlage, Druckdaten, PDF, SVG,
+    /// PNG als Export); ohne Designer (nur Drucken) nur als .plakette.
+    /// </summary>
+    internal void SaveDocumentAs()
+    {
+        if (_pages.Any(p => p.Slug == "designer") && PageFor("designer") is DesignerPage designer)
+            Ui.Run(_state, designer.SaveAsAsync, Strings.App_Command_SaveAs);
+        else Ui.Run(_state, () => _state.SaveAsAsync(), Strings.App_Command_SaveAs);
+    }
 
     // ================= Titel und Status =================
 

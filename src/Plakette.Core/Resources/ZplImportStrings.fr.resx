@@ -393,4 +393,7 @@
   <data name="ZplImport_Error_Resources" xml:space="preserve">
     <value>« {0} » nécessite plus de mémoire qu’une importation ne peut en utiliser (graphiques trop grands) ; rien n’a été importé.</value>
   </data>
+  <data name="ZplImport_Report_template" xml:space="preserve">
+    <value>Modèle ZPL de Plakette : les noms des variables proviennent de ses commentaires (^FX)</value>
+  </data>
 </root>

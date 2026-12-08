@@ -190,7 +190,19 @@ internal sealed partial class ZplInterpreter
             f.Samples[existing.Name] = existing.DefaultValue;
             return existing;
         }
-        var variable = new PromptVariable { Name = VariableName(number), Prompt = prompt ?? "", DefaultValue = value };
+        // 1.5: Name aus dem Kopf einer Vorlage von Plakette; dieselbe Variable in mehreren Feldern bleibt eine Variable
+        string name = f.FieldNames.TryGetValue(number, out var mapped) ? mapped : VariableName(number);
+        var known = f.Label.Variables.FirstOrDefault(v => v is not null && v.Name.Equals(name, StringComparison.OrdinalIgnoreCase));
+        if (known is PromptVariable shared && f.FieldVariables.ContainsValue(shared))
+        {
+            if (shared.DefaultValue.Length == 0 && value.Length > 0) shared.DefaultValue = value;
+            f.FieldVariables[number] = shared;
+            f.Samples[shared.Name] = shared.DefaultValue;
+            Add(ImportOutcome.Taken, "variable", LabelLocation(f, line, "^FN"), null, Number(number), shared.Name);
+            return shared;
+        }
+        if (known is not null) name = VariableName(number);
+        var variable = new PromptVariable { Name = name, Prompt = prompt ?? "", DefaultValue = value };
         f.Label.Variables.Add(variable);
         f.FieldVariables[number] = variable;
         f.Samples[variable.Name] = value;

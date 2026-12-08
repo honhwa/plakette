@@ -86,6 +86,10 @@ public sealed class ShortcutUiTests
                 await WaitUntil(() => !state.IsDirty);
 
                 Assert.Equal(1, storage.SaveCalls);
+                // 1.5: der Dialog bietet das offene Format zuerst an, dazu die Exporte
+                Assert.Equal(Core.Resources.Strings.App_FileType_Label, storage.SaveTypes[0]);
+                Assert.Contains(Core.Resources.ExportStrings.Export_SaveAs_TypeTemplate, storage.SaveTypes);
+                Assert.Contains(Core.Resources.ExportStrings.Export_SaveAs_TypePdf, storage.SaveTypes);
                 Assert.Equal(0, storage.OpenCalls);
                 Assert.True(File.Exists(path));
                 Assert.Equal(Path.GetFullPath(path), state.DocumentPath);
@@ -125,6 +129,8 @@ public sealed class ShortcutUiTests
             "get_CanPickFolder" => false,
             nameof(IStorageProvider.OpenFilePickerAsync) => Open(),
             nameof(IStorageProvider.SaveFilePickerAsync) => Save(),
+            // 1.5: „Speichern unter“ fragt auch nach dem gewählten Dateityp
+            nameof(IStorageProvider.SaveFilePickerWithResultAsync) => SaveWithResult((FilePickerSaveOptions)args![0]!),
             nameof(IStorageProvider.TryGetFolderFromPathAsync) => Task.FromResult<IStorageFolder?>(null),
             nameof(IStorageProvider.TryGetFileFromPathAsync) => Task.FromResult<IStorageFile?>(null),
             _ => throw new NotSupportedException(method.Name),
@@ -140,6 +146,16 @@ public sealed class ShortcutUiTests
         {
             SaveCalls++;
             return Task.FromResult(SavePath is null ? null : File(SavePath));
+        }
+
+        /// <summary>Die Dateitypen des letzten Speichern-Dialogs.</summary>
+        public IReadOnlyList<string> SaveTypes { get; private set; } = [];
+
+        private async Task<SaveFilePickerResult> SaveWithResult(FilePickerSaveOptions options)
+        {
+            SaveTypes = [.. (options.FileTypeChoices ?? []).Select(t => t.Name)];
+            var file = await Save();
+            return new SaveFilePickerResult { File = file };
         }
 
         /// <summary>Eine Datei mit lokalem Pfad (für <c>TryGetLocalPath</c>).</summary>

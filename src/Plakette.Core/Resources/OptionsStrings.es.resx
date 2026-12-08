@@ -521,9 +521,10 @@ Las fuentes de impresora imprimen más rápido; las fuentes gráficas, exactamen
     <value>Diseñar etiquetas</value>
   </data>
   <data name="Options_Help_files_Body" xml:space="preserve">
-    <value>Las etiquetas se guardan como archivos .plakette: JSON abierto en milímetros, legible y apto para control de versiones. Los archivos antiguos se convierten al abrirlos.
+    <value>Las etiquetas se guardan como archivos .plakette en un formato JSON abierto: en milímetros, legible y apto para control de versiones. La documentación (docs/file-format.md) describe el formato y su esquema JSON. Los archivos antiguos se convierten al abrirlos.
 
 • Haga doble clic en un archivo .plakette, use Abrir con o arrástrelo a la ventana de Plakette.
+• Guardar como también escribe una plantilla ZPL con campos, datos de impresión, PDF, SVG o PNG; son exportaciones: para seguir trabajando, guarde como .plakette.
 • Los módulos de la carpeta del programa pueden importar otros formatos; sin módulo no se ofrecen.
 • Las etiquetas y carpetas recientes aparecen en la página Inicio; las vistas previas solo se guardan en este equipo.
 

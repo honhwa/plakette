@@ -49,6 +49,7 @@ internal sealed partial class ZplInterpreter
     private readonly PrinterState _printer = new();
     private readonly Dictionary<string, ZplBitmap> _graphics = new(StringComparer.Ordinal);
     private readonly Dictionary<string, LabelDefinition> _formats = new(StringComparer.Ordinal);
+    private readonly Dictionary<string, Dictionary<int, string>> _formatFields = new(StringComparer.Ordinal);
     private readonly HashSet<string> _recalled = new(StringComparer.Ordinal);
     private readonly List<(LabelDefinition Label, string? Format)> _output = [];
     private readonly HashSet<string> _reportedOnce = new(StringComparer.Ordinal);
@@ -145,6 +146,12 @@ internal sealed partial class ZplInterpreter
         public readonly List<string> SetupCommands = [];
         public readonly StringBuilder Comments = new();
         public RfidTagItem? Rfid;
+
+        /// <summary>1.5: im Kopf einer ZPL-Vorlage von Plakette (nach <see cref="Core.Zpl.ZplTemplate.Marker"/>, nur <c>^FX</c>/<c>^FS</c>).</summary>
+        public bool TemplateHeader;
+
+        /// <summary>1.5: Namen der Felder aus dem Kopf der Vorlage (<c>^FX FNn = Name</c>): Feldnummer → Variablenname.</summary>
+        public readonly Dictionary<int, string> FieldNames = [];
     }
 
     /// <summary>Ein Feld (<c>^FO</c>/<c>^FT</c> … <c>^FS</c>).</summary>
@@ -209,6 +216,8 @@ internal sealed partial class ZplInterpreter
             Add(ImportOutcome.Missing, "outsideFormat", FileLocation(command.Line, display), null, display);
             return;
         }
+        // 1.5: Der Kopf einer Vorlage endet mit dem ersten Befehl, der kein Kommentar ist
+        if (_format.TemplateHeader && command.Name is not ("FX" or "FS")) _format.TemplateHeader = false;
         if (Setup(command)) return;
         if (FieldCommand(command)) return;
         Unhandled(command, display, Location(command.Line, display));
@@ -381,13 +390,28 @@ internal sealed partial class ZplInterpreter
                 }
                 return true;
             case "FX":
-                if (command.Parameters.Trim().Length > 0)
+            {
+                // 1.5: Kopf einer ZPL-Vorlage von Plakette – die Namen der Felder, nicht in die Kommentare des Etiketts
+                string comment = ZplText.Plain(command.Parameters.Trim(), _printer.Encoding);
+                if (comment == Core.Zpl.ZplTemplate.Marker)
+                {
+                    f.TemplateHeader = true;
+                    Once(ImportOutcome.Taken, "template", Location(command.Line, display));
+                    return true;
+                }
+                if (f.TemplateHeader)
+                {
+                    if (Core.Zpl.ZplTemplate.TryParseMapping(comment, out int number, out string name)) f.FieldNames[number] = name;
+                    return true;
+                }
+                if (comment.Length > 0)
                 {
                     if (f.Comments.Length > 0) f.Comments.Append('\n');
-                    f.Comments.Append(ZplText.Plain(command.Parameters.Trim(), _printer.Encoding));
+                    f.Comments.Append(comment);
                     Once(ImportOutcome.Taken, "comment", Location(command.Line, display));
                 }
                 return true;
+            }
             case "DF":
                 f.StoredName = StoredName(command.Parameters, ".ZPL");
                 return true;
@@ -441,8 +465,8 @@ internal sealed partial class ZplInterpreter
         // Abruf: Werte der Feldnummern in die Variablen des abgerufenen Formats
         foreach (var (number, value) in f.RecallValues)
         {
-            var variable = label.Variables.OfType<PromptVariable>().FirstOrDefault(v => v.Name.Equals(VariableName(number), StringComparison.OrdinalIgnoreCase));
-            if (variable is not null) variable.DefaultValue = value;
+            // 1.5: über die Feldnummer (die Variable kann den Namen aus einer Vorlage tragen)
+            if (f.FieldVariables.TryGetValue(number, out var variable)) variable.DefaultValue = value;
             else Add(ImportOutcome.Missing, "recall.field", Location(f.StartLine, "^FN"), null, Number(number));
         }
         if (f.Rfid is not null) f.Items.Add(f.Rfid);
@@ -463,6 +487,7 @@ internal sealed partial class ZplInterpreter
         if (f.StoredName is { } formatName)
         {
             _formats[formatName] = label;
+            _formatFields[formatName] = f.FieldVariables.ToDictionary(p => p.Key, p => p.Value.Name);
             Add(ImportOutcome.Approximated, "storedFormat", LabelLocation(f, f.StartLine), null, formatName, Number(f.FieldVariables.Count));
             _output.Add((label, formatName));
         }
@@ -550,16 +575,15 @@ internal sealed partial class ZplInterpreter
         f.Label.Variables.AddRange(copy.Variables);
         f.Items.AddRange(copy.MainPage.Items);
         foreach (var variable in copy.Variables.OfType<PromptVariable>()) f.Samples[variable.Name] = variable.DefaultValue;
-        foreach (var variable in copy.Variables.OfType<PromptVariable>())
+        // Feldnummern der Variablen wie im gespeicherten Format (1.5: auch mit Namen aus einer Vorlage)
+        foreach (var (number, variableName) in _formatFields.GetValueOrDefault(name) ?? [])
         {
-            if (TryFieldNumber(variable.Name) is { } number) f.FieldVariables[number] = variable;
+            if (copy.Variables.OfType<PromptVariable>().FirstOrDefault(v => v.Name.Equals(variableName, StringComparison.OrdinalIgnoreCase)) is { } variable)
+                f.FieldVariables[number] = variable;
         }
         _itemsTotal += copy.MainPage.Items.Count;
         Add(ImportOutcome.Taken, "recall", Location(command.Line, command.Display), null, name);
     }
-
-    private static int? TryFieldNumber(string name) =>
-        name.StartsWith("FN", StringComparison.OrdinalIgnoreCase) && int.TryParse(name.AsSpan(2), NumberStyles.None, CultureInfo.InvariantCulture, out int n) ? n : null;
 
     /// <summary>Name einer Variablen zur Feldnummer von <c>^FN</c>.</summary>
     internal static string VariableName(int number) => "FN" + number.ToString(CultureInfo.InvariantCulture);

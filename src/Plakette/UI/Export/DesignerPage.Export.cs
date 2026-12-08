@@ -44,6 +44,9 @@ public partial class DesignerPage
     private void FillExportMenu()
     {
         ExportMenu.Items.Clear();
+        // 1.5: Speichern unter mit allen Dateitypen (auch Strg+Umschalt+S)
+        ExportMenu.Items.Add(ExportEntry(Strings.App_Command_SaveAs + " …", () => Ui.Run(_state, SaveAsAsync, Strings.App_Command_SaveAs), Shortcuts.Gesture("Shift+S")));
+        ExportMenu.Items.Add(new Separator());
         foreach (var exporter in ExportFiles.Exporters)
         {
             string header = string.Format(CultureInfo.CurrentCulture, ExportStrings.Export_Ui_AsFormat, exporter.DisplayName);
@@ -57,6 +60,8 @@ public partial class DesignerPage
     /// <summary>Befehle der Befehlspalette (B3) für den Export.</summary>
     internal IEnumerable<PaletteCommand> ExportPaletteCommands()
     {
+        yield return new PaletteCommand(Strings.App_Command_SaveAs + " …", (OperatingSystem.IsMacOS() ? "⌘" : CanvasStrings.Canvas_Key_Ctrl + "+") + "Shift+S",
+            () => Ui.Run(_state, SaveAsAsync, Strings.App_Command_SaveAs));
         yield return new PaletteCommand(ExportStrings.Export_Ui_Dialog, (OperatingSystem.IsMacOS() ? "⌘" : CanvasStrings.Canvas_Key_Ctrl + "+") + "E",
             () => Ui.Run(_state, () => ExportWithDialogAsync(null), ExportStrings.Export_Ui_Title));
         foreach (var exporter in ExportFiles.Exporters)
@@ -91,12 +96,12 @@ public partial class DesignerPage
     /// Schreibt das Etikett des Designers (bzw. alle Etiketten der Datei) mit den Werten der Vorschau nach
     /// <paramref name="path"/>. Exportiert wird eine Kopie; der Designer darf weiterarbeiten.
     /// </summary>
-    internal Task<ExportFilesResult?> ExportToAsync(string path, ExportRequest request)
+    internal Task<ExportFilesResult?> ExportToAsync(string path, ExportRequest request, string? note = null)
     {
         var snapshot = ExportFiles.Snapshot(_state.Document);
         IReadOnlyList<int> indices = request.AllLabels ? [.. Enumerable.Range(0, snapshot.Labels.Count)] : [CurrentLabelIndex];
         var labels = indices.Select(i => new ExportLabel(i, LabelExport.PreviewData(snapshot, i, _session.Clock))).ToList();
-        return ExportFiles.WriteAsync(_state, request.Exporter, snapshot, path, ExportFiles.Options(request, labels));
+        return ExportFiles.WriteAsync(_state, request.Exporter, snapshot, path, ExportFiles.Options(request, labels), note: note);
     }
 
     /// <summary>Das Etikett als Bild in die Zwischenablage: das 1-Bit-Druckraster als PNG mit seiner Auflösung.</summary>

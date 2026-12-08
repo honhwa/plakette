@@ -392,4 +392,7 @@
     <value>“{0}” needs more memory than an import may use (graphics too large); nothing was imported.</value>
     <comment>{0} = file name</comment>
   </data>
+  <data name="ZplImport_Report_template" xml:space="preserve">
+    <value>ZPL template of Plakette: the names of the variables come from its comments (^FX)</value>
+  </data>
 </root>

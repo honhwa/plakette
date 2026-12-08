@@ -69,7 +69,7 @@
     <value>Sin título</value>
   </data>
   <data name="App_FileType_Label" xml:space="preserve">
-    <value>Etiqueta de Plakette</value>
+    <value>Plakette – formato JSON abierto (*.plakette)</value>
   </data>
   <data name="App_Main_CloseNotice" xml:space="preserve">
     <value>Cerrar mensaje</value>

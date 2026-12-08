@@ -393,4 +393,7 @@
   <data name="ZplImport_Error_Resources" xml:space="preserve">
     <value>“{0}”所需内存超过导入可使用的限制（图形过大）；未导入任何内容。</value>
   </data>
+  <data name="ZplImport_Report_template" xml:space="preserve">
+    <value>Plakette 的 ZPL 模板：变量名称取自其注释 (^FX)</value>
+  </data>
 </root>

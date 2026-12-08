@@ -398,4 +398,83 @@ Exemple :
   <data name="Export_WriteFailed" xml:space="preserve">
     <value>Impossible d’écrire « {0} » : {1}</value>
   </data>
+  <data name="Export_Template_Comment" xml:space="preserve">
+    <value>Modèle ZPL de Plakette : le format enregistré {0}. Rappelez-le avec XF et envoyez la valeur de chaque champ avec FN, par exemple (placez un accent circonflexe devant chaque commande) :</value>
+  </data>
+  <data name="Export_Template_NoFields" xml:space="preserve">
+    <value>L’étiquette n’a aucun objet avec des sources de données : le modèle n’a aucun champ.</value>
+  </data>
+  <data name="Export_Template_NoteWholeObject" xml:space="preserve">
+    <value>Ces champs reçoivent tout le contenu de leur objet (texte et valeurs ensemble) : {0}.</value>
+  </data>
+  <data name="Export_Template_NotePrinterForm" xml:space="preserve">
+    <value>Ces champs attendent les données sous la forme que Plakette écrit pour l’imprimante (voir l’exemple dans le fichier) : {0}.</value>
+  </data>
+  <data name="Export_Template_NoteGraphic" xml:space="preserve">
+    <value>Envoyé comme graphique avec la valeur de l’aperçu, pas comme champ : {0}.</value>
+  </data>
+  <data name="Export_Template_NoteCalculated" xml:space="preserve">
+    <value>L’imprimante ne calcule pas ces valeurs ; c’est le système émetteur qui les fournit : {0}.</value>
+  </data>
+  <data name="Export_Template_NoteOtherLabels" xml:space="preserve">
+    <value>Seule l’étiquette « {0} » figure dans le modèle ; le fichier contient {1} étiquettes.</value>
+  </data>
+  <data name="Export_Template_NoteForms" xml:space="preserve">
+    <value>Les formulaires du fichier ne font pas partie du modèle.</value>
+  </data>
+  <data name="Export_Template_NotZpl" xml:space="preserve">
+    <value>Un modèle ZPL nécessite une étiquette en ZPL ; cette étiquette utilise {0}.</value>
+  </data>
+  <data name="Export_Template_WholeGraphic" xml:space="preserve">
+    <value>Un modèle ZPL n’est pas possible si toute l’étiquette est envoyée comme graphique.</value>
+  </data>
+  <data name="Export_Template_ConfirmTitle" xml:space="preserve">
+    <value>Enregistrer le modèle ZPL</value>
+  </data>
+  <data name="Export_Template_ConfirmText" xml:space="preserve">
+    <value>Tout ce qui figure sur l’étiquette ne devient pas un champ du modèle :
+
+{0}
+
+Enregistrer le modèle quand même ?</value>
+  </data>
+  <data name="Export_Template_Saved" xml:space="preserve">
+    <value>Modèle ZPL avec {0} champs enregistré : {1}</value>
+  </data>
+  <data name="Export_SaveAs_TypeTemplate" xml:space="preserve">
+    <value>Modèle ZPL avec champs (*.zpl)</value>
+  </data>
+  <data name="Export_SaveAs_TypePrintData" xml:space="preserve">
+    <value>Données d’impression {0} (*{1})</value>
+  </data>
+  <data name="Export_SaveAs_TypePdf" xml:space="preserve">
+    <value>Document PDF (*.pdf)</value>
+  </data>
+  <data name="Export_SaveAs_TypeSvg" xml:space="preserve">
+    <value>Graphique SVG (*.svg)</value>
+  </data>
+  <data name="Export_SaveAs_TypePng" xml:space="preserve">
+    <value>Image PNG (*.png)</value>
+  </data>
+  <data name="Export_SaveAs_TypeOther" xml:space="preserve">
+    <value>{0} (*{1})</value>
+  </data>
+  <data name="Export_SaveAs_NotLabelImage" xml:space="preserve">
+    <value>Le fichier est une image de l’étiquette avec les valeurs de l’aperçu, sans variables, sources de données ni réglages.</value>
+  </data>
+  <data name="Export_SaveAs_NotLabelPrintData" xml:space="preserve">
+    <value>Le fichier contient des données d’impression avec les valeurs de l’aperçu, sans variables, sources de données ni réglages de Plakette.</value>
+  </data>
+  <data name="Export_SaveAs_NotLabelTemplate" xml:space="preserve">
+    <value>Le modèle contient des champs au lieu de variables, sans sources de données, formulaires ni réglages de Plakette.</value>
+  </data>
+  <data name="Export_SaveAs_KeepWorking" xml:space="preserve">
+    <value>L’étiquette elle-même n’est pas enregistrée : pour continuer à travailler dessus, enregistrez-la au format .plakette.</value>
+  </data>
+  <data name="Export_Cli_UsageTemplate" xml:space="preserve">
+    <value>[--template]</value>
+  </data>
+  <data name="Export_Cli_TemplateRecall" xml:space="preserve">
+    <value>--template écrit un format enregistré ; il ne peut pas être combiné avec --recall.</value>
+  </data>
 </root>

@@ -75,9 +75,11 @@ internal static class ExportFiles
     }
 
     /// <summary>
-    /// Schreibt den Export (im Hintergrund) und meldet Erfolg, Hinweise oder den Fehler; null bei einem Fehler.
+    /// Schreibt den Export (im Hintergrund) und meldet Erfolg, Hinweise oder den Fehler; null bei einem Fehler. Mit
+    /// <paramref name="note"/> (1.5, „Speichern unter“) kommt der Hinweis an die Erfolgsmeldung, die dann neutral ist.
     /// </summary>
-    public static async Task<ExportFilesResult?> WriteAsync(AppState state, ILabelExporter exporter, LabelDocument snapshot, string path, ExportOptions options, CancellationToken ct = default)
+    public static async Task<ExportFilesResult?> WriteAsync(AppState state, ILabelExporter exporter, LabelDocument snapshot, string path, ExportOptions options, CancellationToken ct = default,
+        string? note = null)
     {
         ExportFilesResult result;
         try
@@ -103,8 +105,9 @@ internal static class ExportFiles
         string done = result.Paths.Count == 1
             ? string.Format(CultureInfo.CurrentCulture, ExportStrings.Export_Ui_Done, result.Paths[0])
             : string.Format(CultureInfo.CurrentCulture, ExportStrings.Export_Ui_DoneFiles, result.Paths.Count, Path.GetDirectoryName(result.Paths[0]));
+        if (note is not null) done += " " + note;
         if (result.Warnings.Count > 0) state.Report(NoticeKind.Warning, done + " " + string.Join(" ", result.Warnings));
-        else state.Report(NoticeKind.Success, done);
+        else state.Report(note is null ? NoticeKind.Success : NoticeKind.Info, done);
         return result;
     }
 

@@ -518,9 +518,10 @@ Druckerschriften drucken am schnellsten, Grafikschriften genau wie angezeigt. Di
     <value>Etiketten gestalten</value>
   </data>
   <data name="Options_Help_files_Body" xml:space="preserve">
-    <value>Etiketten werden als .plakette-Dateien gespeichert: offenes JSON in Millimetern, lesbar und gut für die Versionsverwaltung. Ältere Dateien werden beim Öffnen umgestellt.
+    <value>Etiketten werden als .plakette-Dateien im offenen JSON-Format gespeichert: in Millimetern, lesbar und gut für die Versionsverwaltung. Das Format und sein JSON-Schema beschreibt die Dokumentation (docs/file-format.md). Ältere Dateien werden beim Öffnen umgestellt.
 
 • Eine .plakette-Datei doppelklicken, Öffnen mit verwenden oder auf das Plakette-Fenster ziehen.
+• Speichern unter schreibt auch eine ZPL-Vorlage mit Feldern, Druckdaten, PDF, SVG oder PNG – das sind Exporte; zum Weiterarbeiten als .plakette speichern.
 • Module im Programmordner können andere Formate einlesen; ohne Modul werden sie nicht angeboten.
 • Zuletzt verwendete Etiketten und Ordner stehen auf der Seite Start; die Vorschaubilder liegen nur auf diesem Rechner.
 

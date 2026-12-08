@@ -398,4 +398,83 @@
   <data name="Export_WriteFailed" xml:space="preserve">
     <value>无法写入“{0}”：{1}</value>
   </data>
+  <data name="Export_Template_Comment" xml:space="preserve">
+    <value>Plakette 的 ZPL 模板：已存储格式 {0}。使用 XF 调用，并用 FN 发送每个字段的值，例如（在每条命令前加一个脱字符）：</value>
+  </data>
+  <data name="Export_Template_NoFields" xml:space="preserve">
+    <value>标签中没有使用数据源的对象：模板没有字段。</value>
+  </data>
+  <data name="Export_Template_NoteWholeObject" xml:space="preserve">
+    <value>这些字段接收其对象的全部内容（文本和值一起）：{0}。</value>
+  </data>
+  <data name="Export_Template_NotePrinterForm" xml:space="preserve">
+    <value>这些字段要求数据采用 Plakette 为打印机写入的形式（参见文件中的示例）：{0}。</value>
+  </data>
+  <data name="Export_Template_NoteGraphic" xml:space="preserve">
+    <value>以带预览值的图形发送，而不是作为字段：{0}。</value>
+  </data>
+  <data name="Export_Template_NoteCalculated" xml:space="preserve">
+    <value>打印机不会计算这些值，由发送系统提供：{0}。</value>
+  </data>
+  <data name="Export_Template_NoteOtherLabels" xml:space="preserve">
+    <value>模板中只有标签“{0}”；文件共有 {1} 个标签。</value>
+  </data>
+  <data name="Export_Template_NoteForms" xml:space="preserve">
+    <value>文件中的表单不属于模板。</value>
+  </data>
+  <data name="Export_Template_NotZpl" xml:space="preserve">
+    <value>ZPL 模板需要使用 ZPL 的标签；此标签使用 {0}。</value>
+  </data>
+  <data name="Export_Template_WholeGraphic" xml:space="preserve">
+    <value>整个标签以图形发送时，无法生成 ZPL 模板。</value>
+  </data>
+  <data name="Export_Template_ConfirmTitle" xml:space="preserve">
+    <value>保存 ZPL 模板</value>
+  </data>
+  <data name="Export_Template_ConfirmText" xml:space="preserve">
+    <value>标签上并非所有内容都会成为模板字段：
+
+{0}
+
+仍要保存模板吗？</value>
+  </data>
+  <data name="Export_Template_Saved" xml:space="preserve">
+    <value>已保存含 {0} 个字段的 ZPL 模板：{1}</value>
+  </data>
+  <data name="Export_SaveAs_TypeTemplate" xml:space="preserve">
+    <value>带字段的 ZPL 模板 (*.zpl)</value>
+  </data>
+  <data name="Export_SaveAs_TypePrintData" xml:space="preserve">
+    <value>打印数据 {0} (*{1})</value>
+  </data>
+  <data name="Export_SaveAs_TypePdf" xml:space="preserve">
+    <value>PDF 文档 (*.pdf)</value>
+  </data>
+  <data name="Export_SaveAs_TypeSvg" xml:space="preserve">
+    <value>SVG 图形 (*.svg)</value>
+  </data>
+  <data name="Export_SaveAs_TypePng" xml:space="preserve">
+    <value>PNG 图像 (*.png)</value>
+  </data>
+  <data name="Export_SaveAs_TypeOther" xml:space="preserve">
+    <value>{0} (*{1})</value>
+  </data>
+  <data name="Export_SaveAs_NotLabelImage" xml:space="preserve">
+    <value>该文件是带预览值的标签图像，不含变量、数据源和设置。</value>
+  </data>
+  <data name="Export_SaveAs_NotLabelPrintData" xml:space="preserve">
+    <value>该文件包含带预览值的打印数据，不含变量、数据源和 Plakette 的设置。</value>
+  </data>
+  <data name="Export_SaveAs_NotLabelTemplate" xml:space="preserve">
+    <value>模板中是字段而不是变量，不含数据源、表单和 Plakette 的设置。</value>
+  </data>
+  <data name="Export_SaveAs_KeepWorking" xml:space="preserve">
+    <value>标签本身尚未保存：如需继续编辑，请另存为 .plakette。</value>
+  </data>
+  <data name="Export_Cli_UsageTemplate" xml:space="preserve">
+    <value>[--template]</value>
+  </data>
+  <data name="Export_Cli_TemplateRecall" xml:space="preserve">
+    <value>--template 写入已存储格式，不能与 --recall 一起使用。</value>
+  </data>
 </root>

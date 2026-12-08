@@ -395,4 +395,83 @@ Beispiel:
   <data name="Export_WriteFailed" xml:space="preserve">
     <value>„{0}“ lässt sich nicht schreiben: {1}</value>
   </data>
+  <data name="Export_Template_Comment" xml:space="preserve">
+    <value>ZPL-Vorlage aus Plakette: das gespeicherte Format {0}. Abruf mit XF und dem Wert jedes Felds mit FN, zum Beispiel (vor jeden Befehl ein Zirkumflex setzen):</value>
+  </data>
+  <data name="Export_Template_NoFields" xml:space="preserve">
+    <value>Das Etikett hat keine Objekte mit Datenquellen: Die Vorlage hat keine Felder.</value>
+  </data>
+  <data name="Export_Template_NoteWholeObject" xml:space="preserve">
+    <value>Diese Felder nehmen den ganzen Inhalt ihres Objekts auf (Text und Werte zusammen): {0}.</value>
+  </data>
+  <data name="Export_Template_NotePrinterForm" xml:space="preserve">
+    <value>Diese Felder erwarten die Daten in der Form, die Plakette für den Drucker schreibt (siehe das Beispiel in der Datei): {0}.</value>
+  </data>
+  <data name="Export_Template_NoteGraphic" xml:space="preserve">
+    <value>Als Grafik mit dem Vorschauwert gesendet, nicht als Feld: {0}.</value>
+  </data>
+  <data name="Export_Template_NoteCalculated" xml:space="preserve">
+    <value>Diese Werte berechnet der Drucker nicht – die sendende Anwendung liefert sie: {0}.</value>
+  </data>
+  <data name="Export_Template_NoteOtherLabels" xml:space="preserve">
+    <value>Nur das Etikett „{0}“ steht in der Vorlage; die Datei hat {1} Etiketten.</value>
+  </data>
+  <data name="Export_Template_NoteForms" xml:space="preserve">
+    <value>Die Formulare der Datei gehören nicht zur Vorlage.</value>
+  </data>
+  <data name="Export_Template_NotZpl" xml:space="preserve">
+    <value>Eine ZPL-Vorlage braucht ein Etikett in ZPL; dieses Etikett verwendet {0}.</value>
+  </data>
+  <data name="Export_Template_WholeGraphic" xml:space="preserve">
+    <value>Eine ZPL-Vorlage geht nicht, wenn das ganze Etikett als Grafik gesendet wird.</value>
+  </data>
+  <data name="Export_Template_ConfirmTitle" xml:space="preserve">
+    <value>ZPL-Vorlage speichern</value>
+  </data>
+  <data name="Export_Template_ConfirmText" xml:space="preserve">
+    <value>Nicht alles am Etikett wird ein Feld der Vorlage:
+
+{0}
+
+Vorlage trotzdem speichern?</value>
+  </data>
+  <data name="Export_Template_Saved" xml:space="preserve">
+    <value>ZPL-Vorlage mit {0} Feldern gespeichert: {1}</value>
+  </data>
+  <data name="Export_SaveAs_TypeTemplate" xml:space="preserve">
+    <value>ZPL-Vorlage mit Feldern (*.zpl)</value>
+  </data>
+  <data name="Export_SaveAs_TypePrintData" xml:space="preserve">
+    <value>Druckdaten {0} (*{1})</value>
+  </data>
+  <data name="Export_SaveAs_TypePdf" xml:space="preserve">
+    <value>PDF-Dokument (*.pdf)</value>
+  </data>
+  <data name="Export_SaveAs_TypeSvg" xml:space="preserve">
+    <value>SVG-Grafik (*.svg)</value>
+  </data>
+  <data name="Export_SaveAs_TypePng" xml:space="preserve">
+    <value>PNG-Bild (*.png)</value>
+  </data>
+  <data name="Export_SaveAs_TypeOther" xml:space="preserve">
+    <value>{0} (*{1})</value>
+  </data>
+  <data name="Export_SaveAs_NotLabelImage" xml:space="preserve">
+    <value>Die Datei ist ein Bild des Etiketts mit den Vorschauwerten – ohne Variablen, Datenquellen und Einstellungen.</value>
+  </data>
+  <data name="Export_SaveAs_NotLabelPrintData" xml:space="preserve">
+    <value>Die Datei enthält Druckdaten mit den Vorschauwerten – ohne Variablen, Datenquellen und die Einstellungen von Plakette.</value>
+  </data>
+  <data name="Export_SaveAs_NotLabelTemplate" xml:space="preserve">
+    <value>Die Vorlage hat Felder statt Variablen – ohne Datenquellen, Formulare und die Einstellungen von Plakette.</value>
+  </data>
+  <data name="Export_SaveAs_KeepWorking" xml:space="preserve">
+    <value>Das Etikett selbst ist nicht gespeichert: Zum Weiterarbeiten als .plakette speichern.</value>
+  </data>
+  <data name="Export_Cli_UsageTemplate" xml:space="preserve">
+    <value>[--vorlage]</value>
+  </data>
+  <data name="Export_Cli_TemplateRecall" xml:space="preserve">
+    <value>--vorlage schreibt ein gespeichertes Format; das geht nicht zusammen mit --abrufen.</value>
+  </data>
 </root>

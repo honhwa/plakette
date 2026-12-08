@@ -16,6 +16,10 @@ public static class AppInfo
     public const string WebsiteDisplay = "ict-baden.de";
     /// <summary>Anzeige des Repositorys (ohne Schema).</summary>
     public const string RepositoryDisplay = "github.com/ict-baden/plakette";
+    /// <summary>1.5: Beschreibung des offenen Dateiformats (.plakette) mit Verweis auf das JSON-Schema.</summary>
+    public const string FileFormatUrl = RepositoryUrl + "/blob/main/docs/file-format.md";
+    /// <summary>Anzeige der Beschreibung des Dateiformats (ohne Schema).</summary>
+    public const string FileFormatDisplay = RepositoryDisplay + "/blob/main/docs/file-format.md";
 
     /// <summary>„© 2026 …“ aus den Assembly-Angaben (Directory.Build.props).</summary>
     public static string Copyright { get; } =

@@ -347,42 +347,54 @@ internal sealed partial class AppState : IDisposable
         return OpenFile(path);
     }
 
-    /// <summary>Speichern; ohne Datei wie „Speichern unter“.</summary>
+    /// <summary>Speichern; ohne Datei wie „Speichern unter“ (nur als .plakette – Speichern heißt, das Etikett zu sichern).</summary>
     public async Task<bool> SaveAsync() => DocumentPath is { } path ? SaveTo(path) : await SaveAsAsync();
 
-    /// <summary>Speichern unter mit Dateidialog.</summary>
+    /// <summary>Speichern unter mit Dateidialog, nur als .plakette (die weiteren Dateitypen bietet der Designer an).</summary>
     public async Task<bool> SaveAsAsync()
+    {
+        var target = await PickSaveTargetAsync(Strings.App_Dialog_SaveTitle, [LabelFileType()], LabelFile.Extension);
+        return target is { } picked && SaveTo(picked.Path);
+    }
+
+    /// <summary>
+    /// 1.5: Der Speichern-Dialog mit den Dateitypen <paramref name="types"/> (der erste ist vorgewählt), Name wie das
+    /// Etikett, Startort wie beim Öffnen. Gibt den Pfad und den Namen des gewählten Dateityps zurück (null, wenn das System
+    /// ihn nicht meldet); null bei Abbruch oder Fehler (mit Meldung).
+    /// </summary>
+    internal async Task<(string Path, string? SelectedType)?> PickSaveTargetAsync(string title, IReadOnlyList<FilePickerFileType> types, string defaultExtension)
     {
         if (Storage?.Invoke() is not { CanSave: true } storage)
         {
             Report(NoticeKind.Error, Strings.App_Document_DialogUnavailable);
-            return false;
+            return null;
         }
-        IStorageFile? file;
+        SaveFilePickerResult result;
         try
         {
-            file = await storage.SaveFilePickerAsync(new FilePickerSaveOptions
+            result = await storage.SaveFilePickerWithResultAsync(new FilePickerSaveOptions
             {
-                Title = Strings.App_Dialog_SaveTitle,
+                Title = title,
                 SuggestedFileName = DocumentPath is null ? Strings.App_Document_Untitled : Path.GetFileNameWithoutExtension(DocumentPath),
-                DefaultExtension = LabelFile.Extension.TrimStart('.'),
+                DefaultExtension = defaultExtension.TrimStart('.'),
                 ShowOverwritePrompt = true,
-                FileTypeChoices = [LabelFileType()],
+                FileTypeChoices = types,
+                SuggestedFileType = types.Count > 0 ? types[0] : null,
                 SuggestedStartLocation = await StartFolderAsync(storage),
             });
         }
         catch (Exception ex) when (ex is not OutOfMemoryException)
         {
             Report(NoticeKind.Error, string.Format(Strings.App_Document_DialogFailed, ex.Message));
-            return false;
+            return null;
         }
-        if (file is null) return false;
+        if (result.File is not { } file) return null;
         if (file.TryGetLocalPath() is not { } path)
         {
             Report(NoticeKind.Warning, Strings.App_Document_NoLocalPath);
-            return false;
+            return null;
         }
-        return SaveTo(path);
+        return (path, result.SelectedFileType?.Name);
     }
 
     /// <summary>Ordner wählen (Standardordner in den Einstellungen); null bei Abbruch oder Fehler (mit Meldung).</summary>
@@ -464,7 +476,8 @@ internal sealed partial class AppState : IDisposable
         return null;
     }
 
-    private static FilePickerFileType LabelFileType() => new(Strings.App_FileType_Label)
+    /// <summary>Der Dateityp „Plakette – offenes JSON-Format (*.plakette)“ der Dialoge.</summary>
+    internal static FilePickerFileType LabelFileType() => new(Strings.App_FileType_Label)
     {
         Patterns = ["*" + LabelFile.Extension],
         MimeTypes = [LabelFile.MimeType],

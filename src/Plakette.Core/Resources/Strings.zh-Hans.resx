@@ -69,7 +69,7 @@
     <value>未命名</value>
   </data>
   <data name="App_FileType_Label" xml:space="preserve">
-    <value>Plakette 标签</value>
+    <value>Plakette – 开放 JSON 格式 (*.plakette)</value>
   </data>
   <data name="App_Main_CloseNotice" xml:space="preserve">
     <value>关闭消息</value>

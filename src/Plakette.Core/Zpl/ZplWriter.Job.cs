@@ -549,7 +549,9 @@ public static partial class ZplWriter
             {
                 if (print.VariablesRequireElements)
                     throw ItemError(item, JobStrings.Job_Field_VariableNeedsElement);
-                if (_store == StoreMode.Store && _recall.InternalElementsOnly)
+                // 1.5: in der Vorlage kein Feld, sondern die Grafik mit dem Vorschauwert – wird vorher als Hinweis gemeldet
+                if (TemplateMode) RecordTemplateGraphic(item);
+                else if (_store == StoreMode.Store && _recall.InternalElementsOnly)
                     throw ItemError(item, JobStrings.Job_Store_GraphicVariable);
             }
             if (item.FieldZpl is { Enabled: true } fieldZpl && !string.IsNullOrWhiteSpace(fieldZpl.Code)) field = InsertAfterOrigin(field, Custom(fieldZpl));
@@ -606,6 +608,8 @@ public static partial class ZplWriter
             {
                 int n = number + segment++;
                 if (_store == StoreMode.Recall) _recallValues.Add((n, match.Groups["ind"].Success ? match.Groups["ind"].Value[0] : '\\', match.Groups["data"].Value));
+                // 1.5: Vorlage – Zuordnung Feldnummer → Variable und Beispielwert merken
+                if (TemplateMode && _store == StoreMode.Store) RecordTemplateField(item, n, match);
                 return Invariant($"^FN{n}^FS");
             });
             return comment + result;
@@ -631,7 +635,11 @@ public static partial class ZplWriter
             AppendDownloads(output);
             if (setup.Darkness is { } darkness) output.Append(Utf8NoBom.GetBytes(Invariant($"~SD{darkness:00}\n")));
             output.Append(Utf8NoBom.GetBytes(Invariant($"^XA\n^DF{_formatPath}^FS\n")));
-            output.Append(Utf8NoBom.GetBytes(HeaderBody(Units.ToDots(setup.WidthMm, _dpi), Units.ToDots(setup.HeightMm, _dpi), back: false)));
+            string header = HeaderBody(Units.ToDots(setup.WidthMm, _dpi), Units.ToDots(setup.HeightMm, _dpi), back: false);
+            // 1.5: Vorlage – der Kopf mit der Zuordnung gleich nach ^CI28 (Namen mit Umlauten schon in UTF-8)
+            const string utf8 = "^CI28\n";
+            if (TemplateMode && header.StartsWith(utf8, StringComparison.Ordinal)) header = utf8 + TemplateHeader() + header[utf8.Length..];
+            output.Append(Utf8NoBom.GetBytes(header));
             foreach (var field in fields)
             {
                 // C5: Lage jedes Felds auch im gespeicherten Format (Zuordnung der Profilwarnungen zum Objekt)

@@ -521,9 +521,10 @@ Les polices d’imprimante impriment le plus vite ; les polices graphiques, exac
     <value>Concevoir des étiquettes</value>
   </data>
   <data name="Options_Help_files_Body" xml:space="preserve">
-    <value>Les étiquettes sont enregistrées en fichiers .plakette : JSON ouvert en millimètres, lisible et adapté au contrôle de version. Les anciens fichiers sont convertis à l’ouverture.
+    <value>Les étiquettes sont enregistrées en fichiers .plakette au format JSON ouvert : en millimètres, lisible et adapté au contrôle de version. La documentation (docs/file-format.md) décrit le format et son schéma JSON. Les anciens fichiers sont convertis à l’ouverture.
 
 • Double-cliquez sur un fichier .plakette, utilisez Ouvrir avec ou faites-le glisser sur la fenêtre de Plakette.
+• Enregistrer sous écrit aussi un modèle ZPL avec champs, des données d’impression, un PDF, un SVG ou un PNG – ce sont des exportations ; pour continuer à travailler, enregistrez au format .plakette.
 • Des modules dans le dossier du programme peuvent importer d’autres formats ; sans module, ils ne sont pas proposés.
 • Les étiquettes et dossiers récents figurent sur la page Accueil ; les aperçus restent sur cet ordinateur.
 

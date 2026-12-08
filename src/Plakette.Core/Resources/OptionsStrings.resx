@@ -518,9 +518,10 @@ Printer fonts print fastest; graphic fonts print exactly as shown. The preview o
     <value>Designing labels</value>
   </data>
   <data name="Options_Help_files_Body" xml:space="preserve">
-    <value>Labels are saved as .plakette files: open JSON in millimetres, readable and suitable for version control. Older files are converted when they are opened.
+    <value>Labels are saved as .plakette files in an open JSON format: millimetres, readable and suitable for version control. The format and its JSON schema are described in the documentation (docs/file-format.md). Older files are converted when they are opened.
 
 • Double-click a .plakette file, use Open with, or drag it onto the Plakette window.
+• Save as also writes a ZPL template with fields, print data, PDF, SVG or PNG – these are exports; to keep working, save as .plakette.
 • Modules in the program folder can import other formats; without a module they are not offered.
 • Recently used labels and folders are listed on the page Start; the previews are cached on this computer only.
 

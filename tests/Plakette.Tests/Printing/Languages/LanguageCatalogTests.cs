@@ -291,7 +291,7 @@ public sealed partial class LanguageCatalogTests
 
     /// <summary>
     /// Stellen, die mit <c>PrinterLanguage.Zpl</c> vergleichen dürfen, weil sie keine Fähigkeit abfragen: die Auflösung
-    /// der Sprache (Drucker ZPL übernimmt die des Etiketts), die ausdrücklichen ZPL-Wege (§4.2), „ZPL als ganze Grafik“, die
+    /// der Sprache (Drucker ZPL übernimmt die des Etiketts), die ausdrücklichen ZPL-Wege (§4.2, die ZPL-Vorlage), „ZPL als ganze Grafik“, die
     /// Anzeige des Namens und das Weglassen einer Bindung mit Standardwerten in der Oberfläche.
     /// </summary>
     private static readonly string[] s_allowedZplComparisons =
@@ -302,6 +302,8 @@ public sealed partial class LanguageCatalogTests
         "src/Plakette/UI/Pages/PrintPage.axaml.cs",
         "src/Plakette/UI/Catalog/LabelProperties.cs",
         "src/Plakette/UI/Designer/Print/PropertyPanel.Print.cs",
+        // 1.5: die ZPL-Vorlage mit Feldern (^DF/^FN gibt es nur in ZPL)
+        "src/Plakette.Core/Zpl/ZplTemplate.cs",
     ];
 
     [Fact]

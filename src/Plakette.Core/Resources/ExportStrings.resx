@@ -395,4 +395,83 @@ Example:
   <data name="Export_WriteFailed" xml:space="preserve">
     <value>“{0}” cannot be written: {1}</value>
   </data>
+  <data name="Export_Template_Comment" xml:space="preserve">
+    <value>ZPL template from Plakette: the stored format {0}. Recall it with XF and send the value of each field with FN, for example (put a caret before each command):</value>
+  </data>
+  <data name="Export_Template_NoFields" xml:space="preserve">
+    <value>The label has no objects with data sources: the template has no fields.</value>
+  </data>
+  <data name="Export_Template_NoteWholeObject" xml:space="preserve">
+    <value>These fields take the whole content of their object (text and values together): {0}.</value>
+  </data>
+  <data name="Export_Template_NotePrinterForm" xml:space="preserve">
+    <value>These fields expect the data in the form Plakette writes for the printer (see the example in the file): {0}.</value>
+  </data>
+  <data name="Export_Template_NoteGraphic" xml:space="preserve">
+    <value>Sent as a graphic with the preview value, not as a field: {0}.</value>
+  </data>
+  <data name="Export_Template_NoteCalculated" xml:space="preserve">
+    <value>The printer does not calculate these values – the sending system supplies them: {0}.</value>
+  </data>
+  <data name="Export_Template_NoteOtherLabels" xml:space="preserve">
+    <value>Only the label “{0}” is in the template; the file has {1} labels.</value>
+  </data>
+  <data name="Export_Template_NoteForms" xml:space="preserve">
+    <value>The forms of the file are not part of the template.</value>
+  </data>
+  <data name="Export_Template_NotZpl" xml:space="preserve">
+    <value>A ZPL template needs a label in ZPL; this label uses {0}.</value>
+  </data>
+  <data name="Export_Template_WholeGraphic" xml:space="preserve">
+    <value>A ZPL template is not possible when the whole label is sent as a graphic.</value>
+  </data>
+  <data name="Export_Template_ConfirmTitle" xml:space="preserve">
+    <value>Save ZPL template</value>
+  </data>
+  <data name="Export_Template_ConfirmText" xml:space="preserve">
+    <value>Not everything on the label becomes a field of the template:
+
+{0}
+
+Save the template anyway?</value>
+  </data>
+  <data name="Export_Template_Saved" xml:space="preserve">
+    <value>ZPL template with {0} fields saved: {1}</value>
+  </data>
+  <data name="Export_SaveAs_TypeTemplate" xml:space="preserve">
+    <value>ZPL template with fields (*.zpl)</value>
+  </data>
+  <data name="Export_SaveAs_TypePrintData" xml:space="preserve">
+    <value>Print data {0} (*{1})</value>
+  </data>
+  <data name="Export_SaveAs_TypePdf" xml:space="preserve">
+    <value>PDF document (*.pdf)</value>
+  </data>
+  <data name="Export_SaveAs_TypeSvg" xml:space="preserve">
+    <value>SVG graphic (*.svg)</value>
+  </data>
+  <data name="Export_SaveAs_TypePng" xml:space="preserve">
+    <value>PNG image (*.png)</value>
+  </data>
+  <data name="Export_SaveAs_TypeOther" xml:space="preserve">
+    <value>{0} (*{1})</value>
+  </data>
+  <data name="Export_SaveAs_NotLabelImage" xml:space="preserve">
+    <value>The file is a picture of the label with the preview values – without variables, data sources and settings.</value>
+  </data>
+  <data name="Export_SaveAs_NotLabelPrintData" xml:space="preserve">
+    <value>The file contains print data with the preview values – without variables, data sources and the settings of Plakette.</value>
+  </data>
+  <data name="Export_SaveAs_NotLabelTemplate" xml:space="preserve">
+    <value>The template has fields instead of variables – without data sources, forms and the settings of Plakette.</value>
+  </data>
+  <data name="Export_SaveAs_KeepWorking" xml:space="preserve">
+    <value>The label itself is not saved: to keep working on it, save it as .plakette.</value>
+  </data>
+  <data name="Export_Cli_UsageTemplate" xml:space="preserve">
+    <value>[--template]</value>
+  </data>
+  <data name="Export_Cli_TemplateRecall" xml:space="preserve">
+    <value>--template writes a stored format; it cannot be combined with --recall.</value>
+  </data>
 </root>

@@ -206,4 +206,13 @@
   <data name="Page_Start_Simple_Loaded" xml:space="preserve">
     <value>{0} – die geladene Rolle</value>
   </data>
+  <data name="Page_Info_FileFormat" xml:space="preserve">
+    <value>Dateiformat</value>
+  </data>
+  <data name="Page_Info_FileFormatText" xml:space="preserve">
+    <value>Offenes JSON-Format (.plakette) – Beschreibung und JSON-Schema</value>
+  </data>
+  <data name="Page_Info_FileFormatOpenName" xml:space="preserve">
+    <value>Beschreibung des Dateiformats im Browser öffnen</value>
+  </data>
 </root>

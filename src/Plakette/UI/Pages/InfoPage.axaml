@@ -51,6 +51,16 @@
                     </StackPanel>
                 </Button>
             </ui:SettingCard>
+            <!-- 1.5: das offene Dateiformat – Beschreibung und JSON-Schema in der Doku -->
+            <ui:SettingCard Glyph="&#xE8A5;" Header="{x:Static l:PageStrings.Page_Info_FileFormat}" Description="{x:Static l:PageStrings.Page_Info_FileFormatText}">
+                <Button Click="OpenFileFormat_Click" AutomationProperties.Name="{x:Static l:PageStrings.Page_Info_FileFormatOpenName}"
+                        ToolTip.Tip="{x:Static app:AppInfo.FileFormatDisplay}">
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock Text="&#xE8A7;" Classes="glyph"/>
+                        <TextBlock Text="{x:Static l:PageStrings.Page_Info_OpenInBrowser}" VerticalAlignment="Center"/>
+                    </StackPanel>
+                </Button>
+            </ui:SettingCard>
 
             <!-- B18: Liesmich, Hilfe, Module, Versionsabfrage (UI/Options/InfoExtras.cs) -->
             <StackPanel x:Name="ExtrasHost"/>

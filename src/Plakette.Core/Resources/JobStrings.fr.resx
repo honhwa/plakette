@@ -48,6 +48,7 @@
   --store NOM          stocker l’étiquette dans l’imprimante (^DF) au lieu d’imprimer
   --recall NOM         rappeler le format stocké (^XF) et n’envoyer que les valeurs
   --storage R|E|B      mémoire de l’imprimante pour --store/--recall (RAM, flash, carte)
+  --template           convert uniquement : modèle ZPL avec champs (^DF avec ^FN, les noms des champs dans des commentaires ^FX) ; nom et mémoire avec --store/--storage
   --darkness N, --speed N, --print-mode tear-off|peel-off|cutter|delayed-cut|rewind|applicator|kiosk
                        réglages d’imprimante pour cette tâche uniquement
   --label N|all        imprimer l’étiquette N du fichier (à partir de 1) ou toutes

@@ -141,6 +141,15 @@ internal sealed partial class LabelCommandOptions
     internal static readonly string[] LanguageOptionNames = ["--druckersprache", "--printer-language"];
 
     /// <summary>
+    /// 1.5: <c>umwandeln --vorlage</c>/<c>convert --template</c> – eine ZPL-Vorlage mit Feldern (<c>^DF</c> mit <c>^FN</c>, die
+    /// Zuordnung als <c>^FX</c>-Kommentare) statt der Druckdaten; Formatname und Speicher wie bei <c>--speichern</c>.
+    /// </summary>
+    public bool Template { get; private init; }
+
+    /// <summary>Die Namen der Option <see cref="Template"/> (nur <c>umwandeln</c>, ohne Wert).</summary>
+    internal static readonly string[] TemplateOptionNames = ["--vorlage", "--template"];
+
+    /// <summary>
     /// Nennen die Argumente ausdrücklich eine Druckersprache (<see cref="LanguageOptionNames"/>, auch mit „=“)? Dann ist
     /// <c>umwandeln</c> nie die Bildausgabe, auch nicht bei einem Ziel <c>.pdf</c>/<c>.png</c>/<c>.svg</c>: Die ausdrücklich
     /// gewählte Sprache gilt (Raster in <c>.pdf</c> = das PDF des Auftrags).
@@ -166,7 +175,7 @@ internal sealed partial class LabelCommandOptions
             LabelCommandKind.Export => ExportStrings.Export_Cli_Usage,
             _ => CliStrings.Cli_UsageConvert,
         }, CommandLine.CommandName)
-        + (kind == LabelCommandKind.Convert ? " " + DeviceStrings.Device_Cli_UsageLanguage : "")
+        + (kind == LabelCommandKind.Convert ? " " + DeviceStrings.Device_Cli_UsageLanguage + " " + ExportStrings.Export_Cli_UsageTemplate : "")
         + " " + DatabaseStrings.Database_Cli_Usage + " " + DatabaseStrings.Database_Cli_UsageSaved + " " + DatabaseStrings.Database_Cli_UsageTrust;
 
     /// <summary>Liest die Argumente nach dem Befehlswort.</summary>
@@ -197,6 +206,7 @@ internal sealed partial class LabelCommandOptions
         string? csv = null;
         bool allowRemote = false, allowSql = false;
         PrinterLanguage? languageOverride = null;
+        bool template = false;
 
         for (int i = 0; i < args.Count; i++)
         {
@@ -229,6 +239,13 @@ internal sealed partial class LabelCommandOptions
             if (value is null && name.ToLowerInvariant() is "--sql-erlauben" or "--allow-sql")
             {
                 allowSql = true;
+                continue;
+            }
+            // 1.5: ZPL-Vorlage mit Feldern (nur umwandeln, Schalter ohne Wert)
+            if (kind == LabelCommandKind.Convert && value is null && TemplateOptionNames.Contains(name, StringComparer.OrdinalIgnoreCase))
+            {
+                if (template) throw new UsageException(Format(CliStrings.Cli_DuplicateOption, name), usage);
+                template = true;
                 continue;
             }
             // Spezifikation 0.3 §7 C1 Nr. 8: Sprache der Ausgabe (nur umwandeln), Kürzel = JSON-Name ohne Groß-/Kleinschreibung
@@ -358,6 +375,7 @@ internal sealed partial class LabelCommandOptions
         }
 
         if (job.Store == StoreMode.Store && job.Mode != QuantityMode.Labels) throw new UsageException(JobStrings.Job_Cli_StoreQuantity, usage);
+        if (template && job.Store == StoreMode.Recall) throw new UsageException(ExportStrings.Export_Cli_TemplateRecall, usage);
         return new LabelCommandOptions
         {
             Job = job,
@@ -382,6 +400,7 @@ internal sealed partial class LabelCommandOptions
             Sets = sets,
             CsvPath = csv,
             LanguageOverride = languageOverride,
+            Template = template,
         };
     }
 
@@ -592,7 +611,8 @@ internal static class LabelCommand
         document = JobPreparation.ApplyOverrides(document, settings.Overrides);
         var problems = new List<string>();
         // Zusammenführung B10/B14/B18: Store und Recall (auch ablegen und --gespeichert) nur, wenn Einstellung und Richtlinie es erlauben
-        if (settings.Store != StoreMode.None && !Core.Settings.Policies.FeatureSwitches.StoreAllowed(Batch.B14Commands.Settings(context)))
+        // 1.5: Die Vorlage (--vorlage) schreibt nur eine Datei, sie speichert nichts im Drucker
+        if (settings.Store != StoreMode.None && !options.Template && !Core.Settings.Policies.FeatureSwitches.StoreAllowed(Batch.B14Commands.Settings(context)))
             problems.Add(JobStrings.Job_Page_StoreNotAllowed);
         // B14: --setzen ändert Inhalte nur im Speicher
         Batch.ContentOverrides.Apply(document, options.Sets, problems);
@@ -630,7 +650,8 @@ internal static class LabelCommand
         int quantity = !options.QuantityGiven && databases is { DrivesQuantity: true, LabelCount: > 0 } ? databases.LabelCount : options.Quantity;
         int copies = options.Copies;
         // B10: Testdruck – ein Etikett mit den Anfangswerten, Pflichtangaben nicht geprüft
-        if (settings.TestPrint) (quantity, copies) = (1, 1);
+        // 1.5: die Vorlage ist ein Format mit Beispielwerten – ein Etikett, Pflichtangaben wie beim Testdruck nicht geprüft
+        if (settings.TestPrint || options.Template) (quantity, copies) = (1, 1);
         // Umgebung der Daten (B8): gemerkte Werte, globale Variablen (beim Druck reserviert), Drucker für Sondervariablen
         DataJob dataJob;
         try
@@ -641,10 +662,10 @@ internal static class LabelCommand
                 GlobalVariablesPath = GlobalVariablesPath(document, context),
                 PrinterName = printer?.Name ?? "",
                 Databases = databases,
-                Options = settings.TestPrint ? DataEngineOptions.Default with { SkipRequiredCheck = true } : DataEngineOptions.Default,
+                Options = settings.TestPrint || options.Template ? DataEngineOptions.Default with { SkipRequiredCheck = true } : DataEngineOptions.Default,
             };
             // B10: Menge aus Seiten bzw. unbegrenzt; Zähler mit Grenze kürzen Aufträge aus Datenbanken
-            if (!settings.TestPrint && settings.Store != StoreMode.Store)
+            if (!settings.TestPrint && !options.Template && settings.Store != StoreMode.Store)
             {
                 var probe = DataJob.Prepare(document, quantity, copies, prompts, starts, context.Clock, dataOptions, reserve: false);
                 var resolved = JobPreparation.ResolveQuantity(document, settings, quantity, copies,
@@ -759,13 +780,24 @@ internal static class LabelCommand
             return CommandLine.ExitError;
         }
         byte[] data;
+        Core.Zpl.ZplTemplateResult? template = null;
         try
         {
-            // Derselbe Erzeuger wie im Druckdienst; seine Fehler kommen hier einzeln (ZplException.Errors)
-            // B17: in der Druckersprache des Etiketts (ZPL, EPL2, CPCL, TSPL, DPL, SBPL; Raster als PDF)
-            // Spezifikation 0.3 §7 C1 Nr. 8: --druckersprache wählt die Sprache der Ausgabe
-            var language = options.LanguageOverride;
-            data = Task.Run(() => Core.Printing.Languages.PrinterLanguages.ConvertJobBytes(job, engine, ZplWriter.MaxJobBytes, ct, language), ct).GetAwaiter().GetResult();
+            // 1.5: ZPL-Vorlage mit Feldern (Store mit Zuordnung) – nur in ZPL
+            if (options.Template)
+            {
+                if (options.LanguageOverride is { } other && Core.Zpl.ZplTemplate.Refusal(other) is { } refusal) throw ZplException.General(refusal);
+                template = Task.Run(() => Core.Zpl.ZplTemplate.Write(job, engine, null, ct), ct).GetAwaiter().GetResult();
+                data = template.Bytes;
+            }
+            else
+            {
+                // Derselbe Erzeuger wie im Druckdienst; seine Fehler kommen hier einzeln (ZplException.Errors)
+                // B17: in der Druckersprache des Etiketts (ZPL, EPL2, CPCL, TSPL, DPL, SBPL; Raster als PDF)
+                // Spezifikation 0.3 §7 C1 Nr. 8: --druckersprache wählt die Sprache der Ausgabe
+                var language = options.LanguageOverride;
+                data = Task.Run(() => Core.Printing.Languages.PrinterLanguages.ConvertJobBytes(job, engine, ZplWriter.MaxJobBytes, ct, language), ct).GetAwaiter().GetResult();
+            }
         }
         catch (ZplException ex)
         {
@@ -784,6 +816,8 @@ internal static class LabelCommand
             return CommandLine.ExitError;
         }
         ct.ThrowIfCancellationRequested();
+        // 1.5: was die Vorlage nicht als Feld abbildet, als Hinweis auf stderr (auch bei „-“)
+        foreach (var note in template?.Notes ?? []) context.Error.WriteLine(Format(CliStrings.Cli_Note, note));
 
         if (options.OutputPath is null)
         {
@@ -813,7 +847,9 @@ internal static class LabelCommand
             WriteError(context, ex.Message);
             return CommandLine.ExitError;
         }
-        context.Output.WriteLine(ConvertedMessage(job.Quantity * job.Copies, options.OutputPath, options.LanguageOverride ?? Core.Printing.Languages.PrinterLanguages.Resolve(document, null)));
+        context.Output.WriteLine(template is not null
+            ? Format(ExportStrings.Export_Template_Saved, template.Fields.Count, options.OutputPath)
+            : ConvertedMessage(job.Quantity * job.Copies, options.OutputPath, options.LanguageOverride ?? Core.Printing.Languages.PrinterLanguages.Resolve(document, null)));
         return CommandLine.ExitOk;
     }
 
