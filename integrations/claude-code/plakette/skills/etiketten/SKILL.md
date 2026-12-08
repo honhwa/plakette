@@ -1,7 +1,7 @@
 ---
 name: etiketten
 description: "Design, change, check, preview and save label files of Plakette (.plakette) for label printers (ZPL, EPL2, cab JScript, Brother QL, Brother P-touch and others) through the Plakette MCP tools, or the Plakette command line with --json when the tools are not set up. Explains the label model (mm, origin top left), label_edit operations, check codes and the safety rules."
-when_to_use: "Use when the user asks to create, edit, convert, import, check, preview, export or print a label, a .plakette file, a ZPL/.prn file or a ZebraDesigner or NiceLabel label (.nlbl, .lbl), or mentions Plakette, label stock, barcodes on labels or a label printer."
+when_to_use: "Use when the user asks to create, edit, convert, import, check, preview, export or print a label, a .plakette file, a ZPL/.prn file or printer code, or mentions Plakette, label stock, barcodes on labels or a label printer."
 ---
 <!-- SPDX-License-Identifier: MIT -->
 
@@ -68,7 +68,7 @@ are not sure about.
 
 1. `plakette_status` – what is allowed (operator mode, `ai.*` settings, folders for writing).
 2. Get a document ID: `label_new` (size or `stockId` from `stock_search`, optionally `printerId` from `printer_list`),
-   `label_open` (`.plakette`), `label_import` (printer code: ZPL `.zpl`, EPL2 `.epl`, CPCL `.cpcl`, TSPL `.tspl`, DPL `.dpl`, SBPL `.sbpl`, cab JScript `.jscript`, also `.prn`/`.txt`; Brother raster data `.bin`; images; ZebraDesigner/NiceLabel files) or
+   `label_open` (`.plakette`), `label_import` (printer code: ZPL `.zpl`, EPL2 `.epl`, CPCL `.cpcl`, TSPL `.tspl`, DPL `.dpl`, SBPL `.sbpl`, cab JScript `.jscript`, also `.prn`/`.txt`; Brother raster data `.bin`; images) or
    `library_open` (read-only template; find it with `library_list`). Keep the ID (`doc_…`).
 3. `label_get` with view `outline` – items with IDs, positions and bounds in mm. Other views: `items` (with `itemIds`),
    `setup`, `data`, `assets`, `full`. Long results come in pages: pass `nextCursor` as `cursor`.
@@ -176,7 +176,7 @@ with `status`, `messages` (fixed `code`) and `result`:
 - `check <file.plakette> --json` – data and label check (`--var Name=Value`, `--strict`);
 - `render <file.plakette> <image.png>` – the print image (1 bit) to look at;
 - `convert <file.plakette> <output> [--printer-language epl2|tspl|jscript|…] --json` – printer code into a file;
-- `import <file> <target.plakette> --json` – printer code (ZPL, EPL2, CPCL, TSPL, DPL, SBPL, cab JScript), Brother raster data, images or ZebraDesigner/NiceLabel to `.plakette` (`--report`);
+- `import <file> <target.plakette> --json` – printer code (ZPL, EPL2, CPCL, TSPL, DPL, SBPL, cab JScript), Brother raster data or images to `.plakette` (`--report`);
 - `library list|search|history|get … --json` – template library (read; never approve, roll back or delete);
 - `export <file> <output.pdf|.png|.svg>` – PDF, PNG or SVG; no JSON output: exit code 0 and the message on stdout
   show success.

@@ -99,11 +99,9 @@ plugin or way 1, not both – otherwise two Plakette servers run side by side.
 - After you switch on printing (`ai.allowPrint`), reconnect the server (`/mcp`, *Reconnect*), because the printing tools
   are listed only when the server starts. The live tools need no reconnect.
 - Any other MCP client that starts stdio servers works the same: command = the program, arguments = `["mcp"]`.
-- **Passwords** of ZebraDesigner 3/NiceLabel files: open such a file once in the Plakette app and let it remember the
-  password (protected secret store); the server uses it. `PLAKETTE_NLBL_PASSWORD_FILE` and `PLAKETTE_NLBL_PASSWORD` in
-  the environment of the server process work too, but the server inherits the environment of Claude Code, whose shell
-  tool can then read them as well. **Never write a password into `.mcp.json`** – the file is plain text and often shared
-  in a repository.
+- **Passwords:** an import module that needs a secret value gets only the values stored in the Plakette app (*Settings ›
+  Secret values*, protected secret store); the server uses them. **Never write a password into `.mcp.json`** – the file
+  is plain text and often shared in a repository.
 
 ### Protocol
 
@@ -145,7 +143,7 @@ OW = `openWorldHint`; all four and a title are set on every tool.
 | `printer_list` | `cursor` | ID, name, language, profile, dpi, kind, default, blocked by policy, remembered loaded labels `loadedMedia` (no addresses) | yes | no | yes | no | |
 | `label_new` | `stockId` or `widthMm`, `heightMm`, `dpi`; `printerId`, `description`, `testLabel` | `{document, revision, outline}` | no | no | no | no | an operator mode that allows editing |
 | `label_open` | `path`, `label` | `{document, protected, readOnly, outline, issues}` | yes | no | no | no | path rules |
-| `label_import` | `path`, `format` (`auto`, `zpl`, `epl2`, `cpcl`, `tspl`, `dpl`, `sbpl`, `jscript`, `brotherRaster`, `image`, `nicelabel`) | `{document, report, outline}` | yes | no | no | no | password only from the secret store or the environment |
+| `label_import` | `path`, `format` (`auto`, `zpl`, `epl2`, `cpcl`, `tspl`, `dpl`, `sbpl`, `jscript`, `brotherRaster`, `image`) | `{document, report, outline}` | yes | no | no | no | secret values only from the secret store |
 | `label_get` | `document`/`path`, `view` (`outline`, `full`, `items`, `setup`, `data`, `assets`), `itemIds`, `label`, `page`, `cursor` | the file format, redacted, plus `nextCursor` | yes | no | yes | no | up to 200,000 characters per page |
 | `label_edit` | `document` (also `live`), `operations`, `expectedRevision`, `description`, `dryRun` | `{revision, created, changed, deleted, issues, dryRun}` | no | no | no | no | an operator mode that allows editing |
 | `label_undo` | `document`, `steps` (1 … 50) | `{revision, undone}` | no | no | no | no | |
@@ -210,8 +208,8 @@ language of the user interface. Errors of the protocol (unknown tool, broken req
 `plakette://catalog/stocks` (label stock) and `plakette://samples/{name}` (sample labels).
 
 **Prompts** (names in German, like the command line; texts in English): `etikett_entwerfen` {beschreibung, breiteMm,
-hoeheMm, drucker?} designs a label, `etikett_pruefen` {pfad} checks one, `nicelabel_umstellen` {ordner} converts a folder
-of ZebraDesigner/NiceLabel labels, `zpl_uebernehmen` {datei} takes over a ZPL file (or EPL2, CPCL, TSPL, DPL, SBPL, cab JScript printer code),
+hoeheMm, drucker?} designs a label, `etikett_pruefen` {pfad} checks one, `zpl_uebernehmen` {datei} takes over a ZPL file
+(or EPL2, CPCL, TSPL, DPL, SBPL, cab JScript printer code),
 `plakette_einrichten` {} sets Plakette up ([Printer setup](#printer-setup)).
 
 **Server instructions** (sent to the assistant when it connects; English, at most 4,096 characters): what the tools are
@@ -520,5 +518,5 @@ usual ways to call the print command of the command line:
   real limit: where printing must be impossible, use the operator mode, a policy or *Allowed printers*
   (`AllowedPrinters`), which also apply to the command line ([Security](#security)).
 - An organisation puts such rules into Claude Code's managed settings, where users cannot change them.
-- **Passwords:** never put `PLAKETTE_NLBL_PASSWORD` or a password file path into `.mcp.json` or `env` of a server
-  entry; let the Plakette app remember the password instead ([Setup](#setup)).
+- **Passwords:** never put a password or a password file path into `.mcp.json` or `env` of a server entry; store
+  secret values in the Plakette app instead ([Setup](#setup)).

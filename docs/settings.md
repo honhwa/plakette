@@ -185,7 +185,7 @@ Passwords and keys that import modules or data sources need (for example a datab
 | Linux | the Secret Service of the session (GNOME Keyring, KWallet …) via `secret-tool` | keyring; the file only lists the names |
 | Linux without keyring | `~/.config/plakette/geheimnisse.json`, readable only by you (0600) | file permissions only – the page says so; a policy (`AllowUnprotectedSecrets: false`) keeps them in memory only instead |
 
-On the page, *Set or override a value* takes the area (data sources or an installed module), the key and the value. The field only writes: the value is never shown again, also not after saving; *Remove* deletes it. Secret values never appear in `einstellungen.json`, in labels, logs or messages. The group *Password for ZebraDesigner 3 / NiceLabel files* changes or deletes the password that Plakette remembered when such a file was opened (import `nicelabel`, key `zipPassword`; see [import-nicelabel.md](import-nicelabel.md#password)). A value that cannot be decrypted any more (another user account, a locked keyring) counts as not set.
+On the page, *Set or override a value* takes the area (data sources or an installed module), the key and the value. The field only writes: the value is never shown again, also not after saving; *Remove* deletes it. Secret values never appear in `einstellungen.json`, in labels, logs or messages. A value that cannot be decrypted any more (another user account, a locked keyring) counts as not set.
 
 ## Library and operation
 

@@ -38,7 +38,7 @@ dotnet test Plakette.sln -c Release
 dotnet test tests/Plakette.Tests -c Release -f net10.0      # Linux, macOS
 ```
 
-The xUnit project `tests/Plakette.Tests` has about 1,600 test cases per target framework. `tests/Plakette.Import.Sample` is a small optional module that the tests load like a real import module (it is never shipped). `tests/Plakette.Import.NiceLabel.Tests` (xunit.v3) tests the built-in import of ZebraDesigner 3/NiceLabel files with containers it builds itself (own test password); tests with original labels run only when `PLAKETTE_NLBL_SAMPLES` and `PLAKETTE_NLBL_PASSWORD_FILE` are set (see [import-nicelabel.md](import-nicelabel.md#for-developers)). Tests that need something the machine may not have **skip themselves** with a reason instead of failing – check the skipped count before you trust a green run:
+The xUnit project `tests/Plakette.Tests` has about 1,600 test cases per target framework. `tests/Plakette.Import.Sample` is a small optional module that the tests load like a real import module (it is never shipped). Tests that need something the machine may not have **skip themselves** with a reason instead of failing – check the skipped count before you trust a green run:
 
 | Attribute | Runs only … | Skipped … |
 |---|---|---|

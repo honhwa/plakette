@@ -118,7 +118,7 @@
   </tr>
   <tr>
     <td valign="top"><b>Production and automation</b><br>A hash-chained print log with reprints and reasons, approvals, read-only operator mode, hotfolders, job files and a local print API for other programs</td>
-    <td valign="top"><b>Import</b><br>ZPL files, captured print jobs and print files in EPL2, CPCL, TSPL, DPL, SBPL and cab JScript become editable labels; Brother QL/P-touch raster data and images become labels with the picture; labels of ZebraDesigner 3 and NiceLabel (<code>.nlbl</code>, <code>.nsln</code>, <code>.lbl</code> …) are imported with a report of what was taken over. <a href="docs/import-nicelabel.md">Import →</a></td>
+    <td valign="top"><b>Import</b><br>ZPL files, captured print jobs and print files in EPL2, CPCL, TSPL, DPL, SBPL and cab JScript become editable labels; Brother QL/P-touch raster data and images become labels with the picture; labels of other label programs come over through print to file or capture, with a report of what was taken over. <a href="docs/migration.md">Moving labels →</a></td>
   </tr>
   <tr>
     <td valign="top"><b>AI assistants</b><br>Claude Code and other MCP clients design, check, preview and save labels through <code>Plakette.exe mcp</code> – also live in the running app after you agree there. <a href="docs/ai.md">AI assistants →</a></td>
@@ -251,7 +251,7 @@ Invalid content – a wrong check digit, a letter in an EAN, a lowercase letter 
   </tr>
   <tr>
     <td valign="top"><a href="docs/export.md"><b>Export and exchange</b></a><br><sub>PDF, PNG and SVG, the data model and print values for other programs</sub></td>
-    <td valign="top"><a href="docs/import-nicelabel.md"><b>Importing ZebraDesigner 3 / NiceLabel labels</b></a><br><sub>What is read from <code>.nlbl</code>, <code>.nsln</code>, <code>.slnx</code>, <code>.lbl</code> and <code>.xff</code>, how it maps to Plakette, the password prompt, the command line and the limits</sub></td>
+    <td valign="top"><a href="docs/migration.md"><b>Moving labels from another program</b></a><br><sub>Print the old labels into a ZPL file or capture the print job and import it with a report; as a fallback, rebuild a label on a PDF or picture of it</sub></td>
   </tr>
   <tr>
     <td valign="top"><a href="docs/symbols.md"><b>Symbols</b></a><br><sub>The symbol library in the designer: categories, search in five languages, white on black, sizes</sub></td>

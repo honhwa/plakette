@@ -73,8 +73,9 @@ User: *"Convert altes-etikett.zpl into a Plakette label."*
 3. `label_save` `{"document": "doc_…", "path": "…/altes-etikett.plakette"}`.
 4. Tell the user what the report says was approximated or missing.
 
-For a folder of ZebraDesigner/NiceLabel files use the prompt `nicelabel_umstellen` or the command line
-`Plakette.exe import <folder> <target folder> --report --json`.
+For a folder of print files use the command line `Plakette.exe import <folder> <target folder> --report --json`. Labels
+of another label program: print them there into a ZPL file first (print to file with a ZPL printer driver) and import
+that file.
 
 ## 4. Print – only on request
 
