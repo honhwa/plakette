@@ -2,7 +2,7 @@
 
 # Command line
 
-The same `Plakette.exe` that opens the window also prints labels without one: `print` sends a label to a printer, `convert` writes its ZPL to a file or to stdout, `export` writes it as PDF, PNG or SVG. All end with an exit code – for scripts, scheduled tasks and other programs. Messages follow the interface language (English, German, Spanish, French or Chinese – the system language, the setting *Language*, or `PLAKETTE_LANGUAGE`). On Linux the command is `plakette`, on macOS `/Applications/Plakette.app/Contents/MacOS/Plakette` – see [Linux and macOS](#linux-and-macos).
+The same `Plakette.exe` that opens the window also prints labels without one: `print` sends a label to a printer, `convert` writes its ZPL to a file or to stdout (or, with `--template`, a ZPL template with fields), `export` writes it as PDF, PNG or SVG. All end with an exit code – for scripts, scheduled tasks and other programs. Messages follow the interface language (English, German, Spanish, French or Chinese – the system language, the setting *Language*, or `PLAKETTE_LANGUAGE`). On Linux the command is `plakette`, on macOS `/Applications/Plakette.app/Contents/MacOS/Plakette` – see [Linux and macOS](#linux-and-macos).
 
 **Contents:** [Overview](#overview) · [print](#print) · [convert](#convert) · [Printer language override](#printer-language-override) · [export](#export) · [store and reprint](#store-and-reprint) · [fonts and load-font](#fonts-and-load-font) · [import and capture](#import-and-capture) · [Library and operation](#library-and-operation) · [Options](#options) · [status](#status) · [Device search output](#device-search-output) · [Inputs and counters](#inputs-and-counters) · [Databases](#databases) · [Checks and messages](#checks-and-messages) · [check and catalog](#check-and-catalog) · [Exit codes](#exit-codes) · [Waiting for the end](#waiting-for-the-end) · [Examples](#examples) · [Encoding](#encoding) · [Linux and macOS](#linux-and-macos) · [Production and automation](#production-and-automation) · [MCP server](#mcp-server) · [Start switches](#start-switches)
 
@@ -13,6 +13,7 @@ Plakette.exe                                    start the window
 Plakette.exe <file.plakette>                    open a label in the window
 Plakette.exe print <file.plakette> [target] [options]
 Plakette.exe convert <file.plakette> <output.zpl | .png | .pdf | .svg | -> [options]
+Plakette.exe convert <file.plakette> <template.zpl | -> --template [options]   ZPL template with fields (^DF, ^FN)
 Plakette.exe export <file> <output.pdf | .png | .svg | -> [options]
 Plakette.exe store <file.plakette> --name <NAME> [--storage R|E|B] [target] [--verify] [options]
 Plakette.exe reprint <id> --reason "<text>" [--printer <name>] [--no-status-check]
@@ -83,6 +84,12 @@ Writes the ZPL of the whole job – the same bytes a printer would get – into 
 - **File:** written atomically (a temporary file next to it, then replaced); an existing file is replaced. The folder must exist. Success: *3 label(s) saved as ZPL to “…”.*
 - **`-`:** only the ZPL goes to stdout, UTF-8 without byte order mark and without a success message; errors still go to stderr.
 - **`.png`, `.pdf`, `.svg`** (or `--png`, `--pdf`, `--svg`): the print image, like [`render`](#library-and-operation). A label with the printer language *Raster* converted to `.pdf` gets its raster print output instead (sheets and back sides as printed); every other label goes through the PDF exporter.
+- **`--template`** (`--vorlage`): a [ZPL template with fields](export.md#zpl-template-with-fields) instead of the print data – the label as a stored format (`^DF` … `^XZ`) with a field `^FN` for every object that shows data, the variable of each field and a recall example as `^FX` comments at the top. It is the same format as `--store`, so `--store <name>` (`--speichern`) sets the name of the format (default: from the label, e.g. `R:SHIPPING.ZPL`) and `--storage R|E|B` (`--speicherort`) its memory; `--recall` with `--template` is a usage error. One label with the values of the preview (`--var`, `--start` and `--values` set them; required inputs are not checked). What does not become a plain field (text mixed with values, data in printer form, objects sent as a graphic, counters, dates, functions and database fields the sending system has to supply) is listed as a note on stderr; the run still succeeds. Only for labels in ZPL: a label in another printer language, or `--printer-language` with another language, ends with exit code 3. Success: *ZPL template with 3 fields saved: …*. Writing the file is not storing in a printer, so the setting `devices.allowStore` does not apply.
+
+```bat
+Plakette.exe convert shipping.plakette shipping-template.zpl --template
+Plakette.exe umwandeln versand.plakette versand-vorlage.zpl --vorlage --speichern VERSAND --speicherort E
+```
 
 ## Printer language override
 
@@ -214,6 +221,7 @@ With `--json` a command writes exactly one JSON object to stdout and nothing to 
 | `--store <name>` (`--speichern`) | store the label in the printer (`^DF`) instead of printing | – | `print`, `convert` |
 | `--recall <name>`, `--stored <name>` (`--abrufen`, `--gespeichert`) | recall the stored format (`^XF`) and send only the values | – | `print`, `convert` |
 | `--storage R\|E\|B` (`--speicherort`) | printer memory for store/recall | from the label, else R | `print`, `convert` |
+| `--template` (`--vorlage`) | write a [ZPL template with fields](export.md#zpl-template-with-fields) (`^DF` with `^FN` and the names of the fields as `^FX` comments) instead of the print data | – | `convert` |
 | `--darkness <n>`, `--speed <n>`, `--print-mode <mode>` (`--schwaerzung`, `--geschwindigkeit`, `--druckmodus`) | printer settings for this job only; modes `tear-off`, `peel-off`, `cutter`, `delayed-cut`, `rewind`, `applicator`, `kiosk` (German names and the `^MM` letters work too) | the label's | `print`, `convert` |
 | `--label <n>\|all` (`--etikett`) | label n of the file (from 1) or all labels one after another | 1 | `print`, `convert` |
 | `--append` (`--anhaengen`) | write to the file by appending | replace | `print --file`, `convert` |

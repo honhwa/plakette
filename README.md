@@ -122,7 +122,7 @@
   </tr>
   <tr>
     <td valign="top"><b>AI assistants</b><br>Claude Code and other MCP clients design, check, preview and save labels through <code>Plakette.exe mcp</code> – also live in the running app after you agree there. <a href="docs/ai.md">AI assistants →</a></td>
-    <td valign="top"><b>Open file format</b><br><code>.plakette</code> is indented UTF-8 JSON in millimetres with a published schema – readable, diffable; export to PDF, PNG and SVG. <a href="docs/file-format.md">File format →</a></td>
+    <td valign="top"><b>Open file format</b><br><code>.plakette</code> is an open JSON format – indented UTF-8 in millimetres with a published schema, readable, diffable. <i>Save as</i> also writes PDF, PNG and SVG, print data, and a ZPL template with fields (<code>^DF</code>/<code>^FN</code>) that ERP systems recall with <code>^XF</code> – as exports; the label itself stays a <code>.plakette</code>. <a href="docs/file-format.md">File format →</a> · <a href="docs/export.md#zpl-template-with-fields">ZPL template →</a></td>
   </tr>
 </table>
 
@@ -250,7 +250,7 @@ Invalid content – a wrong check digit, a letter in an EAN, a lowercase letter 
     <td valign="top"><a href="docs/file-format.md"><b>File format</b></a><br><sub>The <code>.plakette</code> JSON: structure, every field with unit, range and default, variables, placeholders, versions, the JSON schema</sub></td>
   </tr>
   <tr>
-    <td valign="top"><a href="docs/export.md"><b>Export and exchange</b></a><br><sub>PDF, PNG and SVG, the data model and print values for other programs</sub></td>
+    <td valign="top"><a href="docs/export.md"><b>Export and exchange</b></a><br><sub>PDF, PNG and SVG, the ZPL template with fields, the data model and print values for other programs</sub></td>
     <td valign="top"><a href="docs/migration.md"><b>Moving labels from another program</b></a><br><sub>Print the old labels into a ZPL file or capture the print job and import it with a report; as a fallback, rebuild a label on a PDF or picture of it</sub></td>
   </tr>
   <tr>

@@ -2,9 +2,9 @@
 
 # Export and exchange
 
-Plakette exports a label as **PDF**, **PNG** or **SVG** – from the designer, from the page *Print* and with the command `export` – and exchanges its **data model** (variables and functions) and **print values** with files. Every export is drawn by the same code as the preview and the print: what you see is what you get. Draft layers, tracing images and objects that are not printable are never exported. An object with an error (invalid barcode content, missing image, *not shown in this version yet*) stops the export with a message; nothing is left out silently, and no half-written file is left behind.
+Plakette exports a label as **PDF**, **PNG** or **SVG** – from the designer, from the page *Print* and with the command `export` –, as a **ZPL template with fields** for ERP systems – from *Save as* and with `convert --template` – and exchanges its **data model** (variables and functions) and **print values** with files. Every export is drawn by the same code as the preview and the print: what you see is what you get. Draft layers, tracing images and objects that are not printable are never exported. An object with an error (invalid barcode content, missing image, *not shown in this version yet*) stops the export with a message; nothing is left out silently, and no half-written file is left behind.
 
-**Contents:** [Formats](#formats) · [PDF options](#pdf-options) · [In the app](#in-the-app) · [Command line](#command-line) · [Data model](#data-model) · [Print values](#print-values) · [For developers](#for-developers)
+**Contents:** [Formats](#formats) · [PDF options](#pdf-options) · [In the app](#in-the-app) · [Command line](#command-line) · [ZPL template with fields](#zpl-template-with-fields) · [Data model](#data-model) · [Print values](#print-values) · [For developers](#for-developers)
 
 ## Formats
 
@@ -35,6 +35,7 @@ Labels fill the sheet row by row (or column by column) from the start corner of 
 
 ## In the app
 
+- **Designer › *Export* › *Save as …*** (also <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>S</kbd> and the command palette) offers next to *Plakette – open JSON format (\*.plakette)* the exports *ZPL template with fields*, *Print data* in the printer language of the label, *PDF document*, *SVG graphic* and *PNG image* – with the values of the preview and the default options. The open label keeps its file name and its *changed* mark; the message bar says what the file does not contain. See [Using the app › Save as](usage.md#save-as).
 - **Designer › *Export*** (command bar, <kbd>Ctrl</kbd>+<kbd>E</kbd>, command palette): *As PDF document …*, *As PNG image (print raster) …*, *As SVG graphic …* export the label shown in the designer with the values of the preview (default values, start values, the current time) and the default options; ***Export …*** opens the dialog with every option above, including *All labels of the file*. The last choice is kept until the app closes.
 - **Designer › *Export* › *Copy as picture*** puts the print raster of the label as a PNG picture (and as a system bitmap) on the clipboard, for e-mails, documents or tickets.
 - **Print › *Save as PDF …*** writes the **whole job** as PDF – quantity, copies, inputs, counters and records exactly as they would be printed; no printer is needed. Like printing, it advances global counters and stores remembered values (it *redirects the print to PDF*).
@@ -72,6 +73,50 @@ Plakette.exe export shipping.plakette label.png --dpi 300 --var Customer=Meier
 Plakette.exe exportieren regal.plakette - --format svg > regal.svg
 ```
 
+## ZPL template with fields
+
+*Save as …* › *ZPL template with fields (\*.zpl)* in the designer and [`convert --template`](command-line.md#convert) write the label as a **stored ZPL format**: `^XA`, `^DF<memory>:<NAME>.ZPL^FS`, the label with a field number (`^FN`) in place of the data of every object that shows data, `^XZ`. Sent to a printer once, it stays there; an ERP or warehouse system then prints a label by recalling it with `^XF` and sending only the values of the fields (`^FN1^FD…^FS`). It is exactly the format of *Store in printer* (page *Print*) and of the command `store` – the same memory, name and field numbers –, so the *Recall from the printer* of Plakette fills it as well. The memory and name come from the label's *Store in printer* settings, otherwise `R:` and the name of the label in capitals; `convert` sets them with `--store <name>` and `--storage R|E|B`.
+
+At the top, right after `^CI28` (UTF-8), comments (`^FX`) say what each field is:
+
+- `^FX plakette-template 1` marks a template written by Plakette.
+- `^FX FN<n> = <name>` for every field: the variable whose value the field takes. An object that mixes text and values (`Nr. {Serial}`) takes its whole text in one field; its line names the object and shows the content in brackets.
+- A line that explains the recall, then a commented recall with the values of the preview. A ZPL comment cannot contain `^` or `~`, so the commands of the example are written without the caret – put a `^` in front of each of them; a value with `^` or `~` shows `?` there.
+
+The demo label (an EAN-13 with the prompt `Code`, a text `{Serial} · {Date}` with a counter and the date; the label has no name, so the format is `R:LABEL.ZPL`) gives, shortened:
+
+```text
+^XA
+^DFR:LABEL.ZPL^FS
+^CI28
+^FX plakette-template 1^FS
+^FX FN1 = Text_2 ({Serial} · {Date})^FS
+^FX FN11 = Code^FS
+^FX FN12 = Code^FS
+^FX FN13 = Code^FS
+^FX FN14 = Code^FS
+^FX ZPL template from Plakette: the stored format R:LABEL.ZPL. Recall it with XF and send the value of each field with FN, for example (put a caret before each command):^FS
+^FX XA XFR:LABEL.ZPL FS FN1 FD0001 · 08.12.2026 FS FN11 FD400638133393 FS FN12 FD4 FS FN13 FD006381 FS FN14 FD333931 FS PQ1 XZ^FS
+^PW800
+^LL400
+…
+^FO32,160
+^A0N,24,24
+^FN1^FS
+^FO54,204
+^BY2,3.0,64
+^BEN,64,N,N
+^FN11^FS
+…
+^XZ
+```
+
+**Field numbers.** As with *Store in printer*, every object that shows data gets ten numbers (1, 11, 21 … in the order of the objects): a text one field, a barcode one field for its bars and more for the parts of its human-readable line. A variable used by several objects has several fields with the same name. A field takes the data **as Plakette writes it for the printer** – an EAN-13 with 12 digits (the printer adds the check digit), a Code 128 with its code-set switches, an object with text and values its whole text; the example shows the form for each field.
+
+**Before saving** Plakette lists what does not become a plain field and asks whether to save anyway: objects whose content mixes text and values, fields that expect the data in printer form, objects with data sent as a graphic (they keep the value of the preview), values the printer does not calculate (counters other than printer counters, date and time, functions and formulas, database fields – the sending system supplies them, already formatted), further labels of the file (only the label shown is in the template) and forms. `convert --template` writes the same list as notes to stderr. The template is offered only for labels in ZPL (not for EPL2, CPCL, TSPL … or raster through the driver, and not when the whole label is sent as a graphic); labels that *Store in printer* refuses (objects with conditions, several labels per page, variable length, batches, double-sided printing) are refused with the same message.
+
+**Reading it back.** Opened in Plakette (*Open* or *Import printer data*), the stored format becomes a label. With the comments of Plakette, the variables get their names back – `Code` instead of `FN11` –, the fields of the same variable become one variable, and the comments do not go into the label's comments; the import report says *ZPL template of Plakette: the names of the variables come from its comments (^FX)*. Files without these comments (other programs, *Store in printer*) keep the names `FN1`, `FN2` … as before. The kind and the default values of the variables are not part of the template: they come back as prompts without a value.
+
 ## Data model
 
 **Export** writes variables and functions as open JSON (`.plakette-data`, the marker `"plaketteDataSources": 1`, each entry in the same form as in a `.plakette` file, schema [`docs/schema/plakette-data-1.schema.json`](schema/plakette-data-1.schema.json)). Everything of a variable is kept: name, description, type and data type, default/start value, prompt, required, rules (allowed characters, lengths, minimum/maximum), formats, prefix/suffix, padding, multi-line, pick list, counter step/repetition/rollover/printer counter. *Export data sources without references* exports only data sources that do not refer to another data source of the label (placeholders, formulas, reset and link fields) and reports the others with their references.
@@ -98,4 +143,4 @@ Names are not case-sensitive; the last value of a name counts. A value goes to t
 
 ## For developers
 
-The exporters implement `ILabelExporter` (`Plakette.Core.Extensibility`); the built-in ones are `PdfExporter`, `PngExporter` and `SvgExporter` in `Plakette.Core.Export`, registered at start-up with `LabelExport.Register`. `ExportOptions.Labels` passes several labels (one entry per page or file), `ExportOptions.Settings` the keys of `ExportKeys`; unknown keys and invalid values are errors, keys a format does not use are warnings. `LabelExport.WriteFiles` writes one file (PDF) or one file per label, atomically. `PrintValues` and `DataModelExchange` are the readers and writers of the exchange files.
+The ZPL template is written by `ZplTemplate` (`Plakette.Core.Zpl`) through the store of `ZplWriter` – `ZplTemplate.Write` for a print job, `WritePreview` with the values of the preview; `ZplTemplateResult` holds the bytes, the fields and the notes. The exporters implement `ILabelExporter` (`Plakette.Core.Extensibility`); the built-in ones are `PdfExporter`, `PngExporter` and `SvgExporter` in `Plakette.Core.Export`, registered at start-up with `LabelExport.Register`. `ExportOptions.Labels` passes several labels (one entry per page or file), `ExportOptions.Settings` the keys of `ExportKeys`; unknown keys and invalid values are errors, keys a format does not use are warnings. `LabelExport.WriteFiles` writes one file (PDF) or one file per label, atomically. `PrintValues` and `DataModelExchange` are the readers and writers of the exchange files.

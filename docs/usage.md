@@ -54,10 +54,10 @@ On macOS the command key <kbd>⌘</kbd> takes the place of <kbd>Ctrl</kbd> for e
 | <kbd>Ctrl</kbd>+<kbd>N</kbd> | <kbd>⌘</kbd>+<kbd>N</kbd> | everywhere | New label in the current tab (asks first if there are unsaved changes), then the *Designer* |
 | <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>N</kbd> | <kbd>⌘</kbd>+<kbd>⇧</kbd>+<kbd>N</kbd> | everywhere | New label in a new tab (the current tab stays open) |
 | <kbd>Ctrl</kbd>+<kbd>L</kbd> | <kbd>⌘</kbd>+<kbd>L</kbd> | everywhere | New label with the wizard (printer, page size, label catalog, layout, dimensions, style); *Cancel* or <kbd>Esc</kbd> in the wizard leaves the open label as it was |
-| <kbd>Ctrl</kbd>+<kbd>O</kbd> | <kbd>⌘</kbd>+<kbd>O</kbd> | everywhere | Open a `.plakette` file in the current tab, then the *Designer* |
+| <kbd>Ctrl</kbd>+<kbd>O</kbd> | <kbd>⌘</kbd>+<kbd>O</kbd> | everywhere | Open a `.plakette` file (*Plakette – open JSON format* in the dialog) in the current tab, then the *Designer* |
 | <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>O</kbd> | <kbd>⌘</kbd>+<kbd>⇧</kbd>+<kbd>O</kbd> | everywhere | Open a file in a new tab (a file that is already open switches to its tab) |
 | <kbd>Ctrl</kbd>+<kbd>S</kbd> | <kbd>⌘</kbd>+<kbd>S</kbd> | everywhere | Save (a new label asks for the file name) |
-| <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>S</kbd> | <kbd>⌘</kbd>+<kbd>⇧</kbd>+<kbd>S</kbd> | everywhere | Save as |
+| <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>S</kbd> | <kbd>⌘</kbd>+<kbd>⇧</kbd>+<kbd>S</kbd> | everywhere | Save as – as `.plakette` (open JSON format) or as an export: ZPL template with fields, print data, PDF, SVG, PNG (see [Save as](#save-as)) |
 | <kbd>Ctrl</kbd>+<kbd>P</kbd> | <kbd>⌘</kbd>+<kbd>P</kbd> | everywhere | Go to the page *Print* |
 | <kbd>Ctrl</kbd>+<kbd>K</kbd> | <kbd>⌘</kbd>+<kbd>K</kbd> | *Designer* | Command palette: type part of a command name, <kbd>Enter</kbd> runs it |
 | <kbd>Ctrl</kbd>+<kbd>W</kbd>, <kbd>Ctrl</kbd>+<kbd>F4</kbd> | <kbd>⌘</kbd>+<kbd>W</kbd>, <kbd>⌘</kbd>+<kbd>F4</kbd> | everywhere | Close the current tab (asks first if there are unsaved changes) |
@@ -167,7 +167,7 @@ Below the work surface, the **page bar** switches between the pages of the label
 
 ### Command bar
 
-From left to right: *New label*, *Open label*, *Save label*, ***Export*** (*As PDF document …*, *As PNG image (print raster) …*, *As SVG graphic …*, *Export …* with all options, *Copy as picture* – see [Export and exchange](export.md)); *Undo* and *Redo*, each with a list of the steps (choosing the third entry undoes three steps); *Cut*, *Copy*, *Paste*, *Format painter*; ***Insert*** (*Text*, *Barcode*, *Line*, *Rectangle*, *Ellipse*, *Image …*, *Linked picture …*, *Picture from clipboard*, then *Text field*, *Formatted text*, *Formatted text from clipboard*, *Text on arc*, *Table*, *Polygon*, *Arrow*, *Inverse area*, *Symbol*, *Tracing image …*, *RFID tag*, *NFC tag*); ***Align*** (*Left*, *Centre horizontally*, *Right*, *Top*, *Centre vertically*, *Bottom*, *Distribute horizontally*, *Distribute vertically* and the same *Relative to the label*); *Group*, *Ungroup*, *Bring forward*, *Send backward*, ***Arrange*** (*Bring to front*, *Bring forward*, *Send backward*, *Send to back*, *Lock*/*Unlock*, *Move to layer*); *Rotate by 90°*; *Duplicate*; *Delete*; ***Print*** (goes to the page *Print*). On the right: ***View*** (snapping, grid, object markers, frame selection, print area, pixel view, toolbox labels, *All objects*, *Rotate view*, *Remove all guides*, *Copy the whole label*), *Zoom out*, the zoom field (10 % to 3,000 %, any value can be typed) and *Zoom in*, *Whole label*. The bar always stays one line: in a narrow window the commands that do not fit move into the menu *More commands* (**…**), and ***Print*** always stays visible at the right end of the bar.
+From left to right: *New label*, *Open label*, *Save label*, ***Export*** (*Save as …* – see [Save as](#save-as) –, *As PDF document …*, *As PNG image (print raster) …*, *As SVG graphic …*, *Export …* with all options, *Copy as picture* – see [Export and exchange](export.md)); *Undo* and *Redo*, each with a list of the steps (choosing the third entry undoes three steps); *Cut*, *Copy*, *Paste*, *Format painter*; ***Insert*** (*Text*, *Barcode*, *Line*, *Rectangle*, *Ellipse*, *Image …*, *Linked picture …*, *Picture from clipboard*, then *Text field*, *Formatted text*, *Formatted text from clipboard*, *Text on arc*, *Table*, *Polygon*, *Arrow*, *Inverse area*, *Symbol*, *Tracing image …*, *RFID tag*, *NFC tag*); ***Align*** (*Left*, *Centre horizontally*, *Right*, *Top*, *Centre vertically*, *Bottom*, *Distribute horizontally*, *Distribute vertically* and the same *Relative to the label*); *Group*, *Ungroup*, *Bring forward*, *Send backward*, ***Arrange*** (*Bring to front*, *Bring forward*, *Send backward*, *Send to back*, *Lock*/*Unlock*, *Move to layer*); *Rotate by 90°*; *Duplicate*; *Delete*; ***Print*** (goes to the page *Print*). On the right: ***View*** (snapping, grid, object markers, frame selection, print area, pixel view, toolbox labels, *All objects*, *Rotate view*, *Remove all guides*, *Copy the whole label*), *Zoom out*, the zoom field (10 % to 3,000 %, any value can be typed) and *Zoom in*, *Whole label*. The bar always stays one line: in a narrow window the commands that do not fit move into the menu *More commands* (**…**), and ***Print*** always stays visible at the right end of the bar.
 
 - **Insert** puts the new object in the middle of the label, on the grid, with a name such as *Text 3*. *Image …* asks for a picture file of up to 64 MB in any supported format (PNG, JPEG, BMP, GIF, TIFF, WebP, ICO, PCX, PSD, TGA, PNM, JPEG 2000, fax, SVG, PDF, EMF/WMF on Windows) and embeds it in its original size (reduced to 80 % of the label if it is larger); *Linked picture …* links the file instead (relative to the label file when it lies in its folder); *Picture from clipboard* embeds a copied picture. *Tracing image …* asks for a picture file in any supported format and gets the width of the label. A new line, rectangle, ellipse, polygon or arrow takes over the line thickness, styles, colours and corner radius of the last object of the same kind on the label. *Formatted text from clipboard* creates a formatted text object from RTF (e.g. copied from a word processor) or plain text in the clipboard.
 - **Align** aligns one object to the label. Several objects are aligned to the outermost edge of all of them; *centre* uses the centre of the object selected first. <kbd>Ctrl</kbd>+click on an entry (or *Relative to the label*) always aligns to the label.
@@ -176,6 +176,21 @@ From left to right: *New label*, *Open label*, *Save label*, ***Export*** (*As P
 - **Duplicate** places the copy one grid step (at least 1 mm) to the right and down.
 - **Locked** objects stay where they are when you move, align, rotate or resize.
 - **Format painter**: select an object, press the brush, then click the objects that should get its style (font, line, fill, inverted …, but not position, size or content); <kbd>Esc</kbd> ends. The style stays available in other tabs.
+
+### Save as
+
+***Save as …*** (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>S</kbd>, the menu ***Export*** of the command bar, the command palette) offers these file types; the first one is preselected:
+
+| File type in the dialog | What is written |
+|---|---|
+| *Plakette – open JSON format (\*.plakette)* | The label file – everything: labels, variables, data sources, forms, settings. This is the only type that **saves** the label: the tab gets the new name and is no longer marked as changed. The format is open and documented: [File format](file-format.md) with its JSON schema. |
+| *ZPL template with fields (\*.zpl)* | The label as a stored ZPL format (`^DF` … `^XZ`) with a field (`^FN`) for every object that shows data – the way ERP systems recall templates with `^XF` and send the values for `^FN`. The comments at the top name the variable of every field and show a recall. Offered only for labels in ZPL. See [Export › ZPL template with fields](export.md#zpl-template-with-fields). |
+| *Print data ZPL (\*.zpl)* – or EPL2, CPCL, TSPL … | The print data in the printer language of the label with the values of the preview, the same bytes as *Save as ZPL …* on the page *Print* or `convert` for one label. Not offered for labels printed as raster through the driver. |
+| *PDF document (\*.pdf)*, *SVG graphic (\*.svg)*, *PNG image (\*.png)* | The label with the values of the preview and the default options – the same as the quick exports in *Export* (see [Export and exchange](export.md)). |
+
+Every type except `.plakette` is an **export**: the open label keeps its file name, its tab title and its *changed* mark, and the message bar says what the written file does not contain (for example *The file is a picture of the label with the preview values – without variables, data sources and settings.*) and that the label itself is not saved – to keep working on it, save it as `.plakette`. The type follows the extension you type when it is clear (`.pdf`, `.svg`, `.png`, `.plakette`); for `.zpl` the chosen type decides between template and print data. A file name without an extension gets the one of the chosen type, and nothing but a label is ever written into a `.plakette` file. *Save label* (<kbd>Ctrl</kbd>+<kbd>S</kbd>) always saves as `.plakette`; for a new label it asks for the name with the `.plakette` type only.
+
+Before a ZPL template is written, Plakette lists what does not become a plain field and asks whether to save anyway: objects whose content mixes text and values (the field takes the whole text), fields that expect the data in the form Plakette writes for the printer (for example the code sets of a Code 128 or the digits of an EAN-13 without the check digit), objects with data that are sent as a graphic (they keep the value of the preview), values the printer does not calculate (counters, date and time, functions, database fields – the sending system supplies them), further labels of the file (only the one shown is in the template) and forms.
 
 ### Toolbox
 
@@ -650,7 +665,7 @@ Changes apply and are saved immediately – there is no *Save* button. The **sea
 
 ## About
 
-Version, build and .NET version; publisher *ICT Baden GmbH* with *Website*; *License* (*MIT licence – © 2026 ICT Baden GmbH*) with *Show*; *Included components* (Avalonia, SkiaSharp, zxing-cpp with libzint) with *License texts*, which opens the licence texts of all bundled components; *Source code and questions* with a link to the repository; *Read me* and *Help* (the offline help); *Modules* – the installed import and export modules, the file types Plakette can open and modules that could not be loaded; *Updates* – *Check now* and, if there is a newer version, *Download*.
+Version, build and .NET version; publisher *ICT Baden GmbH* with *Website*; *License* (*MIT licence – © 2026 ICT Baden GmbH*) with *Show*; *Included components* (Avalonia, SkiaSharp, zxing-cpp with libzint) with *License texts*, which opens the licence texts of all bundled components; *Source code and questions* with a link to the repository; *File format* – the open JSON format `.plakette`, with a link to its description and JSON schema ([File format](file-format.md)); *Read me* and *Help* (the offline help); *Modules* – the installed import and export modules, the file types Plakette can open and modules that could not be loaded; *Updates* – *Check now* and, if there is a newer version, *Download*.
 
 ## Workflows
 
@@ -679,7 +694,7 @@ Scripts in labels of other programs are translated when importing, for simple VB
 
 ### Check the output without a printer
 
-Set up a *ZPL file* printer, or use *Save as ZPL …*: the `.zpl` file is exactly what a printer would get – see [ZPL output](zpl-output.md). A ZPL viewer shows it before it reaches a real printer.
+Set up a *ZPL file* printer, or use *Save as ZPL …* (or *Save as …* › *Print data ZPL* in the designer): the `.zpl` file is exactly what a printer would get – see [ZPL output](zpl-output.md). A ZPL viewer shows it before it reaches a real printer.
 
 ## Glossary
 
