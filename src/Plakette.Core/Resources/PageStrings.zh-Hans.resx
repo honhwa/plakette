@@ -156,7 +156,7 @@
     <value>打开…</value>
   </data>
   <data name="Page_Start_OpenText" xml:space="preserve">
-    <value>打开 .plakette 文件或来自 ZebraDesigner 3/NiceLabel 或 ZPL 的标签</value>
+    <value>打开 .plakette 文件或 ZPL 文件</value>
   </data>
   <data name="Page_Start_Recent" xml:space="preserve">
     <value>最近使用</value>

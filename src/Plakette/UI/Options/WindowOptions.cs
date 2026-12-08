@@ -80,12 +80,6 @@ internal static class WindowOptions
     /// <summary>Eine aufs Fenster gezogene Datei: Etikett öffnen (nach Rückfrage), sonst eine Meldung.</summary>
     internal static void OpenDropped(MainWindow window, AppState state, string path)
     {
-        if (LabelImport.NeedsMissingModule(PlaketteModules.Current, path))
-        {
-            // UX-006: Vorlage eines anderen Programms ohne Importmodul – mit dem Hinweis, wie man es bekommt
-            state.Report(NoticeKind.Warning, LabelImport.ModuleMissingMessage(path));
-            return;
-        }
         if (!CanOpen(path))
         {
             state.Report(NoticeKind.Warning, string.Format(CultureInfo.CurrentCulture, OptionsStrings.Options_Drop_NotLabel, Path.GetFileName(path)));

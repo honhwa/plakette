@@ -209,12 +209,12 @@ internal static class ExportCommand
     /// solche Datei (dann liest der Aufrufer sie als Etikett). Der Importbericht geht als Hinweis nach stderr.
     /// </summary>
     /// <exception cref="LabelImportException">Das Modul kann die Datei nicht lesen (übersetzte Meldung).</exception>
-    public static LabelDocument? ImportedLabel(string path, CliContext context, string? passwordFile = null)
+    public static LabelDocument? ImportedLabel(string path, CliContext context)
     {
         var catalog = context.Modules();
         if (Core.Format.LabelFile.IsLabelPath(path) || !LabelImport.HasImporterFor(catalog, path)) return null;
-        // Passwort der Dateien aus ZebraDesigner 3 bzw. NiceLabel: --passwort-datei, Umgebung oder gemerkt
-        var options = new ImportOptions { SourcePath = path, Secrets = ImportPasswords.Source(passwordFile, context) };
+        // Geheime Werte eines Moduls nur aus der geschützten Ablage
+        var options = new ImportOptions { SourcePath = path, Secrets = context.Secrets() };
         var result = LabelImport.ImportFile(catalog, path, options, context.CancellationToken);
         int approximated = result.Report.Count(ImportOutcome.Approximated), missing = result.Report.Count(ImportOutcome.Missing);
         if (approximated + missing > 0)

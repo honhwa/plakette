@@ -556,20 +556,11 @@ Abrirlos puede enviar su inicio de sesión de Windows a esos equipos. Permítalo
 
 ¿Abrir archivos de estos equipos en esta sesión?</value>
   </data>
-  <data name="Core_Import_ModuleMissing" xml:space="preserve">
-    <value>“{0}” todavía no se puede abrir: {1}</value>
-  </data>
   <data name="Core_Import_NotRecognized" xml:space="preserve">
     <value>“{0}” tiene una extensión conocida, pero {1} no reconoce su contenido como una etiqueta de este formato.</value>
   </data>
   <data name="Core_Import_NotRecognizedAny" xml:space="preserve">
     <value>“{0}” tiene una extensión conocida, pero ninguna de estas importaciones reconoce su contenido como una etiqueta: {1}.</value>
-  </data>
-  <data name="App_FileType_ModuleMissing" xml:space="preserve">
-    <value>Plantillas de otros programas de etiquetas ({0}): se necesita el módulo de importación</value>
-  </data>
-  <data name="Core_Import_ModuleHint" xml:space="preserve">
-    <value>Los archivos {0} son plantillas de otro programa de etiquetas y necesitan el módulo de importación opcional. No forma parte del paquete estándar; lo proporciona ICT Baden GmbH (ict-baden.de). Copie el archivo del módulo (Plakette.Import.*.dll) en la carpeta del programa y reinicie Plakette.</value>
   </data>
   <data name="App_Command_More" xml:space="preserve">
     <value>Más comandos</value>

@@ -4,11 +4,11 @@ using System.Text.Json.Nodes;
 using Plakette.Core.Automation;
 using Plakette.Core.Data;
 using Plakette.Core.Data.Databases;
+using Plakette.Core.Extensibility;
 using Plakette.Core.Format;
 using Plakette.Core.Model;
 using Plakette.Core.Security;
 using Plakette.Core.Settings;
-using Plakette.Tests.Import.NiceLabel;
 using Plakette.Tests.Security;
 using Plakette.Tests.TestSupport;
 
@@ -26,10 +26,12 @@ public sealed class McpSecurityTests
     // ================= Geheimnisse (SEC-041) =================
 
     [Fact]
-    public async Task NiceLabel_Import_mit_Passwort_aus_der_Ablage_verraet_es_nirgends()
+    public async Task Import_mit_Passwort_aus_der_Ablage_verraet_es_nirgends()
     {
-        await using var host = await McpTestHost.StartAsync(secrets: NiceLabelTestFiles.SecretsWithPassword());
-        var file = NiceLabelTestFiles.Container(host.Temp.File("versand.nlbl"));
+        var secrets = new MemorySecretStore();
+        secrets.Set(ProtectedImporter.ImporterId, ProtectedImporter.Key, ProtectedImporter.TestPassword.AsSpan());
+        await using var host = await McpTestHost.StartAsync(secrets: secrets, modules: ProtectedImporter.Catalog());
+        var file = ProtectedImporter.WriteFile(host.Temp.File("versand.geschuetzt"));
         var texts = new StringBuilder();
         async Task<JsonObject> Call(string tool, object args)
         {
@@ -40,7 +42,7 @@ public sealed class McpSecurityTests
         }
 
         var imported = await Call("label_import", new { path = file });
-        Assert.Equal("nicelabel", (string?)imported["importer"]);
+        Assert.Equal(ProtectedImporter.ImporterId, (string?)imported["importer"]);
         var document = (string)imported["document"]!;
         foreach (var view in new[] { "outline", "full", "items", "setup", "data", "assets" })
             await Call("label_get", new { document, view });
@@ -51,25 +53,66 @@ public sealed class McpSecurityTests
         await Call("label_save", new { document, path = Path.Combine(host.Output, "versand.plakette") });
         texts.AppendLine(File.ReadAllText(host.Tools.ActivityLog.FilePath, Encoding.UTF8));
 
-        Assert.DoesNotContain(NiceLabelTestFiles.TestPassword, texts.ToString(), StringComparison.Ordinal);
-        Assert.DoesNotContain(NiceLabelTestFiles.TestPassword, File.ReadAllText(Path.Combine(host.Output, "versand.plakette"), Encoding.UTF8), StringComparison.Ordinal);
+        Assert.DoesNotContain(ProtectedImporter.TestPassword, texts.ToString(), StringComparison.Ordinal);
+        Assert.DoesNotContain(ProtectedImporter.TestPassword, File.ReadAllText(Path.Combine(host.Output, "versand.plakette"), Encoding.UTF8), StringComparison.Ordinal);
+        // Falsches Format verlangt: Ablehnung mit Hinweis
+        Assert.Equal(AutomationCodes.Argument, (string?)(await host.FailAsync("label_import", new { path = file, format = "zpl" }))["code"]);
     }
 
     [Fact]
-    public async Task Ohne_Passwort_scheitert_der_Import_mit_Hinweis_aus_der_Umgebung_gelingt_er()
+    public async Task Ohne_Passwort_scheitert_der_Import_ohne_es_zu_nennen()
     {
-        await using var host = await McpTestHost.StartAsync();
-        var file = NiceLabelTestFiles.Container(host.Temp.File("versand.nlbl"));
+        await using var host = await McpTestHost.StartAsync(modules: ProtectedImporter.Catalog());
+        var file = ProtectedImporter.WriteFile(host.Temp.File("versand.geschuetzt"));
         var error = await host.FailAsync("label_import", new { path = file });
         Assert.Equal(AutomationCodes.ImportFailed, (string?)error["code"]);
-        Assert.DoesNotContain(NiceLabelTestFiles.TestPassword, error.ToJsonString(), StringComparison.Ordinal);
+        Assert.DoesNotContain(ProtectedImporter.TestPassword, error.ToJsonString(), StringComparison.Ordinal);
+    }
 
-        host.Variables["PLAKETTE_NLBL_PASSWORD"] = NiceLabelTestFiles.TestPassword;
-        var result = await host.CallAsync("label_import", new { path = file });
-        Assert.True(result.IsError != true, McpTestHost.Text(result));
-        Assert.DoesNotContain(NiceLabelTestFiles.TestPassword, McpTestHost.AllText(result), StringComparison.Ordinal);
-        // Falsches Format verlangt: Ablehnung mit Hinweis
-        Assert.Equal(AutomationCodes.Argument, (string?)(await host.FailAsync("label_import", new { path = file, format = "zpl" }))["code"]);
+    /// <summary>
+    /// Importer der Tests für eine Datei, die nur mit einem geheimen Wert aus der Ablage aufgeht (wie ein geschütztes Format
+    /// eines Importmoduls); eigenes Testpasswort.
+    /// </summary>
+    private sealed class ProtectedImporter : ILabelImporter
+    {
+        public const string ImporterId = "geschuetzt";
+        public const string Key = "passwort";
+        public const string TestPassword = "Test-Passwort-7Q2x";
+
+        public string Id => ImporterId;
+        public string DisplayName => "Geschützt";
+        public IReadOnlyList<string> Extensions { get; } = [".geschuetzt"];
+        public IImportMessages? Messages => null;
+
+        public bool CanImport(string fileName, ReadOnlySpan<byte> header) => header.StartsWith("GESCHUETZT"u8);
+
+        public ImportResult Import(Stream input, string sourceName, ImportOptions options, CancellationToken cancellationToken)
+        {
+            using var secret = options.Secrets?.Get(Id, Key);
+            if (secret is null) throw new LabelImportException("Passwort fehlt", ImportProblem.PasswordRequired, Id, Key);
+            if (!secret.Use(value => value.SequenceEqual(TestPassword))) throw new LabelImportException("Passwort falsch", ImportProblem.PasswordWrong, Id, Key);
+            var document = new LabelDocument();
+            var item = new TextItem { Content = "Versand" };
+            document.Items.Add(item);
+            var report = new ImportReport(Id, sourceName);
+            report.Add(ImportOutcome.Taken, "text", null, item.Id);
+            return new ImportResult(document, report);
+        }
+
+        /// <summary>Die eingebauten Module und dieser Importer.</summary>
+        public static ModuleCatalog Catalog()
+        {
+            var catalog = AppModules.Catalog();
+            catalog.AddImporter(new ProtectedImporter());
+            return catalog;
+        }
+
+        /// <summary>Schreibt eine geschützte Testdatei.</summary>
+        public static string WriteFile(string path)
+        {
+            System.IO.File.WriteAllText(path, "GESCHUETZT\n");
+            return path;
+        }
     }
 
     // ================= Pfade (SEC-001, SEC-039) =================

@@ -11,10 +11,9 @@ namespace Plakette.Core.Printing.Languages;
 public static class PrintToFile
 {
     /// <summary>
-    /// Ist <paramref name="path"/> eine Etikettendatei, in die nie Druckdaten geschrieben werden dürfen: <c>.plakette</c>,
-    /// die Vorlagen anderer Etikettenprogramme (<see cref="LabelImport.ModuleOnlyExtensions"/>) und jede Endung eines
-    /// geladenen Importmoduls für Etiketten? Endungen von Druckdaten (die Sprachen des Katalogs und der Import von
-    /// Druckdaten, z. B. <c>.zpl</c>/<c>.prn</c>/<c>.txt</c>) zählen nicht dazu.
+    /// Ist <paramref name="path"/> eine Etikettendatei, in die nie Druckdaten geschrieben werden dürfen: <c>.plakette</c>
+    /// und jede Endung eines geladenen Importmoduls für Etiketten? Endungen von Druckdaten (die Sprachen des Katalogs und
+    /// der Import von Druckdaten, z. B. <c>.zpl</c>/<c>.prn</c>/<c>.txt</c>) zählen nicht dazu.
     /// </summary>
     /// <param name="path">Ziel (auch relativ).</param>
     /// <param name="catalog">Die geladenen Module; null = <see cref="PlaketteModules.Current"/>.</param>
@@ -32,7 +31,6 @@ public static class PrintToFile
             extension = Path.GetExtension(path.Trim());
         }
         if (extension.Length == 0) return false;
-        if (LabelImport.ModuleOnlyExtensions.Contains(extension, StringComparer.OrdinalIgnoreCase)) return true;
         if (PrinterLanguageCatalog.All.Any(i => i.Extension.Equals(extension, StringComparison.OrdinalIgnoreCase))) return false;
         catalog ??= PlaketteModules.Current;
         // Importer von Druckdaten (ZPL, ab C18 auch die übrigen Druckersprachen) lesen keine Etikettendateien

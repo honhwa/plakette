@@ -197,7 +197,7 @@ internal sealed class CaptureWindow : Window
     {
         if (CapturedFile is not { } file) return;
         if (!await _state.ConfirmLeaveAsync()) return;
-        if (!await _state.ImportFileAsync(file, _settings)) return;
+        if (!_state.ImportFile(file, _settings)) return;
         Close();
         _state.RequestPage("designer");
     }, ZplImportStrings.ZplImport_Capture_Title);

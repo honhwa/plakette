@@ -17,7 +17,7 @@ public enum WorkspaceOrigin
     New,
     /// <summary>Aus einer Datei <c>.plakette</c> (<c>label_open</c>).</summary>
     File,
-    /// <summary>Importiert (ZPL, ZebraDesigner-3-/NiceLabel-Datei; <c>label_import</c>).</summary>
+    /// <summary>Importiert (ZPL, übrige Druckdaten, Bild; <c>label_import</c>).</summary>
     Import,
     /// <summary>Vorlage der Bibliothek, schreibgeschützt (<c>library_open</c>).</summary>
     Library,

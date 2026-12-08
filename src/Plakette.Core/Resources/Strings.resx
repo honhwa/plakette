@@ -573,20 +573,11 @@ Opening them can send your Windows sign-in to these computers. Only allow this i
 Open files from these computers in this session?</value>
     <comment>{0} = list of computers, one per line</comment>
   </data>
-  <data name="Core_Import_ModuleMissing" xml:space="preserve">
-    <value>“{0}” cannot be opened yet: {1}</value>
-  </data>
   <data name="Core_Import_NotRecognized" xml:space="preserve">
     <value>“{0}” has a known file extension, but {1} does not recognize its content as a label of this format.</value>
   </data>
   <data name="Core_Import_NotRecognizedAny" xml:space="preserve">
     <value>“{0}” has a known file extension, but none of these imports recognizes its content as a label: {1}.</value>
-  </data>
-  <data name="App_FileType_ModuleMissing" xml:space="preserve">
-    <value>Templates of other label programs ({0}) – import module needed</value>
-  </data>
-  <data name="Core_Import_ModuleHint" xml:space="preserve">
-    <value>{0} files are templates of another label program and need the optional import module for them. It is not part of the standard package – ICT Baden GmbH provides it (ict-baden.de); copy the module file (Plakette.Import.*.dll) into the program folder and start Plakette again.</value>
   </data>
   <data name="App_Command_More" xml:space="preserve">
     <value>More commands</value>

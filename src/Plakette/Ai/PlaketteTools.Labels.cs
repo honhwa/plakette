@@ -2,7 +2,6 @@
 using System.Globalization;
 using System.Text.Json;
 using System.Text.Json.Nodes;
-using Plakette.Cli;
 using Plakette.Core.Automation;
 using Plakette.Core.Catalog;
 using Plakette.Core.Extensibility;
@@ -34,13 +33,13 @@ internal sealed partial class PlaketteTools
             null, readOnly: false, destructive: false, idempotent: false, openWorld: false), LabelNew));
 
         tools.Add(Define(Describe("label_open", "Open label file",
-            "Opens a .plakette file and returns a document ID, whether it is password protected (then it can only be read), its outline and the findings of the format rules. Other formats (ZPL, files of other label programs) are opened with label_import. If the result would be longer than 40 000 characters, outline is null and outlineTooLarge is true: read the outline with label_get (view outline, in pages with cursor). Then a long list of findings is shortened (truncated: true, issuesTotal); label_check gives them all.",
+            "Opens a .plakette file and returns a document ID, whether it is password protected (then it can only be read), its outline and the findings of the format rules. Other formats (ZPL and other printer code, images, formats of installed import modules) are opened with label_import. If the result would be longer than 40 000 characters, outline is null and outlineTooLarge is true: read the outline with label_get (view outline, in pages with cursor). Then a long list of findings is shortened (truncated: true, issuesTotal); label_check gives them all.",
             "{\"type\": \"object\", \"properties\": {\"path\": {\"type\": \"string\", \"description\": \"Path of the .plakette file.\"}, " + LabelProperty + "}, \"required\": [\"path\"], \"additionalProperties\": false}",
             null, readOnly: true, destructive: false, idempotent: false, openWorld: false), LabelOpenAsync));
 
         tools.Add(Define(Describe("label_import", "Import label",
-            "Imports a label from printer code (ZPL .zpl; EPL2 .epl; CPCL .cpcl; TSPL .tspl; DPL .dpl; SBPL .sbpl; cab JScript .jscript; also .prn and .txt, recognized by content), from Brother QL/P-touch raster data (.bin), from an image (PNG, JPEG, BMP, GIF, TIFF, WebP, PDF: a new label of its size) or from another label program (formats of the installed import modules) and returns a document ID, the import report (what was taken over, approximated or is missing) and the outline. Password-protected files are opened only with a password Plakette already knows; there is no password argument. If the result would be longer than 40 000 characters, outline is null and outlineTooLarge is true: read the outline with label_get (view outline, in pages with cursor). Then a long report is shortened (truncated: true, reportTotal).",
-            """{"type": "object", "properties": {"path": {"type": "string", "description": "Path of the file to import."}, "format": {"type": "string", "enum": ["auto", "zpl", "epl2", "cpcl", "tspl", "dpl", "sbpl", "jscript", "brotherRaster", "image", "nicelabel"], "description": "Expected format (default auto: chosen from the file)."}}, "required": ["path"], "additionalProperties": false}""",
+            "Imports a label from printer code (ZPL .zpl; EPL2 .epl; CPCL .cpcl; TSPL .tspl; DPL .dpl; SBPL .sbpl; cab JScript .jscript; also .prn and .txt, recognized by content), from Brother QL/P-touch raster data (.bin), from an image (PNG, JPEG, BMP, GIF, TIFF, WebP, PDF: a new label of its size) or from a format of an installed import module and returns a document ID, the import report (what was taken over, approximated or is missing) and the outline. Password-protected files are opened only with a password Plakette already knows; there is no password argument. If the result would be longer than 40 000 characters, outline is null and outlineTooLarge is true: read the outline with label_get (view outline, in pages with cursor). Then a long report is shortened (truncated: true, reportTotal).",
+            """{"type": "object", "properties": {"path": {"type": "string", "description": "Path of the file to import."}, "format": {"type": "string", "enum": ["auto", "zpl", "epl2", "cpcl", "tspl", "dpl", "sbpl", "jscript", "brotherRaster", "image"], "description": "Expected format (default auto: chosen from the file)."}}, "required": ["path"], "additionalProperties": false}""",
             null, readOnly: true, destructive: false, idempotent: false, openWorld: false), LabelImportAsync));
 
         tools.Add(Define(Describe("label_get", "Get label",
@@ -202,13 +201,10 @@ internal sealed partial class PlaketteTools
     {
         var catalog = _env.Modules();
         if (!LabelImport.HasImporterFor(catalog, full))
-            throw new AutomationException(AutomationCodes.ImportNoImporter, LabelImport.NeedsMissingModule(catalog, full)
-                ? LabelImport.ModuleMissingMessage(full)
-                : string.Format(CultureInfo.CurrentCulture, Strings.Core_Import_NoImporter, Path.GetFileName(full)));
-        // Passwort der Dateien aus ZebraDesigner 3 bzw. NiceLabel: nur aus der geschützten Ablage bzw. der Umgebung des
-        // Servers (PLAKETTE_NLBL_PASSWORD_FILE, PLAKETTE_NLBL_PASSWORD) – nie als Argument (SEC-041)
-        var context = new CliContext(TextWriter.Null, TextWriter.Null) { Environment = _env.Environment, Secrets = _env.Secrets, Modules = _env.Modules };
-        var options = new ImportOptions { SourcePath = full, Secrets = ImportPasswords.Source(null, context) };
+            throw new AutomationException(AutomationCodes.ImportNoImporter,
+                string.Format(CultureInfo.CurrentCulture, Strings.Core_Import_NoImporter, Path.GetFileName(full)));
+        // Geheime Werte eines Moduls nur aus der geschützten Ablage – nie als Argument (SEC-041)
+        var options = new ImportOptions { SourcePath = full, Secrets = _env.Secrets() };
         ImportResult result;
         try
         {
@@ -216,7 +212,7 @@ internal sealed partial class PlaketteTools
         }
         catch (LabelImportException ex)
         {
-            throw new AutomationException(AutomationCodes.ImportFailed, ImportPasswords.Message(full, ex), ex);
+            throw new AutomationException(AutomationCodes.ImportFailed, ex.Message, ex);
         }
         if (expectedImporter is not null && !string.Equals(result.Report.ImporterId, expectedImporter, StringComparison.OrdinalIgnoreCase))
             throw ToolArguments.Error(AiStrings.Ai_Import_WrongFormat, Path.GetFileName(full), expectedImporter);
@@ -350,7 +346,7 @@ internal sealed partial class PlaketteTools
         policy.Demand(AutomationAction.Read);
         var path = call.Arguments.RequiredText("path");
         call.LoggedPath = path;
-        var format = call.Arguments.Choice("format", ["auto", "zpl", "epl2", "cpcl", "tspl", "dpl", "sbpl", "jscript", "brotherRaster", "image", "nicelabel"], "auto");
+        var format = call.Arguments.Choice("format", ["auto", "zpl", "epl2", "cpcl", "tspl", "dpl", "sbpl", "jscript", "brotherRaster", "image"], "auto");
         var full = policy.PrepareRead(path, ModuleExtensions());
         call.LoggedPath = full;
         if (LabelFile.IsLabelPath(full)) throw ToolArguments.Error(AiStrings.Ai_Import_UseOpen, Path.GetFileName(full));

@@ -15,9 +15,9 @@ TestResults/
 __pycache__/
 # npm-Pakete des Banner-Werkzeugs (tools/banner)
 node_modules/
-# Fremde Etikettendateien und PDFs nie einchecken (Original-Etiketten anderer Programme, Handbücher): Tests bauen eigene
-# Dateien, optionale Tests lesen Originale nur über PLAKETTE_NLBL_SAMPLES. Achtung: *.slnx trifft auch das neue
-# Lösungsformat von Visual Studio – Plakette nutzt Plakette.sln.
+# Fremde Etikettendateien und PDFs nie einchecken (Original-Etiketten anderer Programme, Handbücher – Clean Room, siehe
+# CLAUDE.md): Tests bauen eigene Dateien. Achtung: *.slnx trifft auch das neue Lösungsformat von Visual Studio –
+# Plakette nutzt Plakette.sln.
 *.nlbl
 *.nsln
 *.slnx

@@ -73,9 +73,9 @@
   </data>
   <data name="Library_Cli_Help" xml:space="preserve">
     <value>Bibliothek und Betrieb:
-  {0} umwandeln --stapel &lt;quellordner&gt; &lt;zielordner&gt; [--rekursiv] [--ueberschreiben] [--bibliothek &lt;ordner&gt;] [--passwort-datei &lt;datei&gt;]
-      alle Dateien, die ein installiertes Modul liest (ZPL, .nlbl/.lbl …), in .plakette umwandeln, mit Bericht je Datei
-  {0} importieren &lt;datei|ordner&gt; [&lt;ziel&gt;] [--bibliothek &lt;ordner&gt;] [--passwort-datei &lt;datei&gt;]
+  {0} umwandeln --stapel &lt;quellordner&gt; &lt;zielordner&gt; [--rekursiv] [--ueberschreiben] [--bibliothek &lt;ordner&gt;]
+      alle Dateien, die ein installiertes Modul liest (ZPL, EPL2, CPCL …), in .plakette umwandeln, mit Bericht je Datei
+  {0} importieren &lt;datei|ordner&gt; [&lt;ziel&gt;] [--bibliothek &lt;ordner&gt;]
       eine Datei oder einen Ordner umwandeln (auch in eine Bibliothek)
   {0} migrieren &lt;datei|ordner&gt; [--ziel &lt;ordner&gt;] [--rekursiv] [--probe] [--ohne-sicherung]
       ältere Plakette-Dateien auf die aktuelle Formatversion bringen (Sicherung *.v1.bak)
@@ -85,7 +85,7 @@
       das Druckbild als PNG (1 Bit), PDF/SVG über einen installierten Exporter; auch: umwandeln &lt;etikett&gt; &lt;bild.png&gt;
   {0} status [--drucker &lt;name&gt; | --netzwerk &lt;host[:port]&gt;]
       einen Netzwerkdrucker nach seinem Zustand fragen (~HS)
-  {0} vergleichen &lt;a&gt; &lt;b&gt; [--bild &lt;unterschied.png&gt;] [--bericht &lt;bericht.md&gt;] [--passwort-datei &lt;datei&gt;]
+  {0} vergleichen &lt;a&gt; &lt;b&gt; [--bild &lt;unterschied.png&gt;] [--bericht &lt;bericht.md&gt;]
       zwei Etiketten nach Eigenschaften und Druckbild vergleichen, mit Abnahmebericht
   {0} bibliothek &lt;befehl&gt; … [--bibliothek &lt;ordner&gt;]
       Vorlagenbibliothek: einrichten, liste, suche, info, hinzufuegen, auschecken, einchecken, verwerfen, entsperren,
@@ -140,7 +140,7 @@ Exitcodes: 0 erledigt · 1 teilweise (einzelne Dateien gescheitert) · 2 gefunde
     <value>Für „{0}“ ist kein Exporter installiert.</value>
   </data>
   <data name="Library_Cli_NoImporters" xml:space="preserve">
-    <value>Es ist kein Import-Modul installiert (ZPL, .nlbl/.lbl und andere kommen als Modul).</value>
+    <value>Es ist kein Import-Modul installiert.</value>
   </data>
   <data name="Library_Cli_NoLibrary" xml:space="preserve">
     <value>Keine Bibliothek angegeben: --bibliothek &lt;ordner&gt; verwenden oder in den Einstellungen eine Bibliothek einrichten.</value>
@@ -203,16 +203,16 @@ Exitcodes: 0 erledigt · 1 teilweise (einzelne Dateien gescheitert) · 2 gefunde
     <value>{0}: Sperre aufgehoben</value>
   </data>
   <data name="Library_Cli_UsageBatch" xml:space="preserve">
-    <value>Aufruf: {0} umwandeln --stapel &lt;quellordner&gt; &lt;zielordner&gt; [--rekursiv] [--ueberschreiben] [--bibliothek &lt;ordner&gt;] [--details] [--passwort-datei &lt;datei&gt;] [--json]</value>
+    <value>Aufruf: {0} umwandeln --stapel &lt;quellordner&gt; &lt;zielordner&gt; [--rekursiv] [--ueberschreiben] [--bibliothek &lt;ordner&gt;] [--details] [--json]</value>
   </data>
   <data name="Library_Cli_UsageCheck" xml:space="preserve">
     <value>Aufruf: {0} pruefen &lt;etikett.plakette&gt;… [--var &lt;name&gt;=&lt;wert&gt;]… [--start &lt;zähler&gt;=&lt;n&gt;]… [--setzen &lt;objekt&gt;=&lt;inhalt&gt;]… [--menge &lt;n&gt;] [--streng] [--json]</value>
   </data>
   <data name="Library_Cli_UsageCompare" xml:space="preserve">
-    <value>Aufruf: {0} vergleichen &lt;a&gt; &lt;b&gt; [--bild &lt;unterschied.png&gt;] [--bericht &lt;bericht.md&gt;] [--passwort-datei &lt;datei&gt;] [--json]</value>
+    <value>Aufruf: {0} vergleichen &lt;a&gt; &lt;b&gt; [--bild &lt;unterschied.png&gt;] [--bericht &lt;bericht.md&gt;] [--json]</value>
   </data>
   <data name="Library_Cli_UsageImport" xml:space="preserve">
-    <value>Aufruf: {0} importieren &lt;datei|ordner&gt; [&lt;ziel&gt;] [--ausgabe …] [--dpi 203|300|600] [--etikett &lt;n&gt;] [--rekursiv] [--ueberschreiben] [--bibliothek &lt;ordner&gt;] [--details|--bericht] [--passwort-datei &lt;datei&gt;] [--json]</value>
+    <value>Aufruf: {0} importieren &lt;datei|ordner&gt; [&lt;ziel&gt;] [--ausgabe …] [--dpi 203|300|600] [--etikett &lt;n&gt;] [--rekursiv] [--ueberschreiben] [--bibliothek &lt;ordner&gt;] [--details|--bericht] [--json]</value>
   </data>
   <data name="Library_Cli_UsageLibrary" xml:space="preserve">
     <value>Aufruf: {0} bibliothek &lt;befehl&gt; [angaben] [--bibliothek &lt;ordner&gt;] [--json] – Befehle: einrichten, liste, suche, info, hinzufuegen, auschecken, einchecken, verwerfen, entsperren, freigeben, widerrufen, verlauf, vergleichen, zurueckrollen, holen, schlagwoerter, beschreiben, verschieben, loeschen, papierkorb, wiederherstellen, leeren, verbindung</value>
@@ -634,7 +634,7 @@ Objekte werden über Name oder Kennung gefunden. Strg+Z nimmt jede Änderung zur
     <value>Umwandeln…</value>
   </data>
   <data name="Library_Start_MigrateText" xml:space="preserve">
-    <value>Einen ganzen Ordner mit Etiketten anderer Programme (ZPL, EPL2, CPCL, TSPL, DPL, SBPL, cab JScript, Brother QL/P-touch .bin, ZebraDesigner 3/NiceLabel .nlbl/.nsln/.lbl) in Plakette umwandeln, in einen Ordner oder in die Bibliothek, mit Bericht je Datei.</value>
+    <value>Einen ganzen Ordner mit Etiketten anderer Programme (ZPL, EPL2, CPCL, TSPL, DPL, SBPL, cab JScript, Brother QL/P-touch .bin) in Plakette umwandeln, in einen Ordner oder in die Bibliothek, mit Bericht je Datei.</value>
   </data>
   <data name="Library_Start_Open" xml:space="preserve">
     <value>Aus der Bibliothek öffnen</value>
@@ -919,9 +919,6 @@ Objekte werden über Name oder Kennung gefunden. Strg+Z nimmt jede Änderung zur
     <value>{0}: übersprungen – {1}</value>
   </data>
   <data name="Library_Cli_BatchSummarySkipped" xml:space="preserve">
-    <value>{0} Datei(en) umgewandelt, {1} übersprungen (gibt es schon), {2} übersprungen (Importmodul fehlt), {3} gescheitert.</value>
-  </data>
-  <data name="Library_Cli_ModuleMissingShort" xml:space="preserve">
-    <value>das Importmodul für {0}-Dateien ist nicht installiert</value>
+    <value>{0} Datei(en) umgewandelt, {1} übersprungen (gibt es schon), {2} gescheitert.</value>
   </data>
 </root>

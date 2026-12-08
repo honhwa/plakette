@@ -212,10 +212,9 @@ public static class DataModelExchange
         Load(path, catalog, null, cancellationToken);
 
     /// <summary>
-    /// Wie <see cref="Load(string, ModuleCatalog?, CancellationToken)"/>, mit geheimen Werten für das Importmodul (z. B. dem
-    /// Passwort einer Datei aus ZebraDesigner 3/NiceLabel). Scheitert der Import an einem fehlenden oder falschen Passwort, ist
-    /// <see cref="Exception.InnerException"/> die <see cref="LabelImportException"/> mit <see cref="LabelImportException.Problem"/>,
-    /// damit die Oberfläche danach fragen kann.
+    /// Wie <see cref="Load(string, ModuleCatalog?, CancellationToken)"/>, mit geheimen Werten für das Importmodul (z. B. einem
+    /// Passwort). Scheitert der Import an einem fehlenden oder falschen Passwort, ist <see cref="Exception.InnerException"/>
+    /// die <see cref="LabelImportException"/> mit <see cref="LabelImportException.Problem"/>.
     /// </summary>
     /// <exception cref="DataModelException">Datei fehlt, zu groß, ungültige Struktur oder kein passendes Modul.</exception>
     public static DataSourceSet Load(string path, ModuleCatalog? catalog, ISecretSource? secrets, CancellationToken cancellationToken = default)

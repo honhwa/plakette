@@ -13,7 +13,6 @@ using Plakette.Core.Extensibility;
 using Plakette.Core.Security;
 using Plakette.Core.Settings;
 using Plakette.Core.Settings.Policies;
-using Plakette.Tests.Import.NiceLabel;
 using Plakette.Tests.TestSupport;
 
 namespace Plakette.Tests.Ai;
@@ -65,7 +64,7 @@ internal sealed class McpTestHost : IAsyncDisposable
     /// <param name="settings">Einstellungen; null = Standard mit Schreibordner <see cref="Output"/>.</param>
     /// <param name="protocolVersion">Feste Protokollversion des Clients; null = automatisch (2026-07-28).</param>
     /// <param name="secrets">Geheime Werte; null = leer.</param>
-    /// <param name="modules">Module; null = ZPL, NiceLabel und Exporter wie die App.</param>
+    /// <param name="modules">Module; null = die eingebauten Importer und Exporter wie die App.</param>
     /// <param name="rotateBytes">Größe, ab der das Aktivitätsprotokoll rotiert.</param>
     /// <param name="live">Das Etikett der App (Attrappe); null = ohne Live-Verbindung.</param>
     public static async Task<McpTestHost> StartAsync(PlaketteSettings? settings = null, string? protocolVersion = null, ISecretSource? secrets = null,
@@ -90,7 +89,7 @@ internal sealed class McpTestHost : IAsyncDisposable
     {
         Directory.CreateDirectory(Output);
         WriteSettings(settings ?? Default());
-        var catalog = modules ?? NiceLabelTestFiles.Catalog();
+        var catalog = modules ?? AppModules.Catalog();
         var store = secrets ?? new MemorySecretStore();
         Environment = new McpEnvironment
         {

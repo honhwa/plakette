@@ -119,7 +119,7 @@ public sealed class ClaudeCodePluginTests
         Assert.Equal("${user_config.plakette_path}", (string)server["command"]!);
         Assert.Equal(["mcp"], server["args"]!.AsArray().Select(a => (string)a!));
         Assert.Equal("stdio", (string)server["type"]!);
-        // Kein Passwort und keine Umgebung im Eintrag (SEC-041; PLAKETTE_NLBL_PASSWORD gehört nie in .mcp.json)
+        // Kein Passwort und keine Umgebung im Eintrag (SEC-041; ein Passwort gehört nie in .mcp.json)
         Assert.Null(server["env"]);
         Assert.DoesNotContain("PASSWORD", mcp.ToJsonString(), StringComparison.OrdinalIgnoreCase);
 
@@ -190,7 +190,7 @@ public sealed class ClaudeCodePluginTests
         foreach (var file in Directory.GetFiles(PluginFolder, "*", SearchOption.AllDirectories))
         {
             var text = File.ReadAllText(file, Encoding.UTF8);
-            Assert.DoesNotMatch(@"PLAKETTE_NLBL_PASSWORD\s*[=:]\s*\S", text);
+            Assert.DoesNotMatch(@"PLAKETTE_[A-Z_]*PASSWORD[A-Z_]*\s*[=:]\s*\S", text);
         }
     }
 
@@ -302,7 +302,7 @@ public sealed class ClaudeCodePluginTests
         var rules = Section(doc, "## Permission rules");
         Assert.Contains(direct, rules, StringComparison.Ordinal);
         Assert.Contains(viaPlugin, rules, StringComparison.Ordinal);
-        Assert.Contains("PLAKETTE_NLBL_PASSWORD", rules, StringComparison.Ordinal);
+        Assert.Contains("never put a password", rules, StringComparison.Ordinal);
 
         // Das JSON-Beispiel ist gültiges JSON und nennt jede Regel in beiden Formen
         var json = Regex.Match(rules, "```json\\s*(\\{.*?\\})\\s*```", RegexOptions.Singleline).Groups[1].Value;

@@ -39,7 +39,6 @@
   --proof [--proof-datum &lt;Text&gt;] [--titel &lt;Text&gt;]   Proof-Zeile unter jedem Etikett (PDF)
   --pdfa                      PDF/A-2b zum Archivieren
   --einstellung &lt;Schlüssel&gt;=&lt;Wert&gt;   Einstellung für den Exporter eines Moduls (wiederholbar)
-  --passwort-datei &lt;Datei&gt;   Passwort der Dateien aus ZebraDesigner 3/NiceLabel aus einer Datei (oder PLAKETTE_NLBL_PASSWORD_FILE / PLAKETTE_NLBL_PASSWORD)
   --werte &lt;Datei&gt;             Druckwerte aus einer Datei (.values, .defaults: XML oder Zeilen name=wert; .plakette-values); auch bei drucken und umwandeln
 Beispiel:
   {0} exportieren versand.plakette proof.pdf --menge 3 --bogen A4 --umriss --proof</value>
@@ -60,7 +59,7 @@ Beispiel:
     <value>{0} enthält ein Etikett; für {1} Etiketten eine Ausgabedatei angeben (je eine Datei) oder PDF verwenden.</value>
   </data>
   <data name="Export_Cli_Usage" xml:space="preserve">
-    <value>Aufruf: {0} exportieren &lt;Datei&gt; &lt;Ausgabe.pdf|.png|.svg|-&gt; [--format &lt;Kennung&gt;] [--dpi &lt;n&gt;] [--etikett &lt;n&gt;] [--modus vektor|gedruckt] [--bogen &lt;Bogen&gt;] [--menge &lt;n&gt;] [--kopien &lt;n&gt;] [--var &lt;Name&gt;=&lt;Wert&gt;]… [--start &lt;Zähler&gt;=&lt;n&gt;]… [--werte &lt;Datei&gt;] [--passwort-datei &lt;Datei&gt;]</value>
+    <value>Aufruf: {0} exportieren &lt;Datei&gt; &lt;Ausgabe.pdf|.png|.svg|-&gt; [--format &lt;Kennung&gt;] [--dpi &lt;n&gt;] [--etikett &lt;n&gt;] [--modus vektor|gedruckt] [--bogen &lt;Bogen&gt;] [--menge &lt;n&gt;] [--kopien &lt;n&gt;] [--var &lt;Name&gt;=&lt;Wert&gt;]… [--start &lt;Zähler&gt;=&lt;n&gt;]… [--werte &lt;Datei&gt;]</value>
   </data>
   <data name="Export_Data_BadName" xml:space="preserve">
     <value>{0}: Der Name fehlt oder ist kein gültiger Name.</value>

@@ -73,9 +73,9 @@
   </data>
   <data name="Library_Cli_Help" xml:space="preserve">
     <value>Library and operation:
-  {0} convert --batch &lt;source folder&gt; &lt;target folder&gt; [--recursive] [--overwrite] [--library &lt;folder&gt;] [--password-file &lt;file&gt;]
-      convert all files that an installed module reads (ZPL, .nlbl/.lbl …) to .plakette, with a report per file
-  {0} import &lt;file|folder&gt; [&lt;target&gt;] [--library &lt;folder&gt;] [--password-file &lt;file&gt;]
+  {0} convert --batch &lt;source folder&gt; &lt;target folder&gt; [--recursive] [--overwrite] [--library &lt;folder&gt;]
+      convert all files that an installed module reads (ZPL, EPL2, CPCL …) to .plakette, with a report per file
+  {0} import &lt;file|folder&gt; [&lt;target&gt;] [--library &lt;folder&gt;]
       convert one file or a folder (also into a library)
   {0} migrate &lt;file|folder&gt; [--output &lt;folder&gt;] [--recursive] [--dry-run] [--no-backup]
       bring older Plakette files to the current format version (backup *.v1.bak)
@@ -85,7 +85,7 @@
       the print image as PNG (1 bit), PDF/SVG through an installed exporter; also: convert &lt;label&gt; &lt;image.png&gt;
   {0} status [--printer &lt;name&gt; | --network &lt;host[:port]&gt;]
       ask a network printer for its status (~HS)
-  {0} compare &lt;a&gt; &lt;b&gt; [--image &lt;difference.png&gt;] [--report &lt;report.md&gt;] [--password-file &lt;file&gt;]
+  {0} compare &lt;a&gt; &lt;b&gt; [--image &lt;difference.png&gt;] [--report &lt;report.md&gt;]
       compare two labels by properties and print image, with an acceptance report
   {0} library &lt;command&gt; … [--library &lt;folder&gt;]
       template library: init, list, search, info, add, checkout, checkin, discard, unlock, approve, revoke, history,
@@ -139,7 +139,7 @@ Exit codes: 0 done · 1 partly done (some files failed) · 2 found (check errors
     <value>No exporter for “{0}” is installed.</value>
   </data>
   <data name="Library_Cli_NoImporters" xml:space="preserve">
-    <value>No import module is installed (ZPL, .nlbl/.lbl and others come as modules).</value>
+    <value>No import module is installed.</value>
   </data>
   <data name="Library_Cli_NoLibrary" xml:space="preserve">
     <value>No library given: use --library &lt;folder&gt; or set up a library in the settings.</value>
@@ -202,16 +202,16 @@ Exit codes: 0 done · 1 partly done (some files failed) · 2 found (check errors
     <value>{0}: lock released</value>
   </data>
   <data name="Library_Cli_UsageBatch" xml:space="preserve">
-    <value>Usage: {0} convert --batch &lt;source folder&gt; &lt;target folder&gt; [--recursive] [--overwrite] [--library &lt;folder&gt;] [--details] [--password-file &lt;file&gt;] [--json]</value>
+    <value>Usage: {0} convert --batch &lt;source folder&gt; &lt;target folder&gt; [--recursive] [--overwrite] [--library &lt;folder&gt;] [--details] [--json]</value>
   </data>
   <data name="Library_Cli_UsageCheck" xml:space="preserve">
     <value>Usage: {0} check &lt;label.plakette&gt;… [--var &lt;name&gt;=&lt;value&gt;]… [--start &lt;counter&gt;=&lt;n&gt;]… [--set &lt;object&gt;=&lt;content&gt;]… [--quantity &lt;n&gt;] [--strict] [--json]</value>
   </data>
   <data name="Library_Cli_UsageCompare" xml:space="preserve">
-    <value>Usage: {0} compare &lt;a&gt; &lt;b&gt; [--image &lt;difference.png&gt;] [--report &lt;report.md&gt;] [--password-file &lt;file&gt;] [--json]</value>
+    <value>Usage: {0} compare &lt;a&gt; &lt;b&gt; [--image &lt;difference.png&gt;] [--report &lt;report.md&gt;] [--json]</value>
   </data>
   <data name="Library_Cli_UsageImport" xml:space="preserve">
-    <value>Usage: {0} import &lt;file|folder&gt; [&lt;target&gt;] [--output …] [--dpi 203|300|600] [--label &lt;n&gt;] [--recursive] [--overwrite] [--library &lt;folder&gt;] [--details|--report] [--password-file &lt;file&gt;] [--json]</value>
+    <value>Usage: {0} import &lt;file|folder&gt; [&lt;target&gt;] [--output …] [--dpi 203|300|600] [--label &lt;n&gt;] [--recursive] [--overwrite] [--library &lt;folder&gt;] [--details|--report] [--json]</value>
   </data>
   <data name="Library_Cli_UsageLibrary" xml:space="preserve">
     <value>Usage: {0} library &lt;command&gt; [arguments] [--library &lt;folder&gt;] [--json] – commands: init, list, search, info, add, checkout, checkin, discard, unlock, approve, revoke, history, diff, rollback, get, tags, describe, move, delete, trash, restore, purge, test</value>
@@ -633,7 +633,7 @@ Objects are found by name or ID. Ctrl+Z undoes every change.</value>
     <value>Convert…</value>
   </data>
   <data name="Library_Start_MigrateText" xml:space="preserve">
-    <value>Convert a whole folder of labels from other programs (ZPL, EPL2, CPCL, TSPL, DPL, SBPL, cab JScript, Brother QL/P-touch .bin, ZebraDesigner 3/NiceLabel .nlbl/.nsln/.lbl) to Plakette, into a folder or the library, with a report per file.</value>
+    <value>Convert a whole folder of labels from other programs (ZPL, EPL2, CPCL, TSPL, DPL, SBPL, cab JScript, Brother QL/P-touch .bin) to Plakette, into a folder or the library, with a report per file.</value>
   </data>
   <data name="Library_Start_Open" xml:space="preserve">
     <value>Open from the library</value>
@@ -918,9 +918,6 @@ Objects are found by name or ID. Ctrl+Z undoes every change.</value>
     <value>{0}: skipped – {1}</value>
   </data>
   <data name="Library_Cli_BatchSummarySkipped" xml:space="preserve">
-    <value>{0} file(s) converted, {1} skipped because they already exist, {2} skipped because the import module is missing, {3} failed.</value>
-  </data>
-  <data name="Library_Cli_ModuleMissingShort" xml:space="preserve">
-    <value>the import module for {0} files is not installed</value>
+    <value>{0} file(s) converted, {1} skipped because they already exist, {2} failed.</value>
   </data>
 </root>

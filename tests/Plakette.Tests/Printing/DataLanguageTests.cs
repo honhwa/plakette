@@ -609,8 +609,7 @@ public sealed class DataLanguageTests : IDisposable
 
     [Theory]
     [InlineData("opfer.plakette")]
-    [InlineData("opfer.nlbl")]
-    [InlineData("opfer.lbl")]
+    [InlineData("OPFER.Plakette")]
     public async Task Formular_Umleitung_in_eine_Etikettendatei_schreibt_nichts(string name)
     {
         var victim = _temp.File(name);

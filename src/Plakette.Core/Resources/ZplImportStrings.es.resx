@@ -343,15 +343,13 @@
   </data>
   <data name="ZplImport_Cli_Help" xml:space="preserve">
     <value>Importación y captura:
-  {0} import &lt;archivo&gt; [--output DESTINO.plakette] [--dpi 203|300|600] [--label N] [--report] [--overwrite] [--password-file ARCHIVO]
-      Convierte un archivo de otro formato (integrado: ZPL .zpl/.prn/.txt, EPL2 .epl, CPCL .cpcl, TSPL .tspl, DPL .dpl, SBPL .sbpl, cab JScript .jscript, Brother QL/P-touch .bin, imágenes .png/.jpg/.bmp/.gif/.tif/.webp/.pdf; ZebraDesigner 3/NiceLabel .nlbl/.nsln/.slnz/.slnx/.lbl/.xff) en una etiqueta y lista lo aproximado o no adoptado
+  {0} import &lt;archivo&gt; [--output DESTINO.plakette] [--dpi 203|300|600] [--label N] [--report] [--overwrite]
+      Convierte un archivo de otro formato (integrado: ZPL .zpl/.prn/.txt, EPL2 .epl, CPCL .cpcl, TSPL .tspl, DPL .dpl, SBPL .sbpl, cab JScript .jscript, Brother QL/P-touch .bin, imágenes .png/.jpg/.bmp/.gif/.tif/.webp/.pdf) en una etiqueta y lista lo aproximado o no adoptado
       (--report: cada entrada). Sin --output la etiqueta se crea junto al archivo.
-      Contraseña de los archivos de ZebraDesigner 3/NiceLabel, la primera indicada: --password-file ARCHIVO, PLAKETTE_NLBL_PASSWORD_FILE,
-      PLAKETTE_NLBL_PASSWORD, la recordada; ninguna opción acepta la contraseña en texto plano.
   {0} capture [--port {1}] [--network] [--output ARCHIVO.zpl] [--forward HOST:PUERTO [--senders IP,…]] [--count N] [--import] [--dpi 203|300|600]
       Recibe datos de impresión como una impresora de red (sin --network solo desde este equipo), los escribe en un archivo y,
       con --forward, los reenvía sin cambios a la impresora. --import convierte la captura en una etiqueta.
-  Alemán: importieren … (--ausgabe, --etikett, --bericht, --ueberschreiben, --passwort-datei), mitschneiden … (--netz, --weiterleiten, --anzahl, --importieren).</value>
+  Alemán: importieren … (--ausgabe, --etikett, --bericht, --ueberschreiben), mitschneiden … (--netz, --weiterleiten, --anzahl, --importieren).</value>
   </data>
   <data name="ZplImport_Cli_Imported" xml:space="preserve">
     <value>{0} → {1}: {2} etiqueta(s), {3} adoptados, {4} aproximados, {5} no adoptados</value>

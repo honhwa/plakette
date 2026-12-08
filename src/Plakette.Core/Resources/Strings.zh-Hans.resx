@@ -556,20 +556,11 @@
 
 在本次会话中打开这些计算机上的文件？</value>
   </data>
-  <data name="Core_Import_ModuleMissing" xml:space="preserve">
-    <value>暂时无法打开“{0}”：{1}</value>
-  </data>
   <data name="Core_Import_NotRecognized" xml:space="preserve">
     <value>“{0}”的扩展名已知，但 {1} 无法将其内容识别为该格式的标签。</value>
   </data>
   <data name="Core_Import_NotRecognizedAny" xml:space="preserve">
     <value>“{0}”的扩展名已知，但以下导入均无法将其内容识别为标签：{1}。</value>
-  </data>
-  <data name="App_FileType_ModuleMissing" xml:space="preserve">
-    <value>其他标签软件的模板（{0}）– 需要导入模块</value>
-  </data>
-  <data name="Core_Import_ModuleHint" xml:space="preserve">
-    <value>{0} 文件是其他标签软件的模板，需要可选的导入模块。该模块不包含在标准安装包中，可向 ICT Baden GmbH 获取（ict-baden.de）；请将模块文件（Plakette.Import.*.dll）复制到程序文件夹并重新启动 Plakette。</value>
   </data>
   <data name="App_Command_More" xml:space="preserve">
     <value>更多命令</value>

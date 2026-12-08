@@ -30,7 +30,7 @@ internal sealed partial class AppState
         var options = new ImportOptions
         {
             Settings = new Dictionary<string, string>(settings, StringComparer.OrdinalIgnoreCase),
-            Secrets = Core.Settings.Secrets.PlaketteSecrets.Current,
+            Secrets = ImportSecrets,
         };
         if (OpenImported(full, options) is { } opened) return opened;
         Report(NoticeKind.Error, string.Format(CultureInfo.CurrentCulture, Strings.Core_Import_NoImporter, Path.GetFileName(full)));
@@ -44,20 +44,6 @@ internal sealed partial class AppState
             Patterns = [.. i.Extensions.Select(e => "*" + e)],
         });
 
-    /// <summary>
-    /// UX-006: Vorlagen anderer Programme (<c>.nlbl</c>, <c>.lbl</c>), für die das Importmodul fehlt, als eigene Dateiart
-    /// „… (Importmodul fehlt)“ – wer sie wählt, bekommt den Hinweis, wie man das Modul bekommt.
-    /// </summary>
-    internal static IEnumerable<Avalonia.Platform.Storage.FilePickerFileType> MissingModuleFileTypes()
-    {
-        var missing = LabelImport.MissingModuleExtensions(PlaketteModules.Current);
-        if (missing.Count == 0) yield break;
-        yield return new Avalonia.Platform.Storage.FilePickerFileType(string.Format(CultureInfo.CurrentCulture, Strings.App_FileType_ModuleMissing,
-            string.Join(", ", missing)))
-        {
-            Patterns = [.. missing.Select(e => "*" + e)],
-        };
-    }
 
     /// <summary>Die Übersetzung der Berichtscodes des Importers, der <paramref name="report"/> geschrieben hat; null = keine.</summary>
     public static IImportMessages? MessagesFor(ImportReport report)

@@ -26,8 +26,6 @@ internal sealed partial class OptionsSections
     private readonly StackPanel _secretList = new() { Spacing = 4 };
     private readonly TextBlock _secretStatus = new() { TextWrapping = TextWrapping.Wrap };
 
-    /// <summary>Zeigt den Stand des Passworts der Dateien aus ZebraDesigner 3/NiceLabel neu an (gesetzt in <see cref="BuildImportPassword"/>).</summary>
-    private Action? _refreshImportPassword;
     private readonly TextBlock _updateText = new() { TextWrapping = TextWrapping.Wrap };
 
     public OptionsSections(AppState state, Panel host)
@@ -475,8 +473,6 @@ internal sealed partial class OptionsSections
         status.Children.Add(_secretList);
         _b.Group("", OptionsStrings.Options_Secrets_Stored, null, status, nameof(PlaketteSettings.AllowUnprotectedSecrets));
 
-        // Passwort der Dateien aus ZebraDesigner 3/NiceLabel (vor dem allgemeinen Überschreiben)
-        BuildImportPassword();
         var module = new ComboBox { Width = 200 };
         var key = new TextBox { Width = 180, PlaceholderText = OptionsStrings.Options_Secrets_Key, Tag = "secretKey" };
         var value = new TextBox { Width = 200, PasswordChar = '•', PlaceholderText = OptionsStrings.Options_Secrets_Value, RevealPassword = false, Tag = "secretValue" };
@@ -494,8 +490,6 @@ internal sealed partial class OptionsSections
             try
             {
                 PlaketteSecrets.Current.Set(moduleId, keyText, value.Text.AsSpan());
-                // Der neue Wert gilt sofort, auch wenn in diesem Lauf schon ein anderer eingegeben wurde
-                _state.ForgetSessionSecret(moduleId, keyText);
                 _state.Report(NoticeKind.Success, string.Format(CultureInfo.CurrentCulture, OptionsStrings.Options_Secrets_Saved, keyText));
             }
             catch (SecretStoreException ex)
@@ -514,82 +508,6 @@ internal sealed partial class OptionsSections
             (OptionsStrings.Options_Secrets_Module, module), (OptionsStrings.Options_Secrets_Key, key), (OptionsStrings.Options_Secrets_Value, value), ("", save)));
     }
 
-    /// <summary>Gemerktes Passwort der Dateien aus ZebraDesigner 3/NiceLabel: ändern (neu eingeben) oder löschen, nie anzeigen.</summary>
-    private void BuildImportPassword()
-    {
-        const string module = Plakette.Import.NiceLabel.Mapping.PlaketteConversion.ImporterId;
-        const string key = Plakette.Import.NiceLabel.Mapping.NiceLabelLabelImporter.ZipPasswordKey;
-        var status = new TextBlock { TextWrapping = TextWrapping.Wrap };
-        status.Classes.Add("caption");
-        Button? delete = null;
-        void ShowStatus()
-        {
-            bool stored;
-            try { stored = PlaketteSecrets.Current.Contains(module, key); }
-            catch (SecretStoreException) { stored = false; }
-            bool session = _state.HasSessionSecret(module, key);
-            // Ein nur für diesen Lauf eingegebenes Passwort gilt auch ohne gemerktes – das soll man sehen (und löschen können)
-            status.Text = stored ? ImportPasswordStrings.ImportPassword_Settings_Stored
-                : session ? ImportPasswordStrings.ImportPassword_Settings_Session
-                : ImportPasswordStrings.ImportPassword_Settings_None;
-            // Löschen nur, wenn es etwas zu löschen gibt (sonst meldete es „gelöscht“, obwohl nichts da war)
-            if (delete is not null) delete.IsEnabled = stored || session;
-        }
-        var password = new TextBox { Width = 200, PasswordChar = '•', RevealPassword = false, PlaceholderText = ImportPasswordStrings.ImportPassword_Field, Tag = "nlblPassword" };
-        var save = OptionsBuilder.Button("", ImportPasswordStrings.ImportPassword_Settings_Save, () =>
-        {
-            if (string.IsNullOrEmpty(password.Text))
-            {
-                _state.Report(NoticeKind.Warning, ImportPasswordStrings.ImportPassword_Settings_Empty);
-                return;
-            }
-            try
-            {
-                PlaketteSecrets.Current.Set(module, key, password.Text.AsSpan());
-                // Das neue Passwort gilt sofort, auch wenn in diesem Lauf schon ein anderes eingegeben wurde
-                _state.ForgetSessionSecret(module, key);
-                _state.Report(NoticeKind.Success, ImportPasswordStrings.ImportPassword_Settings_Saved);
-            }
-            catch (SecretStoreException ex)
-            {
-                _state.Report(NoticeKind.Error, ex.Message);
-            }
-            finally
-            {
-                // Das Feld zeigt den Wert nie wieder
-                password.Text = "";
-            }
-            ShowStatus();
-            LoadSecrets();
-        });
-        save.Tag = "nlblPasswordSave";
-        delete = OptionsBuilder.Button("", ImportPasswordStrings.ImportPassword_Settings_Delete, () =>
-        {
-            try
-            {
-                // Gemerkt und nur für diesen Lauf eingegeben: danach fragt Plakette wieder
-                _state.ForgetImportSecret(module, key);
-                _state.Report(NoticeKind.Success, ImportPasswordStrings.ImportPassword_Settings_Deleted);
-            }
-            catch (SecretStoreException ex)
-            {
-                _state.Report(NoticeKind.Error, ex.Message);
-            }
-            ShowStatus();
-            LoadSecrets();
-        });
-        delete.Tag = "nlblPasswordDelete";
-        ShowStatus();
-        // Auch nach Änderungen über die allgemeine Liste der geheimen Werte (LoadSecrets)
-        _refreshImportPassword = ShowStatus;
-        // Beim Anzeigen der Seite neu: inzwischen eingegebene bzw. gemerkte Passwörter
-        _b.OnLoad(_ => ShowStatus());
-        var panel = new StackPanel { Spacing = 6 };
-        panel.Children.Add(status);
-        panel.Children.Add(OptionsBuilder.Row((ImportPasswordStrings.ImportPassword_Field, password), ("", save), ("", delete)));
-        _b.Group("", ImportPasswordStrings.ImportPassword_Settings_Title, ImportPasswordStrings.ImportPassword_Settings_Text, panel);
-    }
-
     /// <summary>Wählbare Bereiche: Datenquellen und die installierten Module (mit ihren erklärten Schlüsseln).</summary>
     private static IEnumerable<(string Id, string Label)> Modules()
     {
@@ -603,7 +521,6 @@ internal sealed partial class OptionsSections
 
     private void LoadSecrets()
     {
-        _refreshImportPassword?.Invoke();
         _secretList.Children.Clear();
         var store = (PlaketteSecrets.Current as LazySecretStore)?.Store ?? PlaketteSecrets.Current as ProtectedSecretStore;
         if (store is null)
@@ -631,7 +548,6 @@ internal sealed partial class OptionsSections
                 try
                 {
                     PlaketteSecrets.Current.Remove(entry.Module, entry.Key);
-                    _state.ForgetSessionSecret(entry.Module, entry.Key);
                 }
                 catch (SecretStoreException ex) { _state.Report(NoticeKind.Error, ex.Message); }
                 LoadSecrets();
@@ -657,18 +573,6 @@ internal sealed partial class OptionsSections
     {
         string area = Modules().FirstOrDefault(m => m.Id == entry.Module).Label ?? entry.Module;
         if (ViewMemory.SecretName(_state.Settings, entry.Module, entry.Key) is { } name) return area + " · " + name;
-        // Passwörter des Imports von ZebraDesigner-3-/NiceLabel-Dateien mit verständlichem Namen
-        if (entry.Module == Plakette.Import.NiceLabel.Mapping.PlaketteConversion.ImporterId)
-        {
-            string? known = entry.Key switch
-            {
-                Plakette.Import.NiceLabel.Mapping.NiceLabelLabelImporter.ZipPasswordKey => ImportPasswordStrings.ImportPassword_Secret_Container,
-                Plakette.Import.NiceLabel.Mapping.NiceLabelLabelImporter.LabelPasswordKey => ImportPasswordStrings.ImportPassword_Secret_Label,
-                Plakette.Import.NiceLabel.Mapping.NiceLabelLabelImporter.LblKeyKey => ImportPasswordStrings.ImportPassword_Secret_LabelKey,
-                _ => null,
-            };
-            if (known is not null) return area + " · " + known;
-        }
         if (entry.Module == PlaketteSecrets.DatabaseModule && entry.Key.LastIndexOf(':') is > 0 and int colon) return area + " · " + entry.Key[..colon];
         return area + " · " + entry.Key;
     }

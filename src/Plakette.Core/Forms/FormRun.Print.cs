@@ -534,7 +534,7 @@ internal sealed partial class FormRun
 
     /// <summary>
     /// Schreibt Druckdaten in eine Datei (Umleitung in eine Datei, Auftragsdatei des verteilten Drucks, Store in eine Datei).
-    /// Spezifikation 0.3 §4.2: nie in eine Datei, die Plakette als Etikett öffnet (.plakette, .nlbl, .lbl, Endungen der Module).
+    /// Spezifikation 0.3 §4.2: nie in eine Datei, die Plakette als Etikett öffnet (.plakette, Endungen der Module).
     /// </summary>
     private static void WriteBytes(string path, byte[] data, bool append)
     {

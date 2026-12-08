@@ -76,9 +76,9 @@
   </data>
   <data name="Library_Cli_Help" xml:space="preserve">
     <value>库与运行：
-  {0} convert --batch &lt;源文件夹&gt; &lt;目标文件夹&gt; [--recursive] [--overwrite] [--library &lt;文件夹&gt;] [--password-file &lt;文件&gt;]
-      将已安装模块可读取的所有文件（ZPL、.nlbl/.lbl …）转换为 .plakette，并为每个文件生成报告
-  {0} import &lt;文件|文件夹&gt; [&lt;目标&gt;] [--library &lt;文件夹&gt;] [--password-file &lt;文件&gt;]
+  {0} convert --batch &lt;源文件夹&gt; &lt;目标文件夹&gt; [--recursive] [--overwrite] [--library &lt;文件夹&gt;]
+      将已安装模块可读取的所有文件（ZPL、EPL2、CPCL …）转换为 .plakette，并为每个文件生成报告
+  {0} import &lt;文件|文件夹&gt; [&lt;目标&gt;] [--library &lt;文件夹&gt;]
       转换一个文件或一个文件夹（也可转换到库中）
   {0} migrate &lt;文件|文件夹&gt; [--output &lt;文件夹&gt;] [--recursive] [--dry-run] [--no-backup]
       将旧的 Plakette 文件升级到当前格式版本（备份 *.v1.bak）
@@ -88,7 +88,7 @@
       将打印图像保存为 PNG（1 位），PDF/SVG 通过已安装的导出器；也可：convert &lt;标签&gt; &lt;图像.png&gt;
   {0} status [--printer &lt;名称&gt; | --network &lt;主机[:端口]&gt;]
       查询网络打印机的状态（~HS）
-  {0} compare &lt;a&gt; &lt;b&gt; [--image &lt;差异.png&gt;] [--report &lt;报告.md&gt;] [--password-file &lt;文件&gt;]
+  {0} compare &lt;a&gt; &lt;b&gt; [--image &lt;差异.png&gt;] [--report &lt;报告.md&gt;]
       按属性和打印图像比较两个标签，并生成验收报告
   {0} library &lt;命令&gt; … [--library &lt;文件夹&gt;]
       模板库：init、list、search、info、add、checkout、checkin、discard、unlock、approve、revoke、history、
@@ -142,7 +142,7 @@
     <value>未安装“{0}”的导出器。</value>
   </data>
   <data name="Library_Cli_NoImporters" xml:space="preserve">
-    <value>未安装导入模块（ZPL、.nlbl/.lbl 等以模块形式提供）。</value>
+    <value>未安装导入模块。</value>
   </data>
   <data name="Library_Cli_NoLibrary" xml:space="preserve">
     <value>未指定库：请使用 --library &lt;文件夹&gt;，或在设置中设置库。</value>
@@ -205,16 +205,16 @@
     <value>{0}：已解除锁定</value>
   </data>
   <data name="Library_Cli_UsageBatch" xml:space="preserve">
-    <value>用法：{0} convert --batch &lt;源文件夹&gt; &lt;目标文件夹&gt; [--recursive] [--overwrite] [--library &lt;文件夹&gt;] [--details] [--password-file &lt;文件&gt;] [--json]</value>
+    <value>用法：{0} convert --batch &lt;源文件夹&gt; &lt;目标文件夹&gt; [--recursive] [--overwrite] [--library &lt;文件夹&gt;] [--details] [--json]</value>
   </data>
   <data name="Library_Cli_UsageCheck" xml:space="preserve">
     <value>用法：{0} check &lt;标签.plakette&gt;… [--var &lt;名称&gt;=&lt;值&gt;]… [--start &lt;计数器&gt;=&lt;n&gt;]… [--set &lt;对象&gt;=&lt;内容&gt;]… [--quantity &lt;n&gt;] [--strict] [--json]</value>
   </data>
   <data name="Library_Cli_UsageCompare" xml:space="preserve">
-    <value>用法：{0} compare &lt;a&gt; &lt;b&gt; [--image &lt;差异.png&gt;] [--report &lt;报告.md&gt;] [--password-file &lt;文件&gt;] [--json]</value>
+    <value>用法：{0} compare &lt;a&gt; &lt;b&gt; [--image &lt;差异.png&gt;] [--report &lt;报告.md&gt;] [--json]</value>
   </data>
   <data name="Library_Cli_UsageImport" xml:space="preserve">
-    <value>用法：{0} import &lt;文件|文件夹&gt; [&lt;目标&gt;] [--output …] [--dpi 203|300|600] [--label &lt;n&gt;] [--recursive] [--overwrite] [--library &lt;文件夹&gt;] [--details|--report] [--password-file &lt;文件&gt;] [--json]</value>
+    <value>用法：{0} import &lt;文件|文件夹&gt; [&lt;目标&gt;] [--output …] [--dpi 203|300|600] [--label &lt;n&gt;] [--recursive] [--overwrite] [--library &lt;文件夹&gt;] [--details|--report] [--json]</value>
   </data>
   <data name="Library_Cli_UsageLibrary" xml:space="preserve">
     <value>用法：{0} library &lt;命令&gt; [参数] [--library &lt;文件夹&gt;] [--json] – 命令：init、list、search、info、add、checkout、checkin、discard、unlock、approve、revoke、history、diff、rollback、get、tags、describe、move、delete、trash、restore、purge、test</value>
@@ -636,7 +636,7 @@ remove &lt;对象或变量&gt; – 删除
     <value>转换…</value>
   </data>
   <data name="Library_Start_MigrateText" xml:space="preserve">
-    <value>将其他程序的整个标签文件夹（ZPL、EPL2、CPCL、TSPL、DPL、SBPL、cab JScript、Brother QL/P-touch .bin、ZebraDesigner 3/NiceLabel .nlbl/.nsln/.lbl）转换为 Plakette，存入文件夹或库中，并为每个文件生成报告。</value>
+    <value>将其他程序的整个标签文件夹（ZPL、EPL2、CPCL、TSPL、DPL、SBPL、cab JScript、Brother QL/P-touch .bin）转换为 Plakette，存入文件夹或库中，并为每个文件生成报告。</value>
   </data>
   <data name="Library_Start_Open" xml:space="preserve">
     <value>从库中打开</value>
@@ -921,9 +921,6 @@ remove &lt;对象或变量&gt; – 删除
     <value>{0}：已跳过 – {1}</value>
   </data>
   <data name="Library_Cli_BatchSummarySkipped" xml:space="preserve">
-    <value>已转换 {0} 个文件，{1} 个因已存在而跳过，{2} 个因缺少导入模块而跳过，{3} 个失败。</value>
-  </data>
-  <data name="Library_Cli_ModuleMissingShort" xml:space="preserve">
-    <value>未安装 {0} 文件的导入模块</value>
+    <value>已转换 {0} 个文件，{1} 个因已存在而跳过，{2} 个失败。</value>
   </data>
 </root>

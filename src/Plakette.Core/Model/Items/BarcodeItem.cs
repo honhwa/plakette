@@ -28,7 +28,7 @@ public enum HumanReadableAlign
 }
 
 /// <summary>
-/// Barcode-Typ: die 15 Typen von Plakette 0.1, die übrigen Symbologien von ZebraDesigner 3 (Kapitel 14, OB-427 … OB-472;
+/// Barcode-Typ: die 15 Typen von Plakette 0.1, die übrigen Symbologien anderer Etikettenprogramme (Kapitel 14, OB-427 … OB-472;
 /// GS1 DataBar Expanded Stacked als eigener Typ), GS1 Digital Link und weitere, die Zebra-Drucker kennen. Neue Werte immer
 /// hinten anfügen (der Zahlenwert ist nicht Teil des Dateiformats, der Name schon).
 /// </summary>

@@ -123,11 +123,11 @@ public sealed class FormModelTests
     public void Fremde_Formulare_mit_unbekannten_Arten_laden_tolerant_und_werden_gemeldet()
     {
         var json = """
-            {"formatVersion":2,"labels":[{}],"forms":[{"id":"f","x-nicelabel":{"a":1},"objects":[{"type":"Button","id":"b","x-nicelabel":{"Caption":"OK"}}],
+            {"formatVersion":2,"labels":[{}],"forms":[{"id":"f","x-fremd":{"a":1},"objects":[{"type":"Button","id":"b","x-fremd":{"Caption":"OK"}}],
              "events":[{"event":"loaded","actions":[{"type":"RunScript","id":"r"}]}]}]}
             """;
         var document = LabelFile.Deserialize(json);
-        Assert.Contains("x-nicelabel", LabelFile.Serialize(document), StringComparison.Ordinal);
+        Assert.Contains("x-fremd", LabelFile.Serialize(document), StringComparison.Ordinal);
         var codes = FormValidator.Validate(document).Select(i => i.Code).ToList();
         Assert.Contains("form.object.type", codes);
         Assert.Contains("form.action.type", codes);

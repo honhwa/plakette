@@ -13,7 +13,7 @@ namespace Plakette.Core.Extensibility;
 /// <param name="Target">Geschriebene <c>.plakette</c>-Datei; null bei einem Fehler oder wenn übersprungen.</param>
 /// <param name="Report">Bericht des Importers; null bei einem Fehler.</param>
 /// <param name="Error">Fehler bzw. Grund des Überspringens in der Sprache der Oberfläche; null = umgewandelt.</param>
-/// <param name="Skipped">Übersprungen statt gescheitert (UX-006, UX-011): Ziel vorhanden bzw. Modul fehlt.</param>
+/// <param name="Skipped">Übersprungen statt gescheitert (UX-011): das Ziel gibt es schon.</param>
 /// <param name="Problem">Maschinenlesbarer Grund des Fehlers (z. B. Passwort fehlt), wie <see cref="LabelImportException.Problem"/>.</param>
 /// <param name="SecretKey">Schlüssel des geheimen Werts, der fehlt bzw. nicht passt; null = keiner.</param>
 public sealed record BatchConversion(string Source, string? Target, ImportReport? Report, string? Error, BatchSkip Skipped = BatchSkip.None,
@@ -26,8 +26,6 @@ public enum BatchSkip
     None,
     /// <summary>Die Zieldatei gibt es schon (ohne Überschreiben) – kein Fehler, ein zweiter Lauf setzt so wieder auf.</summary>
     TargetExists,
-    /// <summary>Eine Vorlage eines anderen Etikettenprogramms (<c>.nlbl</c>, <c>.lbl</c>), für die das Importmodul fehlt.</summary>
-    ModuleMissing,
 }
 
 /// <summary>
@@ -38,32 +36,6 @@ public static class LabelImport
 {
     /// <summary>Größe des Kopfs, den <see cref="ILabelImporter.CanImport"/> sieht.</summary>
     public const int HeaderBytes = 4096;
-
-    /// <summary>
-    /// Endungen von Vorlagen anderer Etikettenprogramme, die nur ein optionales Importmodul liest (nicht im Standardpaket).
-    /// Fehlt das Modul, sagen Öffnen, Ziehen aufs Fenster und Stapel-Umwandlung das deutlich, statt die Datei still zu übergehen.
-    /// </summary>
-    public static IReadOnlyList<string> ModuleOnlyExtensions { get; } = [".nlbl", ".lbl"];
-
-    /// <summary>Braucht die Datei ein Importmodul, das nicht installiert ist (z. B. <c>.nlbl</c> ohne Modul)?</summary>
-    public static bool NeedsMissingModule(ModuleCatalog catalog, string path)
-    {
-        ArgumentNullException.ThrowIfNull(catalog);
-        ArgumentNullException.ThrowIfNull(path);
-        return ModuleOnlyExtensions.Contains(Path.GetExtension(path), StringComparer.OrdinalIgnoreCase) && !HasImporterFor(catalog, path);
-    }
-
-    /// <summary>Meldung „… lässt sich noch nicht öffnen“ mit dem Hinweis, wie man das Importmodul bekommt.</summary>
-    public static string ModuleMissingMessage(string path) =>
-        string.Format(CultureInfo.CurrentCulture, Strings.Core_Import_ModuleMissing, Path.GetFileName(path), ModuleHint([Path.GetExtension(path).ToLowerInvariant()]));
-
-    /// <summary>Hinweis, wofür das Importmodul nötig ist und wie man es bekommt, für die Endungen <paramref name="extensions"/>.</summary>
-    public static string ModuleHint(IEnumerable<string> extensions) =>
-        string.Format(CultureInfo.CurrentCulture, Strings.Core_Import_ModuleHint, string.Join("/", extensions));
-
-    /// <summary>Die Endungen aus <see cref="ModuleOnlyExtensions"/>, für die in <paramref name="catalog"/> kein Modul installiert ist.</summary>
-    public static IReadOnlyList<string> MissingModuleExtensions(ModuleCatalog catalog) =>
-        [.. ModuleOnlyExtensions.Where(e => NeedsMissingModule(catalog, "x" + e))];
 
     /// <summary>Gibt es einen Importer für die Datei (nur nach Endung)?</summary>
     public static bool HasImporterFor(ModuleCatalog catalog, string path)
@@ -123,13 +95,12 @@ public static class LabelImport
     }
 
     /// <summary>
-    /// Warum kein Importer die Datei liest: Modul fehlt (<c>.nlbl</c>/<c>.lbl</c>), Inhalt passt nicht zur Endung (z. B. eine
-    /// <c>.txt</c> ohne ZPL) oder keine bekannte Endung.
+    /// Warum kein Importer die Datei liest: Inhalt passt nicht zur Endung (z. B. eine <c>.txt</c> ohne ZPL) oder keine
+    /// bekannte Endung.
     /// </summary>
     private static string NoImporterMessage(ModuleCatalog catalog, string path)
     {
         string name = Path.GetFileName(path);
-        if (NeedsMissingModule(catalog, path)) return ModuleMissingMessage(path);
         var extension = Path.GetExtension(path);
         var matching = catalog.Importers.Where(i => i.Extensions.Contains(extension, StringComparer.OrdinalIgnoreCase)).Select(i => i.DisplayName).ToList();
         if (matching.Count == 1)
@@ -143,9 +114,8 @@ public static class LabelImport
     /// <summary>
     /// Wandelt alle Dateien eines Ordners um, für die es einen Importer gibt (ohne Bilddateien, <see cref="FolderImporters"/>), und schreibt je Datei
     /// <c>Name.plakette</c> nach <paramref name="outputFolder"/> (Unterordner wie in der Quelle). Vorhandene Dateien bleiben,
-    /// außer mit <paramref name="overwrite"/> (übersprungen, kein Fehler). Vorlagen anderer Programme ohne installiertes Modul
-    /// (<see cref="ModuleOnlyExtensions"/>) stehen als übersprungen mit Hinweis im Ergebnis. Eine Datei, die scheitert, hält
-    /// den Stapel nicht auf.
+    /// außer mit <paramref name="overwrite"/> (übersprungen, kein Fehler). Eine Datei, die scheitert, hält den Stapel nicht
+    /// auf.
     /// </summary>
     public static IReadOnlyList<BatchConversion> ConvertFolder(ModuleCatalog catalog, string inputFolder, string outputFolder, ImportOptions options,
         bool recursive, bool overwrite, CancellationToken cancellationToken)
@@ -156,17 +126,12 @@ public static class LabelImport
         ArgumentNullException.ThrowIfNull(options);
         var results = new List<BatchConversion>();
         var files = Directory.EnumerateFiles(inputFolder, "*", recursive ? SearchOption.AllDirectories : SearchOption.TopDirectoryOnly)
-            .Where(f => !LabelFile.IsLabelPath(f) && (HasFolderImporterFor(catalog, f) || NeedsMissingModule(catalog, f))).Order(StringComparer.OrdinalIgnoreCase);
+            .Where(f => !LabelFile.IsLabelPath(f) && HasFolderImporterFor(catalog, f)).Order(StringComparer.OrdinalIgnoreCase);
         foreach (var file in files)
         {
             cancellationToken.ThrowIfCancellationRequested();
             var relative = Path.GetRelativePath(inputFolder, file);
             var target = Path.Combine(outputFolder, Path.ChangeExtension(relative, LabelFile.Extension));
-            if (NeedsMissingModule(catalog, file))
-            {
-                results.Add(new BatchConversion(file, null, null, ModuleMissingMessage(file), BatchSkip.ModuleMissing));
-                continue;
-            }
             if (!overwrite && File.Exists(target))
             {
                 results.Add(new BatchConversion(file, null, null, string.Format(CultureInfo.CurrentCulture, Strings.Core_Import_TargetExists, Path.GetFileName(target)), BatchSkip.TargetExists));

@@ -22,8 +22,6 @@ internal static class CompareCommand
     [
         new("image", true, false, "--bild", "--image"),
         new("report", true, false, "--bericht", "--report"),
-        // Passwort der Dateien aus ZebraDesigner 3 bzw. NiceLabel aus einer Datei (nie als Klartext-Argument)
-        ImportPasswords.Option,
     ];
 
     public static int Run(IReadOnlyList<string> args, CliContext context)
@@ -38,16 +36,14 @@ internal static class CompareCommand
         string current = a;
         try
         {
-            // --passwort-datei gilt für beide Dateien; eine nicht lesbare Datei beendet den Befehl vor dem Vergleich
-            var secrets = ImportPasswords.Source(parsed.Value("passwordFile"), context);
+            var secrets = context.Secrets();
             before = Load(a, context, secrets);
             current = b;
             after = Load(b, context, secrets);
         }
         catch (LabelImportException ex)
         {
-            // Fehlt ein Passwort oder passt es nicht: mit den Wegen, es anzugeben
-            response.Error(CliCodes.FileInvalid, ImportPasswords.Message(current, ex));
+            response.Error(CliCodes.FileInvalid, ex.Message);
             return response.Finish(CommandLine.ExitError);
         }
         catch (LabelFileException ex)
@@ -80,7 +76,6 @@ internal static class CompareCommand
     private static LabelDocument Load(string path, CliContext context, ISecretSource secrets)
     {
         if (LabelFile.IsLabelPath(path) || !LabelImport.HasImporterFor(context.Modules(), path)) return LabelFile.Load(path);
-        // Passwort der Dateien aus ZebraDesigner 3 bzw. NiceLabel: --passwort-datei, Umgebung oder gemerkt
         var options = new ImportOptions { Secrets = secrets };
         return LabelImport.ImportFile(context.Modules(), path, options, context.CancellationToken).Document;
     }

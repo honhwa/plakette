@@ -10,7 +10,7 @@ namespace Plakette.Tests.Import.RasterImport;
 
 /// <summary>
 /// Spezifikation §7 C18c: MCP <c>label_import</c> liest Brother-Rasterdaten und Bilder über den Test-Katalog wie die App
-/// (<see cref="Plakette.Tests.Import.NiceLabel.NiceLabelTestFiles.Catalog"/>), mit Bericht; eine falsche Erwartung an das Format wird abgelehnt.
+/// (<see cref="AppModules.Catalog"/>), mit Bericht; eine falsche Erwartung an das Format wird abgelehnt.
 /// </summary>
 [Collection(PathGuardCollection.Name)]
 public sealed class RasterImportMcpTests

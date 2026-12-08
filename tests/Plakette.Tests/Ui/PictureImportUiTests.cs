@@ -7,7 +7,6 @@ using Avalonia.Threading;
 using Plakette.Core.Extensibility;
 using Plakette.Core.Model;
 using Plakette.Core.Settings;
-using Plakette.Tests.Import.NiceLabel;
 using Plakette.Tests.Import.RasterImport;
 using Plakette.Tests.TestSupport;
 using Plakette.UI;
@@ -35,7 +34,7 @@ public sealed class PictureImportUiTests : IDisposable
     private static void WithModules(Action test)
     {
         var previous = PlaketteModules.Current;
-        PlaketteModules.Use(NiceLabelTestFiles.Catalog());
+        PlaketteModules.Use(AppModules.Catalog());
         try { test(); }
         finally { PlaketteModules.Use(previous); }
     }

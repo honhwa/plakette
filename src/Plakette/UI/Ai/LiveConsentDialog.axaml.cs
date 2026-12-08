@@ -83,12 +83,33 @@ public partial class LiveConsentDialog : Window
         dialog.Opened += (_, _) => dialog.Activate();
         try
         {
-            await dialog.ShowDialog(Import.ImportPasswordDialog.TopmostOwned(owner));
+            await dialog.ShowDialog(TopmostOwned(owner));
         }
         finally
         {
             if (ReferenceEquals(LastOpened, dialog)) LastOpened = null;
         }
         return dialog._allowed && !cancellationToken.IsCancellationRequested;
+    }
+
+    /// <summary>
+    /// Besitzer der Rückfrage: das zuletzt geöffnete sichtbare modale Fenster (<see cref="Window.IsDialog"/>), das
+    /// <paramref name="window"/> (mittelbar) gehört, sonst <paramref name="window"/> selbst. Nicht modale Fenster
+    /// (Importbericht, Hilfe, Formular …) werden übergangen – über ihnen wäre die Rückfrage nur zu ihnen modal und das
+    /// Hauptfenster währenddessen bedienbar; modale Fenster in ihnen zählen aber mit.
+    /// </summary>
+    private static Window TopmostOwned(Window window) => TopmostModal(window) ?? window;
+
+    private static Window? TopmostModal(Window window)
+    {
+        var owned = window.OwnedWindows;
+        for (int i = owned.Count - 1; i >= 0; i--)
+        {
+            var child = owned[i];
+            if (!child.IsVisible) continue;
+            if (TopmostModal(child) is { } deeper) return deeper;
+            if (child.IsDialog) return child;
+        }
+        return null;
     }
 }

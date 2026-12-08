@@ -769,9 +769,9 @@ internal sealed class LiveServer : IDisposable
         return null;
     }
 
-    /// <summary>Ist über <paramref name="window"/> ein Fenster mit einem Passwortfeld offen (Importpasswort, Kennwortschutz …)?</summary>
+    /// <summary>Ist über <paramref name="window"/> ein Fenster mit einem Passwortfeld offen (Kennwortschutz, Anmeldung …)?</summary>
     internal static bool PasswordDialogOpen(Window window) => window.OwnedWindows.Any(w => w.IsVisible
-        && (w is Import.ImportPasswordDialog || Avalonia.VisualTree.VisualExtensions.GetVisualDescendants(w).OfType<TextBox>().Any(t => t.PasswordChar != default)
+        && (Avalonia.VisualTree.VisualExtensions.GetVisualDescendants(w).OfType<TextBox>().Any(t => t.PasswordChar != default)
             || PasswordDialogOpen(w)));
 
     // ----- Auswahl und Seiten -----

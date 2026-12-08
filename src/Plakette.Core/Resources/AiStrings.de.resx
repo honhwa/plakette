@@ -114,7 +114,7 @@
     <value>Oder nur für ein Projekt, in der Datei .mcp.json des Projekts:</value>
   </data>
   <data name="Ai_Setup_Password" xml:space="preserve">
-    <value>Tragen Sie keine Passwörter (etwa PLAKETTE_NLBL_PASSWORD) in .mcp.json ein: Plakette nutzt die von der App gemerkten Passwörter.</value>
+    <value>Tragen Sie keine Passwörter in .mcp.json ein: Plakette nutzt die von der App gemerkten Passwörter.</value>
   </data>
   <data name="Ai_Setup_NothingChanged" xml:space="preserve">
     <value>Was die KI darf, legen Sie in Plakette unter Einstellungen › KI-Assistenten fest (Einstellungen und Richtlinien ai.*).</value>

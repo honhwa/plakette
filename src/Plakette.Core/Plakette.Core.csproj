@@ -71,9 +71,6 @@
     <!-- B18 Optionen, Einstellungen, Setup, Hilfe -->
     <EmbeddedResource Update="Resources\OptionsStrings.resx" StronglyTypedLanguage="CSharp" StronglyTypedNamespace="Plakette.Core.Resources"
                       StronglyTypedClassName="OptionsStrings" StronglyTypedFileName="$(IntermediateOutputPath)OptionsStrings.g.cs" PublicClass="true" />
-    <!-- Import von ZebraDesigner-3-/NiceLabel-Dateien: Passwortabfrage (Oberfläche, Einstellungen, Befehlszeile) -->
-    <EmbeddedResource Update="Resources\ImportPasswordStrings.resx" StronglyTypedLanguage="CSharp" StronglyTypedNamespace="Plakette.Core.Resources"
-                      StronglyTypedClassName="ImportPasswordStrings" StronglyTypedFileName="$(IntermediateOutputPath)ImportPasswordStrings.g.cs" PublicClass="true" />
     <!-- B19 Produktion, IT, regulierte Umgebungen -->
     <EmbeddedResource Update="Resources\ProductionStrings.resx" StronglyTypedLanguage="CSharp" StronglyTypedNamespace="Plakette.Core.Resources"
                       StronglyTypedClassName="ProductionStrings" StronglyTypedFileName="$(IntermediateOutputPath)ProductionStrings.g.cs" PublicClass="true" />

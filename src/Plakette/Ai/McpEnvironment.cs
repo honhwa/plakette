@@ -30,7 +30,7 @@ internal sealed class McpEnvironment
     /// <summary>Uhr für Daten (Datum/Uhrzeit-Variablen) und Protokoll.</summary>
     public IClock Clock { get; init; } = SystemClock.Instance;
 
-    /// <summary>Umgebungsvariablen (<c>CLAUDE_PROJECT_DIR</c>, <c>PLAKETTE_NLBL_PASSWORD</c> …).</summary>
+    /// <summary>Umgebungsvariablen (<c>CLAUDE_PROJECT_DIR</c> …).</summary>
     public Func<string, string?> Environment { get; init; } = System.Environment.GetEnvironmentVariable;
 
     /// <summary>Gemerkte geheime Werte (geschützte Ablage).</summary>

@@ -25,7 +25,6 @@ public partial class MainWindow : Window
     private readonly PageEntry[] _pages = [];
     private readonly DispatcherTimer _infoTimer = new() { Interval = TimeSpan.FromSeconds(8) };
     private readonly Func<Task<UnsavedChoice>>? _askUnsaved;
-    private readonly Func<ImportPasswordRequest, Task<ImportPasswordAnswer?>>? _askImportPassword;
     private readonly Func<Avalonia.Platform.Storage.IStorageProvider?>? _storage;
     private PageEntry? _current;
     private bool _pageVisible;
@@ -71,9 +70,6 @@ public partial class MainWindow : Window
             _storage = () => StorageProvider;
             state.AskUnsaved = _askUnsaved;
             state.Storage = _storage;
-            // Passwort beim Import (Dateien aus ZebraDesigner 3/NiceLabel, geschützte .lbl)
-            _askImportPassword = request => Import.ImportPasswordDialog.AskAsync(this, request);
-            state.AskImportPassword = _askImportPassword;
         }
 
         state.Notice += ShowNotice;
@@ -99,7 +95,6 @@ public partial class MainWindow : Window
             state.TabsChanged -= UpdateTitle;
             if (ReferenceEquals(state.AskUnsaved, _askUnsaved)) state.AskUnsaved = null;
             if (ReferenceEquals(state.Storage, _storage)) state.Storage = null;
-            if (ReferenceEquals(state.AskImportPassword, _askImportPassword)) state.AskImportPassword = null;
         };
 
         Opened += (_, _) =>
@@ -108,15 +103,10 @@ public partial class MainWindow : Window
             if (!_screenshot) ThemeManager.ApplyWindowChrome(this);
             if (state.StartupProblem is { } problem) ShowNotice(NoticeKind.Warning, problem);
             if (_screenshot) return;
-            // Erst die Abfrage der Ansicht (falls eingestellt), dann „Öffnen mit“ beim Start mit einer Datei, die ein
-            // Passwort braucht (ZebraDesigner 3/NiceLabel) – nie zwei Rückfragen gleichzeitig
+            // Die Abfrage der Ansicht (falls eingestellt)
             var prompt = StartPrompt;
             StartPrompt = null;
-            Ui.Run(state, async () =>
-            {
-                if (prompt is not null) await prompt();
-                if (state.TakePendingStartImport() is { } pending) OpenFromSystem(pending);
-            }, Strings.App_Command_Open);
+            if (prompt is not null) Ui.Run(state, prompt, Strings.App_Command_Open);
         };
         AddHandler(KeyDownEvent, OnPreviewKeyDown, RoutingStrategies.Tunnel);
         // B18: F1 (Hilfe), Strg+, (Einstellungen), Dateien aufs Fenster ziehen, Lage des Fensters merken

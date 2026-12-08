@@ -208,24 +208,8 @@ public partial class DesignerPage
         DataSourceSet set;
         try
         {
-            // Eingegebene bzw. gemerkte Passwörter (Dateien aus ZebraDesigner 3/NiceLabel) wie beim Öffnen
+            // Geheime Werte eines Moduls wie beim Öffnen: die gemerkten
             set = await Task.Run(() => DataModelExchange.Load(path, PlaketteModules.Current, _state.ImportSecrets));
-        }
-        catch (DataModelException ex) when (ex.InnerException is LabelImportException { Problem: not ImportProblem.None, ImporterId: { } importer, SecretKey: { } key }
-            && _state.AskImportPassword is not null && !_state.IsAskingImportPassword)
-        {
-            // Passwort fehlt oder passt nicht: danach fragen (wie beim Öffnen) und mit dem eingegebenen erneut lesen
-            var options = new ImportOptions { SourcePath = path, Secrets = _state.ImportSecrets };
-            if (!await _state.PromptAndRetryAsync(Path.GetFullPath(path), options, importer, key, null, apply: false, ImportPasswordPurpose.DataSource)) return null;
-            try
-            {
-                set = await Task.Run(() => DataModelExchange.Load(path, PlaketteModules.Current, _state.ImportSecrets));
-            }
-            catch (DataModelException again)
-            {
-                _state.Report(NoticeKind.Error, again.Message);
-                return null;
-            }
         }
         catch (DataModelException ex)
         {

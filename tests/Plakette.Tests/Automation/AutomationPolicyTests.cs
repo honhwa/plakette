@@ -702,10 +702,10 @@ public sealed class AutomationPolicyTests : IDisposable
         using (var stream = File.Create(above)) stream.SetLength(AutomationLimits.MaxFileBytes + 1);
         Assert.Equal(AutomationCodes.PathDenied, Assert.Throws<AutomationException>(() => policy.PrepareRead(above)).Code);
         // Endungen der Import-Module
-        var module = _temp.File("x.nlbl");
+        var module = _temp.File("x.sample");
         File.WriteAllText(module, "x");
         Assert.Equal(AutomationCodes.PathDenied, Assert.Throws<AutomationException>(() => policy.PrepareRead(module)).Code);
-        Assert.Equal(Path.GetFullPath(module), policy.PrepareRead(module, [".nlbl"]));
+        Assert.Equal(Path.GetFullPath(module), policy.PrepareRead(module, [".sample"]));
     }
 
     /// <summary>SEC-039, SEC-044: im Bereich der KI nur Rechner aus files.trustedHosts, ohne Rückfrage, Bestätigung oder files.remote = allow.</summary>

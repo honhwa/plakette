@@ -16,9 +16,9 @@ using Plakette.UI.Pages;
 namespace Plakette.Tests.Ui;
 
 /// <summary>
-/// Befunde der Prüfung „Bedienung wie ein Kunde“ in der Oberfläche: lesbare Namen (UX-003), Vorlagen ohne Importmodul
-/// (UX-006), eine Zeile Befehlsleiste (UX-005), F6 (UX-018), Druckstation (UX-016), Demo ohne Warnungen (UX-021) und die
-/// Karten „Bedingung“ und „Beschreibung“ (B1-Nachtrag).
+/// Befunde der Prüfung „Bedienung wie ein Kunde“ in der Oberfläche: lesbare Namen (UX-003), eine Zeile Befehlsleiste
+/// (UX-005), F6 (UX-018), Druckstation (UX-016), Demo ohne Warnungen (UX-021) und die Karten „Bedingung“ und
+/// „Beschreibung“ (B1-Nachtrag).
 /// </summary>
 public sealed class FixUxUiTests
 {
@@ -69,24 +69,6 @@ public sealed class FixUxUiTests
         Assert.Equal(before, File.ReadAllText(path));
     }
 
-    [Fact]
-    public void Vorlagen_ohne_Importmodul_werden_klar_angesagt()
-    {
-        using var temp = new TempFolder();
-        var path = temp.File("alt.nlbl");
-        File.WriteAllText(path, "PK");
-        With((state, window, page) =>
-        {
-            var notices = new List<string>();
-            state.Notice += (_, text) => notices.Add(text);
-            var document = state.Document;
-            Assert.False(state.OpenFile(path));
-            Assert.Same(document, state.Document);
-            var notice = Assert.Single(notices);
-            Assert.Contains("alt.nlbl", notice, StringComparison.Ordinal);
-            Assert.Contains("Importmodul", notice, StringComparison.Ordinal);
-        });
-    }
 
     [Fact]
     public void Befehlsleiste_bleibt_eine_Zeile_und_das_Menue_enthaelt_die_uebrigen_Befehle()

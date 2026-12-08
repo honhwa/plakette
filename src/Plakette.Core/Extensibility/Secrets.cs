@@ -62,7 +62,7 @@ public interface IModuleSecretStore : ISecretSource
 
 /// <summary>
 /// Mehrere Quellen geheimer Werte hintereinander: der erste gesetzte Wert gilt (z. B. ein eben eingegebenes Passwort vor
-/// den gemerkten Werten, oder <c>--passwort-datei</c> vor der geschützten Ablage).
+/// den gemerkten Werten).
 /// </summary>
 public sealed class LayeredSecretSource : ISecretSource
 {

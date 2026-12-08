@@ -117,7 +117,7 @@
     <value>Ou pour un seul projet, dans le fichier .mcp.json du projet :</value>
   </data>
   <data name="Ai_Setup_Password" xml:space="preserve">
-    <value>N’inscrivez pas de mots de passe (comme PLAKETTE_NLBL_PASSWORD) dans .mcp.json : Plakette utilise les mots de passe enregistrés par l’application.</value>
+    <value>N’inscrivez pas de mots de passe dans .mcp.json : Plakette utilise les mots de passe enregistrés par l’application.</value>
   </data>
   <data name="Ai_Setup_NothingChanged" xml:space="preserve">
     <value>Ce que l’IA peut faire se règle dans Plakette sous Paramètres › Assistants IA (paramètres et stratégies ai.*).</value>

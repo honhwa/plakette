@@ -153,11 +153,12 @@ internal sealed partial class AppState
     }
 
     /// <summary>
-    /// Öffnet <paramref name="path"/> in einem neuen Reiter (bzw. wechselt zu dem, in dem die Datei schon offen ist). Braucht
-    /// die Datei ein Passwort, wird die Abfrage abgewartet: der neue Reiter bleibt aktiv und nimmt das Etikett auf; erst wenn
-    /// sie abgebrochen wird oder scheitert, schließt er wieder (der bisherige Reiter bleibt unberührt).
+    /// Öffnet <paramref name="path"/> in einem neuen Reiter (bzw. wechselt zu dem, in dem die Datei schon offen ist). Scheitert
+    /// das Öffnen, schließt der neue Reiter wieder (der bisherige Reiter bleibt unberührt).
     /// </summary>
-    public async Task<bool> OpenInNewTabAsync(string path)
+    public Task<bool> OpenInNewTabAsync(string path) => Task.FromResult(OpenInNewTab(path));
+
+    private bool OpenInNewTab(string path)
     {
         string full;
         try { full = Path.GetFullPath(path); }
@@ -173,8 +174,8 @@ internal sealed partial class AppState
         }
         var previous = ActiveTab;
         var tab = NewTab();
-        if (await OpenFileAsync(full)) return true;
-        // Nicht lesbar bzw. abgebrochen: den leeren Reiter wieder schließen und zum bisherigen zurück
+        if (OpenFile(full)) return true;
+        // Nicht lesbar: den leeren Reiter wieder schließen und zum bisherigen zurück
         bool active = ReferenceEquals(_activeTab, tab);
         _tabs.Remove(tab);
         if (active) Activate(_tabs.Contains(previous) ? previous : _tabs[0]);

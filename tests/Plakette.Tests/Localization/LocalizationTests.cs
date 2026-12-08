@@ -32,8 +32,6 @@ public sealed partial class LocalizationTests
         "DeviceStrings",
         "OptionsStrings",
         "ProductionStrings",
-        // Import von ZebraDesigner-3-/NiceLabel-Dateien (Passwortabfrage)
-        "ImportPasswordStrings",
         // Druckersprachen, Druckersuche und KI-Assistenten
         "JscriptStrings",
         "QlRasterStrings",

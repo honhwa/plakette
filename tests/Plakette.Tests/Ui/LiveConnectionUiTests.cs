@@ -494,15 +494,15 @@ public sealed class LiveConnectionUiTests
         session.Undo();
         Assert.Equal(before, LabelFile.Serialize(f.State.Document));
 
-        // Offener Passwortdialog: kein Fensterbild
-        var request = new ImportPasswordRequest("c10.nlbl", "nicelabel", "c10Key", false, RememberByDefault: false);
-        var asking = Plakette.UI.Import.ImportPasswordDialog.AskAsync(f.Window, request);
+        // Offenes Fenster mit Passwortfeld: kein Fensterbild
+        var passwordWindow = new Window { Content = new TextBox { PasswordChar = '•' } };
+        passwordWindow.Show(f.Window);
         Dispatcher.UIThread.RunJobs();
         var refused = await f.Host.FailAsync("live_screenshot");
         Assert.Equal(AutomationCodes.LiveBusy, Code(refused));
         Assert.Equal(LiveStrings.Live_Busy_Password, (string?)refused["message"]);
-        Plakette.UI.Import.ImportPasswordDialog.LastOpened!.Close();
-        await asking;
+        passwordWindow.Close();
+        Dispatcher.UIThread.RunJobs();
         Assert.Contains((await f.Host.CallAsync("live_screenshot")).Content, c => c is ImageContentBlock);
     });
 

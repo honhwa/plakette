@@ -42,7 +42,6 @@
   --proof [--proof-date &lt;texte&gt;] [--title &lt;texte&gt;]   ligne d’épreuve sous chaque étiquette (PDF)
   --pdfa                      PDF/A-2b pour l’archivage
   --setting &lt;clé&gt;=&lt;valeur&gt;    paramètre pour l’exportateur d’un module (répétable)
-  --password-file &lt;fichier&gt;  mot de passe des fichiers ZebraDesigner 3/NiceLabel depuis un fichier (ou PLAKETTE_NLBL_PASSWORD_FILE / PLAKETTE_NLBL_PASSWORD)
   --values &lt;fichier&gt;          valeurs d’impression depuis un fichier (.values, .defaults : XML ou lignes nom=valeur ; .plakette-values) ; aussi pour print et convert
 Exemple :
   {0} export envoi.plakette epreuve.pdf --quantity 3 --sheet A4 --outline --proof</value>
@@ -63,7 +62,7 @@ Exemple :
     <value>{0} contient une étiquette ; pour {1} étiquettes, indiquez un fichier de sortie (un par étiquette) ou utilisez le PDF.</value>
   </data>
   <data name="Export_Cli_Usage" xml:space="preserve">
-    <value>Utilisation : {0} export &lt;fichier&gt; &lt;sortie.pdf|.png|.svg|-&gt; [--format &lt;id&gt;] [--dpi &lt;n&gt;] [--label &lt;n&gt;] [--mode vector|printed] [--sheet &lt;planche&gt;] [--quantity &lt;n&gt;] [--copies &lt;n&gt;] [--var &lt;nom&gt;=&lt;valeur&gt;]… [--start &lt;compteur&gt;=&lt;n&gt;]… [--values &lt;fichier&gt;] [--password-file &lt;fichier&gt;]</value>
+    <value>Utilisation : {0} export &lt;fichier&gt; &lt;sortie.pdf|.png|.svg|-&gt; [--format &lt;id&gt;] [--dpi &lt;n&gt;] [--label &lt;n&gt;] [--mode vector|printed] [--sheet &lt;planche&gt;] [--quantity &lt;n&gt;] [--copies &lt;n&gt;] [--var &lt;nom&gt;=&lt;valeur&gt;]… [--start &lt;compteur&gt;=&lt;n&gt;]… [--values &lt;fichier&gt;]</value>
   </data>
   <data name="Export_Data_BadName" xml:space="preserve">
     <value>{0} : le nom manque ou n’est pas un nom valide.</value>

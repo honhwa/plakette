@@ -39,8 +39,6 @@ internal static class InfoExtras
         else Line(string.Format(CultureInfo.CurrentCulture, OptionsStrings.Options_Info_ModuleList, string.Join(", ", catalog.Modules)));
         var formats = catalog.Importers.SelectMany(i => i.Extensions).Distinct(StringComparer.OrdinalIgnoreCase).Prepend(".plakette").ToArray();
         Line(string.Format(CultureInfo.CurrentCulture, OptionsStrings.Options_Info_Formats, string.Join(", ", formats)));
-        // UX-006: wie man Vorlagen anderer Programme öffnen kann, wenn das Modul fehlt
-        if (Core.Extensibility.LabelImport.MissingModuleExtensions(catalog) is { Count: > 0 } missing) Line(Core.Extensibility.LabelImport.ModuleHint(missing));
         foreach (var problem in catalog.Problems)
             Line(string.Format(CultureInfo.CurrentCulture, OptionsStrings.Options_Info_ModuleProblem, Path.GetFileName(problem.Path), problem.Message));
         builder.Group("", OptionsStrings.Options_Info_Modules, null, lines);

@@ -40,8 +40,6 @@ internal static class Program
         // C18c: eingebauter Import von Brother-Rasterdaten (QL, P-touch; .bin) und von Bilddateien als neues Etikett
         Core.Import.Raster.BrotherRasterImporter.Register(Core.Extensibility.PlaketteModules.Current);
         Core.Import.Raster.ImageFileImporter.Register(Core.Extensibility.PlaketteModules.Current);
-        // Eingebauter Import von ZebraDesigner-3-/NiceLabel-Dateien (.nlbl, .nsln, .slnx, .lbl, .xff); das Passwort fragt die Oberfläche ab
-        Plakette.Import.NiceLabel.Mapping.NiceLabelModule.RegisterBuiltIn(Core.Extensibility.PlaketteModules.Current);
         // B13: eingebaute Exporter (PDF, PNG, SVG)
         Core.Export.LabelExport.Register(Core.Extensibility.PlaketteModules.Current);
         // Geheime Werte (Import-Module, Datenquellen) auch für die Befehlszeile aus der geschützten Ablage – erst beim ersten Zugriff

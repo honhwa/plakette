@@ -133,7 +133,7 @@ internal static class PrinterSetup
     /// <summary>
     /// Wie <see cref="FilePath(string?, out string?)"/> für einen Drucker der Sprache <paramref name="language"/>
     /// (Spezifikation 0.3 §4.2): ohne Endung kommt die Endung der Sprache dazu (z. B. „.epl“, Raster „.pdf“); nie eine Datei,
-    /// die Plakette als Etikett öffnet (<c>.plakette</c>, <c>.nlbl</c>, <c>.lbl</c> und die Endungen geladener Importmodule).
+    /// die Plakette als Etikett öffnet (<c>.plakette</c> und die Endungen geladener Importmodule).
     /// </summary>
     public static string? FilePath(string? input, out string? error, Core.Model.PrinterLanguage language)
     {

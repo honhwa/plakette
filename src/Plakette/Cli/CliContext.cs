@@ -59,10 +59,7 @@ internal sealed class CliContext
     /// <summary>B14: Import- und Export-Module (Stapel-Umwandlung, Vergleich mit fremden Dateien); Standard: die des Programms.</summary>
     public Func<Core.Extensibility.ModuleCatalog> Modules { get; init; } = () => Core.Extensibility.PlaketteModules.Current;
 
-    /// <summary>
-    /// Umgebungsvariablen (z. B. <c>PLAKETTE_NLBL_PASSWORD</c> für den Import von ZebraDesigner-3-/NiceLabel-Dateien);
-    /// Tests setzen eigene.
-    /// </summary>
+    /// <summary>Umgebungsvariablen; Tests setzen eigene.</summary>
     public Func<string, string?> Environment { get; init; } = System.Environment.GetEnvironmentVariable;
 
     /// <summary>Gemerkte geheime Werte (geschützte Ablage); Tests setzen einen eigenen Speicher.</summary>

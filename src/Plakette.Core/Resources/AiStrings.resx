@@ -114,7 +114,7 @@
     <value>Or for a single project, in the file .mcp.json of the project:</value>
   </data>
   <data name="Ai_Setup_Password" xml:space="preserve">
-    <value>Do not put passwords (such as PLAKETTE_NLBL_PASSWORD) into .mcp.json: Plakette uses the passwords stored by the app.</value>
+    <value>Do not put passwords into .mcp.json: Plakette uses the passwords stored by the app.</value>
   </data>
   <data name="Ai_Setup_NothingChanged" xml:space="preserve">
     <value>What the AI may do is set in Plakette under Settings › AI assistants (ai.* settings and policies).</value>

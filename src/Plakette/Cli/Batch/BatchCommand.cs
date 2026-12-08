@@ -11,7 +11,7 @@ namespace Plakette.Cli.Batch;
 
 /// <summary>
 /// Stapel-Umwandlung (E13, Kapitel 14 IC-562, IC-568, IC-679): <c>umwandeln --stapel</c>/<c>convert --batch</c> und
-/// <c>importieren</c>/<c>import</c> wandeln fremde Dateien (ZPL, <c>.nlbl</c>/<c>.lbl</c> – je nach installierten
+/// <c>importieren</c>/<c>import</c> wandeln fremde Dateien (ZPL und die übrigen Druckdaten, Bilder – je nach installierten
 /// Modulen) in <c>.plakette</c> um, mit Bericht je Datei; <c>migrieren</c>/<c>migrate</c> bringt alte Plakette-Dateien
 /// (Formatversion 1) auf die aktuelle Formatversion. Ziel kann ein Ordner oder eine Bibliothek sein.
 /// </summary>
@@ -33,8 +33,6 @@ internal static class BatchCommand
         new("output", true, false, "--ausgabe", "--output", "-o"),
         new("dpi", true, false, "--dpi"),
         new("label", true, false, "--etikett", "--label"),
-        // Passwort der Dateien aus ZebraDesigner 3 bzw. NiceLabel aus einer Datei (nie als Klartext-Argument)
-        ImportPasswords.Option,
     ];
 
     private static readonly CliOption[] MigrateOptions =
@@ -68,16 +66,7 @@ internal static class BatchCommand
         var settings = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
         if (parsed.Value("dpi") is { } dpi) settings[Core.Import.Zpl.ZplImporter.DpiSetting] = dpi.Trim();
         if (parsed.Value("label") is { } label) settings[Core.Import.Zpl.ZplImporter.LabelSetting] = label.Trim();
-        ImportOptions options;
-        try
-        {
-            options = new ImportOptions { Secrets = ImportPasswords.Source(parsed.Value("passwordFile"), context), Settings = settings };
-        }
-        catch (LabelImportException ex)
-        {
-            response.Error(CliCodes.FileInvalid, ex.Message);
-            return response.Finish(CommandLine.ExitError);
-        }
+        var options = new ImportOptions { Secrets = context.Secrets(), Settings = settings };
         TemplateLibrary? library = null;
         if (parsed.Value("library") is { } libraryPath)
         {
@@ -122,8 +111,7 @@ internal static class BatchCommand
         string usage = Usage(LibraryStrings.Library_Cli_UsageImport);
         if (!LabelImport.HasImporterFor(catalog, source))
         {
-            response.Error(CliCodes.ImportNoImporter, LabelImport.NeedsMissingModule(catalog, source) ? LabelImport.ModuleMissingMessage(source)
-                : string.Format(CultureInfo.CurrentCulture, Strings.Core_Import_NoImporter, Path.GetFileName(source)));
+            response.Error(CliCodes.ImportNoImporter, string.Format(CultureInfo.CurrentCulture, Strings.Core_Import_NoImporter, Path.GetFileName(source)));
             Installed(catalog, response);
             return response.Finish(CommandLine.ExitError);
         }
@@ -211,30 +199,21 @@ internal static class BatchCommand
     private static int Report(IReadOnlyList<BatchConversion> results, ModuleCatalog catalog, CliResponse response, bool details, string? libraryRoot, int? labels = null)
     {
         var files = new JsonArray();
-        int done = 0, failed = 0, exists = 0, noModule = 0;
-        var missingExtensions = new SortedSet<string>(StringComparer.Ordinal);
+        int done = 0, failed = 0, exists = 0;
         foreach (var result in results)
         {
             var importer = result.Report is { } r ? catalog.Importers.FirstOrDefault(i => i.Id == r.ImporterId) : null;
             var entry = new JsonObject { ["source"] = result.Source, ["target"] = result.Target };
             if (result.Skipped != BatchSkip.None)
             {
-                if (result.Skipped == BatchSkip.TargetExists) exists++;
-                else noModule++;
-                entry["status"] = result.Skipped == BatchSkip.TargetExists ? "exists" : "moduleMissing";
+                exists++;
+                entry["status"] = "exists";
                 entry["error"] = result.Error;
-                // Fehlt das Modul: je Datei kurz, der Hinweis, wie man es bekommt, einmal am Ende
-                var reason = result.Skipped == BatchSkip.TargetExists ? result.Error
-                    : string.Format(CultureInfo.CurrentCulture, LibraryStrings.Library_Cli_ModuleMissingShort, Path.GetExtension(result.Source).ToLowerInvariant());
-                if (result.Skipped == BatchSkip.ModuleMissing) missingExtensions.Add(Path.GetExtension(result.Source).ToLowerInvariant());
-                var line = string.Format(CultureInfo.CurrentCulture, LibraryStrings.Library_Cli_FileSkipped, ShortPath(result.Source), reason);
-                if (result.Skipped == BatchSkip.TargetExists) response.Line(line);
-                else response.Warning(CliCodes.ImportNoImporter, line);
+                response.Line(string.Format(CultureInfo.CurrentCulture, LibraryStrings.Library_Cli_FileSkipped, ShortPath(result.Source), result.Error));
             }
             else if (result.Error is not null)
             {
-                // Fehlt ein Passwort oder passt es nicht: mit den Wegen, es anzugeben (--passwort-datei, Umgebung, gemerkt)
-                var error = ImportPasswords.Message(result);
+                var error = result.Error;
                 failed++;
                 entry["status"] = "failed";
                 entry["error"] = error;
@@ -280,9 +259,7 @@ internal static class BatchCommand
         response.Result["converted"] = done;
         response.Result["failed"] = failed;
         response.Result["skippedExisting"] = exists;
-        response.Result["skippedModuleMissing"] = noModule;
         if (libraryRoot is not null) response.Result["library"] = libraryRoot;
-        if (missingExtensions.Count > 0) response.Note(CliCodes.ImportNoImporter, LabelImport.ModuleHint(missingExtensions));
         if (results.Count == 0)
         {
             response.Note(CliCodes.Skipped, LibraryStrings.Library_Cli_NothingToConvert);
@@ -290,10 +267,10 @@ internal static class BatchCommand
             Installed(LabelImport.FolderImporters(catalog), response);
         }
         if (labels is null)
-            response.Line(exists + noModule == 0
+            response.Line(exists == 0
                 ? string.Format(CultureInfo.CurrentCulture, LibraryStrings.Library_Cli_BatchSummary, done, failed)
-                : string.Format(CultureInfo.CurrentCulture, LibraryStrings.Library_Cli_BatchSummarySkipped, done, exists, noModule, failed));
-        int problems = failed + noModule, fine = done + exists;
+                : string.Format(CultureInfo.CurrentCulture, LibraryStrings.Library_Cli_BatchSummarySkipped, done, exists, failed));
+        int problems = failed, fine = done + exists;
         int code = problems == 0 ? CommandLine.ExitOk : fine == 0 ? CommandLine.ExitError : CommandLine.ExitPartial;
         return response.Finish(code);
     }

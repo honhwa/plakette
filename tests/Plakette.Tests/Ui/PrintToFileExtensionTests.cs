@@ -16,7 +16,7 @@ namespace Plakette.Tests.Ui;
 /// <summary>
 /// Spezifikation 0.3 §4.2 „Druck in Datei“, §7 C1 Abnahme 4 (ohne Bildschirm): Der Inhalt der Datei ist die aufgelöste
 /// Sprache (EPL2 als EPL2, Raster als PDF), Endung, Dateityp-Name und Muster des Speichern-Dialogs kommen aus dem Katalog,
-/// und eine Datei, die Plakette als Etikett öffnet (<c>.plakette</c>, <c>.nlbl</c>, <c>.lbl</c>), wird nie überschrieben.
+/// und eine Datei, die Plakette als Etikett öffnet (<c>.plakette</c> und die Endungen der Importmodule), wird nie überschrieben.
 /// </summary>
 public sealed class PrintToFileExtensionTests
 {
@@ -280,9 +280,8 @@ public sealed class PrintToFileExtensionTests
     }
 
     [Theory]
-    [InlineData("vorlage.nlbl")]
-    [InlineData("vorlage.lbl")]
     [InlineData("etikett.plakette")]
+    [InlineData("ETIKETT.Plakette")]
     public void Ziel_Etikettendatei_wird_abgelehnt(string name)
     {
         using var temp = new TempFolder();

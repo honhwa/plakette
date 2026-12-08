@@ -713,7 +713,7 @@ Vergleichen Sie ihn mit dem Fingerabdruck am Drucker. Ab jetzt gilt nur dieses Z
     <value>{0} Etikett(en) als {2} in „{1}“ gespeichert.</value>
   </data>
   <data name="Device_File_TargetIsLabelFile" xml:space="preserve">
-    <value>Druckdaten werden nie in eine Etikettendatei geschrieben („{0}“) – .plakette, .nlbl, .lbl und jede Datei, die Plakette als Etikett öffnet, sind geschützt. Wählen Sie eine Datei mit der Endung der Druckersprache, z. B. .zpl oder .epl.</value>
+    <value>Druckdaten werden nie in eine Etikettendatei geschrieben („{0}“) – .plakette und jede Datei, die Plakette als Etikett öffnet, sind geschützt. Wählen Sie eine Datei mit der Endung der Druckersprache, z. B. .zpl oder .epl.</value>
   </data>
   <data name="Device_File_TargetIsOwnLabel" xml:space="preserve">
     <value>Die Druckdaten können nicht in die Etikettdatei selbst geschrieben werden („{0}“).</value>

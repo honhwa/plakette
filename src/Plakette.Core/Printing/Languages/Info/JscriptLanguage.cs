@@ -52,7 +52,7 @@ internal static class JscriptLanguage
         PrinterLanguage.Jscript,
         "jscript",
         () => DeviceStrings.Device_Language_Jscript,
-        // Nicht „.lbl“: die Endung gehört dem Import von ZebraDesigner-/NiceLabel-Dateien
+        // Nicht „.lbl“: die Endung nutzen Vorlagen anderer Etikettenprogramme
         ".jscript",
         () => DeviceStrings.Device_FileType_Jscript,
         Implemented: true,

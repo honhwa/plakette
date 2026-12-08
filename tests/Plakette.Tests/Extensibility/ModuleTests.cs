@@ -66,7 +66,7 @@ public sealed class ModuleTests : IDisposable
         File.WriteAllText(wrong, "ANDERS");
         var ex = Assert.Throws<LabelImportException>(() => LabelImport.ImportFile(catalog, wrong, new ImportOptions(), CancellationToken.None));
         Assert.StartsWith("„fremd.sample“ hat eine bekannte Endung, aber", ex.Message);
-        Assert.False(LabelImport.HasImporterFor(catalog, "x.nlbl"));
+        Assert.False(LabelImport.HasImporterFor(catalog, "x.fremd"));
 
         var big = _temp.File("gross.sample");
         File.WriteAllText(big, "SAMPLE\n" + new string('x', 2000));

@@ -2,7 +2,7 @@
 using System.Globalization;
 using Plakette.Core.Extensibility;
 using Plakette.Core.Resources;
-using Plakette.Tests.Import.NiceLabel;
+using Plakette.Tests.TestSupport;
 using static Plakette.Tests.Import.Printer.PrinterImportSupport;
 
 namespace Plakette.Tests.Import;
@@ -46,7 +46,7 @@ public sealed class PrinterImportCatalogTests
     {
         var expected = ExpectedImporter(name)!;
         var bytes = Golden(name);
-        var catalog = NiceLabelTestFiles.Catalog();
+        var catalog = AppModules.Catalog();
         string[] extensions = expected == "brotherRaster" ? [".bin"] : [".prn", ".txt"];
         foreach (var extension in extensions)
         {
@@ -63,7 +63,7 @@ public sealed class PrinterImportCatalogTests
     public void Beispieldatei_als_prn_wird_im_vollen_Katalog_erkannt(string sampleExtension, string expected)
     {
         var bytes = File.ReadAllBytes(Path.Combine(AppContext.BaseDirectory, "Import", "Printer", "Fixtures", "beispiel" + sampleExtension));
-        var importer = NiceLabelTestFiles.Catalog().FindImporter("beispiel.prn", bytes);
+        var importer = AppModules.Catalog().FindImporter("beispiel.prn", bytes);
         Assert.True(importer is not null, "kein Importer");
         Assert.Equal(expected, importer.Id);
     }
@@ -77,7 +77,7 @@ public sealed class PrinterImportCatalogTests
             var path = Path.Combine(folder, "notiz.txt");
             File.WriteAllText(path, "Nur eine Notiz, kein Druckcode.");
             var ex = Assert.Throws<LabelImportException>(() =>
-                LabelImport.ImportFile(NiceLabelTestFiles.Catalog(), path, new ImportOptions(), CancellationToken.None));
+                LabelImport.ImportFile(AppModules.Catalog(), path, new ImportOptions(), CancellationToken.None));
             var expected = string.Format(CultureInfo.CurrentCulture, Strings.Core_Import_NotRecognizedAny, "notiz.txt", "§").Split('§')[0];
             Assert.StartsWith(expected, ex.Message, StringComparison.Ordinal);
             Assert.Contains(ZplImportStrings.ZplImport_DisplayName, ex.Message, StringComparison.Ordinal);

@@ -716,7 +716,7 @@ Compárela con la huella de la impresora. A partir de ahora solo se aceptará es
     <value>{0} etiqueta(s) guardada(s) como {2} en «{1}».</value>
   </data>
   <data name="Device_File_TargetIsLabelFile" xml:space="preserve">
-    <value>Los datos de impresión nunca se escriben en un archivo de etiqueta («{0}»): .plakette, .nlbl, .lbl y todo archivo que Plakette abre como etiqueta están protegidos. Elija un archivo con la extensión del lenguaje de impresora, p. ej. .zpl o .epl.</value>
+    <value>Los datos de impresión nunca se escriben en un archivo de etiqueta («{0}»): .plakette y todo archivo que Plakette abre como etiqueta están protegidos. Elija un archivo con la extensión del lenguaje de impresora, p. ej. .zpl o .epl.</value>
   </data>
   <data name="Device_File_TargetIsOwnLabel" xml:space="preserve">
     <value>Los datos de impresión no se pueden escribir en el propio archivo de etiqueta («{0}»).</value>

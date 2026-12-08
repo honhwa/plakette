@@ -556,20 +556,11 @@ Les ouvrir peut envoyer votre connexion Windows à ces ordinateurs. Ne l’autor
 
 Ouvrir les fichiers de ces ordinateurs pendant cette session ?</value>
   </data>
-  <data name="Core_Import_ModuleMissing" xml:space="preserve">
-    <value>« {0} » ne peut pas encore être ouvert : {1}</value>
-  </data>
   <data name="Core_Import_NotRecognized" xml:space="preserve">
     <value>« {0} » a une extension connue, mais {1} ne reconnaît pas son contenu comme une étiquette de ce format.</value>
   </data>
   <data name="Core_Import_NotRecognizedAny" xml:space="preserve">
     <value>« {0} » a une extension connue, mais aucune de ces importations ne reconnaît son contenu comme une étiquette : {1}.</value>
-  </data>
-  <data name="App_FileType_ModuleMissing" xml:space="preserve">
-    <value>Modèles d’autres logiciels d’étiquettes ({0}) – module d’importation requis</value>
-  </data>
-  <data name="Core_Import_ModuleHint" xml:space="preserve">
-    <value>Les fichiers {0} sont des modèles d’un autre logiciel d’étiquettes et nécessitent le module d’importation optionnel. Il ne fait pas partie du paquet standard ; ICT Baden GmbH le fournit (ict-baden.de). Copiez le fichier du module (Plakette.Import.*.dll) dans le dossier du programme et redémarrez Plakette.</value>
   </data>
   <data name="App_Command_More" xml:space="preserve">
     <value>Autres commandes</value>

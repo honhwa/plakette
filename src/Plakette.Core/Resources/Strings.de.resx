@@ -553,20 +553,11 @@ Das Öffnen kann Ihre Windows-Anmeldung an diese Rechner senden. Erlauben Sie es
 
 Dateien dieser Rechner in dieser Sitzung öffnen?</value>
   </data>
-  <data name="Core_Import_ModuleMissing" xml:space="preserve">
-    <value>„{0}“ lässt sich noch nicht öffnen: {1}</value>
-  </data>
   <data name="Core_Import_NotRecognized" xml:space="preserve">
     <value>„{0}“ hat eine bekannte Endung, aber {1} erkennt den Inhalt nicht als Etikett dieses Formats.</value>
   </data>
   <data name="Core_Import_NotRecognizedAny" xml:space="preserve">
     <value>„{0}“ hat eine bekannte Endung, aber keiner dieser Importe erkennt den Inhalt als Etikett: {1}.</value>
-  </data>
-  <data name="App_FileType_ModuleMissing" xml:space="preserve">
-    <value>Vorlagen anderer Etikettenprogramme ({0}) – Importmodul nötig</value>
-  </data>
-  <data name="Core_Import_ModuleHint" xml:space="preserve">
-    <value>{0}-Dateien sind Vorlagen eines anderen Etikettenprogramms und brauchen das optionale Importmodul dafür. Es gehört nicht zum Standardpaket – Sie bekommen es von der ICT Baden GmbH (ict-baden.de); legen Sie die Moduldatei (Plakette.Import.*.dll) in den Programmordner und starten Sie Plakette neu.</value>
   </data>
   <data name="App_Command_More" xml:space="preserve">
     <value>Weitere Befehle</value>

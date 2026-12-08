@@ -71,7 +71,7 @@ public sealed class McpSetupCommandTests
         else if (!OperatingSystem.IsMacOS()) Assert.Equal("plakette", command);
         Assert.Contains(AiStrings.Ai_Setup_Intro, text, StringComparison.Ordinal);
         Assert.Contains("\"mcpServers\"", text, StringComparison.Ordinal);
-        Assert.Contains("PLAKETTE_NLBL_PASSWORD", text, StringComparison.Ordinal);
+        Assert.Contains(AiStrings.Ai_Setup_Password, text, StringComparison.Ordinal);
         Assert.Empty(error.ToString());
 
         var json = new StringWriter();

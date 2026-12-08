@@ -714,7 +714,7 @@ Compare it with the fingerprint on the printer. Only this certificate will be ac
     <comment>{0} = number of labels, {1} = path, {2} = printer language</comment>
   </data>
   <data name="Device_File_TargetIsLabelFile" xml:space="preserve">
-    <value>Printer data is never written into a label file (“{0}”) – .plakette, .nlbl, .lbl and every file Plakette opens as a label are protected. Choose a file with the extension of the printer language, e.g. .zpl or .epl.</value>
+    <value>Printer data is never written into a label file (“{0}”) – .plakette and every file Plakette opens as a label are protected. Choose a file with the extension of the printer language, e.g. .zpl or .epl.</value>
     <comment>{0} = path</comment>
   </data>
   <data name="Device_File_TargetIsOwnLabel" xml:space="preserve">

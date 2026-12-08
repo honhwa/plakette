@@ -63,8 +63,8 @@ internal sealed partial class AppState
         var catalog = Core.Extensibility.PlaketteModules.Current;
         if (!Core.Extensibility.LabelImport.HasImporterFor(catalog, full)) return null;
         Core.Extensibility.ImportResult result;
-        // Geheime Werte: eben eingegebene Passwörter dieses Laufs vor den gemerkten (Passwortabfrage, AppState.ImportPassword.cs)
-        options = WithImportSecrets(options ?? new Core.Extensibility.ImportOptions());
+        // Geheime Werte eines Moduls: die gemerkten aus der geschützten Ablage
+        options ??= new Core.Extensibility.ImportOptions { Secrets = ImportSecrets };
         try
         {
             // B12: Einstellungen des Imports (z. B. Auflösung einer ZPL-Datei) von der Startseite bzw. dem Mitschnitt
@@ -72,13 +72,14 @@ internal sealed partial class AppState
         }
         catch (Core.Extensibility.LabelImportException ex)
         {
-            // Fehlt ein Passwort oder passt es nicht: nachfragen (Dialog) und erneut versuchen, statt nur zu melden
-            if (StartPasswordPrompt(full, options, ex)) return false;
             Report(NoticeKind.Error, ex.Message);
             return false;
         }
         return ApplyImported(full, result);
     }
+
+    /// <summary>Geheime Werte für Importe aus der Oberfläche: die gemerkten aus der geschützten Ablage (Einstellungen › Geheime Werte).</summary>
+    internal Core.Extensibility.ISecretSource ImportSecrets => Core.Settings.Secrets.PlaketteSecrets.Current;
 
     /// <summary>Übernimmt ein gelesenes Dokument als neues, unbenanntes Etikett (mit Meldung und Bericht); false, wenn abgelehnt.</summary>
     private bool ApplyImported(string full, Core.Extensibility.ImportResult result)

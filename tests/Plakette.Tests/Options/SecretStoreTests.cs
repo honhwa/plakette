@@ -51,13 +51,13 @@ public sealed class SecretStoreTests : IDisposable
     {
         var store = new ProtectedSecretStore(FilePath, new FakeProtector(), null);
 
-        store.Set("nicelabel", "password", "Geheim-ÄÖÜ-123");
+        store.Set("beispielmodul", "password", "Geheim-ÄÖÜ-123");
 
         var text = File.ReadAllText(FilePath);
         Assert.DoesNotContain("Geheim", text, StringComparison.Ordinal);
         Assert.DoesNotContain(Convert.ToBase64String(Encoding.UTF8.GetBytes("Geheim-ÄÖÜ-123")), text, StringComparison.Ordinal);
-        Assert.Equal("Geheim-ÄÖÜ-123", Read(new ProtectedSecretStore(FilePath, new FakeProtector(), null), "NiceLabel", "PASSWORD"));
-        Assert.True(store.Contains("nicelabel", "password"));
+        Assert.Equal("Geheim-ÄÖÜ-123", Read(new ProtectedSecretStore(FilePath, new FakeProtector(), null), "BeispielModul", "PASSWORD"));
+        Assert.True(store.Contains("beispielmodul", "password"));
         Assert.Null(store.Warning);
     }
 

@@ -153,7 +153,7 @@
     <value>Open …</value>
   </data>
   <data name="Page_Start_OpenText" xml:space="preserve">
-    <value>Open a .plakette file or a label from ZebraDesigner 3/NiceLabel or ZPL</value>
+    <value>Open a .plakette file or a ZPL file</value>
   </data>
   <data name="Page_Start_Recent" xml:space="preserve">
     <value>Recently used</value>

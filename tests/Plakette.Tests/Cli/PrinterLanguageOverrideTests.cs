@@ -178,8 +178,8 @@ public sealed class PrinterLanguageOverrideTests : IDisposable
 
     /// <summary>Ziele, die Plakette als Etikett öffnet, bekommen eine Meldung ohne „ZPL“ (für jede Sprache gültig).</summary>
     [Theory]
-    [InlineData("ziel.nlbl")]
     [InlineData("ziel.plakette")]
+    [InlineData("ZIEL.Plakette")]
     public void Etikettendatei_als_Ziel_mit_sprachneutraler_Meldung(string name)
     {
         var label = ZplLabel(out _);

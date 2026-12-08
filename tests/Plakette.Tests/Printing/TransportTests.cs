@@ -640,7 +640,7 @@ public sealed class TransportTests
 
         var ex = await Assert.ThrowsAsync<IOException>(() => FileTransport.WriteAsync(path, [1, 2, 3], CancellationToken.None));
 
-        Assert.Equal($"Druckdaten werden nie in eine Etikettendatei geschrieben („{path}“) – .plakette, .nlbl, .lbl und jede Datei, die Plakette als Etikett öffnet, sind geschützt. Wählen Sie eine Datei mit der Endung der Druckersprache, z. B. .zpl oder .epl.", ex.Message);
+        Assert.Equal($"Druckdaten werden nie in eine Etikettendatei geschrieben („{path}“) – .plakette und jede Datei, die Plakette als Etikett öffnet, sind geschützt. Wählen Sie eine Datei mit der Endung der Druckersprache, z. B. .zpl oder .epl.", ex.Message);
         Assert.Equal(original, await File.ReadAllBytesAsync(path));
         Assert.Equal([name], temp.FileNames());
 

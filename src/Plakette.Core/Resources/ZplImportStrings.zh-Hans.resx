@@ -343,15 +343,13 @@
   </data>
   <data name="ZplImport_Cli_Help" xml:space="preserve">
     <value>导入和捕获：
-  {0} import &lt;文件&gt; [--output 目标.plakette] [--dpi 203|300|600] [--label N] [--report] [--overwrite] [--password-file 文件]
-      将其他格式的文件（内置：ZPL .zpl/.prn/.txt、EPL2 .epl、CPCL .cpcl、TSPL .tspl、DPL .dpl、SBPL .sbpl、cab JScript .jscript、Brother QL/P-touch .bin、图像 .png/.jpg/.bmp/.gif/.tif/.webp/.pdf；ZebraDesigner 3/NiceLabel .nlbl/.nsln/.slnz/.slnx/.lbl/.xff）转换为标签，并列出近似处理或未导入的内容（--report：所有条目）。
+  {0} import &lt;文件&gt; [--output 目标.plakette] [--dpi 203|300|600] [--label N] [--report] [--overwrite]
+      将其他格式的文件（内置：ZPL .zpl/.prn/.txt、EPL2 .epl、CPCL .cpcl、TSPL .tspl、DPL .dpl、SBPL .sbpl、cab JScript .jscript、Brother QL/P-touch .bin、图像 .png/.jpg/.bmp/.gif/.tif/.webp/.pdf）转换为标签，并列出近似处理或未导入的内容（--report：所有条目）。
       不指定 --output 时，标签保存在原文件旁边。
-      ZebraDesigner 3/NiceLabel 文件的密码，按顺序取第一个已提供的：--password-file 文件、PLAKETTE_NLBL_PASSWORD_FILE、
-      PLAKETTE_NLBL_PASSWORD、已记住的密码；任何选项都不接受明文密码。
   {0} capture [--port {1}] [--network] [--output 文件.zpl] [--forward 主机:端口 [--senders IP,…]] [--count N] [--import] [--dpi 203|300|600]
       像网络打印机一样接收打印数据（不加 --network 时仅限本计算机），写入文件；使用 --forward 时原样转发到打印机。
       --import 将捕获的数据转换为标签。
-  德语：importieren …（--ausgabe、--etikett、--bericht、--ueberschreiben、--passwort-datei），mitschneiden …（--netz、--weiterleiten、--anzahl、--importieren）。</value>
+  德语：importieren …（--ausgabe、--etikett、--bericht、--ueberschreiben），mitschneiden …（--netz、--weiterleiten、--anzahl、--importieren）。</value>
   </data>
   <data name="ZplImport_Cli_Imported" xml:space="preserve">
     <value>{0} → {1}：{2} 个标签，已导入 {3} 项，近似处理 {4} 项，未导入 {5} 项</value>

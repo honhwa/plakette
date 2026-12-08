@@ -13,8 +13,8 @@ namespace Plakette.Tests.Cli;
 
 /// <summary>
 /// Befunde der Prüfung „Bedienung wie ein Kunde“ auf der Befehlszeile: Freigabesperre mit Exitcode 4 und Versionshinweis
-/// (UX-014), Nachdruck über die laufende Nummer (UX-015), fehlender Grund als Aufruffehler (UX-032), Stapel mit Vorlagen
-/// ohne Importmodul (UX-006) und lesbare Namen in Meldungen (UX-003).
+/// (UX-014), Nachdruck über die laufende Nummer (UX-015), fehlender Grund als Aufruffehler (UX-032) und lesbare Namen in
+/// Meldungen (UX-003).
 /// </summary>
 [Collection(ProductionCollection.Name)]
 public sealed class FixUxCliTests : IDisposable
@@ -82,21 +82,6 @@ public sealed class FixUxCliTests : IDisposable
         Assert.Equal(2, log.Read().Count(e => e.Kind == ProductionEventKind.Reprinted));
     }
 
-    [Fact]
-    public void Stapel_nennt_Vorlagen_ohne_Importmodul_statt_sie_still_zu_uebergehen()
-    {
-        var settings = Settings();
-        var source = _temp.File("alt");
-        Directory.CreateDirectory(source);
-        File.WriteAllText(Path.Combine(source, "e.nlbl"), "PK");
-        var (code, output, error) = Run(settings, "convert", "--batch", source, _temp.File("neu"));
-
-        Assert.Equal(CommandLine.ExitError, code);
-        Assert.Contains("e.nlbl", error, StringComparison.Ordinal);
-        Assert.Contains("Importmodul", error, StringComparison.Ordinal);
-        Assert.Contains("ICT Baden", error, StringComparison.Ordinal);
-        Assert.Contains("1 übersprungen (Importmodul fehlt)", output, StringComparison.Ordinal);
-    }
 
     [Fact]
     public void Meldungen_nennen_Namen_statt_Kennungen()

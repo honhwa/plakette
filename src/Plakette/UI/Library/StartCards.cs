@@ -103,24 +103,16 @@ internal static class MigrationDialog
                 summary.Text = string.Format(CultureInfo.CurrentCulture, LibraryStrings.Library_Cli_SaveRefused, Modes.Name(state.OperatorMode));
                 return;
             }
-            // Dateien aus ZebraDesigner 3/NiceLabel: einmal nach dem Passwort fragen, wenn es noch nicht bekannt ist;
-            // abgebrochen heißt: nicht umwandeln (sonst stünde je verschlüsselter Datei ein Fehler im Bericht)
-            if (!await state.EnsureBatchPasswordAsync(source.Text, recursive.IsChecked == true))
-            {
-                summary.Text = ImportPasswordStrings.ImportPassword_BatchCancelled;
-                return;
-            }
             var results = Convert(state, catalog, source.Text, (target.SelectedItem as ComboBoxItem)?.Tag as string ?? "", recursive.IsChecked == true, overwrite.IsChecked == true);
-            int done = 0, failed = 0, exists = 0, noModule = 0;
+            int done = 0, failed = 0, exists = 0;
             foreach (var result in results)
             {
-                // UX-006/UX-011: vorhandene Ziele und fehlende Module als übersprungen, mit Hinweis
+                // UX-011: vorhandene Ziele als übersprungen, mit Hinweis
                 if (result.Skipped != BatchSkip.None)
                 {
-                    if (result.Skipped == BatchSkip.TargetExists) exists++;
-                    else noModule++;
+                    exists++;
                     report.Items.Add(Line(string.Format(CultureInfo.CurrentCulture, LibraryStrings.Library_Cli_FileSkipped, result.Source, result.Error),
-                        result.Skipped == BatchSkip.TargetExists ? "TextFillColorSecondaryBrush" : "SystemFillColorCautionBrush"));
+                        "TextFillColorSecondaryBrush"));
                     continue;
                 }
                 if (result.Error is { } error)
@@ -138,8 +130,8 @@ internal static class MigrationDialog
                     report.Items.Add(Line("    " + ImportReport.Describe(entry, importer?.Messages), "TextFillColorSecondaryBrush"));
             }
             summary.Text = results.Count == 0 ? LibraryStrings.Library_Cli_NothingToConvert
-                : exists + noModule == 0 ? string.Format(CultureInfo.CurrentCulture, LibraryStrings.Library_Cli_BatchSummary, done, failed)
-                : string.Format(CultureInfo.CurrentCulture, LibraryStrings.Library_Cli_BatchSummarySkipped, done, exists, noModule, failed);
+                : exists == 0 ? string.Format(CultureInfo.CurrentCulture, LibraryStrings.Library_Cli_BatchSummary, done, failed)
+                : string.Format(CultureInfo.CurrentCulture, LibraryStrings.Library_Cli_BatchSummarySkipped, done, exists, failed);
             state.NotifyLibraryChanged();
         }
         closeButton.IsCancel = true;
@@ -173,7 +165,6 @@ internal static class MigrationDialog
     /// <summary>Wandelt um: in denselben Ordner oder (Ziel nicht leer) in die Bibliothek.</summary>
     internal static IReadOnlyList<BatchConversion> Convert(AppState state, ModuleCatalog catalog, string source, string libraryRoot, bool recursive, bool overwrite)
     {
-        // Eingegebene Passwörter dieses Laufs vor den gemerkten (Passwortabfrage beim Import)
         var options = new ImportOptions { Secrets = state.ImportSecrets };
         if (libraryRoot.Length == 0) return LabelImport.ConvertFolder(catalog, source, source, options, recursive, overwrite, CancellationToken.None);
         TemplateLibrary library;

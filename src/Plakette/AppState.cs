@@ -192,12 +192,6 @@ internal sealed partial class AppState : IDisposable
             Report(NoticeKind.Warning, string.Format(Strings.App_Document_RecentMissing, Path.GetFileName(full)));
             return false;
         }
-        // UX-006: Vorlagen anderer Programme ohne Importmodul – klar sagen, wie man das Modul bekommt
-        if (Core.Extensibility.LabelImport.NeedsMissingModule(Core.Extensibility.PlaketteModules.Current, full))
-        {
-            Report(NoticeKind.Warning, Core.Extensibility.LabelImport.ModuleMissingMessage(full));
-            return false;
-        }
         // B18: Dateien anderer Formate (Import-Module, z. B. ZPL) als neues, unbenanntes Etikett
         if (OpenImported(full) is { } imported) return imported;
         LabelDocument document;
@@ -320,7 +314,7 @@ internal sealed partial class AppState : IDisposable
     /// <summary>
     /// Öffnen mit einer eigenen Dateiwahl <paramref name="pick"/> (z. B. „PDF oder Bild importieren“, nur Bilddateien im
     /// Dialog): derselbe Ablauf wie <see cref="OpenAsync"/> – Rückfrage bei ungespeicherten Änderungen, „Jedes Etikett im
-    /// eigenen Fenster“, Passwortabfrage. false, wenn nichts geöffnet wurde.
+    /// eigenen Fenster“. false, wenn nichts geöffnet wurde.
     /// </summary>
     internal async Task<bool> OpenPickedAsync(Func<Task<string?>> pick)
     {
@@ -332,12 +326,11 @@ internal sealed partial class AppState : IDisposable
             if (chosen is null) return false;
             if (UI.Options.AppOptions.StartInNewWindow(this, chosen)) return false;
             if (!await ConfirmLeaveAsync()) return false;
-            return await OpenFileAsync(chosen);
+            return OpenFile(chosen);
         }
         if (!await ConfirmLeaveAsync()) return false;
         var path = await pick();
-        // Wartet eine Passwortabfrage ab (Dateien aus ZebraDesigner 3/NiceLabel), damit der Aufrufer danach zum Designer wechselt
-        return path is not null && await OpenFileAsync(path);
+        return path is not null && OpenFile(path);
     }
 
     /// <summary>Eine zuletzt verwendete Datei öffnen (nach Rückfrage).</summary>
@@ -351,7 +344,7 @@ internal sealed partial class AppState : IDisposable
     {
         ArgumentNullException.ThrowIfNull(path);
         if (!await ConfirmLeaveAsync()) return false;
-        return await OpenFileAsync(path);
+        return OpenFile(path);
     }
 
     /// <summary>Speichern; ohne Datei wie „Speichern unter“.</summary>
@@ -436,7 +429,7 @@ internal sealed partial class AppState : IDisposable
 
     // B12: Dateiarten der Import-Module (eingebaut: ZPL)
     private Task<string?> PickOpenPathAsync() =>
-        PickFileAsync(Strings.App_Dialog_OpenTitle, [LabelFileType(), .. ImportFileTypes(), .. MissingModuleFileTypes(), FilePickerFileTypes.All]);
+        PickFileAsync(Strings.App_Dialog_OpenTitle, [LabelFileType(), .. ImportFileTypes(), FilePickerFileTypes.All]);
 
     /// <summary>
     /// Dateidialog zum Öffnen einer Datei mit <paramref name="title"/> und den Dateiarten <paramref name="types"/> (die erste
@@ -550,15 +543,8 @@ internal sealed partial class AppState : IDisposable
         string? problem = null;
         void Capture(NoticeKind kind, string text) => problem = text;
         Notice += Capture;
-        // Braucht die Datei ein Passwort (ZebraDesigner 3/NiceLabel), wartet sie auf das Hauptfenster und dessen Abfrage
-        // (PendingStartImport) statt als Fehler gemeldet zu werden
-        _deferPasswordPrompt = true;
         try { OpenFile(path); }
-        finally
-        {
-            Notice -= Capture;
-            _deferPasswordPrompt = false;
-        }
+        finally { Notice -= Capture; }
         if (problem is not null) StartupProblem = StartupProblem is null ? problem : StartupProblem + " " + problem;
     }
 

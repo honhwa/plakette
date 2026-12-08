@@ -716,7 +716,7 @@ Comparez-la avec l’empreinte affichée sur l’imprimante. Désormais, seul ce
     <value>{0} étiquette(s) enregistrée(s) en {2} dans « {1} ».</value>
   </data>
   <data name="Device_File_TargetIsLabelFile" xml:space="preserve">
-    <value>Les données d’impression ne sont jamais écrites dans un fichier d’étiquette (« {0} ») : .plakette, .nlbl, .lbl et tout fichier que Plakette ouvre comme étiquette sont protégés. Choisissez un fichier avec l’extension du langage d’imprimante, p. ex. .zpl ou .epl.</value>
+    <value>Les données d’impression ne sont jamais écrites dans un fichier d’étiquette (« {0} ») : .plakette et tout fichier que Plakette ouvre comme étiquette sont protégés. Choisissez un fichier avec l’extension du langage d’imprimante, p. ex. .zpl ou .epl.</value>
   </data>
   <data name="Device_File_TargetIsOwnLabel" xml:space="preserve">
     <value>Les données d’impression ne peuvent pas être écrites dans le fichier d’étiquette lui-même (« {0} »).</value>

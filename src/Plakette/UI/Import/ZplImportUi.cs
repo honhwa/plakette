@@ -98,7 +98,7 @@ internal static class ZplImportUi
             state.Report(NoticeKind.Warning, Strings.App_Document_NoLocalPath);
             return false;
         }
-        return await state.ImportFileAsync(path, settings);
+        return state.ImportFile(path, settings);
     }
 
     /// <summary>Filter für die Druckdaten der übrigen Sprachen (C18a/C18b): die Endungen aller angemeldeten Importer für Druckdaten.</summary>

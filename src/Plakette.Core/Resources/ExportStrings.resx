@@ -39,7 +39,6 @@
   --proof [--proof-date &lt;text&gt;] [--title &lt;text&gt;]   proof line below each label (PDF)
   --pdfa                      PDF/A-2b for archiving
   --setting &lt;key&gt;=&lt;value&gt;     setting for an exporter of a module (repeatable)
-  --password-file &lt;file&gt;     password of ZebraDesigner 3/NiceLabel files from a file (or PLAKETTE_NLBL_PASSWORD_FILE / PLAKETTE_NLBL_PASSWORD)
   --values &lt;file&gt;             print values from a file (.values, .defaults: XML or name=value lines; .plakette-values); also for print and convert
 Example:
   {0} export shipping.plakette proof.pdf --quantity 3 --sheet A4 --outline --proof</value>
@@ -60,7 +59,7 @@ Example:
     <value>{0} holds one label; for {1} labels give an output file (one file each) or use PDF.</value>
   </data>
   <data name="Export_Cli_Usage" xml:space="preserve">
-    <value>Usage: {0} export &lt;file&gt; &lt;output.pdf|.png|.svg|-&gt; [--format &lt;id&gt;] [--dpi &lt;n&gt;] [--label &lt;n&gt;] [--mode vector|printed] [--sheet &lt;sheet&gt;] [--quantity &lt;n&gt;] [--copies &lt;n&gt;] [--var &lt;name&gt;=&lt;value&gt;]… [--start &lt;counter&gt;=&lt;n&gt;]… [--values &lt;file&gt;] [--password-file &lt;file&gt;]</value>
+    <value>Usage: {0} export &lt;file&gt; &lt;output.pdf|.png|.svg|-&gt; [--format &lt;id&gt;] [--dpi &lt;n&gt;] [--label &lt;n&gt;] [--mode vector|printed] [--sheet &lt;sheet&gt;] [--quantity &lt;n&gt;] [--copies &lt;n&gt;] [--var &lt;name&gt;=&lt;value&gt;]… [--start &lt;counter&gt;=&lt;n&gt;]… [--values &lt;file&gt;]</value>
   </data>
   <data name="Export_Data_BadName" xml:space="preserve">
     <value>{0}: the name is missing or not a valid name.</value>

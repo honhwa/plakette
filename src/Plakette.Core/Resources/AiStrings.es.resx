@@ -117,7 +117,7 @@
     <value>O solo para un proyecto, en el archivo .mcp.json del proyecto:</value>
   </data>
   <data name="Ai_Setup_Password" xml:space="preserve">
-    <value>No escriba contraseñas (como PLAKETTE_NLBL_PASSWORD) en .mcp.json: Plakette usa las contraseñas guardadas por la aplicación.</value>
+    <value>No escriba contraseñas en .mcp.json: Plakette usa las contraseñas guardadas por la aplicación.</value>
   </data>
   <data name="Ai_Setup_NothingChanged" xml:space="preserve">
     <value>Lo que puede hacer la IA se define en Plakette en Configuración › Asistentes de IA (configuración y directivas ai.*).</value>

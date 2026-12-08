@@ -107,11 +107,6 @@ internal sealed partial class LabelCommandOptions
     /// <summary>SEC-005: <c>--sql-erlauben</c>/<c>--allow-sql</c> – die eigene SQL-Abfrage des Etiketts ausführen (nur lesend).</summary>
     public bool AllowSql { get; private init; }
 
-    /// <summary>
-    /// <c>--passwort-datei</c>/<c>--password-file</c> (nur <c>exportieren</c>): Datei mit dem Passwort der Dateien aus
-    /// ZebraDesigner 3 bzw. NiceLabel; null = Umgebung bzw. gemerktes Passwort.
-    /// </summary>
-    public string? PasswordFile { get; private init; }
 
     /// <summary>Wurde <c>--menge</c> angegeben? Sonst bestimmen Datenbanken die Menge (B9).</summary>
     public bool QuantityGiven { get; private init; }
@@ -201,7 +196,6 @@ internal sealed partial class LabelCommandOptions
         var sets = new List<KeyValuePair<string, string>>();
         string? csv = null;
         bool allowRemote = false, allowSql = false;
-        string? passwordFile = null;
         PrinterLanguage? languageOverride = null;
 
         for (int i = 0; i < args.Count; i++)
@@ -235,21 +229,6 @@ internal sealed partial class LabelCommandOptions
             if (value is null && name.ToLowerInvariant() is "--sql-erlauben" or "--allow-sql")
             {
                 allowSql = true;
-                continue;
-            }
-            // exportieren liest auch Dateien aus ZebraDesigner 3 bzw. NiceLabel: Passwort aus einer Datei, nie als Argument
-            if (kind == LabelCommandKind.Export && ImportPasswords.Option.Names.Contains(name, StringComparer.OrdinalIgnoreCase))
-            {
-                if (passwordFile is not null) throw new UsageException(Format(CliStrings.Cli_DuplicateOption, name), usage);
-                if (value is null)
-                {
-                    if (i + 1 >= args.Count || args[i + 1].TrimStart().StartsWith("--", StringComparison.Ordinal))
-                        throw new UsageException(Format(CliStrings.Cli_MissingValue, name), usage);
-                    value = args[++i];
-                }
-                if (value.Trim().Length == 0) throw new UsageException(Format(CliStrings.Cli_MissingValue, name), usage);
-                // Ohne Umweg über FullPath: dessen Fehlermeldung nennt den Wert (falls versehentlich das Passwort selbst)
-                passwordFile = value.Trim();
                 continue;
             }
             // Spezifikation 0.3 §7 C1 Nr. 8: Sprache der Ausgabe (nur umwandeln), Kürzel = JSON-Name ohne Groß-/Kleinschreibung
@@ -374,7 +353,7 @@ internal sealed partial class LabelCommandOptions
         {
             if (target is null) continue;
             if (SettingsStore.PathComparer.Equals(target, labelPath)) throw new UsageException(Format(DeviceStrings.Device_File_TargetIsOwnLabel, target), usage);
-            // Spezifikation 0.3 §4.2: auch keine Vorlage eines anderen Etikettenprogramms (.nlbl, .lbl …)
+            // Spezifikation 0.3 §4.2: auch keine andere Datei, die Plakette als Etikett öffnet (Endungen der Importmodule)
             if (Core.Printing.Languages.PrintToFile.IsLabelTarget(target)) throw new UsageException(Format(DeviceStrings.Device_File_TargetIsLabelFile, target), usage);
         }
 
@@ -387,7 +366,6 @@ internal sealed partial class LabelCommandOptions
             QuantityGiven = seen.Contains(Option.Quantity),
             AllowRemote = allowRemote,
             AllowSql = allowSql,
-            PasswordFile = passwordFile,
             Records = records,
             Searches = searches,
             DataSources = dataSources,
@@ -544,7 +522,7 @@ internal static class LabelCommand
         try
         {
             // B13: exportieren liest auch Dateien, die ein Importmodul öffnet (z. B. ZPL) – offline gerendert
-            document = options.Kind == LabelCommandKind.Export && ExportCommand.ImportedLabel(options.LabelPath, context, options.PasswordFile) is { } imported
+            document = options.Kind == LabelCommandKind.Export && ExportCommand.ImportedLabel(options.LabelPath, context) is { } imported
                 ? imported
                 : LabelFile.Load(options.LabelPath);
             // UX-003: Meldungen mit lesbaren Namen (nur im Speicher, die Datei bleibt unverändert)
@@ -558,8 +536,7 @@ internal static class LabelCommand
         }
         catch (Core.Extensibility.LabelImportException ex)
         {
-            // Fehlt ein Passwort oder passt es nicht: mit den Wegen, es anzugeben
-            WriteError(context, ImportPasswords.Message(options.LabelPath, ex));
+            WriteError(context, ex.Message);
             return CommandLine.ExitError;
         }
         // SEC-026: wie das Öffnen in der Oberfläche – eine Datei mit abgeschalteten Funktionen wird nicht verarbeitet

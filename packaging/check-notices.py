@@ -20,8 +20,8 @@ import re
 import sys
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-# Plakettes eigene Dateien und Beigaben (keine Drittanbieter); Plakette.*.dll umfasst die eingebauten Module wie
-# Plakette.Import.NiceLabel.dll – ihre Fremdbibliotheken (z. B. SharpZipLib) stehen in der deps.json und werden geprüft
+# Plakettes eigene Dateien und Beigaben (keine Drittanbieter); Plakette.*.dll umfasst die eigenen Bibliotheken (Core,
+# Plattformen, eingebaute Module) – ihre Fremdbibliotheken stehen in der deps.json und werden geprüft
 OWN = ['Plakette', 'Plakette.exe', 'Plakette.dll', 'Plakette.*.dll', 'Plakette.deps.json', 'Plakette.runtimeconfig.json',
        'THIRD-PARTY-NOTICES.txt', 'LICENSE.txt', 'README.md', '*.resources.dll']
 # Plakettes eigene Beispiele im Unterordner Samples (B18)

@@ -42,7 +42,6 @@
   --proof [--proof-date &lt;文本&gt;] [--title &lt;文本&gt;]   在每个标签下方添加校样行（PDF）
   --pdfa                      用于归档的 PDF/A-2b
   --setting &lt;键&gt;=&lt;值&gt;         模块导出器的设置（可重复）
-  --password-file &lt;文件&gt;      从文件读取 ZebraDesigner 3/NiceLabel 文件的密码（或 PLAKETTE_NLBL_PASSWORD_FILE / PLAKETTE_NLBL_PASSWORD）
   --values &lt;文件&gt;             从文件读取打印值（.values、.defaults：XML 或 名称=值 行；.plakette-values）；也适用于 print 和 convert
 示例：
   {0} export shipping.plakette proof.pdf --quantity 3 --sheet A4 --outline --proof</value>
@@ -63,7 +62,7 @@
     <value>{0} 只包含一个标签；对于 {1} 个标签，请指定输出文件（每个标签一个文件）或使用 PDF。</value>
   </data>
   <data name="Export_Cli_Usage" xml:space="preserve">
-    <value>用法：{0} export &lt;文件&gt; &lt;输出.pdf|.png|.svg|-&gt; [--format &lt;标识&gt;] [--dpi &lt;n&gt;] [--label &lt;n&gt;] [--mode vector|printed] [--sheet &lt;纸张&gt;] [--quantity &lt;n&gt;] [--copies &lt;n&gt;] [--var &lt;名称&gt;=&lt;值&gt;]… [--start &lt;计数器&gt;=&lt;n&gt;]… [--values &lt;文件&gt;] [--password-file &lt;文件&gt;]</value>
+    <value>用法：{0} export &lt;文件&gt; &lt;输出.pdf|.png|.svg|-&gt; [--format &lt;标识&gt;] [--dpi &lt;n&gt;] [--label &lt;n&gt;] [--mode vector|printed] [--sheet &lt;纸张&gt;] [--quantity &lt;n&gt;] [--copies &lt;n&gt;] [--var &lt;名称&gt;=&lt;值&gt;]… [--start &lt;计数器&gt;=&lt;n&gt;]… [--values &lt;文件&gt;]</value>
   </data>
   <data name="Export_Data_BadName" xml:space="preserve">
     <value>{0}：缺少名称或名称无效。</value>

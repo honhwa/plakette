@@ -48,8 +48,6 @@
 
   <ItemGroup>
     <ProjectReference Include="..\Plakette.Core\Plakette.Core.csproj" />
-    <!-- Import von ZebraDesigner-3-/NiceLabel-Dateien, fest eingebaut (Program.cs meldet ihn an) -->
-    <ProjectReference Include="..\Plakette.Import.NiceLabel\Plakette.Import.NiceLabel.csproj" />
   </ItemGroup>
 
   <!-- Systemanbindung je Ziel: Windows-Build mit Plakette.Platform.Windows, sonst Linux und macOS (Wahl zur Laufzeit) -->

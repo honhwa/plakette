@@ -716,7 +716,7 @@
     <value>已将 {0} 个标签以 {2} 格式保存到“{1}”。</value>
   </data>
   <data name="Device_File_TargetIsLabelFile" xml:space="preserve">
-    <value>打印数据绝不会写入标签文件（“{0}”）——.plakette、.nlbl、.lbl 以及 Plakette 作为标签打开的所有文件均受保护。请选择带有打印机语言扩展名的文件，例如 .zpl 或 .epl。</value>
+    <value>打印数据绝不会写入标签文件（“{0}”）——.plakette 以及 Plakette 作为标签打开的所有文件均受保护。请选择带有打印机语言扩展名的文件，例如 .zpl 或 .epl。</value>
   </data>
   <data name="Device_File_TargetIsOwnLabel" xml:space="preserve">
     <value>打印数据不能写入标签文件本身（“{0}”）。</value>

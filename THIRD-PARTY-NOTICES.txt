@@ -225,7 +225,7 @@ covered by the MIT licence.
     - Microsoft.Bcl.Cryptography 9.0.21 (Microsoft.Bcl.Cryptography.dll)
     - Microsoft.Extensions.Caching.Abstractions 9.0.21 (Microsoft.Extensions.Caching.Abstractions.dll)
     - Microsoft.Extensions.Caching.Memory 9.0.21 (Microsoft.Extensions.Caching.Memory.dll)
-    - Microsoft.Extensions.DependencyInjection.Abstractions, Microsoft.Extensions.Logging.Abstractions (version: item 27)
+    - Microsoft.Extensions.DependencyInjection.Abstractions, Microsoft.Extensions.Logging.Abstractions (version: item 26)
     - Microsoft.Extensions.Options 9.0.21 (Microsoft.Extensions.Options.dll)
     - Microsoft.Extensions.Primitives 9.0.21 (Microsoft.Extensions.Primitives.dll)
     - Microsoft.IdentityModel.Abstractions 8.16.0 (Microsoft.IdentityModel.Abstractions.dll)
@@ -254,13 +254,7 @@ covered by the MIT licence.
     Copyright (c) .NET Foundation and Contributors
     Licence: MIT (section D)
 
-26. SharpZipLib 1.4.2 - reading the ZIP containers (with WinZip AES encryption) of ZebraDesigner 3 / NiceLabel files (.nlbl, .nsln)
-    Files: ICSharpCode.SharpZipLib.dll
-    Source: https://github.com/icsharpcode/SharpZipLib
-    Copyright (c) 2000-2022 SharpZipLib Contributors
-    Licence: MIT (section D)
-
-27. ModelContextProtocol.Core 2.4.0 - the MCP server "Plakette mcp" (Model Context Protocol C# SDK, core package only)
+26. ModelContextProtocol.Core 2.4.0 - the MCP server "Plakette mcp" (Model Context Protocol C# SDK, core package only)
    Files: ModelContextProtocol.Core.dll
    Source: https://github.com/modelcontextprotocol/csharp-sdk (tag v2.4.0)
    Copyright (c) Model Context Protocol a Series of LF Projects, LLC.

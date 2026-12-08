@@ -117,7 +117,7 @@
     <value>或者仅用于单个项目，写入项目的 .mcp.json 文件：</value>
   </data>
   <data name="Ai_Setup_Password" xml:space="preserve">
-    <value>请勿将密码（例如 PLAKETTE_NLBL_PASSWORD）写入 .mcp.json：Plakette 使用应用中保存的密码。</value>
+    <value>请勿将密码写入 .mcp.json：Plakette 使用应用中保存的密码。</value>
   </data>
   <data name="Ai_Setup_NothingChanged" xml:space="preserve">
     <value>AI 可以执行的操作在 Plakette 的“设置 › AI 助手”中设定（ai.* 设置和策略）。</value>
