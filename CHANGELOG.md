@@ -4,6 +4,20 @@ All notable changes to Plakette. The format follows [Keep a Changelog](https://k
 
 ## [Unreleased]
 
+## [1.4.0] – 2026-12-08
+
+### Removed
+
+- **Import of ZebraDesigner 3 and NiceLabel files** (`.nlbl`, `.nsln`, `.slnz`, `.slnx`, `.lbl`, `.xff`) together with everything that belonged to it: the password prompt and the group *Password for ZebraDesigner 3 / NiceLabel files* in *Settings › Secret values*, the option `--password-file` (`--passwort-datei`) and the environment variables `PLAKETTE_NLBL_PASSWORD`/`PLAKETTE_NLBL_PASSWORD_FILE` of `import`, `convert --batch`, `export` and `compare`, the format `nicelabel` of the MCP tool `label_import` and the MCP prompt `nicelabel_umstellen`. The third-party library SharpZipLib is no longer shipped.
+- The hint that templates of other label programs need an optional import module (file type in the *Open* dialog, message when opening or dropping such a file, note on the page *About*, entries *skipped – the import module is missing* in batch conversions and the field `skippedModuleMissing` of `convert --batch --json`).
+- Labels of other label programs now come over through their print data: print them from the old program with a label printer driver into a ZPL file (*print to file*) or to the capture of Plakette, and open the result with *Import printer data* – the import report shows what was taken over, approximated or not taken. As a fallback, *Import PDF or image* turns a PDF or picture of the old label into a label to rebuild it on. See [Moving labels from another program](docs/migration.md).
+
+### Changed
+
+- The page *Start* says *Open a .plakette file or a ZPL file*.
+- *Print to file* refuses `.plakette` and the extensions of installed import modules; `.nlbl` and `.lbl` are no longer treated as label files.
+- MCP: the server instructions and the descriptions of `label_open` and `label_import` no longer mention files of other label programs; secret values of import modules come only from the secret store of the app.
+
 ## [1.3.0] – 2026-12-04
 
 ### Added
