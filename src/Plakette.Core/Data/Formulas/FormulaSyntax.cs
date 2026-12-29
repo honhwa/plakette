@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: MIT
 using System.Globalization;
+using System.Runtime.CompilerServices;
 using System.Text;
 using Plakette.Core.Resources;
 
@@ -32,6 +33,11 @@ internal sealed record CallNode(string Name, IReadOnlyList<FormulaNode> Argument
 /// Operatoren <c>+ - * / ^ &amp; % = &lt;&gt; &lt; &gt; &lt;= &gt;=</c>. Ein führendes „=“ ist erlaubt.
 /// Argumente trennt „;“ oder „,“; kommt ein „;“ vor, ist „,“ der Dezimaltrenner (deutsche Schreibweise).
 /// </summary>
+/// <remarks>
+/// Ketten aus <c>+ - * / &amp;</c> und Vergleichen dürfen so lang sein, wie die Formel erlaubt: Sie hängen links aneinander,
+/// und die Auswertung läuft sie in einer Schleife ab. Alles, was sich ineinander schachtelt (Klammern, Aufrufe, Vorzeichen,
+/// „^“, „%“), ist auf <see cref="MaxDepth"/> begrenzt – ein Stapelüberlauf ließe sich nicht abfangen.
+/// </remarks>
 internal sealed class FormulaParser
 {
     /// <summary>Größte Länge einer Formel.</summary>
@@ -44,6 +50,7 @@ internal sealed class FormulaParser
     private readonly bool _german;
     private int _pos;
     private int _depth;
+    private int _powers;
 
     private FormulaParser(string text)
     {
@@ -96,7 +103,16 @@ internal sealed class FormulaParser
 
     private void Enter()
     {
-        if (++_depth > MaxDepth) throw new FormulaSyntaxException(Format(DataStrings.Data_Formula_TooDeep, MaxDepth));
+        if (++_depth > MaxDepth) throw TooDeep();
+        EnsureStack();
+    }
+
+    private static FormulaSyntaxException TooDeep() => new(Format(DataStrings.Data_Formula_TooDeep, MaxDepth));
+
+    // Auf einem Thread mit kleinem oder schon vollem Stapel reicht der Platz auch für weniger Ebenen nicht
+    private static void EnsureStack()
+    {
+        if (!RuntimeHelpers.TryEnsureSufficientExecutionStack()) throw new FormulaSyntaxException(DataStrings.Data_NestingTooDeep);
     }
 
     private FormulaNode Comparison()
@@ -165,7 +181,12 @@ internal sealed class FormulaParser
         SkipSpace();
         if (Peek() != '^') return left;
         _pos++;
-        return new BinaryNode("^", left, Power());
+        // „^“ rechnet von rechts nach links, jede Potenz liegt also in der vorigen; eigene Zählung, damit Klammern wie bisher gelten
+        if (++_powers > MaxDepth) throw TooDeep();
+        EnsureStack();
+        var right = Power();
+        _powers--;
+        return new BinaryNode("^", left, right);
     }
 
     private FormulaNode Unary()
@@ -181,10 +202,11 @@ internal sealed class FormulaParser
             return new UnaryNode(c, operand);
         }
         var node = Primary();
-        while (true)
+        for (int percent = 1; ; percent++)
         {
             SkipSpace();
             if (Peek() != '%') return node;
+            if (percent > MaxDepth) throw TooDeep();
             _pos++;
             node = new UnaryNode('%', node);
         }

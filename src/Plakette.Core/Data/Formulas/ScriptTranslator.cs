@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: MIT
 using System.Globalization;
+using System.Runtime.CompilerServices;
 using System.Text;
 
 namespace Plakette.Core.Data;
@@ -63,6 +64,15 @@ public sealed class ScriptTranslator : IScriptTranslator
     private sealed class TranslationException(string reason) : Exception(reason)
     {
         public string Reason { get; } = reason;
+    }
+
+    /// <summary>
+    /// Ein Skript aus einer fremden Datei kann beliebig tief verschachtelt sein; ein Stapelüberlauf beendete das Programm.
+    /// Was so tief reicht, nähme auch die Formel nicht an (<see cref="Formulas.FormulaParser.MaxDepth"/>).
+    /// </summary>
+    private static void EnsureStack()
+    {
+        if (!RuntimeHelpers.TryEnsureSufficientExecutionStack()) throw new TranslationException(Reasons.Syntax);
     }
 
     /// <summary>Zeilen ohne Kommentare und Leerzeilen; VBScript-Fortsetzung „ _“ und „:“ als Trenner.</summary>
@@ -186,6 +196,7 @@ public sealed class ScriptTranslator : IScriptTranslator
 
     private static string VbIf(List<string> lines, ref int index)
     {
+        EnsureStack();
         var line = lines[index];
         int then = IndexOfWord(line, "then");
         if (then < 0) throw new TranslationException(Reasons.Syntax);
@@ -320,7 +331,11 @@ public sealed class ScriptTranslator : IScriptTranslator
             return left;
         }
 
-        private string Not() => Word(python ? "not" : "Not") ? $"NOT({Not()})" : Comparison();
+        private string Not()
+        {
+            EnsureStack();
+            return Word(python ? "not" : "Not") ? $"NOT({Not()})" : Comparison();
+        }
 
         private string Comparison()
         {
@@ -356,6 +371,8 @@ public sealed class ScriptTranslator : IScriptTranslator
             var left = Mod();
             while (true)
             {
+                // In Python steht die linke Seite dreimal im Ergebnis: Ohne Grenze wüchse eine lange Summe über jeden Speicher
+                if (left.Length > Formulas.FormulaParser.MaxLength) throw new TranslationException(Reasons.Syntax);
                 SkipSpace();
                 if (Symbol("+"))
                 {
@@ -398,6 +415,7 @@ public sealed class ScriptTranslator : IScriptTranslator
 
         private string Power()
         {
+            EnsureStack();
             var left = Unary();
             if (python ? Symbol("**") : Symbol("^")) return $"({left} ^ {Power()})";
             return left;
@@ -405,6 +423,7 @@ public sealed class ScriptTranslator : IScriptTranslator
 
         private string Unary()
         {
+            EnsureStack();
             if (Symbol("-")) return $"-{Unary()}";
             if (Symbol("+")) return Unary();
             return Postfix(Primary());

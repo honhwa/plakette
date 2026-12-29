@@ -1064,6 +1064,9 @@
   <data name="Data_Ui_SetSource" xml:space="preserve">
     <value>Establecer el origen de datos de {0}</value>
   </data>
+  <data name="Data_NestingTooDeep" xml:space="preserve">
+    <value>Las fórmulas o los orígenes de datos están anidados demasiado profundamente.</value>
+  </data>
   <data name="Data_TooDeep" xml:space="preserve">
     <value>Los orígenes de datos están anidados demasiado profundamente (más de {0} niveles).</value>
   </data>

@@ -1061,6 +1061,9 @@
   <data name="Data_Ui_SetSource" xml:space="preserve">
     <value>Datenquelle von {0} setzen</value>
   </data>
+  <data name="Data_NestingTooDeep" xml:space="preserve">
+    <value>Formeln oder Datenquellen sind zu tief ineinander verschachtelt.</value>
+  </data>
   <data name="Data_TooDeep" xml:space="preserve">
     <value>Die Datenquellen sind zu tief verschachtelt (mehr als {0} Ebenen).</value>
   </data>

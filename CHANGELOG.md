@@ -4,6 +4,10 @@ All notable changes to Plakette. The format follows [Keep a Changelog](https://k
 
 ## [Unreleased]
 
+### Fixed
+
+- **Extremely long or deeply nested formulas:** a file with such formulas, or with long chains of data sources that read each other, no longer ends Plakette. It reports an error instead. The same goes for scripts that are translated into formulas. Long chains with `&`, `+` and the like still work; `^` and `%` may be repeated up to 64 times in a row.
+
 ## [1.8.0] – 2026-12-25
 
 Plakette can now connect to a label server called *Setzerei*. **That server is not available yet, and you do not need it:** everything Plakette did before it still does without a server, and as long as nobody enters an address, it contacts none. If you do not plan to use a server, this version is about the corrections under *Fixed*.

@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: MIT
 using System.Globalization;
+using System.Runtime.CompilerServices;
 using System.Text;
 using Plakette.Core.Model;
 using Plakette.Core.Resources;
@@ -17,6 +18,11 @@ public sealed partial class LabelDataEngine
         public static Outcome Of(string value) => new(value, null, null);
 
         public static Outcome Fail(string origin, Func<string> error) => new(null, error, origin);
+
+        /// <summary>Zu tief verschachtelt; <see cref="Origin"/> ist dann die Datenquelle, mit der die Auswertung begann.</summary>
+        public static Outcome Nested(string origin, Func<string> error) => new(null, error, origin) { TooDeep = true };
+
+        public bool TooDeep { get; private init; }
 
         public bool Ok => Error is null;
     }
@@ -525,7 +531,9 @@ public sealed partial class LabelDataEngine
                 return Outcome.Fail(name, () => Format(DataStrings.Data_Cycle, path));
             }
             // Als Fehler der Datenquelle, mit der die Auswertung begann (dort meldet ihn die Prüfung)
-            if (Depth >= MaxDepth) return Outcome.Fail(_stack.Count > 0 ? _stack[0] : name, () => Format(DataStrings.Data_TooDeep, MaxDepth));
+            if (Depth >= MaxDepth) return Outcome.Nested(_stack.Count > 0 ? _stack[0] : name, () => Format(DataStrings.Data_TooDeep, MaxDepth));
+            // Wie viel Stapel eine Ebene braucht, hängt von den Formeln ab: Die Zahl der Ebenen allein schützt nicht
+            if (!RuntimeHelpers.TryEnsureSufficientExecutionStack()) return Outcome.Nested(_stack.Count > 0 ? _stack[0] : name, () => DataStrings.Data_NestingTooDeep);
             if (!Engine._byName.TryGetValue(name, out var node))
             {
                 if (name.StartsWith('#')) return ObjectContent(name[1..]);
@@ -645,10 +653,11 @@ public sealed partial class LabelDataEngine
             return FunctionResult.Fail(outcome.Error!());
         }
 
-        // Fehler einer Datenquelle, die eine Formel liest, bleiben deren Fehler
+        // Fehler einer Datenquelle, die eine Formel liest, bleiben deren Fehler; „zu tief“ gehört der ersten Datenquelle selbst und
+        // hieße in ihrer Formel sonst „unbekannte Datenquelle“
         public IReadOnlyDictionary<string, string> Values => new LazyValues(evaluation, outcome =>
         {
-            if (!string.Equals(outcome.Origin, owner, StringComparison.OrdinalIgnoreCase)) Propagated ??= outcome;
+            if (outcome.TooDeep || !string.Equals(outcome.Origin, owner, StringComparison.OrdinalIgnoreCase)) Propagated ??= outcome;
         });
 
         public CultureInfo Culture => evaluation.Engine._culture;

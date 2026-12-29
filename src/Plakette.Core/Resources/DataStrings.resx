@@ -1062,6 +1062,9 @@
     <value>Set data source of {0}</value>
     <comment>{0} = object name (history entry)</comment>
   </data>
+  <data name="Data_NestingTooDeep" xml:space="preserve">
+    <value>Formulas or data sources are nested too deeply.</value>
+  </data>
   <data name="Data_TooDeep" xml:space="preserve">
     <value>The data sources are nested too deeply (more than {0} levels).</value>
     <comment>{0} = maximum depth</comment>

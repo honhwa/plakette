@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: MIT
 using System.Collections.Concurrent;
 using System.Globalization;
+using System.Runtime.CompilerServices;
 using Plakette.Core.Data.Formulas;
 using Plakette.Core.Resources;
 
@@ -68,7 +69,10 @@ public sealed partial class FormulaEngine : IFormulaEngine
         }
         var names = new List<string>();
         string? error = null;
-        void Walk(FormulaNode n)
+        // Ohne Rekursion, in der Reihenfolge der Formel: Lange Ketten sind tiefe Bäume und brächten den Stapel zum Überlaufen
+        var pending = new Stack<FormulaNode>();
+        pending.Push(node);
+        while (pending.TryPop(out var n))
         {
             switch (n)
             {
@@ -78,21 +82,20 @@ public sealed partial class FormulaEngine : IFormulaEngine
                         error = Format(DataStrings.Data_Formula_UnknownName, r.Name);
                     break;
                 case UnaryNode u:
-                    Walk(u.Operand);
+                    pending.Push(u.Operand);
                     break;
                 case BinaryNode b:
-                    Walk(b.Left);
-                    Walk(b.Right);
+                    pending.Push(b.Right);
+                    pending.Push(b.Left);
                     break;
                 case CallNode c:
                     if (error is null && !s_functions.TryGetValue(c.Name, out var function)) error = Format(DataStrings.Data_Formula_UnknownFunction, c.Name);
                     else if (error is null && s_functions.TryGetValue(c.Name, out function) && (c.Arguments.Count < function.Min || c.Arguments.Count > function.Max))
                         error = Format(DataStrings.Data_Formula_ArgumentCount, c.Name, function.Syntax);
-                    foreach (var a in c.Arguments) Walk(a);
+                    for (int i = c.Arguments.Count - 1; i >= 0; i--) pending.Push(c.Arguments[i]);
                     break;
             }
         }
-        Walk(node);
         return new FormulaCheck(error, names);
     }
 
@@ -165,10 +168,18 @@ public sealed partial class FormulaEngine : IFormulaEngine
             }
         }
 
-        public FormulaValue Eval(FormulaNode node)
+        private void Step()
         {
             if (++_steps > MaxSteps) throw new FormulaAbort(Format(DataStrings.Data_Formula_TooComplex, MaxSteps));
             if ((_steps & 63) == 0) ct.ThrowIfCancellationRequested();
+        }
+
+        public FormulaValue Eval(FormulaNode node)
+        {
+            // Formeln lesen Datenquellen, die wieder Formeln sind: Die Grenzen je Formel genügen dann nicht. Ein Stapelüberlauf
+            // beendet den Prozess, deshalb vorher als Fehler melden (keine Formel fängt ihn ab).
+            if (!RuntimeHelpers.TryEnsureSufficientExecutionStack()) throw new FormulaAbort(DataStrings.Data_NestingTooDeep);
+            Step();
             switch (node)
             {
                 case LiteralNode l:
@@ -177,8 +188,7 @@ public sealed partial class FormulaEngine : IFormulaEngine
                     if (values.TryGetValue(r.Name, out var value)) return FormulaValue.FromText(value);
                     throw new FormulaError(Format(DataStrings.Data_Formula_UnknownName, r.Name));
                 case UnaryNode u:
-                    var operand = Number(u.Operand);
-                    return FormulaValue.FromNumber(u.Operator switch { '-' => -operand, '%' => operand / 100, _ => operand });
+                    return Unary(u);
                 case BinaryNode b:
                     return Binary(b);
                 case CallNode c:
@@ -191,14 +201,50 @@ public sealed partial class FormulaEngine : IFormulaEngine
             }
         }
 
+        /// <summary>Vorzeichen und Prozent; mehrere hintereinander in einer Schleife von innen nach außen.</summary>
+        private FormulaValue Unary(UnaryNode u)
+        {
+            var operators = new Stack<char>();
+            operators.Push(u.Operator);
+            while (u.Operand is UnaryNode inner)
+            {
+                Step();
+                operators.Push(inner.Operator);
+                u = inner;
+            }
+            var value = Number(u.Operand);
+            foreach (char op in operators) value = op switch { '-' => -value, '%' => value / 100, _ => value };
+            return FormulaValue.FromNumber(value);
+        }
+
+        /// <summary>
+        /// Eine Kette von Operatoren: 1 &amp; 2 &amp; 3 … liegt als ((1 &amp; 2) &amp; 3) … im Baum. Die linke Seite läuft deshalb in einer
+        /// Schleife; Reihenfolge, Zahl der Schritte und Ergebnis sind dieselben wie bei der Rekursion.
+        /// </summary>
         private FormulaValue Binary(BinaryNode b)
+        {
+            var chain = new Stack<BinaryNode>();
+            chain.Push(b);
+            while (b.Left is BinaryNode inner)
+            {
+                Step();
+                chain.Push(inner);
+                b = inner;
+            }
+            var value = Eval(b.Left);
+            foreach (var next in chain) value = Apply(next, value);
+            return value;
+        }
+
+        /// <summary>Wendet den Operator auf den Wert der linken Seite an und wertet die rechte aus.</summary>
+        private FormulaValue Apply(BinaryNode b, FormulaValue left)
         {
             switch (b.Operator)
             {
                 case "&":
-                    return Text(Concat(Text(b.Left), Text(b.Right)));
+                    return Text(Concat(AsText(left), Text(b.Right)));
                 case "=" or "<>" or "<" or ">" or "<=" or ">=":
-                    int cmp = Compare(Eval(b.Left), Eval(b.Right));
+                    int cmp = Compare(left, Eval(b.Right));
                     return FormulaValue.FromBool(b.Operator switch
                     {
                         "=" => cmp == 0,
@@ -209,7 +255,6 @@ public sealed partial class FormulaEngine : IFormulaEngine
                         _ => cmp >= 0,
                     });
             }
-            var left = Eval(b.Left);
             var right = Eval(b.Right);
             // Datum ± Tage, Datum − Datum = Tage
             if (left.Kind == FormulaKind.Date && b.Operator is "+" or "-" && right.Kind != FormulaKind.Date)
@@ -282,9 +327,10 @@ public sealed partial class FormulaEngine : IFormulaEngine
             return (int)n;
         }
 
-        public string Text(FormulaNode node)
+        public string Text(FormulaNode node) => AsText(Eval(node));
+
+        private string AsText(FormulaValue value)
         {
-            var value = Eval(node);
             if (value.IsError) throw new FormulaError(value.Text);
             return value.ToText(Culture);
         }

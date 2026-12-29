@@ -682,7 +682,7 @@ public sealed partial class LabelDataEngine
         if (_dependent.TryGetValue(name, out var known)) return known;
         if (!visiting.Add(name)) return false;
         // Zu tief (SEC-031): vorsichtshalber abhängig – die Auswertung meldet die Tiefe dann als Fehler
-        if (visiting.Count > Evaluation.MaxDepth) return true;
+        if (visiting.Count > Evaluation.MaxDepth || !System.Runtime.CompilerServices.RuntimeHelpers.TryEnsureSufficientExecutionStack()) return true;
         bool result = (_byName.TryGetValue(name, out var node) && node.Intrinsic) || References(name).Any(r => IsDependent(r, visiting));
         visiting.Remove(name);
         _dependent[name] = result;
