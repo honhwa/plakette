@@ -223,4 +223,36 @@ public sealed class CommandFileTests
         Assert.Equal(new Dictionary<string, string> { ["Preis"] = "5 €", ["Größe"] = "„Größe“ – M" }, Values(Assert.Single(jobs)));
         Assert.Equal("", CommandFiles.Decode([]));
     }
+
+    [Fact]
+    public void Kleine_Dateien_mit_riesigem_Ergebnis_rechnen_nicht_minutenlang()
+    {
+        var watch = System.Diagnostics.Stopwatch.StartNew();
+        static string List(int n, string separator, Func<int, string> item) => string.Join(separator, Enumerable.Range(0, n).Select(item));
+        // Viele Spalten, kurze Zeilen: 16 KB, 4 Millionen Werte; darüber ein Fehler, bevor sie entstehen
+        string Csv(int rows) => List(2000, ";", i => $"v{i}") + "\n" + string.Concat(Enumerable.Repeat("1;\n", rows));
+        Assert.Equal(2000, CommandFiles.Parse(Csv(2000), "a.csv", CommandFileFormat.Csv).Count);
+        Assert.Throws<CommandFileException>(() => CommandFiles.Parse(Csv(90_000), "a.csv", CommandFileFormat.Csv));
+        // Viele Attribute über vielen Etiketten
+        var oracle = CommandFiles.Parse("<labels _FORMAT=\"q\" " + List(20_000, " ", i => $"a{i}=\"\"") + ">" + string.Concat(Enumerable.Repeat("<label/>", 20_000)) + "</labels>", "", CommandFileFormat.Auto);
+        Assert.Equal((20_000, "q"), (oracle.Count, oracle[^1].Template));
+        // Viele Variablen in einem Auftrag
+        Assert.Equal(50_000, CommandFiles.ParseJson("{\"variables\":{" + List(50_000, ",", i => $"\"v{i}\":\"1\"") + "}}")[0].Variables.Count);
+        // Derselbe Text auf jeder Ebene; die Werte je Druckbefehl noch einmal
+        string text = new('x', 600_000);
+        Assert.Throws<CommandFileException>(() => CommandFiles.Parse("<jobs>" + string.Concat(Enumerable.Repeat("<print_job label=\"q\"><variable name=\"a\">", 240)) + text
+            + string.Concat(Enumerable.Repeat("</variable></print_job>", 240)) + "</jobs>", "", CommandFileFormat.Auto));
+        Assert.Throws<CommandFileException>(() => CommandFiles.Parse("LABEL q\n" + List(10_000, "\n", i => $"SET v{i}=1") + "\n" + string.Concat(Enumerable.Repeat("PRINT\n", 50_000)), "", CommandFileFormat.Job));
+        Assert.InRange(watch.Elapsed.TotalSeconds, 0, 60); // vorher weit über eine Minute; Luft für langsame Testrechner
+        Assert.Throws<OperationCanceledException>(() => CommandFiles.Parse("LABEL q\nPRINT\n", "", CommandFileFormat.Job, null, new CancellationToken(true)));
+    }
+
+    [Fact]
+    public void Ein_wiederholter_Name_ersetzt_den_Wert_an_seiner_Stelle_und_Steuerattribute_erben()
+    {
+        var job = Assert.Single(CommandFiles.Parse("SET a=1\nSET b=2\nSET A=3\nPRINT\n", "", CommandFileFormat.Job));
+        Assert.Equal([new("A", "3"), new("b", "2")], job.Variables);
+        var labels = CommandFiles.Parse("<labels _FORMAT=\"x\" QUANTITY=\"2\"><g FORMAT=\"y\"><label/><label _FORMAT=\"z\" FORMAT=\"w\"/></g><label _QUANTITY=\"5\"/></labels>", "", CommandFileFormat.OracleXml);
+        Assert.Equal([("y", 2), ("z", 2), ("x", 5)], labels.Select(l => (l.Template!, l.Quantity!.Value)));
+    }
 }

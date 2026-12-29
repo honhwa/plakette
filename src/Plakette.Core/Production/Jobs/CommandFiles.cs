@@ -66,6 +66,12 @@ public static class CommandFiles
     /// <summary>Höchstzahl der Aufträge je Datei.</summary>
     public const int MaxJobs = 100_000;
 
+    /// <summary>Höchstzahl der Werte aller Aufträge einer Datei zusammen: Wenige KB (viele Spalten, kurze Zeilen) ergäben sonst Milliarden.</summary>
+    public const int MaxValues = 5_000_000;
+
+    // Text aus XML-Elementen mit Kindern: Ineinander stehende Elemente lieferten denselben Text auf jeder Ebene noch einmal
+    private const long MaxXmlText = 2 * MaxBytes;
+
     private static readonly string[] TemplateKeys = ["_FORMAT", "_LABEL"];
     private static readonly string[] PrinterKeys = ["_PRINTERNAME", "_PRINTER"];
     private static readonly string[] QuantityKeys = ["_QUANTITY"];
@@ -121,15 +127,14 @@ public static class CommandFiles
         if (format == CommandFileFormat.Auto) format = Detect(fileName, text);
         var jobs = format switch
         {
-            CommandFileFormat.Json => ParseJson(text),
-            CommandFileFormat.Xml => ParseXmlCommands(text),
-            CommandFileFormat.OracleXml or CommandFileFormat.SapXml => ParseOracle(text),
-            CommandFileFormat.XmlRecords => ParseXmlRecords(text),
-            CommandFileFormat.Job => ParseJob(text),
-            CommandFileFormat.KeyValue => ParseKeyValue(text),
+            CommandFileFormat.Json => ParseJson(text, ct),
+            CommandFileFormat.Xml => ParseXmlCommands(text, ct),
+            CommandFileFormat.OracleXml or CommandFileFormat.SapXml => ParseOracle(text, ct),
+            CommandFileFormat.XmlRecords => ParseXmlRecords(text, ct),
+            CommandFileFormat.Job => ParseJob(text, ct),
+            CommandFileFormat.KeyValue => ParseKeyValue(text, ct),
             _ => ParseCsv(text, options, ct),
         };
-        if (jobs.Count > MaxJobs) throw new CommandFileException(Format(ProductionStrings.Production_Command_TooManyJobs, MaxJobs));
         return jobs;
     }
 
@@ -156,7 +161,7 @@ public static class CommandFiles
     /// Datensatz ein Auftrag). Ohne <c>variables</c> sind alle übrigen einfachen Felder Werte (JSON-Analysefilter, DA-631).
     /// </summary>
     /// <exception cref="CommandFileException">Kein gültiges JSON bzw. falsche Werte.</exception>
-    public static IReadOnlyList<ProductionJob> ParseJson(string text)
+    public static IReadOnlyList<ProductionJob> ParseJson(string text, CancellationToken ct = default)
     {
         JsonDocument document;
         try
@@ -170,7 +175,7 @@ public static class CommandFiles
         using (document)
         {
             var root = document.RootElement;
-            var jobs = new List<ProductionJob>();
+            var jobs = new JobList(ct);
             if (root.ValueKind == JsonValueKind.Array) AddArray(root, null);
             else if (root.ValueKind == JsonValueKind.Object)
             {
@@ -179,7 +184,7 @@ public static class CommandFiles
                 else jobs.Add(JsonJob(root, null, Location(1)));
             }
             else throw new CommandFileException(Format(ProductionStrings.Production_Command_JsonInvalid, root.ValueKind));
-            return jobs;
+            return jobs.Items;
 
             void AddArray(JsonElement array, ProductionJob? defaults)
             {
@@ -190,7 +195,6 @@ public static class CommandFiles
                     if (element.ValueKind != JsonValueKind.Object)
                         throw new CommandFileException(Format(ProductionStrings.Production_Command_At, Location(index), ProductionStrings.Production_Command_JsonNotObject));
                     jobs.Add(JsonJob(element, defaults, Location(index)));
-                    if (jobs.Count > MaxJobs) throw new CommandFileException(Format(ProductionStrings.Production_Command_TooManyJobs, MaxJobs));
                 }
             }
         }
@@ -204,7 +208,7 @@ public static class CommandFiles
 
     private static ProductionJob JsonJob(JsonElement element, ProductionJob? defaults, string location, bool withValues = true)
     {
-        var values = new List<KeyValuePair<string, string>>(defaults?.Variables ?? []);
+        var values = new ValueList();
         string? template = defaults?.Template, printer = defaults?.Printer, jobName = defaults?.JobName, file = defaults?.PrintToFile;
         int? quantity = defaults?.Quantity, copies = defaults?.Copies;
         foreach (var property in element.EnumerateObject())
@@ -223,15 +227,15 @@ public static class CommandFiles
                 if (!withValues) continue;
                 if (property.Value.ValueKind != JsonValueKind.Object)
                     throw new CommandFileException(Format(ProductionStrings.Production_Command_At, location, ProductionStrings.Production_Command_JsonVariables));
-                foreach (var variable in property.Value.EnumerateObject()) Set(values, variable.Name, Scalar(variable.Value, variable.Name, location) ?? "");
+                foreach (var variable in property.Value.EnumerateObject()) values.Set(variable.Name, Scalar(variable.Value, variable.Name, location) ?? "");
             }
             else if (withValues && property.Value.ValueKind is not (JsonValueKind.Object or JsonValueKind.Array))
-                Set(values, key, Scalar(property.Value, key, location) ?? "");
+                values.Set(key, Scalar(property.Value, key, location) ?? "");
         }
         return new ProductionJob
         {
             Template = template, Printer = printer, Quantity = quantity, Copies = copies, JobName = jobName, PrintToFile = file,
-            Variables = values, Location = location,
+            Variables = values.Items, Location = location,
         };
     }
 
@@ -255,44 +259,47 @@ public static class CommandFiles
     // ================= XML =================
 
     /// <summary>Eigene XML-Befehlsdatei (FO-228): <c>label</c>, <c>printer</c>, <c>print_job</c> mit <c>variable</c> und <c>print_to_file</c>.</summary>
-    private static List<ProductionJob> ParseXmlCommands(string text)
+    private static List<ProductionJob> ParseXmlCommands(string text, CancellationToken ct)
     {
         var root = LoadXml(text).Root ?? throw new CommandFileException(ProductionStrings.Production_Command_XmlEmpty);
-        var jobs = new List<ProductionJob>();
+        var jobs = new JobList(ct);
         string? template = null, printer = null;
         int index = 0;
         foreach (var element in root.Descendants())
         {
             string name = element.Name.LocalName.ToLowerInvariant();
-            if (name == "label" && element.Parent == root) template = Attribute(element, "name") ?? element.Value.Trim();
-            else if (name == "printer" && element.Parent == root) printer = Attribute(element, "name") ?? element.Value.Trim();
+            if (name == "label" && element.Parent == root) template = Attribute(element, "name") ?? jobs.TextOf(element).Trim();
+            else if (name == "printer" && element.Parent == root) printer = Attribute(element, "name") ?? jobs.TextOf(element).Trim();
             else if (name == "print_job")
             {
                 index++;
                 string location = Format(ProductionStrings.Production_Command_Job, index);
-                var values = new List<KeyValuePair<string, string>>();
+                var values = new ValueList();
                 foreach (var variable in element.Elements().Where(e => e.Name.LocalName.Equals("variable", StringComparison.OrdinalIgnoreCase)))
                 {
                     string variableName = Attribute(variable, "name")
                         ?? throw new CommandFileException(Format(ProductionStrings.Production_Command_At, location, ProductionStrings.Production_Command_VariableName));
-                    Set(values, variableName, variable.Value);
+                    values.Set(variableName, jobs.TextOf(variable));
                 }
                 string? file = Attribute(element, "print_to_file")
-                    ?? element.Elements().FirstOrDefault(e => e.Name.LocalName.Equals("print_to_file", StringComparison.OrdinalIgnoreCase))?.Value.Trim();
+                    ?? Child(element, "print_to_file");
                 jobs.Add(new ProductionJob
                 {
-                    Template = Attribute(element, "label") ?? element.Elements().FirstOrDefault(e => e.Name.LocalName.Equals("label", StringComparison.OrdinalIgnoreCase))?.Value.Trim() ?? template,
+                    Template = Attribute(element, "label") ?? Child(element, "label") ?? template,
                     Printer = Attribute(element, "printer") ?? printer,
                     Quantity = Attribute(element, "quantity") is { } q ? Count(q, "quantity", location) : null,
                     Copies = Attribute(element, "copies") is { } c ? Count(c, "copies", location) : null,
                     JobName = Attribute(element, "job_name") ?? Attribute(element, "jobname"),
                     PrintToFile = file,
-                    Variables = values,
+                    Variables = values.Items,
                     Location = location,
                 });
             }
         }
-        return jobs;
+        return jobs.Items;
+
+        string? Child(XElement element, string name) =>
+            element.Elements().FirstOrDefault(e => e.Name.LocalName.Equals(name, StringComparison.OrdinalIgnoreCase)) is { } child ? jobs.TextOf(child).Trim() : null;
     }
 
     /// <summary>
@@ -300,49 +307,57 @@ public static class CommandFiles
     /// <c>variable name="…"</c>. <c>_FORMAT</c>, <c>_PRINTERNAME</c>, <c>_QUANTITY</c>, <c>_JOBNAME</c> (auch ohne „_“) gelten
     /// am Etikett oder werden vom Element darüber geerbt; Menge ohne Angabe 1.
     /// </summary>
-    private static List<ProductionJob> ParseOracle(string text)
+    private static List<ProductionJob> ParseOracle(string text, CancellationToken ct)
     {
         var root = LoadXml(text).Root ?? throw new CommandFileException(ProductionStrings.Production_Command_XmlEmpty);
-        var jobs = new List<ProductionJob>();
+        var jobs = new JobList(ct);
+        var known = new Dictionary<XElement, string?[]>();
         int index = 0;
         foreach (var label in root.DescendantsAndSelf().Where(e => e.Name.LocalName.Equals("label", StringComparison.OrdinalIgnoreCase)))
         {
             index++;
             string location = Format(ProductionStrings.Production_Command_Job, index);
-            var values = new List<KeyValuePair<string, string>>();
+            var values = new ValueList();
             foreach (var variable in label.Elements().Where(e => e.Name.LocalName.Equals("variable", StringComparison.OrdinalIgnoreCase)))
             {
                 string name = Attribute(variable, "name")
                     ?? throw new CommandFileException(Format(ProductionStrings.Production_Command_At, location, ProductionStrings.Production_Command_VariableName));
-                Set(values, name, variable.Value);
+                values.Set(name, jobs.TextOf(variable));
             }
+            var controls = Controls(label);
             jobs.Add(new ProductionJob
             {
-                Template = Inherited(label, "FORMAT"),
-                Printer = Inherited(label, "PRINTERNAME"),
-                Quantity = Inherited(label, "QUANTITY") is { } q ? Count(q, "_QUANTITY", location) : 1,
-                Copies = Inherited(label, "COPIES") is { } c ? Count(c, "_COPIES", location) : null,
-                JobName = Inherited(label, "JOBNAME"),
-                Variables = values,
+                Template = controls[0],
+                Printer = controls[1],
+                Quantity = controls[2] is { } q ? Count(q, "_QUANTITY", location) : 1,
+                Copies = controls[3] is { } c ? Count(c, "_COPIES", location) : null,
+                JobName = controls[4],
+                Variables = values.Items,
                 Location = location,
             });
         }
-        return jobs;
+        return jobs.Items;
+
+        // Je Element nur einmal bestimmt: Sonst durchsuchte jedes Etikett wieder alle Attribute aller Elemente darüber
+        string?[] Controls(XElement element)
+        {
+            if (known.TryGetValue(element, out var values)) return values;
+            var above = element.Parent is { } parent ? Controls(parent) : null;
+            values = new string?[OracleControls.Length];
+            for (int i = 0; i < values.Length; i++)
+                values[i] = Attribute(element, "_" + OracleControls[i]) ?? Attribute(element, OracleControls[i]) ?? above?[i];
+            return known[element] = values;
+        }
     }
 
-    /// <summary>Ein Steuerattribut am Element oder geerbt vom nächsten Element darüber, das es hat (mit oder ohne „_“).</summary>
-    private static string? Inherited(XElement element, string name)
-    {
-        for (var current = element; current is not null; current = current.Parent)
-            if ((Attribute(current, "_" + name) ?? Attribute(current, name)) is { } value) return value;
-        return null;
-    }
+    /// <summary>Steuerattribute am Etikett oder geerbt vom nächsten Element darüber, das sie hat (mit oder ohne „_“).</summary>
+    private static readonly string[] OracleControls = ["FORMAT", "PRINTERNAME", "QUANTITY", "COPIES", "JOBNAME"];
 
     /// <summary>XML-Analysefilter (DA-630): jedes Kindelement der Wurzel ist ein Auftrag, seine Attribute und einfachen Kindelemente sind Werte.</summary>
-    private static List<ProductionJob> ParseXmlRecords(string text)
+    private static List<ProductionJob> ParseXmlRecords(string text, CancellationToken ct)
     {
         var root = LoadXml(text).Root ?? throw new CommandFileException(ProductionStrings.Production_Command_XmlEmpty);
-        var jobs = new List<ProductionJob>();
+        var jobs = new JobList(ct);
         int index = 0;
         foreach (var record in root.Elements())
         {
@@ -352,7 +367,7 @@ public static class CommandFiles
             foreach (var child in record.Elements().Where(e => !e.HasElements)) fields.Add(new(child.Name.LocalName, child.Value));
             jobs.Add(FromFields(fields, Format(ProductionStrings.Production_Command_Job, index), strict: false));
         }
-        return jobs;
+        return jobs.Items;
     }
 
     internal static XDocument LoadXml(string text)
@@ -386,10 +401,10 @@ public static class CommandFiles
     /// <c>QUANTITY n</c>, <c>COPIES n</c>, <c>JOBNAME "name"</c>, <c>PORT "datei"</c> (Druck in Datei, leer = Drucker),
     /// <c>CLEAR</c> (Werte leeren), <c>PRINT [menge [kopien]]</c>; Kommentare mit „;“, „#“ oder <c>COMMENT</c>.
     /// </summary>
-    private static List<ProductionJob> ParseJob(string text)
+    private static List<ProductionJob> ParseJob(string text, CancellationToken ct)
     {
-        var jobs = new List<ProductionJob>();
-        var values = new List<KeyValuePair<string, string>>();
+        var jobs = new JobList(ct);
+        var values = new ValueList();
         string? template = null, printer = null, jobName = null, port = null;
         int? quantity = null, copies = null;
         int lineNumber = 0;
@@ -421,7 +436,7 @@ public static class CommandFiles
                 {
                     int eq = argument.IndexOf('=', StringComparison.Ordinal);
                     if (eq <= 0) throw new CommandFileException(Format(ProductionStrings.Production_Command_At, location, ProductionStrings.Production_Command_SetSyntax));
-                    Set(values, Unquote(argument[..eq].Trim(), location), Unquote(argument[(eq + 1)..].Trim(), location));
+                    values.Set(Unquote(argument[..eq].Trim(), location), Unquote(argument[(eq + 1)..].Trim(), location));
                     break;
                 }
                 case "PRINT":
@@ -432,7 +447,7 @@ public static class CommandFiles
                     jobs.Add(new ProductionJob
                     {
                         Template = template, Printer = printer, Quantity = q, Copies = c, JobName = jobName, PrintToFile = port,
-                        Variables = values.ToList(), Location = location,
+                        Variables = jobs.Copy(values), Location = location,
                     });
                     break;
                 }
@@ -440,7 +455,7 @@ public static class CommandFiles
                     throw new CommandFileException(Format(ProductionStrings.Production_Command_At, location, Format(ProductionStrings.Production_Command_UnknownCommand, parts[0])));
             }
         }
-        return jobs;
+        return jobs.Items;
     }
 
     /// <summary>Ein Wert in doppelten Anführungszeichen („""“ für ein Zeichen „"“) oder ohne.</summary>
@@ -456,9 +471,9 @@ public static class CommandFiles
     // ================= Name=Wert-Blöcke =================
 
     /// <summary>Dokumentfilter (DA-632, vereinfacht): Zeilen „Name=Wert“ bzw. „Name: Wert“, Leerzeilen trennen die Blöcke (je Block ein Auftrag).</summary>
-    private static List<ProductionJob> ParseKeyValue(string text)
+    private static List<ProductionJob> ParseKeyValue(string text, CancellationToken ct)
     {
-        var jobs = new List<ProductionJob>();
+        var jobs = new JobList(ct);
         var fields = new List<KeyValuePair<string, string>>();
         int lineNumber = 0, blockStart = 1;
         foreach (var raw in text.Split('\n').Append(""))
@@ -480,7 +495,7 @@ public static class CommandFiles
                 throw new CommandFileException(Format(ProductionStrings.Production_Command_At, Format(ProductionStrings.Production_Command_Line, lineNumber), ProductionStrings.Production_Command_KeyValueSyntax));
             fields.Add(new(line[..at].Trim(), line[(at + 1)..].Trim()));
         }
-        return jobs;
+        return jobs.Items;
     }
 
     // ================= Text (CSV, feste Breite) =================
@@ -499,7 +514,9 @@ public static class CommandFiles
         {
             throw new CommandFileException(ex.Message, ex);
         }
-        var jobs = new List<ProductionJob>(records.Count);
+        // Kurze Zeilen bekommen alle Spalten: vorher rechnen, nicht erst beim Aufbau merken
+        if ((long)records.Count * records.Columns.Count > MaxValues) throw TooManyValues();
+        var jobs = new JobList(ct);
         int headerRows = settings.HeaderRow ? 1 : 0;
         for (int r = 0; r < records.Count; r++)
         {
@@ -509,7 +526,7 @@ public static class CommandFiles
             string location = Format(ProductionStrings.Production_Command_Record, r + 1, Math.Max(1, settings.StartRow) + headerRows + r);
             jobs.Add(FromFields(values, location, options?.StrictColumns ?? false));
         }
-        return jobs;
+        return jobs.Items;
     }
 
     // ================= gemeinsam =================
@@ -519,7 +536,7 @@ public static class CommandFiles
     {
         string? template = null, printer = null, jobName = null, file = null;
         int? quantity = null, copies = null;
-        var values = new List<KeyValuePair<string, string>>();
+        var values = new ValueList();
         foreach (var (key, value) in fields)
         {
             string name = key.Trim();
@@ -529,23 +546,73 @@ public static class CommandFiles
             else if (Is(name, CopiesKeys)) copies = value.Trim().Length == 0 ? null : Count(value, name, location);
             else if (Is(name, JobNameKeys)) jobName = Empty(value);
             else if (Is(name, FileKeys)) file = Empty(value);
-            else Set(values, name, value);
+            else values.Set(name, value);
         }
         return new ProductionJob
         {
             Template = template, Printer = printer, Quantity = quantity, Copies = copies, JobName = jobName, PrintToFile = file,
-            Variables = values, Strict = strict, Location = location,
+            Variables = values.Items, Strict = strict, Location = location,
         };
 
         static string? Empty(string value) => value.Trim().Length == 0 ? null : value.Trim();
     }
 
-    private static void Set(List<KeyValuePair<string, string>> values, string name, string value)
+    /// <summary>Werte in der Reihenfolge der Datei; ein Name, der wieder kommt, ersetzt den Wert an seiner Stelle.</summary>
+    private sealed class ValueList
     {
-        int index = values.FindIndex(v => v.Key.Equals(name, StringComparison.OrdinalIgnoreCase));
-        if (index >= 0) values[index] = new(name, value);
-        else values.Add(new(name, value));
+        private readonly Dictionary<string, int> _index = new(StringComparer.OrdinalIgnoreCase);
+
+        public List<KeyValuePair<string, string>> Items { get; } = [];
+
+        public void Set(string name, string value)
+        {
+            if (_index.TryGetValue(name, out int index))
+            {
+                Items[index] = new(name, value);
+                return;
+            }
+            _index.Add(name, Items.Count);
+            Items.Add(new(name, value));
+        }
+
+        public void Clear()
+        {
+            _index.Clear();
+            Items.Clear();
+        }
     }
+
+    /// <summary>Die Aufträge einer Datei; hält die Grenzen ein, während sie entstehen.</summary>
+    private sealed class JobList(CancellationToken ct)
+    {
+        private long _values;
+        private long _text;
+
+        public List<ProductionJob> Items { get; } = [];
+
+        public void Add(ProductionJob job)
+        {
+            ct.ThrowIfCancellationRequested();
+            if (Items.Count >= MaxJobs) throw new CommandFileException(Format(ProductionStrings.Production_Command_TooManyJobs, MaxJobs));
+            if ((_values += job.Variables.Count) > MaxValues) throw TooManyValues();
+            Items.Add(job);
+        }
+
+        /// <summary>Die Werte für einen weiteren Auftrag; prüft vor dem Kopieren.</summary>
+        public List<KeyValuePair<string, string>> Copy(ValueList values) =>
+            _values + values.Items.Count > MaxValues ? throw TooManyValues() : [.. values.Items];
+
+        /// <summary>Der Text eines Elements samt seinen Kindern.</summary>
+        public string TextOf(XElement element)
+        {
+            ct.ThrowIfCancellationRequested();
+            string text = element.Value;
+            if (element.HasElements && (_text += text.Length) > MaxXmlText) throw TooManyValues();
+            return text;
+        }
+    }
+
+    private static CommandFileException TooManyValues() => new(Format(ProductionStrings.Production_Command_TooManyValues, MaxValues));
 
     private static int Count(string? text, string key, string location)
     {

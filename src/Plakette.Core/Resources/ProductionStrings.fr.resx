@@ -355,6 +355,9 @@
   <data name="Production_Command_TooManyJobs" xml:space="preserve">
     <value>Le fichier contient plus de {0} travaux.</value>
   </data>
+  <data name="Production_Command_TooManyValues" xml:space="preserve">
+    <value>Le fichier contient trop de valeurs pour l’ensemble des travaux ({0} au maximum).</value>
+  </data>
   <data name="Production_Command_UnknownCommand" xml:space="preserve">
     <value>Commande inconnue « {0} ». Connues : LABEL, PRINTER, SET, QUANTITY, COPIES, JOBNAME, PORT, CLEAR, PRINT, COMMENT.</value>
   </data>

@@ -355,6 +355,9 @@
   <data name="Production_Command_TooManyJobs" xml:space="preserve">
     <value>文件包含超过 {0} 个作业。</value>
   </data>
+  <data name="Production_Command_TooManyValues" xml:space="preserve">
+    <value>文件中所有作业的值总数过多（最多 {0} 个）。</value>
+  </data>
   <data name="Production_Command_UnknownCommand" xml:space="preserve">
     <value>未知命令“{0}”。已知命令：LABEL、PRINTER、SET、QUANTITY、COPIES、JOBNAME、PORT、CLEAR、PRINT、COMMENT。</value>
   </data>

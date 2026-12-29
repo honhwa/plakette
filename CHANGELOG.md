@@ -22,6 +22,7 @@ The label server for Plakette is here: [**Setzerei**](https://github.com/ict-bad
 - **Extremely long or deeply nested formulas:** a file with such formulas, or with long chains of data sources that read each other, no longer ends Plakette. It reports an error instead. The same goes for scripts that are translated into formulas. Long chains with `&`, `+` and the like still work; `^` and `%` may be repeated up to 64 times in a row.
 - **Form action *Transform XML*:** a stylesheet that calls itself endlessly, XML nested more than 500 levels deep or an XPath expression with more than 300 operators is reported as an error instead of ending Plakette.
 - **Extremely deeply nested XML** in job files, print API requests, SVG images, files with print values and SOAP answers is refused at once. Before, a file of a few hundred kilobytes could keep Plakette busy for minutes. The limit is 500 levels.
+- **Job files and print API requests** that are small but describe a huge number of values no longer keep Plakette busy for minutes. Large files are read faster; one file can hold up to 5 million values in all jobs together.
 
 ## [1.8.0] – 2026-12-25
 
