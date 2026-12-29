@@ -1064,6 +1064,9 @@
   <data name="Data_NestingTooDeep" xml:space="preserve">
     <value>Formeln oder Datenquellen sind zu tief ineinander verschachtelt.</value>
   </data>
+  <data name="Data_XmlTooDeep" xml:space="preserve">
+    <value>Das XML ist zu tief verschachtelt (mehr als {0} Ebenen).</value>
+  </data>
   <data name="Data_TooDeep" xml:space="preserve">
     <value>Die Datenquellen sind zu tief verschachtelt (mehr als {0} Ebenen).</value>
   </data>

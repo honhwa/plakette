@@ -1065,6 +1065,9 @@
   <data name="Data_NestingTooDeep" xml:space="preserve">
     <value>Formulas or data sources are nested too deeply.</value>
   </data>
+  <data name="Data_XmlTooDeep" xml:space="preserve">
+    <value>The XML is nested too deeply (more than {0} levels).</value>
+  </data>
   <data name="Data_TooDeep" xml:space="preserve">
     <value>The data sources are nested too deeply (more than {0} levels).</value>
     <comment>{0} = maximum depth</comment>

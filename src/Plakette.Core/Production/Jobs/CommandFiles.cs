@@ -368,8 +368,7 @@ public static class CommandFiles
         };
         try
         {
-            using var reader = XmlReader.Create(new StringReader(text), settings);
-            return XDocument.Load(reader);
+            return SafeXml.Load(text, settings);
         }
         catch (XmlException ex)
         {

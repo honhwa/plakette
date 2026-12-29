@@ -167,8 +167,7 @@ public static class PrintValues
             MaxCharactersInDocument = MaxBytes,
             IgnoreComments = true,
         };
-        XDocument document;
-        using (var reader = XmlReader.Create(new StringReader(text), settings)) document = XDocument.Load(reader);
+        var document = SafeXml.Load(text, settings);
         var values = new List<KeyValuePair<string, string>>();
         foreach (var element in document.Descendants().Where(e => string.Equals(e.Name.LocalName, "variable", StringComparison.OrdinalIgnoreCase)))
         {

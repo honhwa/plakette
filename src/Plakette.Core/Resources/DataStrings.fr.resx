@@ -1067,6 +1067,9 @@
   <data name="Data_NestingTooDeep" xml:space="preserve">
     <value>Les formules ou les sources de données sont imbriquées trop profondément.</value>
   </data>
+  <data name="Data_XmlTooDeep" xml:space="preserve">
+    <value>Le XML est imbriqué trop profondément (plus de {0} niveaux).</value>
+  </data>
   <data name="Data_TooDeep" xml:space="preserve">
     <value>Les sources de données sont imbriquées trop profondément (plus de {0} niveaux).</value>
   </data>

@@ -123,8 +123,7 @@ internal static partial class SvgDecoder
                 MaxCharactersFromEntities = 0,
                 MaxCharactersInDocument = ImageLimits.MaxFileBytes,
             };
-            using var reader = XmlReader.Create(new StringReader(text), settings);
-            document = XDocument.Load(reader, LoadOptions.None);
+            document = SafeXml.Load(text, settings);
         }
         catch (XmlException ex)
         {

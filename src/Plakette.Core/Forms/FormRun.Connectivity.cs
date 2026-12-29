@@ -234,8 +234,7 @@ internal sealed partial class FormRun
         try
         {
             var settings = new XmlReaderSettings { DtdProcessing = DtdProcessing.Prohibit, XmlResolver = null };
-            using var reader = XmlReader.Create(new StringReader(body), settings);
-            var document = XDocument.Load(reader);
+            var document = SafeXml.Load(body, settings);
             var bodyElement = document.Descendants().FirstOrDefault(e => e.Name.LocalName == "Body");
             if (bodyElement is null) return body;
             if (bodyElement.Descendants().FirstOrDefault(e => e.Name.LocalName == "Fault") is { } fault)

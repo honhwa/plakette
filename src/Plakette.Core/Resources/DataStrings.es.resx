@@ -1067,6 +1067,9 @@
   <data name="Data_NestingTooDeep" xml:space="preserve">
     <value>Las fórmulas o los orígenes de datos están anidados demasiado profundamente.</value>
   </data>
+  <data name="Data_XmlTooDeep" xml:space="preserve">
+    <value>El XML está anidado a demasiada profundidad (más de {0} niveles).</value>
+  </data>
   <data name="Data_TooDeep" xml:space="preserve">
     <value>Los orígenes de datos están anidados demasiado profundamente (más de {0} niveles).</value>
   </data>

@@ -2,7 +2,10 @@
 using System.Globalization;
 using System.Runtime.ExceptionServices;
 using Plakette.Core.Data;
+using Plakette.Core.Forms;
 using Plakette.Core.Model;
+using Plakette.Core.Production;
+using Plakette.Core.Rendering.Images;
 using static Plakette.Tests.Data.DataTestSupport;
 
 namespace Plakette.Tests.Data;
@@ -184,5 +187,20 @@ public sealed class NestingTests
         // Bedingte Ausdrücke in Python; die Summe verdreifacht sich mit jedem Glied und füllte ohne Grenze den Speicher
         foreach (var script in new[] { Repeat("a if b else ", 30_000) + "1", string.Join("+", Enumerable.Repeat("a", 60)) })
             Assert.Equal(ScriptTranslator.Reasons.Syntax, OnThread(stack, () => ScriptTranslator.Instance.Translate("Result.Value = " + script, ScriptLanguage.Python)).ReasonCode);
+    }
+
+    [Fact]
+    public void Tief_verschachteltes_XML_aus_Dateien_ist_sofort_ein_Fehler()
+    {
+        // Der Aufwand für den Baum wuchs mit dem Quadrat der Tiefe: Für diese 1,4 MB rechnete Plakette minutenlang
+        string deep = Repeat("<a>", 200_000) + "x" + Repeat("</a>", 200_000);
+        var watch = System.Diagnostics.Stopwatch.StartNew();
+        Assert.Equal(CommandFileFormat.Xml, CommandFiles.Detect("", deep));
+        foreach (var format in new[] { CommandFileFormat.Auto, CommandFileFormat.Xml, CommandFileFormat.OracleXml, CommandFileFormat.XmlRecords })
+            Assert.Throws<CommandFileException>(() => CommandFiles.Parse(deep, "x.xml", format));
+        Assert.Throws<ImageDecodeException>(() => SvgDecoder.Sanitize(System.Text.Encoding.UTF8.GetBytes("<svg xmlns=\"http://www.w3.org/2000/svg\">" + deep + "</svg>")));
+        Assert.Equal(deep, FormRun.SoapResult(deep, "M"));
+        Assert.InRange(watch.Elapsed.TotalSeconds, 0, 15);
+        Assert.Equal(CommandFileFormat.XmlRecords, CommandFiles.Detect("", Repeat("<a>", 400) + "x" + Repeat("</a>", 400)));
     }
 }
