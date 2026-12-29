@@ -79,6 +79,7 @@ internal sealed class LibraryPage : UserControl, IPage, ISearchPage
         ToolTip.SetTip(_connect, ServerStrings.Server_Options_Desc);
         bar.Children.Add(_connect);
         _server = new ServerLibraryView(state) { IsVisible = false };
+        Options.Help.SetTopic(_server, Options.Help.ServerTopic);
         bar.Children.AddRange(_server.Tools);
         var barCard = new Border { Child = bar, Padding = new Thickness(8), Margin = new Thickness(0, 0, 0, 10) };
         barCard.Classes.Add("card");
@@ -324,9 +325,10 @@ internal sealed class LibraryPage : UserControl, IPage, ISearchPage
         note.Classes.Add("caption");
         _empty.Children.Add(note);
         if (!OffersServer) return;
-        var server = new TextBlock { Text = ServerStrings.Server_Options_Desc, TextWrapping = TextWrapping.Wrap, Tag = "serverOptional" };
+        var server = new TextBlock { Text = ServerStrings.Server_Options_Desc + " " + ServerStrings.Server_About_Text, TextWrapping = TextWrapping.Wrap, Tag = "serverOptional" };
         server.Classes.Add("caption");
         _empty.Children.Add(server);
+        _empty.Children.Add(ServerDialogs.AboutLink(_state));
     }
 
     /// <summary>Die Liste in der Mitte: Vorlagen (Ordner, Suche, Schlagwort) oder der Papierkorb.</summary>

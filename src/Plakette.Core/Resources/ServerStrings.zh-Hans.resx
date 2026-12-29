@@ -8,6 +8,12 @@
   <resheader name="version"><value>2.0</value></resheader>
   <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
   <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Server_About_Link" xml:space="preserve">
+    <value>什么是 Setzerei？</value>
+  </data>
+  <data name="Server_About_Text" xml:space="preserve">
+    <value>Setzerei 免费且开源；由您的组织在自己的服务器上运行。</value>
+  </data>
   <data name="Server_Bar_More" xml:space="preserve">
     <value>更多</value>
   </data>
@@ -93,9 +99,9 @@
     <value>正在检查服务器…</value>
   </data>
   <data name="Server_Connect_Info" xml:space="preserve">
-    <value>Setzerei 是供多台安装了 Plakette 的计算机共用的标签服务器：集中管理带版本和审批的模板、打印机和队列。只有在管理员给了您地址时才需要连接。
+    <value>Setzerei 是供多台安装了 Plakette 的计算机共用的标签服务器：集中管理带版本和审批的模板、打印机和队列。请仅连接到您认识的地址，例如由管理员告知的地址。
 
-您不需要服务器：设计、打印以及文件夹中的模板库都无需服务器。此版本的 Plakette 发布时，该服务器尚未推出。
+您不需要服务器：设计、打印以及文件夹中的模板库都无需服务器。如果您需要服务器：Setzerei 免费且开源，由您的组织自行运行。
 
 连接后，您保存到服务器上的内容会发送到该服务器；在其打印机上打印时，您输入的值也会发送过去。此连接不会向其他任何地址发送内容。</value>
   </data>

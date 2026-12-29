@@ -480,7 +480,18 @@ public sealed class ServerUiTests : IDisposable
                 window.ShowPage("einstellungen");
                 Dispatcher.UIThread.RunJobs();
                 var card = window.PageFor("einstellungen").GetLogicalDescendants().OfType<ServerCard>().Single();
-                Assert.Equal("connect", Assert.Single(card.GetLogicalDescendants().OfType<Button>()).Tag);
+                Assert.Equal(["connect", "about"], card.GetLogicalDescendants().OfType<Button>().Select(b => b.Tag));
+                Assert.Equal("server", UI.Options.Help.TopicFor(Tagged(card, "connect"), "einstellungen"));
+                // „Was ist die Setzerei?“ öffnet den Browser, und erst auf Klick
+                var (opened, before) = (new List<Uri>(), ServerDialogs.OpenWeb);
+                ServerDialogs.OpenWeb = uri => { opened.Add(uri); return null; };
+                try
+                {
+                    Assert.Empty(opened);
+                    Tagged(card, "about").RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
+                }
+                finally { ServerDialogs.OpenWeb = before; }
+                Assert.Equal(AppInfo.SetzereiUrl, Assert.Single(opened).AbsoluteUri);
                 Assert.Empty(_server.Requests);
                 Assert.False(Directory.Exists(_temp.File("server")));
             }
@@ -502,6 +513,9 @@ public sealed class ServerUiTests : IDisposable
             window.Show();
             view.Begin();
             var address = view.GetLogicalDescendants().OfType<TextBox>().First(t => Equals(t.Tag, "address"));
+            Tagged(view, "about").RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
+            Assert.Equal(AppInfo.SetzereiUrl, Assert.Single(opened).AbsoluteUri);
+            opened.Clear();
             address.Text = "http://etiketten.example";
             Tagged(view, "connect").RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
             await view.Running;
@@ -648,6 +662,7 @@ public sealed class ServerUiTests : IDisposable
                 var card = new ServerCard(state);
                 card.Refresh();
                 Assert.False(Offers(card, "remove"));
+                Assert.False(Offers(card, "about"));
             }
             File.WriteAllText(_temp.File("richtlinie.json"), "{ \"server.disabled\": true }");
             using (var state = State(url: "", layers: SettingsLayers.Load([], [new JsonFileSettingsSource(_temp.File("richtlinie.json"))])))

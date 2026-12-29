@@ -51,7 +51,7 @@ The xUnit project `tests/Plakette.Tests` has about 7,000 test cases per target f
 
 The tests run in German (`tests/Plakette.Tests/TestCulture.cs` sets the culture and `PLAKETTE_LANGUAGE=de` for child processes); tests for other languages set their culture themselves. **No test talks to a real printer**: network printing runs against a local `TcpListener`, the spooler only against a queue name that does not exist, CUPS through a test command runner, and the UI tests use a fake platform or the demo queues of the screenshots.
 
-The connection to a Setzerei is tested against a server that the tests bring along (`TestSupport/FakeSetzerei.cs`). The classes `*LiveTests` also run the same way against a real one, which is not available yet; without the variables they skip themselves:
+The connection to a Setzerei is tested against a server that the tests bring along (`TestSupport/FakeSetzerei.cs`). The classes `*LiveTests` also run the same way against a real one ([Setzerei](https://github.com/ict-baden/setzerei)); without the variables they skip themselves:
 
 | Variable | Value |
 |---|---|

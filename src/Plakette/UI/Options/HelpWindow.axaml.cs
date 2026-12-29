@@ -39,7 +39,7 @@ public partial class HelpWindow : Window
             button.Click += (_, _) => Help.OpenLink(_state, key);
             LinkPanel.Children.Add(button);
         }
-        TopicList.ItemsSource = Help.Topics;
+        TopicList.ItemsSource = Help.TopicsFor(state.Settings);
         ShowTopic(topic);
         KeyDown += (_, e) =>
         {
@@ -63,7 +63,7 @@ public partial class HelpWindow : Window
     /// <summary>Zeigt das Thema <paramref name="id"/> (unbekannt: Erste Schritte) und wählt es in der Liste.</summary>
     internal void ShowTopic(string? id)
     {
-        var topic = Help.Find(id);
+        var topic = Help.Find(id, Help.TopicsFor(_state.Settings));
         CurrentTopic = topic.Id;
         TopicTitle.Text = topic.Title;
         TopicBody.Children.Clear();
@@ -129,7 +129,7 @@ public partial class HelpWindow : Window
 
     private void Search_TextChanged(object? sender, TextChangedEventArgs e)
     {
-        var matches = Help.Search(SearchBox.Text);
+        var matches = Help.Search(SearchBox.Text, Help.TopicsFor(_state.Settings));
         TopicList.ItemsSource = matches;
         NoMatchText.IsVisible = matches.Count == 0;
         if (matches.Count > 0 && matches.All(t => t.Id != CurrentTopic)) ShowTopic(matches[0].Id);

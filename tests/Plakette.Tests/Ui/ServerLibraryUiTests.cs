@@ -88,7 +88,8 @@ public sealed class ServerLibraryUiTests : IDisposable
         Assert.Null(page.Server);
         Assert.True(Offers(page, ServerStrings.Server_Connect_Offer));
         // Daneben steht, dass niemand einen Server braucht
-        Assert.Equal(ServerStrings.Server_Options_Desc, Text(page, "serverOptional"));
+        Assert.Equal(ServerStrings.Server_Options_Desc + " " + ServerStrings.Server_About_Text, Text(page, "serverOptional"));
+        Assert.True(Offers(page, "about"));
         Assert.True(Offers(page, LibraryStrings.Library_Ui_CreateLibrary));
         Assert.False(Offers(page, ServerStrings.Server_Upload_Menu));
         Assert.Empty(_server.Requests);
@@ -104,6 +105,7 @@ public sealed class ServerLibraryUiTests : IDisposable
         await Loaded(page, 1);
         Assert.False(Offers(page, ServerStrings.Server_Connect_Offer));
         Assert.False(Offers(page, LibraryStrings.Library_Ui_CreateLibrary));
+        Assert.False(Offers(page, "about"));
     }, signedIn: false, url: "");
 
     [Fact]
@@ -112,6 +114,7 @@ public sealed class ServerLibraryUiTests : IDisposable
         state.UpdateSettings(s => s with { ServerDisabled = true });
         page.Reload();
         Assert.False(Offers(page, ServerStrings.Server_Connect_Offer));
+        Assert.False(Offers(page, "about"));
         return Task.CompletedTask;
     }, signedIn: false, url: "");
 

@@ -576,6 +576,25 @@ Plakette 以打印机的语言（默认 ZPL）直接发送打印数据：发送�
   <data name="Options_Help_privacy_Title" xml:space="preserve">
     <value>数据和隐私</value>
   </data>
+  <data name="Options_Help_server_Body" xml:space="preserve">
+    <value>Setzerei 是 Plakette 可以连接的标签服务器：集中管理带版本和审批的共享模板、打印机和队列。Plakette 负责设计，Setzerei 负责保存和打印。
+
+您并不需要它：设计、打印、表单以及文件夹中的模板库都无需服务器。只要未填写地址，Plakette 就不会与任何服务器通信。
+
+## 获取 Setzerei
+
+Setzerei 免费且开源，与 Plakette 一样来自 ICT Baden。由您的组织在自己的 Windows 或 Linux 服务器上运行。功能介绍和获取方式：{0}
+
+## 连接
+
+• 设置 › 库与运行 › Setzerei › 连接到 Setzerei…：填写服务器地址，然后在浏览器中确认代码。Plakette 绝不会看到您的密码。
+• “库”页面：在左上角的列表中选择 Setzerei，即可打开、签出、签入模板并比较版本。
+• “打印”页面：打印机列表中有“Setzerei 的打印机”组。您自己的打印机保持不变。
+• 没有连接时，您可以继续编辑已签出的标签；服务器恢复响应后，Plakette 会传输您的更改。</value>
+  </data>
+  <data name="Options_Help_server_Title" xml:space="preserve">
+    <value>标签服务器（Setzerei）</value>
+  </data>
   <data name="Options_Help_settings_Body" xml:space="preserve">
     <value>每项设置都会立即生效并保存；没有“确定”按钮。顶部的按钮可跳转到相应部分。
 

@@ -8,6 +8,12 @@
   <resheader name="version"><value>2.0</value></resheader>
   <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
   <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Server_About_Link" xml:space="preserve">
+    <value>¿Qué es Setzerei?</value>
+  </data>
+  <data name="Server_About_Text" xml:space="preserve">
+    <value>Setzerei es gratuita y de código abierto; su organización la utiliza en un servidor propio.</value>
+  </data>
   <data name="Server_Bar_More" xml:space="preserve">
     <value>Más</value>
   </data>
@@ -93,9 +99,9 @@
     <value>Comprobando el servidor…</value>
   </data>
   <data name="Server_Connect_Info" xml:space="preserve">
-    <value>Setzerei es un servidor de etiquetas para varias instalaciones de Plakette: plantillas con versiones y aprobación, impresoras y colas en un solo lugar. Conéctese solo si su administrador le ha dado una dirección.
+    <value>Setzerei es un servidor de etiquetas para varias instalaciones de Plakette: plantillas con versiones y aprobación, impresoras y colas en un solo lugar. Conéctese solo a una dirección que conozca, por ejemplo por su administrador.
 
-No necesita ningún servidor: diseñar, imprimir y tener una biblioteca de plantillas en una carpeta funciona sin él. Cuando se publicó esta versión de Plakette, el servidor aún no estaba disponible.
+No necesita ningún servidor: diseñar, imprimir y tener una biblioteca de plantillas en una carpeta funciona sin él. Si desea uno: Setzerei es gratuita y de código abierto, y su organización la gestiona por sí misma.
 
 Con la conexión establecida, lo que guarde allí va a este servidor, y también sus entradas cuando imprime en sus impresoras. Esta conexión no envía nada a ninguna otra dirección.</value>
   </data>

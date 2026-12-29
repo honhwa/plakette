@@ -8,6 +8,12 @@
   <resheader name="version"><value>2.0</value></resheader>
   <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
   <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Server_About_Link" xml:space="preserve">
+    <value>Qu’est-ce que Setzerei ?</value>
+  </data>
+  <data name="Server_About_Text" xml:space="preserve">
+    <value>Setzerei est gratuite et open source ; votre organisation l’exploite sur son propre serveur.</value>
+  </data>
   <data name="Server_Bar_More" xml:space="preserve">
     <value>Plus</value>
   </data>
@@ -93,9 +99,9 @@
     <value>Vérification du serveur…</value>
   </data>
   <data name="Server_Connect_Info" xml:space="preserve">
-    <value>Setzerei est un serveur d’étiquettes pour plusieurs postes Plakette : modèles avec versions et validation, imprimantes et files d’attente en un seul endroit. Ne vous connectez que si votre administrateur vous a donné une adresse.
+    <value>Setzerei est un serveur d’étiquettes pour plusieurs postes Plakette : modèles avec versions et validation, imprimantes et files d’attente en un seul endroit. Ne vous connectez qu’à une adresse que vous connaissez, par exemple par votre administrateur.
 
-Vous n’avez pas besoin de serveur : concevoir, imprimer et gérer une bibliothèque de modèles dans un dossier fonctionne sans lui. À la sortie de cette version de Plakette, le serveur n’était pas encore disponible.
+Vous n’avez pas besoin de serveur : concevoir, imprimer et gérer une bibliothèque de modèles dans un dossier fonctionne sans lui. Si vous en souhaitez un : Setzerei est gratuite et open source, et votre organisation l’exploite elle-même.
 
 Une fois connecté, ce que vous y enregistrez est envoyé à ce serveur, de même que vos saisies lorsque vous imprimez sur ses imprimantes. Cette connexion n’envoie rien à une autre adresse.</value>
   </data>

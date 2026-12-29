@@ -41,6 +41,7 @@ internal sealed class ServerCard : StackPanel
     {
         _state = state;
         Spacing = 8;
+        Help.SetTopic(this, Help.ServerTopic);
         this.WhileAttached(() => { _state.ServerChanged += Refresh; Refresh(); }, () => _state.ServerChanged -= Refresh);
     }
 
@@ -61,7 +62,8 @@ internal sealed class ServerCard : StackPanel
         }
         if (!server.IsConfigured)
         {
-            Children.Add(ConnectButton(ServerStrings.Server_Connect_Offer));
+            Children.Add(Line(ServerStrings.Server_About_Text));
+            Children.Add(new WrapPanel { ItemSpacing = 14, LineSpacing = 6, Children = { ConnectButton(ServerStrings.Server_Connect_Offer), ServerDialogs.AboutLink(_state) } });
             _ = ShowPendingAsync(generation);
             return;
         }

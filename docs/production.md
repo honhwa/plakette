@@ -139,7 +139,7 @@ German words: `protokoll anzeigen|pruefen|export|nachdrucken`, `--erwartet`, `--
 
 Plakette's hotfolders, job files, print API and log serve one workstation or a small number of printers, with the templates and printers set up in Plakette. A central print server for a site – printer directory with groups, queues and retries across many printers, SAP Output Management, a raw port 9100 that accepts ZPL from other systems, central monitoring – is not part of Plakette.
 
-Plakette can connect to a label server, though: [Setzerei](server.md), a separate product that is not available yet. Nothing on this page needs it. The formats here (job files, JSON of the API, approval list, log) are open and documented, so that a server or another program can use the same templates and approvals.
+Plakette can connect to a label server, though: [Setzerei](https://github.com/ict-baden/setzerei), a separate program, free and open source like Plakette ([how Plakette works with it](server.md)). Nothing on this page needs it. The formats here (job files, JSON of the API, approval list, log) are open and documented, so that a server or another program can use the same templates and approvals.
 
 ## Privacy
 

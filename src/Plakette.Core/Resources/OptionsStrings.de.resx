@@ -573,6 +573,25 @@ Das Testetikett prüft die Verbindung. Der Standarddrucker gilt, wenn kein ander
   <data name="Options_Help_privacy_Title" xml:space="preserve">
     <value>Daten und Datenschutz</value>
   </data>
+  <data name="Options_Help_server_Body" xml:space="preserve">
+    <value>Die Setzerei ist ein Etikettenserver, mit dem sich Plakette verbinden kann: gemeinsame Vorlagen mit Fassungen und Freigabe, Drucker und Warteschlangen an einer Stelle. Plakette gestaltet, die Setzerei bewahrt auf und druckt.
+
+Sie brauchen sie nicht: Gestalten, Drucken, Formulare und eine Vorlagenbibliothek in einem Ordner gehen ohne Server. Solange keine Adresse eingetragen ist, spricht Plakette keinen an.
+
+## Eine Setzerei bekommen
+
+Die Setzerei ist kostenlos und Open Source und kommt wie Plakette von ICT Baden. Ihre Organisation betreibt sie auf einem eigenen Server unter Windows oder Linux. Was sie kann und wo es sie gibt: {0}
+
+## Verbinden
+
+• Einstellungen › Bibliothek und Betrieb › Setzerei › Mit einer Setzerei verbinden…: die Adresse Ihres Servers eintragen, dann den Code im Browser bestätigen. Ihr Kennwort sieht Plakette nie.
+• Seite Bibliothek: oben links in der Liste die Setzerei wählen; dort Vorlagen öffnen, aus- und einchecken und Fassungen vergleichen.
+• Seite Drucken: Die Druckerliste hat die Gruppe Drucker der Setzerei. Ihre eigenen Drucker bleiben, wie sie sind.
+• Ohne Verbindung arbeiten Sie an ausgecheckten Etiketten weiter; Plakette überträgt Ihre Änderungen, sobald der Server wieder antwortet.</value>
+  </data>
+  <data name="Options_Help_server_Title" xml:space="preserve">
+    <value>Etikettenserver (Setzerei)</value>
+  </data>
   <data name="Options_Help_settings_Body" xml:space="preserve">
     <value>Jede Einstellung gilt und wird sofort gespeichert; es gibt keinen OK-Knopf. Die Knöpfe oben springen zu einem Abschnitt.
 

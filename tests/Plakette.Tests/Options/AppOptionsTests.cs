@@ -229,6 +229,32 @@ public sealed class AppOptionsTests
     }
 
     [Fact]
+    public void Hilfe_zur_Setzerei_nennt_die_Webseite_und_fehlt_wenn_die_Verbindung_abgeschaltet_ist()
+    {
+        Assert.Contains("https://ict-baden.de/produkte/setzerei/", Help.Find("server").Body, StringComparison.Ordinal);
+        Assert.Same(Help.Topics, Help.TopicsFor(new PlaketteSettings()));
+        var off = Help.TopicsFor(new PlaketteSettings { ServerDisabled = true });
+        Assert.Equal(Help.Topics.Count - 1, off.Count);
+        Assert.Equal("start", Help.Find("server", off).Id);
+        Assert.DoesNotContain(Help.Search("ict-baden.de/produkte/setzerei", off), t => t.Id == "server");
+    }
+
+    [Theory]
+    [InlineData("de-AT", "https://ict-baden.de/produkte/setzerei/")]
+    [InlineData("en", "https://ict-baden.de/en/products/setzerei/")]
+    [InlineData("zh-Hans", "https://ict-baden.de/en/products/setzerei/")]
+    public void Webseite_der_Setzerei_folgt_der_Sprache(string language, string url)
+    {
+        var before = System.Globalization.CultureInfo.CurrentUICulture;
+        try
+        {
+            System.Globalization.CultureInfo.CurrentUICulture = System.Globalization.CultureInfo.GetCultureInfo(language);
+            Assert.Equal(url, AppInfo.SetzereiUrl);
+        }
+        finally { System.Globalization.CultureInfo.CurrentUICulture = before; }
+    }
+
+    [Fact]
     public void Links_der_Hilfe_lassen_sich_austauschen_und_Schulung_fehlt_ohne_Adresse()
     {
         var own = new PlaketteSettings { Links = new Dictionary<string, string> { ["Support"] = "https://intranet.example/plakette" } };

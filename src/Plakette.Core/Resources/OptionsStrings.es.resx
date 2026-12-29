@@ -576,6 +576,25 @@ La etiqueta de prueba comprueba la conexión. La impresora predeterminada se usa
   <data name="Options_Help_privacy_Title" xml:space="preserve">
     <value>Datos y privacidad</value>
   </data>
+  <data name="Options_Help_server_Body" xml:space="preserve">
+    <value>Setzerei es un servidor de etiquetas al que Plakette puede conectarse: plantillas compartidas con versiones y aprobación, impresoras y colas en un solo lugar. Plakette diseña, Setzerei guarda e imprime.
+
+No la necesita: diseñar, imprimir, los formularios y una biblioteca de plantillas en una carpeta funcionan sin servidor. Mientras no se indique ninguna dirección, Plakette no se conecta con ninguno.
+
+## Obtener una Setzerei
+
+Setzerei es gratuita y de código abierto y, como Plakette, es de ICT Baden. Su organización la utiliza en un servidor propio con Windows o Linux. Qué ofrece y dónde obtenerla: {0}
+
+## Conectar
+
+• Configuración › Biblioteca y funcionamiento › Setzerei › Conectar con una Setzerei…: indique la dirección de su servidor y confirme el código en el navegador. Plakette nunca ve su contraseña.
+• Página Biblioteca: elija la Setzerei en la lista de arriba a la izquierda para abrir plantillas, extraerlas y registrarlas y comparar versiones.
+• Página Imprimir: la lista de impresoras tiene el grupo Impresoras de la Setzerei. Sus propias impresoras no cambian.
+• Sin conexión puede seguir trabajando en las etiquetas que haya extraído; Plakette transfiere sus cambios en cuanto el servidor vuelve a responder.</value>
+  </data>
+  <data name="Options_Help_server_Title" xml:space="preserve">
+    <value>Servidor de etiquetas (Setzerei)</value>
+  </data>
   <data name="Options_Help_settings_Body" xml:space="preserve">
     <value>Cada ajuste se aplica y se guarda de inmediato; no hay botón Aceptar. Los botones de arriba saltan a una sección.
 

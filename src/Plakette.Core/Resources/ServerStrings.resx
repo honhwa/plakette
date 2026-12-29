@@ -5,6 +5,12 @@
   <resheader name="version"><value>2.0</value></resheader>
   <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
   <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Server_About_Link" xml:space="preserve">
+    <value>What is Setzerei?</value>
+  </data>
+  <data name="Server_About_Text" xml:space="preserve">
+    <value>Setzerei is free and open source; your organisation runs it on a server of its own.</value>
+  </data>
   <data name="Server_Bar_More" xml:space="preserve">
     <value>More</value>
   </data>
@@ -90,9 +96,9 @@
     <value>Checking the server…</value>
   </data>
   <data name="Server_Connect_Info" xml:space="preserve">
-    <value>Setzerei is a label server for several installations of Plakette: templates with versions and approval, printers and queues in one place. Connect only if your administrator gave you an address.
+    <value>Setzerei is a label server for several installations of Plakette: templates with versions and approval, printers and queues in one place. Connect only to an address you know, for example from your administrator.
 
-You do not need a server: designing, printing and a template library in a folder work without one. When this version of Plakette was released, the server was not available yet.
+You do not need a server: designing, printing and a template library in a folder work without one. If you would like one: Setzerei is free and open source, and your organisation runs it itself.
 
 Once you are connected, what you save there goes to this server, and so do your entries when you print on its printers. This connection sends nothing to any other address.</value>
   </data>

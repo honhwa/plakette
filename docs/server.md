@@ -5,7 +5,7 @@
 Setzerei is a label server that Plakette can connect to: shared templates with versions and approval, printers and queues in one place. Plakette designs, Setzerei keeps and prints.
 
 > [!NOTE]
-> **The server is not available yet** – neither to buy nor to download. Plakette 1.8.0 already contains the connection to it, and this page describes that connection.
+> **Setzerei is free and open source** (MIT), like Plakette. Your organisation runs it on a server of its own, on Windows or Linux. Download, installation and documentation: [github.com/ict-baden/setzerei](https://github.com/ict-baden/setzerei); what it does: [ict-baden.de](https://ict-baden.de/en/products/setzerei/). Plakette can connect to it since version 1.8.0; this page describes that connection.
 >
 > **You need no server.** Designing, printing on your own printers, forms, hotfolders and the print API work without one, and so does a [template library](usage.md#library) with versions, check-out and approval, in a folder or on a network drive. As long as no address is entered, Plakette contacts no server.
 
@@ -32,7 +32,7 @@ Every request carries the version of Plakette, the language of its user interfac
 
 ## Connect
 
-1. *Settings › Library and operation › Setzerei* › ***Connect to a Setzerei…***, and enter the address your administrator gave you, for example `https://labels.example.com`.
+1. *Settings › Library and operation › Setzerei* › ***Connect to a Setzerei…***, and enter the address of your server, for example `https://labels.example.com`. Your administrator knows it; if there is no server yet, *What is Setzerei?* next to the button opens the page about it in your browser.
 2. Your browser opens the page of the server. Sign in there as usual and check that it shows **the same code** as Plakette; then confirm. If the server sends you to another address than the one you entered, Plakette names it and opens it only when you click.
 
 Plakette never sees your password. It gets an access of its own, which you end at any time: here with *Sign out*, or on the server in the list of your programs. Signing out works at once on this computer, even if the server does not answer; then end the access in the list on the server. One Plakette works with one server.
@@ -98,7 +98,7 @@ Links work when Plakette was installed with the MSI, the `.deb`, `install.sh` of
 | Policy | Setting | Effect |
 |---|---|---|
 | `server.url` | `ServerUrl` | the server of all users; they cannot change or remove it, only sign in |
-| `server.disabled` | `ServerDisabled` | no connection to any Setzerei, also when an address is set; links open nothing |
+| `server.disabled` | `ServerDisabled` | no connection to any Setzerei, also when an address is set; Plakette offers none, *What is Setzerei?* and the help topic about it are missing too; links open nothing |
 
 Both are in the ADMX templates (*Administrative Templates › ICT Baden › Plakette*, in five languages) and in `policies.example.json` of `Plakette-<version>-policies.zip`. As a default instead of a policy (`defaults.json`), `ServerUrl` is a suggestion users can change. See [Settings › Defaults and policies](settings.md#defaults-and-policies).
 

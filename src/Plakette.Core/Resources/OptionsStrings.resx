@@ -573,6 +573,25 @@ The test label checks the connection. The default printer is used when no other 
   <data name="Options_Help_privacy_Title" xml:space="preserve">
     <value>Data and privacy</value>
   </data>
+  <data name="Options_Help_server_Body" xml:space="preserve">
+    <value>Setzerei is a label server that Plakette can connect to: shared templates with versions and approval, printers and queues in one place. Plakette designs, Setzerei keeps and prints.
+
+You do not need it: designing, printing, forms and a template library in a folder work without a server. As long as no address is entered, Plakette contacts none.
+
+## Getting a Setzerei
+
+Setzerei is free and open source and comes from ICT Baden, like Plakette. Your organisation runs it on a server of its own, under Windows or Linux. What it does and where to get it: {0}
+
+## Connecting
+
+• Settings › Library and operation › Setzerei › Connect to a Setzerei…: enter the address of your server, then confirm the code in the browser. Plakette never sees your password.
+• Page Library: choose the Setzerei in the list at the top left to open templates, check them out and in and compare versions.
+• Page Print: the list of printers has the group Printers of the Setzerei. Your own printers stay as they are.
+• Without a connection you keep working on labels you have checked out; Plakette transfers your changes as soon as the server answers again.</value>
+  </data>
+  <data name="Options_Help_server_Title" xml:space="preserve">
+    <value>Label server (Setzerei)</value>
+  </data>
   <data name="Options_Help_settings_Body" xml:space="preserve">
     <value>Every setting applies and is saved immediately; there is no OK button. The buttons at the top jump to a section.
 

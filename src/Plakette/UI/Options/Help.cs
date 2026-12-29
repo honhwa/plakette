@@ -15,9 +15,12 @@ internal sealed record HelpTopic(string Id)
     /// <summary>Titel in der Sprache der Oberfläche.</summary>
     public string Title => OptionsStrings.ResourceManager.GetString($"Options_Help_{Id}_Title", OptionsStrings.Culture) ?? Id;
 
-    /// <summary>Text in der Sprache der Oberfläche: Absätze durch Leerzeilen getrennt, „• “ für Aufzählungen, „## “ für Zwischentitel.</summary>
+    /// <summary>
+    /// Text in der Sprache der Oberfläche: Absätze durch Leerzeilen getrennt, „• “ für Aufzählungen, „## “ für Zwischentitel;
+    /// <c>{0}</c> = Webseite der Setzerei.
+    /// </summary>
     public string Body => string.Format(CultureInfo.InvariantCulture,
-        OptionsStrings.ResourceManager.GetString($"Options_Help_{Id}_Body", OptionsStrings.Culture) ?? "");
+        OptionsStrings.ResourceManager.GetString($"Options_Help_{Id}_Body", OptionsStrings.Culture) ?? "", AppInfo.SetzereiUrl);
 }
 
 /// <summary>
@@ -37,12 +40,19 @@ internal static class Help
     /// <summary>Das Hilfethema eines Bereichs.</summary>
     public static string? GetTopic(Control control) => control.GetValue(TopicProperty);
 
+    /// <summary>Thema über die Setzerei; fehlt, wenn die Verbindung abgeschaltet ist.</summary>
+    public const string ServerTopic = "server";
+
     /// <summary>Alle Themen in der Reihenfolge der Liste.</summary>
     public static IReadOnlyList<HelpTopic> Topics { get; } =
     [
         new("start"), new("designer"), new("data"), new("print"), new("printers"), new("settings"), new("files"),
-        new("shortcuts"), new("commandline"), new("admin"), new("privacy"), new("support"),
+        new(ServerTopic), new("shortcuts"), new("commandline"), new("admin"), new("privacy"), new("support"),
     ];
+
+    /// <summary>Die Themen für diese Einstellungen: Ist die Verbindung zur Setzerei abgeschaltet, bietet auch die Hilfe keine an.</summary>
+    public static IReadOnlyList<HelpTopic> TopicsFor(PlaketteSettings settings) =>
+        settings.ServerDisabled ? [.. Topics.Where(t => t.Id != ServerTopic)] : Topics;
 
     /// <summary>Thema je Seite (Kürzel aus <see cref="MainWindow.PageSlugs"/>).</summary>
     public static string TopicForPage(string slug) => slug switch
@@ -69,15 +79,16 @@ internal static class Help
         return TopicForPage(pageSlug);
     }
 
-    /// <summary>Thema mit Kennung (unbekannt: Erste Schritte).</summary>
-    public static HelpTopic Find(string? id) => Topics.FirstOrDefault(t => t.Id == id) ?? Topics[0];
+    /// <summary>Thema mit Kennung aus <paramref name="topics"/>, ohne Angabe aus allen (unbekannt: Erste Schritte).</summary>
+    public static HelpTopic Find(string? id, IReadOnlyList<HelpTopic>? topics = null) => (topics ?? Topics).FirstOrDefault(t => t.Id == id) ?? Topics[0];
 
-    /// <summary>Die Themen, deren Titel oder Text <paramref name="query"/> enthalten (ohne Groß-/Kleinschreibung); leer = alle.</summary>
-    public static IReadOnlyList<HelpTopic> Search(string? query)
+    /// <summary>Die Themen aus <paramref name="topics"/> (ohne Angabe: aus allen), deren Titel oder Text <paramref name="query"/> enthalten (ohne Groß-/Kleinschreibung); leer = alle.</summary>
+    public static IReadOnlyList<HelpTopic> Search(string? query, IReadOnlyList<HelpTopic>? topics = null)
     {
         var text = query?.Trim() ?? "";
-        if (text.Length == 0) return Topics;
-        return Topics.Where(t => t.Title.Contains(text, StringComparison.CurrentCultureIgnoreCase)
+        topics ??= Topics;
+        if (text.Length == 0) return topics;
+        return topics.Where(t => t.Title.Contains(text, StringComparison.CurrentCultureIgnoreCase)
                                  || t.Body.Contains(text, StringComparison.CurrentCultureIgnoreCase)).ToArray();
     }
 

@@ -4,6 +4,19 @@ All notable changes to Plakette. The format follows [Keep a Changelog](https://k
 
 ## [Unreleased]
 
+## [1.8.1] – 2026-12-29
+
+The label server for Plakette is here: [**Setzerei**](https://github.com/ict-baden/setzerei) is free and open source, and you run it yourself on Windows or Linux. **You still do not need it:** Plakette does everything it did before without a server, and as long as nobody enters an address, it contacts none.
+
+### Added
+
+- ***What is Setzerei?*** opens the [page about the label server](https://ict-baden.de/en/products/setzerei/) in your browser. You find the link where Plakette offers the connection: under *Settings › Library and operation › Setzerei*, on the page *Library* as long as no library is set up, and in the dialog *Connect to a Setzerei*. Plakette asks nothing there on its own. If your organisation has switched the connection off (`server.disabled`), the link is missing.
+- **The help (<kbd>F1</kbd>) has the topic *Label server (Setzerei)*:** what the server is for, where to get it and how to connect.
+
+### Changed
+
+- The app and the documentation no longer say that the server is not available yet; they say where to get it. If you want to use both programs together, start with [Working with a Setzerei](docs/server.md).
+
 ### Fixed
 
 - **Extremely long or deeply nested formulas:** a file with such formulas, or with long chains of data sources that read each other, no longer ends Plakette. It reports an error instead. The same goes for scripts that are translated into formulas. Long chains with `&`, `+` and the like still work; `^` and `%` may be repeated up to 64 times in a row.

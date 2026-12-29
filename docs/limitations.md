@@ -554,7 +554,7 @@ The built-in importers read print files as a printer would, without executing or
 
 ### Labels on a Setzerei
 
-The server is not available yet; without one, none of this concerns you ([Working with a Setzerei](server.md)).
+This concerns you only if you connect Plakette to the optional label server ([Working with a Setzerei](server.md)).
 
 - **One server at a time.** A label of another server, or of another person who was signed in on this computer, can be looked at and saved as a new file, not transferred.
 - **AI assistants, the command line, forms and shortcuts do not reach the server.** They work with files. The copies Plakette keeps of server labels are refused as a target of every saving command and tool, so nothing gets past the check-out; the live connection reports an open server label without a path and cannot save it. Setzerei has its own interface for programs.

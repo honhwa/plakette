@@ -1,4 +1,5 @@
 // SPDX-License-Identifier: MIT
+using System.Globalization;
 using System.Reflection;
 
 namespace Plakette;
@@ -21,13 +22,17 @@ public static class AppInfo
     /// <summary>Anzeige der Beschreibung des Dateiformats (ohne Schema).</summary>
     public const string FileFormatDisplay = RepositoryDisplay + "/blob/main/docs/file-format.md";
 
+    /// <summary>Die Webseite der Setzerei, des Etikettenservers zu Plakette: deutsch, wenn die Oberfläche deutsch ist, sonst englisch.</summary>
+    public static string SetzereiUrl =>
+        WebsiteUrl + (CultureInfo.CurrentUICulture.TwoLetterISOLanguageName == "de" ? "produkte/setzerei/" : "en/products/setzerei/");
+
     /// <summary>„© 2026 …“ aus den Assembly-Angaben (Directory.Build.props).</summary>
     public static string Copyright { get; } =
         typeof(AppInfo).Assembly.GetCustomAttribute<AssemblyCopyrightAttribute>()?.Copyright ?? "";
 
     private static readonly string Informational =
         typeof(AppInfo).Assembly.GetCustomAttribute<AssemblyInformationalVersionAttribute>()?.InformationalVersion
-        ?? typeof(AppInfo).Assembly.GetName().Version?.ToString(3) ?? "1.8.0";
+        ?? typeof(AppInfo).Assembly.GetName().Version?.ToString(3) ?? "1.8.1";
 
     /// <summary>Version ohne Build-Anhang, z. B. „0.1.0“.</summary>
     public static string Version { get; } = Informational.Split('+')[0];

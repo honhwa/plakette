@@ -17,6 +17,29 @@ namespace Plakette.UI.Server;
 internal static class ServerDialogs
 {
     /// <summary>
+    /// Verweis „Was ist die Setzerei?“ auf ihre Webseite. Steht nur dort, wo die Verbindung angeboten wird; erst ein Klick öffnet den
+    /// Browser, Plakette selbst fragt dort nichts ab.
+    /// </summary>
+    /// <param name="open">Öffnet die Adresse und meldet einen Fehler selbst.</param>
+    public static Button AboutLink(Action<Uri> open)
+    {
+        var link = new Button { Content = ServerStrings.Server_About_Link, Tag = "about", VerticalAlignment = VerticalAlignment.Center, HorizontalAlignment = HorizontalAlignment.Left };
+        link.Classes.Add("link");
+        ToolTip.SetTip(link, AppInfo.SetzereiUrl);
+        link.Click += (_, _) => open(new Uri(AppInfo.SetzereiUrl));
+        return link;
+    }
+
+    /// <summary><see cref="AboutLink(Action{Uri})"/> auf einer Seite: Ein Fehler erscheint als Meldung.</summary>
+    public static Button AboutLink(AppState state) => AboutLink(uri =>
+    {
+        if (OpenWeb(uri) is { } problem) state.Report(NoticeKind.Warning, problem);
+    });
+
+    /// <summary>Öffnet den Browser (Tests: nichts).</summary>
+    internal static Func<Uri, string?> OpenWeb { get; set; } = Services.Shell.OpenLink;
+
+    /// <summary>
     /// „Mit einer Setzerei verbinden“: fragt die Adresse (wenn noch keine eingetragen ist), prüft den Server, trägt ihn ein und meldet
     /// an. Ist schon ein Server eingetragen, beginnt gleich die Anmeldung. true = angemeldet.
     /// </summary>
@@ -123,6 +146,12 @@ internal sealed class ServerSignInView : StackPanel
         _address.Text = address;
         Margin = new Thickness(24, 20);
         _addressPanel.Children.Add(ServerDialogs.Body(ServerStrings.Server_Connect_Info));
+        var about = ServerDialogs.AboutLink(uri =>
+        {
+            if (OpenLink(uri) is { } problem) Show(problem, problem: true);
+        });
+        about.Margin = new Thickness(0, 10, 0, 0);
+        _addressPanel.Children.Add(about);
         var caption = LibraryDialogs.Caption(ServerStrings.Server_Connect_Address);
         caption.Margin = new Thickness(0, 14, 0, 4);
         _addressPanel.Children.Add(caption);
@@ -160,7 +189,7 @@ internal sealed class ServerSignInView : StackPanel
     /// <summary>Jemand ist angemeldet.</summary>
     public bool SignedIn { get; private set; }
 
-    /// <summary>Öffnet die Seite des Servers (Tests: nichts).</summary>
+    /// <summary>Öffnet die Seite des Servers und die Webseite der Setzerei (Tests: nichts).</summary>
     internal Func<Uri, string?> OpenLink { get; set; } = Services.Shell.OpenLink;
 
     /// <summary>Der laufende Vorgang (Tests).</summary>

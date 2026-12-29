@@ -113,7 +113,7 @@
   </tr>
   <tr>
     <td valign="top"><b>Forms and print station</b><br>Operator screens with fields, lists, database search and a label preview; a print station that shows only the released templates. <code>--form-only</code> starts just the form, without the main window – with a desktop shortcut from the page <i>Forms</i></td>
-    <td valign="top"><b>Template library</b><br>Labels with versions, check-in and check-out, approval and a recycle bin – in a folder on this computer or on a network drive, no server needed. Plakette can also connect to a label server, <i>Setzerei</i>; that server is not available yet. <a href="docs/usage.md#library">Library →</a> · <a href="docs/server.md">Label server →</a></td>
+    <td valign="top"><b>Template library</b><br>Labels with versions, check-in and check-out, approval and a recycle bin – in a folder on this computer or on a network drive, no server needed. For several computers there is an optional label server, <a href="#plakette-and-setzerei"><i>Setzerei</i></a>. <a href="docs/usage.md#library">Library →</a></td>
   </tr>
   <tr>
     <td valign="top"><b>Production and automation</b><br>A hash-chained print log with reprints and reasons, approvals, read-only operator mode, hotfolders, job files and a local print API for other programs</td>
@@ -125,6 +125,19 @@
   </tr>
 </table>
 
+## Plakette and Setzerei
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><b>Plakette designs</b><br>The program on your computer, complete on its own: designer, your own printers, forms, a template library in a folder, hotfolders and print API. It needs no server, and as long as you enter no address, it contacts none.</td>
+    <td width="50%" valign="top"><b>Setzerei keeps and prints</b><br>The optional label server for several computers: shared templates with versions and approval, printers and queues in one place, printing from the browser and from other programs. Free and open source (MIT) like Plakette; you run it yourself, on Windows or Linux.</td>
+  </tr>
+</table>
+
+Connected, Plakette opens templates from the server, checks them out and in, and prints on the printers of the server – next to your own files and printers. In the browser, *Open in Plakette* brings a template straight into the designer.
+
+**[Get Setzerei →](https://github.com/ict-baden/setzerei)** &nbsp;·&nbsp; [What Setzerei does →](https://ict-baden.de/en/products/setzerei/) &nbsp;·&nbsp; [Connecting Plakette →](docs/server.md)
+
 ## Quick start
 
 <table>
@@ -135,19 +148,19 @@
   </tr>
 </table>
 
-**① Download** – the current version is **Plakette 1.8.0**, the release marked [**Latest**](https://github.com/ict-baden/plakette/releases/latest) under *Releases* on the right of the repository page. Its file names carry the version; only `Plakette.exe` keeps its name, so [`releases/latest/download/Plakette.exe`](https://github.com/ict-baden/plakette/releases/latest/download/Plakette.exe) always delivers the current version:
+**① Download** – the current version is **Plakette 1.8.1**, the release marked [**Latest**](https://github.com/ict-baden/plakette/releases/latest) under *Releases* on the right of the repository page. Its file names carry the version; only `Plakette.exe` keeps its name, so [`releases/latest/download/Plakette.exe`](https://github.com/ict-baden/plakette/releases/latest/download/Plakette.exe) always delivers the current version:
 
 | File | What it is |
 |---|---|
-| [`Plakette-1.8.0-x64.msi`](https://github.com/ict-baden/plakette/releases/download/v1.8.0/Plakette-1.8.0-x64.msi) | Installer for all users, Start menu entry, file type `.plakette`; .NET included. Silent: `msiexec /i Plakette-1.8.0-x64.msi /qn`. |
-| [`Plakette.exe`](https://github.com/ict-baden/plakette/releases/download/v1.8.0/Plakette.exe) | A single file that runs without installation; .NET included. |
-| [`Plakette-1.8.0-win-x64-framework.zip`](https://github.com/ict-baden/plakette/releases/download/v1.8.0/Plakette-1.8.0-win-x64-framework.zip) | Small variant; needs the .NET 10 Runtime. |
-| [`plakette_1.8.0_amd64.deb`](https://github.com/ict-baden/plakette/releases/download/v1.8.0/plakette_1.8.0_amd64.deb) | Linux package for Debian and Ubuntu (x64): `sudo apt install ./plakette_1.8.0_amd64.deb`. |
-| [`Plakette-1.8.0-linux-x64.tar.gz`](https://github.com/ict-baden/plakette/releases/download/v1.8.0/Plakette-1.8.0-linux-x64.tar.gz), [`Plakette-1.8.0-linux-arm64.tar.gz`](https://github.com/ict-baden/plakette/releases/download/v1.8.0/Plakette-1.8.0-linux-arm64.tar.gz) | Linux, any distribution with glibc 2.34 or later (Ubuntu 22.04, Debian 12 and newer): unpack and run `plakette/install.sh` (per user, no root). |
-| [`Plakette-1.8.0-macos-arm64.zip`](https://github.com/ict-baden/plakette/releases/download/v1.8.0/Plakette-1.8.0-macos-arm64.zip), [`Plakette-1.8.0-macos-x64.zip`](https://github.com/ict-baden/plakette/releases/download/v1.8.0/Plakette-1.8.0-macos-x64.zip) | `Plakette.app` for Apple Silicon or Intel Macs. If it is not notarised, allow it once under *System Settings › Privacy & Security › Open Anyway* ([how](docs/installation.md#macos)). |
-| [`Plakette-1.8.0-policies.zip`](https://github.com/ict-baden/plakette/releases/download/v1.8.0/Plakette-1.8.0-policies.zip) | Policy templates for administrators (ADMX/ADML, `defaults.json`, `policies.json`). |
+| [`Plakette-1.8.1-x64.msi`](https://github.com/ict-baden/plakette/releases/download/v1.8.1/Plakette-1.8.1-x64.msi) | Installer for all users, Start menu entry, file type `.plakette`; .NET included. Silent: `msiexec /i Plakette-1.8.1-x64.msi /qn`. |
+| [`Plakette.exe`](https://github.com/ict-baden/plakette/releases/download/v1.8.1/Plakette.exe) | A single file that runs without installation; .NET included. |
+| [`Plakette-1.8.1-win-x64-framework.zip`](https://github.com/ict-baden/plakette/releases/download/v1.8.1/Plakette-1.8.1-win-x64-framework.zip) | Small variant; needs the .NET 10 Runtime. |
+| [`plakette_1.8.1_amd64.deb`](https://github.com/ict-baden/plakette/releases/download/v1.8.1/plakette_1.8.1_amd64.deb) | Linux package for Debian and Ubuntu (x64): `sudo apt install ./plakette_1.8.1_amd64.deb`. |
+| [`Plakette-1.8.1-linux-x64.tar.gz`](https://github.com/ict-baden/plakette/releases/download/v1.8.1/Plakette-1.8.1-linux-x64.tar.gz), [`Plakette-1.8.1-linux-arm64.tar.gz`](https://github.com/ict-baden/plakette/releases/download/v1.8.1/Plakette-1.8.1-linux-arm64.tar.gz) | Linux, any distribution with glibc 2.34 or later (Ubuntu 22.04, Debian 12 and newer): unpack and run `plakette/install.sh` (per user, no root). |
+| [`Plakette-1.8.1-macos-arm64.zip`](https://github.com/ict-baden/plakette/releases/download/v1.8.1/Plakette-1.8.1-macos-arm64.zip), [`Plakette-1.8.1-macos-x64.zip`](https://github.com/ict-baden/plakette/releases/download/v1.8.1/Plakette-1.8.1-macos-x64.zip) | `Plakette.app` for Apple Silicon or Intel Macs. If it is not notarised, allow it once under *System Settings › Privacy & Security › Open Anyway* ([how](docs/installation.md#macos)). |
+| [`Plakette-1.8.1-policies.zip`](https://github.com/ict-baden/plakette/releases/download/v1.8.1/Plakette-1.8.1-policies.zip) | Policy templates for administrators (ADMX/ADML, `defaults.json`, `policies.json`). |
 
-Checksums of all files: [`SHA256SUMS.txt`](https://github.com/ict-baden/plakette/releases/download/v1.8.0/SHA256SUMS.txt); the files also carry a GitHub build attestation (`gh attestation verify <file> -R ict-baden/plakette`). The release notes say whether the Windows files are code-signed – without a signature, SmartScreen shows *Windows protected your PC* on the first start; *More info* › *Run anyway* starts it after you have checked the checksum ([how](docs/installation.md#checking-a-download)). What changed: [CHANGELOG](CHANGELOG.md).
+Checksums of all files: [`SHA256SUMS.txt`](https://github.com/ict-baden/plakette/releases/download/v1.8.1/SHA256SUMS.txt); the files also carry a GitHub build attestation (`gh attestation verify <file> -R ict-baden/plakette`). The release notes say whether the Windows files are code-signed – without a signature, SmartScreen shows *Windows protected your PC* on the first start; *More info* › *Run anyway* starts it after you have checked the checksum ([how](docs/installation.md#checking-a-download)). What changed: [CHANGELOG](CHANGELOG.md).
 
 <details>
 <summary><b>Newest build from <code>main</code></b> (pre-release <i>latest</i>, for trying out changes, not for distribution)</summary>
@@ -274,7 +287,7 @@ Invalid content – a wrong check digit, a letter in an EAN, a lowercase letter 
     <td valign="top"><a href="CONTRIBUTING.md"><b>Contributing</b></a><br><sub>Rules for changes, the clean-room principle and the DCO sign-off</sub></td>
   </tr>
   <tr>
-    <td valign="top"><a href="docs/server.md"><b>Working with a Setzerei</b></a><br><sub>For the optional label server, which is not available yet: what goes where, connect, shared templates, working offline, printing through the server, links from the browser; address, network and policies for administrators</sub></td>
+    <td valign="top"><a href="docs/server.md"><b>Working with a Setzerei</b></a><br><sub>For the optional label server <a href="https://github.com/ict-baden/setzerei">Setzerei</a>: what goes where, connect, shared templates, working offline, printing through the server, links from the browser; address, network and policies for administrators</sub></td>
     <td valign="top"></td>
   </tr>
 </table>
