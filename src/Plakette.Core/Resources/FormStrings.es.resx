@@ -1790,6 +1790,9 @@
   <data name="Form_Run_VariableMissing" xml:space="preserve">
     <value>No se ha indicado ninguna variable.</value>
   </data>
+  <data name="Form_Run_XmlTooDeep" xml:space="preserve">
+    <value>El XML o el XSLT está anidado demasiado profundamente, o una plantilla se llama a sí misma sin fin.</value>
+  </data>
   <data name="Form_Run_XsltMissing" xml:space="preserve">
     <value>No se ha indicado ningún XSLT.</value>
   </data>

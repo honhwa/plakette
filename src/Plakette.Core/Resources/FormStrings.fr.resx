@@ -1790,6 +1790,9 @@
   <data name="Form_Run_VariableMissing" xml:space="preserve">
     <value>Aucune variable n'est indiquée.</value>
   </data>
+  <data name="Form_Run_XmlTooDeep" xml:space="preserve">
+    <value>Le XML ou le XSLT est imbriqué trop profondément, ou un modèle s'appelle lui-même sans fin.</value>
+  </data>
   <data name="Form_Run_XsltMissing" xml:space="preserve">
     <value>Aucun XSLT n'est indiqué.</value>
   </data>

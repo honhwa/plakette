@@ -1787,6 +1787,9 @@
   <data name="Form_Run_VariableMissing" xml:space="preserve">
     <value>Es ist keine Variable angegeben.</value>
   </data>
+  <data name="Form_Run_XmlTooDeep" xml:space="preserve">
+    <value>Das XML oder das XSLT ist zu tief verschachtelt, oder eine Vorlage ruft sich endlos selbst auf.</value>
+  </data>
   <data name="Form_Run_XsltMissing" xml:space="preserve">
     <value>Es ist kein XSLT angegeben.</value>
   </data>

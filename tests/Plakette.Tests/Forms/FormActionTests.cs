@@ -735,6 +735,44 @@ public sealed class FormActionTests
     }
 
     [Fact]
+    public void XML_umwandeln_endlos_oder_zu_tief_ist_ein_Fehler()
+    {
+        // Ohne Grenze endet hier der ganze Testprozess mit einem Stapelüberlauf
+        static string Sheet(string templates) => "<xsl:stylesheet version=\"1.0\" xmlns:xsl=\"http://www.w3.org/1999/XSL/Transform\"><xsl:output method=\"text\"/>" + templates + "</xsl:stylesheet>";
+        static string Run(string source, string xslt) => XmlTransformer.Transform(source, xslt, 10_000_000);
+        const string tooDeep = "Das XML oder das XSLT ist zu tief verschachtelt, oder eine Vorlage ruft sich endlos selbst auf.";
+        static string Message(string source, string xslt) => Assert.Throws<FormActionException>(() => Run(source, xslt)).Message;
+
+        // Endlos mit Parameter, der sich ändert, und ohne Parameter auf denselben Knoten
+        Assert.Equal(tooDeep, Message("<a/>", Sheet("<xsl:template match=\"/\"><xsl:call-template name=\"n\"/></xsl:template>"
+            + "<xsl:template name=\"n\"><xsl:param name=\"i\" select=\"1\"/>x<xsl:call-template name=\"n\"><xsl:with-param name=\"i\" select=\"$i + 1\"/></xsl:call-template>y</xsl:template>")));
+        Assert.Equal(tooDeep, Message("<a/>", Sheet("<xsl:template match=\"a\">x<xsl:apply-templates select=\".\"/>y</xsl:template>")));
+        // Tiefes XML läuft auch ohne eigene Vorlage in die Tiefe; ebenso ein tiefes XSLT beim Übersetzen
+        static string Deep(string name, int count, string inner) => string.Concat(Enumerable.Repeat("<" + name + ">", count)) + inner + string.Concat(Enumerable.Repeat("</" + name + ">", count));
+        Assert.Equal(tooDeep, Message(Deep("a", 100_000, "1"), Sheet("")));
+        Assert.Equal(tooDeep, Message("<a/>", Sheet("<xsl:template match=\"/\">" + Deep("b", 100_000, "1") + "</xsl:template>")));
+        Assert.Equal("1", Run(Deep("a", 400, "1"), Sheet("")));
+
+        // Lange und tiefe XPath-Ausdrücke, auch in einem Attribut der Ausgabe; langer Text dort ist kein Ausdruck
+        static string Select(string expression) => Sheet("<xsl:template match=\"/\"><xsl:value-of select=\"" + expression + "\"/></xsl:template>");
+        static string Repeat(string text, int count) => string.Concat(Enumerable.Repeat(text, count));
+        foreach (var expression in new[] { Repeat("(", 50_000) + "1" + Repeat(")", 50_000), "1" + Repeat("+1", 50_000), "a" + Repeat("/a", 50_000), "1" + Repeat(" or 1", 50_000) })
+            Assert.Equal(tooDeep, Message("<a/>", Select(expression)));
+        Assert.Equal(tooDeep, Message("<a/>", Sheet("<xsl:template match=\"/\"><b c=\"x{" + Repeat("(", 50_000) + "1" + Repeat(")", 50_000) + "}\"/></xsl:template>")));
+        Assert.Equal("201", Run("<a/>", Select("1" + Repeat(" + 1", 200))).Trim());
+        Assert.Equal("", Run("<a/>", Sheet("<xsl:template match=\"/\"><b c=\"" + Repeat("Text (lang) ", 5_000) + "{1}\"/></xsl:template>")));
+
+        // Übliche Rekursion, Parameter und Leerraum bleiben, wie sie sind
+        const string split = "<xsl:template match=\"/\"><xsl:call-template name=\"s\"><xsl:with-param name=\"t\" select=\"a\"/></xsl:call-template></xsl:template>"
+            + "<xsl:template name=\"s\">\n  <xsl:param name=\"t\"/>\n  <xsl:param name=\"sep\" select=\"','\"/>\n  <xsl:if test=\"$t != ''\"><xsl:value-of select=\"substring-before(concat($t, $sep), $sep)\"/><xsl:text> \n</xsl:text>"
+            + "<xsl:call-template name=\"s\"><xsl:with-param name=\"t\" select=\"substring-after($t, $sep)\"/></xsl:call-template></xsl:if></xsl:template>";
+        Assert.Equal(string.Concat(Enumerable.Range(1, 200).Select(i => i + " \n")), Run("<a>" + string.Join(",", Enumerable.Range(1, 200)) + "</a>", Sheet(split)).ReplaceLineEndings("\n"));
+        const string xml = "<xsl:stylesheet version=\"1.0\" xmlns:xsl=\"http://www.w3.org/1999/XSL/Transform\"><xsl:output omit-xml-declaration=\"yes\"/><xsl:template match=\"a\"><b><xsl:apply-templates/></b></xsl:template>"
+            + "<xsl:template match=\"c\"><xsl:attribute name=\"d\">1</xsl:attribute></xsl:template></xsl:stylesheet>";
+        Assert.Equal("<b d=\"1\" />", Run("<a><c/></a>", xml));
+    }
+
+    [Fact]
     public async Task Datenfilter_und_fuer_jeden_Datenblock()
     {
         var (session, host, _) = Session();

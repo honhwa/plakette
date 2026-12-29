@@ -2,7 +2,6 @@
 using System.Globalization;
 using System.Text;
 using System.Text.RegularExpressions;
-using System.Xml;
 using System.Xml.Xsl;
 using Plakette.Core.Model;
 using Plakette.Core.Resources;
@@ -76,15 +75,7 @@ internal sealed partial class FormRun
         string source = Raw(action, "sourceFile") is { Length: > 0 } ? await ReadLimitedAsync(PathOf(Text(action, "sourceFile")), ct).ConfigureAwait(false) : Text(action, "source");
         string xslt = Raw(action, "xsltFile") is { Length: > 0 } ? await ReadLimitedAsync(PathOf(Text(action, "xsltFile")), ct).ConfigureAwait(false) : Raw(action, "xslt");
         if (xslt.Trim().Length == 0) throw new FormActionException(FormStrings.Form_Run_XsltMissing);
-        var settings = new XmlReaderSettings { DtdProcessing = DtdProcessing.Prohibit, XmlResolver = null, MaxCharactersInDocument = MaxReadBytes };
-        var transform = new XslCompiledTransform();
-        using (var reader = XmlReader.Create(new StringReader(xslt), settings))
-            transform.Load(reader, new XsltSettings(enableDocumentFunction: false, enableScript: false), null);
-        var output = new StringBuilder();
-        using (var reader = XmlReader.Create(new StringReader(source), settings))
-        using (var writer = XmlWriter.Create(output, transform.OutputSettings))
-            transform.Transform(reader, null, writer, null);
-        await SetAsync(Raw(action, "variable"), output.ToString(), ct).ConfigureAwait(false);
+        await SetAsync(Raw(action, "variable"), XmlTransformer.Transform(source, xslt, MaxReadBytes), ct).ConfigureAwait(false);
     }
 
     private static async Task<string> ReadLimitedAsync(string path, CancellationToken ct)

@@ -1790,6 +1790,9 @@
   <data name="Form_Run_VariableMissing" xml:space="preserve">
     <value>未指定变量。</value>
   </data>
+  <data name="Form_Run_XmlTooDeep" xml:space="preserve">
+    <value>XML 或 XSLT 嵌套过深，或者某个模板无限调用自身。</value>
+  </data>
   <data name="Form_Run_XsltMissing" xml:space="preserve">
     <value>未指定 XSLT。</value>
   </data>
