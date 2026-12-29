@@ -36,9 +36,6 @@
 </p>
 
 > [!NOTE]
-> **Deutsch:** Plakette gestaltet Etiketten und druckt sie auf Etikettendruckern – in der Sprache des Druckers (ZPL, EPL2, CPCL, TSPL, DPL, SBPL, cab JScript, Brother QL raster, Brother P-touch raster) oder als Raster über den Systemtreiber, unter Windows, Linux und macOS. Daten aus Variablen, Zählern und Datenbanken, Formulare und Druckstation, Vorlagenbibliothek, Produktion mit Druckprotokoll, Hotfolder und Druck-API, Import von ZPL, Druckdateien der anderen Druckersprachen, Bildern und PDF-Seiten (Paketscheine auf A4 kommen auf die Größe des Etiketts), Formulare auch eigenständig ohne Hauptfenster, Bedienung durch KI-Assistenten wie Claude Code. Download: die aktuelle Version unter [Releases](https://github.com/ict-baden/plakette/releases/latest), der neueste Build von `main` unter [„latest“](https://github.com/ict-baden/plakette/releases/tag/latest). Die Oberfläche gibt es auf Deutsch, Englisch, Spanisch, Französisch und Chinesisch (die letzten drei maschinell übersetzt); sie folgt der Sprache des Systems. Diese Doku ist Englisch.
-
-> [!NOTE]
 > **The application speaks English, German, Spanish, French and Chinese (simplified)** – the last three are machine translations that native speakers have not reviewed yet. It follows the language of the operating system (English for any other language) and can be switched under *Settings › Language*. This documentation quotes the English labels, for example *Designer*, *Print* or *Printers*; the German interface shows *Designer*, *Drucken* and *Drucker* in their place.
 
 ## What Plakette does
